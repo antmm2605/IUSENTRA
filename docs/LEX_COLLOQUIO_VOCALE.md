@@ -370,3 +370,39 @@ Con `LEX_NUM_CTX=16384` Ollama toglie il modello della voce a ogni domanda per L
 del software e quello della produzione, restano insieme e la voce risponde in 0,1 s. Sul PC servono quindi
 `LEX_NUM_CTX=8192` nel container e `OLLAMA_MAX_LOADED_MODELS=3` nel servizio Ollama: con 2 le ricerche tolgono uno
 degli altri due modelli.
+
+## Dal racconto alla risposta: modello di decisione (27/12/2026)
+
+Base normativa: ogni risposta è una voce di legge con le parole della norma vigente (archivio Normattiva); il modello sceglie la voce, non scrive il testo.
+
+1. **Porta** (`lex/ambito_domande.py`, `lex/harness/voci_vicine.questione_di_legge`). Un ordine («prepara…», «mi leggi…»), una battuta o una domanda sui dati restano allo studio. Un fatto raccontato va alla legge se il modello è certo che si parli di diritto (`CERTO_RACCONTO`, `CERTO_DOMANDA`, `CERTO_CORTA`).
+2. **Regole**. `scheda_di_base` riconosce la voce breve dalle parole; `dati/confini.txt` dice con quali parole deve lasciare il posto; `voce_avvocato` dà la precedenza allo strumento completo quando parla l'avvocato per un cliente.
+3. **Prima lettura** (`decisione.py`). Il vettore della frase (embeddinggemma) e le parole danno una percentuale per ogni argomento; vi si somma la somiglianza con i racconti più vicini di ciascun argomento (`PESO_STORIA`, media dei `STORIE` più simili), che riconosce i casi rari. Gli argomenti esclusi da `confini.txt` escono dalle candidate. I pesi stanno in `dati/decisione.npz`, con l'impronta delle frasi di addestramento: se le frasi cambiano, `test_lex_harness_decisione.py` chiede di riaddestrare.
+4. **Seconda lettura** (`giudice.pesi`). Se la certezza è sotto 0,90 il modello locale di Lex AI legge la frase e le voci in testa, dalla meno alla più probabile, e restituisce la probabilità di ciascuna. Le due letture pesano uguale.
+5. **Soglie**. Una lettura: 0,90 sicura, 0,55 probabile. Due letture: 0,80 sicura (99,1% giuste sulle 476 frasi di prova), 0,50 probabile (95,5%). Sotto si chiede.
+6. **Conferma** (`conferma.py`, `affini.py`). Lo strumento o la regola riconosciuti dalle parole rispondono se il modello non è certo di un argomento estraneo; se un'altra lettura resta possibile (`ALTERNATIVA`) la risposta la offre accanto.
+7. **«Nessuna di queste»**. La frase e gli argomenti rifiutati restano in memoria; il particolare aggiunto si legge insieme al racconto (`decisione.senza`).
+
+8. **Scelta detta a vuoto e compensi**. «La prima» senza una scelta in corso riceve una risposta immediata (`lex_colloquio_scelte.scelta_a_vuoto`). La domanda sul proprio compenso (`ambito_domande.chiede_il_proprio_compenso`) va al calcolatore del D.M. 55/2014 prima della legge; il seguito su cassa e IVA dice solo il totale.
+
+Misura del 27/12/2026 (1.512 argomenti, frasi mai usate per l'addestramento, percorso completo del colloquio): 100 storie nuove, circa 90 giuste subito; 1.490 frasi di tutti i banchi, 80% subito, 91% subito o dopo una domanda, 94% almeno a un clic. Il numero va rimisurato a ogni lotto con frasi nuove: quelle già viste dicono solo se si è tornati indietro.
+
+Ascolto: con la scheda video il riconoscimento usa un contesto con le sigle dello studio (`LEX_VOICE_STT_CONTESTO_SCHEDA`), il modello piccolo su processore tiene quello precedente; `sigle_sentite.py` corregge le sigle sentite male solo accanto alle parole che le confermano. L'ascolto si chiude dopo 40 secondi di silenzio.
+
+Come si aggiunge un argomento: file in `lex/harness/dati/argomenti/` (`@ regola | materia | nome`, righe `+` con le parole della norma fra graffe, `>` consigli, `?` dati, `~` almeno otto racconti), poi `scripts/lex_harness_norme_materie.py`, `scripts/controlla_argomenti.py`, `scripts/addestra_decisione.py`. Due argomenti con la stessa risposta vanno sulla stessa riga di `dati/gemelli.txt`. Dopo ogni aggiunta si eseguono tutte le prove `tests/test_lex_harness*.py` e `tests/test_lex_colloquio*.py`: una voce nuova può prendere domande destinate a un'altra.
+
+## Parti, linguaggio giuridico, latino e numeri romani (27/12/2026)
+
+Richiesta dell'avvocato: «Lex parla deve sapere leggere le parti, il linguaggio giuridico, il linguaggio giuridico in latino, i numeri romani».
+
+**Lettura** (`lex/voce_giuridica/`):
+- `parti.py`: «c/», «c.», «vs», la barra fra due nomi e i titoli dei registri («ROSSI MARIO+ 1 / MINISTERO…+ 2») diventano «contro», «più un altro», «più altri due»; «p.c.» è «parte civile» davanti a un nome e «per conoscenza» davanti a un titolo; le intestazioni tutte maiuscole si leggono come parole, le sigle (INPS, MIM) restano sigle.
+- `numerali.py` e `numeri.py`: numeri romani da I a CCCXCIX letti come ordinali dove la lingua lo vuole («Giovanni XXIII», «XX secolo», «comma II», «IV-V sez.»); «XXX» resta com'è, perché negli atti copre un nome omesso; frazioni e quote («1/3»).
+- `dizionario.json`: abbreviazioni degli atti (ricorrente, resistente, rappresentato e difeso, elettivamente domiciliato…) e 386 locuzioni latine con l'accento. È l'unica fonte anche per il browser (`python -m lex.voce_giuridica.esporta`).
+
+**Comprensione**:
+- `latino_sentito.py`: il riconoscimento scrive il latino con parole italiane di suono vicino. Solo nelle domande sul significato si confronta il suono con il dizionario; se due locuzioni sono ugualmente vicine non si sceglie. Misura: 357 su 386 capite, 29 non capite (Lex lo dice), nessuna scambiata.
+- `lex/harness/glossario_latino.py` con `dati/latino.txt`: traduzione, significato e norma vigente. Se l'argomento è incerto e la domanda usa una locuzione che ha la sua norma, il significato prende il posto della scelta fra argomenti lontani.
+- `lex/harness/partizioni.py`: «che cosa prevede il titolo III del libro IV del codice civile?», dall'albero ufficiale di Normattiva.
+
+**Prova**: 443 frasi dette con la voce del PC e riascoltate dal riconoscimento; telefonata vera del 27/12/2026 con latino, parti, libri e titoli (`tests/test_lex_voce_giuridica_parti_romani_latino.py`, `test_lex_voce_giuridica_latino_sentito.py`, `test_lex_harness_glossario_latino.py`, `test_lex_harness_partizioni.py`).

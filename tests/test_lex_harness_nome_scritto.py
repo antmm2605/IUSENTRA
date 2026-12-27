@@ -87,10 +87,11 @@ def vicini_finti(monkeypatch):
         stato["esito"] = vicini.EsitoVicini(regola, None, confidenza, tuple(x for x, _ in candidati), 0.8,
                                             tuple(q for _, q in candidati))
 
-    monkeypatch.delenv("LEX_RICONOSCIMENTO", raising=False)
+    monkeypatch.setenv("LEX_RICONOSCIMENTO", "S")
     monkeypatch.delenv("LEX_SICURA_GEMELLI", raising=False)
     monkeypatch.setenv("LEX_WIKI_INDICE", "")
     monkeypatch.setattr(vicini, "riconosci", lambda _t: stato["esito"])
+    monkeypatch.setattr(vicini, "conosce", lambda regola: True)  # i vicini sono finti: l'indice del PC non conta
     return imposta
 
 

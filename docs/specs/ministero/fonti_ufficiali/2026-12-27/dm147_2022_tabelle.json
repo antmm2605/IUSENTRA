@@ -1,0 +1,1253 @@
+{
+ "fonte": "D.M. 13 agosto 2022, n. 147, tabelle allegate (Gazzetta Ufficiale, Serie generale, n. 236 dell'8 ottobre 2022, atto 22G00157)",
+ "url": "https://www.gazzettaufficiale.it/eli/id/2022/10/08/22G00157/sg",
+ "consultata_il": "2026-12-27",
+ "tabelle": {
+  "1": {
+   "titolo": "GIUDICE DI PACE",
+   "fino_a": [
+    1100.0,
+    5200.0,
+    26000.0
+   ],
+   "righe": [
+    {
+     "voce": "1. Fase di studio della controversia",
+     "importi": [
+      68.0,
+      236.0,
+      425.0
+     ]
+    },
+    {
+     "voce": "2. Fase introduttiva del giudizio",
+     "importi": [
+      68.0,
+      252.0,
+      352.0
+     ]
+    },
+    {
+     "voce": "3. Fase istruttoria e/o di trattazione",
+     "importi": [
+      68.0,
+      352.0,
+      567.0
+     ]
+    },
+    {
+     "voce": "4. Fase decisionale",
+     "importi": [
+      142.0,
+      425.0,
+      746.0
+     ]
+    }
+   ]
+  },
+  "2": {
+   "titolo": "GIUDIZI ORDINARI E SOMMARI DI COGNIZIONE INNANZI AL TRIBUNALE",
+   "fino_a": [
+    1100.0,
+    5200.0,
+    26000.0,
+    52000.0,
+    260000.0,
+    520000.0
+   ],
+   "righe": [
+    {
+     "voce": "1. Fase di studio della controversia",
+     "importi": [
+      131.0,
+      425.0,
+      919.0,
+      1701.0,
+      2552.0,
+      3544.0
+     ]
+    },
+    {
+     "voce": "2. Fase introduttiva del giudizio",
+     "importi": [
+      131.0,
+      425.0,
+      777.0,
+      1204.0,
+      1628.0,
+      2338.0
+     ]
+    },
+    {
+     "voce": "3. Fase istruttoria e/o di trattazione",
+     "importi": [
+      200.0,
+      851.0,
+      1680.0,
+      1806.0,
+      5670.0,
+      10411.0
+     ]
+    },
+    {
+     "voce": "4. Fase decisionale",
+     "importi": [
+      200.0,
+      851.0,
+      1701.0,
+      2905.0,
+      4253.0,
+      6164.0
+     ]
+    }
+   ]
+  },
+  "3": {
+   "titolo": "CAUSE DI LAVORO",
+   "fino_a": [
+    1100.0,
+    5200.0,
+    26000.0,
+    52000.0,
+    260000.0,
+    520000.0
+   ],
+   "righe": [
+    {
+     "voce": "1. Fase di studio della controversia",
+     "importi": [
+      210.0,
+      888.0,
+      1822.0,
+      3245.0,
+      4763.0,
+      6668.0
+     ]
+    },
+    {
+     "voce": "2. Fase introduttiva del giudizio",
+     "importi": [
+      126.0,
+      425.0,
+      777.0,
+      1202.0,
+      1701.0,
+      2336.0
+     ]
+    },
+    {
+     "voce": "3. Fase istruttoria e/o di trattazione",
+     "importi": [
+      126.0,
+      567.0,
+      1172.0,
+      1880.0,
+      2678.0,
+      3623.0
+     ]
+    },
+    {
+     "voce": "4. Fase decisionale",
+     "importi": [
+      179.0,
+      746.0,
+      1617.0,
+      2930.0,
+      4253.0,
+      6290.0
+     ]
+    }
+   ]
+  },
+  "4": {
+   "titolo": "CAUSE DI PREVIDENZA",
+   "fino_a": [
+    1100.0,
+    5200.0,
+    26000.0,
+    52000.0,
+    260000.0,
+    520000.0
+   ],
+   "righe": [
+    {
+     "voce": "1. Fase di studio della controversia",
+     "importi": [
+      131.0,
+      425.0,
+      929.0,
+      1701.0,
+      2552.0,
+      3544.0
+     ]
+    },
+    {
+     "voce": "2. Fase introduttiva del giudizio",
+     "importi": [
+      121.0,
+      425.0,
+      777.0,
+      1204.0,
+      1701.0,
+      2336.0
+     ]
+    },
+    {
+     "voce": "3. Fase istruttoria e/o di trattazione",
+     "importi": [
+      179.0,
+      851.0,
+      1664.0,
+      2693.0,
+      3827.0,
+      5171.0
+     ]
+    },
+    {
+     "voce": "4. Fase decisionale",
+     "importi": [
+      247.0,
+      919.0,
+      2021.0,
+      3675.0,
+      4148.0,
+      7865.0
+     ]
+    }
+   ]
+  },
+  "5": {
+   "titolo": "PROCEDIMENTI PER CONVALIDA LOCATIZIA",
+   "fino_a": [
+    1100.0,
+    5200.0,
+    26000.0,
+    52000.0,
+    260000.0,
+    520000.0
+   ],
+   "righe": [
+    {
+     "voce": "1. Fase di studio della controversia",
+     "importi": [
+      179.0,
+      530.0,
+      919.0,
+      1701.0,
+      2478.0,
+      3544.0
+     ]
+    },
+    {
+     "voce": "2. Fase introduttiva del giudizio",
+     "importi": [
+      179.0,
+      494.0,
+      709.0,
+      1061.0,
+      1418.0,
+      1559.0
+     ]
+    },
+    {
+     "voce": "3. Fase istruttoria e/o di trattazione",
+     "importi": [
+      42.0,
+      142.0,
+      210.0,
+      352.0,
+      494.0,
+      709.0
+     ]
+    },
+    {
+     "voce": "4. Fase decisionale",
+     "importi": [
+      142.0,
+      425.0,
+      746.0,
+      1344.0,
+      1911.0,
+      2835.0
+     ]
+    }
+   ]
+  },
+  "6": {
+   "titolo": "ATTO DI PRECETTO",
+   "fino_a": [
+    5200.0,
+    26000.0,
+    52000.0,
+    260000.0,
+    520000.0
+   ],
+   "righe": [
+    {
+     "voce": "Compenso",
+     "importi": [
+      142.0,
+      236.0,
+      331.0,
+      425.0,
+      567.0
+     ]
+    }
+   ]
+  },
+  "7": {
+   "titolo": "PROCEDIMENTI DI VOLONTARIA GIURISDIZIONE",
+   "fino_a": [
+    5200.0,
+    26000.0,
+    52000.0,
+    260000.0,
+    520000.0
+   ],
+   "righe": [
+    {
+     "voce": "Compenso",
+     "importi": [
+      425.0,
+      1418.0,
+      2336.0,
+      3329.0,
+      4536.0
+     ]
+    }
+   ]
+  },
+  "8": {
+   "titolo": "PROCEDIMENTI MONITORI",
+   "fino_a": [
+    5200.0,
+    26000.0,
+    52000.0,
+    260000.0,
+    520000.0
+   ],
+   "righe": [
+    {
+     "voce": "Fase di studio, istruttoria, conclusiva",
+     "importi": [
+      473.0,
+      567.0,
+      1370.0,
+      2242.0,
+      4394.0
+     ]
+    }
+   ]
+  },
+  "9": {
+   "titolo": "PROCEDIMENTI DI ISTRUZIONE PREVENTIVA",
+   "fino_a": [
+    5200.0,
+    26000.0,
+    52000.0,
+    260000.0,
+    520000.0
+   ],
+   "righe": [
+    {
+     "voce": "1. Fase di studio della controversia",
+     "importi": [
+      210.0,
+      567.0,
+      992.0,
+      1134.0,
+      2126.0
+     ]
+    },
+    {
+     "voce": "2. Fase introduttiva del giudizio",
+     "importi": [
+      284.0,
+      709.0,
+      788.0,
+      992.0,
+      1454.0
+     ]
+    },
+    {
+     "voce": "3. Fase istruttoria",
+     "importi": [
+      352.0,
+      1061.0,
+      1276.0,
+      1701.0,
+      2336.0
+     ]
+    }
+   ]
+  },
+  "10": {
+   "titolo": "PROCEDIMENTI CAUTELARI",
+   "fino_a": [
+    1100.0,
+    5200.0,
+    26000.0,
+    52000.0,
+    260000.0,
+    520000.0
+   ],
+   "righe": [
+    {
+     "voce": "1. Fase di studio della controversia",
+     "importi": [
+      210.0,
+      567.0,
+      992.0,
+      1175.0,
+      2251.0,
+      3686.0
+     ]
+    },
+    {
+     "voce": "2. Fase introduttiva del giudizio",
+     "importi": [
+      142.0,
+      352.0,
+      672.0,
+      851.0,
+      1202.0,
+      1559.0
+     ]
+    },
+    {
+     "voce": "3. Fase istruttoria e/o di trattazione",
+     "importi": [
+      210.0,
+      851.0,
+      1204.0,
+      1985.0,
+      2835.0,
+      3969.0
+     ]
+    },
+    {
+     "voce": "4. Fase decisionale",
+     "importi": [
+      105.0,
+      389.0,
+      635.0,
+      1202.0,
+      1771.0,
+      2552.0
+     ]
+    }
+   ]
+  },
+  "11": {
+   "titolo": "GIUDIZI INNANZI ALLA CORTE DEI CONTI",
+   "fino_a": [
+    1100.0,
+    5200.0,
+    26000.0,
+    52000.0,
+    260000.0,
+    520000.0
+   ],
+   "righe": [
+    {
+     "voce": "1. Fase di studio della controversia",
+     "importi": [
+      179.0,
+      536.0,
+      919.0,
+      1775.0,
+      2478.0,
+      3686.0
+     ]
+    },
+    {
+     "voce": "2. Fase introduttiva del giudizio",
+     "importi": [
+      105.0,
+      320.0,
+      494.0,
+      709.0,
+      1061.0,
+      1418.0
+     ]
+    },
+    {
+     "voce": "3. Fase istruttoria e/o di trattazione",
+     "importi": [
+      105.0,
+      352.0,
+      567.0,
+      919.0,
+      1276.0,
+      1775.0
+     ]
+    },
+    {
+     "voce": "4. Fase decisionale",
+     "importi": [
+      179.0,
+      604.0,
+      1061.0,
+      1911.0,
+      2762.0,
+      4043.0
+     ]
+    }
+   ]
+  },
+  "12": {
+   "titolo": "GIUDIZI INNANZI ALLA CORTE DI APPELLO",
+   "fino_a": [
+    1100.0,
+    5200.0,
+    26000.0,
+    52000.0,
+    260000.0,
+    520000.0
+   ],
+   "righe": [
+    {
+     "voce": "1. Fase di studio della controversia",
+     "importi": [
+      142.0,
+      536.0,
+      1134.0,
+      2058.0,
+      2977.0,
+      4389.0
+     ]
+    },
+    {
+     "voce": "2. Fase introduttiva del giudizio",
+     "importi": [
+      142.0,
+      536.0,
+      921.0,
+      1418.0,
+      1911.0,
+      2552.0
+     ]
+    },
+    {
+     "voce": "3. Fase istruttoria e/o di trattazione",
+     "importi": [
+      179.0,
+      992.0,
+      1843.0,
+      3045.0,
+      4326.0,
+      5880.0
+     ]
+    },
+    {
+     "voce": "4. Fase decisionale",
+     "importi": [
+      210.0,
+      851.0,
+      1911.0,
+      3470.0,
+      5103.0,
+      7298.0
+     ]
+    }
+   ]
+  },
+  "13": {
+   "titolo": "GIUDIZI INNANZI ALLA CORTE DI CASSAZIONE E ALLE GIURISDIZIONI SUPERIORI",
+   "fino_a": [
+    1100.0,
+    5200.0,
+    26000.0,
+    52000.0,
+    260000.0,
+    520000.0
+   ],
+   "righe": [
+    {
+     "voce": "1. Fase di studio della controversia",
+     "importi": [
+      252.0,
+      709.0,
+      1276.0,
+      2336.0,
+      3402.0,
+      4961.0
+     ]
+    },
+    {
+     "voce": "2. Fase introduttiva del giudizio",
+     "importi": [
+      284.0,
+      777.0,
+      1134.0,
+      1969.0,
+      2478.0,
+      3260.0
+     ]
+    },
+    {
+     "voce": "3. Fase decisionale",
+     "importi": [
+      142.0,
+      389.0,
+      672.0,
+      1208.0,
+      1775.0,
+      2552.0
+     ]
+    }
+   ]
+  },
+  "14": {
+   "titolo": "GIUDIZI INNANZI ALLA CORTE COSTITUZIONALE, ALLA CORTE EUROPEA, ALLA CORTE DI GIUSTIZIA UE",
+   "fino_a": [
+    1100.0,
+    5200.0,
+    26000.0,
+    52000.0,
+    260000.0,
+    520000.0
+   ],
+   "righe": [
+    {
+     "voce": "1. Fase di studio della controversia",
+     "importi": [
+      252.0,
+      919.0,
+      1985.0,
+      3686.0,
+      5387.0,
+      7796.0
+     ]
+    },
+    {
+     "voce": "2. Fase introduttiva del giudizio",
+     "importi": [
+      210.0,
+      777.0,
+      1344.0,
+      2058.0,
+      2905.0,
+      3885.0
+     ]
+    },
+    {
+     "voce": "3. Fase istruttoria e/o di trattazione",
+     "importi": [
+      142.0,
+      709.0,
+      1344.0,
+      2195.0,
+      3119.0,
+      4253.0
+     ]
+    },
+    {
+     "voce": "4. Fase decisionale",
+     "importi": [
+      142.0,
+      777.0,
+      1344.0,
+      2478.0,
+      3612.0,
+      5177.0
+     ]
+    }
+   ]
+  },
+  "16": {
+   "titolo": "PROCEDURE ESECUTIVE MOBILIARI",
+   "fino_a": [
+    1100.0,
+    5200.0,
+    26000.0,
+    52000.0,
+    260000.0,
+    520000.0
+   ],
+   "righe": [
+    {
+     "voce": "1. Fase di studio della controversia",
+     "importi": [
+      126.0,
+      368.0,
+      552.0,
+      861.0,
+      1166.0,
+      1533.0
+     ]
+    },
+    {
+     "voce": "3. Fase istruttoria e/o di trattazione",
+     "importi": [
+      63.0,
+      184.0,
+      305.0,
+      494.0,
+      735.0,
+      982.0
+     ]
+    }
+   ]
+  },
+  "17": {
+   "titolo": "PROCEDURE ESECUTIVE PRESSO TERZI, PER CONSEGNA E RILASCIO, IN FORMA SPECIFICA",
+   "fino_a": [
+    1100.0,
+    5200.0,
+    26000.0,
+    52000.0,
+    260000.0,
+    520000.0
+   ],
+   "righe": [
+    {
+     "voce": "1. Fase introduttiva",
+     "importi": [
+      110.0,
+      331.0,
+      552.0,
+      861.0,
+      1166.0,
+      1533.0
+     ]
+    },
+    {
+     "voce": "3. Fase di trattazione e conclusiva",
+     "importi": [
+      236.0,
+      567.0,
+      851.0,
+      1360.0,
+      1927.0,
+      2604.0
+     ]
+    }
+   ]
+  },
+  "18": {
+   "titolo": "PROCEDURE ESECUTIVE IMMOBILIARI",
+   "fino_a": [
+    1100.0,
+    5200.0,
+    26000.0,
+    52000.0,
+    260000.0,
+    520000.0
+   ],
+   "righe": [
+    {
+     "voce": "1. Fase di studio della controversia",
+     "importi": [
+      147.0,
+      452.0,
+      683.0,
+      1050.0,
+      1433.0,
+      1890.0
+     ]
+    },
+    {
+     "voce": "3. Fase istruttoria e/o di trattazione",
+     "importi": [
+      76.0,
+      299.0,
+      452.0,
+      677.0,
+      982.0,
+      1281.0
+     ]
+    }
+   ]
+  },
+  "19": {
+   "titolo": "ISCRIZIONE IPOTECARIA / AFFARI TAVOLARI",
+   "fino_a": [
+    1100.0,
+    5200.0,
+    26000.0,
+    52000.0,
+    260000.0,
+    520000.0
+   ],
+   "righe": [
+    {
+     "voce": "Compenso",
+     "importi": [
+      68.0,
+      284.0,
+      425.0,
+      709.0,
+      992.0,
+      1344.0
+     ]
+    }
+   ]
+  },
+  "20": {
+   "titolo": "PROCEDIMENTI PER DICHIARAZIONE DI FALLIMENTO",
+   "fino_a": [
+    1100.0,
+    5200.0,
+    26000.0,
+    52000.0,
+    260000.0,
+    520000.0
+   ],
+   "righe": [
+    {
+     "voce": "Compenso",
+     "importi": [
+      168.0,
+      620.0,
+      903.0,
+      1470.0,
+      2095.0,
+      2888.0
+     ]
+    }
+   ]
+  },
+  "20-bis": {
+   "titolo": "ACCERTAMENTO DEL PASSIVO NEL FALLIMENTO E NELLA LIQUIDAZIONE GIUDIZIALE",
+   "fino_a": [
+    1100.0,
+    5200.0,
+    26000.0,
+    52000.0,
+    260000.0,
+    520000.0
+   ],
+   "righe": [
+    {
+     "voce": "1. Fase di studio della controversia",
+     "importi": [
+      168.0,
+      341.0,
+      735.0,
+      1344.0,
+      2042.0,
+      2835.0
+     ]
+    },
+    {
+     "voce": "2. Fase introduttiva del giudizio",
+     "importi": [
+      105.0,
+      341.0,
+      620.0,
+      966.0,
+      1302.0,
+      1869.0
+     ]
+    },
+    {
+     "voce": "3. Fase istruttoria e/o di trattazione",
+     "importi": [
+      158.0,
+      683.0,
+      1344.0,
+      1444.0,
+      4536.0,
+      8327.0
+     ]
+    },
+    {
+     "voce": "4. Fase decisionale",
+     "importi": [
+      158.0,
+      683.0,
+      1344.0,
+      2326.0,
+      3402.0,
+      4930.0
+     ]
+    }
+   ]
+  },
+  "21": {
+   "titolo": "GIUDIZI INNANZI AL TRIBUNALE AMMINISTRATIVO REGIONALE",
+   "fino_a": [
+    1100.0,
+    5200.0,
+    26000.0,
+    52000.0,
+    260000.0,
+    520000.0
+   ],
+   "righe": [
+    {
+     "voce": "1. Fase di studio della controversia",
+     "importi": [
+      179.0,
+      635.0,
+      1134.0,
+      2053.0,
+      3402.0,
+      4394.0
+     ]
+    },
+    {
+     "voce": "2. Fase introduttiva del giudizio",
+     "importi": [
+      214.0,
+      680.0,
+      1103.0,
+      1701.0,
+      2293.0,
+      3062.0
+     ]
+    },
+    {
+     "voce": "3. Fase istruttoria e/o di trattazione",
+     "importi": [
+      105.0,
+      635.0,
+      992.0,
+      1628.0,
+      2268.0,
+      3119.0
+     ]
+    },
+    {
+     "voce": "4. Fase decisionale",
+     "importi": [
+      284.0,
+      1061.0,
+      1911.0,
+      3470.0,
+      5030.0,
+      7298.0
+     ]
+    },
+    {
+     "voce": "5. Fase cautelare collegiale",
+     "importi": [
+      210.0,
+      567.0,
+      1061.0,
+      1911.0,
+      2762.0,
+      3969.0
+     ]
+    },
+    {
+     "voce": "6. Fase cautelare monocratica",
+     "importi": [
+      105.0,
+      284.0,
+      530.0,
+      956.0,
+      1381.0,
+      1985.0
+     ]
+    }
+   ]
+  },
+  "22": {
+   "titolo": "GIUDIZI INNANZI AL CONSIGLIO DI STATO",
+   "fino_a": [
+    1100.0,
+    5200.0,
+    26000.0,
+    52000.0,
+    260000.0,
+    520000.0
+   ],
+   "righe": [
+    {
+     "voce": "1. Fase di studio della controversia",
+     "importi": [
+      179.0,
+      635.0,
+      1276.0,
+      2268.0,
+      3402.0,
+      4961.0
+     ]
+    },
+    {
+     "voce": "2. Fase introduttiva del giudizio",
+     "importi": [
+      126.0,
+      428.0,
+      851.0,
+      1273.0,
+      1871.0,
+      2552.0
+     ]
+    },
+    {
+     "voce": "3. Fase istruttoria e/o di trattazione",
+     "importi": [
+      105.0,
+      357.0,
+      709.0,
+      1061.0,
+      1559.0,
+      2126.0
+     ]
+    },
+    {
+     "voce": "4. Fase decisionale",
+     "importi": [
+      284.0,
+      1061.0,
+      1911.0,
+      3470.0,
+      5030.0,
+      7298.0
+     ]
+    },
+    {
+     "voce": "5. Fase cautelare collegiale",
+     "importi": [
+      210.0,
+      635.0,
+      1061.0,
+      1890.0,
+      2410.0,
+      4111.0
+     ]
+    },
+    {
+     "voce": "6. Fase cautelare monocratica",
+     "importi": [
+      105.0,
+      318.0,
+      530.0,
+      945.0,
+      1205.0,
+      2056.0
+     ]
+    }
+   ]
+  },
+  "23": {
+   "titolo": "GIUDIZI INNANZI ALLA COMMISSIONE TRIBUTARIA PROVINCIALE",
+   "fino_a": [
+    1100.0,
+    5200.0,
+    26000.0,
+    52000.0,
+    260000.0,
+    520000.0
+   ],
+   "righe": [
+    {
+     "voce": "1. Fase di studio della controversia",
+     "importi": [
+      179.0,
+      567.0,
+      992.0,
+      1769.0,
+      2552.0,
+      3686.0
+     ]
+    },
+    {
+     "voce": "2. Fase introduttiva del giudizio",
+     "importi": [
+      105.0,
+      357.0,
+      567.0,
+      851.0,
+      1202.0,
+      1559.0
+     ]
+    },
+    {
+     "voce": "3. Fase istruttoria e/o di trattazione",
+     "importi": [
+      89.0,
+      284.0,
+      494.0,
+      992.0,
+      1418.0,
+      2053.0
+     ]
+    },
+    {
+     "voce": "4. Fase decisionale",
+     "importi": [
+      179.0,
+      919.0,
+      1418.0,
+      2195.0,
+      4169.0,
+      4321.0
+     ]
+    },
+    {
+     "voce": "5. Fase cautelare",
+     "importi": [
+      142.0,
+      425.0,
+      709.0,
+      1344.0,
+      1911.0,
+      2762.0
+     ]
+    }
+   ]
+  },
+  "24": {
+   "titolo": "GIUDIZI INNANZI ALLA COMMISSIONE TRIBUTARIA REGIONALE",
+   "fino_a": [
+    1100.0,
+    5200.0,
+    26000.0,
+    52000.0,
+    260000.0,
+    520000.0
+   ],
+   "righe": [
+    {
+     "voce": "1. Fase di studio della controversia",
+     "importi": [
+      179.0,
+      635.0,
+      1134.0,
+      2053.0,
+      3045.0,
+      4394.0
+     ]
+    },
+    {
+     "voce": "2. Fase introduttiva del giudizio",
+     "importi": [
+      105.0,
+      425.0,
+      635.0,
+      1061.0,
+      1418.0,
+      1911.0
+     ]
+    },
+    {
+     "voce": "3. Fase istruttoria e/o di trattazione",
+     "importi": [
+      105.0,
+      425.0,
+      777.0,
+      1418.0,
+      2053.0,
+      3045.0
+     ]
+    },
+    {
+     "voce": "4. Fase decisionale",
+     "importi": [
+      179.0,
+      919.0,
+      1418.0,
+      2478.0,
+      3260.0,
+      4536.0
+     ]
+    },
+    {
+     "voce": "5. Fase cautelare",
+     "importi": [
+      142.0,
+      494.0,
+      851.0,
+      1559.0,
+      2268.0,
+      3329.0
+     ]
+    }
+   ]
+  },
+  "25": {
+   "titolo": "PRESTAZIONI DI ASSISTENZA STRAGIUDIZIALE",
+   "fino_a": [
+    1100.0,
+    5200.0,
+    26000.0,
+    52000.0,
+    260000.0,
+    520000.0
+   ],
+   "righe": [
+    {
+     "voce": "Compenso",
+     "importi": [
+      284.0,
+      1276.0,
+      1985.0,
+      2410.0,
+      4536.0,
+      6164.0
+     ]
+    }
+   ]
+  },
+  "25-bis": {
+   "titolo": "PROCEDIMENTO DI MEDIAZIONE E PROCEDURA DI NEGOZIAZIONE ASSISTITA",
+   "fino_a": [
+    1100.0,
+    5200.0,
+    26000.0,
+    52000.0,
+    260000.0,
+    520000.0
+   ],
+   "righe": [
+    {
+     "voce": "fase della attivazione",
+     "importi": [
+      63.0,
+      284.0,
+      441.0,
+      536.0,
+      1008.0,
+      1370.0
+     ]
+    },
+    {
+     "voce": "fase di negoziazione",
+     "importi": [
+      126.0,
+      567.0,
+      882.0,
+      1071.0,
+      2016.0,
+      2741.0
+     ]
+    },
+    {
+     "voce": "conciliazione",
+     "importi": [
+      246.0,
+      1106.0,
+      1720.0,
+      2088.0,
+      3931.0,
+      5343.0
+     ]
+    }
+   ]
+  },
+  "26": {
+   "titolo": "ARBITRATO",
+   "fino_a": [
+    26000.0,
+    52000.0,
+    260000.0,
+    520000.0
+   ],
+   "righe": [
+    {
+     "voce": "Compenso",
+     "importi": [
+      1701.0,
+      4253.0,
+      7439.0,
+      17010.0
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -178,4 +178,18 @@ def strumento_indicato(domanda: str) -> str | None:
     if not m:
         return None
     nome = piano(m.group(1))
-    return next((v.regola for v in voci() if piano(v.nome) == nome), None)
+    from . import argomenti
+    from .fattispecie.materia_base import NOMI
+
+    if trovata := (next((v.regola for v in voci() if piano(v.nome) == nome), None)
+                   or next((regola for regola, n in NOMI.items() if piano(n) == nome), None)
+                   or argomenti.regola_del_nome(nome)):
+        return trovata
+    # Ventitré voci hanno lo stesso nome di uno strumento che chiede i fatti («recesso dal contratto»): la voce che spiega
+    # la regola si apre con «… in generale», altrimenti una proposta giusta non arrivava alla sua risposta (26/12/2026).
+    from . import voce_istituto
+
+    base = re.sub(r" in generale$", "", nome)
+    if base != nome and (trovata := next((regola for regola, n in NOMI.items() if piano(n) == base), None)):
+        return trovata
+    return voce_istituto.regola_chiesta(f"Che cos'è {re.sub(r'(?i) in generale *$', '', m.group(1).strip())}?")

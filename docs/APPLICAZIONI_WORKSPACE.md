@@ -74,7 +74,7 @@ La suite ufficiale copre almeno questi comportamenti:
 
 Test principali:
 
-- [tests/test_applicazioni.py](../tests/test_applicazioni.py)
+- [tests/test_migrazione_react_applicazioni.py](../tests/test_migrazione_react_applicazioni.py)
 - [tests/test_applicazioni_repository.py](../tests/test_applicazioni_repository.py)
 
 ## Regola finale

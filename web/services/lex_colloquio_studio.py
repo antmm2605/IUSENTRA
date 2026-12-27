@@ -15,7 +15,10 @@ from web.services import lex_colloquio_fonti as db
 from web.services.lex_colloquio_ponte import aggiorna_storia, attivo as ponte_attivo
 from web.services.lex_voce_naturale import colloquio_parlato
 from web.services.lex_colloquio_seguiti import seguito
+from web.services.lex_giudice_voci import collega as _collega_giudice
 from web.services.lex_colloquio_panoramica import panoramica
+
+_collega_giudice()
 
 
 def norm(value):
@@ -227,7 +230,10 @@ _AGENDA_DETTA = re.compile(
     # Le novità di una pratica («c'è niente di nuovo sulla pratica Rossi oggi?») non sono l'agenda.
     rf"|(?=.*\b{_QUANDO_DETTO}\b)(?!.*\b(?:di nuovo|novita|aggiornament\w*|notizie)\b)(?=.*\b(?:{LIBERO_DETTO}|"
     r"ho qualcosa|c e qualcosa|abbiamo qualcosa|qualcosa di (?:importante|urgente)|qualcosa da fare|ho da fare|cosa ho|"
-    r"che ho|ho niente|c e niente|ho nulla|c e nulla)\b)")
+    r"che ho|ho niente|c e niente|ho nulla|c e nulla|"
+    # «Chi devo chiamare oggi?», «chi vedo domani?»: le persone della giornata sono in agenda (prova del 26/12/2026).
+    r"chi (?:devo|dobbiamo|c e da) (?:chiamare|richiamare|sentire|vedere|incontrare|ricevere)|chi (?:vedo|incontro|viene|ricevo)"
+    r")\b)")
 
 
 def topic(q, previous):
@@ -474,7 +480,8 @@ _MATERIE_LEX_AI = re.compile(
 
 
 _CORTESIA = re.compile(r"(?:(?:grazie|ok|va bene|perfetto|ciao|buongiorno|buonasera|arrivederci|a dopo|a domani|a presto|lex|"
-                       r"mille|tante|molte|gentilissimo|gentile|ottimo|benissimo|d accordo|buona serata|buona giornata|"
+                       r"mille|tante|molte|a tutti|a te|a lei|di tutto|di cuore|davvero|ancora|allora|ci sentiamo(?: dopo| domani| presto)?|ci vediamo|"
+                       r"alla prossima|buon pomeriggio|buonanotte|buona notte|gentilissimo|gentile|ottimo|benissimo|d accordo|buona serata|buona giornata|"
                        r"buon lavoro|avvocato|per ora|per adesso|per oggi|e tutto|nient altro|niente altro|a posto cosi|"
                        r"basta cosi|sono a posto|non mi serve altro|non serve altro)\s*)+")
 
@@ -495,7 +502,9 @@ _IN_SOSPESO = ("conferma_lex", "operazione", "atto_in_sospeso", "offer", "offert
 
 _CONGEDO_FINALE = re.compile(r".*\b(?:a dopo|a domani|a presto|ciao|arrivederci|buona serata|buona giornata|buon lavoro|"
                              r"e tutto|nient altro|niente altro|a posto cosi|basta cosi|sono a posto|non mi serve altro|"
-                             r"non serve altro)$")
+                             r"non serve altro|ci sentiamo(?: dopo| domani| presto)?|ci vediamo|alla prossima|buonanotte|buona notte)$")
+# «Grazie Lex, a dopo» sentito «Grazie legs, a dopo»: fra il grazie e il saluto al massimo due parole capite male.
+_GRAZIE_E_SALUTO = re.compile(r"grazie(?: [a-z]+){0,2} (?:a dopo|a domani|a presto|arrivederci|buona serata|buona giornata|buon lavoro)")
 
 
 def _cortesia(question):
@@ -504,7 +513,7 @@ def _cortesia(question):
         return None
     # «Grazie, ad dopo»: il riconoscimento a volte aggiunge la «d» (prova a voce del 25/12/2026).
     q = re.sub(r"\bad (dopo|domani|presto)\b", r"a \1", norm(question))
-    if not _CORTESIA.fullmatch(q) or q in {"lex", "ok"}:
+    if not (_CORTESIA.fullmatch(q) or _GRAZIE_E_SALUTO.fullmatch(q)) or q in {"lex", "ok", "allora", "ancora", "davvero"}:
         return None
     if _CONGEDO_FINALE.fullmatch(q):
         from web.services.lex_segretaria import titolo
@@ -514,7 +523,7 @@ def _cortesia(question):
         from web.services.lex_segretaria import titolo
 
         return f"È un piacere{titolo()}. Sono qui se serve altro.", "", {}
-    if re.fullmatch(r"(?:(?:buongiorno|buonasera|ciao|lex)\s*)+", q):
+    if re.fullmatch(r"(?:(?:buongiorno|buonasera|buon pomeriggio|ciao|lex)\s*)+", q):
         return None
     return "Bene. Mi dica pure.", "", {}
 
@@ -693,9 +702,19 @@ def _turno_norma(question, state, storia, opened):
     return turno_norma(question, state, storia, opened)
 
 
+_SEGUE_IL_COMPENSO = re.compile(r"\b(?:cassa forense|cassa avvocati|cpa|iva|lordo|totale|in tutto|ridott\w*|riduc\w*|riduzion\w*|sconto|quinto|"
+                                r"complessita|spese generali)\b")
+
+
+def _segue_il_compenso(question, state):
+    """«E con cassa forense e IVA?» subito dopo il compenso: parla ancora di quel calcolo, non dell'IVA in generale."""
+    detto = norm(question)
+    return bool(state.get("via_compensi")) and len(detto.split()) <= 9 and bool(_SEGUE_IL_COMPENSO.search(detto))
+
+
 def _turno_compensi(question, state, storia, opened):
     """Compenso dell'avvocato chiesto a voce: calcolatore nativo dei compensi (D.M. 55/2014) tramite Lex AI."""
-    from web.services.lex_colloquio_operazioni import comando_compensi
+    from web.services.lex_colloquio_operazioni import comando_compensi, solo_totale
     from web.services.lex_colloquio_ponte import chiedi_a_lex
 
     if not ponte_attivo():
@@ -710,12 +729,19 @@ def _turno_compensi(question, state, storia, opened):
     complessita = re.search(r"\bcomplessita (molto alta|alta|media|bassa)\b", norm(question))
     if ultimo and complessita and not re.search(r"\d|mila|milion", norm(question)):
         comando, chiarimento = re.sub(r"; complessità=[^;]+", "", ultimo) + f"; complessità={complessita[1]}", ""
+    ripete = bool(ultimo and not comando
+                  and re.search(r"\b(?:cassa (?:forense|avvocati)|cpa|iva|lordo|totale|in tutto)\b", norm(question)))
+    if ripete:
+        comando, chiarimento = ultimo, ""  # stesso calcolo: si dice soltanto il totale
     if not (comando or chiarimento):
         return None
     if chiarimento:
         return chiarimento, "", {"compensi": question[:240]}, None
     esito = chiedi_a_lex(comando, dict(state, storia=storia), opened)
-    return esito[0], esito[2], dict(_stato_dopo_lex_ai(state, esito), via_compensi=True, ultimo_compenso=comando), esito
+    dopo = dict(_stato_dopo_lex_ai(state, esito), via_compensi=True, ultimo_compenso=comando)
+    if ripete:
+        esito = (esito[0], solo_totale(esito[1]), *esito[2:])  # a voce il totale, scritto resta il conto intero
+    return esito[0], esito[2], dopo, esito
 
 
 def operazione_per_lex_ai(question):
@@ -738,6 +764,20 @@ def _materia_per_lex_ai(question, state):
         return not topic(q, None) and not rg(question)
     except Clarify:
         return True
+
+
+def _con_lex_ai(question, state, storia, opened):
+    """La domanda a Lex AI (o alla Guida pratica, se Lex AI non ha una risposta): testo, fonte, stato ed esito."""
+    from web.services.lex_colloquio_ponte import chiedi_a_lex
+
+    from web.services import lex_colloquio_scelte as scelte
+
+    esito = _con_guida(question, chiedi_a_lex(question, dict(state, storia=storia), opened))
+    dopo = _stato_dopo_lex_ai(state, esito)
+    if in_sospeso := scelte.proposte(question, esito[0]):
+        dopo["scelta_lex"] = in_sospeso  # «Intende questo o quello?»: la prossima frase può essere la scelta
+        esito = (scelte.scritta(in_sospeso), *esito[1:])
+    return esito[0], esito[2], dopo, esito
 
 
 def _con_guida(question, esito):
@@ -788,11 +828,21 @@ def _dopo_la_pausa(signer, token, exc):
     return {"salutato": True}
 
 
+# Uffici e sigle con la maiuscola: non sono il nome di un cliente («l'ordinanza del Garante», prova del 26/12/2026).
+_ISTITUZIONE = re.compile(r"(?:Garante|Ministero|Ministro|Comune|Provincia|Regione|Stato|Prefetto|Prefettura|Questura|Questore|"
+                          r"Tribunale|Corte|Cassazione|Consiglio|Procura|Agenzia|Entrate|Riscossione|Giudice|Pace|Codice|"
+                          r"Costituzione|Europa|Unione|Italia|Internet|Facebook|Instagram|Whatsapp|WhatsApp|Google|Amazon|"
+                          r"TikTok|YouTube|Youtube|Telegram|Linkedin|LinkedIn|Airbnb|Booking|Vinted|Ebay|EBay|Paypal|PayPal|Enel|Poste|"
+                          r"Capo|Presidente|Repubblica|Governo|Alzheimer|Parkinson|Covid|Down|Unicredit|Intesa|Vodafone|Fastweb|Sky|Tim|Wind|Trenitalia|Italo|Ryanair|Alitalia|Ikea|Subito|Netflix|Equitalia|Corecom|Parlamento|Camera|Senato|Fisco|Dogana|Finanza|Carabinieri|"
+                          r"Polizia|Natale|Pasqua|Ferragosto|Capodanno|Naspi|Inps|Inail|Isee|Imu|Tari|Iva|Irpef|Tfr|Caf|Durc|Srl|Spa|SpA|Tar|"
+                          r"[A-Z]{2,6}|[A-Z]{2,}[a-z]+[A-Z]*)")
+
+
 def _nome_detto(question):
     """Una parola con l'iniziale maiuscola dentro la frase («il telefono di Bianchi»): è un nome, non vita quotidiana."""
     from web.services.lex_colloquio_naturale import _nomi
 
-    return any(not a_inizio_frase for _, a_inizio_frase in _nomi(question))
+    return any(not a_inizio_frase and not _ISTITUZIONE.fullmatch(parola) for parola, a_inizio_frase in _nomi(question))
 
 
 def _vita_quotidiana(question, token, opened):
@@ -816,10 +866,15 @@ def _non_capita(token):
 
 def _da_capire(question, state, segretaria):
     """La frase non nomina un argomento che le regole conoscono: è il caso in cui il modello aiuta a capire."""
+    from lex.ambito_domande import chiede_il_proprio_compenso
     from web.services.lex_filo_dialogo import _PAUSA_PROPOSTA
 
     q = norm(question)
     if len(q.split()) < 3 or state.get("pending") or segretaria.risposta_al_saluto(q) or segretaria.presentazione(q):
+        return False
+    if chiede_il_proprio_compenso(question) or _segue_il_compenso(question, state) or (
+            state.get("compensi") and re.search(r"\d|mila|milion", q)):
+        # La parcella la calcola il tariffario: il modello la riscriveva come una richiesta dell'agenda (27/12/2026).
         return False
     if _PAUSA_PROPOSTA.fullmatch(q):
         # «Ne parliamo dopo», «aspetta un momento»: pause che il filo del dialogo gestisce (25/12/2026).
@@ -893,8 +948,35 @@ def _solo_intercalare(question, state=None) -> str:
     return "Certo, la ascolto." if set(parole) & _RICHIAMI else "Mi dica."
 
 
+_TUTTO_DETTO = "Non c’è altro da leggere: le ho già detto tutto. Se vuole, glielo ripeto."
+# Chiavi del contesto che hanno un seguito proprio per «continua»: elenchi, letture, conferme in sospeso.
+_HA_UN_SEGUITO = ("resto", "more", "lettura", "atto", "atti_offset", "norma", "history", "choices", "conferma_lex",
+                  "operazione", "atto_in_sospeso", "offer", "offerta", "compensi", "pending")
+
+
+# Una ricerca non riuscita non è una risposta detta per intero: «continua» non può sentirsi dire «le ho già detto tutto».
+_NON_RIUSCITA = re.compile(r"\bè lent[oa]\b|\bnon (?:risponde|ha completato|ho trovato|trovo|riesco)\b|\briprov\w+", re.IGNORECASE)
+
+
+def _niente_altro(question, state):
+    """«Leggimi il resto», «continua» dopo una risposta detta per intero: non è una ricerca nuova (26/12/2026)."""
+    from web.services.lex_voce_naturale import chiede_il_resto
+
+    detta = (state.get("ultima") or {}).get("voce") or ""
+    if not detta or _NON_RIUSCITA.search(detta) or any(state.get(k) for k in _HA_UN_SEGUITO):
+        return False
+    return chiede_il_resto(question) and bool(re.search(
+        r"\b(?:il resto|il seguito|risposta completa|continu\w+|prosegu\w+|avanti)\b", norm(question)))
+
+
 def dialogue(question, token, opened="", interrupted="", _riformulata=False, _premessa=""):
-    from lex.ambito_domande import estranea_allo_studio, questione_giuridica
+    from lex.ambito_domande import (
+        chiede_il_proprio_compenso, estranea_allo_studio, questione_giuridica, questione_in_generale, storia_con_una_regola, termine_di_legge,
+        termine_di_un_atto,
+    )
+    from lex.harness import decisione
+    from lex.harness.fattispecie.materia_domande_frequenti import domanda_frequente
+    from lex.harness.voci_vicine import questione_di_legge
     from web.services import lex_colloquio_naturale as naturale
     from web.services import lex_colloquio_vita as vita
     from web.services.lex_dialogo_professionale import colloquio
@@ -917,6 +999,8 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False, _pr
         inizio = "Certo, le ripeto l’inizio. " if ultima.get("tagliata") else "Certo, le ripeto. "
         return {"text": ultima.get("testo") or ultima["voce"], "voice": inizio + ultima["voce"],
                 "source": ultima.get("fonte", ""), "context": signer.dumps(state)}
+    if _niente_altro(question, state):
+        return {"text": _TUTTO_DETTO, "voice": _TUTTO_DETTO, "source": "", "context": token}
     if attesa := _solo_intercalare(question, state):
         # Il contesto resta lo stesso: l'offerta in sospeso e «me lo ripeti?» valgono ancora.
         return {"text": attesa, "voice": attesa, "source": "", "context": token}
@@ -943,14 +1027,41 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False, _pr
 
     # Promemoria offerto all'apertura della chiamata («vuole che gliele legga?»): il sì diventa la domanda.
     question, rifiuto = segretaria.risposta_all_offerta(question, state.pop("offerta", ""))
+    from web.services import lex_colloquio_scelte as scelte
+
+    # «La prima», «quella del testamento» dopo «Intende questo o quello?»: torna la domanda di prima con la voce scelta.
+    proposte_lex = state.pop("scelta_lex", None)
+    scelta = "" if (interrupted or rifiuto) else scelte.domanda_scelta(question, proposte_lex)
+    racconto = state.pop("racconto", None)
+    if scelta in {"quale", "no"}:
+        testo = scelte.richiama(proposte_lex) if scelta == "quale" else scelte.NESSUNA
+        if scelta == "no":
+            state["racconto"] = scelte.racconto_in_sospeso(proposte_lex)
+        return {"text": testo, "voice": testo, "source": "", "context": token if scelta == "quale" else signer.dumps(state)}
+    if (not (interrupted or rifiuto or repair) and not any(state.get(k) for k in ("topic", "case", "atto", *_IN_SOSPESO))
+            and scelte.scelta_a_vuoto(question, proposte_lex)):
+        return {"text": scelte.A_VUOTO, "voice": scelte.A_VUOTO, "source": "", "context": token}
+    # Dopo «nessuna di queste» il particolare aggiunto si legge insieme alla frase di prima, senza le voci rifiutate.
+    completo = "" if (interrupted or rifiuto or scelta) else scelte.racconto_completo(question, racconto)
+    question = scelta or completo or question
     try:
         retry = 0 if interrupted else state.pop("rettifica_udienza", 0)
         if interrupted or retry:
             opened, state = "", {}
-        letto = _turno_resto(question, state) if not rifiuto else None
-        operazione = _turno_operazione(question, state, storia, opened) if not (rifiuto or letto) else None
-        cortesia = _cortesia(question) if not (operazione or letto) else None
-        if not (_riformulata or letto or rifiuto or operazione or cortesia or interrupted or retry) \
+        letto = _turno_resto(question, state) if not (rifiuto or scelta or completo) else None
+        operazione = _turno_operazione(question, state, storia, opened) if not (rifiuto or letto or scelta or completo) else None
+        cortesia = _cortesia(question) if not (operazione or letto or scelta or completo) else None
+        # «Quanto tempo ho per fare appello?» senza una pratica in discorso: risponde la legge, non lo scadenziario.
+        in_generale = (ponte_attivo() and not (interrupted or retry or opened or state.get("case") or state.get("atto"))
+                       and not any(k in state for k in _IN_SOSPESO) and not _nome_detto(question)
+                       and not _segue_il_compenso(question, state))
+        di_un_atto = in_generale and termine_di_un_atto(question)  # prima lo scadenziario, poi la legge
+        # «Quanto posso chiedere per un decreto ingiuntivo da 8.000 euro?» è la parcella dell'avvocato, non la regola.
+        di_legge = bool(scelta or completo) or in_generale and not di_un_atto and not chiede_il_proprio_compenso(question) and (
+            termine_di_legge(question) or domanda_frequente(question) or questione_in_generale(question)
+            or storia_con_una_regola(question)
+            or not (letto or rifiuto or operazione or cortesia) and questione_di_legge(question))
+        if not (_riformulata or letto or rifiuto or operazione or cortesia or interrupted or retry or di_legge) \
                 and _da_capire(question, state, segretaria):
             # Frase detta liberamente («mi ricordi cosa devo fare la settimana dopo?»): il modello locale la riporta
             # a una richiesta che il colloquio sa leggere; i dati restano quelli del colloquio (24/12/2026).
@@ -997,6 +1108,9 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False, _pr
                 text, source, state = clarification
             else:
                 text, source, state = colloquio("Prossima udienza di questa pratica", {"case": key}, key)
+        elif di_legge:
+            with decisione.senza(racconto["scartate"] if completo else ()):
+                text, source, state, lex_ai = _con_lex_ai(question, state, storia, opened)
         elif ponte_attivo() and (risposta_panoramica := panoramica(question, dict(state, ultimo_fascicolo=ultimo or _aperto_citato(question, opened)))) is not None:
             text, source, state = risposta_panoramica
         elif ponte_attivo() and (risposta_seguito := seguito(question, dict(state, storia=storia))) is not None:
@@ -1013,12 +1127,8 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False, _pr
             if (agenda := _vita_quotidiana(question, token, opened)) is not None:
                 return agenda
             text, source = vita.risposta(), ""
-        elif _materia_per_lex_ai(question, state):
-            from web.services.lex_colloquio_ponte import chiedi_a_lex
-
-            lex_ai = _con_guida(question, chiedi_a_lex(question, dict(state, storia=storia), opened))
-            text, source = lex_ai[0], lex_ai[2]
-            state = _stato_dopo_lex_ai(state, lex_ai)
+        elif _materia_per_lex_ai(question, state) or di_un_atto:
+            text, source, state, lex_ai = _con_lex_ai(question, state, storia, opened)
         else:
             prima = dict(state)
             text, source, state = colloquio(question, state, opened)
@@ -1027,11 +1137,7 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False, _pr
                 if ponte_attivo() and questione_giuridica(question):
                     # «Il mio cliente ha avuto un incidente, a chi chiede i danni?»: una domanda di diritto detta in
                     # generale, non la ricerca di un cliente; va a Lex AI senza riformularla (prova del 25/12/2026).
-                    from web.services.lex_colloquio_ponte import chiedi_a_lex
-
-                    lex_ai = _con_guida(question, chiedi_a_lex(question, dict(prima, storia=storia), opened))
-                    text, source = lex_ai[0], lex_ai[2]
-                    state = _stato_dopo_lex_ai(prima, lex_ai)
+                    text, source, state, lex_ai = _con_lex_ai(question, prima, storia, opened)
                 elif estranea_allo_studio(question):
                     # «Dove compro un caricabatterie per il telefono?» è vita quotidiana anche senza il modello della
                     # voce, che di notte Lex AI può aver tolto dalla scheda video (prova a voce del 26/12/2026).
@@ -1135,7 +1241,6 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False, _pr
 
 def resolve(question, state, opened):
     now = datetime.now(db.ROME).replace(tzinfo=None)
-    today = now.date()
     q = norm(question)
     if q in {"ricomincia", "cambia argomento", "nuova ricerca", "azzera", "ripartiamo"}:
         return "Ho chiuso il riferimento precedente. Cosa vuole consultare?", "", {}

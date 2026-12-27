@@ -90,64 +90,40 @@ def test_nome_cartella_compilato_usa_data_italiana_filesystem_safe():
     assert "/" not in cartella
 
 
-def test_checklist_route_renderizza_catalogo_professionale_completo(tmp_path: Path):
+def _scheda(tmp_path: Path, percorso: str) -> dict:
+    """Dati della pagina React della lista di controllo."""
     app = _build_app(tmp_path)
-
     with app.test_client() as client:
         _login_tenant_admin(app, client)
-        response = client.get("/checklist?_legacy=1")
-
-    assert response.status_code == 200
-    html = response.get_data(as_text=True)
-    assert "Controlli Atti professionali per aree, branche e sottobranche" in html
-    assert "Copertura Redazione Atti" in html
-    assert "Immigrazione" in html
-    assert "Societario" in html
-    assert "Procure e deleghe" in html
-    assert "gg-mm-aaaa" in html
+        risposta = client.get(f"/api/v1/ui/checklist{percorso}")
+    assert risposta.status_code == 200
+    dati = risposta.get_json()
+    assert dati["ok"] is True
+    return dati
 
 
-def test_checklist_dettaglio_mostra_cartella_con_data_italiana(tmp_path: Path):
-    app = _build_app(tmp_path)
-
-    with app.test_client() as client:
-        _login_tenant_admin(app, client)
-        response = client.get("/checklist/decreto_ingiuntivo?parte=Rossi%20Mario&data=2026-04-19&_legacy=1")
-
-    assert response.status_code == 200
-    html = response.get_data(as_text=True)
-    assert "Decreto_ingiuntivo_Rossi_Mario_19-04-2026" in html
-    assert "Civile" in html
-    assert "Monitorio e sommario" in html
-    assert "Ricorsi monitori" in html
+def test_checklist_catalogo_professionale_completo(tmp_path: Path):
+    dati = _scheda(tmp_path, "")
+    aree = {area["name"] for area in dati["catalog"]}
+    assert {"Civile", "Penale", "Amministrativo", "Tributario", "Immigrazione", "Societario"} <= aree
+    assert dati["totals"]["templates"] == dati["totals"]["catalogTemplates"] == len(TUTTI_I_TEMPLATE)
 
 
-def test_checklist_dettaglio_builtin_renderizza_template_professionale_derivato(tmp_path: Path):
-    app = _build_app(tmp_path)
-
-    with app.test_client() as client:
-        _login_tenant_admin(app, client)
-        response = client.get("/checklist/builtin-tmp-proc-001?parte=Rossi%20Mario&data=2026-04-19&_legacy=1")
-
-    assert response.status_code == 200
-    html = response.get_data(as_text=True)
-    assert "Procura alle liti" in html
-    assert "Procure e deleghe" in html
-    assert "Mandati e domiciliazioni" in html
-    assert "Workflow misto / redazione professionale" in html
-    assert "19-04-2026" in html
+def test_checklist_cartella_con_data_italiana(tmp_path: Path):
+    voce = _scheda(tmp_path, "/decreto_ingiuntivo?parte=Rossi%20Mario&data=2026-04-19")["item"]
+    assert voce["folderName"] == "Decreto_ingiuntivo_Rossi_Mario_19-04-2026"
+    assert (voce["area"], voce["branch"]) == ("Civile", "Monitorio e sommario")
 
 
-def test_checklist_dettaglio_builtin_pec_usa_endpoint_operativo_valido(tmp_path: Path):
-    app = _build_app(tmp_path)
+def test_checklist_da_modello_professionale(tmp_path: Path):
+    voce = _scheda(tmp_path, "/builtin-tmp-proc-001?parte=Rossi%20Mario&data=2026-04-19")["item"]
+    assert voce["folderName"] == "Procura_alle_liti_Rossi_Mario_19-04-2026"
+    assert voce["branch"] == "Procure e deleghe"
+    assert voce["channel"]["label"] == "Workflow misto / redazione professionale"
+    assert voce["documents"] and voce["criticalChecks"] == sum(c["critical"] for c in voce["checks"])
 
-    with app.test_client() as client:
-        _login_tenant_admin(app, client)
-        response = client.get("/checklist/builtin-tmp-str-008?parte=Rossi%20Mario&data=2026-04-19&_legacy=1")
 
-    assert response.status_code == 200
-    html = response.get_data(as_text=True)
-    assert "Atto di messa in mora" in html
-    assert "Deposito a mezzo PEC" in html
-    assert "Apri canale operativo" in html
-    assert 'href="/messaggi"' in html
+def test_checklist_a_mezzo_pec(tmp_path: Path):
+    voce = _scheda(tmp_path, "/builtin-tmp-str-008?parte=Rossi%20Mario&data=2026-04-19")["item"]
+    assert voce["folderName"].startswith("Atto_di_messa_in_mora_")
+    assert (voce["channel"]["code"], voce["channel"]["label"]) == ("PEC", "Deposito a mezzo PEC")

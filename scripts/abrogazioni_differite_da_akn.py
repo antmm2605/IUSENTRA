@@ -79,7 +79,7 @@ def leggi_specifica(spec: str, ordine: list[str]) -> list[tuple[str, str]] | Non
     commi_di: str | None = None
     for pezzo in pezzi:
         intervallo = re.fullmatch(r"da (\d+(?:-[a-z]+)?) a (\d+(?:-[a-z]+)?)", pezzo)
-        if commi_di is not None and (re.fullmatch(r"(?:da )?\d+(?:-[a-z]+)?(?: a \d+(?:-[a-z]+)?)?", pezzo)
+        if commi_di is not None and (re.fullmatch(r"(?:da )?\d+(?:-[a-z]+)?(?: (?:da \d+(?:-[a-z]+)? )?a \d+(?:-[a-z]+)?)?", pezzo)
                                      or re.fullmatch(r"[a-z]+", pezzo)):  # «commi quarto e quinto»
             esito[-1] = (esito[-1][0], f"{esito[-1][1]}, {pezzo}")
             continue
@@ -104,7 +104,7 @@ def leggi_specifica(spec: str, ordine: list[str]) -> list[tuple[str, str]] | Non
         if re.fullmatch(r"\d+(?:-[a-z]+)?", pezzo):
             esito.append((pezzo, ""))
             continue
-        if re.match(r"(tabell|allegat|tariff|prospett)", pezzo):
+        if re.match(r"(tabell|allegat|tariff|prospett)", pezzo) or re.fullmatch(r"[IVXLC]+", pezzo):
             continue  # tabelle e allegati: non sono articoli
         return None
     return [(a, (("commi " if c and not c.startswith(("comma", "commi")) and not re.search(r"\bcomma\b", c) else "") + c).strip())
@@ -114,7 +114,11 @@ def leggi_specifica(spec: str, ordine: list[str]) -> list[tuple[str, str]] | Non
 def abrogazioni(testo_articolo: str, db: sqlite3.Connection) -> tuple[list[dict], list[str]]:
     corpo = testo_articolo.split(" 2. Restano abrogate")[0]
     corpo = corpo[corpo.find(":") + 1:] if ":" in corpo else corpo
-    lettere = re.split(r"(?:^|;)\s*[a-z]{1,4}\)\s", corpo)
+    lettere = re.split(r"(?:^|;)\s*[a-z]{1,8}(?:-(?:bis|ter|quater))?\)\s", corpo)
+    # «c) per quanto attiene alla disciplina dell'imposta…: 1) articoli …; 2) …» (d.lgs. 174/2024): ogni numero è una voce.
+    lettere = [pezzo for lettera in lettere for pezzo in (
+        re.split(r"(?:^|[:;])\s*\d{1,2}\)\s", lettera)[1:] if re.match(r"\s*per quanto attiene", lettera) and re.search(r":\s*1\)", lettera)
+        else [re.sub(r"^\s*per quanto attiene [^,]*,\s*", "", lettera)])]
     voci, scartate = [], []
     for lettera in (x.strip(" ;.") for x in lettere):
         if not lettera or "ABROGATA" in lettera:
@@ -132,8 +136,15 @@ def abrogazioni(testo_articolo: str, db: sqlite3.Connection) -> tuple[list[dict]
         spec = re.sub(r"(?:del|della|il|la)\s*$", "", spec.strip()).strip()
         if not re.search(r"\d", spec):
             # L'atto intero: tutti i suoi articoli, più la voce «*» per gli articoli che la biblioteca non ha.
-            articoli = [(a, "") for a in ordine_articoli(db, data, numero)] + [("*", "")]
+            # «… a eccezione degli articoli 21-bis e 21-ter»: quelli restano in vigore.
+            salvi = re.search(r"a eccezione degli? articol[oi]([\d\sa-z,\-]+)", lettera[citazione.end():])
+            eccezioni = {_norm(x) for x in re.findall(r"\d+(?:-[a-z]+)?", salvi.group(1))} if salvi else set()
+            articoli = [(a, "") for a in ordine_articoli(db, data, numero) if _norm(a) not in eccezioni] + [("*", "")]
             intero = True
+            if eccezioni:
+                voci.append({"tipo": tipo, "data": data, "numero": numero, "articoli": articoli, "intero": True,
+                             "eccezioni": sorted(eccezioni), "estremi": f"{SIGLE[tipo]} {int(g)} {m} {anno}, n. {numero}"})
+                continue
         else:
             articoli = leggi_specifica(spec, ordine_articoli(db, data, numero))
             intero = False
@@ -149,7 +160,7 @@ def corrispondenze(articoli: list[tuple[str, str]], date_per_atto: dict[tuple[st
     """chiave dell'articolo abrogato → articoli del testo unico che lo riprendono (dall'intestazione)."""
     esito: dict[str, list[str]] = {}
     for numero_tu, testo in articoli:
-        fonte = re.match(r"[^()]{0,200}?\(\s*(articol[^)]{3,600})\)", testo[len("ART. ") + len(numero_tu):])
+        fonte = re.match(r"[^()]{0,200}?\(\s*(articol[^)]{3,2500})\)", testo[len("ART. ") + len(numero_tu):])
         if not fonte:
             continue
         for segmento in fonte.group(1).split(";"):
@@ -207,7 +218,7 @@ def main() -> int:
         g, m = str(int(gg)), next(k for k, v in MESI.items() if v == int(mm))
         titolo = re.search(r"(Testo unico[^.(]{3,160})", xml.read_text(encoding="utf-8", errors="replace"))
         articoli = articoli_tu(testo)
-        decorrenza_art, decorrenza_testo = next(((n, t) for n, t in articoli if re.match(rf"(?:ART\.|Art\.) {n}\.? Decorrenza \d", t)), ("", ""))
+        decorrenza_art, decorrenza_testo = next(((n, t) for n, t in articoli if re.match(rf"(?:ART\.|Art\.) {n}\.? Decorrenza(?: degli effetti)? \d[^)]*? testo unico", t)), ("", ""))
         dal_testo = re.search(r"si applicano (?:a decorrere )?dal (\d{1,2})° (\w+) (\d{4})", decorrenza_testo)
         if not dal_testo:
             indice["non_lette"].append(f"{xml.name}: decorrenza non letta")
@@ -233,9 +244,14 @@ def main() -> int:
         for n_abrogante, voce in tutte:
             for articolo, commi in voce["articoli"]:
                 k = chiave(voce["data"], voce["numero"], articolo)
+                gia = indice["voci"].get(k)
                 indice["voci"][k] = {"abrogante": sigla, "articolo_abrogante": f"art. {n_abrogante}", "dal": dal,
                                      "parziale": commi, "atto": voce["estremi"], "articolo": articolo,
-                                     "corrispondenti": sorted(set(corr.get(k, [])), key=lambda x: int(re.sub(r"\D.*", "", x[5:]) or 0))}
+                                     "corrispondenti": sorted(set(corr.get(k, [])), key=lambda x: int(re.sub(r"\D.*", "", x[5:]) or 0)),
+                                     **({"eccezioni": voce["eccezioni"]} if articolo == "*" and voce.get("eccezioni") else {})}
+                if gia and gia["abrogante"] != sigla and gia["parziale"] and commi:
+                    # Due testi unici abrogano commi diversi dello stesso articolo: si tengono tutti e due.
+                    indice["voci"][k] = {**gia, "altre": [*gia.get("altre", []), indice["voci"][k]]}
         print(f"{sigla}: dal {dal}, {sum(len(v['articoli']) for _, v in tutte)} articoli abrogati, "
               f"{len(corr)} corrispondenze", flush=True)
     Path(args.uscita).write_text(json.dumps(indice, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

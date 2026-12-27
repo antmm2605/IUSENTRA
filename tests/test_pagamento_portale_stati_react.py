@@ -31,9 +31,11 @@ def test_link_scaduto_anche_in_vista_classica_e_avvio_mostra_la_pagina_react(tmp
         for risposta in (
             client.get("/pagamenti/paga/token-inesistente?_legacy=1"),
             client.get(f"/pagamenti/paga/{scaduto.token}?_legacy=1"),
-            client.post(f"/pagamenti/paga/{scaduto.token}/avvia", data={"provider": "bonifico"}),
         ):
             _verifica_shell_pagamento(risposta, 410, "scaduto")
+        # L'avvio parte dalla pagina React: la sua API risponde 410 e la pagina mostra lo stesso stato.
+        avvio = client.post(f"/api/v1/pubblico/pagamenti/{scaduto.token}/avvia", json={"provider": "bonifico"})
+        assert avvio.status_code == 410
 
 
 def test_pagamento_da_verificare_nella_pagina_react(tmp_path, monkeypatch):
@@ -50,8 +52,7 @@ def test_pagamento_da_verificare_nella_pagina_react(tmp_path, monkeypatch):
     with app.test_client() as client:
         pagina = client.get(f"/pagamenti/paga/{lp.token}")
         ritorno = client.get(f"/pagamenti/paga/{lp.token}/successo?provider=paypal&token=ORDINE")
-        avvio = client.post(f"/pagamenti/paga/{lp.token}/avvia", data={"provider": "bonifico"})
-    for risposta in (pagina, ritorno, avvio):
+    for risposta in (pagina, ritorno):
         html = _verifica_shell_pagamento(risposta, 409, "da_verificare")
         assert f'data-messaggio="{messaggio}"' in html
         assert f'data-token="{lp.token}"' in html

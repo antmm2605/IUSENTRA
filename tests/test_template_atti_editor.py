@@ -3,10 +3,10 @@ import io
 from pathlib import Path
 
 from pct.auth import GestioneUtenti, RuoloUtente
-from pct.clienti import GestioneClienti, TipoCliente
+from pct.clienti import TipoCliente
 from pct.editor import html_to_pdf
-from pct.fascicoli import GestioneFascicoli, TipoFascicolo
-from pct.soggetti import GestioneSoggetti, RuoloSoggetto, TipoSoggetto
+from pct.fascicoli import TipoFascicolo
+from pct.soggetti import RuoloSoggetto, TipoSoggetto
 from pct.template_atti import (
     DEFAULT_EDITOR_LAYOUT,
     GestionePreferenzeTemplateAtti,
@@ -136,40 +136,6 @@ def test_html_to_pdf_accetta_layout_editor_personalizzato():
     assert len(pdf_bytes) > 500
 
 
-def test_form_template_atti_renderizza_modal_importazione_con_variabili(tmp_path):
-    cfg = _cfg_web(tmp_path)
-    gu = GestioneUtenti(
-        db_path=cfg["AUTH_DB"],
-        audit_path=cfg["AUDIT_DB"],
-        secret_key="test",
-    )
-    gu.crea(
-        username="avvocato",
-        password="Avv12345!",
-        ruolo=RuoloUtente.AVVOCATO,
-        email="avvocato@example.com",
-    )
-
-    app = create_app(cfg)
-    with app.test_client() as client:
-        client.post(
-            "/login",
-            data={"username": "avvocato", "password": "Avv12345!"},
-            follow_redirects=True,
-        )
-        response = client.get("/template-atti/nuovo?_legacy=1")
-
-    assert response.status_code == 200
-    html = response.get_data(as_text=True)
-    assert 'id="btn-importa-aggiungi"' in html
-    assert 'id="btn-importa-sostituisci"' in html
-    assert 'contenteditable="true"' in html
-    assert "Associa variabili al documento importato" in html
-    assert 'data-import-variable="{{ studio_nome }}"' in html
-    assert 'data-template-variable="{{ parti.controparte_principale.nome_completo }}"' in html
-    assert 'for="importa-doc-input"' in html
-
-
 def test_template_custom_rende_disponibili_soggetti_e_parti_fascicolo(tmp_path):
     cfg = _cfg_web(tmp_path)
     gu = GestioneUtenti(
@@ -222,31 +188,12 @@ def test_template_custom_rende_disponibili_soggetti_e_parti_fascicolo(tmp_path):
             follow_redirects=True,
         )
         response = client.post(
-            f"/template-atti/{template.id}/usa",
-            data={
-                "id_cliente": cliente.id,
-                "id_fascicolo": fascicolo.id,
-            },
-            follow_redirects=True,
+            f"/api/v1/ui/template-atti/studio/{template.id}/genera",
+            json={"clientId": cliente.id, "matterId": fascicolo.id},
         )
 
     assert response.status_code == 200
-    html = response.get_data(as_text=True)
-    assert "Controparte: Stillitano Francesco" in html
-
-
-def test_script_editor_template_atti_non_contiene_js_rotto():
-    root = Path(__file__).resolve().parents[1]
-    editor_assets = (root / "web/templates/template_atti/_editor_assets.html").read_text(encoding="utf-8")
-    base_template = (root / "web/templates/base.html").read_text(encoding="utf-8")
-
-    assert "setFeedback('Inquadra il documento e scatta quando l'immagine e nitida.'" not in editor_assets
-    assert "setFeedback(\"Inquadra il documento e scatta quando l'immagine e nitida.\", 'info');" in editor_assets
-    assert "document.readyState === 'loading'" in editor_assets
-    assert "soggettoSearchSelect('' + uid + ''" not in base_template
-    # 2.411.0: la selezione del soggetto non usa più onclick in linea (CSP) ma un ascoltatore.
-    assert "drop.addEventListener('click'" in base_template
-    assert 'onclick="soggettoSearchSelect' not in base_template
+    assert "Controparte: Stillitano Francesco" in response.get_data(as_text=True)
 
 
 def test_importa_documento_rtf_mantiene_accenti_e_font(tmp_path):

@@ -468,6 +468,17 @@ def _prefill_conferimento(defaults: dict[str, Any], preventivi: list[Any]) -> di
     return merged
 
 
+def _dati_forensi(defaults: dict[str, Any], studio: dict[str, Any] | None) -> dict[str, Any]:
+    """Avvocato, numero d'albo e Ordine dalle impostazioni dello studio: il conferimento li propone già scritti."""
+    dati = studio or {}
+    return {
+        **defaults,
+        "avvocato_referente": defaults.get("avvocato_referente") or _text(dati.get("avvocato"), limit=160),
+        "numero_iscrizione_albo": defaults.get("numero_iscrizione_albo") or _text(dati.get("numero_iscrizione_albo"), limit=80),
+        "ordine_avvocati": defaults.get("ordine_avvocati") or _text(dati.get("ordine_avvocati"), limit=160),
+    }
+
+
 def _actions_for(route: str, current_user: Any) -> dict[str, Any]:
     can_read = _can(current_user, "fatturazione.leggi")
     can_write = _can(current_user, "fatturazione.scrivi")
@@ -499,6 +510,7 @@ def build_react_preventivi_payload(
     current_user: Any = None,
     query: dict[str, Any] | None = None,
     route: str = "/preventivi",
+    studio: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     warnings: list[dict[str, str]] = [
         {"code": "presidio_calcolo", "message": "La pagina invia dati controllati: importi definitivi, fiscalita', parametri forensi e documenti restano nei controlli operativi."},
@@ -520,7 +532,9 @@ def build_react_preventivi_payload(
     preventivo_records = [preventivo_archive_item(item, clienti, fascicoli) for item in preventivi[:240]]
     conferimento_records = [conferimento_archive_item(item, clienti, fascicoli) for item in conferimenti[:240]]
     records = preventivo_records + conferimento_records
-    defaults = _prefill_conferimento(_form_defaults(query), preventivi) if route == "/preventivi/conferimento/nuovo" else _form_defaults(query)
+    defaults = _form_defaults(query)
+    if route == "/preventivi/conferimento/nuovo":
+        defaults = _dati_forensi(_prefill_conferimento(defaults, preventivi), studio)
     statuses = [{"value": item.value, "label": _status_label(item.value), "tone": _status_tone(item.value)} for item in StatoPreventivo]
     actions = _actions_for(route, current_user)
     form = {

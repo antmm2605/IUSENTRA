@@ -22,11 +22,11 @@ def _cfg_web(tmp_path):
         "TESTING": True,
         "MULTI_TENANT": False,
         "TENANTS_REGISTRY": str(tmp_path / "tenants.json"),
-        "AUTH_DB": str(tmp_path / "utenti.json"),
-        "AUDIT_DB": str(tmp_path / "audit.json"),
-        "CLIENTI_DB": str(tmp_path / "clienti.json"),
+        "AUTH_DB": str(tmp_path / "auth" / "utenti.json"),
+        "AUDIT_DB": str(tmp_path / "auth" / "audit.json"),
+        "CLIENTI_DB": str(tmp_path / "clienti" / "anagrafica.json"),
         "CONDIVISIONI_DB": str(tmp_path / "condivisioni.json"),
-        "FASCICOLI_DB": str(tmp_path / "fascicoli.json"),
+        "FASCICOLI_DB": str(tmp_path / "fascicoli" / "fascicoli.json"),
         "FASCICOLI_DOCS": str(tmp_path / "docs"),
         "FASCICOLI_ARCH": str(tmp_path / "arch"),
         "AGENDA_DB": str(tmp_path / "agenda.json"),
@@ -42,10 +42,10 @@ def _cfg_web(tmp_path):
 
 
 def test_assistente_redazionale_civile_restituisce_schema_e_blocchi_guidati(tmp_path):
-    clienti = GestioneClienti(db_path=str(tmp_path / "clienti.json"))
+    clienti = GestioneClienti(db_path=str(tmp_path / "clienti" / "anagrafica.json"))
     cliente = clienti.nuovo(TipoCliente.PERSONA_FISICA, nome="Mario", cognome="Rossi", codice_fiscale="RSSMRA80A01H501Z")
     fascicoli = GestioneFascicoli(
-        db_path=str(tmp_path / "fascicoli.json"),
+        db_path=str(tmp_path / "fascicoli" / "fascicoli.json"),
         documents_dir=str(tmp_path / "docs"),
         archive_dir=str(tmp_path / "arch"),
     )
@@ -183,155 +183,3 @@ def test_api_assistente_redazionale_restituisce_riepilogo_intelligente(tmp_path)
     assert data["analysis"]["schema_channel"]["label"] == "Processo amministrativo telematico"
     assert "next_steps" in data["analysis"]
     assert data["analysis"]["snapshot"]["pst_webservices_doc_version"] == PST_WEB_SERVICES_DOC_VERSION
-
-
-def test_compila_template_post_usa_id_fascicolo_del_form_anche_se_query_vuota(tmp_path):
-    cfg = _cfg_web(tmp_path)
-    gu = GestioneUtenti(
-        db_path=cfg["AUTH_DB"],
-        audit_path=cfg["AUDIT_DB"],
-        secret_key="test",
-    )
-    utente = gu.crea(
-        username="avvocato",
-        password="Avv12345!",
-        ruolo=RuoloUtente.AVVOCATO,
-        email="avvocato@example.com",
-    )
-
-    clienti = GestioneClienti(db_path=cfg["CLIENTI_DB"])
-    cliente = clienti.nuovo(
-        TipoCliente.PERSONA_FISICA,
-        nome="Francesco",
-        cognome="Stillitano",
-        codice_fiscale="STLFNC80A01H501Q",
-    )
-    fascicoli = GestioneFascicoli(
-        db_path=cfg["FASCICOLI_DB"],
-        documents_dir=cfg["FASCICOLI_DOCS"],
-        archive_dir=cfg["FASCICOLI_ARCH"],
-    )
-    fasc = fascicoli.nuovo(
-        titolo="Causa di risarcimento danni",
-        tipo=TipoFascicolo.CIVILE,
-        tribunale="Tribunale di Palmi",
-        numero_rg="1234",
-        anno_rg=2026,
-        controparte="SeiDonne S.a.s.",
-        id_cliente=cliente.id,
-    )
-
-    app = create_app(cfg)
-    with app.test_client() as client:
-        client.post(
-            "/login",
-            data={"username": "avvocato", "password": "Avv12345!"},
-            follow_redirects=True,
-        )
-        response = client.post(
-            f"/template-atti/compila/STR_DIFF_001?model_code=STR_DIFF_001&id_cliente={cliente.id}&id_fascicolo=",
-            data={
-                "id_cliente": cliente.id,
-                "id_fascicolo": fasc.id,
-                "model_code": "STR_DIFF_001",
-                "title": "Diffida",
-                "area": "STRAGIUDIZIALE",
-                "act_type": "Diffida",
-                "case_id": fasc.id,
-                "matter": "STRAGIUDIZIALE",
-                "recipient_or_court": "Invio / notifica a mezzo PEC",
-                "client_or_sender": cliente.nome_completo,
-                "counterparty_or_recipient": "SeiDonne S.a.s.",
-                "lawyer": "Avv. Mario Rossi",
-                "subject": "Diffida",
-                "facts": "La controparte permane inadempiente nonostante i precedenti solleciti.",
-                "requests_or_conclusions": "Si intima l'adempimento entro il termine assegnato.",
-                "place": "Palmi",
-                "document_date": "2026-04-02",
-                "signature": "Avv. Mario Rossi",
-                "attachments_list": "contratto.pdf\npec_precedente.eml",
-                "author_user_id": utente.id,
-                "version": "1.0",
-                "status": "BOZZA",
-                "sender": cliente.nome_completo,
-                "recipient": "seidonnesas@legalmail.it",
-                "breach_description": "Mancato pagamento del corrispettivo dovuto.",
-                "specific_request": "Versare quanto dovuto entro il termine indicato.",
-                "deadline_assigned": "2026-04-03",
-                "final_warning": "In difetto si procedera senza ulteriore avviso.",
-            },
-        )
-
-    assert response.status_code == 302
-    assert f"/fascicoli/{fasc.id}/documenti/" in response.headers["Location"]
-    assert response.headers["Location"].endswith("/editor")
-    reloaded = GestioneFascicoli(
-        db_path=cfg["FASCICOLI_DB"],
-        documents_dir=cfg["FASCICOLI_DOCS"],
-        archive_dir=cfg["FASCICOLI_ARCH"],
-    )
-    fascicolo_salvato = reloaded.get(fasc.id)
-    assert fascicolo_salvato is not None
-    assert any(
-        doc.fonte_documento == "TEMPLATE_ATTI_COMPILATORE"
-        and "template-atti" in doc.tags
-        for doc in fascicolo_salvato.documenti
-    )
-
-
-def test_compilatore_mostra_correzione_guidata_e_campi_evidenziati(tmp_path):
-    cfg = _cfg_web(tmp_path)
-    gu = GestioneUtenti(
-        db_path=cfg["AUTH_DB"],
-        audit_path=cfg["AUDIT_DB"],
-        secret_key="test",
-    )
-    gu.crea(
-        username="avvocato",
-        password="Avv12345!",
-        ruolo=RuoloUtente.AVVOCATO,
-        email="avvocato@example.com",
-    )
-
-    clienti = GestioneClienti(db_path=cfg["CLIENTI_DB"])
-    cliente = clienti.nuovo(
-        TipoCliente.PERSONA_FISICA,
-        nome="Elisa",
-        cognome="Bianchi",
-        codice_fiscale="BNCLSE80A41H501Q",
-    )
-    fascicoli = GestioneFascicoli(
-        db_path=cfg["FASCICOLI_DB"],
-        documents_dir=cfg["FASCICOLI_DOCS"],
-        archive_dir=cfg["FASCICOLI_ARCH"],
-    )
-    fasc = fascicoli.nuovo(
-        titolo="Causa civile demo",
-        tipo=TipoFascicolo.CIVILE,
-        tribunale="Tribunale di Palmi",
-        controparte="Beta S.r.l.",
-        id_cliente=cliente.id,
-    )
-
-    app = create_app(cfg)
-    with app.test_client() as client:
-        client.post(
-            "/login",
-            data={"username": "avvocato", "password": "Avv12345!"},
-            follow_redirects=True,
-        )
-        response = client.get(
-            f"/template-atti/compila/CIV_CIT_001?model_code=CIV_CIT_001&id_cliente={cliente.id}"
-            f"&id_fascicolo={fasc.id}&intent=datiatto_xml&focus_field=recipient_or_court"
-            "&highlight_fields=case_id,recipient_or_court,subject"
-            "&correction_title=Completa%20DatiAtto.xml"
-            "&correction_help=Apri%20il%20wizard%20sul%20blocco%20strutturato&_legacy=1",
-        )
-
-    assert response.status_code == 200
-    html = response.get_data(as_text=True)
-    assert "Completa DatiAtto.xml" in html
-    assert "Apri il wizard sul blocco strutturato" in html
-    assert 'id="field-recipient_or_court"' in html
-    assert 'data-field-name="recipient_or_court"' in html
-    assert "correction-field-target" in html

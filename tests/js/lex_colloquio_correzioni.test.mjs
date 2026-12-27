@@ -55,8 +55,8 @@ async function microphone(overlap) {
     wav:frames=>frames.map(x=>x[0]),audioRequest:async data=>{sent.push(data);return {json:async()=>({text:'sì'})}},
     recognized(){},stop:msg=>{stopped.push(msg);controller.abort()}
   })
-  await capture(signal,overlap)
-  return {sent,stopped,feed(n,level=0){for(let i=0;i<n;i++)port.onmessage?.({data:[level]})}}
+  const mic = await capture(signal,overlap)
+  return {sent,stopped,ready:()=>mic.ready(),feed(n,level=0){for(let i=0;i<n;i++)port.onmessage?.({data:[level]})}}
 }
 
 test('Dopo 13 secondi di riflessione accetta una domanda completa con pausa di un secondo',async()=>{
@@ -70,15 +70,60 @@ test('Dopo 13 secondi di riflessione accetta una domanda completa con pausa di u
   assert.equal(sent[0].filter(x=>x===.06).length,40)
 })
 
+test('Dopo trentacinque secondi di silenzio la chiamata ascolta ancora',async()=>{
+  const {feed,sent,stopped}=await microphone()
+  feed(875);feed(30,.05);feed(30)
+  assert.deepEqual(stopped,[])
+  assert.equal(sent.length,1)
+})
+
 test('Un sì breve viene inviato una volta, rumori isolati e silenzio scadono senza invio',async()=>{
   const a=await microphone()
   a.feed(3,.03);a.feed(50)
   assert.equal(a.sent.length,1)
   const b=await microphone()
   for(let i=0;i<4;i++){b.feed(1,.05);b.feed(20)}
-  b.feed(350)
+  b.feed(1000)
   assert.equal(b.sent.length,0)
   assert.equal(b.stopped.length,1)
+})
+
+test('Chi comincia a parlare sulle ultime parole di Lex non perde l’inizio della frase',async()=>{
+  // Telefonata del 27/12/2026: «Il mio socio ha aperto un’altra ditta uguale alla nostra» sentito «Buona è la nostra».
+  let suona=true
+  const {feed,sent,ready}=await microphone({playing:()=>suona,interrupt:()=>assert.fail('nessuna interruzione')})
+  feed(30)
+  for(let i=0;i<5;i++){feed(4,.05);feed(2)}  // sillabe brevi: mai sei blocchi di fila sopra la soglia
+  suona=false
+  ready()
+  feed(20,.06);feed(30)
+  assert.equal(sent.length,1)
+  assert.equal(sent[0].filter(x=>x===.05).length,20)
+  assert.equal(sent[0].filter(x=>x===.06).length,20)
+})
+
+test('La voce cominciata nella pausa fra due porzioni di lettura arriva intera all’interruzione',async()=>{
+  let suona=true, count=0
+  const {feed,sent}=await microphone({playing:()=>suona,interrupt:()=>count++})
+  feed(30)
+  suona=false
+  feed(15,.05);feed(3)
+  suona=true
+  feed(10,.06);feed(40)
+  assert.equal(count,1)
+  assert.equal(sent.length,1)
+  assert.equal(sent[0].filter(x=>x===.05).length,15)
+})
+
+test('Un rumore isolato durante la lettura non entra nella domanda che segue',async()=>{
+  let suona=true
+  const {feed,sent,ready}=await microphone({playing:()=>suona,interrupt(){}})
+  feed(3,.05);feed(40)
+  suona=false
+  ready()
+  feed(20);feed(20,.06);feed(30)
+  assert.equal(sent.length,1)
+  assert.equal(sent[0].filter(x=>x===.05).length,0)
 })
 
 test('Interruzione durante la risposta conserva l’inizio e rispetta il limite audio',async()=>{

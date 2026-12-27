@@ -32,8 +32,9 @@ def test_moduli_per_cliente_e_scheda_parcella_portano_alla_pagina_react(tmp_path
             risposta = client.get(origine, headers=HTML)
             assert risposta.status_code == 302, origine
             assert risposta.headers["Location"].endswith(destinazione), (origine, risposta.headers["Location"])
-        # La vista storica resta raggiungibile solo esplicitamente, i documenti restano del server.
-        assert client.get("/fatturazione/P1?_legacy=1", headers=HTML).status_code in {404, 200}
+        # La vista storica non c'è più (regola «solo React»): anche il vecchio indirizzo porta alla pagina React.
+        storica = client.get("/fatturazione/P1?_legacy=1", headers=HTML)
+        assert storica.status_code == 302 and "id_parcella=P1" in storica.headers["Location"]
         assert client.get("/fatturazione/P1/pdf", headers=HTML).status_code == 404
 
 

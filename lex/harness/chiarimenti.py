@@ -46,6 +46,16 @@ def impugnazione_generica(domanda: str) -> bool:
     ) is not None
 
 
+def solo_termini_in_generale(domanda: str) -> bool:
+    """«Quali sono i termini per il ricorso in cassazione?»: nessun caso e nessuna data. Un collega dice subito i termini
+    del processo civile e di quello penale (materia_domande_frequenti.py), senza far scegliere (prova del 26/12/2026)."""
+    from ..ambito_domande import termine_di_legge
+
+    t = piano(domanda)
+    return termine_di_legge(domanda) and bool(re.search(r"\bappell|cassazion", t)) and not re.search(
+        r"\d|notificat|pubblicat|depositat|sentenz|ordinanz|prepar|redig|scriv|motiv|incidental", t)
+
+
 def materia_da_chiarire(domanda: str) -> list[str] | None:
     """Le due domande complete fra cui scegliere, se l'impugnazione non indica la materia; altrimenti None."""
     t = piano(domanda)
@@ -54,6 +64,8 @@ def materia_da_chiarire(domanda: str) -> list[str] | None:
     if not re.search(r"entro|termin|quando|tempi|giorni|scade|prepar|redig|scriv|motiv|come (?:si |la |lo )?(?:propon|impugn)", t):
         return None
     if not re.search(_IMPUGNAZIONE, re.sub(r"(?:corte|sentenz\w*|giudizio|grado|giudice) d ?appello", "", t)) or re.search(_CIVILE, t) or re.search(_PENALE, t):
+        return None
+    if solo_termini_in_generale(domanda):
         return None
     base = domanda.strip()
     return [f"{base} (procedimento civile)", f"{base} (procedimento penale)"]
@@ -101,6 +113,15 @@ def testo_risposta_pronta(nome: str, alternative: list[str], motivo: str = "", n
             "rimanda la domanda aggiungendo in fondo «(strumento: nome dello strumento)»: apro la risposta completa "
             "di quello." + perche
             + (("\n" + nota) if nota else ""))
+
+
+def testo_ipotesi_vicina(nome: str, alternative: list[str]) -> str:
+    """Intestazione quando la domanda somiglia nettamente a una sola voce: che cosa ho capito, e come correggermi."""
+    altre = " o ".join(f"«{a}»" for a in alternative)
+    return (f"**Ho preparato la risposta per: {nome}**\n"
+            "- È la voce più vicina alle parole usate: verifica che sia il tuo caso prima di usare norme e termini.\n"
+            + (f"- **Se invece il caso è {altre}**, clicca sul pulsante dell'alternativa." if altre
+               else "- Se intendevi altro, dimmelo con altre parole."))
 
 
 def testo_chiedi_fatti() -> str:

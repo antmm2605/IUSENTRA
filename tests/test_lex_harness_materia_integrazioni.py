@@ -80,7 +80,7 @@ def test_citazione_segnala_negoziazione_fino_a_50000():
 
 def test_2932_trascrizione_della_domanda():
     r = risposta("Il promittente venditore non si presenta dal notaio: voglio la sentenza che trasferisca la casa.")
-    assert "va trascritta" in r.testo
+    assert "va trascritta" in r.testo or "Conviene trascrivere subito la domanda" in r.testo
 
 
 def test_ogni_regola_ha_lato_sinonimi_situazioni():

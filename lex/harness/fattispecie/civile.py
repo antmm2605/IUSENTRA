@@ -31,6 +31,25 @@ def _diffida(f: Fatti):
     return None, None, ""
 
 
+def _caparra_in_generale(a: Analisi, fatti: list[str]) -> Analisi:
+    """Parere senza l'importo: la regola dell'art. 1385 c.c. per tutti e due i lati, non un modulo da completare."""
+    a.capito = ["Caparra versata e contratto non rispettato da una delle parti.", *fatti]
+    a.rimedio = "recesso dal contratto con il doppio della caparra, oppure esecuzione o risoluzione con il danno da provare"
+    a.conclusione = [
+        Punto("Se a tirarsi indietro è chi ha ricevuto la caparra, l'altro può recedere dal contratto e pretendere il doppio della "
+              "caparra; se è chi l'ha versata, l'altro può recedere e tenersela.",
+              [Rif("cc:1385", "l'altra puo' recedere dal contratto ed esigere il doppio della caparra", "2"),
+               Rif("cc:1385", "l'altra puo' recedere dal contratto, ritenendo la caparra", "2")]),
+        Punto("In alternativa si può chiedere l'esecuzione del contratto oppure la sua risoluzione: in quel caso il danno va provato.",
+              [Rif("cc:1385", "il risarcimento del danno e' regolato dalle norme generali", "3")]),
+    ]
+    a.inquadramento = [Punto("L'inadempimento deve essere importante: non basta un ritardo o una mancanza da poco.",
+                             [Rif("cc:1455", "ha scarsa importanza")])]
+    a.dubbi.append("Va letto il contratto: la somma deve essere stata data come caparra confirmatoria, non come semplice acconto. "
+                   "Per calcolare la domanda e il giudice serve l'importo della caparra.")
+    return a
+
+
 def analizza_caparra(c: Comprensione, f: Fatti) -> Analisi:
     testo = piano(f.testo)
     if c.tipo != "redazione" and re.search(
@@ -79,6 +98,8 @@ def analizza_caparra(c: Comprensione, f: Fatti) -> Analisi:
     acquirente_assistito = "acquirent" in piano(f.assistita.ruolo) or re.search(
         r"(?:mio|mia) client\w*,? (?:il |la )?promissari\w* acquirent|assisto (?:il |la )?promissari\w* acquirent|"
         r"(?:il mio cliente|la mia cliente)[^.]{0,40}promissari\w* acquirent", piano(f.testo)) is not None
+    if not caparra and c.tipo == "parere":
+        return _caparra_in_generale(a, [e.testo.rstrip(".") + "." for e in f.eventi])
     a.capito = [
         f"Parte assistita: {att}{' (' + f.assistita.ruolo + ')' if f.assistita.ruolo else ''}; controparte: {conv}"
         f"{' (' + f.controparte.ruolo + ')' if f.controparte.ruolo else ''}"

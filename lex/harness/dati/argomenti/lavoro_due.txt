@@ -1,0 +1,164 @@
+# Lavoro, secondo lotto: temi più precisi (26/12/2026).
+@ ar_scarso_rendimento | lavoro | licenziamento per scarso rendimento
++ Rendere poco può essere un motivo di licenziamento solo se il datore prova una colpa seria e un risultato molto più basso di quello degli altri. {l604:3 un notevole inadempimento degli obblighi contrattuali del prestatore di lavoro} {l604:5 L'onere della prova della sussistenza della giusta causa o del giustificato motivo di licenziamento spetta al datore di lavoro}
+> Chiedi i dati con cui ti hanno confrontato. Hai sessanta giorni per contestare la lettera.
+? lettera; obiettivi scritti; confronto con i colleghi
+~ Mi hanno licenziato perché non raggiungo gli obiettivi | Dicono che produco meno degli altri | Il capo mi minaccia di licenziarmi perché sono lento | Non ho fatto abbastanza vendite e mi mandano via | Possono licenziarmi se rendo poco? | Mi hanno dato obiettivi impossibili e poi il licenziamento | Lavoro bene ma dicono che non sono produttivo | Dopo la malattia sono più lento e vogliono licenziarmi
+@ ar_social_licenziamento | lavoro | licenziamento per un post o un commento
++ Il lavoratore può criticare l'azienda, ma senza offendere e senza dire il falso. {l300:1 hanno diritto, nei luoghi dove prestano la loro opera, di manifestare liberamente il proprio pensiero}
++ Un insulto pubblico può violare il dovere di fedeltà. {cc:2105 Il prestatore di lavoro non deve trattare affari, per conto proprio o di terzi, in concorrenza con l'imprenditore}
+> Fai la copia del post com'era e di chi poteva vederlo: in una chat chiusa fra pochi colleghi la situazione è molto diversa.
+? post; chi poteva leggerlo; contestazione
+~ Mi hanno licenziato per un post su Facebook | Ho scritto male del mio capo su Instagram | Un collega ha mandato al direttore la nostra chat | Ho messo un like a un commento contro l'azienda | Posso criticare il mio datore di lavoro in rete? | Ho postato una foto al mare mentre ero in malattia | Il datore guarda i miei profili social | Ho fatto un video in divisa e mi hanno sospeso
+@ ar_doppio_lavoro | lavoro | fare un secondo lavoro
++ Si può avere un secondo lavoro, e il datore non può vietarlo né punirlo per questo, se è in orari diversi. {dlgs104_2022:8 non può vietare al lavoratore lo svolgimento di altra attività lavorativa in orario al di fuori della programmazione dell'attività lavorativa concordata}
++ Non si può però lavorare per un concorrente. {cc:2105 in concorrenza con l'imprenditore}
+> Restano i limiti di orario: in media quarantotto ore a settimana fra tutti i lavori e undici ore di riposo. Per i dipendenti pubblici serve di regola l'autorizzazione.
+? contratti; orari; attività
+~ Posso fare un altro lavoro la sera? | Il mio datore mi vieta di lavorare altrove | Lavoro part time e voglio fare il rider | Ho due contratti e mi contestano la concorrenza | Faccio il cameriere nel fine settimana, devo dirlo? | Posso aprire la partita IVA se sono dipendente? | Mi hanno scoperto a lavorare per un'altra ditta | Lavoro in fabbrica e aiuto nel negozio di mia moglie
+@ ar_tempo_tuta | lavoro | tempo per cambiarsi, viaggi e reperibilità
++ È orario di lavoro tutto il tempo in cui si è a disposizione del datore. {dlgs66:1 qualsiasi periodo in cui il lavoratore sia al lavoro, a disposizione del datore di lavoro e nell'esercizio della sua attività o delle sue funzioni}
+> Vestirsi si paga se la divisa va messa e tolta in azienda per ordine del datore. Per la reperibilità guarda il contratto collettivo.
+? orari; regole sulla divisa; contratto collettivo
+~ Mi cambio in azienda e quel tempo non me lo pagano | Devo arrivare un quarto d'ora prima per mettere la tuta | Sono reperibile tutta la notte senza essere pagato | Il viaggio per andare dai clienti è orario di lavoro? | Mi fanno aprire il negozio prima del turno gratis | Passo due ore in furgone ogni giorno e non le pagano | Le riunioni dopo l'orario sono pagate? | Resto a disposizione al telefono la domenica
+@ ar_trasferta_rimborsi | lavoro | trasferta e rimborso delle spese
++ Chi lavora per conto del datore ha diritto a riavere le spese fatte per lui. {cc:1720 Il mandante deve rimborsare al mandatario le anticipazioni}
+> L'indennità di trasferta è fissata dal contratto collettivo o individuale. Conserva scontrini e ordini di servizio.
+? ordini di servizio; ricevute; contratto collettivo
+~ Non mi rimborsano la benzina | Mi mandano in trasferta e pago io l'albergo | L'azienda non mi paga i chilometri fatti con la mia auto | Sono sempre in giro, mi spetta un'indennità? | Ho perso gli scontrini della trasferta | Posso rifiutare una trasferta all'estero? | Mi hanno tolto la diaria | Mi fanno usare il mio telefono per lavoro
+@ ar_trattenuta_danni | lavoro | trattenute in busta paga per un danno o un ammanco
++ Il datore può chiedere i danni solo se prova la colpa del lavoratore, e di regola non può trattenerseli da solo oltre certi limiti. {cc:2104 deve usare la diligenza richiesta dalla natura della prestazione dovuta} {cc:2697 Chi vuol far valere un diritto in giudizio deve provare i fatti che ne costituiscono il fondamento}
+> Contesta la trattenuta per iscritto e chiedi le prove. Molti contratti collettivi vogliono prima una contestazione disciplinare.
+? busta paga; contestazione; prova del danno
+~ Mi hanno tolto dallo stipendio i soldi mancanti in cassa | Ho rotto un macchinario e lo vogliono da me | Ho avuto un incidente con il furgone aziendale e mi trattengono i soldi | Il capo mi fa pagare i piatti rotti | Manca della merce e danno la colpa a me | Mi hanno trattenuto il preavviso | Posso rifiutare una trattenuta sullo stipendio? | Il titolare mi toglie cinquanta euro ogni volta che sbaglio
+@ ar_livello_sbagliato | lavoro | livello o inquadramento troppo basso
++ Chi fa mansioni più alte ha diritto alla paga di quel livello, e dopo sei mesi continui, o il tempo fissato dal contratto, al livello stesso. {cc:2103 Nel caso di assegnazione a mansioni superiori il lavoratore ha diritto al trattamento corrispondente all'attività svolta e l'assegnazione diviene definitiva, salvo diversa volontà del lavoratore, ove la medesima non abbia avuto luogo per ragioni sostitutive di altro lavoratore in servizio, dopo il periodo fissato dai contratti collettivi o, in mancanza, dopo sei mesi continuativi}
+> Raccogli ordini, mail e testimoni di quello che fai davvero ogni giorno, e confrontali con le declaratorie del contratto collettivo.
+? contratto; mansioni vere; mail; colleghi
+~ Faccio il responsabile ma sono pagato come operaio | Mi hanno assunto a un livello troppo basso | Sostituisco il capo da un anno con la stessa paga | Sono all'ultimo livello da dieci anni | Faccio il lavoro di due persone | Ho la laurea e sono inquadrato come commesso | Posso chiedere il livello superiore? | Mi hanno dato la qualifica di impiegato ma faccio il magazziniere
+@ ar_contratto_collettivo_basso | lavoro | paga troppo bassa per vivere
++ La paga deve bastare per una vita libera e dignitosa, anche se un contratto collettivo prevede meno. {cost:36 Il lavoratore ha diritto ad una retribuzione proporzionata alla quantità e qualità del suo lavoro e in ogni caso sufficiente ad assicurare a sé e alla famiglia un'esistenza libera e dignitosa}
+> Il giudice può prendere come misura un contratto collettivo migliore dello stesso settore. Le differenze si chiedono fino a cinque anni dopo la fine del rapporto.
+? contratto applicato; buste paga; ore lavorate
+~ Prendo cinque euro l'ora | Mi applicano un contratto collettivo che paga pochissimo | Faccio la guardia giurata e guadagno ottocento euro | Lavoro otto ore e me ne pagano quattro | Esiste il salario minimo in Italia? | La cooperativa ci paga meno della ditta accanto | La mia paga è sotto la soglia di povertà | Possono pagarmi meno del contratto nazionale?
+@ ar_anticipo_tfr | lavoro | anticipo della liquidazione
++ Dopo otto anni con lo stesso datore si può chiedere fino al settanta per cento della liquidazione, per spese mediche o per la prima casa. {cc:2120 Il prestatore di lavoro, con almeno otto anni di servizio presso lo stesso datore di lavoro, può chiedere, in costanza di rapporto di lavoro, una anticipazione non superiore al 70 per cento} {cc:2120 acquisto della prima casa di abitazione per sé o per i figli}
+> Si può chiedere una volta sola. Se la liquidazione è in un fondo pensione le regole sono quelle del fondo.
+? anni di lavoro; preventivi; compromesso della casa
+~ Posso prendere una parte del TFR mentre lavoro? | Mi servono soldi per comprare casa, posso avere la liquidazione? | Devo pagare un'operazione e chiedo l'anticipo del TFR | Il datore rifiuta l'anticipo della liquidazione | Lavoro da cinque anni, posso chiedere l'anticipo? | Quanto TFR posso farmi anticipare? | Voglio il TFR in busta paga ogni mese | Ho messo il TFR nel fondo pensione e mi serve
+@ ar_fondo_pensione | previdenza | fondo pensione e TFR
++ Chi è al primo lavoro, assunto dal primo luglio 2026, entra da solo nel fondo pensione del suo contratto, se non rinuncia entro sessanta giorni. {dlgs252:8 Entro sessanta giorni dalla data di prima assunzione il lavoratore può comunque scegliere di rinunciare all'adesione automatica}
++ Si possono avere anticipi per spese mediche gravi in ogni momento e per la casa dopo otto anni. {dlgs252:11 in qualsiasi momento, per un importo non superiore al 75 per cento, per spese sanitarie} {dlgs252:11 decorsi otto anni di iscrizione, per un importo non superiore al 75 per cento, per l'acquisto della prima casa}
+> Prima di aderire guarda i costi: fra un fondo e l'altro la differenza è grande.
+? data di assunzione; fondo; importo
+~ Conviene il fondo pensione o tenere il TFR in azienda? | Non ho scelto e il mio TFR è andato a un fondo | Posso ritirare i soldi dal fondo pensione? | Ho cambiato lavoro, che fine fa il mio fondo? | Mio marito è morto e aveva un fondo pensione | Il datore non versa i soldi al fondo pensione | Ho due fondi pensione, li unisco? | Mi sono pentito di aver aderito al fondo
+@ ar_contratti_a_termine_ripetuti | lavoro | contratti a termine rinnovati tante volte
++ Con lo stesso datore si può stare a termine al massimo ventiquattro mesi in tutto; oltre, il contratto diventa fisso. {dlgs81:19 non può superare i ventiquattro mesi} {dlgs81:19 si trasforma in contratto a tempo indeterminato dalla data di tale superamento}
++ Fra un contratto e l'altro servono dieci o venti giorni di pausa. {dlgs81:21 entro dieci giorni dalla data di scadenza di un contratto di durata fino a sei mesi, ovvero venti giorni dalla data di scadenza di un contratto di durata superiore a sei mesi}
+> Per contestare ci sono centottanta giorni dalla fine di ogni contratto. Raccogli tutti i contratti e le proroghe.
+? contratti e proroghe con le date; mansioni
+~ Ho avuto dieci contratti di tre mesi con la stessa ditta | Mi rinnovano il contratto da tre anni | Mi fanno firmare un nuovo contratto ogni mese | Quante volte possono rinnovarmi? | Mi hanno riassunto il giorno dopo la scadenza | Lavoro ogni estate nello stesso albergo | Alla quinta proroga divento fisso? | Mi è scaduto il contratto e hanno assunto un altro al mio posto
+@ ar_agenzia_interinale | lavoro | lavorare con un'agenzia interinale
++ Chi è mandato dall'agenzia ha diritto alla stessa paga dei colleghi della ditta. {dlgs81:35 condizioni economiche e normative complessivamente non inferiori a quelle dei dipendenti di pari livello dell'utilizzatore}
++ Se la paga non arriva può chiederla anche alla ditta dove lavora. {dlgs81:35 L'utilizzatore è obbligato in solido con il somministratore a corrispondere ai lavoratori i trattamenti retributivi}
+> Conserva i turni e il nome della ditta dove ti hanno mandato: servono per provare le ore.
+? contratto con l'agenzia; ditta; turni; buste paga
+~ Lavoro in fabbrica tramite un'agenzia | L'agenzia interinale non mi ha pagato gli straordinari | Prendo meno dei colleghi assunti dalla ditta | L'agenzia mi ha lasciato a casa da un giorno all'altro | Sono interinale da quattro anni nello stesso posto | La ditta vuole assumermi ma l'agenzia chiede soldi | Chi mi paga se mi faccio male, l'agenzia o la ditta? | Ho un contratto a tempo indeterminato con l'agenzia ma non mi mandano a lavorare
+@ ar_rider | lavoro | rider e lavoro tramite app
++ I rider hanno diritto a una paga che non dipenda solo dal numero di consegne e all'assicurazione contro gli infortuni. {dlgs81:47quater non possono essere retribuiti in base alle consegne effettuate} {dlgs81:47septies copertura assicurativa obbligatoria contro gli infortuni sul lavoro}
++ Se è l'app a decidere tempi e luoghi si applicano le tutele dei dipendenti. {dlgs81:2 le cui modalità di esecuzione sono organizzate dal committente}
+> Fai le schermate di turni, punteggi e blocchi dell'account: provano chi organizzava il lavoro.
+? contratto; schermate dell'app; guadagni; infortuni
+~ Faccio consegne in bici per un'app | L'app mi ha bloccato l'account e non lavoro più | Mi pagano tre euro a consegna | Sono caduto mentre portavo una pizza | Consegno pacchi con partita IVA ma decidono tutto loro | Se rifiuto un ordine mi abbassano il punteggio | Sono un autista con l'app e non ho ferie | Ho diritto alla malattia se faccio il rider?
+@ ar_partita_iva_finta | lavoro | partita IVA finta al posto dell'assunzione
++ Se in realtà si lavora agli ordini di un capo, con orari e turni, si può chiedere di essere riconosciuti dipendenti. {cc:2094 È prestatore di lavoro subordinato chi si obbliga mediante retribuzione a collaborare nell'impresa, prestando il proprio lavoro intellettuale o manuale alle dipendenze e sotto la direzione dell'imprenditore}
+> Contano i fatti, non il nome del contratto: orari imposti, un solo cliente, ferie da chiedere, postazione fissa.
+? fatture; orari; messaggi; altri clienti
+~ Mi hanno fatto aprire la partita IVA ma lavoro come un dipendente | Lavoro da sei anni per un solo cliente con orario fisso | Lo studio mi paga a fattura ma devo chiedere le ferie | Il salone mi fa lavorare con la partita IVA | Voglio essere assunto, sono una finta partita IVA | Mi hanno detto o partita IVA o niente | Ho lavorato a fattura e mi hanno lasciato a casa senza preavviso | Sono architetto e lavoro tutti i giorni nello stesso studio
+@ ar_freelance_non_pagato | lavoro | lavoratore autonomo non pagato
++ Il cliente deve pagare entro la data scritta, che non può superare sessanta giorni dalla fattura. {l81_2017:3 termini di pagamento superiori a sessanta giorni dalla data del ricevimento da parte del committente della fattura o della richiesta di pagamento}
++ Sono vietate le clausole che permettono al cliente di cambiare o sciogliere il contratto quando vuole senza preavviso. {l81_2017:3 di modificare unilateralmente le condizioni del contratto}
+> Manda la messa in mora con gli interessi; poi si può chiedere un'ingiunzione. Metti sempre l'accordo per iscritto, basta una mail.
+? preventivo; fatture; consegne; messaggi
+~ Faccio il grafico e un cliente non mi paga | Ho tradotto un libro e aspetto i soldi da sei mesi | Il committente ha annullato il lavoro a metà | Sono un musicista e il locale non mi paga la serata | Mi pagano a novanta giorni, è legale? | Ho fatto un sito e lo usano senza avermi pagato | Il giornale non mi paga gli articoli | Il cliente mi cambia il lavoro ogni settimana senza pagarmi di più
+@ ar_offerta_ritirata | lavoro | promessa di assunzione non mantenuta
++ Chi interrompe senza motivo una trattativa ormai conclusa deve pagare i danni; se l'offerta era completa e accettata, il contratto c'è già. {cc:1337 Le parti, nello svolgimento delle trattative e nella formazione del contratto, devono comportarsi secondo buona fede} {cc:1326 Il contratto è concluso nel momento in cui chi ha fatto la proposta ha conoscenza dell'accettazione dell'altra parte}
+> Serve provare che ti sei dimesso per quel posto: lettera, date e messaggi. Il danno di solito è la paga persa finché non trovi altro.
+? lettera di impegno; messaggi; dimissioni dal vecchio lavoro
+~ Mi avevano promesso l'assunzione e ora hanno cambiato idea | Mi sono licenziato per un nuovo lavoro e l'offerta è stata ritirata | Avevo firmato la lettera di assunzione | Mi hanno detto a voce che ero assunto | Il primo giorno mi hanno mandato via | Dopo il colloquio mi avevano dato il posto | L'azienda ha rinviato la mia assunzione tre volte | Ho lasciato la casa per un lavoro che non c'è più
+@ ar_maternita_rientro | lavoro | rientro al lavoro dopo la maternità
++ Chi torna dalla maternità ha diritto allo stesso posto e alle stesse mansioni, o equivalenti, fino al primo anno del bambino. {dlgs151:56 hanno diritto di conservare il posto di lavoro} {dlgs151:56 hanno altresì diritto di essere adibite alle mansioni da ultimo svolte o a mansioni equivalenti}
++ Le dimissioni nei primi tre anni del figlio valgono solo se confermate all'Ispettorato. {dlgs151:55 devono essere convalidate dal servizio ispettivo del Ministero del lavoro}
+> Chi si dimette nel primo anno del bambino ha diritto alla disoccupazione e non deve il preavviso.
+? data del parto; mansioni prima e dopo; comunicazioni
+~ Sono tornata dalla maternità e mi hanno tolto il mio lavoro | Al rientro mi hanno messo in un ufficio da sola | Vogliono che mi dimetta dopo il parto | Il mio posto l'hanno dato alla sostituta | Posso avere il part time dopo la maternità? | Mi hanno spostata in un'altra sede dopo la gravidanza | Ho dato le dimissioni con il bambino di sei mesi | Mi hanno cambiato turno ora che ho un neonato
+@ ar_allattamento | lavoro | riposi per l'allattamento
++ Nel primo anno del bambino spettano due ore di riposo al giorno, una se si lavora meno di sei ore. {dlgs151:39 durante il primo anno di vita del bambino, due periodi di riposo, anche cumulabili durante la giornata. Il riposo è uno solo quando l'orario giornaliero di lavoro è inferiore a sei ore}
++ Possono spettare al padre se la madre non li usa o non è dipendente. {dlgs151:40 in alternativa alla madre lavoratrice dipendente che non se ne avvalga}
+> Sono ore pagate dall'INPS: basta la domanda al datore, per il padre anche all'INPS.
+? età del bambino; orario; lavoro dell'altro genitore
+~ Ho diritto a uscire prima per allattare? | Il capo non mi dà le ore di allattamento | Il papà può prendere le ore di allattamento? | Ho due gemelli, le ore raddoppiano? | Lavoro quattro ore, ho il permesso di allattamento? | Non allatto al seno, mi spettano lo stesso? | Fino a quando durano i riposi per il bambino? | Mia moglie è autonoma, posso avere io le ore?
+@ ar_gravidanza_lavoro_pericoloso | lavoro | gravidanza e lavoro pesante o a rischio
++ Alla donna incinta non si possono dare lavori pericolosi o pesanti fino a sette mesi dopo il parto: va spostata o lasciata a casa pagata. {dlgs151:7 È vietato adibire le lavoratrici al trasporto e al sollevamento di pesi, nonché ai lavori pericolosi, faticosi ed insalubri} {dlgs151:6 fino a sette mesi di età del figlio}
+> Consegna subito il certificato di gravidanza: la tutela parte da quando il datore lo sa. L'astensione anticipata si chiede all'Ispettorato o all'ASL.
+? certificato; mansioni; valutazione dei rischi
+~ Sono incinta e sollevo pesi tutto il giorno | Lavoro con prodotti chimici e aspetto un bambino | La ginecologa dice che devo stare a riposo | Il datore non mi cambia mansione anche se sono incinta | Sono commessa e sto in piedi otto ore al quinto mese | Quando devo dire al lavoro che sono incinta? | Faccio i turni di notte e sono in gravidanza | Come si chiede la maternità anticipata?
+@ ar_studio_lavoro | lavoro | permessi per studiare
++ Chi studia ha diritto a turni che permettano di frequentare e a permessi pagati nei giorni d'esame. {l300:10 hanno diritto a turni di lavoro che agevolino la frequenza ai corsi e la preparazione agli esami} {l300:10 hanno diritto a fruire di permessi giornalieri retribuiti}
+> Le centocinquanta ore dipendono dal contratto collettivo. Porta il certificato dell'esame.
+? iscrizione; contratto collettivo; date degli esami
+~ Lavoro e studio, ho diritto ai permessi per gli esami? | Il capo non mi lascia andare all'esame | Come funzionano le centocinquanta ore? | Voglio finire l'università mentre lavoro | Posso chiedere un'aspettativa per studiare? | Faccio la scuola serale e mi danno i turni di sera | Devo restituire i permessi se non passo l'esame? | Il corso di aggiornamento lo pago io o l'azienda?
+@ ar_aspettativa | lavoro | aspettativa non pagata
++ Per gravi motivi di famiglia si può chiedere un congedo non pagato fino a due anni, tenendo il posto. {l53_2000:4 un periodo di congedo, continuativo o frazionato, non superiore a due anni} {l53_2000:4 conserva il posto di lavoro, non ha diritto alla retribuzione}
+> Il datore può dire di no solo spiegando il motivo per iscritto. Quel periodo non conta per la pensione, ma si può riscattare.
+? motivo; durata; risposta del datore
+~ Vorrei fermarmi sei mesi dal lavoro senza perdere il posto | Posso chiedere l'aspettativa per seguire mio padre malato? | Il datore mi ha negato l'aspettativa | Voglio un anno per girare il mondo | Mio marito si trasferisce all'estero per un anno, posso andare con lui? | Durante l'aspettativa posso fare un altro lavoro? | L'aspettativa conta per la pensione? | Sono stato eletto sindaco, posso lasciare il lavoro per un po'?
+@ ar_seggio_elettorale | lavoro | permessi per il seggio, il voto o donare il sangue
++ Chi lavora al seggio ha diritto ai giorni di assenza pagati. {dpr361:119 hanno diritto ad assentarsi dal lavoro per tutto il periodo corrispondente alla durata delle relative operazioni}
++ Chi dona il sangue ha la giornata libera e pagata. {l219_2005:8 hanno diritto ad astenersi dal lavoro per l'intera giornata in cui effettuano la donazione, conservando la normale retribuzione}
+> Porta al datore l'attestato del presidente di seggio o del centro trasfusionale.
+? attestato; giorni; busta paga
+~ Ho fatto lo scrutatore, mi pagano i giorni? | Sono presidente di seggio e lavoro il lunedì | Il datore non mi dà il giorno per donare il sangue | Lavoro lontano, ho un permesso per andare a votare? | Ho fatto il rappresentante di lista | La domenica al seggio mi dà un riposo? | Dono il plasma, ho diritto alla giornata libera? | Posso essere obbligato a fare lo scrutatore?
+@ ar_volontario_emergenza | lavoro | volontario di protezione civile o vigile del fuoco
++ I volontari della protezione civile chiamati per un'emergenza conservano il posto e la paga. {dlgs1_2018:39 il mantenimento del posto di lavoro pubblico o privato}
+> Serve la chiamata scritta dell'autorità. Il datore può chiedere allo Stato il rimborso della paga.
+? attivazione; giorni; attestato
+~ Sono volontario della protezione civile e mi hanno chiamato | Il capo non mi lascia andare a un'emergenza | Sono volontario in ambulanza, ho dei permessi? | Mi pagano lo stipendio se vado ad aiutare per l'alluvione? | Faccio il pompiere volontario | Ho avuto un infortunio mentre facevo volontariato | Mi hanno tolto le ferie per i giorni di soccorso | Quanti giorni posso stare via per la protezione civile?
+@ ar_caldo_lavoro | lavoro | lavorare con caldo o freddo estremo
++ Il datore deve proteggere la salute anche da caldo e freddo, valutando il rischio. {cc:2087 L'imprenditore è tenuto ad adottare nell'esercizio dell'impresa le misure che, secondo la particolarità del lavoro, l'esperienza e la tecnica, sono necessarie a tutelare l'integrità fisica e la personalità morale dei prestatori di lavoro}
+> D'estate molte Regioni vietano il lavoro all'aperto nelle ore più calde: controlla l'ordinanza. Se c'è un pericolo grave ci si può fermare.
+? temperature; orari; malori; ordinanza
+~ Lavoriamo in cantiere a quaranta gradi | In magazzino d'inverno si gela | Un collega è svenuto per il caldo | L'aria condizionata in ufficio è rotta da un mese | Possiamo fermarci se fa troppo caldo? | Raccogliamo pomodori sotto il sole alle due | La cucina del ristorante è un forno | Il capo non ci dà l'acqua
+@ ar_dati_gps_furgone | lavoro | GPS, badge e controlli elettronici sul lavoro
++ Gli strumenti che permettono di controllare a distanza si possono mettere solo per esigenze serie e con accordo sindacale o permesso dell'Ispettorato. {l300:4 possono essere impiegati esclusivamente per esigenze organizzative e produttive, per la sicurezza del lavoro e per la tutela del patrimonio aziendale e possono essere installati previo accordo collettivo}
++ I dati si possono usare contro il lavoratore solo se era stato informato. {l300:4 a condizione che sia data al lavoratore adeguata informazione delle modalità d'uso degli strumenti e di effettuazione dei controlli}
+> Chiedi l'informativa scritta e l'accordo: se non ci sono, segnala all'Ispettorato o al Garante.
+? informativa; tipo di strumento; contestazione
+~ Il furgone ha il GPS e il capo mi controlla | Mi contestano la pausa guardando il localizzatore | L'azienda vuole la mia impronta digitale per timbrare | Leggono le mie mail di lavoro | Mi controllano quanto tempo sto al computer | Hanno messo un programma che fa le foto allo schermo | Il badge registra quando vado in bagno | Possono usare i dati del GPS per licenziarmi?
+@ ar_patente_autista | lavoro | autista che perde la patente
++ Se la patente serve per lavorare e viene sospesa, il datore può sospendere il rapporto e, se dura troppo, licenziare. {cc:1464 può anche recedere dal contratto qualora non abbia un interesse apprezzabile all'adempimento parziale} {l604:3 da ragioni inerenti all'attività produttiva, all'organizzazione del lavoro e al regolare funzionamento di essa}
+> Chiedi subito se c'è un altro lavoro in azienda, le ferie arretrate o un permesso per guidare in certe ore. Avvisa il datore lo stesso giorno.
+? provvedimento; durata; mansioni; altre mansioni possibili
+~ Faccio il camionista e mi hanno sospeso la patente | Senza patente mi licenziano? | Guido l'autobus e ho perso i punti | Mi hanno ritirato la patente e sono un rappresentante | Il datore mi ha messo in aspettativa perché non posso guidare | Posso guidare solo per lavoro con la patente sospesa? | Sono autista e l'alcoltest era positivo | Quanto può aspettarmi la ditta senza patente?
+@ ar_condanna_lavoro | lavoro | condanna penale e posto di lavoro
++ Il datore privato può licenziare solo se il fatto rompe davvero la fiducia per quel lavoro. {cc:2119 una causa che non consenta la prosecuzione, anche provvisoria, del rapporto}
++ Prima dell'assunzione non può indagare su fatti che non contano per la mansione. {l300:8 su fatti non rilevanti ai fini della valutazione dell'attitudine professionale del lavoratore}
+> Per i dipendenti pubblici certe condanne fanno perdere il posto. Non dichiarare il falso: è peggio della condanna.
+? condanna; mansioni; che cosa ha chiesto il datore
+~ Ho una condanna, posso essere licenziato? | Mi chiedono il casellario per assumermi | Sono stato arrestato e l'azienda mi ha sospeso | Ho scritto che non ho precedenti ma non è vero | Lavoro in banca e sono indagato | Con la fedina sporca posso fare il vigilante? | Ho patteggiato e il Comune vuole licenziarmi | Il datore può chiedermi se ho processi in corso?
+@ ar_impresa_familiare | lavoro | lavorare nella ditta di famiglia senza paga
++ Il parente che lavora stabilmente nella ditta di famiglia ha diritto al mantenimento e a una parte degli utili. {cc:230bis ha diritto al mantenimento secondo la condizione patrimoniale della famiglia e partecipa agli utili dell'impresa familiare}
++ Dopo la sentenza della Corte costituzionale 148 del 2024 vale anche per chi convive. {cc:230bis presta in modo continuativo la sua attività di lavoro nella famiglia o nell'impresa familiare}
+> Quando si separa o la ditta si chiude, la parte va pagata. Raccogli prove di quanto hai lavorato.
+? ruolo; anni; utili; parentela
+~ Lavoro nel bar di mio marito da anni e non prendo niente | Ho aiutato mio padre in officina senza stipendio | Ci separiamo e ho lavorato nel suo negozio | La mia compagna lavora con me nell'azienda agricola | Mio suocero mi fa lavorare gratis | Che diritti ho nella ditta di mio fratello? | L'INPS dice che mia moglie lavora in nero nel mio negozio | Mio figlio lavora con me, devo assumerlo?
+@ ar_socio_lavoratore | lavoro | socio lavoratore di una cooperativa
++ Il socio che lavora ha diritto a una paga non inferiore a quella dei contratti collettivi. {l142_2001:3 non inferiore ai minimi previsti, per prestazioni analoghe, dalla contrattazione collettiva nazionale del settore}
+> Se la cooperativa ti esclude da socio perdi anche il lavoro: impugna tutte e due le cose, entro sessanta giorni.
+? atto di ammissione; buste paga; delibera di esclusione
+~ Sono socio di una cooperativa e mi pagano poco | La cooperativa mi ha escluso e non ho più lavoro | Ho versato una quota per lavorare in cooperativa | La cooperativa ha chiuso e non mi ha pagato | Mi trattengono i soldi della quota sociale | Lavoro in una cooperativa di pulizie senza ferie | Posso votare nell'assemblea della cooperativa? | Mi hanno fatto socio senza dirmelo
+@ ar_colf_convivente | lavoro | regole per colf e badanti che vivono in casa
++ Chi vive in casa ha diritto a vitto, alloggio e riposo, oltre alla paga. {cc:2242 Il prestatore di lavoro ammesso alla convivenza familiare ha diritto, oltre alla retribuzione in danaro, al vitto, all'alloggio e, per le infermità di breve durata, alla cura e all'assistenza medica}
+> Il contratto collettivo fissa cinquantaquattro ore a settimana per chi convive e un giorno e mezzo di riposo. L'assunzione si comunica all'INPS entro il giorno prima.
+? contratto; ore; buste paga; versamenti INPS
+~ Voglio assumere una badante, cosa devo fare? | La badante vive con noi, quante ore può lavorare? | Quanto costa mettere in regola una colf? | La badante vuole la domenica libera | La colf è malata, chi la paga? | Ho una donna delle pulizie due ore a settimana, devo assumerla? | La badante chiede gli straordinari della notte | Posso pagare la baby sitter con i voucher?

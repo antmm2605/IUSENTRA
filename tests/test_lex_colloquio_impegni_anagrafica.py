@@ -46,7 +46,8 @@ def agenda(monkeypatch):
 def test_impegni_della_prossima_settimana_uniscono_udienze_appuntamenti_e_scadenze(agenda, domanda):
     testo, fonte, stato = studio.resolve(domanda, {}, "")
     assert testo.startswith("La prossima settimana ha 1 udienza, 1 appuntamento e 1 scadenza.")
-    assert "Lunedì " in testo and "alle 09:30, udienza RG 101/2026, Tribunale di Prova" in testo
+    domenica = datetime.now(studio.db.ROME).weekday() == 6  # il lunedì dopo, detto di domenica, è «domani»
+    assert ("Domani " if domenica else "Lunedì ") in testo and "alle 09:30, udienza RG 101/2026, Tribunale di Prova" in testo
     assert "alle 16:00, Incontro con il cliente in Studio" in testo
     assert "scade deposito memoria per la pratica Rossi contro Bianchi, termine perentorio." in testo
     assert "notifica ricevuta" not in testo
@@ -120,6 +121,8 @@ def test_scadenza_senza_fascicolo_dice_cliente_e_ruolo_e_i_doppioni_si_uniscono(
     "senti mi ricordi un po cosa devo fare la settimana dopo",
     "che ho da fare la settimana che viene",
     "cosa abbiamo in programma la settimana successiva",
+    "chi devo chiamare la prossima settimana?",
+    "chi vedo la prossima settimana?",
 ])
 def test_cosa_devo_fare_la_settimana_dopo_e_la_prossima_settimana(agenda, domanda):
     testo, _, stato = studio.resolve(domanda, {}, "")

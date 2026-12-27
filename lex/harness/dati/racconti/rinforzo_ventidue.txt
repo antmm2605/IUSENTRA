@@ -1,0 +1,69 @@
+# Storie inventate: banca, contratti, obbligazioni, proprietà, pubblica amministrazione, tributi, strada, privacy, società.
+ban_conto_svuotato: Stamattina ho aperto l'app e mancavano quattromila euro | Hanno fatto tre bonifici dal mio conto e io dormivo | Con un messaggio finto mi hanno preso i risparmi
+ban_fideiussione: Ho firmato come garante per mio cognato e lui non paga | La banca vuole i soldi da me perché avevo garantito l'azienda | Posso togliermi da garante del prestito di mio figlio? | Avevo messo la firma per la ditta di mio marito e ora siamo separati
+ban_interessi_su_interessi: Sul conto mi calcolano gli interessi anche sugli interessi vecchi | Il fido cresce da solo ogni tre mesi | La banca somma gli interessi al debito e ci ricalcola sopra
+ban_interessi_usurari: Un signore mi ha prestato mille euro e ne vuole duemila dopo tre mesi | Pago il trenta per cento l'anno su un prestito | Il tasso del finanziamento mi sembra da strozzini | Mi hanno prestato dei soldi e ogni settimana vogliono cento euro
+ban_mutuo_non_pagato: Non pago le rate della casa da giugno e mi hanno chiamato | Dopo quante rate saltate la banca si prende la casa? | La banca minaccia di vendermi l'appartamento
+con_annullamento: Mi hanno fatto firmare raccontandomi una cosa non vera | Ho comprato un terreno e mi avevano giurato che era edificabile | Vorrei far cadere un contratto firmato perché mi hanno imbrogliato
+con_caparre: Chi ha dato la caparra e si tira indietro la perde? | Che differenza c'è fra acconto e caparra? | Mi deve ridare il doppio di quello che ho lasciato?
+con_comodato: Ho prestato il garage a un amico e non lo libera | Mio cugino abita gratis nel mio appartamento e lo rivoglio | Mi ha prestato il trattore, quando devo ridarglielo?
+con_diffida: Come faccio a sollecitare per iscritto uno che non mi paga? | Vorrei mandare una lettera ufficiale per farmi pagare | Che cosa scrivo nella raccomandata a chi non ha finito i lavori?
+con_donazione: Voglio regalare un appartamento a mia nipote | Per dare trentamila euro a mio figlio serve il notaio? | Mio padre vuole intestarmi il terreno senza farmi pagare
+con_firma_estorta: Mi hanno minacciato e ho firmato la cessione del negozio | Ho messo la firma perché avevano in mano le mie foto | Mi hanno obbligato con la forza a firmare una carta
+con_ipoteca_nascosta: Dopo il rogito ho scoperto che sulla casa c'era un debito del venditore | La banca del vecchio proprietario vuole pignorare la casa che ho comprato
+con_minorenne: Mia figlia di sedici anni ha firmato un abbonamento | Il ragazzo ha comprato un motorino da solo, vale? | Un diciassettenne può firmare un contratto con la palestra?
+con_nullo_o_annullabile: Che differenza c'è fra un contratto nullo e uno che si può annullare? | Il contratto non vale dall'inizio o lo devo far dichiarare? | Entro quanto posso far annullare un accordo?
+con_penale: Nel contratto c'è una multa di cinquemila euro se non finisco in tempo | La penale per disdire è più alta di quello che ho pagato | Quanto può essere alta una penale?
+con_preliminare: Abbiamo firmato il compromesso e lui non vuole più venire dal notaio | Che valore ha la carta firmata prima del rogito? | Il promesso venditore ha trovato uno che paga di più
+con_procura: Devo far firmare mio fratello al posto mio dal notaio | Sono all'estero e devo vendere la casa in Italia | Serve una delega per ritirare i documenti di mia madre?
+con_recesso_preliminare: Ho firmato il compromesso e non voglio più comprare | Posso uscire dal compromesso senza rimetterci tutto?
+obb_cessione_credito: Il mio finanziamento è passato a un'altra società | Posso vendere a qualcuno il credito che ho con un cliente?
+obb_interessi_mora: Quanto posso chiedere di interessi a chi mi paga in ritardo? | Mi chiedono gli interessi per tre settimane di ritardo | Il cliente ha pagato dopo sei mesi, mi spetta qualcosa in più?
+obb_prescrizione_debito: Dopo quanti anni un debito non si paga più? | Mi chiedono soldi di dodici anni fa | Avevo un credito del 2014, sono ancora in tempo? | Un vecchio fornitore si è svegliato dopo undici anni
+obb_prescrizione_decadenza: Che differenza c'è tra prescrizione e decadenza? | La decadenza si può interrompere? | Perché dicono che ho perso il diritto se non è passato tanto tempo?
+obb_recupero_credito: Un cliente mi deve settemila euro e non risponde più | Come faccio a farmi pagare una fattura vecchia? | Ho finito il lavoro da un anno e non ho visto un soldo | Mi devono dei soldi e continuano a rimandare
+obb_revocatoria: Il debitore ha regalato la casa alla figlia un mese prima della sentenza | Ha venduto tutto al cognato e a me non resta niente da pignorare | Ha messo i beni in un fondo per non pagarmi
+obb_solidale: Eravamo in due a firmare e la banca cerca solo me | Se uno dei debitori non paga devono pagare gli altri?
+gar_ipoteca: Che cosa rischio se metto la casa come garanzia? | Quanto dura un'ipoteca su un appartamento? | Mi chiedono di ipotecare il negozio per il prestito
+prop_abuso_del_vicino: Il vicino ha tirato su un piano senza permesso | Chi devo avvisare se il vicino costruisce di nascosto?
+prop_alberi_confine: I rami del pino del vicino entrano nel mio giardino | Ha piantato una siepe a mezzo metro dal muro | Le radici del suo fico mi alzano il pavimento | Posso tagliare i rami che sporgono da me?
+prop_distanze_costruzioni: A quanti metri dalla mia casa può costruire? | Il palazzo nuovo è a sei metri dalla mia finestra | Vuole fare un garage attaccato al mio muro
+prop_rumori_vicino: Quello di sopra suona la batteria fino a mezzanotte | Il condizionatore del vicino fa un rumore terribile | Dal forno accanto arriva un odore che non si respira
+prop_servitu: Posso pretendere il passaggio se il mio terreno è chiuso? | Passano sul mio vialetto da sempre e vorrei fermarli
+prop_usucapione_spiegata: Dopo quanti anni un terreno diventa mio? | Uso quel pezzo di giardino da venticinque anni | Che cosa vuol dire usucapire una casa?
+prop_usufrutto: Mia madre ha l'usufrutto e io la nuda proprietà, chi paga il tetto? | Chi ha l'usufrutto può affittare la casa? | Che cosa può fare chi ha solo la nuda proprietà?
+pa_accesso_atti: Vorrei vedere i documenti che il Comune ha su di me | L'ufficio non mi fa vedere la pratica del vicino | Come chiedo la copia di un permesso di costruire? | Mi negano le carte del concorso
+pa_cittadinanza: Vivo in Italia da undici anni, posso diventare italiano? | Ho chiesto la cittadinanza tre anni fa e non rispondono
+pa_concorso: All'orale hanno favorito un altro candidato | Una domanda del quiz aveva due risposte giuste
+pa_gara_appalto: La nostra ditta è arrivata seconda e il primo non aveva i requisiti | Ci hanno escluso dalla gara per una firma mancante | Voglio contestare chi ha vinto l'appalto della mensa
+pa_silenzio: Ho fatto domanda al Comune otto mesi fa e tutto tace | La Regione non mi risponde sul contributo | Se l'ufficio non dice niente vuol dire sì?
+trib_adesione: Vorrei mettermi d'accordo con l'Agenzia delle Entrate su un accertamento | Si può trattare sulla cifra che chiede il fisco? | Conviene fare l'adesione o andare dal giudice?
+trib_avviso_accertamento: L'Agenzia dice che nel 2021 ho guadagnato di più | Mi chiedono ventimila euro di tasse per un anno vecchio | Ho ricevuto un accertamento e non so da dove cominciare
+trib_fermo_auto: Mi hanno messo il fermo alla macchina per una cartella | Posso guidare un'auto con il fermo? | La macchina mi serve per lavorare e l'hanno bloccata per le tasse
+trib_ipoteca: Per quale somma il fisco può ipotecare la casa? | Mi avvisano che iscriveranno ipoteca fra trenta giorni
+trib_prescrizione: Una cartella del 2012 si paga ancora? | Dopo quanto tempo non si paga più il bollo? | Mi chiedono l'Irpef di tredici anni fa
+trib_rateizzazione: In quante rate si può dividere una cartella da trentamila euro? | Ho saltato delle rate con l'Agenzia Riscossione
+trib_richiesta_autotutela: L'Agenzia ha fatto un errore evidente, glielo faccio correggere? | Hanno scambiato me per un altro con lo stesso nome
+trib_definizione_agevolata: C'è un modo per pagare le cartelle senza sanzioni? | Ho sentito che si può chiudere con il fisco pagando meno | È uscita una nuova rottamazione delle cartelle?
+ricorso_tributario: Voglio andare dal giudice contro una tassa | Quanti giorni ho per fare causa al fisco? | Il Comune mi chiede l'Imu sbagliata e non vuole sentire ragioni
+risc_cartella_ricevuta: Mi è arrivata una cartella, che cosa devo fare? | È arrivata una cartella da duemila euro e non so di che cosa | Ho aperto la busta della riscossione e ho sessanta giorni
+cds_multa_contestare: La multa è sbagliata, la targa non è la mia | Come si fa ricorso contro una multa? | Il vigile ha scritto una via dove non ero
+cds_patente_ritirata: Quando mi ridanno la patente sospesa? | Senza patente non posso lavorare, c'è un permesso?
+cds_termini_multa: Quanti giorni ho per contestare la multa? | È passato un mese dalla multa, posso ancora fare ricorso? | La multa è di quaranta giorni fa, da chi vado?
+cds_verbale_tardivo: La multa è arrivata sei mesi dopo | Dopo quanto tempo una multa non vale più se arriva tardi? | L'infrazione è di gennaio e la busta è arrivata a luglio
+imm_foto_senza_consenso: La palestra usa la mia immagine per la pubblicità | Un amico ha messo online una mia foto in costume
+imm_permesso_espulsione: Mi hanno negato il rinnovo e devo andarmene | Ho ricevuto un no dalla questura, posso fare ricorso?
+priv_dati_cancellazione: Voglio che un sito cancelli i miei dati | Un'azienda ha i miei dati e non so come li ha avuti | Come faccio a sparire dalla loro banca dati?
+priv_telecamera_casa: Posso mettere una telecamera davanti al garage? | La telecamera di quello di fronte riprende il mio cortile
+priv_telefonate_pubblicita: Come fermo le chiamate dei call center? | Sono nel registro delle opposizioni e mi telefonano lo stesso
+soc_chiudere_srl: Voglio chiudere la società, da dove parto? | La nostra srl è ferma da due anni, come la chiudiamo? | Quanto ci vuole a chiudere una srl con dei debiti?
+soc_debiti_srl: Se la srl non paga, si prendono la mia casa? | Ho una srl con i debiti e sono socio al cinquanta | I creditori della società possono venire da me?
+soc_recesso_socio: Voglio uscire dalla società e farmi pagare la mia parte | Posso andarmene se gli altri soci cambiano tutto? | Quanto mi devono se lascio la srl?
+imp_crisi: La mia azienda non riesce più a pagare i fornitori | Ho una ditta con troppi debiti e vorrei salvarla | L'impresa è in difficoltà, che strade ci sono?
+imp_insinuazione_passivo: Il cliente è in liquidazione giudiziale e avanzo novemila euro
+espr_indennita: Per il terreno espropriato mi offrono una miseria | Quanto valuta il Comune il campo che mi prende? | Ho perso mezzo giardino per la strada nuova e mi danno poco
+edil_abuso_mio: Ho chiuso il portico senza chiedere niente a nessuno | Ho fatto un bagno in più senza permesso e ora vendo | Il Comune ha scoperto la mia tettoia
+edil_diniego_permesso: Mi hanno detto di no per ampliare la casa | Perché mi negano il permesso se il vicino l'ha avuto?
+edil_sanatoria: Posso mettere in regola una stanza fatta senza permesso? | Quanto costa sanare un abuso? | Vorrei vendere ma c'è una finestra non dichiarata
+ind_marchio_copiato: Vendono borse con il mio marchio | Un sito usa il logo che ho registrato | Una ditta cinese copia il mio disegno
+pro_notaio_rifiuto: Il notaio non vuole farmi l'atto | Il notaio dice che non può rogitare | Tre notai mi hanno detto di no per la stessa vendita

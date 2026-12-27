@@ -1,0 +1,79 @@
+impugnazione_licenziamento: Mi hanno licenziato e secondo me è ingiusto | L'azienda mi ha mandato la lettera di licenziamento | Vogliamo contestare il licenziamento del nostro assistito | Dopo vent'anni mi hanno messo alla porta | Il dipendente licenziato vuole fare causa
+lav_ferie: Il capo non mi dà mai le ferie | Mi hanno negato le vacanze ad agosto | Ho quaranta giorni di ferie arretrate | Possono obbligarmi a prendere ferie quando vogliono loro?
+lav_giusta_causa: Mi hanno cacciato in tronco senza preavviso | Che differenza c'è fra giusta causa e giustificato motivo? | L'azienda dice che chiude il reparto e mi licenzia | Quando si può licenziare un dipendente sul momento?
+lav_in_nero: Lavoro senza contratto da due anni | Il ristorante mi pagava in contanti senza mettermi in regola | Mi hanno fatto lavorare in cantiere senza assumermi | Mia madre ha fatto la domestica senza contratto
+lav_infortunio: Mi sono tagliato una mano con la macchina in fabbrica | Sono caduto dall'impalcatura mentre lavoravo | Mi sono fatto male in magazzino e l'azienda dice che è colpa mia | Ho avuto un incidente andando al lavoro
+lav_licenziamento_gravidanza: Aspetto un bambino e mi hanno mandato via | Ho detto che sono incinta e il giorno dopo mi hanno licenziata | Si può licenziare una donna in maternità?
+lav_licenziamento_malattia: Sono stato troppo tempo malato e mi hanno licenziato | Un mio dipendente è assente per malattia di continuo, posso licenziarlo? | Le assenze ripetute del lavoratore giustificano il licenziamento? | L'impiegato si ammala sempre a ridosso del weekend
+lav_mansioni_trasferimento: Vogliono mandarmi a lavorare in un'altra città | Mi hanno spostato in un reparto dove faccio lavori più bassi | Da impiegato mi hanno messo a fare le pulizie | Possono cambiarmi sede da un giorno all'altro?
+lav_mobbing: I colleghi mi isolano e il capo mi umilia davanti a tutti | In ufficio mi trattano male tutti i giorni | Mi hanno tolto ogni compito e mi lasciano solo | Il direttore mi urla contro e non dormo più
+lav_preavviso_dimissioni: Quanto preavviso devo dare se me ne vado? | Voglio cambiare lavoro subito, posso andarmene domani? | Se non faccio il preavviso cosa mi tolgono?
+lav_sanzione_disciplinare: Ho ricevuto una lettera di richiamo | Mi hanno sospeso tre giorni senza paga | Mi accusano di essere arrivato tardi e vogliono punirmi | Come rispondo a una contestazione dell'azienda?
+lav_stipendio_non_pagato: Non prendo lo stipendio da tre mesi | Il titolare rimanda sempre il pagamento della busta paga | L'azienda mi paga in ritardo e a pezzi | Il lavoratore vanta mensilità arretrate
+lav_tfr: L'azienda non mi ha dato la liquidazione | Quanto mi spetta di TFR? | Mi sono licenziato e non ho visto il trattamento di fine rapporto | Entro quando devono pagarmi il TFR?
+prev_atp_obbligatorio: Il medico dell'INPS dice che non sono invalido, come vado in tribunale? | Serve il ricorso con la perizia per l'invalidità?
+prev_ricorso_amministrativo: L'INPS mi ha respinto la domanda | A chi faccio ricorso contro una decisione dell'INPS? | La pensione mi è stata negata
+vl_appalto_solidale: La cooperativa non mi paga, posso chiedere all'azienda dove lavoravo? | Ditta in subappalto sparita, il committente risponde degli stipendi?
+vl_apprendistato: Sono apprendista e vogliono mandarmi via alla fine | Quanto dura l'apprendistato? | L'apprendista può essere licenziato?
+vl_comporto: Quanti giorni di malattia posso fare prima di essere licenziato? | Sto finendo i giorni di malattia | Quando si supera il periodo di comporto?
+vl_conciliazione: L'azienda mi propone un accordo all'ispettorato | Conviene conciliare o fare causa di lavoro? | Mi hanno convocato per una conciliazione
+vl_contestazione: Come deve essere fatta la lettera di contestazione al dipendente? | Quanti giorni ho per rispondere all'azienda?
+vl_contratto_termine: Mi rinnovano ogni sei mesi da anni | Quante volte si può rinnovare un contratto a scadenza? | Il mio contratto finisce e non so se mi confermano | Da cinque anni solo contratti a tempo, mi devono assumere?
+vl_controlli: Il capo ha messo le telecamere in ufficio | Il datore può leggere la mia posta aziendale? | Mi controllano il computer mentre lavoro | L'azienda mi segue con il GPS del furgone
+vl_dimissioni: Vogliono che firmi un foglio di dimissioni senza data | Come si danno le dimissioni? | Mi costringono a licenziarmi
+vl_ferie: Quanti giorni di ferie spettano all'anno? | Le ferie non godute si pagano?
+vl_impugna_licenziamento: Quanti giorni ho per contestare il licenziamento? | Mi hanno licenziato due mesi fa, sono ancora in tempo?
+vl_lavoro_agile: Il capo mi vuole di nuovo in ufficio tutti i giorni | Ho diritto a lavorare da casa? | Possono togliermi lo smart working?
+vl_licenziamento_collettivo: La fabbrica chiude e licenziano tutti | Mandano a casa cinquanta persone, che procedura serve?
+vl_mansioni: Faccio il lavoro di un superiore senza essere pagato di più | Mi hanno abbassato di livello | Da responsabile a centralinista, è legale?
+vl_maternita: Quando inizia la maternità? | Posso stare a casa dopo il parto e per quanto? | Quanto prendo durante il congedo parentale? | L'azienda mi nega il congedo per mia figlia
+vl_naspi: Mi sono dimessa perché non prendevo lo stipendio, prendo la disoccupazione? | Come si chiede la disoccupazione? | Quanto dura la NASpI? | Ho perso il posto, cosa mi dà l'INPS?
+vl_non_concorrenza: Non posso lavorare per un concorrente dopo le dimissioni? | Ho firmato un patto che mi vieta di fare lo stesso mestiere
+vl_part_time: Vogliono ridurmi l'orario | Posso chiedere il part time dopo il bambino? | Mi fanno lavorare più ore del mio part time
+vl_permessi_104: Assisto mia madre disabile, quanti giorni ho? | L'azienda mi contesta i permessi per mio padre invalido | Posso usare la 104 per mio fratello?
+vl_preavviso: Quanto dura il preavviso? | Cosa succede se il datore non rispetta il preavviso?
+vl_prova: Mi hanno assunta e dopo due settimane mandata via | Il periodo di prova non era scritto nel contratto | Possono lasciarmi a casa durante la prova senza motivo?
+vl_straordinario: Faccio dieci ore in più a settimana e non le vedo in busta | Mi obbligano a restare oltre l'orario | Resto sempre fino a tardi gratis
+vl_subordinato_autonomo: Ho la partita IVA ma lavoro solo per loro con orari fissi | Mi fanno fatturare ma sono un dipendente a tutti gli effetti | Sono un rider, sono dipendente?
+vl_trasferimento: Quando può il datore trasferire un lavoratore? | Il dipendente rifiuta di spostarsi nella nuova sede
+vl_trasferimento_azienda: L'azienda è stata venduta, che fine fa il mio contratto? | Cambia il padrone, perdo l'anzianità?
+vl_verbale_inps: L'INPS dice che non ho versato i contributi dei dipendenti | Mi chiedono contributi arretrati con un verbale | Avviso di addebito per contributi, come mi oppongo?
+vq_congedo_padre: Sta per nascere mio figlio, quanti giorni posso stare a casa? | Il papà ha diritto a dei giorni pagati?
+vq_controllo_malattia: Il medico fiscale è venuto e non ero in casa | In quali orari devo farmi trovare se sono malato? | Il datore mi ha mandato l'investigatore durante la malattia
+vq_figlio_malato: Il bambino ha la febbre, posso restare a casa dal lavoro? | Quanti giorni spettano se si ammala mio figlio?
+vq_indennita_licenziamento: Se vinco la causa di licenziamento quanto prendo? | Mi reintegrano o mi danno dei soldi?
+vq_malattia_professionale: Mi sono rovinato la schiena a forza di scaricare | Ho perso l'udito lavorando in officina | Ha respirato amianto per anni e adesso è malato
+vq_naspi_indebita: L'INPS rivuole la disoccupazione che mi ha dato | Devo restituire la NASpI perché ho aperto partita IVA?
+vq_pausa_lavoro: Faccio otto ore senza potermi fermare | Quanto dura la pausa pranzo per legge?
+vq_revoca_invalidita: Mi hanno tolto l'accompagnamento a mia madre | Alla visita di revisione mi hanno abbassato la percentuale | La commissione dice che sono guarito ma non è vero | Mi hanno respinto la domanda di invalidità
+vq_sciopero: Posso essere punito se faccio sciopero? | Il datore mi ha tolto la paga perché ho scioperato
+vq_tredicesima: Non mi hanno dato la tredicesima | Chi ha diritto alla tredicesima?
+vq_whistleblowing: In azienda fanno fatture false, posso segnalarlo senza rischiare? | Voglio denunciare irregolarità del mio ufficio in modo anonimo
+vs_dimissioni_ripensate: Ho dato le dimissioni di getto e me ne sono pentito | Posso ritirare le dimissioni di ieri?
+vs_dipendente_sparito: Il mio operaio non viene più e non risponde | Un'impiegata è assente da tre settimane senza dire niente
+vs_ispezione_lavoro: Sono venuti gli ispettori nel mio locale | L'ispettorato ha trovato un ragazzo non assunto
+vs_lavori_usuranti: Ho fatto trent'anni di turni di notte, vado in pensione prima? | Lavoro in miniera, ho agevolazioni per la pensione?
+vs_lavoro_domenica: Mi obbligano a lavorare tutte le domeniche | Posso rifiutarmi di lavorare a Natale?
+vs_licenziata_matrimonio: Mi sono sposata e dopo un mese mi hanno licenziata
+vs_licenziato_malato: Ero in malattia e mi è arrivato il licenziamento | Mi hanno mandato via mentre ero ricoverato
+vs_licenziato_messaggio: Mi hanno licenziato con un WhatsApp | Il titolare mi ha detto a voce di non tornare
+vs_messaggi_notte: Il capo mi scrive su WhatsApp alle undici di sera | Devo rispondere al telefono di lavoro nei festivi?
+vs_molestie_lavoro: Il mio capo mi mette le mani addosso | Un collega mi fa avances e battute pesanti | Il superiore ha cercato di baciarmi in ufficio | In azienda un responsabile mi ha palpeggiata e temo di perdere il posto
+vs_morte_lavoro: Mio marito è morto in cantiere | Mio figlio è rimasto schiacciato da un muletto sul lavoro
+vs_paga_diversa: La mia collega fa le stesse cose e prende di più | Guadagno meno dei colleghi uomini
+vs_pensione_sbagliata: La mia pensione è più bassa di quello che doveva essere | L'INPS non ha contato alcuni anni di lavoro | Mancano dei contributi nel mio estratto conto
+vs_punito_sindacato: Da quando sono delegato sindacale mi danno i turni peggiori | Mi hanno spostato perché mi sono iscritto al sindacato
+vs_rinuncia_firmata: Mi hanno fatto firmare che non pretendo più niente | Ho firmato una liberatoria all'azienda, posso ripensarci?
+vs_tfr_badante: La badante chiede la liquidazione | Quanto devo alla colf quando finisce il rapporto?
+vj_colf_preavviso: Vorrei licenziare la donna delle pulizie | Quanti giorni di preavviso devo dare alla badante? | La mamma è morta, come chiudo il rapporto con la badante?
+vw_contratto_progetto: Mi offrono una collaborazione coordinata, è legale? | Esistono ancora i contratti a progetto?
+vw_pensione_anticipata: Quando posso andare in pensione? | Ho quarantuno anni di contributi, posso smettere? | A che età si va in pensione?
+vy_lavoro_chiamata: Mi chiamano solo quando serve, che contratto è? | Il lavoratore a chiamata può rifiutare?
+vy_vertenza: Come si apre una vertenza contro il datore? | Vado al sindacato o dall'avvocato per una causa di lavoro?
+vz_cassa_integrazione: L'azienda mi ha messo in cassa integrazione | Quanto prendo in cassa integrazione?
+vz_conciliazione: È obbligatorio tentare un accordo prima della causa di lavoro?
+vz_datore_fallito: La ditta è fallita e non ho preso gli ultimi stipendi | Chi mi paga il TFR se l'azienda non c'è più?
+vz_indebito_inps: L'INPS vuole indietro dei soldi della pensione | Mi trattengono una somma perché dicono che ho preso troppo
+vz_invalidita_civile: Come si chiede l'invalidità? | Mia nonna non cammina più, può avere l'accompagnamento? | Che percentuale serve per l'assegno di invalidità?
+vw_assegno_inclusione: Mi hanno sospeso il reddito di cittadinanza | Chi ha diritto all'assegno di inclusione?
+vq_reddito_liberta: Una donna uscita dalla violenza può avere un aiuto economico?

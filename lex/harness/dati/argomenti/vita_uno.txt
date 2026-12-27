@@ -1,0 +1,108 @@
+# Vita di tutti i giorni, sport, scuola, animali, rete: temi non coperti (26/12/2026).
+@ ar_sport_infortunio | danni | infortunio durante lo sport
++ Chi fa sport accetta i rischi normali del gioco; paga i danni chi va oltre, per esempio con violenza gratuita. {cc:2043 Qualunque fatto doloso o colposo, che cagiona ad altri un danno ingiusto}
++ La società o la palestra risponde se il campo o gli attrezzi non erano sicuri. {cc:2051 Ciascuno è responsabile del danno cagionato dalle cose che ha in custodia, salvo che provi il caso fortuito}
+> Fai denuncia all'assicurazione della federazione entro il termine scritto sulla tessera, spesso trenta giorni.
+? referto; tessera; gara o allenamento; stato del campo
+~ Mi sono rotto il ginocchio in una partita di calcetto | Un avversario mi ha dato un pugno in campo | Mio figlio si è fatto male all'allenamento | L'attrezzo della palestra si è rotto e sono caduto | Mi sono fatto male a sciare per colpa di uno che mi è venuto addosso | L'istruttore mi ha fatto fare un esercizio pericoloso | La società sportiva non aveva l'assicurazione | A padel la pallina mi ha colpito l'occhio
+@ ar_sci_pista | danni | incidente sulle piste da sci
++ Chi scia deve avere un'assicurazione per i danni agli altri e tenere una condotta prudente. {dlgs40_2021:30 deve possedere una assicurazione in corso di validità}
++ Nello scontro fra sciatori si presume la colpa di tutti e due, salvo prova contraria. {dlgs40_2021:28 si presume, fino a prova contraria, che ciascuno di essi abbia concorso ugualmente a produrre i danni eventualmente occorsi}
+> Chiama il soccorso piste: fanno un verbale. Prendi nome, assicurazione e testimoni.
+? verbale del soccorso; assicurazioni; testimoni
+~ Mi sono scontrato con un altro sciatore | Uno snowboardista mi ha travolto e se n'è andato | La pista era ghiacciata e senza protezioni | Mio figlio è caduto dalla seggiovia | Serve l'assicurazione per sciare? | Il casco è obbligatorio sulla neve? | Mi hanno chiesto i danni per un incidente sugli sci | Sono finito contro un palo non protetto
+@ ar_piscina_annegamento | danni | incidente in piscina o in spiaggia
++ Il gestore deve tenere sicuri vasca, spiaggia e servizi e risponde di chi si fa male per una mancanza. {cc:2051 Ciascuno è responsabile del danno cagionato dalle cose che ha in custodia, salvo che provi il caso fortuito}
+> Chiedi il nome del bagnino in servizio e fai segnare l'accaduto sul registro; fotografa subito il punto.
+? luogo; bagnino; cartelli; referto
+~ Sono scivolato sul bordo della piscina | Mio figlio stava per annegare e il bagnino non c'era | In spiaggia l'ombrellone mi ha colpito in testa | Mi sono tagliato il piede nello stabilimento balneare | L'albergo aveva la piscina senza bagnino | Una moto d'acqua mi ha investito mentre nuotavo | Mi hanno rubato la borsa sotto l'ombrellone | Lo scivolo dell'acquapark mi ha ferito
+@ ar_giostra_parco | danni | incidente su giostre, gonfiabili o in un parco divertimenti
++ Chi svolge un'attività pericolosa paga i danni se non prova di aver fatto tutto il possibile per evitarli. {cc:2050 Chiunque cagiona danno ad altri nello svolgimento di un'attività pericolosa, per sua natura o per la natura dei mezzi adoperati, è tenuto al risarcimento, se non prova di avere adottato tutte le misure idonee a evitare il danno}
+> Conserva il biglietto e chiedi che venga chiamata la polizia locale: controllano i permessi e il collaudo.
+? biglietto; foto; testimoni; referto
+~ Mia figlia è caduta dal gonfiabile | La giostra si è fermata di colpo e mi sono fatto male | Alle montagne russe mi sono fatto male al collo | Il trenino del luna park ha urtato mio figlio | Il tappeto elastico era rotto | Il parco avventura mi ha dato un'imbracatura rotta | Alla festa di paese è esploso un fuoco d'artificio vicino a me | Chi paga se un bambino si fa male alle giostre?
+@ ar_biglietto_lotteria | contratti | vincita alla lotteria o al gratta e vinci
++ Chi gioca insieme divide la vincita secondo gli accordi, che si possono provare anche con testimoni e messaggi. {cc:1372 Il contratto ha forza di legge tra le parti}
+> Firma il biglietto e fai subito una foto, davanti e dietro. I premi hanno scadenze brevi per essere incassati.
+? biglietto; accordo fra giocatori; data della vincita
+~ Ho vinto con un biglietto comprato insieme ai colleghi | Il tabaccaio si è tenuto il mio gratta e vinci vincente | Mio cognato ha incassato la vincita e non la divide | Ho perso il biglietto della lotteria che aveva vinto | Il biglietto è strappato e non mi pagano | Devo dividere la vincita con mia moglie? | Il centro scommesse rifiuta di pagarmi la giocata vincente | Quanto tempo ho per riscuotere un premio?
+@ ar_animale_smarrito | animali | animale trovato o smarrito
++ Chi trova un animale di un altro deve avvisare il proprietario, o il sindaco; se nessuno lo chiede entro venti giorni diventa suo. {cc:925 Gli animali mansuefatti possono essere inseguiti dal proprietario nel fondo altrui, salvo il diritto del proprietario del fondo} {cc:925 Essi appartengono a chi se ne è impossessato, se non sono reclamati entro venti giorni da quando il proprietario ha avuto conoscenza del luogo dove si trovano}
+> Per cani e gatti chiama la polizia locale o l'ASL: leggono il microchip. Tenersi un cane con il padrone può essere reato.
+? microchip; luogo; annunci
+~ Ho trovato un cane senza padrone | Una signora ha preso il mio gatto e non me lo ridà | Il mio cane è scappato e l'ha preso un canile | Posso tenere il cane che ho trovato per strada? | Il pappagallo è volato dal vicino e lui lo tiene | Ho perso il cane e chi l'ha trovato vuole dei soldi | Un gatto randagio vive nel mio giardino | Il microchip è ancora intestato al vecchio padrone
+@ ar_colonia_felina | animali | gatti della colonia e chi dà loro da mangiare
++ I gatti che vivono liberi sono protetti e nessuno può cacciarli dal posto dove stanno. {l281_1991:2 È vietato a chiunque maltrattare i gatti che vivono in libertà} {l281_1991:2 I gatti che vivono in libertà sono sterilizzati dall'autorità sanitaria competente per territorio e riammessi nel loro gruppo}
+> Chi li cura può farsi registrare come referente della colonia presso l'ASL. Deve tenere pulito: lo sporco si può contestare.
+? luogo; ASL; lamentele
+~ Do da mangiare ai gatti del cortile e i vicini si lamentano | L'amministratore vuole togliere i gatti dal condominio | Una vicina riempie il cortile di ciotole | Hanno portato via i gatti della colonia | Posso vietare di nutrire i gatti nel giardino comune? | I gatti sporcano la mia macchina | Come si registra una colonia di gatti? | Il Comune vuole spostare la colonia felina
+@ ar_cane_regole | animali | regole per portare il cane in giro
++ Il proprietario risponde sempre dei danni del suo cane, anche se era scappato. {cc:2052 Il proprietario di un animale o chi se ne serve per il tempo in cui lo ha in uso, è responsabile dei danni cagionati dall'animale, sia che fosse sotto la sua custodia, sia che fosse smarrito o fuggito, salvo che provi il caso fortuito}
++ Lasciarlo libero senza cautele, se è pericoloso, è punito con una sanzione. {cp:672 Chiunque lascia liberi, o non custodisce con le debite cautele, animali pericolosi da lui posseduti}
+> Guinzaglio e raccolta degli escrementi sono obblighi del Comune: controlla il regolamento della tua città.
+? regolamento comunale; verbale; assicurazione del cane
+~ Mi hanno multato perché il cane era senza guinzaglio | Il mio cane può entrare in spiaggia? | Non mi fanno entrare al ristorante con il cane | La museruola è obbligatoria? | Il cane è salito sul treno e mi hanno fatto scendere | Mi hanno fatto la multa per gli escrementi | Il cane del vicino gira libero nel condominio | Posso portare il cane in ospedale da mia madre?
+@ ar_autonoleggio_bici | contratti | cosa prestata e restituita rotta
++ Chi riceve una cosa in prestito deve custodirla con cura e restituirla; se la rovina per colpa sua la paga. {cc:1804 Il comodatario è tenuto a custodire e a conservare la cosa con la diligenza del buon padre di famiglia}
++ Chi l'ha prestata può richiederla alla scadenza o, se non c'era un termine, subito. {cc:1809 Il comodatario è obbligato a restituire la cosa alla scadenza del termine convenuto} {cc:1810 il comodatario è tenuto a restituirla non appena il comodante la richiede}
+> Mandagli un messaggio con una data per la restituzione: serve come prova.
+? messaggi; stato della cosa; valore
+~ Ho prestato la bici a un amico e me l'ha ridata rotta | Mio cugino non mi restituisce il trapano | Ho prestato la macchina e ha preso una multa | Una collega ha perso la collana che le avevo prestato | Ho dato la casa in uso gratuito a mio nipote e non esce | Ho rotto il computer che mi avevano prestato | Mi hanno prestato un'attrezzatura e me l'hanno rubata | Come mi faccio ridare le cose dalla mia ex?
+@ ar_ricetta_farmacia | salute | errore del farmacista
++ Il farmacista risponde se dà il farmaco o la dose sbagliata. {cc:2043 Qualunque fatto doloso o colposo, che cagiona ad altri un danno ingiusto} {cc:1176 la diligenza deve valutarsi con riguardo alla natura dell'attività esercitata}
+> Tieni scatola, scontrino e ricetta, vai dal medico e fatti certificare gli effetti.
+? ricetta; scatola; scontrino; certificato medico
+~ In farmacia mi hanno dato la medicina sbagliata | Il farmacista ha letto male la ricetta | Mi hanno venduto un farmaco scaduto | Mio figlio ha preso una dose doppia per colpa della farmacia | Il farmacista non mi vuole dare la pillola | La crema fatta in farmacia mi ha bruciato la pelle | La farmacia rifiuta la ricetta di un altro Paese | Mi hanno dato un farmaco a cui sono allergica
+@ ar_dentista_estero | salute | cure all'estero e rimborso
++ Nell'Unione europea si può essere curati all'estero e farsi rimborsare quanto sarebbe costato in Italia; per ricoveri e cure costose serve prima l'autorizzazione dell'ASL. {dlgs38_2014:9 è sottoposto ad autorizzazione preventiva esclusivamente per i casi previsti dal presente articolo}
+> Chiedi all'ASL prima di partire: la domanda di rimborso va fatta entro sessanta giorni dalla cura, con le fatture tradotte.
+? Paese; preventivo; prescrizione; fatture
+~ Voglio operarmi in Germania, mi rimborsano? | Ho fatto i denti in Croazia e si sono rotti | L'ASL non rimborsa la cura fatta in Francia | Sono stato male in vacanza in Spagna e ho pagato l'ospedale | La tessera sanitaria vale all'estero? | Mio figlio ha una malattia rara e il centro è in Svizzera | Devo chiedere il permesso per curarmi fuori dall'Italia? | Mi sono fatto operare in Turchia ed è andata male
+@ ar_donazione_organi | salute | donare gli organi o il corpo
++ Ognuno può dire in vita se vuole donare gli organi; se non lo ha detto, i familiari possono opporsi. {l91_1999:23 salvo che il soggetto abbia esplicitamente negato il proprio assenso}
+> Si può dichiarare in Comune, all'ASL o con un foglio firmato da tenere con i documenti. Si può cambiare idea in ogni momento.
+? dichiarazione; familiari
+~ Voglio donare gli organi, come faccio? | I medici chiedono gli organi di mio fratello in coma | Mio marito non voleva donare ma sulla carta c'è scritto sì | Posso donare un rene a mia sorella? | Si può donare il corpo alla scienza? | Ho cambiato idea sulla donazione degli organi | Decidono i genitori se il figlio è morto? | In Comune mi hanno chiesto degli organi per la carta d'identità
+@ ar_scuola_espulso | scuola | voti, note e compiti: contestare la scuola
++ I voti sono decisi dai professori; si possono contestare solo se è stata violata una regola o non c'è motivazione. {l241:3 Ogni provvedimento amministrativo} {dpr249:4 I provvedimenti disciplinari hanno finalità educativa}
+> Chiedi per iscritto di vedere il compito e i criteri di voto: la scuola deve mostrarli. Prima parla con il dirigente.
+? compiti; criteri; comunicazioni della scuola
+~ La professoressa ha messo un voto ingiusto a mio figlio | Non mi fanno vedere il compito corretto | Mio figlio ha preso una nota per una cosa non sua | Il voto della maturità è troppo basso | La maestra umilia mio figlio davanti a tutti | Troppi compiti a casa, posso protestare? | Il professore ha sequestrato il telefono a mia figlia | Hanno perso il compito di mio figlio
+@ ar_universita_esame | scuola | problemi all'università
++ Contro una decisione ingiusta dell'università si fa ricorso al TAR entro sessanta giorni. {cpa:29 termine di decadenza di sessanta giorni}
++ Si possono chiedere i documenti: compiti, verbali e graduatorie. {l241:22 il diritto degli interessati di prendere visione e di estrarre copia di documenti amministrativi}
+> Prima prova con il garante degli studenti. Per la borsa di studio conta la data scritta nel bando.
+? decisione; bando; mail del docente
+~ Non mi fanno laureare per un esame non registrato | Mi hanno tolto la borsa di studio | Il professore mi ha bocciato senza motivo | Mi accusano di aver copiato la tesi | Non mi riconoscono gli esami fatti in un'altra università | Ho perso il test di medicina per un errore del computer | Devo restituire la borsa di studio? | L'università mi chiede tasse di anni in cui non studiavo
+@ ar_titolo_estero | scuola | far riconoscere un titolo di studio estero
++ Per lavorare in una professione regolata serve il riconoscimento del Ministero. {dlgs206_2007:16 Ai fini del riconoscimento professionale come disciplinato dal presente titolo}
+> Servono il titolo tradotto e una dichiarazione di valore o equivalente. Se il Ministero non risponde nei termini si può andare dal giudice.
+? titolo; Paese; professione; domanda
+~ Ho una laurea in medicina presa in Argentina | La mia laurea estera vale in Italia? | Sono infermiera rumena e voglio lavorare qui | Il Ministero non risponde sulla mia abilitazione spagnola | Ho il diploma ucraino, posso iscrivermi all'università? | Come faccio valere il mio titolo di avvocato preso in Francia? | Ho fatto il sostegno in Romania e non me lo riconoscono | Devo rifare gli esami per esercitare in Italia?
+@ ar_associazione_soldi | persone e patrimonio | problemi in un'associazione o in una società sportiva
++ Per i debiti di un'associazione non riconosciuta rispondono anche le persone che hanno agito per lei. {cc:38 Delle obbligazioni stesse rispondono anche personalmente e solidalmente le persone che hanno agito in nome e per conto dell'associazione}
+> Il presidente deve presentare i conti ogni anno: ogni socio può chiederli. Per l'esclusione di un socio c'è il ricorso al giudice entro sei mesi.
+? statuto; verbali; conti; chi ha firmato
+~ Il presidente dell'associazione ha preso i soldi delle quote | Sono presidente di una squadra e mi arrivano i debiti | Il circolo non mostra i conti ai soci | Ho firmato un contratto per l'associazione e ora vogliono i soldi da me | Come si chiude un'associazione? | La pro loco non fa mai l'assemblea | Hanno cambiato lo statuto senza dirci niente | L'associazione deve pagare le tasse?
+@ ar_beneficenza_finta | consumatori | raccolta di fondi o beneficenza sospetta
++ Chi raccoglie soldi per una causa inventata commette truffa. {cp:640 con artifizi o raggiri, inducendo taluno in errore}
++ Gli enti seri sono scritti nel Registro unico del Terzo settore e devono far vedere i conti delle raccolte. {dlgs117_2017:7 il complesso delle attività ed iniziative poste in essere da un ente del Terzo settore al fine di finanziare le proprie attività di interesse generale}
+> Cerca il nome dell'ente nel registro prima di dare soldi; paga con mezzi tracciabili.
+? nome dell'ente; pagamenti; volantino
+~ Ho donato a una raccolta fondi che era falsa | Un ragazzo per strada chiede firme e soldi contro la droga | Hanno raccolto soldi per mio figlio malato e non ce li danno | Mi addebitano ogni mese una donazione | Come controllo se un'associazione è vera? | Ho dato l'IBAN per una donazione e ora prelevano di più | Usano la foto di mia figlia per chiedere soldi | Voglio disdire l'adozione a distanza
+@ ar_eredi_social_gruppo | privacy | condominio, scuola o lavoro che mettono i miei dati in mostra
++ I dati personali si possono usare solo per uno scopo preciso e nella misura necessaria. {gdpr:5 adeguati, pertinenti e limitati a quanto necessario rispetto alle finalità per le quali sono trattati}
+> Chi li espone deve toglierli subito: scrivi una mail, poi reclamo al Garante.
+? foto dell'avviso; chi lo ha messo; data
+~ L'amministratore ha appeso i nomi di chi non paga | La scuola ha messo i voti di tutti sul gruppo | Il datore ha scritto in bacheca chi è malato | Hanno mandato la mia busta paga a tutti i colleghi | Il medico ha lasciato la mia cartella in sala d'attesa | Il Comune ha pubblicato online il mio indirizzo | Mi hanno aggiunto a un gruppo con il mio numero senza chiedere | Hanno messo la lista dei morosi nell'ascensore
+@ ar_dati_rubati_azienda | privacy | dati rubati a un sito o a un'azienda
++ L'azienda deve avvisare il Garante entro settantadue ore e, se il rischio è alto, anche le persone. {gdpr:33 entro 72 ore dal momento in cui ne è venuto a conoscenza} {gdpr:34 comunica la violazione all'interessato senza ingiustificato ritardo}
++ Chi ha avuto un danno può chiedere il risarcimento. {gdpr:82 Chiunque subisca un danno materiale o immateriale causato da una violazione del presente regolamento ha il diritto di ottenere il risarcimento del danno}
+> Cambia subito le password e controlla i conti. Chiedi all'azienda quali tuoi dati sono usciti.
+? avviso ricevuto; azienda; conseguenze
+~ Mi hanno scritto che i miei dati sono stati rubati | Gli hacker sono entrati nel sito dove compravo | La mia mail e la password sono in rete | L'ospedale è stato attaccato e hanno preso i miei esami | Ho subito un attacco informatico in azienda, che devo fare? | I dati dei miei clienti sono finiti online | Posso chiedere i danni per il furto dei dati? | La mia banca ha perso i miei dati
+@ ar_curriculum_foto | lavoro | falso lavoro o annuncio di lavoro truffa
++ Chi chiede soldi per dare un lavoro commette un illecito: cercare lavoro è gratis per il lavoratore. {dlgs276:11 è fatto divieto ai soggetti autorizzati o accreditati di esigere o comunque di percepire, direttamente o indirettamente, compensi dal lavoratore}
+> Non mandare documenti e IBAN prima di un colloquio vero. Se ti chiedono di ricevere e girare soldi, fermati: è riciclaggio.
+? annuncio; messaggi; pagamenti; documenti mandati
+~ Mi chiedono cento euro per iniziare a lavorare | L'annuncio di lavoro era una truffa | Ho mandato la carta d'identità per un lavoro finto | Mi fanno ricevere bonifici e girarli a un altro | L'agenzia mi ha fatto pagare un corso obbligatorio per assumermi | Mi hanno fatto lavorare una settimana gratis in prova | Mi offrono lavoro su WhatsApp mettendo like | Ho pagato per un posto fisso e sono spariti

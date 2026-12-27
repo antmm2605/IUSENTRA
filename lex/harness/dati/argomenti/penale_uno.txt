@@ -1,0 +1,143 @@
+# Reati e processo penale visti da chi li subisce o ne è accusato, primo lotto (26/12/2026).
+@ ar_telecamera_nascosta | penale | telecamera nascosta in bagno, spogliatoio o camera
++ È un reato: chi si procura di nascosto immagini della vita privata in casa d'altri o in un luogo privato è punito con la reclusione. {cp:615bis mediante l'uso di strumenti di ripresa visiva o sonora, si procura indebitamente notizie o immagini attinenti alla vita privata} {cp:615bis reclusione da sei mesi a quattro anni}
++ Serve la querela di chi è stato ripreso, entro tre mesi da quando lo ha saputo. {cp:615bis punibili a querela della persona offesa} {cp:124 decorsi tre mesi dal giorno della notizia del fatto}
+> Non toccare e non spegnere la telecamera: chiama subito polizia o carabinieri, che la sequestrano con le registrazioni.
+? dove era la telecamera; quando è stata scoperta; chi aveva accesso al locale
+~ Ho trovato una telecamera nel bagno dell'albergo | C'era una microcamera nello spogliatoio della piscina | Il padrone di casa aveva messo una telecamera in camera mia | Mi filmavano mentre mi cambiavo | Nel camerino del negozio c'era un telefono che riprendeva | Il coinquilino mi registrava di nascosto sotto la doccia | Ho scoperto un obiettivo nascosto nel rilevatore di fumo della casa vacanze | Hanno ripreso mia figlia nello spogliatoio della palestra | È reato mettere una telecamera nascosta in casa di un altro?
+@ ar_condanna_mai_saputa | penale | condanna penale in un processo mai saputo
++ Chi è stato condannato senza saperlo può chiedere alla Corte d'appello di annullare la sentenza e rifare il processo, se non lo sapeva senza sua colpa. {cpp:629bis può ottenere la rescissione del giudicato qualora provi che sia stato dichiarato assente}
++ La richiesta va fatta entro trenta giorni da quando si è saputo della sentenza. {cpp:629bis entro trenta giorni dal momento dell'avvenuta conoscenza della sentenza}
+> Serve un avvocato con procura speciale autenticata: segna subito il giorno e il modo in cui hai saputo della condanna, perché da lì partono i trenta giorni.
+? data in cui si è saputo della condanna; atto ricevuto; indirizzo di allora; difensore d'ufficio nominato
+~ Ho scoperto di avere una condanna penale e non ne sapevo niente | Mi hanno arrestato per una sentenza di cui non ero mai stato avvisato | Il casellario dice che sono stato condannato ma io non ho mai ricevuto nulla | Mi hanno processato mentre vivevo all'estero | Il processo penale si è fatto senza di me | Avevo cambiato casa e mi hanno condannato in assenza | Posso rifare un processo penale se non lo sapevo? | L'avvocato d'ufficio non mi ha mai cercato e mi hanno condannato
+@ ar_difesa_di_un_altro | penale | chi ha difeso un familiare o un estraneo da un'aggressione
++ Non è punibile chi difende sé o un'altra persona da un'aggressione in corso, se non poteva fare altro e la reazione è proporzionata. {cp:52 dalla necessità di difendere un diritto proprio od altrui contro il pericolo attuale di un'offesa ingiusta, sempre che la difesa sia proporzionata all'offesa}
++ Se la reazione è stata troppo forte per errore, si risponde solo del reato colposo. {cp:55 si applicano le disposizioni concernenti i delitti colposi}
+> Trova subito i testimoni e fatti refertare anche tu al pronto soccorso. Se l'altro ti ha denunciato, puoi fare anche tu la querela entro tre mesi.
+? chi ha cominciato; referti di entrambi; testimoni o video
+~ Ho dato una spinta a uno che picchiava mia moglie e adesso mi denuncia | Sono intervenuto in una lite e ora sono indagato io | Uno sconosciuto molestava mia figlia e l'ho colpito | Ho difeso un amico in discoteca e mi accusano di lesioni | Mio marito è indagato perché mi ha protetta da un ubriaco | Se difendo un estraneo passo dalla parte del torto? | Ho fermato un ladro che scappava con la borsa di una signora e si è fatto male | Mi sono messo in mezzo per separarli e mi hanno querelato
+@ ar_percosse | penale | schiaffo o spinta senza ferite
++ Uno schiaffo o una spinta che non lasciano una malattia sono percosse: è reato, ma si procede solo con la querela. {cp:581 Chiunque percuote taluno, se dal fatto non deriva una malattia nel corpo o nella mente} {cp:581 a querela della persona offesa}
++ La querela va fatta entro tre mesi. {cp:124 decorsi tre mesi dal giorno della notizia del fatto}
+> Se poi il medico trova anche solo un piccolo trauma, il reato diventa lesioni: vai al pronto soccorso lo stesso giorno.
+? data; referto; testimoni
+~ Mi ha dato uno schiaffo davanti a tutti | Il vicino mi ha spinto contro il cancello | Mi ha mollato un ceffone ma non ho niente di rotto | Uno spintone è reato? | La cliente mi ha tirato i capelli | Mio cognato mi ha preso a sberle durante il pranzo | Mi hanno strattonato ma non ho lividi | Mi ha messo le mani addosso senza farmi male, posso denunciarlo?
+@ ar_lesioni_a_processo | penale | accusa di aver ferito qualcuno in una lite
++ Le lesioni sono punite con la reclusione da sei mesi a tre anni; se la malattia dura fino a quaranta giorni di regola serve la querela. {cp:582 con la reclusione da sei mesi a tre anni}
++ Se dalla lite resta una malattia di oltre quaranta giorni o un danno permanente la pena sale molto. {cp:583 una malattia o un'incapacità di attendere alle ordinarie occupazioni per un tempo superiore ai quaranta giorni}
++ Se il reato si può perseguire solo con la querela, risarcire tutto prima del processo può chiuderlo. {cp:162ter il giudice dichiara estinto il reato}
+> Non scrivere all'altro e non pubblicare niente sulla lite. Raccogli testimoni e video dei locali vicini, che si cancellano in pochi giorni.
+? referto dell'altro; come è cominciata; precedenti; video
+~ Ho litigato al bar e gli ho rotto un dente | Mi accusano di aver mandato uno all'ospedale | Durante una discussione l'ho spinto ed è caduto male | Ho perso la testa e l'ho colpito, cosa rischio? | Gli ho dato un pugno e lui mi ha denunciato | Mio fratello ha picchiato un automobilista | Mio marito ha rotto il naso a un vicino | Quanto si rischia per una rissa finita con un ferito?
+@ ar_firma_falsa | penale | firma falsificata su un contratto o un assegno
++ Chi firma al posto di un altro un contratto o una scrittura privata non commette più un reato, ma deve risarcire e paga una sanzione; per assegni, cambiali e testamenti il reato resta. {cp:491 un testamento olografo, ovvero una cambiale o un altro titolo di credito}
++ Nella causa civile chi vede usare una firma non sua deve disconoscerla subito, alla prima udienza o nella prima risposta: se tace la firma si considera sua. {cpc:214 è tenuto a negare formalmente la propria scrittura o la propria sottoscrizione} {cpc:215 nella prima udienza o nella prima risposta successiva alla produzione}
+> Scrivi subito alla banca o alla società che la firma non è tua, chiedi copia dell'originale e conserva firme vere dello stesso periodo per il confronto.
+? documento con la firma; originale o copia; chi lo ha presentato; quando si è saputo
+~ Hanno firmato un finanziamento al posto mio | La firma sul contratto non è la mia | Mio fratello ha falsificato la firma di mamma | Qualcuno ha firmato un assegno con il mio nome | Sul verbale c'è una firma che non ho mai fatto | Il socio ha firmato per me una garanzia in banca | Come dimostro che quella firma è falsa? | Mi chiedono di pagare in base a un foglio che non ho firmato | Hanno imitato la firma di mio padre sul testamento
+@ ar_minacce_debito | penale | minacce per farsi pagare un debito
++ Chi ha davvero un credito ma si fa giustizia da solo con le minacce commette un reato, punibile a querela. {cp:393 potendo ricorrere al giudice, si fa arbitrariamente ragione da sé medesimo usando violenza o minaccia alle persone} {cp:393 a querela dell'offeso}
++ Se quello che pretende non gli spetta è estorsione, molto più grave. {cp:629 mediante violenza o minaccia, costringendo taluno a fare o ad omettere qualche cosa, procura a sé o ad altri un ingiusto profitto con altrui danno}
+> Conserva messaggi e chiamate e fai denuncia. Il debito si discute dal giudice: le minacce non lo cancellano, ma non lo rendono nemmeno più esigibile.
+? messaggi o registrazioni; origine del debito; chi ha minacciato
+~ Mi ha detto che se non pago mi viene a cercare a casa | Gli devo dei soldi e mi minaccia davanti ai miei figli | Il creditore ha mandato due uomini al negozio | Mi scrivono che mi bruciano la macchina se non pago | Un ex socio pretende soldi con le cattive | Ho un debito vero ma mi stanno minacciando | Mi ha preso il telefono finché non gli do i soldi | Possono minacciarmi per avere quello che devo?
+@ ar_oltraggio_vigile | penale | parole offensive a un poliziotto, carabiniere o vigile
++ Offendere un pubblico ufficiale in servizio, in un luogo pubblico e davanti a più persone, è reato. {cp:341bis in luogo pubblico o aperto al pubblico e in presenza di più persone, offende l'onore ed il prestigio di un pubblico ufficiale}
++ Il reato si estingue se prima del processo si risarcisce tutto il danno, sia alla persona sia al suo ufficio. {cp:341bis abbia riparato interamente il danno, mediante risarcimento di esso sia nei confronti della persona offesa sia nei confronti dell'ente di appartenenza}
+> Valuta subito con l'avvocato lettera di scuse e offerta: vanno fatte prima del giudizio.
+? verbale; chi era presente; parole usate
+~ Ho mandato a quel paese un vigile | Ho insultato un carabiniere durante un controllo | Mi hanno denunciato per oltraggio | Ho risposto male a un poliziotto e c'era gente | Mio figlio ha offeso un agente allo stadio | Ho detto una parolaccia al controllore, è oltraggio? | Cosa rischio per aver insultato la polizia? | Ero nervoso e ho offeso i vigili che mi facevano la multa
+@ ar_resistenza | penale | resistenza a un controllo o a un arresto
++ Opporsi con violenza o minaccia a un pubblico ufficiale mentre lavora è reato, punito con la reclusione da sei mesi a cinque anni. {cp:337 usa violenza o minaccia per opporsi a un pubblico ufficiale} {cp:337 con la reclusione da sei mesi a cinque anni}
++ Non è punibile chi reagisce a un atto arbitrario del pubblico ufficiale, che ha superato i suoi poteri. {cp:393bis eccedendo con atti arbitrari i limiti delle sue attribuzioni}
+> Allontanarsi o restare fermi, senza violenza, di regola non basta per questo reato: conta che cosa scrive il verbale e che cosa si vede nei video.
+? verbale di arresto o denuncia; video; ferite; testimoni
+~ Mi divincolavo mentre mi mettevano le manette | Ho dato una spinta al carabiniere che mi teneva | Sono scappato a un posto di blocco | Mi accusano di resistenza ma non ho fatto niente | La polizia mi ha messo le mani addosso e io ho reagito | Mio figlio ha strattonato un agente a una manifestazione | Sono scappato a piedi e mi hanno accusato di resistenza | Mi hanno arrestato perché mi agitavo
+@ ar_abuso_polizia | penale | violenza o abuso da parte delle forze dell'ordine
++ Il pubblico ufficiale che fa un arresto senza averne il potere, o abusa della sua autorità su una persona fermata, commette reato. {cp:606 procede ad un arresto, abusando dei poteri inerenti alle sue funzioni} {cp:608 sottopone a misure di rigore non consentite dalla legge una persona arrestata o detenuta}
++ Dei danni risponde anche lo Stato, insieme all'agente. {cost:28 In tali casi la responsabilità civile si estende allo Stato e agli enti pubblici}
+> Vai subito al pronto soccorso, fotografa i segni, chiedi il numero di matricola e presenta la denuncia direttamente in Procura.
+? referto; data e luogo; reparto o pattuglia; testimoni e video
+~ I carabinieri mi hanno picchiato in caserma | La polizia mi ha preso a manganellate senza motivo | Un agente mi ha ammanettato e mi ha dato un calcio | Mio figlio è uscito dalla questura pieno di lividi | Mi hanno tenuto ore in caserma senza spiegarmi niente | Si può denunciare un poliziotto? | Il vigile mi ha strattonato e mi ha rotto gli occhiali | Mi hanno perquisito in modo umiliante
+@ ar_fermo_identificazione | penale | portati in caserma o in questura per l'identificazione
++ Chi non dice chi è, o dà documenti che sembrano falsi, può essere accompagnato in ufficio solo per il tempo necessario, e di regola non oltre dodici ore. {cpp:349 non oltre le dodici ore}
++ Il pubblico ministero va avvisato subito, sia dell'accompagnamento sia del rilascio. {cpp:349 è data immediata notizia al pubblico ministero}
+> Si può chiedere di avvisare un familiare o il proprio avvocato. Rifiutarsi di dire il proprio nome è reato: meglio darlo.
+? ora di arrivo e di uscita; verbale; motivo dichiarato
+~ Mi hanno portato in questura perché non avevo i documenti | Quanto possono tenermi in caserma? | Mi hanno tenuto tutta la notte per identificarmi | Posso rifiutarmi di dare il documento a un poliziotto? | Mi hanno preso le impronte senza arrestarmi | Un agente in borghese mi ha chiesto i documenti | Mio nipote è stato portato via per accertamenti | Devo seguirli se mi dicono di andare in caserma?
+@ ar_impronte_dna | penale | prelievo del DNA o delle impronte
++ Il prelievo di saliva o capelli senza consenso lo può ordinare solo il giudice, e nei casi urgenti il pubblico ministero, che deve chiedere la convalida. {cpp:224bis il giudice, anche d'ufficio, ne dispone con ordinanza motivata l'esecuzione coattiva} {cpp:359bis il pubblico ministero dispone lo svolgimento delle operazioni con decreto motivato}
++ Non si possono fare atti che mettono in pericolo la vita o la salute, o che ledono la dignità. {cpp:224bis Non possono in alcun caso essere disposte operazioni che contrastano con espressi divieti posti dalla legge o che possono mettere in pericolo la vita, l'integrità fisica o la salute della persona o del nascituro}
+> Chiama il difensore prima del prelievo: può assistere e nominare un consulente.
+? provvedimento del giudice o del pubblico ministero; reato contestato
+~ Vogliono prendermi il DNA, posso rifiutarmi? | Mi hanno chiesto un tampone di saliva per un'indagine | I carabinieri mi hanno preso le impronte in caserma | Devono fare un prelievo a mio figlio per un furto | Mi obbligano a dare un campione di capelli | Il pubblico ministero vuole il mio sangue per confrontarlo | Possono usare il DNA preso da un bicchiere? | Serve l'ordine del giudice per il test del DNA?
+@ ar_testimone_minore | penale | bambino sentito come testimone
++ Nei reati sessuali e di maltrattamento il minore si sente una volta sola, prima del processo, davanti al giudice e in modo protetto. {cpp:392 anche al di fuori delle ipotesi previste dal comma 1} {cpp:398 l'udienza può svolgersi anche in luogo diverso dal tribunale}
++ Quando indaga la polizia, il minore si sente con l'aiuto di un esperto di psicologia infantile. {cpp:351 si avvale dell'ausilio di un esperto in psicologia o in psichiatria infantile}
+> Non fargli ripetere il racconto in casa e non suggerirgli le parole: rende meno credibile quello che dirà.
+? età; che cosa ha raccontato e a chi; procedimento aperto
+~ Mia figlia deve testimoniare in tribunale, ha otto anni | Il giudice vuole sentire mio figlio | Un bambino può fare il testimone? | Devono interrogare il mio bambino su quello che ha visto | Non voglio che la mia nipotina incontri chi le ha fatto del male | Come si fa l'ascolto protetto di un minore? | La polizia vuole parlare con mio figlio di dieci anni | Mio figlio ha visto l'aggressione e lo hanno convocato
+@ ar_vittima_informata | penale | vittima che vuole sapere a che punto è la denuncia
++ Chi ha subito il reato può chiedere notizie sul procedimento in Procura, e può chiedere di essere avvisato se vogliono archiviare. {cpp:335 può chiedere di essere informata dall'autorità che ha in carico il procedimento circa lo stato del medesimo} {cpp:408 l'avviso della richiesta è notificato, a cura del pubblico ministero, alla persona offesa}
++ Se il pubblico ministero chiede l'archiviazione ci si può opporre, indicando le indagini da fare: venti giorni di regola, trenta per i reati con violenza alla persona. {cpp:408 nel termine di venti giorni} {cpp:408 è elevato a trenta giorni} {cpp:410 indicando, a pena di inammissibilità, l'oggetto della investigazione suppletiva e i relativi elementi di prova}
+> Nella denuncia scrivi sempre che vuoi essere avvisato in caso di archiviazione: senza quella frase nessuno ti avvisa.
+? copia della denuncia; numero del procedimento; data
+~ Ho denunciato sei mesi fa e non ho saputo più niente | Come faccio a sapere che fine ha fatto la mia querela? | La Procura non mi risponde | Vogliono archiviare la mia denuncia | Mi è arrivata la richiesta di archiviazione, come mi oppongo? | Ho fatto denuncia ma nessuno mi ha chiamato | Posso vedere gli atti della mia denuncia? | Il pubblico ministero ha chiesto di chiudere il caso
+@ ar_testimone_reticente | penale | paura di testimoniare in un processo penale
++ Chi è chiamato come testimone deve presentarsi e dire la verità. {cpp:198 ha l'obbligo di presentarsi al giudice e di attenersi alle prescrizioni date dal medesimo per le esigenze processuali e di rispondere secondo verità}
++ I parenti stretti dell'imputato possono rifiutarsi, a meno che siano loro le vittime o abbiano fatto la denuncia. {cpp:199 I prossimi congiunti dell'imputato non sono obbligati a deporre}
++ Chi minaccia un testimone o gli offre soldi perché menta commette reato. {cp:377bis con violenza o minaccia, o con offerta o promessa di denaro o di altra utilità}
+> Se hai ricevuto minacce dillo subito a polizia o Procura: si possono chiedere protezione e un'audizione anticipata.
+? citazione ricevuta; rapporto con l'imputato; eventuali minacce
+~ Ho paura di testimoniare contro il mio vicino | Mi hanno minacciato perché non parli in tribunale | Devo testimoniare contro mio fratello, posso rifiutare? | Mi hanno offerto dei soldi per dire una cosa diversa | Se non vado a testimoniare cosa mi succede? | Mia madre può non deporre contro di me? | Non voglio dire quello che ho visto | Mi chiamano come teste dell'accusa e ho paura
+@ ar_diffamazione_giornale | penale | articolo di giornale che offende o racconta il falso
++ Offendere la reputazione di qualcuno con la stampa è diffamazione aggravata. {cp:595 col mezzo della stampa o con qualsiasi altro mezzo di pubblicità}
++ La querela va fatta entro tre mesi; si possono chiedere i danni anche solo con la causa civile. {cp:124 decorsi tre mesi dal giorno della notizia del fatto} {cc:2043 obbliga colui che ha commesso il fatto a risarcire il danno}
+> Un giornale può raccontare un fatto vero, di interesse pubblico e con parole corrette: conta se la notizia era controllata. Chiedi subito la rettifica e salva la pagina con la data.
+? articolo e data; che cosa è falso; prove
+~ Il giornale ha scritto che sono stato arrestato e non è vero | Un articolo mi dipinge come un truffatore | Il giornale online ha pubblicato la mia foto accanto a una notizia falsa | Voglio querelare un giornalista | La televisione ha raccontato una bugia sulla mia azienda | Un blog ha scritto cose infamanti su mio padre | Come si ottiene la rettifica di un articolo? | Sono stato assolto ma l'articolo dell'arresto è ancora in rete
+@ ar_recensione_falsa | penale | recensione negativa falsa o offensiva
++ Una critica anche dura è lecita; un fatto inventato o un insulto scritto dove tutti leggono è diffamazione. {cp:595 comunicando con più persone, offende l'altrui reputazione}
++ Il sito deve avere un modo semplice per segnalarla e chiederne la rimozione. {ue2065_2022:16 predispongono meccanismi per consentire a qualsiasi persona o ente di notificare loro}
++ Chi la scrive risponde dei danni all'attività. {cc:2043 Qualunque fatto doloso o colposo, che cagiona ad altri un danno ingiusto}
+> Fai la schermata con data e indirizzo della pagina, segnala la recensione al sito e chiedi chi l'ha scritta con la querela, entro tre mesi. Se la scrive un concorrente c'è anche la concorrenza sleale.
+? schermata; cliente mai esistito o reale; danni
+~ Uno che non è mai stato da noi ci ha messo una stella e ha inventato tutto | Hanno scritto che nel mio ristorante ci sono i topi e non è vero | Una recensione su Google mi sta rovinando l'attività | Il concorrente paga gente per scrivere male di me | Posso far togliere una recensione falsa? | Ho scritto una recensione negativa e mi minacciano querela | Un paziente mi ha dato del macellaio in rete | Mi hanno chiesto soldi per togliere una recensione brutta | Un ex dipendente mi recensisce con nomi inventati | Tripadvisor non cancella un commento falso | Un cliente mai visto mi ha messo una recensione orribile
+@ ar_insulti | penale | insulti detti di persona o in chat privata
++ L'insulto detto in faccia non è più un reato, ma chi offende deve risarcire e paga una sanzione allo Stato. {dlgs7_2016:4 chi offende l'onore o il decoro di una persona presente}
++ Se l'offesa è detta ad altri alle spalle, o in un gruppo, è diffamazione. {cp:595 comunicando con più persone, offende l'altrui reputazione}
+> Per chiedere i danni servono testimoni o i messaggi. Per insulti continui che fanno paura o ansia può esserci stalking o molestia.
+? che cosa è stato detto; chi ha sentito; messaggi
+~ Mi ha dato della ladra davanti ai miei figli | Il condomino mi insulta ogni volta che mi vede | Mi ha scritto parolacce su WhatsApp | Posso denunciare chi mi ha insultato? | Mia suocera mi offende in continuazione | Mi hanno coperto di insulti al telefono | Un cliente mi ha urlato contro cose orribili | L'ingiuria è ancora reato?
+@ ar_gruppo_whatsapp | penale | offese in un gruppo WhatsApp o Telegram
++ Scrivere offese su qualcuno in un gruppo dove leggono altre persone è diffamazione. {cp:595 comunicando con più persone, offende l'altrui reputazione}
++ La querela va fatta entro tre mesi da quando si è letto o saputo del messaggio. {cp:124 decorsi tre mesi dal giorno della notizia del fatto}
+> Esporta la chat intera e non solo la schermata, e segna chi fa parte del gruppo. L'amministratore del gruppo di regola non risponde di quello che scrivono gli altri.
+? chat esportata; membri del gruppo; data
+~ Nel gruppo dei genitori hanno scritto che picchio mio figlio | I colleghi mi deridono nel gruppo del lavoro | Mi hanno offeso nella chat del condominio | Un audio in cui mi danno del ladro gira nei gruppi | Nel gruppo del calcetto mi hanno infamato | Posso denunciare per una frase in una chat di gruppo? | Hanno messo la mia foto nel gruppo e tutti ridono | Sono l'amministratore del gruppo, rispondo degli insulti degli altri?
+@ ar_foto_figli_online | penale | foto di un bambino pubblicate dall'altro genitore o da estranei
++ Per le foto dei figli minorenni in rete serve l'accordo dei due genitori; se non c'è, decide il giudice. {cc:316 ciascuno dei genitori può ricorrere senza formalità al giudice}
++ La foto messa senza consenso, o che danneggia il decoro del bambino, si può far togliere e si chiedono i danni. {cc:10 può disporre che cessi l'abuso, salvo il risarcimento dei danni}
+> Chiedi per iscritto di toglierla e segnala il contenuto al sito. Dai quattordici anni conta anche il consenso del ragazzo.
+? dove è pubblicata; età del bambino; accordi fra i genitori
+~ La mia ex mette le foto di nostro figlio su Instagram | Il mio ex marito pubblica video della bambina su TikTok | La scuola ha messo mio figlio su Facebook senza chiedere | La nonna pubblica foto dei nipoti e io non voglio | Posso vietare a mio marito di mostrare i figli sui social? | Il centro estivo usa la foto di mia figlia per la pubblicità | Un'amica ha condiviso il mio bambino in costume | Come faccio togliere le foto dei miei figli da internet?
+@ ar_molestie_telefono | penale | chiamate e messaggi molesti
++ Disturbare qualcuno con telefonate o messaggi per petulanza o altro motivo riprovevole è un reato minore. {cp:660 ovvero col mezzo del telefono, per petulanza o per altro biasimevole motivo, reca a taluno molestia o disturbo}
++ Se i messaggi sono tanti e fanno paura o costringono a cambiare abitudini diventa stalking. {cp:612bis cagionare un perdurante e grave stato di ansia o di paura}
+> Non rispondere, salva numeri, orari e messaggi e fai la denuncia: la polizia può risalire anche ai numeri anonimi.
+? numero e orari; da quanto tempo; messaggi salvati
+~ Mi chiamano di notte e riattaccano | Un numero anonimo mi telefona venti volte al giorno | Uno che ho conosciuto in chat mi scrive in continuazione | La ex di mio marito mi manda messaggi a tutte le ore | Ricevo telefonate mute | Come scopro chi mi chiama con il numero nascosto? | Un uomo mi manda foto oscene sul telefono | Non smette di scrivermi anche se l'ho bloccato
+@ ar_ammonimento_ricevuto | penale | ammonimento del questore ricevuto
++ L'ammonimento è un avvertimento a chi è accusato di stalking o di violenza in casa: non è una condanna, ma ha conseguenze. {dl11_2009:8 ammonisce oralmente il soggetto nei cui confronti è stato richiesto il provvedimento}
++ Se dopo l'ammonimento i fatti continuano, si procede anche senza querela e la pena è più alta. {dl11_2009:8 sono aumentate se il fatto è commesso da soggetto già ammonito}
+> Si può contestare con ricorso al prefetto entro trenta giorni o al TAR entro sessanta. Nel frattempo nessun contatto, nemmeno per chiarire.
+? provvedimento; data di notifica; messaggi scambiati
+~ Il questore mi ha fatto l'ammonimento per colpa della mia ex | Mi hanno convocato in questura e mi hanno detto di non avvicinarmi | Ho ricevuto un ammonimento per stalking ma non è vero | Che cosa succede dopo l'ammonimento? | Posso fare ricorso contro l'ammonimento del questore? | L'ammonimento va sulla fedina penale? | Mi hanno ammonito senza sentirmi | Sono stato ammonito e lei continua a cercarmi
+@ ar_divieto_avvicinamento | penale | divieto di avvicinamento o allontanamento da casa ordinato dal giudice
++ Il giudice penale può ordinare di lasciare la casa e di non avvicinarsi a una persona e ai luoghi che frequenta. {cpp:282bis prescrive all'imputato di lasciare immediatamente la casa familiare} {cpp:282ter prescrive all'imputato di non avvicinarsi a luoghi determinati abitualmente frequentati dalla persona offesa}
++ Chi non rispetta il divieto commette un altro reato. {cp:387bis violi gli obblighi o i divieti}
++ Contro la misura si può chiedere il riesame o l'appello, e in ogni momento la revoca se le esigenze sono finite. {cpp:299 sono immediatamente revocate}
+> Anche se è l'altra persona a cercarti, il divieto resta finché il giudice non lo toglie: non rispondere e avvisa l'avvocato.
+? ordinanza; data di notifica; figli in comune; luoghi vietati
+~ Mi hanno vietato di avvicinarmi a mia moglie | Il giudice mi ha fatto uscire di casa | Ho il divieto di avvicinamento ma lei mi chiama | Come faccio a vedere i figli se non posso avvicinarmi? | Ha violato il divieto e me lo sono trovato sotto casa | Voglio far togliere il divieto di avvicinamento | Mi hanno dato l'allontanamento dalla casa familiare | L'ho incontrata per caso al supermercato, rischio l'arresto?

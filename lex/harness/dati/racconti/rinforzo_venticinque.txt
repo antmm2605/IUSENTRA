@@ -1,0 +1,213 @@
+# Le stesse questioni chieste come le chiede un avvocato: parti del processo, istituti, termini.
+proc_durata_causa: Quanto dura in media un giudizio di primo grado? | Dopo quanti anni la durata del processo diventa irragionevole?
+proc_giudice_di_pace: Per una somma di tremila euro il giudice competente è quello di pace? | Una causa per danni da circolazione di ventimila euro va dal giudice di pace? | Il giudice di pace può decidere su un credito di novemila euro?
+proc_ingiunzione_in_causa: Il convenuto ha ammesso il debito in comparsa: possiamo ottenere subito un'ordinanza di pagamento? | L'ordinanza per il pagamento di somme non contestate quando si chiede? | Si può avere un'ingiunzione nel corso del giudizio ordinario?
+proc_urgenza: Quali presupposti servono per il ricorso ex articolo 700? | Il pregiudizio imminente e irreparabile come si dimostra? | Il giudice può provvedere in via d'urgenza prima della causa di merito?
+proc_sequestro: Il debitore sta svuotando i conti: possiamo bloccare i beni prima della sentenza? | Il fondato timore di perdere la garanzia del credito come si prova? | Il sequestro conservativo si converte in pignoramento?
+proc_scrittura_privata: Il convenuto disconosce la firma sul contratto: che istanza dobbiamo fare? | Entro quando si disconosce una scrittura privata? | La verificazione della scrittura come si chiede?
+proc_prova_messaggi: Lo screenshot di una chat è ammissibile come prova? | La controparte contesta la conformità dei messaggi prodotti | Le email semplici fanno prova nel processo civile?
+proc_testimone_assente: Il teste regolarmente intimato non è comparso: che cosa chiediamo? | Il giudice può disporre l'accompagnamento coattivo del testimone? | Il testimone ha mandato un certificato medico per la seconda volta
+proc_contumacia: Il convenuto non si è costituito: come prosegue il giudizio? | Quali atti vanno notificati al contumace? | Il contumace può costituirsi più avanti nella causa?
+proc_sentenza_esecutiva: La sentenza di primo grado si può mettere subito in esecuzione? | L'appello sospende l'efficacia esecutiva della sentenza? | Il capo sulle spese è provvisoriamente esecutivo?
+proc_contributo_unificato: Che contributo si versa per una causa di quarantamila euro? | Il contributo unificato per il decreto ingiuntivo è dimezzato? | Le cause di lavoro sono esenti dal contributo unificato?
+proc_accertamento_tecnico: L'accertamento tecnico preventivo quando conviene? | La consulenza preventiva ai fini della composizione della lite è obbligatoria? | Prima di rifare i lavori vogliamo far accertare i difetti da un perito del tribunale
+proc_notifica_pec: La notifica eseguita via PEC dopo le ventuno quando produce effetti per il destinatario? | Quali allegati servono nella notificazione in proprio a mezzo PEC? | La relata di notifica telematica che cosa deve contenere? | L'indirizzo PEC del destinatario da quale registro va preso?
+proc_errore_materiale: Nel dispositivo il giudice ha scritto un nome sbagliato: come si corregge? | L'errore di calcolo nella sentenza si corregge senza appello? | L'istanza di correzione dell'errore materiale ha un termine?
+proc_cassazione: Quali sono i motivi di ricorso per cassazione? | Il vizio di motivazione è ancora denunciabile in Cassazione? | Il ricorso per cassazione può riguardare i fatti della causa?
+proc_giudicato: Quando una sentenza passa in giudicato? | Come si ottiene l'attestazione di passaggio in giudicato? | Il giudicato copre anche ciò che non è stato dedotto?
+proc_arbitrato: Le parti possono derogare alla competenza del tribunale con un arbitrato? | L'eccezione di compromesso quando va sollevata? | L'arbitro può emettere provvedimenti cautelari?
+proc_ctu: Il giudice può disporre una consulenza tecnica d'ufficio senza richiesta? | Il quesito al consulente come si formula? | Chi anticipa il compenso del CTU?
+proc_appello_generale: Contro la sentenza del tribunale quale impugnazione si propone? | La corte d'appello può riformare la sentenza solo in parte? | Come si introduce il giudizio di secondo grado?
+vp_litispendenza: Pende già un'altra causa identica davanti a un altro tribunale | La stessa domanda è stata proposta due volte: quale giudice prosegue? | L'eccezione di litispendenza quando si solleva?
+vp_connessione: Due cause collegate pendono davanti a giudici diversi | La causa connessa può essere rimessa al giudice preventivamente adito?
+vp_legittimazione: Il convenuto eccepisce di non essere il proprietario del bene | Il difetto di legittimazione passiva è rilevabile d'ufficio? | Abbiamo citato la società sbagliata, che cosa succede?
+vp_interesse_agire: L'azione di mero accertamento richiede un interesse attuale? | La domanda è inammissibile se l'attore non ne ricava alcun vantaggio?
+vp_onere_prova: Chi deve provare il pagamento del debito, il creditore o il debitore? | L'attore deve dimostrare i fatti costitutivi della domanda? | Nella responsabilità contrattuale come si divide l'onere probatorio?
+vp_giuramento: Si può deferire il giuramento decisorio sul pagamento? | Il giuramento suppletorio quando è ammesso? | La parte che rifiuta di giurare soccombe?
+vp_testimoni: La prova per testimoni è ammessa per un contratto da diecimila euro? | I capitoli di prova sono generici: il giudice può rigettarli? | Il testimone può riferire quello che ha sentito dire?
+vp_confessione: La parte ha ammesso il fatto durante l'interrogatorio formale | La confessione stragiudiziale fatta a un terzo che valore ha? | La confessione si può revocare per errore?
+vp_presunzioni: Le presunzioni semplici bastano per accogliere la domanda? | Indizi gravi, precisi e concordanti: quando costituiscono prova?
+vp_atto_pubblico: L'atto notarile fa prova fino a querela di falso? | Che efficacia ha la scrittura privata autenticata? | Il verbale del pubblico ufficiale che cosa prova?
+vp_querela_falso: Il documento prodotto da controparte è contraffatto: come lo impugniamo? | La querela di falso si propone in via principale o incidentale? | Per contestare la relata dell'ufficiale giudiziario serve la querela di falso?
+vp_litisconsorzio: Uno dei comproprietari non è stato citato in giudizio | La domanda di divisione va proposta contro tutti i coeredi? | Il giudice ordina l'integrazione del contraddittorio
+vp_intervento: Un terzo vuole entrare nella causa a sostegno della nostra parte | L'intervento volontario fino a quando è ammesso? | L'interventore può proporre domande proprie?
+vp_chiamata_terzo: Il convenuto vuole chiamare in causa la propria assicurazione | Entro quando si chiede lo spostamento dell'udienza per la chiamata del terzo? | Il committente citato può chiamare in garanzia l'appaltatore?
+vp_riconvenzionale: Il convenuto può chiedere a sua volta i danni nella stessa causa? | La domanda riconvenzionale tardiva è inammissibile? | In quale atto si propone la riconvenzionale?
+vp_competenza: L'eccezione di incompetenza territoriale entro quando si solleva? | Qual è il foro generale delle persone giuridiche? | Il tribunale adito è incompetente: la causa si riassume?
+vp_foro_consumatore: La clausola che sposta il foro lontano dalla residenza del consumatore è nulla? | Il professionista può citare il consumatore nella propria città? | Il contratto indica Milano ma il consumatore abita a Bari
+vp_valore_causa: Come si determina il valore di una causa su un immobile? | Gli interessi si sommano al capitale per il valore della domanda? | Il valore indeterminabile come si dichiara?
+vp_impugna_gdp: La sentenza del giudice di pace pronunciata secondo equità è appellabile? | L'appello contro la decisione del giudice di pace a quale giudice va? | Le sentenze del giudice di pace sotto i millecento euro si possono impugnare?
+vg_notifica_nulla: La notifica è stata eseguita a un indirizzo dove il destinatario non abita più: è nulla? | La costituzione del convenuto sana la nullità della notifica? | Qual è la differenza fra notifica nulla e inesistente?
+vg_irreperibile: Il destinatario risulta sconosciuto all'indirizzo: come si notifica? | La notifica agli irreperibili ex articolo 143 quando si usa? | La raccomandata di avviso non è stata ritirata: la notifica si perfeziona?
+vg_appello_termini: Il termine breve per appellare decorre dalla notifica della sentenza al procuratore? | Il termine lungo di sei mesi si calcola con la sospensione feriale? | La sentenza notificata via PEC fa decorrere i trenta giorni?
+vz_termini_impugnazione: Quali sono i termini brevi e lunghi per impugnare le sentenze civili? | Il termine per impugnare decorre anche per chi ha notificato la sentenza? | Il termine annuale vale ancora per le cause vecchie?
+vg_inibitoria: Come si chiede la sospensione dell'efficacia esecutiva in appello? | L'istanza di inibitoria si può riproporre? | La corte d'appello può sospendere la sentenza se il debitore rischia l'insolvenza?
+vg_acquiescenza: Il pagamento spontaneo della condanna impedisce l'appello? | L'acquiescenza tacita alla sentenza quando si verifica?
+vg_lite_temeraria: Possiamo chiedere la condanna di controparte per responsabilità aggravata? | L'attore ha agito in mala fede: si applica l'articolo 96? | Il giudice può condannare d'ufficio per abuso del processo?
+vg_rimessione_termini: Il difensore era ricoverato e il termine è scaduto: c'è rimedio? | Il deposito telematico è stato rifiutato dal sistema dopo la scadenza | La causa non imputabile per la rimessione in termini come si prova?
+vg_estinzione: Il processo si estingue se nessuno lo riassume? | L'estinzione del giudizio si dichiara d'ufficio? | Gli effetti dell'estinzione sulla sentenza di primo grado quali sono?
+vg_sospensione_processo: La causa civile si sospende se pende il processo penale sugli stessi fatti? | La sospensione necessaria per pregiudizialità quando si applica? | Le parti possono chiedere insieme la sospensione del giudizio?
+vg_ricusazione: Il giudice ha rapporti di amicizia con la controparte: possiamo ricusarlo? | Il ricorso per ricusazione entro quando si deposita? | Il giudice che ha già conosciuto della causa deve astenersi?
+vg_esibizione: Possiamo chiedere al giudice di ordinare alla banca di depositare gli estratti conto? | La controparte non ottempera all'ordine di esibizione | L'istanza ex articolo 210 quali requisiti ha?
+vg_curatore_speciale: I genitori sono in conflitto con il minore: chi lo rappresenta in giudizio? | Quando il giudice nomina il curatore speciale del minore?
+vg_ricorso_citazione: La domanda va proposta con ricorso o con atto di citazione? | Il rito semplificato quando è obbligatorio?
+vg_atto_citazione: Quali elementi deve contenere l'atto di citazione a pena di nullità? | L'avvertimento al convenuto nella citazione è necessario?
+vg_mediazione: In quali materie la mediazione è condizione di procedibilità? | La domanda è improcedibile se manca il tentativo di mediazione? | La parte può mandare solo l'avvocato in mediazione?
+vg_negoziazione: L'invito alla negoziazione assistita è rimasto senza risposta: possiamo agire? | L'accordo di negoziazione assistita è titolo esecutivo? | Per quali cause serve l'invito alla negoziazione?
+vg_penalita_mora: Possiamo chiedere una somma per ogni giorno di ritardo nell'esecuzione? | L'astreinte si applica alle condanne al pagamento di denaro?
+vg_precisazione_conclusioni: Entro quando si depositano le note di precisazione delle conclusioni? | Le domande non riproposte nelle conclusioni si intendono abbandonate?
+vx_revocazione: È emerso un documento decisivo dopo la sentenza definitiva: si può riaprire? | La revocazione straordinaria per dolo della parte entro quando si propone? | L'errore di fatto del giudice d'appello con quale mezzo si fa valere?
+vx_opposizione_terzo: Una sentenza fra altri pregiudica il nostro diritto: che rimedio abbiamo? | Il creditore può opporsi alla sentenza frutto di collusione a suo danno?
+vx_rinvio: La Cassazione ha cassato con rinvio: entro quando si riassume? | Nel giudizio di rinvio si possono formulare nuove conclusioni?
+vx_nullita_atti: L'atto ha raggiunto lo scopo: la nullità è sanata? | Chi può eccepire la nullità di un atto processuale?
+vx_riunione_cause: Possiamo chiedere la riunione di due procedimenti pendenti fra le stesse parti? | Più attori possono agire con un solo atto contro lo stesso convenuto?
+vx_lodo: Il lodo arbitrale come diventa esecutivo? | Entro quando si impugna il lodo per nullità?
+vy_spese_vittoria: Il giudice ha compensato le spese senza motivare: possiamo impugnare? | La parte vittoriosa può essere condannata alle spese? | Con quali criteri si liquidano le spese di lite?
+vy_costituzione_attore: Entro quanti giorni dalla notifica l'attore iscrive la causa a ruolo? | Quanti giorni liberi devono passare fra la notifica della citazione e l'udienza?
+vy_citazione_nulla: La citazione non indica l'udienza: è nulla? | L'attore non ha specificato i fatti: la citazione si può rinnovare? | Il termine a comparire è troppo breve: che eccezione solleviamo?
+vy_modificare_domanda: Nella prima memoria possiamo modificare la domanda? | È ammessa la precisazione del danno richiesto a causa iniziata?
+vw_convenuto: Il convenuto si è costituito fuori termine: quali decadenze scattano? | Settanta giorni prima dell'udienza: che cosa deve fare il convenuto? | Quali eccezioni vanno sollevate a pena di decadenza nella comparsa?
+vw_non_definitiva: Contro la sentenza non definitiva si fa riserva di appello? | Il tribunale ha deciso solo sull'esistenza del diritto e non sull'importo
+vw_mai_notificato: Il contumace involontario può appellare dopo la scadenza dei termini? | La citazione era nulla e il convenuto ha saputo tutto dal precetto
+vw_udienza_persa: Il difensore non è comparso per un impedimento: si può chiedere un nuovo termine?
+vj_rifare_causa: La domanda è stata respinta con sentenza definitiva: possiamo riproporla? | Il precedente giudicato fra le stesse parti preclude la nuova azione?
+ese_opposizione_decreto: L'ingiunto entro quando deve opporsi al decreto ingiuntivo? | L'opposizione a decreto ingiuntivo si propone con citazione o con ricorso? | Nell'opposizione a decreto ingiuntivo chi è l'attore sostanziale?
+ese_pignoramento_terzi: Come si pignora il conto corrente del debitore? | Il pignoramento presso terzi a chi va notificato? | Possiamo pignorare i canoni che il debitore riceve dagli inquilini?
+ese_debitore_senza_beni: La ricerca telematica dei beni non ha dato risultati: che cosa ci resta da fare? | Il pignoramento mobiliare è risultato negativo
+ese_precetto_durata: Dopo quanti giorni il precetto perde efficacia? | Il precetto è scaduto senza pignoramento: va rinnovato? | L'opposizione sospende il termine di novanta giorni del precetto?
+ese_titolo_esecutivo: Quali atti costituiscono titolo esecutivo? | L'assegno e la cambiale sono titoli esecutivi? | Serve ancora la formula esecutiva sulla sentenza?
+vx_rilascio: Come si esegue la condanna al rilascio dell'immobile? | L'occupante non lascia l'immobile dopo il preavviso dell'ufficiale giudiziario
+vx_beni_indivisi: Il debitore è proprietario solo di metà dell'immobile: possiamo pignorarlo? | Nel pignoramento della quota indivisa gli altri comproprietari vanno avvisati?
+vx_intervento_creditori: Un altro creditore può intervenire nella nostra procedura esecutiva? | Il creditore senza titolo può intervenire nell'esecuzione?
+vz_opposizioni_esecutive: Per contestare un vizio formale del pignoramento quale opposizione si usa? | Il debito è prescritto: opposizione all'esecuzione o agli atti esecutivi?
+vg_pignorabile: Gli strumenti di lavoro del debitore sono pignorabili? | Quali crediti sono impignorabili per legge? | L'assegno di mantenimento si può pignorare?
+vg_pignoramento_immobiliare: Come si inizia l'esecuzione su un immobile del debitore? | La trascrizione del pignoramento immobiliare a che cosa serve? | L'istanza di vendita entro quando si deposita?
+obb_revocatoria: Il debitore ha venduto l'unico immobile al coniuge dopo la messa in mora: come reagiamo? | La donazione fatta dal debitore è inefficace verso il creditore? | Entro quanti anni si propone l'azione revocatoria? | Quali prove servono sulla consapevolezza del pregiudizio? | Il fideiussore ha donato i suoi beni ai figli: che azione esercitiamo? | Possiamo pignorare l'immobile che il debitore ha donato meno di un anno fa?
+obb_prescrizione_debito: Il credito da fattura in quanti anni si prescrive? | I canoni di locazione si prescrivono in cinque anni? | L'eccezione di prescrizione va sollevata dalla parte?
+vg_prescrizione_interrotta: La raccomandata del creditore interrompe la prescrizione? | Dopo l'interruzione il termine di prescrizione ricomincia da capo? | Il riconoscimento del debito interrompe la prescrizione?
+obb_solidale: Il creditore può chiedere l'intero a uno solo dei condebitori? | Il condebitore che ha pagato può agire in regresso?
+obb_cessione_credito: La cessione del credito va notificata al debitore ceduto? | Il debitore ceduto può opporre al cessionario il pagamento già fatto? | Un fondo ha comprato il credito della banca: deve provarlo?
+vt_interessi: Gli interessi moratori commerciali da quando decorrono? | Il tasso legale degli interessi quest'anno qual è? | Sugli interessi scaduti si producono altri interessi?
+vt_privilegi_pegno: In che ordine si soddisfano i creditori privilegiati? | Il credito del professionista gode di privilegio?
+vt_compensazione: Il debitore oppone in compensazione un proprio credito contestato | La compensazione giudiziale quando è ammessa?
+vt_indebito: L'azione di ripetizione dell'indebito in quanti anni si prescrive? | L'arricchimento senza causa è un'azione sussidiaria?
+vt_risoluzione: L'inadempimento è di scarsa importanza: possiamo chiedere la risoluzione? | Dopo aver chiesto la risoluzione si può ancora pretendere l'adempimento? | La diffida ad adempiere che termine deve dare?
+vt_clausola_risolutiva: La clausola risolutiva espressa opera di diritto? | Come si comunica di volersi avvalere della clausola risolutiva?
+vt_eccezione_inadempimento: Possiamo sospendere il pagamento finché l'altra parte non esegue la sua prestazione? | L'eccezione di inadempimento contraria a buona fede è ammessa?
+vt_impossibilita: La prestazione è divenuta impossibile per un ordine dell'autorità: il contratto si risolve? | L'impossibilità temporanea esclude la responsabilità per il ritardo?
+vt_eccessiva_onerosita: I costi dei materiali sono raddoppiati: l'appaltatore può sciogliersi? | La risoluzione per eccessiva onerosità si evita offrendo condizioni eque?
+vt_buona_fede: La controparte ha interrotto le trattative all'ultimo: c'è responsabilità precontrattuale? | Quali danni si risarciscono per il recesso ingiustificato dalle trattative?
+vt_simulazione: Fra le parti la simulazione si prova solo con la controdichiarazione? | I creditori possono far valere la simulazione con testimoni? | La vendita nascondeva una donazione: che azione esperiamo?
+vt_transazione: La transazione si può risolvere per inadempimento? | La transazione firmata dal cliente preclude ulteriori pretese?
+vt_appalto: L'appaltatore ha abbandonato il cantiere: il committente può recedere? | Le variazioni al progetto vanno provate per iscritto? | Entro quando il committente denuncia le difformità dell'opera?
+vt_agenzia: L'agente ha diritto all'indennità di fine rapporto? | Il preponente ha revocato il mandato senza preavviso | Il diritto alla provvigione dell'agente quando matura?
+vt_mediatore: Il mediatore non iscritto all'albo ha diritto alla provvigione? | L'affare si è concluso dopo la scadenza dell'incarico: la provvigione è dovuta?
+vt_mandato: Il mandatario risponde della cattiva esecuzione dell'incarico? | Il mandato si può revocare prima della scadenza?
+con_nullo_o_annullabile: L'azione di nullità si prescrive? | L'azione di annullamento entro quanti anni si propone? | La nullità del contratto è rilevabile d'ufficio?
+con_penale: La penale manifestamente eccessiva si può ridurre? | Con la clausola penale si può chiedere il danno ulteriore?
+con_caparre: Il promittente venditore è inadempiente: recesso con il doppio della caparra o risoluzione? | La caparra si trattiene anche se si chiede la risoluzione giudiziale?
+con_preliminare: Il preliminare verbale di un immobile è valido? | Il termine per il definitivo è scaduto: come si procede contro il promittente?
+con_donazione: La donazione di modico valore richiede l'atto pubblico? | Il bonifico al figlio è una donazione nulla per difetto di forma? | La donazione indiretta va dimostrata?
+con_comodato: Il comodatario non restituisce l'immobile dopo la richiesta: quale azione proponiamo? | Il comodato senza termine quando cessa?
+vb_vizi_consenso: Il dolo della controparte rende annullabile il contratto? | L'errore deve essere essenziale e riconoscibile? | La violenza morale come causa di annullamento come si prova?
+vb_rescissione: La lesione oltre la metà quando consente la rescissione? | Il contratto concluso in stato di bisogno si può rescindere?
+vb_condizione: La condizione sospensiva non si è avverata per colpa di una parte | Pendente la condizione si può disporre del diritto?
+vb_rappresentanza: Il contratto è stato firmato da chi non aveva poteri: è efficace? | La ratifica del falsus procurator entro quando si fa?
+vb_esecuzione_specifica: Il promittente venditore rifiuta il rogito: possiamo ottenere una sentenza che trasferisca l'immobile? | Per la domanda ex articolo 2932 serve l'offerta del prezzo?
+vb_ricognizione_debito: Il riconoscimento scritto del debito inverte l'onere della prova? | La promessa di pagamento firmata dispensa dal provare il rapporto?
+vb_compenso_professionista: Il cliente non paga la parcella del professionista: quale rito si usa? | Senza preventivo scritto il compenso come si determina?
+vb_vendita: Il venditore tace un vizio della cosa venduta: quali rimedi ha il compratore? | La mancanza di qualità promesse entro quando si denuncia?
+rc_errore_medico: L'azione contro la struttura sanitaria in quanti anni si prescrive? | La responsabilità del medico dipendente è extracontrattuale? | Per il danno da malpractice serve il tentativo di conciliazione o la mediazione? | Il consenso informato mancava: il danno è risarcibile? | Il termine per chiedere i danni per un intervento sbagliato da quando decorre?
+rc_sinistro: Nello scontro fra veicoli la responsabilità si presume uguale? | Il trasportato a chi chiede il risarcimento? | La richiesta danni all'assicurazione quali requisiti deve avere?
+rc_danni_animali: Il proprietario del cane risponde anche senza colpa? | Il caso fortuito nella responsabilità per danni da animali come si prova?
+rc_cose_in_custodia: Il custode risponde dei danni causati dalla cosa in custodia? | Il comportamento imprudente del danneggiato esclude la responsabilità del custode? | Il cliente è scivolato sul pavimento bagnato del supermercato | Una sedia del locale ha ceduto e sono finito a terra | Mi è crollato addosso lo scaffale del negozio
+cond_delibera_contraria: Il termine di trenta giorni per il condomino assente decorre dalla comunicazione del verbale? | Il condomino assente ha ricevuto il verbale dopo mesi: può ancora impugnare? | La delibera nulla si può impugnare in ogni tempo? | La delibera approvata senza maggioranza è annullabile? | L'amministratore non mi ha mai spedito il verbale della riunione, posso ancora contestare?
+vc_convocazione: L'avviso di convocazione è arrivato due giorni prima dell'assemblea | Uno dei condomini non è stato convocato: la delibera è annullabile? | L'ordine del giorno era generico
+vc_maggioranze: Con quale maggioranza si approvano le innovazioni? | Per modificare le tabelle millesimali serve l'unanimità? | Quali quorum servono in seconda convocazione?
+cond_moroso: L'amministratore può ottenere un decreto ingiuntivo senza autorizzazione dell'assemblea? | Entro quando l'amministratore deve agire contro il condomino moroso? | Il nuovo proprietario risponde delle spese condominiali arretrate?
+loc_moroso: Dopo quanti canoni non pagati si può intimare lo sfratto? | Lo sfratto per morosità davanti a quale giudice si propone? | Il conduttore non paga gli oneri accessori: si può sfrattare?
+vy_durata_sfratto: Il giudice quale termine fissa per il rilascio? | Dopo la convalida come si arriva allo sgombero?
+loc_disdetta: Il locatore non ha mandato la disdetta: il contratto si rinnova? | La disdetta alla prima scadenza richiede motivi precisi?
+vs_negozio_in_affitto: Il conduttore commerciale ha diritto all'indennità per la perdita dell'avviamento? | La prelazione nella vendita dei locali commerciali spetta all'inquilino? | Il conduttore del negozio può recedere per gravi motivi?
+va_registrazione: Il contratto di locazione non registrato è nullo? | Chi paga l'imposta di registro sulla locazione?
+va_cauzione: Il locatore può trattenere il deposito cauzionale per i danni? | Il deposito cauzionale produce interessi?
+fam_affidamento: Il giudice può disporre l'affidamento esclusivo a un genitore? | L'affidamento condiviso prevede tempi uguali con i figli?
+fam_figlio_adulto: Il mantenimento del figlio di trent'anni che non lavora è ancora dovuto? | Chi deve provare che il figlio è economicamente autosufficiente? | Il genitore può versare l'assegno direttamente al figlio maggiorenne?
+fam_assegno_divorzio: L'assegno divorzile ha funzione compensativa? | La nuova convivenza dell'ex coniuge fa venir meno l'assegno? | Come si quantifica l'assegno di divorzio?
+vf_fine_assegno: L'assegno di mantenimento cessa con le nuove nozze? | L'obbligato ha perso il lavoro: può chiedere la revoca dell'assegno?
+fam_casa_coniugale: La casa familiare di proprietà dei suoceri si può assegnare? | L'assegnazione della casa cessa se il genitore convive con un altro? | Il provvedimento di assegnazione è opponibile a chi compra la casa?
+fam_divorzio_quando: Dopo quanto tempo dalla comparizione si propone il divorzio? | Si può chiedere il divorzio nello stesso ricorso della separazione? | Da quando decorrono i sei mesi per il divorzio?
+vf_addebito: L'infedeltà basta per ottenere l'addebito? | L'addebito richiede il nesso fra violazione e crisi? | L'abbandono del tetto coniugale giustifica l'addebito?
+fam_spese_straordinarie: Le spese straordinarie non concordate vanno rimborsate? | Per recuperare le spese extra dei figli serve un nuovo titolo?
+vf_paternita: L'azione di disconoscimento entro quando si propone? | La dichiarazione giudiziale di paternità richiede il test genetico? | Il padre rifiuta l'esame del DNA: che valore ha?
+fam_riconoscimento_figlio: Il padre non vuole riconoscere il bambino: come si agisce? | Il riconoscimento tardivo richiede il consenso dell'altro genitore?
+vf_fondo_patrimoniale: I creditori possono aggredire i beni del fondo patrimoniale? | Il fondo patrimoniale è opponibile dalla trascrizione o dall'annotazione?
+suc_legittima: Il legittimario pretermesso quale azione propone? | L'azione di riduzione in quanti anni si prescrive? | Le donazioni fatte in vita si calcolano per la quota di riserva? | Il padre ha trasferito tutto a un figlio prima di morire: l'altro che cosa può chiedere?
+suc_quote_eredita: In mancanza di testamento come si dividono i beni fra coniuge e figli? | Il coniuge separato eredita?
+suc_debiti_defunto: L'erede risponde dei debiti oltre il valore dell'eredità? | L'accettazione con beneficio di inventario entro quando si fa? | Il chiamato che ha usato i beni ha accettato tacitamente?
+suc_divisione: Uno dei coeredi si oppone alla divisione: come si procede? | La domanda di divisione ereditaria richiede la mediazione? | L'immobile non è comodamente divisibile: a chi viene assegnato?
+suc_testamento_olografo: Il testamento olografo senza sottoscrizione è nullo? | Il testamento scritto al computer e firmato è valido? | La data falsa nel testamento olografo che effetti ha?
+vq_impugna_testamento: Il testatore era incapace al momento della redazione: come si impugna? | Entro quanti anni si impugna un testamento per incapacità naturale?
+ar_badante_testamento: Mia zia vuole lasciare l'appartamento alla signora che la cura | Posso lasciare i miei beni a chi mi assiste ogni giorno? | Il testamento a favore della badante si può impugnare? | Chi si occupa di me da anni avrà la mia casa, come lo scrivo?
+vl_impugna_licenziamento: Entro quando il lavoratore impugna il licenziamento per iscritto? | Dopo l'impugnazione stragiudiziale entro quanti giorni si deposita il ricorso? | L'impugnazione del licenziamento via PEC è valida?
+lav_giusta_causa: Quando il licenziamento in tronco è legittimo? | La sproporzione della sanzione rende illegittimo il licenziamento? | Il fatto contestato non sussiste: quale tutela spetta?
+vl_contestazione: La contestazione disciplinare è tardiva: il licenziamento è illegittimo? | Il lavoratore quanti giorni ha per difendersi dalla contestazione? | Il datore può licenziare senza aver contestato l'addebito?
+vl_comporto: Il superamento del periodo di comporto giustifica il licenziamento? | Le assenze per infortunio si contano nel comporto?
+vl_mansioni: Il lavoratore adibito a mansioni inferiori che cosa può chiedere? | Lo svolgimento di mansioni superiori dà diritto alla promozione dopo quanto tempo?
+vl_trasferimento: Il trasferimento privo di ragioni organizzative è impugnabile? | Entro quando si impugna il trasferimento del lavoratore? | Il dipendente assistito dalla legge 104 può essere trasferito?
+vl_contratto_termine: Il contratto a termine senza causale oltre l'anno si converte? | Quante proroghe sono ammesse nel contratto a termine? | Entro quando si impugna il termine illegittimo?
+vl_controlli: Le chat del computer aziendale si possono usare per una sanzione disciplinare? | I controlli difensivi del datore sono leciti senza accordo sindacale? | Il datore può leggere la posta elettronica del dipendente dopo il licenziamento? | Le immagini della telecamera non autorizzata sono utilizzabili contro il lavoratore? | L'azienda può aprire i messaggi WhatsApp del dipendente per punirlo?
+vl_appalto_solidale: Il committente risponde delle retribuzioni non pagate dall'appaltatore? | Entro quanti anni si agisce contro il committente per i crediti di lavoro?
+vl_trasferimento_azienda: Il cessionario risponde dei crediti di lavoro anteriori? | Il rapporto di lavoro prosegue con chi compra l'azienda?
+vl_non_concorrenza: Il patto di non concorrenza senza corrispettivo è nullo? | Quanto può durare il patto di non concorrenza di un dirigente?
+vl_subordinato_autonomo: Quali indici dimostrano la subordinazione? | Il collaboratore con partita IVA può chiedere il riconoscimento del rapporto subordinato?
+vs_rinuncia_firmata: La quietanza a saldo firmata dal lavoratore è impugnabile? | Entro quanti mesi si impugna una rinuncia del lavoratore?
+lav_infortunio: Il danno differenziale come si calcola? | Il datore risponde se il lavoratore è stato imprudente? | L'INAIL può agire in regresso contro il datore?
+lav_mobbing: Quali elementi deve provare il lavoratore per il mobbing? | Le condotte vessatorie del superiore sono risarcibili anche senza intento persecutorio?
+vi_liquidazione_giudiziale: Quali effetti ha la liquidazione giudiziale sui creditori? | Le azioni esecutive individuali si fermano con la liquidazione giudiziale? | Chi può reclamare la sentenza di liquidazione giudiziale?
+vi_sovraindebitamento: Il consumatore sovraindebitato quale procedura può scegliere? | Il piano del consumatore richiede il voto dei creditori? | L'esdebitazione dell'incapiente quando è concessa?
+vi_concordato: Quali maggioranze servono per il concordato preventivo? | Il concordato in continuità quanto deve pagare ai chirografari?
+vs_socio_ruba: L'amministratore ha distratto fondi sociali: quale azione spetta al socio? | Il socio non amministratore può vedere i libri sociali? | La revoca cautelare dell'amministratore di srl come si chiede?
+pen_dopo_la_denuncia: Dopo l'iscrizione della notizia di reato quanto durano le indagini? | La persona offesa come viene informata degli sviluppi? | Dopo aver sporto denuncia quali passi ci sono?
+pen_sono_denunciato: Il mio assistito ha saputo di essere iscritto nel registro degli indagati | L'indagato può non rispondere all'interrogatorio? | Ho saputo che qualcuno mi ha querelato, da dove comincio?
+pen_avviso_conclusione_indagini: Dopo l'avviso di conclusione delle indagini quanti giorni ha la difesa? | Con il 415 bis possiamo chiedere l'interrogatorio?
+pen_patteggiamento_spiegato: L'imputato fino a quale momento può chiedere l'applicazione della pena? | Il patteggiamento comporta il pagamento delle spese? | La sentenza di patteggiamento vale come condanna?
+pen_messa_alla_prova_generale: Per quali reati è ammessa la messa alla prova? | La messa alla prova estingue il reato? | L'istanza di messa alla prova entro quando si presenta?
+pen_sospensione_condizionale: La sospensione condizionale si può concedere due volte? | Fino a quanti anni di pena si può sospendere la condanna?
+pen_arresti_domiciliari: La custodia cautelare in carcere quando si può sostituire? | L'imputato agli arresti domiciliari può lavorare?
+vk_riesame: Entro quanti giorni si propone il riesame della misura cautelare? | Il tribunale del riesame entro quando decide? | Il sequestro preventivo si impugna con il riesame?
+vk_archiviazione_assoluzione: Che differenza c'è fra archiviazione e proscioglimento? | L'indagine archiviata si può riaprire?
+vk_persona_offesa: Fino a quando la persona offesa può costituirsi parte civile? | La costituzione di parte civile sospende la causa civile già iniziata?
+vk_incidente_probatorio: Quando si può chiedere l'incidente probatorio? | L'audizione protetta del minore avviene con l'incidente probatorio?
+vk_interrogatorio_garanzia: Entro quando il giudice interroga chi è in custodia cautelare? | L'interrogatorio preventivo prima della misura quando è previsto?
+vx_prescrizione_reato: In quanti anni si prescrive il reato di truffa? | L'improcedibilità per superamento della durata dell'appello come funziona? | La recidiva allunga la prescrizione del reato?
+vx_appello_penale: L'imputato vuole impugnare la condanna del tribunale: entro quando? | Quali sentenze penali non sono appellabili? | L'atto di appello penale deve avere motivi specifici?
+vx_denuncia_querela: La querela si può presentare tramite l'avvocato? | L'esposto obbliga il pubblico ministero a indagare?
+vy_procedibile_ufficio: Il furto è perseguibile d'ufficio o a querela? | Le lesioni stradali sono procedibili a querela?
+pen_ritirare_querela: La remissione della querela richiede l'accettazione del querelato? | Per lo stalking la querela è revocabile?
+vn_appropriazione: L'amministratore di condominio che trattiene le somme commette appropriazione indebita? | L'appropriazione indebita è procedibile a querela?
+vn_truffa: Quali sono gli elementi del reato di truffa? | La truffa contrattuale quando si configura?
+vn_calunnia_diffamazione: Qual è la differenza fra ingiuria e diffamazione? | Incolpare qualcuno sapendolo innocente è calunnia? | Un collega va dicendo a tutti che prendo la roba dal deposito | In ufficio girano voci false su di me e so chi le ha messe in giro | La mia vicina racconta a tutti che sono un ladro
+vr_maltrattamenti: I maltrattamenti in famiglia richiedono l'abitualità? | La convivenza è necessaria per il reato di maltrattamenti?
+vr_bancarotta: L'imprenditore che ha distratto beni prima del fallimento che reato commette? | La bancarotta semplice e quella fraudolenta in che cosa differiscono?
+vr_guida_ebbrezza: Il rifiuto dell'alcoltest come è punito? | L'etilometro non era revisionato: possiamo contestare la prova? | Per la guida in stato di ebbrezza sono ammessi i lavori di pubblica utilità?
+vu_ricorso_tar: Entro quanti giorni si notifica il ricorso al TAR? | Il ricorso al TAR va notificato anche al controinteressato?
+vu_silenzio: L'amministrazione non conclude il procedimento: quale azione si propone? | Il ricorso contro il silenzio inadempimento entro quando si propone?
+pa_accesso_atti: L'ente non risponde alla richiesta di accesso ai documenti: entro quando si ricorre? | Il diniego di accesso agli atti davanti a chi si impugna? | Il silenzio di trenta giorni sull'accesso vale come rifiuto? | Il Comune non ci fa vedere la pratica edilizia del vicino
+vu_autotutela: L'annullamento d'ufficio di un permesso entro quanto tempo è possibile? | L'amministrazione può revocare un provvedimento favorevole?
+vu_preavviso_rigetto: Quanti giorni ci sono per rispondere al preavviso di rigetto? | Il diniego senza preavviso di rigetto è illegittimo?
+trib_avviso_accertamento: L'avviso di accertamento entro quanti giorni si impugna? | Il contribuente può chiedere l'adesione dopo l'avviso? | Davanti a quale giudice si contesta un avviso di accertamento?
+trib_prescrizione: Le cartelle per sanzioni in quanti anni si prescrivono? | L'intimazione di pagamento interrompe la prescrizione del tributo?
+prop_usucapione_spiegata: Il comproprietario può usucapire la quota degli altri? | Quali atti interrompono l'usucapione? | Il possesso deve essere pacifico e continuo per vent'anni?
+vb_possessorie: L'azione di reintegrazione entro quando si propone? | Lo spoglio violento o clandestino del possesso come si contesta?
+vb_rivendica: Chi agisce in rivendica deve provare la proprietà? | L'occupante senza titolo si fa uscire con l'azione di rivendicazione?
+prop_servitu: La servitù di passaggio si perde per non uso? | Il proprietario del fondo intercluso come ottiene il passaggio?
+vb_luci_vedute: A che distanza dal confine si può aprire una finestra? | La veduta aperta da vent'anni si può far chiudere?
+prop_rumori_vicino: Il limite della normale tollerabilità dei rumori come si accerta? | Le immissioni sonore danno diritto al risarcimento?
+vs_contratto_mai_chiesto: Al telefono hanno fatto dire sì a mio nonno e gli hanno cambiato fornitore | Mia madre anziana ha accettato un'offerta del gas senza rendersene conto
+ar_cambio_gestore_truffa: Hanno convinto al telefono mia zia a cambiare compagnia della luce | Un finto operatore ha fatto cambiare gestore a mio padre
+suc_donazione_contestata: Papà ha dato l'appartamento a mio fratello quando era ancora vivo e io resto a mani vuote | La casa è già intestata a mia sorella da prima della morte di mamma
+ar_pagamento_diretto: Il mio ex non versa l'assegno, posso farlo pagare dalla sua ditta? | Si può prendere il mantenimento direttamente dallo stipendio del padre? | Pagamento diretto dell'assegno da parte del datore di lavoro: come si chiede? | Il datore dell'ex non versa l'assegno dopo la notifica | Quanti mesi di arretrato servono per rivolgersi al datore? | L'INPS può versarmi l'assegno togliendolo dalla pensione dell'ex? | Serve il giudice per l'ordine di pagamento diretto?
+con_diffida: Ho ricevuto una lettera da un legale che pretende diecimila euro | Un avvocato mi scrive che devo pagare entro quindici giorni | È arrivata la raccomandata di uno studio legale con una richiesta di soldi | La diffida dell'avvocato di controparte va riscontrata?
+vz_distacco_utenze: Il padrone di casa minaccia di chiudermi l'acqua | Il locatore ha staccato la luce all'inquilino moroso: è lecito?
+ar_revocatoria_curatore: Il curatore vuole indietro i soldi che la ditta mi aveva pagato | Una società poi fallita mi ha pagato una fattura e ora me la richiedono | Revocatoria fallimentare dei pagamenti: quanto si va indietro? | Ho comprato un macchinario da una ditta che è fallita dopo tre mesi | Chi deve provare che conoscevo l'insolvenza? | Il pagamento ricevuto cinque mesi prima del fallimento è revocabile? | Mi è arrivata una lettera del curatore che contesta un bonifico | La vendita a prezzo basso fatta dal fallito si può annullare? | Quali pagamenti sono esclusi dalla revocatoria del curatore? | Il mio cliente è fallito e dicono che i suoi pagamenti non valgono

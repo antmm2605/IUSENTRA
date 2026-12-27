@@ -277,12 +277,13 @@ def rallentato(motore: Motore) -> None:
     _in_sottofondo(_dopo_il_ritardo, motore.base, motore)
 
 
-def chiama(messaggi: list[dict[str, str]], *, massimo: int, attesa: float, motore: Motore) -> str | None:
+def chiama(messaggi: list[dict[str, str]], *, massimo: int, attesa: float, motore: Motore,
+           temperatura: float = 0.3) -> str | None:
     """Una risposta del modello, o None se non arriva: la conversazione non si blocca mai. ``Lento`` se scade il tempo."""
     try:
         risposta = requests.post(f"{motore.base}/api/chat", headers=motore.intestazioni, timeout=(1.5, attesa), json={
             "model": modello(), "messages": messaggi, "stream": False, "keep_alive": _keep_alive(),
-            "options": {"temperature": 0.3, "num_predict": massimo},
+            "options": {"temperature": temperatura, "num_predict": massimo},
         })
         risposta.raise_for_status()
         dati = risposta.json()

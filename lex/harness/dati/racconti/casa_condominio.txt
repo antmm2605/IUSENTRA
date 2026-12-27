@@ -1,0 +1,104 @@
+app_lavori_fatti_male: La ditta mi ha rifatto il bagno e perde dappertutto | Il cappotto termico si sta staccando | L'impresa ha lasciato i lavori a metà | Il parquet nuovo si è già sollevato
+cond_bnb: Il vicino affitta a turisti e c'è via vai continuo | Il condominio può vietare i b and b?
+cond_delibera_contraria: L'assemblea ha deciso una cosa assurda e io non ero d'accordo | Come impugno una delibera del condominio? | Hanno approvato una spesa senza di me
+cond_lastrico: Il terrazzo di sopra perde, chi paga la riparazione? | Il tetto a uso esclusivo chi lo ripara?
+cond_moroso: Un condomino non versa le quote da anni | Il vicino non paga il condominio e paghiamo noi | Come si recuperano le spese condominiali da chi è in ritardo?
+dr_animali_condominio: Mi dicono che non posso tenere il cane in casa | Il regolamento vieta gli animali, vale?
+dr_revoca_amministratore: Vogliamo mandare via l'amministratore | L'amministratore del palazzo non fa i rendiconti, il giudice può toglierlo?
+edil_abuso_mio: Ho chiuso il balcone senza chiedere niente al Comune | Ho allargato casa senza permesso, cosa rischio? | Ho costruito un garage senza autorizzazione
+edil_diniego_permesso: Il Comune non mi fa costruire | Mi hanno bocciato il progetto della casa
+edil_sanatoria: Posso regolarizzare la veranda? | Come metto a posto un abuso fatto anni fa? | Si può sanare una stanza in più?
+loc_disdetta: Voglio riavere la casa che ho affittato alla fine del contratto | Come do la disdetta all'inquilino? | Il proprietario mi ha mandato la disdetta | Il padrone di casa non vuole rinnovarmi il contratto
+loc_durata: Quanto dura un quattro più quattro? | Posso affittare per un anno solo? | Fino a quando vale il mio contratto d'affitto?
+loc_moroso: L'inquilino non paga da quattro mesi | Ho affittato casa e non vedo un euro | Come lo mando via se non paga l'affitto? | Il conduttore è in ritardo coi canoni, vogliamo lo sfratto
+loc_proprietario_entra: Il padrone di casa ha le chiavi ed entra quando vuole | Il proprietario pretende di controllare l'appartamento ogni mese
+loc_recesso_conduttore: Voglio lasciare l'appartamento in affitto prima della fine | Mi trasferisco, quanto preavviso devo dare al proprietario? | Posso andarmene dalla casa in affitto dopo un anno?
+loc_transitorio: Mi serve una casa per sei mesi | Sono uno studente fuori sede, che contratto faccio?
+va_aumento: Il proprietario vuole più soldi d'affitto | Mi ha alzato il canone da un mese all'altro | Può aumentare l'affitto per l'inflazione?
+va_cauzione: Ho lasciato la casa e non mi ridà la caparra | Il padrone di casa si tiene il deposito | Quante mensilità di cauzione può chiedere?
+va_durata: Quanto deve durare per legge l'affitto di una casa?
+va_registrazione: L'affitto non è mai stato registrato | Chi deve registrare il contratto di locazione? | Entro quanto si registra l'affitto?
+va_spese_inquilino: Tocca a me inquilino pagare la pulizia delle scale? | Il proprietario mi gira tutte le spese del condominio
+va_subaffitto: Posso affittare una stanza a un amico? | L'inquilino ha messo altra gente in casa mia
+vc_convocazione: Non mi hanno avvisato dell'assemblea | L'amministratore non fa una riunione da due anni | Con quanto anticipo si convoca il condominio?
+vc_lastrico: Come si dividono le spese del lastrico solare?
+vc_maggioranze: Quanti voti servono per rifare la facciata? | Con che maggioranza decide l'assemblea?
+vc_parti_comuni: Il sottotetto è di tutti o di chi sta sopra? | Un condomino usa il cortile come se fosse suo | Come si calcolano i millesimi?
+vc_riscaldamento: Vorrei mettermi una caldaia mia | Se mi stacco dal centralizzato pago ancora?
+vd_abitazione_superficie: Mi hanno dato il diritto di abitare nella casa | Che cos'è il diritto di superficie?
+vd_comunione: Siamo in due proprietari di un terreno e non andiamo d'accordo | Come si scioglie la comunione su un immobile? | L'altro comproprietario usa tutto da solo
+vd_confini: Non sappiamo dove passa il confine fra i terreni | Il vicino ha spostato i paletti | A che distanza dal confine posso costruire?
+vd_possesso: Che differenza c'è fra possesso e proprietà?
+vd_servitu: Che cos'è una servitù? | Nel mio campo passano i tubi dell'acqua del vicino | L'Enel ha un palo sul mio terreno | Un tubo di scarico altrui attraversa il mio giardino, devo sopportarlo?
+prop_abuso_del_vicino: Il vicino ha costruito una veranda abusiva | Il mio confinante ha alzato un piano senza permesso, come lo segnalo?
+prop_alberi_confine: I rami del vicino entrano nel mio giardino | Le radici del pino mi rovinano il vialetto | A quanti metri si piantano gli alberi?
+prop_distanze_costruzioni: Il vicino sta costruendo troppo vicino a casa mia | Il palazzo nuovo mi copre la finestra | Quanti metri ci devono essere fra due case?
+prop_rumori_vicino: Il vicino mette la musica alta di notte | Il cane di sotto abbaia tutto il giorno | Sopra di me corrono e spostano mobili fino a tardi | Il locale sotto casa fa chiasso ogni sera | Il gallo del vicino canta all'alba
+prop_servitu: Per arrivare a casa devo passare sul terreno del vicino | Il mio campo non ha uscita sulla strada | Il proprietario accanto non mi lascia più passare
+prop_usucapione_spiegata: Coltivo quel campo da venticinque anni, è mio? | Dopo quanti anni una casa diventa mia per usucapione?
+prop_usufrutto: Mia madre ha l'usufrutto, posso vendere la casa? | Chi paga le tasse fra usufruttuario e nudo proprietario?
+vq_fine_usufrutto: L'usufruttuario è morto, che devo fare? | Quando finisce l'usufrutto?
+rc_infiltrazioni: Mi piove in casa dal bagno di sopra | Ho una macchia sul soffitto per colpa del vicino | L'appartamento sopra il mio mi ha allagato
+vw_acqua_dal_vicino: La signora di sopra scuote le tovaglie sul mio balcone | Mi cade addosso l'acqua delle piante di chi sta sopra | Il vicino nutre i piccioni e mi sporcano tutto | Buttano mozziconi dalla finestra sul mio terrazzo
+vw_pianerottolo: Il vicino lascia scarpe e biciclette sul pianerottolo | Posso mettere una pianta nell'ingresso comune?
+vj_posto_auto: Mi parcheggiano nel mio posto auto | Non ci sono posti per tutti nel cortile condominiale
+vj_piscina_giardino: Vorrei fare una piscina, che permesso serve? | Posso montare una casetta di legno in giardino?
+vj_casa_occupata: Degli sconosciuti sono entrati nella casa al mare e ci vivono | Hanno cambiato la serratura della casa di mio padre | Come libero un appartamento occupato?
+vj_conformita_catastale: La piantina della casa non corrisponde, posso vendere? | Il notaio dice che c'è una difformità catastale
+vj_cancella_ipoteca: Ho finito il mutuo, l'ipoteca sparisce da sola? | La banca non cancella l'ipoteca
+vj_tasse_vendita_casa: Se vendo la casa dopo tre anni pago le tasse? | Ho ereditato un appartamento e lo vendo, che imposte ci sono?
+con_comodato: Ho prestato casa a mio figlio e ora la rivoglio | Ho dato l'appartamento gratis a un'amica | Vivo gratis nella casa di mio suocero, può mandarmi via?
+con_preliminare: Ho firmato il compromesso e il venditore non va dal notaio | Che valore ha il preliminare di vendita?
+con_caparre: Ho versato la caparra e il venditore si è tirato indietro | Se non compro più perdo la caparra? | Il compratore ha rinunciato, posso tenere la caparra?
+con_recesso_preliminare: Ho firmato un compromesso ma ho cambiato idea | Posso tirarmi indietro dall'acquisto della casa?
+con_ipoteca_nascosta: Ho comprato casa e ho scoperto che c'era un'ipoteca | Il venditore non mi aveva detto del pignoramento sulla casa
+vs_casa_con_abuso: Ho comprato un appartamento e la mansarda è abusiva | Il venditore mi ha nascosto che la veranda non era in regola
+vy_casa_difettosa: Dopo il rogito ho trovato muffa e crepe | La casa che ho comprato ha il tetto che perde | Entro quanto denuncio i difetti della casa comprata?
+vy_comprare_casa: Voglio comprare casa, cosa devo controllare? | Quali verifiche si fanno prima del rogito?
+vq_costruttore_fallito: Il costruttore non finisce la casa e ho dato gli anticipi | Ho pagato per una casa su carta e l'impresa è fallita
+vq_senza_abitabilita: La casa non ha l'agibilità | Mi vendono un appartamento senza certificato di abitabilità
+vq_inquilino_lavori: Ho rifatto la cucina nella casa in affitto, me la rimborsa? | L'inquilino ha buttato giù un muro
+vq_manutenzione_affitto: Si è rotta la caldaia della casa in affitto, chi la paga? | Lo scaldabagno non va e il proprietario non viene
+vq_affitto_turisti: Affitto casa ai turisti, cosa mi serve? | Ho preso una multa per il codice dell'annuncio Airbnb
+vq_conti_condominio: L'amministratore non mi fa vedere le fatture | Sospetto che i conti del palazzo siano gonfiati
+vq_lavori_straordinari: L'assemblea ha deciso di rifare il tetto, devo pagare per forza? | Chi paga i lavori se ho appena comprato?
+vq_nomina_amministratore: Siamo in sei, ci vuole l'amministratore? | Chi nomina l'amministratore del palazzo?
+vq_passo_carrabile: Mi parcheggiano davanti al garage | Quanto costa il passo carrabile?
+vs_ascensore_nuovo: Mia madre è in carrozzina e il palazzo non ha l'ascensore | Voglio mettere un montascale ma gli altri non vogliono
+vy_ascensore: Sto al piano terra, devo pagare l'ascensore? | Come si divide la spesa della scala?
+vs_antenna: Posso mettere la parabola sul balcone? | Il condominio non mi lascia installare l'antenna della TV
+vs_danni_inquilino: L'inquilino mi ha lasciato la casa distrutta | Se n'è andato e ha rotto porte e sanitari
+vs_muffa_affitto: La casa in affitto è piena di muffa | Il proprietario non ripara l'umidità e mio figlio si ammala
+vs_negozio_in_affitto: Il proprietario vuole riprendersi il mio negozio | Mi spetta la buonuscita per il locale commerciale? | Quanto dura l'affitto di un ufficio?
+vs_ospite_in_casa: Mio fratello doveva stare un mese e non se ne va | La mia ex fidanzata non vuole lasciare casa mia | Ho dato una stanza a un conoscente e non esce più
+vs_passaggio_chiuso: Hanno messo una sbarra sulla strada che faccio da sempre | Il vicino ha chiuso il vialetto comune con una catena
+vs_proprietario_prima: Il padrone di casa mi vuole fuori anche se il contratto non è finito | Il proprietario dice che la casa gli serve per il figlio
+vs_terreno_in_affitto: Coltivo un campo in affitto e il padrone lo rivuole | Quanto dura l'affitto di un terreno agricolo?
+vs_terreno_usato_da_anni: Un uomo usa il mio terreno da vent'anni e dice che è suo | Curo l'orto di uno che non si è mai visto
+vs_rifiuti_terreno: Hanno scaricato calcinacci nel mio campo | Il Comune mi ordina di pulire rifiuti che non ho messo io
+vs_furto_ponteggi: I ladri sono entrati dall'impalcatura del palazzo
+vy_affitto_senza_contratto: Abito in affitto senza niente di scritto | Pago in nero l'affitto, cosa rischio?
+vy_cedolare: Conviene la cedolare secca? | Che tasse pago sull'affitto?
+vy_confini_muri: Il vicino vuole che paghi metà della recinzione | Di chi è il muro fra i due giardini?
+vy_durata_sfratto: Quanto ci vuole per uno sfratto? | Dopo la convalida quando esce l'inquilino?
+vy_esproprio: Vogliono espropriarmi il campo per la ferrovia | Il Comune prende la mia terra per un'opera pubblica
+espr_indennita: Quanto mi pagano per il terreno espropriato? | L'indennizzo dell'esproprio è troppo basso
+vw_sfratto_famiglia: Ho lo sfratto e due bambini piccoli | Si può rimandare lo sfratto a un malato?
+vw_edificio_pericolante: La casa accanto sta per crollare | Il muro del vicino pende verso il mio cortile | C'è un pino pericolante che minaccia il mio tetto | Il cornicione del palazzo perde pezzi
+vd_albero_caduto: Un ramo è caduto sulla mia auto | L'albero del Comune mi ha sfondato il tetto | Una tegola mi ha colpito la macchina
+vw_caduta_scale: Sono scivolata sulle scale del palazzo appena lavate | Mi sono fatto male in un negozio col pavimento bagnato | L'ascensore del condominio si è bloccato e mi sono ferito
+vw_terreno_agricolo: Vendono il campo confinante, ho la precedenza? | Che cos'è la prelazione agraria?
+vw_visura_ipoteca: Come so se su quella casa ci sono debiti? | Dove controllo se un immobile è ipotecato?
+vb_luci_vedute: Il vicino ha aperto una finestra che guarda dentro casa mia | Posso aprire una finestra sul lato del vicino?
+vb_accessione: Ho costruito sul terreno di mio padre, di chi è la casa? | Il vicino ha costruito sul mio suolo
+vb_possessorie: Mi hanno tolto l'uso del cortile con la forza | Mi hanno cambiato la serratura e sono rimasto fuori
+vb_rivendica: Un altro sostiene che il mio terreno è suo | Come faccio a farmi restituire un immobile che è mio?
+vb_multiproprieta: Ho una multiproprietà e non riesco a liberarmene
+vt_mediatore: L'agenzia vuole la commissione anche se non ho comprato | Quanto si paga l'agente immobiliare? | Ho comprato direttamente dal proprietario, devo pagare l'agenzia?
+vt_prelazione: Il proprietario vende il negozio che affitto, ho la precedenza?
+vx_rilascio: Come si libera una casa con l'ufficiale giudiziario? | L'inquilino non esce nonostante lo sfratto
+vq_imu: Devo pagare l'IMU sulla casa dei miei? | Sulla seconda casa quanto pago al Comune?
+vs_tari: La casa è vuota, devo pagare la tassa rifiuti? | Mi arriva la TARI di un appartamento dove non abito
+vz_ordinanza_sindaco: Il sindaco mi ordina di sgomberare | Il Comune mi impone di tagliare le siepi
+priv_telecamera_casa: Il vicino ha una telecamera puntata sulla mia porta | Posso mettere le telecamere davanti casa? | La videocamera di quello di fronte inquadra il mio cortile
+gar_ipoteca: Che cos'è un'ipoteca sulla casa? | La banca mette l'ipoteca, posso vendere?

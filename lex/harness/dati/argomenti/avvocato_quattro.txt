@@ -1,0 +1,174 @@
+# Punti precisi chiesti dagli avvocati e casi di vita mancanti dopo il banco 28 (27/12/2026). Norme rilette parola per parola.
+@ ar_documenti_trattenuti | professionisti | professionista che trattiene i documenti del cliente
++ Il professionista non può tenersi i documenti del cliente per farsi pagare: può trattenerli solo per il tempo strettamente necessario a tutelare i propri diritti. {cc:2235 non può ritenere le cose e i documenti ricevuti} {cc:2235 se non per il periodo strettamente necessario alla tutela dei propri diritti}
++ Chi resta senza carte può chiedere anche i danni, per esempio una sanzione presa perché mancavano i documenti. {cc:1218 è tenuto al risarcimento del danno}
+> Chiedi i documenti con una PEC o una raccomandata che li elenca e dà un termine preciso; il compenso si discute a parte.
+? elenco dei documenti; incarico firmato; compenso ancora da pagare
+~ il geometra si tiene le carte della casa finché non lo pago | lo studio paghe non mi restituisce i cedolini perché ho cambiato consulente | il vecchio avvocato non consegna il fascicolo al nuovo | il consulente può trattenere le scritture contabili del cliente? | ho una parcella aperta e il ragioniere blocca i registri IVA | come riavere i documenti dal professionista revocato | l'architetto non mi dà i progetti che ho già pagato in parte | esiste un diritto di ritenzione sui documenti del cliente? | il notaio trattiene gli originali per una nota spese contestata | ho tolto l'incarico al contabile e lui non mi passa niente
+
+@ ar_cassazione_non_sospende | processo civile | sospensione della sentenza d'appello durante la Cassazione
++ No: il ricorso per cassazione non blocca l'esecuzione della sentenza. {cpc:373 Il ricorso per cassazione non sospende la esecuzione della sentenza}
++ La sospensione si chiede al giudice che ha pronunciato la sentenza impugnata, e serve un danno grave e irreparabile. {cpc:373 il giudice che ha pronunciato la sentenza impugnata può, su istanza di parte} {cpc:373 grave e irreparabile danno}
++ Se c'è grande urgenza, il blocco può arrivare subito, prima dell'udienza. {cpc:373 può essere disposta provvisoriamente l'immediata sospensione dell'esecuzione}
+> Deposita prima il ricorso per cassazione e poi l'istanza, con le prove del danno: bilanci, estratti conto, rischio di non riavere i soldi.
+? sentenza d'appello; ricorso per cassazione notificato; prove del danno
+~ a chi si chiede di sospendere la sentenza della corte d'appello se faccio ricorso in Cassazione? | l'inibitoria in pendenza di cassazione davanti a quale giudice va proposta? | ho fatto ricorso in Cassazione ma l'altro mi ha già mandato il precetto | istanza ex art. 373: quali presupposti servono? | posso fermare il pignoramento mentre aspetto la Cassazione? | la controparte esegue la sentenza di secondo grado anche se ho impugnato | si può avere la sospensiva in Cassazione prima dell'udienza? | devo pagare subito anche se la causa va in Cassazione? | la sentenza d'appello resta esecutiva durante il giudizio di legittimità? | la Corte di cassazione può sospendere la condanna?
+
+@ ar_disconoscere_fotocopia | prove | fotocopia contestata in causa
++ La fotocopia vale come l'originale se non viene contestata in modo espresso. {cc:2719 non è espressamente disconosciuta}
++ La contestazione va fatta subito: nella prima udienza o nella prima risposta dopo che la copia è stata depositata. {cpc:215 nella prima udienza o nella prima risposta successiva alla produzione}
++ Se invece è falsa la firma, bisogna negare in modo formale la propria scrittura o la propria firma. {cpc:214 negare formalmente la propria scrittura o la propria sottoscrizione}
+> Non basta scrivere «si contesta tutto»: indica quale documento e in che cosa la copia è diversa dall'originale.
+? copia depositata; data del deposito; originale, se c'è
+~ entro quando va disconosciuta la copia depositata dall'altra parte? | hanno prodotto una fotocopia diversa dall'originale che ho io | la contestazione generica della copia basta? | la banca deposita solo la copia del contratto: posso oppormi? | che valore ha una fotocopia in una causa civile? | mi mostrano la scansione di un contratto e l'originale non c'è | disconoscimento della conformità della copia: come si scrive? | il giudice può usare una fotocopia come prova? | la copia fotografica non autenticata fa piena prova? | la società di recupero crediti ha solo una fotocopia della mia firma
+
+@ ar_revoca_rinuncia_eredita | successioni | ripensarci dopo la rinuncia all'eredità
++ Sì: chi ha rinunciato può ancora accettare, se nel frattempo l'eredità non è stata presa da un altro chiamato. {cc:525 possono sempre accettarla, se non è già stata acquistata da altro dei chiamati}
++ C'è tempo finché non passano dieci anni dall'apertura della successione. {cc:480 Il diritto di accettare l'eredità si prescrive in dieci anni} {cc:480 Il termine decorre dal giorno dell'apertura della successione}
++ Restano salvi i diritti che altri hanno acquistato nel frattempo sui beni. {cc:525 senza pregiudizio delle ragioni acquistate da terzi sopra i beni dell'eredità}
+> Prima di accettare controlla in tribunale se un altro erede ha già accettato: se sì, non si torna indietro.
+? atto di rinuncia; data della morte; chi altro poteva ereditare
+~ ho rinunciato all'eredità di mio padre e adesso è saltato fuori un terreno | mi sono pentita di aver rinunciato: posso tornare indietro? | la rinuncia all'eredità è definitiva? | dopo la rinuncia si può accettare con beneficio di inventario? | fino a quando chi ha rinunciato può cambiare idea? | mio fratello ha rinunciato e ora vuole la sua parte | dopo la rinuncia ha accettato mia sorella: ho perso tutto? | il chiamato rinunciante può recuperare la qualità di erede? | avevo detto no all'eredità per paura dei debiti, ma i debiti non c'erano | che succede se il rinunciante accetta prima degli altri chiamati?
+
+@ ar_impugnare_riconoscimento | famiglia | riconoscimento di un figlio non vero
++ Il riconoscimento si può impugnare se non è vero: può farlo chi ha riconosciuto, il figlio e chiunque vi abbia interesse. {cc:263 Il riconoscimento può essere impugnato per difetto di veridicità dall'autore del riconoscimento, da colui che è stato riconosciuto e da chiunque vi abbia interesse}
++ Chi ha riconosciuto ha di regola un anno dall'annotazione, e mai più di cinque anni; gli altri hanno cinque anni. Il figlio può farlo sempre. {cc:263 nel termine di un anno che decorre dal giorno dell'annotazione del riconoscimento} {cc:263 non può essere comunque proposta oltre cinque anni dall'annotazione} {cc:263 L'azione è imprescrittibile riguardo al figlio}
+> Prima di partire serve una prova genetica o un motivo serio, e il giudice guarda anche all'interesse del figlio.
+? atto di nascita con l'annotazione; data del riconoscimento; prove
+~ ho riconosciuto il bambino della mia compagna ma non è mio | posso togliere il cognome a un figlio che ho riconosciuto per amore? | impugnazione del riconoscimento per difetto di veridicità: termini | ho scoperto con il DNA che la bambina che ho riconosciuto non è mia figlia | i nonni possono contestare il riconoscimento fatto dal figlio morto? | mio padre mi ha riconosciuto ma non è il mio vero padre | quanto tempo ha chi ha riconosciuto un figlio per tirarsi indietro? | un parente può contestare che quel figlio sia del defunto? | il figlio riconosciuto può contestare la paternità dopo vent'anni? | riconoscimento di compiacenza: chi può impugnarlo?
+
+@ ar_ads_vendere_casa | famiglia | vendere la casa di chi ha l'amministratore di sostegno
++ Sì, ma serve prima l'autorizzazione del giudice tutelare. {cc:374 Il tutore non può senza l'autorizzazione del giudice tutelare} {cc:374 alienare beni} {cc:411 Si applicano all'amministratore di sostegno, in quanto compatibili}
++ Il giudice fissa il prezzo minimo, dice se vendere all'asta o a trattativa privata e come usare i soldi. {cc:376 determina se debba farsi all'incanto o a trattative private} {cc:376 fissandone in ogni caso il prezzo minimo}
+> Allega al ricorso una perizia della casa e spiega perché serve vendere, per esempio per pagare la casa di riposo.
+? decreto di nomina; perizia della casa; spese del beneficiario
+~ devo vendere l'appartamento di mamma per pagare la struttura, sono il suo amministratore di sostegno | chi autorizza la vendita dell'immobile dell'amministrato? | l'amministratore di sostegno può firmare il rogito da solo? | mio zio amministra nonna e vuole vendere il suo terreno | per vendere la casa di un beneficiario serve la perizia? | posso affittare o vendere la casa di mio fratello disabile che amministro? | vendita di un bene dell'amministrato a trattativa privata | dove va depositata l'istanza per vendere l'immobile del beneficiario? | l'amministratore ha venduto la casa senza chiedere al giudice | come si reimpiega il prezzo della casa venduta dall'amministratore di sostegno?
+
+@ ar_provvisionale | processo penale | provvisionale alla parte civile
++ La parte civile può chiedere un acconto sul risarcimento, la provvisionale, nei limiti del danno già provato. {cpp:539 A richiesta della parte civile} {cpp:539 nei limiti del danno per cui si ritiene già raggiunta la prova}
++ È subito esecutiva: si può incassare anche se la condanna viene appellata. {cpp:540 La condanna al pagamento della provvisionale è immediatamente esecutiva}
++ Il resto del danno si decide davanti al giudice civile. {cpp:539 pronuncia condanna generica e rimette le parti davanti al giudice civile}
+> Chiedila nelle conclusioni scritte, con la somma e le prove delle spese già sostenute.
+? costituzione di parte civile; spese mediche; altre prove del danno
+~ posso avere un anticipo dei danni già nel processo penale? | la provvisionale va pagata anche se l'imputato fa appello? | come si chiede l'acconto sul risarcimento al giudice penale? | la parte civile quando ottiene i primi soldi? | condanna generica e provvisionale: che differenza c'è? | l'imputato condannato non mi versa la provvisionale | il giudice penale non ha liquidato tutto il danno: che succede? | nelle conclusioni della parte civile che cosa si chiede? | mi hanno condannato a pagare subito una somma alla vittima | la somma data subito alla vittima si può pignorare all'imputato?
+
+@ ar_esecutore_vende | successioni | esecutore testamentario che deve vendere i beni
++ Solo se è necessario, e con il permesso del giudice, che prima sente gli eredi. {cc:703 Quando è necessario alienare beni dell'eredità, ne chiede l'autorizzazione all'autorità giudiziaria, la quale provvede sentiti gli eredi}
++ Per il resto può fare gli atti di gestione, come pagare spese e riscuotere affitti. {cc:703 può compiere tutti gli atti di gestione occorrenti}
+> Se sei un erede e non sei d'accordo, dillo al giudice quando vieni sentito: dopo la vendita è più difficile.
+? testamento; accettazione dell'incarico; beni da vendere
+~ l'esecutore del testamento vuole vendere la villa di famiglia | chi autorizza l'esecutore testamentario a vendere un immobile? | sono esecutore testamentario e servono soldi per pagare i legati | gli eredi possono opporsi alla vendita decisa dall'esecutore? | l'esecutore testamentario ha venduto un quadro senza dirci niente | poteri dell'esecutore testamentario sui beni immobili | per vendere i beni ereditari l'esecutore deve sentire gli eredi? | l'esecutore può vendere le azioni del defunto? | nel testamento c'è scritto che l'esecutore vende tutto e divide il ricavato | l'esecutore può pagare i debiti vendendo i mobili?
+
+@ ar_vendita_cosa_altrui | contratti | vendita di una cosa che è di un altro
++ Il contratto è valido, ma chi vende è obbligato a procurare la proprietà della cosa a chi compra. {cc:1478 questi è obbligato a procurarne l'acquisto al compratore}
++ Chi compra diventa proprietario solo quando il venditore acquista la cosa dal vero titolare. {cc:1478 Il compratore diventa proprietario nel momento in cui il venditore acquista la proprietà dal titolare di essa}
++ Se non lo sapeva, può sciogliere il contratto e riavere prezzo e spese. {cc:1479 Il compratore può chiedere la risoluzione del contratto, se, quando l'ha concluso, ignorava che la cosa non era di proprietà del venditore} {cc:1479 restituire all'acquirente il prezzo pagato}
+> Prima di firmare controlla nei registri immobiliari o al PRA chi è il vero proprietario.
+? contratto; visura; prova del pagamento
+~ ho comprato un terreno e il venditore non ne era il proprietario | il compromesso su una casa intestata a un altro vale? | mi hanno venduto un'auto intestata alla moglie del venditore | effetti della vendita di bene altrui tra le parti | posso promettere in vendita una casa che non è ancora mia? | il vero proprietario non vuole vendere: che cosa posso chiedere a chi mi ha venduto? | si può vendere una cosa prima di esserne proprietari? | chi compra in buona fede una casa non del venditore che tutela ha? | risoluzione per vendita di cosa non propria | la cosa comprata era solo per metà del venditore
+
+@ ar_messa_alla_prova_due_volte | processo penale | seconda messa alla prova
++ No: la messa alla prova si può avere una volta sola. {cp:168bis non può essere concessa più di una volta}
++ Vale per i reati con pena fino a quattro anni e per alcuni altri indicati dalla legge. {cp:168bis non superiore nel massimo a quattro anni}
+> Se l'hai già avuta, valuta con il difensore altre strade: patteggiamento, oblazione, particolare tenuità del fatto.
+? certificato del casellario; provvedimento della prima messa alla prova; reato contestato
+~ ho già fatto i lavori socialmente utili per un altro processo, posso rifarli? | il cliente ha avuto la messa alla prova nel 2021: può richiederla? | quante volte si può essere ammessi alla messa alla prova? | la seconda richiesta di sospensione con messa alla prova viene respinta? | la prima prova è stata revocata: la posso chiedere di nuovo? | mio figlio l'ha già avuta una volta e ora ha un'altra denuncia | la probation si può ripetere? | la messa alla prova già concessa impedisce un'altra domanda? | due reati diversi: una messa alla prova per ciascuno? | dopo una messa alla prova andata bene, se ricapita che cosa rischio?
+
+@ ar_appello_gdp_equita | processo civile | appello contro una sentenza di equità del giudice di pace
++ Sì, ma solo per pochi motivi: errori nel procedimento, violazione della Costituzione o del diritto europeo, violazione dei principi che regolano la materia. {cpc:339 sono appellabili esclusivamente per violazione delle norme sul procedimento, per violazione di norme costituzionali o comunitarie ovvero dei principi regolatori della materia}
++ Il giudice di pace decide secondo equità le cause fino a duemilacinquecento euro, tranne quelle sui contratti fatti con moduli prestampati. {cpc:113 Il giudice di pace decide secondo equità le cause il cui valore non eccede} {cpc:113 salvo quelle derivanti da rapporti giuridici relativi a contratti conclusi secondo le modalità di cui all'articolo 1342}
+> Controlla prima il valore della causa: se supera duemilacinquecento euro, l'appello si può fare per qualunque motivo.
+? sentenza; valore della causa; tipo di contratto
+~ ho perso davanti al giudice di pace per ottocento euro: posso appellare? | motivi di appello contro la sentenza di equità necessaria | sotto quale importo l'appello è limitato? | la causa valeva duemila euro, il giudice di pace mi ha dato torto | appello a motivi limitati: quali sono? | la sentenza del giudice di pace sulla bolletta si può impugnare? | principi regolatori della materia: che cosa vuol dire nell'appello? | contro una sentenza di equità si va in appello o in Cassazione? | per una causa da mille euro vale la pena appellare? | contratto su moduli e giudice di pace: l'appello è libero?
+
+@ ar_locale_non_adatto | locazioni commerciali | locale in affitto che non si può usare per l'attività
++ Chi affitta deve consegnare e mantenere il locale adatto all'uso scritto nel contratto. {cc:1575 mantenerla in stato da servire all'uso convenuto}
++ Se il locale ha un difetto che impedisce quell'uso, chi l'ha preso può sciogliere il contratto o pagare di meno, a meno che lo sapesse o fosse facile accorgersene. {cc:1578 il conduttore può domandare la risoluzione del contratto o una riduzione del corrispettivo} {cc:1578 salvo che si tratti di vizi da lui conosciuti o facilmente riconoscibili}
++ Può avere anche i danni, se il proprietario non prova che non lo sapeva senza sua colpa. {cc:1578 se non prova di avere senza colpa ignorato i vizi stessi}
+> Prima di firmare chiedi al Comune la destinazione d'uso e fai scrivere nel contratto quale attività vuoi aprire.
+? contratto con l'uso indicato; risposta del Comune; spese già fatte
+~ ho affittato un negozio e manca l'agibilità | il locale non ha la canna fumaria e non posso aprire la pizzeria | la destinazione d'uso non permette la mia palestra: il contratto vale? | il proprietario non mi aveva detto che il magazzino non può diventare laboratorio | mancanza di agibilità dell'immobile locato: risoluzione e danni | pago l'affitto ma la licenza mi è stata negata per colpa del locale | ho già speso per i lavori e il comune mi blocca l'apertura | il conduttore può sospendere il canone se il locale non è a norma? | locale commerciale non conforme alle norme antincendio: chi paga? | ho scoperto che il locale è accatastato come cantina
+
+@ ar_usucapione_mediazione | proprietà | usucapione riconosciuta in mediazione
++ Sì: l'accordo di mediazione che riconosce l'usucapione si può trascrivere nei registri immobiliari. {cc:2643 gli accordi di mediazione che accertano l'usucapione}
++ Le firme sul verbale vanno autenticate da un pubblico ufficiale, di solito un notaio. {cc:2643 con la sottoscrizione del processo verbale autenticata da un pubblico ufficiale a ciò autorizzato}
++ La mediazione va comunque tentata prima della causa di usucapione. {dlgs28:5 diritti reali} {dlgs28:5 è tenuto preliminarmente a esperire il procedimento di mediazione}
+> Controlla prima chi risulta proprietario e se ci sono ipoteche: l'accordo vale fra chi lo firma.
+? visure; prove del possesso per venti anni; nomi di tutti i proprietari
+~ il proprietario è d'accordo sull'usucapione: devo fare lo stesso la causa? | accordo di mediazione che accerta l'usucapione: si trascrive? | possiamo evitare il tribunale per intestarmi il terreno che uso da trent'anni? | serve il notaio per l'accordo di usucapione in mediazione? | usucapione senza sentenza: è possibile? | i proprietari sulla carta sono disposti a riconoscermi il cortile | il verbale di conciliazione sull'usucapione vale come una sentenza? | prima della causa di usucapione è obbligatoria la mediazione? | firmiamo in mediazione che il garage è mio da vent'anni | trascrizione del verbale di mediazione per usucapione
+
+@ ar_matrimonio_comodo | immigrazione | matrimonio finto per avere i documenti
++ Se il matrimonio è fatto solo per far restare qualcuno in Italia, il permesso di soggiorno viene negato o tolto. {dlgs286:30 il permesso di soggiorno è revocato se è accertato che il matrimonio o l'adozione hanno avuto luogo allo scopo esclusivo di permettere all'interessato di soggiornare}
++ Il permesso viene tolto anche se dopo le nozze gli sposi non vivono davvero insieme, salvo che sia nato un figlio. {dlgs286:30 al matrimonio non è seguita l'effettiva convivenza salvo che dal matrimonio sia nata prole}
+> Non accettare soldi e non firmare dichiarazioni non vere: chi aiuta può finire sotto indagine per falso e per aver favorito l'immigrazione irregolare.
+? chi lo propone; soldi promessi; carte già firmate
+~ mi offrono cinquemila euro per sposare una persona straniera | un amico mi chiede di sposarlo per farlo restare in Italia | la questura dice che il nostro matrimonio è finto | matrimonio di comodo e revoca del permesso di soggiorno | i vigili sono venuti a controllare se viviamo davvero insieme | ho sposato uno straniero solo per i documenti, che rischio? | hanno negato il permesso a mio marito perché non viviamo insieme | che cosa succede a chi fa un matrimonio di convenienza? | dovrei fare da testimone a due che si sposano solo per la carta | permesso per coesione familiare e matrimonio simulato
+
+@ ar_committente_infortunio_casa | sicurezza sul lavoro | operaio ferito nei lavori di casa propria
++ Anche il privato che fa fare i lavori ha degli obblighi: deve scegliere imprese e artigiani in regola e controllarne i documenti. {dlgs81_2008:90 verifica l'idoneità tecnico-professionale delle imprese affidatarie, delle imprese esecutrici e dei lavoratori autonomi}
++ Se le imprese sono più di una deve nominare un coordinatore per la sicurezza. {dlgs81_2008:90 Nei cantieri in cui è prevista la presenza di più imprese esecutrici, anche non contemporanea}
++ Se ha scelto male o si è occupato lui del lavoro può risponderne; se ha affidato tutto a un'impresa in regola il rischio è molto più basso. {cc:2043 Qualunque fatto doloso o colposo}
+> Raccogli subito contratto, visura camerale e DURC dell'impresa e avvisa l'assicurazione della casa.
+? contratto; documenti dell'impresa; verbale dell'ispettorato o dell'ASL
+~ un operaio è caduto dal tetto di casa mia mentre lavorava | l'imbianchino si è rotto il braccio nel mio appartamento | il committente privato risponde dell'infortunio dell'artigiano? | sto ristrutturando e un manovale si è ferito: possono denunciare me? | l'elettricista ha preso la scossa a casa mia | responsabilità del proprietario di casa per l'infortunio in cantiere | ho fatto lavorare un muratore senza contratto e si è fatto male | quali documenti deve chiedere il committente all'impresa edile? | nella mia ristrutturazione ci sono due ditte: serve il coordinatore? | il giardiniere è scivolato dalla scala nel mio giardino
+
+@ ar_sanzione_impugnare | lavoro | contestare una sanzione disciplinare
++ Entro venti giorni il lavoratore può chiedere un collegio di conciliazione e arbitrato: intanto la sanzione resta sospesa. {l300:7 nei venti giorni successivi} {l300:7 La sanzione disciplinare resta sospesa fino alla pronuncia da parte del collegio}
++ In alternativa può andare dal giudice del lavoro. {l300:7 ferma restando la facoltà di adire l'autorità giudiziaria}
++ La multa non può superare quattro ore di paga base e la sospensione dieci giorni. {l300:7 non può essere disposta per un importo superiore a quattro ore della retribuzione base e la sospensione dal servizio e dalla retribuzione per più di dieci giorni}
+> Se la sanzione è un licenziamento i tempi sono altri: sessanta giorni per contestarlo per iscritto.
+? lettera di contestazione; risposta data; lettera con la sanzione
+~ mi hanno dato tre giorni di sospensione, quanto tempo ho per oppormi? | come si contesta una multa disciplinare sul lavoro? | arbitrato contro la sanzione disciplinare: termine | ho ricevuto un richiamo scritto ingiusto: a chi mi rivolgo? | la sospensione dal lavoro si sconta anche se la contesto? | il lavoratore può andare dal giudice contro il rimprovero scritto? | impugnazione della sanzione conservativa: giudice o collegio? | mi hanno tolto due giorni di paga per un ritardo | l'azienda mi ha sospeso quindici giorni: può farlo? | collegio di conciliazione all'ispettorato per una sanzione
+
+@ ar_comporto_motivi | lavoro | lettera di licenziamento per troppe assenze di malattia
++ Sì: la lettera deve essere scritta e deve dire il motivo, altrimenti il licenziamento non ha effetto. {l604:2 La comunicazione del licenziamento deve contenere la specificazione dei motivi che lo hanno determinato} {l604:2 è inefficace}
++ Per la malattia il datore può licenziare solo quando è finito il periodo in cui il posto va conservato. {cc:2110 l'imprenditore ha diritto di recedere dal contratto a norma dell'art. 2118, decorso il periodo stabilito dalla legge}
+> Conta i giorni con i certificati e il contratto collettivo in mano: spesso il conto dell'azienda è sbagliato.
+? lettera di licenziamento; certificati; contratto collettivo
+~ la lettera dice solo che ho superato i giorni di malattia, senza dire quali | il datore deve elencare le assenze quando licenzia per malattia? | licenziamento per superamento del periodo di conservazione del posto: che cosa va scritto? | mi hanno licenziato per troppe malattie ma i conti non tornano | nella lettera non ci sono le date delle assenze: posso contestarla? | motivazione del recesso per comporto | l'azienda può licenziarmi per malattia senza spiegare? | ho chiesto i giorni di assenza conteggiati e non rispondono | licenziata per comporto, la lettera è di due righe | il lavoratore può chiedere il dettaglio delle assenze nel comporto?
+
+@ ar_caduta_in_struttura | responsabilità sanitaria | anziano caduto in casa di riposo o in ospedale
++ La struttura risponde se non ha curato e sorvegliato bene la persona, anche per gli errori di chi ci lavora. {l24:7 La struttura sanitaria o sociosanitaria pubblica o privata} {l24:7 delle loro condotte dolose o colpose}
++ È la struttura a dover provare di aver fatto tutto il necessario. {cc:1218 se non prova che l'inadempimento o il ritardo è stato determinato da impossibilità della prestazione derivante da causa a lui non imputabile}
++ Ci sono dieci anni per chiedere i danni. {cc:2946 con il decorso di dieci anni}
+> Chiedi subito il diario infermieristico e la cartella: lì si vede chi controllava e se il rischio di caduta era segnalato.
+? cartella e diario infermieristico; verbale della caduta; referti
+~ mio nonno è caduto dal letto in ospedale e si è rotto il polso | la nonna è scivolata in bagno nella struttura dove è ricoverata | in RSA non c'erano le sponde al letto e papà è caduto | caduta del paziente ricoverato: responsabilità della struttura | mamma ha l'Alzheimer ed è caduta mentre nessuno la guardava | l'ospizio dice che è stata una fatalità | chi paga se un anziano si fa male nella casa di cura? | frattura in RSA e omessa vigilanza | hanno trovato mio padre per terra la mattina in clinica | la casa di riposo non ci ha avvisati della caduta di nostra madre
+
+@ ar_inquilino_in_carcere | locazioni | inquilino arrestato o in carcere
++ Il contratto continua: l'inquilino, o chi per lui, deve pagare il canone come prima. {cc:1587 dare il corrispettivo nei termini convenuti}
++ Se non paga si fa lo sfratto per morosità. Non si può entrare in casa o cambiare la serratura da soli. {cpc:658 Il locatore può intimare al conduttore} {cp:614 Chiunque s'introduce nell'abitazione altrui}
+> Scrivi all'inquilino presso il carcere e al suo avvocato: spesso preferiscono sciogliere il contratto d'accordo.
+? contratto registrato; canoni non pagati; chi altro vive in casa
+~ hanno arrestato il ragazzo a cui affitto il monolocale | l'inquilino è detenuto e non paga da due mesi | posso riprendermi la casa se chi la occupa è in prigione? | dove notifico lo sfratto a un inquilino che sta in carcere? | il conduttore è agli arresti e la casa è vuota con le sue cose dentro | sfratto per morosità a un detenuto | la compagna dell'inquilino arrestato può restare in casa? | affittuario in galera: il contratto si scioglie da solo? | mio inquilino condannato a tre anni, come libero l'appartamento? | le chiavi le ha un inquilino che adesso è in cella
+
+@ ar_abitazione_superstite_risposa | successioni | casa familiare al vedovo o alla vedova che si risposa
++ No: il diritto di abitare la casa di famiglia non finisce con un nuovo matrimonio. La legge lo dà al coniuge che resta, senza questo limite. {cc:540 sono riservati i diritti di abitazione sulla casa adibita a residenza familiare}
++ Finisce per le cause previste per l'usufrutto, per esempio se non lo si usa per venti anni. {cc:1026 Le disposizioni relative all'usufrutto si applicano, in quanto compatibili, all'uso e all'abitazione} {cc:1014 per prescrizione per effetto del non uso durato per venti anni}
++ Si può abitare la casa anche con la nuova famiglia. {cc:1022 limitatamente ai bisogni suoi e della sua famiglia}
+> Il diritto è diverso dalla casa assegnata nella separazione, che invece si può perdere con un nuovo matrimonio.
+? casa di residenza al momento della morte; chi era il proprietario; eventuale testamento
+~ mio padre è morto e la seconda moglie si è risposata: deve lasciare la casa? | la vedova con un nuovo compagno perde la casa? | sono vedovo e mi voglio risposare: i figli di lei possono mandarmi via? | nuove nozze del coniuge superstite e diritto di abitazione | la vedova di nostro padre ha portato il nuovo marito in casa | il diritto di abitazione del vedovo quando finisce? | matrigna risposata che vive nella casa ereditata da noi figli | posso far entrare il nuovo marito nella casa del mio primo marito defunto? | estinzione del diritto di abitazione ex art. 540 | il vedovo che si trasferisce altrove perde la casa?
+
+@ ar_arresto_tempi | processo penale | tempi della convalida dell'arresto
++ Entro ventiquattro ore la polizia mette l'arrestato a disposizione del pubblico ministero. {cpp:386 non oltre ventiquattro ore dall'arresto o dal fermo}
++ Entro quarantotto ore il pubblico ministero chiede la convalida, e il giudice fissa l'udienza entro le quarantotto ore dopo. {cpp:390 Entro quarantotto ore dall'arresto o dal fermo il pubblico ministero} {cpp:390 comunque entro le quarantotto ore successive}
++ Se i termini passano, l'arresto perde efficacia e la persona va liberata. {cpp:390 L'arresto o il fermo diviene inefficace} {cpp:391 nelle quarantotto ore successive al momento in cui l'arrestato o il fermato è stato posto a disposizione del giudice}
+> Segna subito l'ora esatta dell'arresto scritta nel verbale: i termini si contano in ore.
+? verbale di arresto con l'ora; avviso dell'udienza; nomina del difensore
+~ quante ore può restare in cella uno prima di vedere il giudice? | hanno arrestato mio fratello ieri sera: quando c'è l'udienza? | termini per la richiesta di convalida del pubblico ministero | la convalida è arrivata dopo tre giorni: è valida? | mio figlio è in caserma da stanotte, quando lo portano dal giudice? | che cosa succede se l'arresto non viene convalidato in tempo? | udienza di convalida del fermo: entro quante ore? | decorrenza delle quarantotto ore per la convalida | l'arrestato va liberato se il giudice tarda? | da quando si contano le ore dell'arresto?
+
+@ ar_figlio_scappato | famiglia | figlio minorenne che scappa o non vuole tornare a casa
++ Fino a diciotto anni il figlio non può lasciare la casa dei genitori senza il loro permesso. I genitori possono farlo tornare, se serve con il giudice tutelare. {cc:318 non può abbandonare la casa dei genitori} {cc:318 i genitori possono richiamarlo ricorrendo, se necessario, al giudice tutelare}
++ Chi tiene con sé un ragazzo di almeno quattordici anni contro la volontà dei genitori, anche se lui è d'accordo, commette un reato: si procede con querela. {cp:573 ovvero lo ritiene contro la volontà del medesimo genitore} {cp:573 a querela di questo}
+> Se non sai dov'è, chiama subito il 112: per la denuncia di scomparsa non bisogna aspettare ventiquattro ore.
+? età del figlio; dove si trova; messaggi e motivi del gesto
+~ mio figlio di quindici anni è andato a stare da un amico e non torna | la ragazza è scappata di casa da due giorni | mia figlia minorenne vive dai genitori del suo ragazzo contro la nostra volontà | il ragazzo si rifiuta di rientrare, posso andare a prenderlo con i carabinieri? | allontanamento del minore dalla casa familiare: rimedi | nostro figlio di diciassette anni se n'è andato dopo una lite | un adulto ospita mia figlia di sedici anni e non me la ridà | il minorenne può decidere di andare a vivere da solo? | la zia tiene mio nipote e i genitori lo rivogliono a casa | è scomparsa mia figlia, dopo quanto si fa la denuncia?
+
+@ ar_gravidanza_contratto_scaduto | lavoro | contratto a termine che scade durante la gravidanza
++ Il contratto a termine può finire alla scadenza anche se la lavoratrice è incinta: il divieto di licenziamento non vale per la scadenza del termine. {dlgs151:54 del rapporto di lavoro per la scadenza del termine}
++ Non può però essere la gravidanza il motivo del mancato rinnovo: sarebbe una discriminazione, vietata. {dlgs151:3 ogni trattamento meno favorevole in ragione dello stato di gravidanza}
++ Il congedo di maternità conta per il diritto di precedenza nelle nuove assunzioni della stessa azienda. {dlgs81:24 concorre a determinare il periodo di attività lavorativa utile a conseguire il diritto di precedenza}
+> Conserva i messaggi in cui parlavano di rinnovo prima di sapere della gravidanza, e scrivi subito che vuoi la precedenza.
+? contratto a termine; certificato di gravidanza; messaggi con il datore
+~ dovevano rinnovarmi e quando hanno saputo che aspetto un bambino non l'hanno più fatto | aspetto un figlio e il mio contratto finisce il mese prossimo | contratto a tempo determinato in scadenza e lavoratrice in gravidanza | mi avevano promesso la proroga poi ho detto di essere incinta | possono non confermarmi perché sono in maternità? | mancato rinnovo del contratto a termine per gravidanza: è discriminazione? | a mia sorella non hanno prorogato il contratto dopo il test positivo | il contratto a termine scade durante il congedo di maternità: che succede? | tutti i colleghi rinnovati tranne me che sono al quinto mese | diritto di precedenza della lavoratrice madre a termine

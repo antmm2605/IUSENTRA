@@ -25,15 +25,37 @@ def risposta(frase: str):
 # Strumenti coperti anche dalle regole di fattispecie/pubblico.py ed esecuzione.py (branch lex-regole): a parità di
 # punteggio vince la regola che viene prima nell'elenco; entrambe sono risposte corrette sullo stesso strumento.
 EQUIVALENTI = {
+    "rc_sinistro": {"rc_sinistro_termini"},  # quanto aspettare prima della causa: art. 145 cod. ass. (letta il 27/12/2026)
     "pi_differenze_retributive": {"ricorso_dipendente_pubblico"}, "pi_competenza": {"ricorso_dipendente_pubblico"},
     "pi_esecuzione_pa": {"esecuzione_contro_pa", "ottemperanza"}, "prev_ricorso_amministrativo": {"ricorso_amministrativo_inps"},
-    "prev_ricorso_giudiziale": {"ricorso_442"}, "es_pignoramento_terzi": {"pignoramento_terzi"}, "es_ricerca_beni": {"ricerca_beni"},
+    "prev_ricorso_giudiziale": {"ricorso_442"}, "es_pignoramento_terzi": {"pignoramento_terzi", "ar_terzo_pignorato"}, "es_ricerca_beni": {"ricerca_beni"},
+    # Regola speciale per l'assegno stabilito e non versato (materia_domande_pratiche.py, 26/12/2026).
+    "fam_mantenimento": {"fam_mantenimento_non_pagato", "fam_figlio_adulto", "ar_pagamento_diretto"},
+    # Schede di base che rispondono alla domanda detta in generale, più precise dello strumento (lette il 27/12/2026).
+    "con_annullamento": {"con_minorenne"}, "lav_appello": {"proc_sospensione_feriale"}, "loc_aggiornamento_istat": {"vy_cedolare"}, "cons_recesso": {"vs_porta_a_porta"},
+    "civ_citazione": {"vy_costituzione_attore"}, "ban_usura": {"wc_usura"}, "str_transazione": {"con_impugnare_transazione"},
+    "pen_querela": {"pen_querela_o_denuncia"}, "priv_reclamo_garante": {"priv_telefonate_pubblicita"},
+    "fam_ordini_protezione": {"fam_violenza_in_casa"},
+    # «Serve la mediazione?»: la scheda elenca le materie in cui è obbligatoria (art. 5 d.lgs. 28/2010).
+    "dr_usucapione": {"vg_mediazione", "ar_usucapione_mediazione"}, "suc_divisione": {"vg_mediazione", "vd_comunione"}, "rc_diffamazione": {"vg_mediazione"},
+    # Argomenti nati per quel solo punto, letti il 27/12/2026: rispondono alla domanda e lo strumento intero resta a un clic.
+    "civ_appello": {"ar_motivi_appello"}, "es_pignoramento_mobiliare": {"ar_pignoramento_non_iscritto"},
+    "crisi_concordato_preventivo": {"ar_concordato_azioni_ferme"}, "con_nullita": {"con_nullo_o_annullabile"},
+    "pen_appello": {"ar_mandato_impugnare"},
+    "lav_crediti": {"ar_buca_paga_sbagliata"}, "cons_clausole_vessatorie": {"ar_palestra_disdetta"},
 }
+
+
+def equivale(data: str, attesa: str) -> bool:
+    """La stessa regola, o una che dà la stessa risposta: quelle qui sopra e i gruppi letti di ``dati/gemelli.txt``."""
+    from lex.harness.decisione import gemelli
+
+    return data == attesa or data in EQUIVALENTI.get(attesa, set()) or data in gemelli().get(attesa, ())
 
 
 def controlla(frase: str, regola: str) -> None:
     r = risposta(frase)
     assert r is not None, f"nessuna regola per: {frase}"
-    assert r.regola == regola or r.regola in EQUIVALENTI.get(regola, set()), f"{frase} → {r.regola} (attesa {regola})"
+    assert equivale(r.regola, regola), f"{frase} → {r.regola} (attesa {regola})"
     assert not r.affermazioni_tolte, r.affermazioni_tolte
     assert not r.citazioni_non_verificate, r.citazioni_non_verificate

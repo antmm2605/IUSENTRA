@@ -15,9 +15,12 @@ riportati per iscritto, salvo ``per_esteso=True`` (richiesta esplicita, vedi ``c
 from __future__ import annotations
 
 import re
+from functools import lru_cache
 
 from lex.voce_giuridica import dizionario
+from lex.voce_giuridica.numerali import leggi_intervalli, leggi_quote, leggi_romani
 from lex.voce_giuridica.numeri import MASSIMO, ROMANI, cifre, in_lettere, ordinale
+from lex.voce_giuridica.parti import leggi_parti, leggi_sigle_puntate, nomi_in_maiuscolo
 
 MESI = "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split()
 _ROMANO = "XVIII|XVII|XIII|VIII|XVI|XIV|XIX|XII|VII|III|XV|XX|XI|IX|IV|VI|II|X|V|I"
@@ -182,9 +185,17 @@ def _raggruppa_citazioni(testo: str) -> str:
                   r" (\2)\1", testo)
 
 
+@lru_cache(maxsize=1)
+def _regole_latine() -> tuple[tuple[dict, re.Pattern[str]], ...]:
+    """Una regola per locuzione; «juris» e «judicata» valgono come «iuris» e «iudicata»."""
+    def forma(scritto: str) -> str:
+        return re.sub(r"(?<![a-z])iu", "[ij]u", re.escape(scritto).replace(r"\ ", r"\s+"))
+    return tuple((voce, re.compile(r"(?<![\wÀ-ÿ])" + forma(voce["scritto"]) + r"(?![\wÀ-ÿ])", re.IGNORECASE))
+                 for voce in dizionario.latino())
+
+
 def _latino(testo: str) -> str:
-    for voce in dizionario.latino():
-        regola = re.compile(r"(?<![\wÀ-ÿ])" + re.escape(voce["scritto"]).replace(r"\ ", r"\s+") + r"(?![\wÀ-ÿ])", re.IGNORECASE)
+    for voce, regola in _regole_latine():
         testo = regola.sub(lambda m, d=voce["detto"]: d[:1].upper() + d[1:] if m[0][:1].isupper() else d, testo)
     return testo
 
@@ -252,14 +263,17 @@ def _sigle(testo: str) -> str:
             if m[0][:1].isupper() and _inizio_di_frase(m.string, m.start()):
                 detto = detto[:1].upper() + detto[1:]
             chiude = m[0].endswith(".") and voce.fine_frase and _chiude_la_frase(m.string, m.end())
-            return detto + ("." if chiude else "")
+            attaccata = m.string[m.end():m.end() + 1].isalnum()  # «D.L.n.18» si scrive anche senza spazi
+            return detto + ("." if chiude else " " if attaccata else "")
         testo = regola.sub(sostituto, testo)
     testo = re.sub(r"\b[Tt]rib\.\s+(?:di\s+)?(?=[A-ZÀ-Ý])", "Tribunale di ", testo)
     testo = re.sub(r"\bApp\.\s+(?:di\s+)?(?=[A-ZÀ-Ý])", "Corte d’appello di ", testo)
     testo = re.sub(r"\b([Gg]iudice di pace)\s+(?=[A-ZÀ-Ý][a-zà-ù])", r"\1 di ", testo)
     testo = re.sub(r"(?<![\w.])v\.\s+(?=(?:articol[oi]|anche|Cass|sub|supra|infra|sent|retro|pagin[ae]|document[oi]|allegat[oi])\b)", "vedi ", testo)
-    testo = re.sub(r"(?<=\w) (?:c\.|vs\.?) (?=[A-ZÀ-Ý])", " contro ", testo)
-    testo = re.sub(r"(?<=,\s)c\.\s*(?=\d)", "comma ", testo)
+    testo = re.sub(r"(?<=\w) (?:c\.|vs\.?) (?=[A-ZÀ-Ý])(?![IVX]+\b(?!\.))", " contro ", testo)
+    # Dopo la forma sociale detta a lettere serve una pausa: «esse erre elle contro» si sentiva «le contro».
+    testo = re.sub(r"\b(esse (?:erre elle|pi a|enne ci|a esse)) contro\b", r"\1, contro", testo)
+    testo = re.sub(r"(?<=[,\d]\s)c\.\s*(?=\d|[IVX]+\b)", "comma ", testo)
     return re.sub(r"\be e (successive|seguenti)\b", r"e \1", testo)
 
 
@@ -279,9 +293,9 @@ def _sezioni(testo: str) -> str:
                 detto += ", sottosezione " + ordinale(numero(m[2]), femminile=True)
         if m[4]:
             detto += " " + nomi[m[4].lower()]
-        return ("S" if m[0][0] == "S" and m.start() == 0 else "s") + detto[1:]
+        return ("S" if m[0][:2] == "Se" and m.start() == 0 else "s") + detto[1:]
 
-    regola = re.compile(r"\b[Ss]ez(?:\.|ione)\s*(?:(" + _ROMANO + r"|\d{1,2})\b(?:\s*[-–]\s*(" + _ROMANO + r"|\d))?|("
+    regola = re.compile(r"\b(?:[Ss]ez|SEZ)(?:\.|ione)\s*(?:(" + _ROMANO + r"|\d{1,2})\b(?:\s*[-–]\s*(" + _ROMANO + r"|\d))?|("
                         + chiavi + r")(?![\w]))(?:\s*(civ\.|pen\.))?")
     testo = regola.sub(sezione, testo)
     return re.sub(r"\b([Tt]itolo|[Ll]ibro|[Cc]apo)\s+(" + _ROMANO + r")\b", lambda m: f"{m[1]} {ordinale(ROMANI[m[2]])}", testo)
@@ -302,6 +316,7 @@ def _articoli(testo: str) -> str:
     testo = "".join(parti) + testo[pos:]
     testo = re.sub(r"(?<=[\wÀ-ÿ])-(" + alternative + r")\b", lambda m: " " + suffissi[m[1].lower()], testo, flags=re.IGNORECASE)
     nomi = dizionario.lettere()
+    testo = re.sub(r"\b((?i:le|alle|delle|nelle|dalle|sulle)) lettera\b", r"\1 lettere", testo)
     testo = re.sub(r"\b(lettera|lettere)\s+([a-z])\)?(?![\wÀ-ÿ])", lambda m: f"{m[1]} {nomi[m[2]]}", testo)
     testo = re.sub(r"(?<=\be )([a-z])\)(?![\wÀ-ÿ])", lambda m: nomi[m[1]], testo)
     preposizioni = dizionario.preposizioni()
@@ -331,7 +346,11 @@ def _intervalli(testo: str) -> str:
 
 def _date_e_ore(testo: str) -> str:
     testo = _intervalli(testo)
+    testo = re.sub(r"\b(?:alle )?h\.?\s?(?=\d{1,2}(?:[.,:]\d\d)?(?![\d/]))", lambda m: "alle ore " if m[0][0] == "a" else "ore ", testo)
     testo = re.sub(r"(?<![\d/])(\d{1,2})[/.-](\d{1,2})[/.-]((?:19|20)\d\d)(?![\d/])", lambda m: _data(m[1], m[2], m[3], m[0]), testo)
+    testo = re.sub(r"(?<![\d/])(\d{1,2})/(\d{1,2})/(\d\d)(?![\d/])", lambda m: _data(m[1], m[2], str(_anno_breve(m[3])), m[0]), testo)
+    # Anno scolastico, accademico o giudiziario: «2025/26».
+    testo = re.sub(r"\b(20\d\d)/(\d\d)(?![\d/])", lambda m: f"{m[1]} {m[2]}" if (int(m[1]) + 1) % 100 == int(m[2]) else m[0], testo)
     testo = re.sub(r"\b1[°º]\s+(?=(?:" + "|".join(MESI) + r")\b)", "primo ", testo)
     testo = re.sub(r"\b(\d{1,2})([°ºª])", lambda m: ordinale(int(m[1]), femminile=m[2] == "ª"), testo)
 
@@ -339,7 +358,7 @@ def _date_e_ore(testo: str) -> str:
         return hh.lstrip("0") or "zero" if mm == "00" else f"{hh.lstrip('0') or 'zero'} e {int(mm)}"
 
     testo = re.sub(r"(?<![\d:,.])([01]?\d|2[0-3]):([0-5]\d)(?![\d:])", lambda m: ora(m[1], m[2]), testo)
-    return re.sub(r"\b((?i:ore|alle|h\.?))\s+([01]?\d|2[0-3])\.([0-5]\d)(?![\d.])", lambda m: f"{m[1]} {ora(m[2], m[3])}", testo)
+    return re.sub(r"\b((?i:ore|alle|h\.?))\s+([01]?\d|2[0-3])[.,]([0-5]\d)(?![\d.])", lambda m: f"{m[1]} {ora(m[2], m[3])}", testo)
 
 
 def _intero(testo: str) -> int:
@@ -489,9 +508,11 @@ def _estremi(testo: str) -> str:
         return f"{m[1]}{m[2]} del {m[3]}" if prima.endswith(("numero", "numeri")) else f"{m[1]}numero {m[2]} del {m[3]}"
 
     testo = re.sub(r"(^|[^\d/])(\d{1,7})\s?/\s?((?:19|20)\d\d)(?![\d/])", numero_anno, testo)
-    con_fonte = r"((?:decreto(?: [a-zA-Z]+){0,7}|legge(?: [a-z]+)?|regio decreto|circolare|registro generale(?: [a-z]+){0,5}|numero)\s+)"
+    con_fonte = r"((?:decreto(?: [a-zA-Z]+){0,7}|legge(?: [a-z]+)?|regio decreto|circolare|[Rr]egistro generale(?: [a-z]+){0,7}|numero)\s+)"
     testo = re.sub(con_fonte + r"(?:numero\s+)?(\d{1,6})/(\d{2})(?![\d/])",
                    lambda m: f"{m[1] if m[1].strip() == 'numero' else m[1] + 'numero '}{m[2]} del {_anno_breve(m[3])}", testo)
+    # Quel che resta («interno 12/4») sono due numeri separati da una barra, non un'alternativa.
+    testo = re.sub(r"(?<=\d)\s?/\s?(?=\d)", " barra ", testo)
     return re.sub(r"\bnumero numero\b", "numero", testo)
 
 
@@ -524,7 +545,7 @@ def _segni_e_pause(testo: str) -> str:
     testo = re.sub(r"(?<=[a-zà-ù])/(?=[a-zà-ù])", " o ", testo)
     testo = _con_spazi_attorno(testo, r"/", " barra ")
     testo = testo.replace("&", " e ").replace("…", ".").replace("=", " uguale a ").replace("°", "").replace("º", "")
-    testo = re.sub(r"\b[A-ZÀ-Ý]{6,}\b", lambda m: m[0].lower(), testo)
+    testo = nomi_in_maiuscolo(testo)
     testo = _con_spazi_attorno(testo, r"[.,;:!?]", lambda m: m[0], spazi_prima=1, spazi_dopo=None)
     testo = re.sub(r"([.,;:!?])(?=[^\s.,;:!?’'])", r"\1 ", testo)
     # Corrispondenze che non possono fallire (parte finale facoltativa): nessun ritorno indietro.
@@ -548,11 +569,13 @@ def pronuncia(testo: str, *, per_esteso: bool = False) -> str:
         return ""
     testo = _recapiti_e_identificativi(codici_riservati(testo, per_esteso))
     testo = _raggruppa_citazioni(testo)
-    testo = _sigle(testo)
-    testo = _sezioni(testo)
+    testo = leggi_parti(testo)
+    testo = leggi_sigle_puntate(_sigle(testo))
+    testo = leggi_intervalli(testo)
+    testo = leggi_romani(_sezioni(testo))
     testo = _articoli(testo)
     testo = _latino(testo)
-    testo = _date_e_ore(testo)
+    testo = leggi_quote(_date_e_ore(testo))
     testo = _importi_e_tassi(testo)
     testo = _TELEFONO.sub(lambda m: cifre(m[0]), testo)
     testo = _estremi(testo)

@@ -304,3 +304,25 @@
 {"testo": "Il regolamento condominiale dice che nel palazzo non si possono tenere gatti: questa clausola è valida?", "regola": "dr_animali_condominio"}
 {"testo": "L'assemblea ha votato il divieto di tenere animali domestici negli appartamenti: possiamo contestarlo?", "regola": "dr_animali_condominio"}
 {"testo": "L'amministratore mi ha scritto che devo allontanare il mio cagnolino perché il regolamento lo vieta: ha ragione?", "regola": "dr_animali_condominio"}
+{"testo": "Che giorni ho a disposizione per l'appello contro una decisione di primo grado?", "regola": "imp_appello_termini"}
+{"testo": "Dopo quanto tempo non si può più proporre appello?", "regola": "imp_appello_termini"}
+{"testo": "Mi ricordi i termini per ricorrere in cassazione?", "regola": "imp_cassazione_termini"}
+{"testo": "Entro quale termine si va in cassazione?", "regola": "imp_cassazione_termini"}
+{"testo": "Il mio cliente non riceve lo stipendio dal 2019: quali mensilità sono ormai prescritte?", "regola": "lav_prescrizione_crediti"}
+{"testo": "Da quando decorre la prescrizione delle differenze retributive nel lavoro privato?", "regola": "lav_prescrizione_crediti"}
+{"testo": "Un dipendente è assente per malattia da un anno: l'azienda può mandarlo via?", "regola": "lav_licenziamento_malattia"}
+{"testo": "Che cosa succede quando il lavoratore supera il periodo di comporto?", "regola": "lav_licenziamento_malattia"}
+{"testo": "Il contratto a termine della mia cliente è finito a settembre: è ancora in tempo per contestarlo?", "regola": "lav_impugnazione_contratto_termine"}
+{"testo": "Quanto tempo ha un lavoratore per chiedere la conversione del contratto a tempo determinato?", "regola": "lav_impugnazione_contratto_termine"}
+{"testo": "La società che ci deve dei soldi è in liquidazione giudiziale: come partecipiamo al riparto?", "regola": "crisi_ammissione_passivo"}
+{"testo": "Siamo ancora in tempo per insinuarci al passivo dopo l'udienza di verifica?", "regola": "crisi_ammissione_passivo"}
+{"testo": "Ho preso una multa per divieto di sosta: quanto tempo ho per contestarla?", "regola": "cds_termini_multa"}
+{"testo": "Meglio il prefetto o il giudice di pace per un verbale, e in quanti giorni?", "regola": "cds_termini_multa"}
+{"testo": "Mio zio è morto pieno di debiti e io ho accettato l'eredità: pago con i miei soldi?", "regola": "suc_debiti_ereditari"}
+{"testo": "I creditori del defunto possono rifarsi sui beni personali degli eredi?", "regola": "suc_debiti_ereditari"}
+{"testo": "Si può chiedere il risarcimento al Comune per un provvedimento illegittimo senza averlo impugnato?", "regola": "amm_risarcimento_interessi_legittimi"}
+{"testo": "La pregiudiziale amministrativa esiste ancora?", "regola": "amm_risarcimento_interessi_legittimi"}
+{"testo": "Mi hanno pignorato il conto ma la sentenza non mi è mai stata notificata: che cosa posso fare?", "regola": "es_titolo_non_notificato"}
+{"testo": "Precetto notificato senza il titolo esecutivo: come lo contesto?", "regola": "es_titolo_non_notificato"}
+{"testo": "Il Garante privacy ha multato la nostra società con ordinanza ingiunzione: dove la impugniamo?", "regola": "priv_opposizione_garante"}
+{"testo": "Come ci si oppone a una sanzione del Garante per la protezione dei dati?", "regola": "priv_opposizione_garante"}

@@ -19,9 +19,10 @@ Il server non ha scheda grafica: il modello della voce (`PCT_LEX_VOCE_MODELLO`, 
 `GET /api/version`, `GET /api/ps`, `POST /api/chat` e `POST /api/generate`, con la stessa chiave e lo stesso peer
 autorizzato. Il corpo non si inoltra così com'è: si ricostruisce dai soli campi ammessi (`OLLAMA_FIELDS`), con
 `stream` obbligatoriamente `false`, senza chiavi doppie a nessun livello e solo per i modelli di
-`LEX_BRIDGE_OLLAMA_MODELS` (predefinito `gemma3:4b`, l'unico presente sul PC). Le opzioni di generazione sono
+`LEX_BRIDGE_OLLAMA_MODELS` (predefiniti `gemma3:4b` per la voce e `iusentra-lex:9b`, che dice con le probabilità della
+prima parola, `logprobs`, quanto crede a ciascun argomento). Le opzioni di generazione sono
 limitate (`OLLAMA_OPTIONS`: al più 1024 parole generate, tetto messo anche quando la richiesta non ne indica uno;
-niente contesti o scheda grafica scelti da fuori) e il
+contesto fra 1.024 e 8.192, scheda grafica mai scelta da fuori) e il
 modello resta in memoria al più un'ora (`keep_alive`). Non esistono rotte per scaricare, creare, copiare o
 cancellare modelli.
 

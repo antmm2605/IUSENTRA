@@ -1,0 +1,100 @@
+# Storie inventate: istituti civili, contratti, processo civile, società, spiegati con parole comuni.
+vb_accessione: Ho costruito una stanza sul terreno di mio suocero, di chi è? | Hanno piantato delle viti sul mio campo, sono mie? | Ha usato i miei mattoni per il suo muro
+vb_accrescimento_giacente: Uno degli eredi rinuncia, la sua parte a chi va? | Nessuno vuole l'eredità di mia zia, chi se ne occupa? | L'eredità è ferma e non c'è nessuno che la gestisce
+vb_adozione_maggiorenne: Si può adottare una persona adulta? | Il marito di mia madre vuole adottarmi e ho quarant'anni
+vb_associazioni: Vogliamo fondare un'associazione culturale, come si fa? | Chi risponde dei debiti di un'associazione? | Che differenza c'è fra associazione e fondazione?
+vb_azienda: Compro un bar già avviato, mi prendo anche i debiti? | Voglio dare in affitto la mia officina con tutte le attrezzature | Chi vende il negozio può riaprirne uno accanto?
+vb_beneficio_inventario: Accetto l'eredità ma ho paura dei debiti | Come faccio a non rispondere dei debiti di papà con i miei soldi? | Che cosa vuol dire accettare con l'inventario?
+vb_compenso_professionista: Il commercialista mi chiede una cifra che non avevamo concordato | L'ingegnere vuole il doppio di quello pattuito | Quanto devo al consulente se non c'era un preventivo?
+vb_concorrenza_sleale: Un'altra ditta dice in giro che lavoriamo male | Ci hanno portato via quattro operai in un mese | Il negozio accanto copia le mie confezioni
+vb_condizione: Il contratto vale solo se arriva l'autorizzazione | Compro la casa solo se mi danno il mutuo, si può scrivere? | Che cosa succede se la condizione non si avvera?
+vb_credito_consumo: Ho comprato la cucina a rate e il negozio non consegna | Posso chiudere prima il prestito per l'auto? | La finanziaria non mi ha dato la copia del contratto
+vb_esecutore: Mia zia mi ha nominato esecutore del testamento | Chi controlla che il testamento sia rispettato? | Che cosa deve fare l'esecutore testamentario?
+vb_esecuzione_specifica: Non vuole venire dal notaio, può decidere il giudice al posto suo? | Il promesso venditore si rifiuta, posso avere la casa lo stesso?
+vb_gestione_affari: Ho pagato l'idraulico per la casa del vicino mentre era via | Mi sono occupato dei beni di mio cugino senza incarico | Ho fatto riparare il tetto di un altro perché era urgente
+vb_indegnita: Chi ha picchiato mio padre può ereditare da lui? | Mio fratello ha falsificato il testamento, eredita lo stesso? | Il figlio che ha tentato di ucciderlo prende l'eredità?
+vb_interpretazione: Il contratto è scritto male e ognuno lo legge a modo suo | Come si capisce che cosa volevamo dire nel contratto?
+vb_luci_vedute: Posso fare un balcone che guarda sul cortile dell'altro? | Mi hanno detto di murare la finestra del bagno
+vb_mora_creditore: Voglio pagare l'affitto ma il proprietario non lo accetta | Mi rifiuta i soldi, come mi metto al sicuro? | Ho i soldi pronti e lui non li vuole ritirare
+vb_multiproprieta: Ho comprato una settimana al mare vent'anni fa e pago le spese ogni anno | Come mi libero di una multiproprietà? | Mi vogliono vendere una vacanza a vita
+vb_nullita_matrimonio: Mi ha sposata solo per avere i documenti | Ho scoperto che era già sposato
+vb_obbligazione_naturale: Ho versato soldi per un debito prescritto e ora li rivoglio
+vb_operazioni_societa: Vogliamo unire le nostre due aziende | La mia srl può diventare una spa? | Che cosa succede ai creditori se la società si divide?
+vb_parentela: Fino a che grado siamo parenti con i cugini? | Il fratello di mia moglie è mio parente? | Che grado c'è fra zio e nipote?
+vb_patti_successori: Ci siamo accordati fra fratelli su chi avrà la casa di papà ancora vivo | Posso rinunciare adesso all'eredità di mio padre? | Mi ha promesso per iscritto che mi lascerà il negozio
+vb_possessorie: Mi hanno cambiato il lucchetto del cancello | Il vicino mi ha tolto il passaggio che usavo da anni | Sono entrati nel mio terreno e lo hanno recintato
+vb_prescrizioni_presuntive: L'albergo mi chiede un conto di due anni fa | Il dentista vuole i soldi dopo quattro anni ma io ho pagato | Avevo saldato l'avvocato in contanti anni fa e ora li richiede
+vb_promessa_matrimonio: Dovevamo sposarci a maggio e lui è sparito | Mi devono ridare l'anello di fidanzamento?
+vb_rappresentanza: Ha firmato il mio agente, sono obbligato io? | Compro io o una persona che dirò dopo | Il direttore del negozio poteva firmare quel contratto?
+vb_rendita_vita: Do la casa a mio nipote e lui mi mantiene finché vivo | Un signore mi dà mille euro al mese in cambio dell'appartamento
+vb_requisiti_contratto: Che cosa serve perché un contratto sia valido? | Manca la firma dell'altro, il contratto esiste? | Un accordo su WhatsApp è un contratto?
+vb_rescissione: Avevo bisogno di soldi e ho venduto il terreno alla metà | Ho svenduto i gioielli perché ero disperato | Ha approfittato che ero nei guai e mi ha pagato la metà
+vb_revoca_donazione: Posso riprendermi quello che ho regalato? | Mi è nato un bambino dopo aver donato tutto
+vb_ricognizione_debito: Ho firmato una carta dove dico che gli devo diecimila euro | Mi ha scritto che riconosce il debito, basta? | Ha promesso per iscritto di pagarmi entro marzo
+vb_ritenzione_commissorio: Se non pago si tiene la mia casa, c'è scritto nel contratto
+vb_rivendica: Un tizio dice che il mio garage è suo | Hanno preso la mia barca e non me la ridanno | Come dimostro che il terreno è mio?
+vb_scomparsa: Mio zio è sparito da dodici anni e non si sa niente | Mia moglie è scomparsa, posso risposarmi? | Chi amministra i beni di chi non si trova più?
+vb_scritture_contabili: Per quanti anni devo tenere le fatture? | Ho perso i registri della ditta in un allagamento | Quali libri deve tenere una piccola impresa?
+vb_soci_assemblea: Non mi hanno invitato all'assemblea della società | Chi approva il bilancio se siamo in due? | Vorremmo un patto fra soci per non vendere a estranei
+vb_successione_apertura: Da quando si conta l'eredità? | In quale città si apre la successione di mio padre? | È morto all'estero, l'eredità dove si fa?
+vb_surrogatoria: Il mio debitore deve avere dei soldi e non li chiede | Posso riscuotere io un credito di chi mi deve pagare?
+vb_surrogazione: Voglio spostare il mutuo in un'altra banca | L'assicurazione ha pagato me e ora chiede i soldi a chi ha fatto il danno | Ho pagato per un altro, prendo il suo posto?
+vb_titoli_credito: Ho una cambiale scaduta e non pagata | Mi hanno protestato una cambiale | Ho perso un titolo al portatore
+vb_trascrizione: Ha venduto la stessa casa a due persone, chi vince? | Perché devo trascrivere il compromesso? | Il mio acquisto non risulta nei registri immobiliari
+vb_vendita: Ho comprato un trattore a rate, quando diventa mio? | Il venditore mi ha dato una cosa che era di un altro | Che garanzie ho se compro da un privato?
+vb_vizi_consenso: Se mi hanno ingannato il contratto vale?
+vt_acquisto_online: Ho comprato delle scarpe su internet e non mi piacciono | Entro quanti giorni posso rimandare un acquisto fatto online? | Il sito non accetta il reso
+vt_agenzia: Sono un agente e la ditta mi ha tolto la zona | Mi spettano delle provvigioni dopo che ho smesso? | L'azienda mi ha chiuso il mandato dopo quindici anni
+vt_appalto: L'impresa ha fatto il tetto e dopo un anno piove dentro | Le piastrelle si staccano a sei mesi dai lavori | Il costruttore risponde delle crepe dopo quattro anni?
+vt_assegno: Ho perso il libretto degli assegni | L'assegno è tornato indietro dalla banca
+vt_buona_fede: Trattavamo da mesi e hanno mollato all'ultimo | Si sono comportati in modo scorretto prima di firmare
+vt_clausola_risolutiva: C'è scritto che se salto una rata il contratto finisce da solo | Il contratto è già sciolto se non ha pagato entro la data?
+vt_colpa_concorso: Ho attraversato fuori dalle strisce, mi pagano lo stesso? | Dicono che è in parte colpa mia e mi danno la metà
+vt_compensazione: Gli devo ottocento euro ma lui me ne deve mille | Posso scalare dall'affitto un lavoro che ho pagato io?
+vt_danno_emergente: Oltre alle spese mi pagano anche il guadagno perso? | Per colpa loro ho tenuto chiuso il negozio due settimane
+vt_danno_morale: Posso chiedere dei soldi per il dolore che ho provato? | Mi hanno rovinato la vita, c'è un risarcimento per questo?
+vt_eccessiva_onerosita: Con questi prezzi del ferro non riesco a finire il lavoro | I costi sono raddoppiati dopo la firma, posso cambiare il prezzo?
+vt_eccezione_inadempimento: Posso non pagarlo finché non finisce il lavoro? | Non mi consegna la merce, smetto di pagare le rate?
+vt_impossibilita: Il locale della festa si è allagato e non si può usare | Mi sono ammalato e non posso partire, mi ridanno i soldi?
+vt_indebito: Mi sono arrivati dei soldi che non erano miei | Ho dato soldi che non dovevo, li posso riavere?
+vt_interessi: Quanto sono gli interessi legali quest'anno? | Come si calcolano gli interessi su un prestito fra privati?
+vt_leasing_franchising: Ho un leasing sul furgone e non riesco più a pagare | A fine leasing la macchina è mia? | Mi conviene il leasing o il noleggio per la ditta?
+vt_mandato: Ho incaricato un amico di vendere la mia auto e si è tenuto i soldi | Chi agisce per conto mio deve darmi i conti? | Posso togliere l'incarico che ho dato?
+vt_mediatore: Devo pagare l'agenzia se ho comprato dopo la scadenza dell'incarico? | Quanto prende l'agente immobiliare?
+vt_mutuo_estinzione: Vorrei chiudere il mutuo prima, ci sono penali? | Ho ereditato e voglio saldare la banca in anticipo
+vt_prelazione: Il proprietario vende il negozio che affitto, ho la precedenza? | Mio fratello ha venduto la sua quota a uno di fuori | Il vicino coltivatore dice che il campo spettava a lui
+vt_privilegi_pegno: Chi viene pagato per primo quando un'azienda fallisce? | Ho lasciato dell'oro in pegno al banco | Che cosa vuol dire creditore privilegiato?
+vt_recesso: Il contratto non dice come si esce, posso andarmene? | Vorrei chiudere un contratto che dura cinque anni | L'altra parte può sciogliere l'accordo quando vuole?
+vt_remissione_novazione: Il creditore mi ha condonato il debito a voce | Mio figlio si prende il mio debito, io sono libero? | Abbiamo cambiato il vecchio debito con uno nuovo
+vt_responsabilita: Che differenza c'è fra danno da contratto e danno fuori contratto? | Ho dieci o cinque anni per chiedere i danni?
+vt_risarcimento_diretto: Dopo l'incidente chiedo i danni alla mia assicurazione o a quella dell'altro? | Chi mi paga se avevo ragione, la mia compagnia?
+vt_risoluzione: Non ha rispettato i patti, voglio sciogliere il contratto | Non consegna e rivoglio i miei soldi
+vt_simulazione: Abbiamo fatto una vendita finta per non pagare le tasse | Sulla carta ho venduto, ma in realtà era un regalo | Il contratto dice cento e ne ha pagati duecento
+vt_transazione: Ci siamo messi d'accordo per chiudere la lite, vale come sentenza? | Firmo un accordo e poi posso cambiare idea? | Meglio un cattivo accordo o la causa?
+vt_vessatorie: Dietro al contratto c'è una clausola che toglie tutto a me | Ho firmato due volte senza capire perché | Una clausola del contratto prestampato mi sembra ingiusta
+vt_revocatoria: Quando si può far togliere effetto a una vendita fatta per frodare? | Quanto tempo ho per l'azione revocatoria?
+vg_acquiescenza: Ho pagato quello che diceva la sentenza, posso ancora fare appello? | Se accetto la sentenza perdo il diritto di impugnarla?
+vg_appello_termini: Quanto tempo ho per fare appello? | La sentenza mi è stata notificata ieri, entro quando appello? | Sono passati cinque mesi dalla sentenza
+vg_atto_citazione: Che cosa c'è scritto in una citazione?
+vg_ctu: Il perito del giudice ha sbagliato i conti | Posso avere un mio esperto oltre a quello del tribunale? | Chi paga il perito nominato dal giudice?
+vg_curatore_speciale: Io e mia figlia abbiamo interessi opposti nella causa, chi la rappresenta? | Il giudice ha nominato un curatore per il bambino
+vg_decreto_trasferimento: Ho vinto l'asta di una casa, quando diventa mia? | Voglio comprare un appartamento del tribunale | Ho comprato all'asta e chi ci abita non se ne va
+vg_esibizione: L'altra parte ha un documento e non vuole tirarlo fuori | Può il giudice obbligare la banca a dare le carte?
+vg_estinzione: Nessuno è andato alle udienze e la causa si è chiusa | È morto il mio avversario durante la causa | L'avvocato dell'altro è stato radiato, la causa continua?
+vg_inibitoria: Ho perso ma faccio appello, posso non pagare intanto? | Vogliono eseguire la sentenza mentre appello
+vg_irreperibile: Devo notificare un atto a uno che è sparito | Non si trova l'indirizzo di chi devo citare
+vg_lite_temeraria: Mi ha fatto causa solo per dispetto | Può essere punito chi fa una causa senza motivo?
+vg_mediazione: Prima di fare causa al condominio devo passare dal mediatore? | Mi hanno chiamato in mediazione, ci devo andare?
+vg_negoziazione: L'avvocato dell'altro mi propone una negoziazione | Devo accettare l'invito a negoziare?
+vg_notifica_nulla: L'atto l'hanno lasciato a un vicino di casa | Hanno notificato a un indirizzo dove non abito | La notifica via PEC è arrivata a un indirizzo sbagliato
+vg_penalita_mora: Non rispetta la sentenza, può pagare qualcosa per ogni giorno di ritardo? | Il giudice può mettere una multa finché non obbedisce?
+vg_pignorabile: Che cosa può portarmi via l'ufficiale giudiziario? | Mi possono pignorare il frigorifero? | La fede nuziale si può pignorare?
+vg_pignoramento_immobiliare: Quanto dura un'esecuzione su un appartamento?
+vg_prescrizione_interrotta: Ho mandato una raccomandata, il tempo riparte da capo? | Un messaggio basta a fermare la prescrizione?
+vg_primo_grado: Quante volte si può rifare una causa? | Dopo il tribunale dove si va?
+vg_provvisoria_esecuzione: Ho vinto, posso farmi pagare anche se lui appella?
+vg_ricorso_citazione: Meglio il ricorso o la citazione? | Che differenza c'è fra un ricorso e una citazione?
+vg_ricusazione: Il giudice è amico della controparte | Si può cambiare giudice? | Il magistrato è cugino dell'altro avvocato
+vg_rimessione_termini: Ho perso la scadenza perché ero in ospedale | Il sistema era bloccato e il deposito è arrivato tardi
+vg_sentenza_ordinanza: Che differenza c'è fra sentenza e ordinanza? | Il giudice ha emesso un decreto, che cos'è?
+vg_sospensione_processo: La causa è ferma perché aspettano un altro processo | Per quanto può restare sospesa una causa?

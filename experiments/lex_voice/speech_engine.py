@@ -45,9 +45,18 @@ CONTESTO_DETTATO = (
     "Ricordami di sentire la cliente prima dell'udienza. Controlla la PEC, il fascicolo e i termini del ricorso. "
     "Lunedì ho tempo? Ci sono PEC nuove oggi?"
 )
+# Contesto del modello capace, sulla scheda video (27/12/2026): le sigle dello studio e le risposte di due parole. Su 40
+# frasi corte e sigle gli errori scendono da 15 a 4 e sulle 85 registrazioni di prova restano gli stessi; il modello
+# piccolo del server invece peggiora (dall'8,6% al 12,2% di parole sbagliate) e tiene il contesto di prima.
+CONTESTO_SCHEDA = (
+    "Dettato dell'avvocato a Lex, in studio legale. Chiedere al cliente i documenti e le buste paga. Ci sono PEC nuove "
+    "oggi? Lunedì ho tempo? La prima. No, la seconda. Nessuna di queste. Sì, leggimi il resto. Il ricorso al TAR, la CTU, "
+    "il TFR, l'INPS, l'IMU, l'ISEE, la NASpI, il GIP, la CEDU, il DURC, il RUNTS. Con cassa forense e IVA?"
+)
 # Regolazione senza ricostruire l'immagine: variabile vuota = spento, assente = valore qui sopra.
 LESSICO = os.environ.get("LEX_VOICE_STT_LESSICO", LESSICO).strip()
 CONTESTO_DETTATO = os.environ.get("LEX_VOICE_STT_CONTESTO", CONTESTO_DETTATO).strip()
+CONTESTO_SCHEDA = os.environ.get("LEX_VOICE_STT_CONTESTO_SCHEDA", CONTESTO_SCHEDA).strip()
 
 
 # Riconoscimento sulla scheda video (19/12/2026). «small» in int8_float16 occupa meno di 1 GB di memoria video: con
@@ -89,6 +98,17 @@ def dispositivo_riconoscimento(model_dir, *, prova=None):
         return "cuda" if prova() else "cpu"
     except Exception:
         return "cpu"
+
+
+def _modello_per_scheda(cartella_piccola):
+    """Cartella del modello usato sulla scheda video: ``LEX_VOICE_STT_DIR_SCHEDA`` se c'è, altrimenti quello piccolo.
+
+    Misura del 26/12/2026 (80 registrazioni di frasi nuove, metà con rumore): «small» sbaglia l'8,7% delle parole,
+    «large-v3-turbo» il 4,2%, con lo stesso tempo sulla scheda (0,3 s). Sul processore il modello grande sarebbe troppo
+    lento: lì, e se la scheda si guasta a metà chiamata, resta il piccolo.
+    """
+    scelta = os.environ.get("LEX_VOICE_STT_DIR_SCHEDA", "").strip()
+    return str(pathlib.Path(scelta).resolve()) if scelta and pathlib.Path(scelta).is_dir() else cartella_piccola
 
 
 def _thread_sul_processore(richiesti):
@@ -141,6 +161,9 @@ class Synthesis:
 
 
 class Speech(Synthesis):
+    stt_device = "cpu"
+    _dir_scheda = _stt_dir = ""
+
     def __init__(self, *, model_dir=None, threads=None, beam_size=None):
         from faster_whisper import WhisperModel
         super().__init__()
@@ -151,13 +174,14 @@ class Speech(Synthesis):
         self.beam_size = beam_size if beam_size is not None else (1 if os.environ.get("LEX_VOICE_BEAM_SIZE") == "1" else 3)
         self._stt_dir, self._threads, self._whisper = str(stt.resolve()), _thread_sul_processore(threads), WhisperModel
         # Scheda video se c'è e funziona (PC dello studio: RTX 3060), altrimenti processore: stesso codice ovunque.
-        self.stt_device = dispositivo_riconoscimento(self._stt_dir)
+        self._dir_scheda = _modello_per_scheda(self._stt_dir)
+        self.stt_device = dispositivo_riconoscimento(self._dir_scheda)
         self.stt = self._carica(self.stt_device)
 
     def _carica(self, dispositivo):
         if dispositivo == "cuda":
             try:
-                return self._whisper(self._stt_dir, device="cuda", compute_type=CALCOLO_SCHEDA_VIDEO, local_files_only=True)
+                return self._whisper(self._dir_scheda, device="cuda", compute_type=CALCOLO_SCHEDA_VIDEO, local_files_only=True)
             except Exception:  # scheda occupata o librerie mancanti: il riconoscimento resta disponibile sul processore
                 self.stt_device = "cpu"
         return self._whisper(self._stt_dir, device="cpu", compute_type="int8", cpu_threads=self._threads,
@@ -166,10 +190,21 @@ class Speech(Synthesis):
     def transcribe(self, audio):
         return self.recognize(audio)[0]
 
+    def _capace(self):
+        """Il modello grande, che gira solo sulla scheda video."""
+        return self.stt_device == "cuda" and self._dir_scheda != self._stt_dir
+
+    def _lessico(self):
+        """L'elenco di parole aiuta solo il modello piccolo: quello più capace ripeterebbe la stessa frase senza fine."""
+        return None if self._capace() else LESSICO or None
+
+    def _contesto(self):
+        return (CONTESTO_SCHEDA if self._capace() else CONTESTO_DETTATO) or None
+
     def _parti(self, pcm):
         parts, _ = self.stt.transcribe(pcm, language="it", beam_size=self.beam_size,
                                       condition_on_previous_text=False, vad_filter=True, temperature=0,
-                                      initial_prompt=CONTESTO_DETTATO or None, hotwords=LESSICO or None)
+                                      initial_prompt=self._contesto(), hotwords=self._lessico())
         return [p for p in parts if p.text.strip()]
 
     def recognize(self, audio):

@@ -1,0 +1,113 @@
+# Casa, affitto, vicini e condominio, primo lotto (26/12/2026).
+@ ar_inquilino_non_esce | casa | inquilino che non esce alla fine del contratto
++ Se il contratto è finito e l'inquilino resta, si chiede al giudice lo sfratto per finita locazione, anche prima della scadenza. {cpc:657 può intimare al conduttore, al comodatario di beni immobili, all'affittuario di azienda, all'affittuario coltivatore diretto, al mezzadro o al colono licenza per finita locazione, prima della scadenza del contratto}
++ Finché non esce deve continuare a pagare l'affitto e i danni. {cc:1591 Il conduttore in mora a restituire la cosa è tenuto a dare al locatore il corrispettivo convenuto fino alla riconsegna, salvo l'obbligo di risarcire il maggior danno}
+> Non cambiare la serratura e non staccare luce o acqua: è reato. Controlla prima se la disdetta è stata mandata in tempo, altrimenti il contratto si è rinnovato.
+? contratto registrato; disdetta con la data; pagamenti dopo la scadenza
+~ Il contratto è scaduto ma l'inquilino non se ne va | Ho mandato la disdetta e lui è ancora lì | Posso cambiare la serratura se il contratto è finito? | L'affittuario dice che non trova un'altra casa e resta | Mi serve l'appartamento ma lei non esce | Ho venduto casa e l'inquilino non vuole lasciarla | Quanto ci mette il giudice a far uscire un inquilino a fine contratto? | Il contratto era fino a giugno e siamo a dicembre
+@ ar_disdetta_inquilino | casa | inquilino che vuole andarsene prima
++ L'inquilino può lasciare la casa in ogni momento per gravi motivi, avvisando sei mesi prima. {l431:3 Il conduttore, qualora ricorrano gravi motivi, può recedere in qualsiasi momento dal contratto, dando comunicazione al locatore con preavviso di sei mesi}
+> I motivi vanno scritti nella lettera: lavoro in un'altra città, malattia, famiglia cresciuta. Guarda nel contratto: spesso è permesso andar via anche senza motivo. La lettera va con raccomandata o PEC.
+? contratto; motivo; data in cui si vuole uscire
+~ Voglio lasciare l'appartamento in affitto prima della scadenza | Mi trasferisco per lavoro, come disdico l'affitto? | Quanti mesi di preavviso devo dare al padrone di casa? | Ho mandato la disdetta per WhatsApp, vale? | Se vado via prima devo pagare lo stesso sei mesi? | Ho trovato una casa più economica, posso uscire? | Il proprietario vuole gli affitti fino alla fine del contratto | Siamo in due nel contratto e io voglio andarmene
+@ ar_coinquilino_va_via | casa | coinquilino che va via o non paga la sua parte
++ Quando si firma in più persone, il proprietario può chiedere tutto l'affitto anche a uno solo. {cc:1292 ciascuno può essere costretto all'adempimento per la totalità} {cc:1294 I condebitori sono tenuti in solido, se dalla legge o dal titolo non risulta diversamente}
++ Chi paga per gli altri può farsi ridare la loro parte. {cc:1299 può ripetere dai condebitori soltanto la parte di ciascuno di essi}
+> Chi se ne va deve mandare il suo recesso al proprietario e farsi togliere dal contratto, altrimenti resta obbligato.
+? contratto e firme; chi ha pagato; accordi fra coinquilini
+~ Il mio coinquilino se n'è andato e devo pagare tutto io | Dividevo casa con due ragazzi e uno non paga | Il proprietario chiede a me la parte dell'altro | Voglio uscire dal contratto ma gli altri restano | Chi paga le bollette lasciate dal coinquilino? | Mi sono separato dalla mia ragazza e il contratto è a nome di tutti e due | Posso far entrare un'altra persona al posto suo? | Il mio compagno di stanza non paga da mesi
+@ ar_stanza_studenti | casa | affitto a studenti universitari
++ Si può fare un contratto per studenti da sei mesi a tre anni, se nella città c'è un accordo che lo prevede. {l431:5 per soddisfare le esigenze abitative di studenti universitari}
++ Il contratto deve essere scritto e va registrato entro trenta giorni. {l431:1 è richiesta la forma scritta} {l431:13 nel termine perentorio di trenta giorni}
+> Va allegato il modello dell'accordo della città. Senza registrazione il proprietario non può fare lo sfratto veloce e l'inquilino può denunciare il nero.
+? contratto; iscrizione all'università; canone e città
+~ Affitto una camera a una studentessa, che contratto faccio? | Mio figlio cerca una stanza per l'università | Mi chiedono un anno di contratto ma mi servono nove mesi | Il padrone non vuole registrare il contratto della stanza | Pago la camera in contanti senza ricevuta | Posso detrarre l'affitto di mia figlia fuori sede? | Devo lasciare la stanza a giugno, posso? | Lo studente ha portato in casa la fidanzata
+@ ar_animali_affitto | casa | cane o gatto in una casa in affitto
++ Il divieto di tenere animali vale se è scritto nel contratto, perché il contratto vincola chi lo firma. {cc:1372 Il contratto ha forza di legge tra le parti}
++ Il regolamento di condominio invece non può vietarli. {cc:1138 Le norme del regolamento non possono vietare di possedere o detenere animali domestici}
+> Dei danni fatti dall'animale risponde l'inquilino. Se il contratto non dice nulla l'animale si può tenere.
+? contratto; animale; lamentele ricevute
+~ Il proprietario non vuole il mio cane | Nel contratto c'è scritto niente animali, è valido? | Posso prendere un gatto se sono in affitto? | L'inquilino ha tre cani e mi rovina il parquet | Mi vuole sfrattare perché ho preso un cucciolo | Ho affittato a uno che poi ha portato un pitbull | Il cane dell'inquilino disturba tutti | Il padrone di casa può mandarmi via per un gatto?
+@ ar_proposta_acquisto | casa | proposta di acquisto di una casa già firmata
++ La proposta firmata impegna chi compra; finché il venditore non accetta si può ritirare, a meno che sia scritta come irrevocabile per un certo tempo. {cc:1328 La proposta può essere revocata finché il contratto non sia concluso} {cc:1329 Se il proponente si è obbligato a mantenere ferma la proposta per un certo tempo, la revoca è senza effetto}
++ Quando il venditore accetta e chi compra lo sa, il contratto è concluso. {cc:1326 Il contratto è concluso nel momento in cui chi ha fatto la proposta ha conoscenza dell'accettazione dell'altra parte}
+> Fai scrivere che la proposta vale solo se arriva il mutuo e se la casa è in regola: senza quella frase rischi la caparra.
+? proposta; accettazione e data; assegno versato; mutuo
+~ Ho firmato una proposta per una casa e ci ho ripensato | Ho dato un assegno all'agenzia, posso riaverlo? | Il venditore non ha ancora firmato, posso tirarmi indietro? | La proposta è irrevocabile per quindici giorni | Ho fatto la proposta ma poi ho scoperto dei problemi | Il venditore ha accettato la proposta di un altro dopo la mia | La banca mi nega il mutuo e ho già firmato | Che valore ha la proposta di acquisto?
+@ ar_rogito_rinviato | casa | rogito che non si fa o viene rinviato
++ Se l'altra parte non vuole firmare il contratto definitivo, si può chiedere al giudice una sentenza che trasferisce la casa. {cc:2932 può ottenere una sentenza che produca gli effetti del contratto non concluso}
++ In alternativa si scioglie il contratto e si tiene la caparra, o si chiede il doppio. {cc:1385 se inadempiente è invece la parte che l'ha ricevuta, l'altra può recedere dal contratto ed esigere il doppio della caparra}
+> Manda una lettera che fissa giorno, ora e notaio: se non si presenta hai la prova. Il compromesso trascritto dal notaio protegge se il venditore vende ad altri o fallisce.
+? compromesso; caparra; termine per il rogito; lettere mandate
+~ Il venditore continua a rimandare il rogito | Il compratore non si presenta dal notaio | Ho il compromesso ma lui non vuole più vendere | Il termine per il rogito è passato da mesi | Il venditore ha trovato uno che paga di più | Posso obbligarlo a vendermi la casa? | Ho dato ventimila euro di caparra e il venditore è sparito | Il notaio ha rinviato perché mancano dei documenti
+@ ar_barriere_architettoniche | casa | montascale, rampa o ascensore per una persona disabile in condominio
++ L'assemblea approva i lavori per togliere le barriere con una maggioranza ridotta. {l13_1989:2 hanno per oggetto le innovazioni da attuare negli edifici privati dirette ad eliminare le barriere architettoniche}
++ Se il condominio rifiuta o non decide entro tre mesi, la persona disabile può mettere a sue spese un montascale o allargare le porte. {l13_1989:2 possono installare, a proprie spese, servoscala nonché strutture mobili e facilmente rimovibili}
+> Manda la richiesta scritta con il certificato e il progetto: i tre mesi partono da lì. Ci sono contributi e sconti sulle tasse.
+? certificato di disabilità; richiesta e data; delibera
+~ Mia madre è in carrozzina e il condominio non vuole il montascale | Posso mettere una rampa all'ingresso del palazzo? | Vogliamo un ascensore per mio figlio disabile ma i vicini votano contro | Chi paga il servoscala in condominio? | L'amministratore non risponde alla richiesta per l'elevatore | Il montascale restringe le scale e un vicino protesta | Mio padre non riesce più a fare le scale | Serve il permesso per il montascale?
+@ ar_amministratore_soldi | casa | amministratore di condominio che si è preso i soldi
++ L'amministratore deve usare un conto intestato al condominio e rendere conto ogni anno. {cc:1129 l'amministratore è obbligato a far transitare le somme ricevute a qualunque titolo dai condomini o da terzi, nonché quelle a qualsiasi titolo erogate per conto del condominio, su uno specifico conto corrente, postale o bancario, intestato al condominio}
++ Per gravi irregolarità anche un solo condomino può chiedere al giudice di revocarlo. {cc:1129 può altresì essere disposta dall'autorità giudiziaria, su ricorso di ciascun condomino}
++ Se ha tenuto per sé i soldi è appropriazione indebita, aggravata. {cp:646 si appropria il denaro o la cosa mobile altrui di cui abbia, a qualsiasi titolo, il possesso}
+> Chiedi subito gli estratti conto del condominio: ogni condomino ne ha diritto. La querela va fatta entro tre mesi da quando si scopre.
+? estratti conto; bilanci; verbali di nomina; bollette non pagate
+~ L'amministratore ha svuotato il conto del condominio | Abbiamo pagato le rate ma le bollette non sono state pagate | L'ex amministratore non ci dà i documenti | Mancano quarantamila euro dalla cassa del palazzo | Ci staccano l'acqua perché l'amministratore non ha pagato | L'amministratore è scappato con i soldi dei lavori | Usa il suo conto personale per il condominio | Posso denunciare l'amministratore di condominio?
+@ ar_passaggio_consegne | casa | vecchio amministratore che non consegna i documenti
++ Quando finisce l'incarico deve consegnare tutta la documentazione del condominio e fare le cose urgenti senza altro compenso. {cc:1129 alla consegna di tutta la documentazione in suo possesso afferente al condominio e ai singoli condomini e ad eseguire le attività urgenti}
+> Il nuovo amministratore manda una diffida e poi può chiedere al giudice un provvedimento d'urgenza. Il vecchio non può trattenere le carte perché avanza dei soldi.
+? verbale di nomina del nuovo; diffida; elenco dei documenti
+~ L'amministratore revocato non ci dà le carte | Il vecchio amministratore tiene i registri perché vuole essere pagato | Non abbiamo i dati per pagare i fornitori | Il nuovo amministratore non riesce a partire senza documenti | Quanto tempo ha per consegnare i documenti del palazzo? | L'ex amministratore non risponde alle PEC | Mancano le chiavi e i contratti del condominio | Si può obbligare un amministratore a ridare i documenti?
+@ ar_lavori_vicino_danni | casa | lavori del vicino che fanno danni
++ Chi fa scavi o lavori deve risarcire i danni che causa alla casa accanto. {cc:840 non rechi danno al vicino} {cc:2043 obbliga colui che ha commesso il fatto a risarcire il danno}
++ Se c'è un pericolo serio si chiede subito al giudice di fermare i lavori: la nuova opera entro un anno dall'inizio, e finché non è finita. {cc:1171 può denunziare all'autorità giudiziaria la nuova opera, purché questa non sia terminata e non sia trascorso un anno dal suo inizio}
+> Fai fare a un tecnico foto e misure delle crepe prima che i lavori vadano avanti. Avvisa anche il Comune, che può controllare i permessi.
+? inizio dei lavori; foto prima e dopo; impresa; permessi
+~ Il vicino scava e mi si sono aperte le crepe | Stanno ristrutturando di sopra e mi è caduto l'intonaco | Il cantiere accanto fa tremare la casa | Ho paura che crolli il muro per i lavori del palazzo vicino | Hanno demolito un muro portante sotto di me | Dopo i lavori del vicino non si chiudono più le porte | Posso fermare un cantiere pericoloso? | L'impresa del vicino mi ha rotto un tubo
+@ ar_acqua_strada | casa | acqua piovana che arriva dal terreno o dal tetto del vicino
++ Il tetto va costruito in modo che l'acqua piovana cada sul proprio terreno, non su quello del vicino. {cc:908 le acque piovane scolino nel suo terreno e non può farle cadere nel fondo del vicino}
++ Il terreno più basso deve ricevere l'acqua che scende da sola, ma chi sta sopra non può peggiorare le cose con i suoi lavori. {cc:913 Il fondo inferiore è soggetto a ricevere le acque che dal fondo più elevato scolano naturalmente, senza che sia intervenuta l'opera dell'uomo}
+> Fai foto e video durante la pioggia, e controlla che cosa è cambiato: muri, asfalto, tubi. Spesso basta una canaletta, chiedila per iscritto.
+? foto con pioggia; lavori recenti; pendenza dei terreni
+~ La grondaia del vicino scarica nel mio cortile | Quando piove l'acqua del campo sopra mi allaga la cantina | Il vicino ha asfaltato e ora l'acqua viene tutta da me | Il suo tetto gocciola sulla mia terrazza | Ha deviato il fosso e il mio terreno è un pantano | Mi butta l'acqua piovana sul muro | L'acqua della strada entra nel mio garage | Chi deve fare lo scolo dell'acqua fra due terreni?
+@ ar_costruzione_su_confine | casa | vicino che costruisce troppo vicino o sul mio terreno
++ Se la costruzione non rispetta le distanze si può chiedere di abbatterla o arretrarla, oltre ai danni. {cc:872 Colui che per effetto della violazione ha subito danno deve esserne risarcito, salva la facoltà di chiedere la riduzione in pristino}
++ Se occupa in buona fede un pezzo di terreno altrui e il proprietario non protesta entro tre mesi, il giudice può lasciarla e far pagare il doppio del valore. {cc:938 non fa opposizione entro tre mesi dal giorno in cui ebbe inizio la costruzione} {cc:938 il doppio del valore della superficie occupata}
+> Muoviti subito: manda una diffida scritta appena iniziano i lavori e fai misurare il confine da un geometra.
+? data di inizio dei lavori; mappe catastali; misure
+~ Il vicino sta costruendo un garage attaccato al mio muro | Hanno fatto una tettoia a un metro da casa mia | Il box del vicino è per metà sul mio terreno | Il muretto nuovo ha occupato mezzo metro del mio giardino | Quanti metri devono esserci fra due case? | Posso far abbattere la costruzione del vicino? | Mi sono accorto dopo anni che la sua casa è sul mio | Ha alzato di un piano e mi toglie il sole
+@ ar_recinto_animali | casa | gallo, cani o altri animali del vicino che disturbano
++ Rumori e odori degli animali che superano il normale vanno fermati. {cc:844 Il proprietario di un fondo non può impedire le immissioni di fumo o di calore, le esalazioni, i rumori, gli scuotimenti e simili propagazioni derivanti dal fondo del vicino, se non superano la normale tollerabilità}
++ Chi non impedisce ai suoi animali di fare chiasso, e disturba molte persone, commette un reato minore. {cp:659 suscitando o non impedendo strepiti di animali}
+> Segna gli orari per due o tre settimane, registra e trova altri vicini disturbati. L'ASL e la polizia locale controllano igiene e distanze.
+? orari e registrazioni; altri vicini; tipo di animali
+~ Il gallo del vicino canta alle quattro di notte | Il cane del piano di sotto non smette mai di abbaiare | Il vicino tiene dieci gatti e c'è una puzza terribile | Le galline del terreno accanto portano topi | I cani del vicino abbaiano appena esce di casa | Ha un allevamento abusivo dietro casa mia | Posso far togliere il gallo? | I piccioni che il vicino nutre mi sporcano il balcone
+@ ar_chiave_portone | casa | niente chiavi o accesso negato a una parte comune
++ Ogni condomino può usare le parti comuni e nessuno può impedirlo agli altri. {cc:1102 purché non ne alteri la destinazione e non impedisca agli altri partecipanti di farne parimenti uso secondo il loro diritto}
++ Chi viene escluso all'improvviso può chiedere al giudice di rientrare entro un anno. {cc:1168 Chi è stato violentemente od occultamente spogliato del possesso può, entro l'anno dal sofferto spoglio, chiedere contro l'autore di esso la reintegrazione del possesso medesimo}
+> Chiedi le chiavi per iscritto all'amministratore e segna il giorno in cui ti hanno chiuso fuori.
+? data; chi ha cambiato la serratura; che cosa è stato chiuso
+~ Un condomino ha messo il lucchetto alla terrazza comune | Non mi danno le chiavi della cantina condominiale | Il vicino usa il cortile come se fosse suo | Hanno cambiato la serratura del portone e non ho la chiave | Il sottotetto comune se l'è preso l'ultimo piano | Uno parcheggia sempre nel passaggio comune | Mi hanno chiuso l'accesso al giardino del palazzo | Ha recintato un pezzo del cortile condominiale
+@ ar_fibra_condominio | casa | fibra, pannelli solari o colonnina dell'auto elettrica in condominio
++ Ogni condomino può mettere impianti da fonti rinnovabili per la sua casa, anche sul tetto comune, senza danneggiare gli altri. {cc:1122bis È consentita l'installazione di impianti per la produzione di energia da fonti rinnovabili destinati al servizio di singole unità del condominio}
++ Se bisogna modificare le parti comuni si avvisa l'amministratore e l'assemblea può chiedere altre soluzioni o garanzie. {cc:1122bis L'assemblea può prescrivere, con la maggioranza di cui al quinto comma dell'articolo 1136, adeguate modalità alternative di esecuzione}
+> Porta un progetto con il posto e le misure: l'assemblea non può dire di no senza motivo.
+? progetto; delibera; spazio sul tetto
+~ Voglio mettere i pannelli solari sul tetto del condominio | L'amministratore mi vieta la fibra | Posso installare la colonnina per l'auto elettrica nel garage comune? | Il vicino ha occupato tutto il tetto con i suoi pannelli | L'assemblea ha bocciato il mio impianto fotovoltaico | Serve il permesso di tutti per il fotovoltaico? | Chi paga la colonnina di ricarica in condominio? | I tecnici della fibra devono passare nel mio appartamento?
+@ ar_locazione_box | casa | affitto di un garage o posto auto
++ Per box e posti auto affittati da soli non valgono le durate obbligatorie delle case: si applica quello che c'è scritto nel contratto. {cc:1571 è il contratto col quale una parte si obbliga a far godere all'altra una cosa mobile o immobile per un dato tempo, verso un determinato corrispettivo}
++ Se non è stata fissata una durata, si può disdire con il preavviso d'uso. {cc:1596 non comunica all'altra disdetta nel termine}
+> Il contratto si registra lo stesso, entro trenta giorni. Se il box è affittato insieme alla casa segue le regole della casa.
+? contratto; durata; canone
+~ Ho affittato il garage e voglio riprendermelo | Il box che affitto si allaga | Quanto preavviso per disdire un posto auto? | Posso affittare il posto auto condominiale a un estraneo? | L'inquilino del garage non paga | Serve un contratto registrato per il box? | Usa il mio garage come officina | Mi hanno disdetto il posto macchina da un mese all'altro
+@ ar_abitazione_disabitata | casa | casa o terreno abbandonato vicino al mio
++ Il proprietario di un edificio risponde dei danni se crolla o si rovina perché non lo ha curato. {cc:2053 Il proprietario di un edificio o di altra costruzione è responsabile dei danni cagionati dalla loro rovina}
++ Chi teme un danno serio può chiedere al giudice di ordinare i lavori prima che succeda. {cc:1172 sovrasti pericolo di un danno grave e prossimo alla cosa che forma l'oggetto del suo diritto o del suo possesso, può denunziare il fatto all'autorità giudiziaria}
+> Avvisa il Comune con foto e PEC: il sindaco può ordinare la messa in sicurezza o la pulizia. Il proprietario si trova con una visura catastale.
+? foto; dati catastali; segnalazioni al Comune
+~ La casa accanto è abbandonata e cade a pezzi | Il terreno vicino è pieno di erbacce e topi | Dal rudere vicino cadono tegole nel mio giardino | Come scopro di chi è la casa abbandonata? | Ho paura degli incendi nel campo incolto accanto | I proprietari della casa vuota non si trovano | Il Comune può obbligare a pulire un terreno? | Posso comprare la casa abbandonata del vicino?
+@ ar_successione_affitto | casa | restare nella casa in affitto dopo una separazione
++ Se il giudice assegna la casa al coniuge, è lui a prendere il posto nel contratto di affitto. {l392:6 In caso di separazione giudiziale, di scioglimento del matrimonio o di cessazione degli effetti civili dello stesso, nel contratto di locazione succede al conduttore l'altro coniuge}
+> Avvisa subito il proprietario con la copia del provvedimento: da quel momento l'affitto lo paga chi resta.
+? contratto; provvedimento del giudice; figli
+~ Il contratto di affitto è a nome di mio marito e ci separiamo | Mi hanno assegnato la casa ma l'affitto era intestato a lui | Lui vuole disdire il contratto e lasciarmi per strada | Dopo la separazione chi paga l'affitto? | Posso restare nella casa in affitto con i bambini? | Il proprietario vuole un nuovo contratto con me | Il mio compagno se n'è andato e il contratto è suo | Siamo separati e lui non paga più l'affitto della nostra casa

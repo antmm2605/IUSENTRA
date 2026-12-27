@@ -287,9 +287,14 @@ _PROCEDIMENTI = [  # (parole dette, codice del catalogo, area del catalogo) — 
     (r"appello", "civile_appello", "Civile di cognizione"),
     (r"risarcimento", "civile_risarcimento_danni", "Civile di cognizione"),
 ]
-_NUMERI = {"dieci": 10, "venti": 20, "trenta": 30, "quaranta": 40, "cinquanta": 50, "sessanta": 60, "settanta": 70,
-           "ottanta": 80, "novanta": 90, "cento": 100, "duecento": 200, "trecento": 300, "cinquecento": 500,
-           "due": 2, "tre": 3, "cinque": 5, "un": 1}
+_UNITA = {"un": 1, "due": 2, "tre": 3, "quattro": 4, "cinque": 5, "sei": 6, "sette": 7, "otto": 8, "nove": 9}
+_DECINE = {"venti": 20, "trenta": 30, "quaranta": 40, "cinquanta": 50, "sessanta": 60, "settanta": 70, "ottanta": 80, "novanta": 90}
+_NUMERI = {  # «ottomila», «venticinquemila», «centoventimila»: le somme come si dicono a voce
+    **_UNITA, **_DECINE, "dieci": 10, "undici": 11, "dodici": 12, "tredici": 13, "quattordici": 14, "quindici": 15, "sedici": 16,
+    "diciassette": 17, "diciotto": 18, "diciannove": 19,
+    **{(decina[:-1] if u in {"un", "otto"} else decina) + u: d + n for decina, d in _DECINE.items() for u, n in _UNITA.items()}}
+_NUMERI |= {"cento" + nome: 100 + n for nome, n in tuple(_NUMERI.items())}
+_NUMERI |= {"cento": 100, **{u + "cento": 100 * n for u, n in _UNITA.items() if n > 1}}
 
 
 def _valore(q: str) -> int:
@@ -326,6 +331,12 @@ def comando_compensi(question: str) -> tuple[str, str]:
     return comando, ""
 
 
+def solo_totale(detto: str) -> str:
+    """«E con cassa forense e IVA?»: del calcolo già detto si ridice soltanto il totale."""
+    trovato = re.search(r"con (?:CPA|cassa forense) e IVA il totale è (.+?)\.(?=\s|$)", str(detto or ""))
+    return f"Con cassa forense e IVA il totale è {trovato[1]}." if trovato else str(detto or "")
+
+
 def risultato(blocchi: list) -> tuple[str, str]:
     """(dati scritti, sintesi parlata) delle schede di risultato di Lex AI (calcoli, consultazioni)."""
     schede = [b for b in blocchi or [] if isinstance(b, dict) and b.get("type") == "client_card" and b.get("fields")]
@@ -344,7 +355,7 @@ def risultato(blocchi: list) -> tuple[str, str]:
                    + (f" davanti al {grado}" if grado and grado.lower() not in regola else "")
                    + (f", scaglione {scaglione}" if scaglione else "")
                    + (f", complessità {complessita}" if complessita else "")
-                   + f", il compenso è di {campi['Imponibile complessivo']}")
+                   + f", il compenso è di {campi['Imponibile complessivo']}, spese generali comprese")
         if campi.get("Totale fattura teorica"):
             parlato += f"; con CPA e IVA il totale è {campi['Totale fattura teorica']}"
         parlato += (". Sono i valori medi: posso ricalcolarlo con un’altra complessità." if complessita == "media"

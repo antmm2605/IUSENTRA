@@ -229,7 +229,7 @@ APPLICATION_DATA_FLOW_AREAS: dict[str, DataFlowArea] = {
             # «Utility» raccoglie strumenti forensi e operativi: la voce resta
             # attiva anche su /strumenti-operativi (frontend/src/App.tsx).
             ("Calcolatori (interessi, CU, onorari)", "/strumenti-legali/"),
-            ("Lex, l’assistente", "/lex-operativo"),
+            ("Chiedi a Lex", "/lex-operativo"),
         ),
         api_routes=(
             "/api/v1/ui/studio",

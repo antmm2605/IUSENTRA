@@ -1,10 +1,9 @@
-"""Collaudo della modalità predefinita del riconoscimento (S) sui casi storici, con i vicini veri.
+"""Collaudo del riconoscimento predefinito (regole e modello di decisione) sui casi storici, con la lettura vera delle frasi.
 
-Serve l'indice dei vicini (LEX_VICINI_INDICE, per esempio ~/iusentra-controlli/lex/classificatore/vicini/completo) e il
-servizio di embedding (Ollama con embeddinggemma su LEX_VICINI_URL): senza, i test si saltano (la modalità torna alle
-sole regole, già collaudate da tests/test_lex_harness_collaudo.py).
+Serve il servizio di embedding (Ollama con embeddinggemma): senza, i test si saltano (restano le sole regole, già
+collaudate da tests/test_lex_harness_collaudo.py). Con LEX_RICONOSCIMENTO=S e l'indice dei vicini collauda la modalità S.
 
-In modalità S Lex può rispondere direttamente oppure chiedere fra 2-3 strumenti. Il collaudo segue l'avvocato: se Lex
+Lex può rispondere direttamente oppure chiedere fra 2-3 strumenti. Il collaudo segue l'avvocato: se Lex
 chiede, si rimanda la domanda con lo strumento giusto (quello delle regole deterministiche, verificate 47/47 e 22/22) e
 si valuta la risposta finale. Deve valere, per ogni caso: la risposta finale è corretta, lo strumento giusto è sempre
 fra le scelte proposte, e nessuna risposta diretta usa uno strumento diverso da quello giusto.
@@ -24,8 +23,6 @@ from tests.lex_collaudo.punteggio import carica, carica_casi, valuta, valuta_cas
 
 
 def _vicini_veri() -> bool:
-    if os.environ.get("LEX_RICONOSCIMENTO", "").strip().upper() not in ("", "S") or not vicini.attivo():
-        return False
     try:
         vicini.embed(["prova"], timeout=20)
     except Exception:
@@ -34,7 +31,7 @@ def _vicini_veri() -> bool:
 
 
 pytestmark = pytest.mark.skipif(not ISTANTANEA.is_file() or not _vicini_veri(),
-                                reason="indice dei vicini o servizio di embedding non disponibili")
+                                reason="servizio di embedding non disponibile")
 
 
 def _certa(domanda: str) -> str:
@@ -61,7 +58,7 @@ def _con_le_regole(domanda: str):
 
 
 def segui_l_avvocato(domanda: str) -> dict:
-    """Risposta in modalità S; se Lex chiede, la scelta dello strumento giusto e la risposta finale."""
+    """La risposta di Lex; se Lex chiede, la scelta dello strumento giusto e la risposta finale."""
     from lex.harness import _nome_regola
     from lex.harness.comprensione import comprendi
     from lex.harness.fatti import leggi_fatti

@@ -140,3 +140,11 @@ def test_passo_che_cita_l_articolo():
     brano = modulo.brano_che_cita(testo, "art. 2051 c.c.")
     assert "2051" in brano and "caso fortuito" in brano
     assert modulo.brano_che_cita("nessuna citazione qui", "art. 2051 c.c.") == ""
+
+
+def test_le_parole_della_chiacchiera_non_sono_il_tema():
+    """27/12/2026, prova a voce: il tema scritto era «senti hanno capannone metri confine»."""
+    from lex.harness.giurisprudenza import parole_del_tema
+
+    radici = parole_del_tema("Senti, ho un mio cliente, hanno costruito un capannone a due metri dal confine")
+    assert "sent" not in radici and "hann" not in radici and "capann" in radici and "confin" in radici

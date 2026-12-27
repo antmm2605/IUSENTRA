@@ -15,6 +15,7 @@ from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
 from lex.voce_giuridica.pronuncia import chiede_lettura_per_esteso, codici_riservati, sostituisci_email
+from web.services.lex_voce_lei import del_lei
 
 ROMA = ZoneInfo("Europe/Rome")
 _MESI = "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split()
@@ -92,7 +93,9 @@ def date_parlate(testo: str, rif: date | None = None) -> str:
     # La risposta scritta può già portare il giorno («lunedì 12/10/2026»): a voce si dice una volta sola.
     testo = re.sub(r"\b(lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica) \1\b", r"\1", testo)
     # A voce si dice «è mercoledì 23 dicembre», non «è il mercoledì 23 dicembre».
-    return re.sub(r"\bil (oggi|domani|ieri|dopodomani|lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica)\b", r"\1", testo)
+    # L'articolo resta quando la data non c'è («lo stesso vale per il sabato»).
+    return re.sub(r"\bil (oggi|domani|ieri|dopodomani|(?:lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica)(?= (?:\d|primo)))\b",
+                  r"\1", testo)
 
 
 def _quando(intervallo: str) -> str:
@@ -190,6 +193,9 @@ _RITOCCHI = [
     (re.compile(r"\bè (Comune|Tribunale|Ministero|Consiglio) "), r"è il \1 "),
     (re.compile(r"\bè (Regione|Provincia|Agenzia|Procura|Corte) "), r"è la \1 "),
     (re.compile(r"(?:(?<=^)|(?<=\. ))Oggetto: "), "L’oggetto è: "),
+    # Etichetta dei modelli dell'agenda: a voce «per la causa X, parte Y», mai «parte barra soggetto due punti».
+    (re.compile(r"\b(per|di) Parte/soggetto:\s*"), r"\1 "),
+    (re.compile(r"[,;]?\s*\bParte/soggetto:\s*"), ", parte "),
     (re.compile(r"\bscadenza (?=(?:oggi|domani|dopodomani|lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica)\b)"),
      "che scade "),
     (re.compile(r"^La PEC (del|della|dell’|di|dal) "), r"Il messaggio \1 "),
@@ -217,17 +223,31 @@ def _indirizzo(m: re.Match) -> str:
     return m[0].replace("@", " chiocciola ").replace(".", " punto ").replace("-", " trattino ").replace("_", " trattino basso ")
 
 
-# Al telefono con l'avvocato si dà del Lei: forme della seconda persona che compaiono nei testi scritti.
-_LEI = [(r"\bvuoi\b", "vuole"), (r"\bpuoi\b", "può"), (r"\bPuoi\b", "Può"), (r"\bDimmi\b", "Mi dica"),
-        (r"\bdimmi\b", "mi dica"), (r"\bIndicami\b", "Mi indichi"), (r"\bindicami\b", "mi indichi"),
-        (r"\bIndica\b", "Indichi"), (r"\bScegli\b", "Scelga"), (r"\bApri\b", "Apra"), (r"\bapri\b", "apra"),
-        (r"\bRiprova\b", "Riprovi"), (r"\briprova\b", "riprovi"), (r"\bti chiedo\b", "le chiedo"),
-        (r"\bTi chiedo\b", "Le chiedo"), (r"\bti restituisco\b", "le restituisco"), (r"\bper aiutarti\b", "per aiutarla"),
-        (r"\bPer aiutarti\b", "Per aiutarla"), (r"\bassisti\b", "assiste"), (r"\bhai ricevuto\b", "ha ricevuto"),
-        (r"\bAttendi\b", "Attenda"), (r"\bscrivili\b", "li scriva"), (r"\bcompilali\b", "li compili"),
-        (r"\bti serve\b", "le serve"), (r"\bdarti\b", "darle"), (r"\bdirti\b", "dirle"), (r"\bscegli\b", "scelga"), (r"\bti servono\b", "le servono"), (r"\bvuoi\b", "vuole"),
-        (r"\btuo\b", "Suo"), (r"\btua\b", "Sua"), (r"\btuoi\b", "Suoi"), (r"\btue\b", "Sue"), (r"\bNon hai\b", "Non ha"),
-        (r"\bnon hai\b", "non ha"), (r"\bHai\b", "Ha")]
+_RISPOSTA_SU_UNA_IPOTESI = re.compile(r"^\*\*Ho preparato la risposta per: ([^*\n]{3,120})\*\*")
+
+
+def _ipotesi_detta(risposta: str) -> str:
+    """La risposta è pronta su una voce non certa: al telefono si dice che cosa si è capito, prima di rispondere."""
+    m = _RISPOSTA_SU_UNA_IPOTESI.match(risposta.lstrip())
+    if not m:
+        return ""
+    nome = m[1].strip()
+    # «Parliamo di è arrivato un precetto» non si può dire: se il nome è già una frase, la si dice così com'è.
+    frase = re.match(r"(?:è|sono|come|quando|quanto|quanti|dove|una parte muore|un erede ha|il giudice non|il datore ritira)\b", nome)
+    return f"Se ho capito bene, la questione è questa: {nome}. " if frase else f"Se ho capito bene, parliamo di {nome}. "
+
+
+# Frasi scritte che dicono soltanto «non ho capito quale strumento»: al telefono si chiede e basta.
+_PREMESSA_DI_SCELTA = re.compile(r"richiede la conferma della fattispecie|non riconosco con certezza lo strumento")
+
+
+def _materia_parlata(testo: str) -> str:
+    """«Può riguardare: 1. contratti (vizi, recesso); 2. …»: si nominano le materie, non gli elenchi fra parentesi."""
+    materie = [" ".join(x.split()) for x in re.findall(r"(?<=\s)\d\.\s+([^();:]{3,60}?)\s*\([^()]*\)\s*;", testo)][:3]
+    if not materie:
+        return testo
+    return (f"Mi manca qualche elemento per risponderle bene. Di che materia parliamo: {', '.join(materie)} o altro? "
+            "Mi dica in due parole che cosa è successo.")
 
 
 def scelta_parlata(testo: str) -> str:
@@ -235,12 +255,16 @@ def scelta_parlata(testo: str) -> str:
     m = re.search(r"\s1\.\s", testo)
     if not m:
         return testo
+    if "Può riguardare:" in testo[:m.start() + 1]:
+        return _materia_parlata(testo)
     opzioni = re.findall(r"\((?:strumento: )?([^()]{2,60})\)", testo[m.start():])
     if not opzioni:
         return testo
     premessa = re.split(r"(?<=[.!?])\s+", testo[:m.start()].strip(), maxsplit=1)[0]
     domanda = " o ".join(dict.fromkeys(opzioni[:3]))
-    return f"{premessa} Intende {domanda}?".strip() if len(opzioni) > 1 else f"{premessa} Intende {domanda}?".strip()
+    if _PREMESSA_DI_SCELTA.search(premessa):
+        return f"Per risponderle bene mi serve una precisazione: intende {domanda}?"
+    return f"{premessa} Intende {domanda}?".strip()
 
 
 # Aiuti a tempo lineare (CodeQL, 21/12/2026): le espressioni con «\s+» davanti o dietro un segno, o con un gruppo
@@ -386,12 +410,6 @@ def _lessico(testo: str) -> str:
     return testo
 
 
-def del_lei(testo: str) -> str:
-    for forma, sostituto in _LEI:
-        testo = re.sub(forma, sostituto, testo)
-    return testo
-
-
 def dettagli_parlati(testo: str) -> str:
     """Titoli, preposizioni con gli uffici, telefoni e indirizzi email come si dicono a voce."""
     testo = re.sub(r"(?<=\w) c\. (?=[A-ZÀ-Ú])", " contro ", testo)
@@ -441,10 +459,14 @@ def colloquio_parlato(testo: str, rif: date | None = None) -> str:
     return _maiuscole(dettagli_parlati(parlato.strip()))
 
 
+# Il punto di «S.U.», «n.», «dep.» non chiude la frase: dopo non va la maiuscola («dep. giovedì», «S.U. n. 36197»).
+_ABBREVIATA = re.compile(r"(?:\bS\.\s?U|\b(?:dep|n|nn|art|artt|sez|cass|cfr|sent|ord|lett|co|lav|civ|pen|disp|att)|\b(?:c\.\s?[cp]|c\.\s?p\.\s?[cp]|d\.\s?lgs))$", re.IGNORECASE)
+
+
 def _maiuscole(testo: str) -> str:
     """Maiuscola a inizio frase dopo che una data è diventata «oggi» o «martedì 15 dicembre»."""
-    testo = re.sub(r"(^|[.!?]\s+)([a-zàèéìòù])", lambda m: m[1] + m[2].upper(), testo)
-    return testo
+    return re.sub(r"(^|[.!?]\s+)([a-zàèéìòù])", lambda m: m[0] if m[1].startswith(".") and _ABBREVIATA.search(testo[:m.start()])
+                  else m[1] + m[2].upper(), testo)
 
 
 # Risposte del motore completo di Lex AI (chat): sezioni da lasciare solo scritte.
@@ -494,19 +516,49 @@ def _sezioni(risposta: str) -> dict[str, str]:
             for i, t in enumerate(titoli)}
 
 
+#: Parti di una risposta di diritto che si leggono a richiesta, nell'ordine in cui un collega le direbbe. Restano solo
+#: scritte «Cosa ho capito», la giurisprudenza e le norme applicate (elenchi e indirizzi).
+_SEZIONI_DA_LEGGERE = ("termini", "cosa fare", "come e perché", "avvertenze", "dubbi e dati da completare")
+
+
+_DATO_MANCANTE = "Dato da acquisire:"
+
+
+def _seguito_da_leggere(risposta: str, gia_detto: str) -> list[str]:
+    """Le frasi delle altre parti della risposta non ancora dette: i termini, che cosa fare, il perché, i dubbi."""
+    sezioni = _sezioni(risposta)
+    detto = _spazi_semplici(testo_pulito(gia_detto))
+    frasi: list[str] = []
+    mancanti: list[str] = []
+    for nome in _SEZIONI_DA_LEGGERE:
+        testo = re.sub(r"(?m)^[^\S\n]*(?:\d+\.|\*[^*\n]{2,60}\*[^\S\n]*$)", "", sezioni.get(nome, ""))
+        testo = re.sub(r"https?://\S+", "", testo_pulito(testo))
+        for riga in (r.strip().removeprefix("Giurisprudenza letta — ") for r in testo.split("\n") if r.strip()):
+            if riga.startswith(_DATO_MANCANTE):
+                mancanti.append(riga[len(_DATO_MANCANTE):].strip(" ."))
+            elif riga not in detto:
+                frasi.append(riga if riga.endswith((".", "!", "?")) else riga + ".")
+    if mancanti:  # un solo elenco, come lo direbbe una persona
+        frasi.append("Per completare il quadro mi servono: " + "; ".join(dict.fromkeys(mancanti)) + ".")
+    return list(dict.fromkeys(frasi))
+
+
 def _sezione_per_la_domanda(risposta: str, domanda: str) -> str:
     """La sezione che risponde alla domanda: Termini per «entro quando», Cosa fare per «cosa devo fare», poi Conclusione."""
     sezioni = _sezioni(risposta)
     if not sezioni:
         return ""
     d = domanda.lower()
-    ordine = (["termini"] if re.search(r"entro quan|termin|quando (?:si|devo|scade)|scadenz|quanto tempo", d) else []) + \
+    chiede_termine = bool(re.search(r"entro quan|termin|quando (?:si|devo|scade)|scadenz|quanto tempo|quanti giorni", d))
+    # La regola prima delle eccezioni: se il termine è già nella conclusione si comincia da lì (26/12/2026).
+    nella_conclusione = bool(_DURATA.search(sezioni.get("conclusione", "")))
+    ordine = (["termini"] if chiede_termine and not nella_conclusione else []) + \
              (["cosa fare"] if re.search(r"cosa (?:devo|dovrei|posso) fare|come (?:procedo|faccio|mi muovo)|"
                                           r"cosa (?:mi )?consigli|prepar", d) else []) + ["conclusione", "cosa fare", "termini"]
     for nome in ordine:
         if sezioni.get(nome):
             righe = [re.sub(r"^\s*(?:[-*•]|\d+\.)\s*", "", r) for r in sezioni[nome].splitlines() if r.strip()]
-            if ordine[0] == "termini":
+            if chiede_termine:
                 # La sostanza prima: a «entro quando?» si risponde subito con la data calcolata, poi con la regola.
                 calcolate = [re.sub(r"^\s*(?:[-*•]|\d+\.)\s*", "", r) for sezione in sezioni.values()
                              for r in sezione.splitlines() if _SCADENZA_CALCOLATA.search(r)]
@@ -515,6 +567,7 @@ def _sezione_per_la_domanda(risposta: str, domanda: str) -> str:
     return ""
 
 
+_DURATA = re.compile(r"\b(?:giorni|mesi|anni|un anno)\b")
 _SCADENZA_CALCOLATA = re.compile(r"\bentro (?:il |(?:lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica) )?\d{2}/\d{2}/\d{4}")
 _CHIEDE_IL_RESTO = re.compile(r"^(?:si|sì|certo|certamente|volentieri|va bene|d accordo|prego|ok|okay)?,? ?(?:grazie,? ?)?"
                               r"(?:(?:leggi(?:mi|melo)?|mi legga|legga|continua|continui|prosegui|prosegua|vai avanti|vada avanti|avanti)"
@@ -542,13 +595,20 @@ def resto_parlato(resto: str, rif: date | None = None, massimo: int = 600) -> tu
             avanzo = frasi[indice:]
             break
         detto = f"{detto} {frase}".strip()
+    detto = _riferimenti_nella_frase(detto)
     detto = _maiuscole(dettagli_parlati(date_parlate(importi_parlati(detto), rif)))
     if avanzo and detto:
         detto += " " + OFFERTA_DEL_RESTO
     return detto, " ".join(avanzo)
 
 
-_CONFINE_DI_FRASE = r"(?<![A-Z]\.)(?<=[.!?]) (?=[A-ZÀÈÉÌÒÙ«\"(])"
+# Il riferimento di legge fra parentesi resta con la frase che lo precede: non è l'inizio di una frase nuova.
+_CONFINE_DI_FRASE = r"(?<![A-Z]\.)(?<=[.!?]) (?=[A-ZÀÈÉÌÒÙ«\"(])(?!\(artt?\.)"
+
+
+def _riferimenti_nella_frase(testo: str) -> str:
+    """«…di mediazione. (art. 5 d.lgs. 28/2010)» → «…di mediazione (art. 5 d.lgs. 28/2010).»"""
+    return re.sub(r"\.[^\S\n]*(\(artt?\.(?:[^()]|\([^()]*\))*\))\.?", r" \1.", testo)
 
 
 def _righe_come_frasi(testo: str) -> str:
@@ -619,9 +679,9 @@ def lex_parlato(risposta: str, rif: date | None = None, massimo: int = 420, doma
         parlato = f"{parlato} {frase}".strip()
     parlato = re.sub(r"[^\S\n]?\(([^()]*)\)", _senza_parentesi_interne, parlato)
     parlato = re.sub(r"\s/[a-z0-9_-]+(?:/[a-z0-9_?=&-]*)*", "", parlato)
-    parlato = re.sub(r"\.\s*(\((?:art|artt)\.[^()]*\))\.", r" \1.", parlato)
+    parlato = _riferimenti_nella_frase(parlato)
     parlato = re.sub(r"\.{2,}", ".", parlato)
-    parlato = _maiuscole(dettagli_parlati(date_parlate(parlato, rif)))
+    parlato = _maiuscole(dettagli_parlati(date_parlate(_ipotesi_detta(risposta) + parlato, rif)))
     for scritto, detto in _FRASI_DI_SISTEMA:
         if re.search(scritto, parlato):
             return detto
@@ -629,7 +689,9 @@ def lex_parlato(risposta: str, rif: date | None = None, massimo: int = 420, doma
         return f"Ho trovato {m[1]} fonti pertinenti: le ho messe per iscritto qui sotto, con i punti principali."
     if chiede_lettura_per_esteso(domanda):
         parlato = codici_riservati(parlato, per_esteso=True)
-    if troncato and resto:
+    if mirata and resto is not None:
+        resto.extend(_seguito_da_leggere(risposta, mirata))
+    if resto:
         parlato += " " + OFFERTA_DEL_RESTO
     elif troncato or tecnica or mirata:
         parlato += " Il dettaglio completo glielo lascio scritto qui sotto."

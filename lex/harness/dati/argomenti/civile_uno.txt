@@ -1,0 +1,87 @@
+# Cause civili, debiti, banche e persone, primo lotto (26/12/2026).
+@ ar_citazione_ricevuta | processo | è arrivata una citazione a casa
++ Chi è chiamato in causa deve costituirsi con un avvocato almeno settanta giorni prima dell'udienza scritta nell'atto. {cpc:166 almeno settanta giorni prima dell'udienza di comparizione fissata nell'atto di citazione}
++ Chi si costituisce tardi perde alcune difese, come la prescrizione e le domande contro chi ha fatto causa. {cpc:167 a pena di decadenza deve proporre le eventuali domande riconvenzionali e le eccezioni processuali e di merito che non siano rilevabili d'ufficio}
+> Non buttare la busta: la data di arrivo conta. Porta l'atto e tutti i documenti a un avvocato subito.
+? atto con la busta; data di arrivo; data dell'udienza; documenti
+~ Ho in mano un atto di citazione, cosa devo fare? | Un ex socio mi ha fatto causa | L'ufficiale giudiziario mi ha dato un atto di un avvocato | Mi chiamano in causa per un incidente | Che succede se non rispondo alla citazione? | Ho ricevuto un atto verde dal tribunale | Mi fanno causa i vicini, quanto tempo ho? | L'udienza è fra tre mesi, posso aspettare?
+@ ar_ingiunzione_ricevuta | processo | è arrivato un decreto ingiuntivo
++ Chi riceve un'ingiunzione ha quaranta giorni per pagare o fare opposizione. {cpc:641 nel termine di quaranta giorni}
++ Se non fa niente il decreto diventa definitivo e possono pignorare. {cpc:647 Se non è stata fatta opposizione nel termine stabilito, oppure l'opponente non si è costituito, il giudice che ha pronunciato il decreto, su istanza anche verbale del ricorrente, lo dichiara esecutivo}
+> Controlla se c'è scritto «provvisoriamente esecutivo»: in quel caso possono pignorare subito. Anche chi deve una parte può opporsi per il resto.
+? decreto e data di arrivo; contratto; pagamenti fatti
+~ Mi è arrivata un'ingiunzione di pagamento | Il tribunale mi ordina di pagare ottomila euro | Una finanziaria ha un decreto contro di me | L'ingiunzione riguarda un debito che ho già pagato | Ho lasciato passare i quaranta giorni | Il condominio mi ha mandato un decreto ingiuntivo | Devo dei soldi ma non così tanti | Il decreto è provvisoriamente esecutivo, che vuol dire?
+@ ar_precetto_ricevuto | esecuzione | è arrivato un precetto
++ Il precetto è l'ultimo avviso prima del pignoramento: ci sono almeno dieci giorni per pagare. {cpc:480 consiste nell'intimazione di adempiere l'obbligo risultante dal titolo esecutivo entro un termine non minore di dieci giorni}
++ Se è sbagliato nella forma si contesta entro venti giorni. {cpc:617 dalla notificazione del titolo esecutivo o del precetto}
+> Se devi davvero i soldi, proponi subito un pagamento a rate per iscritto: spesso il creditore preferisce questo alle spese del pignoramento.
+? precetto e data; sentenza o decreto; pagamenti fatti
+~ Mi è arrivato un atto di precetto | Mi danno dieci giorni per pagare | L'avvocato dell'altro minaccia il pignoramento | Nel precetto hanno messo spese esagerate | Ho ricevuto un precetto per il mantenimento | Dopo il precetto quando arriva l'ufficiale giudiziario? | Il precetto è per una sentenza che non conosco | Posso pagare a rate dopo il precetto?
+@ ar_udienza_testimone | processo | paura di andare in tribunale come parte
++ Il giudice può chiamare le parti per sentirle e per provare a farle mettere d'accordo; chi non viene senza motivo rischia che il giudice ne tenga conto. {cpc:185 fissa la comparizione delle medesime al fine di interrogarle liberamente e di provocarne la conciliazione} {cpc:116 può desumere argomenti di prova}
+> Vestiti normali, risposte brevi e vere. Il tuo avvocato ti prepara prima: chiedigli che domande possono fare.
+? data dell'udienza; atto; motivo dell'assenza
+~ Il giudice mi vuole sentire e ho paura | Devo andare per forza all'udienza della mia causa? | Cosa mi chiede il giudice? | Mi hanno chiamato per l'interrogatorio | Posso mandare mia moglie al posto mio in tribunale? | Sto male il giorno dell'udienza | Come ci si comporta davanti al giudice? | Non parlo bene italiano e ho l'udienza
+@ ar_avvocato_non_risponde | professione forense | problemi con il proprio avvocato
++ L'avvocato deve informare il cliente su come va la causa e sui costi. {l247:13 il livello della complessità dell'incarico}
++ Se per un suo errore si perde un diritto deve risarcire, quando la causa si poteva vincere. {cc:1176 la diligenza deve valutarsi con riguardo alla natura dell'attività esercitata}
++ Il cliente può cambiare avvocato in ogni momento, pagando il lavoro fatto. {cc:2237 Il cliente può recedere dal contratto, rimborsando al prestatore d'opera le spese sostenute e pagando il compenso per l'opera svolta}
+> Chiedi per iscritto lo stato della causa e la copia del fascicolo: ha il dovere di darla. Per i comportamenti scorretti c'è l'Ordine.
+? mandato; preventivo; messaggi; scadenze perse
+~ Il mio avvocato non mi risponde da mesi | L'avvocato ha fatto scadere il termine | Voglio cambiare avvocato a causa iniziata | Il mio legale mi chiede altri soldi | L'avvocato non mi ridà i documenti | Ho perso la causa per colpa dell'avvocato | Non ho mai firmato un preventivo e mi chiede cinquemila euro | Il mio avvocato ha accettato un accordo senza chiedermelo
+@ ar_debito_vecchio_recupero | crediti | società di recupero che chiede un debito vecchio
++ I debiti si prescrivono di regola in dieci anni, molti in cinque. {cc:2946 i diritti si estinguono per prescrizione con il decorso di dieci anni} {cc:2948 Si prescrivono in cinque anni}
++ Il termine riparte da ogni lettera di richiesta ricevuta. {cc:2943 La prescrizione è inoltre interrotta da ogni altro atto che valga a costituire in mora il debitore}
+> Non pagare neanche dieci euro e non firmare niente prima di sapere se il debito è prescritto: pagare o riconoscerlo può farti perdere la difesa. Chiedi per iscritto contratto, estratto conto e atto di cessione.
+? lettere con le date; contratto; ultimo pagamento
+~ Una società di recupero mi chiede un debito di quindici anni fa | Mi telefonano per un prestito che non ricordo | Hanno comprato il mio debito dalla banca | Il debito con la finanziaria è del duemiladodici | Mi chiedono una bolletta di otto anni fa | Se pago una piccola parte il debito riparte? | Mi hanno mandato una lettera per un vecchio abbonamento | Devo pagare un debito prescritto?
+@ ar_troppi_debiti | crisi d'impresa | persona che non riesce più a pagare i debiti
++ Una famiglia sommersa dai debiti può chiedere al giudice un piano per pagare solo quello che può. {ccii:67 Il consumatore sovraindebitato, con l'ausilio dell'OCC, può proporre ai creditori un piano di ristrutturazione dei debiti}
++ Chi non ha niente può chiedere una volta sola la cancellazione dei debiti. {ccii:283 può accedere all'esdebitazione solo per una volta}
+> Ci si rivolge all'Organismo di composizione della crisi, spesso presso la Camera di commercio o l'Ordine degli avvocati. Intanto non fare nuovi prestiti per pagare i vecchi.
+? elenco dei debiti; redditi; spese della famiglia; beni
+~ Ho cinque finanziarie e non ce la faccio più | Lo stipendio finisce tutto in rate | Mio marito ha perso il lavoro e abbiamo troppi debiti | Esiste una legge per cancellare i debiti? | Ho giocato d'azzardo e ho debiti dappertutto | Ho chiuso la ditta e devo duecentomila euro | Non possiedo niente e i creditori mi chiamano ogni giorno | Come funziona la legge salva suicidi?
+@ ar_prestito_amico | crediti | soldi prestati a un amico o a un parente
++ Chi ha ricevuto un prestito deve restituirlo; se non c'è una data, la fissa il giudice. {cc:1813 l'altra si obbliga a restituire altrettante cose della stessa specie e qualità} {cc:1817 Se non è fissato un termine per la restituzione, questo è stabilito dal giudice}
++ Tocca a chi ha dato i soldi provare che era un prestito e non un regalo. {cc:2697 Chi vuol far valere un diritto in giudizio deve provare i fatti che ne costituiscono il fondamento}
+> Bonifici, messaggi e una frase come «te li ridò a giugno» bastano spesso come prova. Manda una lettera con una data per la restituzione.
+? bonifico o contanti; messaggi; testimoni; importo
+~ Ho prestato tremila euro a un amico e non me li ridà | Mio cognato non restituisce il prestito | Non ho niente di scritto sul prestito | La mia ex dice che i soldi erano un regalo | Ho dato contanti a un collega che ora nega | Come faccio a riavere i soldi prestati a mio fratello? | Mi aveva promesso di restituirli in un anno | Ho pagato i debiti del mio fidanzato e ci siamo lasciati
+@ ar_bonifico_sbagliato | banche | bonifico mandato alla persona sbagliata
++ Chi riceve soldi che non gli spettano deve restituirli. {cc:2033 Chi ha eseguito un pagamento non dovuto ha diritto di ripetere ciò che ha pagato}
++ La banca deve aiutare a recuperare i soldi e, se non ci riesce, dare le informazioni per fare causa. {dlgs11:24 compie tuttavia sforzi ragionevoli per recuperare i fondi oggetto dell'operazione di pagamento}
+> Chiama la banca subito: se il bonifico non è ancora partito si può bloccare. Poi chiedi il richiamo per iscritto.
+? ricevuta del bonifico; IBAN usato e quello giusto; data
+~ Ho sbagliato l'IBAN e i soldi sono andati a un altro | Ho fatto due volte lo stesso bonifico | Mi sono arrivati mille euro da uno sconosciuto | Chi ha ricevuto il mio bonifico per sbaglio non risponde | La banca dice che non può annullare il bonifico | Ho mandato i soldi al vecchio fornitore | Posso tenere i soldi arrivati per errore? | Ho pagato l'affitto sul conto sbagliato
+@ ar_conto_erede_banca | banche | documenti e estratti conto chiesti alla banca
++ Il cliente, e chi prende il suo posto, può avere copia dei documenti degli ultimi dieci anni, entro novanta giorni, pagando solo i costi. {tub:119 hanno diritto di ottenere, a proprie spese, entro un congruo termine e comunque non oltre novanta giorni, copia della documentazione inerente a singole operazioni poste in essere negli ultimi dieci anni}
+> Fai la richiesta per PEC o raccomandata con le date che ti servono. Se la banca non risponde c'è il reclamo e poi l'Arbitro Bancario.
+? conto; periodo; titolo di erede o delega
+~ La banca non mi dà i vecchi estratti conto | Voglio vedere i movimenti del conto di mio padre morto | Mi serve il contratto del mutuo che ho perso | La banca chiede trecento euro per le copie | Mia madre aveva un libretto e non si trova | Qualcuno prelevava dal conto della nonna, come lo provo? | Ho chiesto i documenti alla banca due mesi fa | Quanti anni indietro posso chiedere gli estratti conto?
+@ ar_buono_postale | banche | buoni postali e libretti dimenticati
++ I buoni postali si prescrivono in dieci anni dalla scadenza. {cc:2946 i diritti si estinguono per prescrizione con il decorso di dieci anni}
+> Guarda sul retro la serie e la scadenza. Se le Poste non ti hanno dato il foglio informativo o ti hanno detto una scadenza sbagliata, molti giudici e l'Arbitro Bancario hanno dato ragione ai risparmiatori.
+? buoni; serie e data; intestatari
+~ Ho trovato dei buoni postali del nonno | Le Poste dicono che i buoni sono prescritti | I buoni fruttiferi rendono meno di quello che c'è scritto | Un buono postale è intestato anche a mio fratello morto | Quanto valgono i buoni postali del millenovecentottantasei? | Ho un libretto postale al portatore | Il buono era a nome mio quando ero bambino | Entro quanto si incassa un buono postale?
+@ ar_mutuo_variabile | banche | rata del mutuo troppo alta
++ Il mutuo per la casa si può spostare in un'altra banca gratis, con la surroga. {tub:120quater debitore l'esercizio della facoltà di surrogazione}
+> Si può anche chiedere alla propria banca di allungare la durata o passare al tasso fisso: ha interesse a tenerti. Chi perde il lavoro o ha una malattia può chiedere la sospensione delle rate della prima casa.
+? contratto di mutuo; rata; reddito; debito che resta
+~ La rata del mutuo è raddoppiata | Posso passare dal tasso variabile al fisso? | Voglio cambiare banca per il mutuo | Ho perso il lavoro e non pago il mutuo | Si può sospendere la rata del mutuo? | Quante rate posso saltare prima di perdere la casa? | La banca non vuole rinegoziare | Il mutuo è cointestato ma paga solo uno
+@ ar_cessione_quinto | banche | cessione del quinto estinta prima
++ Chi estingue prima un finanziamento ha diritto alla riduzione di tutti i costi per il tempo che resta. {tub:125sexies devono essere presi in considerazione tutti i costi posti a carico del consumatore dal finanziatore}
+> Vanno rimborsate anche commissioni e assicurazione. Chiedi il conteggio e, se rifiutano, fai reclamo e poi ricorso all'Arbitro Bancario.
+? contratto; conteggio di estinzione; data
+~ Ho chiuso in anticipo la cessione del quinto | La finanziaria non mi rende le commissioni | Ho rinnovato il prestito sullo stipendio tre volte | Mi hanno trattenuto rate anche dopo la chiusura | Quanto mi devono ridare se estinguo il finanziamento? | L'assicurazione della cessione del quinto si recupera? | Sono in pensione e pago ancora la cessione | Ho una delega di pagamento e un quinto insieme
+@ ar_carta_revolving | banche | carta revolving o prestito con interessi altissimi
++ Se nel contratto il tasso scritto non è quello vero, la clausola è nulla e si paga un tasso molto più basso. {tub:125bis Sono nulle le clausole del contratto relative a costi a carico del consumatore}
++ Se il tasso supera la soglia di legge è usura e non si deve nessun interesse. {cc:1815 Se sono convenuti interessi usurari, la clausola è nulla e non sono dovuti interessi}
+> Le carte vendute dai negozi, e non da un agente autorizzato, sono state più volte dichiarate nulle. Fai vedere contratto ed estratti a un esperto.
+? contratto; estratti; dove è stata firmata
+~ Pago da anni la carta e il debito non scende mai | Ho una carta revolving al ventidue per cento | Mi hanno dato la carta insieme alla lavatrice | Gli interessi del prestito sono altissimi | Ho pagato il doppio di quello che avevo preso | Non sapevo che era un prestito, pensavo fosse una carta normale | Come capisco se il tasso è da usura? | Voglio chiudere la carta ma chiedono tutto subito
+@ ar_nome_sbagliato | persone | cambiare nome o cognome, errori nei documenti
++ Per cambiare nome o cognome si chiede al prefetto, spiegando i motivi. {dpr396:89 deve farne domanda al prefetto della provincia del luogo di residenza}
++ Gli errori di scrittura negli atti si fanno correggere dall'ufficiale di stato civile. {dpr396:98 errori materiali di scrittura}
+> Dopo la sentenza della Corte costituzionale 131 del 2022 un figlio prende di regola i cognomi di tutti e due i genitori, salvo accordo diverso.
+? atto di nascita; motivo; documenti con il nome usato
+~ Voglio cambiare il mio nome | Il mio cognome è ridicolo, posso cambiarlo? | Sull'atto di nascita c'è un errore | Voglio aggiungere il cognome di mia madre | Il codice fiscale ha un nome diverso dalla carta d'identità | Mio figlio può avere solo il mio cognome? | Voglio togliere il cognome di mio padre che non ho mai visto | Quanto tempo ci vuole per cambiare cognome?

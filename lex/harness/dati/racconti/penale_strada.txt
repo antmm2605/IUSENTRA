@@ -1,0 +1,175 @@
+pen_abbreviato: Conviene il rito abbreviato? | Quanto si risparmia di pena con l'abbreviato?
+pen_arresti_domiciliari: Mio figlio è ai domiciliari, può lavorare? | Hanno messo mio marito in carcere prima del processo
+pen_arresto_convalida: Hanno arrestato mio fratello stanotte | La polizia ha portato via mio figlio in manette, che succede ora? | Domani c'è la convalida dell'arresto
+pen_assenza_udienza: Se l'imputato non viene in aula il processo va avanti? | Sono imputato, devo esserci per forza?
+pen_avviso_conclusione_indagini: Mi è arrivato l'avviso che le indagini sono chiuse | Ho ricevuto un 415 bis
+pen_avviso_garanzia: Ho ricevuto un avviso di garanzia | Sono indagato e l'ho saputo da una notifica
+pen_condanna_carcere: Mi hanno dato un anno e sei mesi, vado in prigione? | Devo scontare una pena breve, ci sono alternative alla cella? | Quando si finisce davvero in galera?
+pen_delitto_contravvenzione: Che differenza c'è fra delitto e contravvenzione?
+pen_difesa_querelato: Mi hanno querelato, come mi difendo? | Un vicino mi ha querelato per una lite
+pen_diffamazione_internet: Scrivono bugie su di me nei gruppi del paese | Un ex cliente mi ha lasciato una recensione falsa e offensiva | Mi insultano sotto i miei post
+pen_dolo_colpa: Che differenza c'è fra dolo e colpa?
+pen_dopo_la_denuncia: Ho fatto denuncia, adesso cosa succede? | Ho denunciato un anno fa e non so più niente
+pen_droga: Mi hanno trovato con dell'erba in tasca | Mio figlio è stato fermato con dell'hashish | Quanta droga si può avere per uso personale? | La polizia ha trovato una dose nello zaino del ragazzo
+pen_durata_processo: Quanto dura un processo penale?
+pen_furto_rapina: Che differenza c'è fra furto e rapina?
+pen_furto_subito: Mi hanno rubato il portafoglio in metro | Sono entrati i ladri in casa | Mi hanno portato via lo scooter | È sparita la bicicletta dal cortile
+pen_indagato_imputato: Che differenza c'è fra indagato e imputato?
+pen_legittima_difesa: Ho colpito uno che mi aggrediva, rischio qualcosa? | Posso sparare a un ladro in casa? | Mi sono difeso e adesso accusano me
+pen_messa_alla_prova_generale: Posso fare lavori socialmente utili invece del processo? | Come funziona la messa alla prova?
+pen_omicidio_stradale: Ho investito una persona ed è morta | Mio figlio guidava e l'amico è morto nell'incidente
+pen_opposizione_decreto_penale: Mi è arrivato un decreto penale di condanna, posso oppormi?
+pen_parte_civile: Sono la vittima, come chiedo i danni nel processo penale?
+pen_patteggiamento: Il mio assistito vuole patteggiare, che pena può avere?
+pen_patteggiamento_spiegato: Che cos'è il patteggiamento? | Se patteggio risulta la condanna?
+pen_perquisizione: La polizia ha perquisito casa mia alle sei di mattina | Possono entrare in casa senza mandato?
+pen_riabilitazione: Come pulisco la fedina penale? | Ho una vecchia condanna che mi impedisce di lavorare
+pen_riesame: Vogliamo impugnare l'ordinanza di custodia cautelare | Entro quanto si fa il riesame?
+pen_rinvio_a_giudizio: Mi hanno rinviato a giudizio, che vuol dire? | Il giudice ha deciso che devo andare a processo
+pen_ritirare_querela: Ho querelato mio cognato e ora abbiamo fatto pace | Come si ritira una querela?
+pen_sono_denunciato: Mi hanno denunciato e non so perché | Un tizio mi ha denunciato, cosa mi succede?
+pen_sospensione_condizionale: Che vuol dire pena sospesa? | Ho avuto la condizionale, se sbaglio ancora che succede?
+pen_stalking: Mi segue ovunque e mi scrive di continuo | La mia ex mi aspetta sotto casa ogni sera | Un uomo mi tempesta di messaggi e ho paura
+pen_tenuita: È un fatto da poco, possono non condannarmi?
+pen_truffa_online: Ho pagato su un sito finto | Ho comprato da un annuncio e il venditore è sparito | Un bonifico per una casa vacanze che non esiste
+termine_querela: Quanto tempo ho per querelare? | L'offesa è di quattro mesi fa, posso ancora fare querela?
+vj_accusato_furto: Mi accusano di aver preso dei soldi in negozio | Sono uscito dimenticando di pagare e mi hanno fermato | Il datore mi incolpa di un ammanco di cassa | Dicono che ho rubato ma il ladro è un altro
+vj_pedone_investito: Un'auto mi ha preso sulle strisce | Hanno investito mia madre mentre attraversava
+vj_polizia_telefono: I carabinieri vogliono guardare il mio cellulare | Devo dare il PIN del telefono alla polizia?
+vk_415bis: Che cos'è l'avviso di conclusione delle indagini?
+vk_41bis: Che cos'è il carcere duro?
+vk_affidamento_prova: Come si ottiene l'affidamento ai servizi sociali?
+vk_archiviazione_assoluzione: Il pubblico ministero vuole archiviare la mia denuncia | Che differenza c'è fra archiviazione e assoluzione?
+vk_difensore_ufficio: Non ho un avvocato, me ne danno uno loro? | Il difensore d'ufficio si paga?
+vk_domiciliari: Che regole ci sono agli arresti domiciliari?
+vk_flagranza: Quando possono arrestarti sul fatto?
+vk_immediato_direttissimo: Lo processano per direttissima, che significa?
+vk_incidente_probatorio: Che cos'è l'incidente probatorio?
+vk_indagato_imputato: Da quando uno diventa imputato?
+vk_informazione_garanzia: Che cos'è l'avviso di garanzia?
+vk_intercettazioni: Possono intercettare le mie telefonate? | Le intercettazioni si possono usare sempre?
+vk_interrogatorio_garanzia: Entro quanto viene interrogato chi è arrestato?
+vk_misure_alternative: Quali alternative ci sono al carcere?
+vk_misure_cautelari: Quando si può mettere in carcere uno prima della condanna?
+vk_misure_interdittive: Mi hanno sospeso dal lavoro per un'indagine penale
+vk_obbligo_firma: Devo firmare in caserma ogni giorno
+vk_perquisizione: Quali regole ha una perquisizione?
+vk_persona_offesa: Che differenza c'è fra persona offesa e parte civile?
+vk_riesame: Che cos'è il tribunale del riesame?
+vk_udienza_preliminare: Che cos'è l'udienza preliminare?
+vn_amnistia_indulto: Che differenza c'è fra amnistia, indulto e grazia?
+vn_appropriazione: Ho prestato un attrezzo e non me lo ridà | Un amico si è tenuto i soldi che gli avevo affidato
+vn_attenuanti: Che cosa sono le attenuanti generiche?
+vn_calunnia_diffamazione: Che differenza c'è fra ingiuria e diffamazione?
+vn_concorso: Ero con chi ha rubato, rispondo anch'io?
+vn_confisca: Quando ti confiscano i beni?
+vn_estorsione: Mi chiedono il pizzo | Mi minacciano per avere dei soldi
+vn_falsa_testimonianza: Un testimone ha mentito in tribunale | Cosa rischio se dico il falso al giudice?
+vn_omissione_soccorso: Ho visto uno a terra e non mi sono fermato
+vn_peculato_corruzione: Un impiegato comunale si è preso i soldi | Mi hanno chiesto una mazzetta | Che differenza c'è fra corruzione e peculato?
+vn_oblazione: Posso pagare e chiudere il reato?
+vn_recidiva: Ho già dei precedenti, la pena aumenta?
+vn_riabilitazione: Che cos'è la riabilitazione?
+vn_ricettazione: Mi accusano di aver venduto merce rubata
+vn_simulazione_reato: Ho denunciato un furto che non c'è stato
+vn_sospensione_condizionale: Che cos'è la sospensione condizionale?
+vn_stato_necessita: Ho commesso un reato per salvare una persona
+vn_tentativo: Il furto non è riuscito, è reato lo stesso?
+vn_truffa: Un cartomante mi ha spillato migliaia di euro | Mi hanno venduto un affare che non esisteva | Ho dato i risparmi a una finanziaria fantasma | Hanno raggirato mio padre con la scusa di un incidente
+vn_truffa_appropriazione: Che differenza c'è fra truffa e appropriazione indebita?
+vr_abbandono: Hanno lasciato un bambino da solo in macchina | La badante ha lasciato solo il nonno malato
+vr_abusivo_professione: Un finto dentista mi ha curato | Uno fa l'avvocato senza essere iscritto all'albo
+vr_abuso_edilizio_penale: Costruire senza permesso è reato?
+vr_accesso_abusivo: Il mio ex è entrato nella mia email | Mia moglie mi ha spiato il telefono | Un collega ha usato la mia password
+vr_associazione: Che cos'è l'associazione per delinquere?
+vr_atti_osceni: Un uomo si è spogliato davanti a tutti al parco
+vr_bancarotta: Prima di fallire ha fatto sparire i beni della ditta
+vr_concussione: Un funzionario mi ha obbligato a dargli dei soldi
+vr_danneggiamento: Mi hanno tagliato le gomme | Qualcuno mi ha graffiato la macchina apposta | Hanno sfondato la vetrina del mio negozio
+vr_falso: Ha falsificato la mia firma | Ho usato un certificato non vero
+vr_favoreggiamento: Ho nascosto un amico ricercato
+vr_furto: Quanto si rischia per un furto?
+vr_guida_ebbrezza: Mi hanno fatto l'alcol test ed ero sopra | Avevo bevuto a cena e mi hanno fermato | Mi hanno ritirato la patente perché avevo bevuto
+vr_immagini_intime: Il mio ex ha mandato in giro i nostri video | Hanno pubblicato foto di me nuda
+vr_influenze: Uno promette di farmi avere un posto perché conosce il ministro
+vr_inosservanza: Non ho rispettato un ordine dell'autorità
+vr_insolvenza_fraudolenta: Ha mangiato al mio ristorante e non ha pagato
+vr_lesioni: Mi hanno dato un pugno e rotto il naso | Mi hanno aggredito fuori da un locale | La maestra ha dato uno schiaffo al bambino | Un compagno di classe ha picchiato mio figlio
+vr_maltrattamenti: Quando si parla di maltrattamenti in famiglia?
+vr_minaccia: Dire ti ammazzo è reato?
+vr_molestie: Mi telefona a tutte le ore per disturbarmi | Uno sconosciuto mi infastidisce al parco
+vr_oltraggio_resistenza: Ho litigato con i vigili e mi accusano di resistenza | Ho insultato un poliziotto
+vr_omicidio: Quanti anni si prendono per omicidio?
+vr_porto_armi: Avevo un taglierino nello zaino | Posso girare con lo spray al peperoncino?
+vr_procurato_allarme: Mio figlio ha telefonato per una bomba finta
+vr_ragion_fattasi: Mi sono ripreso da solo la roba che era mia
+vr_reati_tributari: Non ho versato l'IVA, è reato? | Ho usato fatture false
+vr_rissa: Mio figlio era in mezzo a una rissa
+vr_sequestro_persona: Mi ha chiusa in casa e non mi faceva uscire
+vr_spaccio: Accusano mio figlio di spacciare
+vr_turbativa: Si sono messi d'accordo per vincere la gara
+vr_violazione_domicilio: È entrato in casa mia senza permesso
+vr_violenza_privata: Mi hanno bloccato la macchina e non potevo uscire
+vr_violenza_sessuale: Un uomo mi ha costretta a un rapporto | Mia figlia è stata violentata
+vq_bestemmia: Ho preso una multa per una bestemmia
+vq_carichi_pendenti: Come so se ho procedimenti in corso?
+vq_convocazione_polizia: Mi hanno chiamato in caserma | I carabinieri vogliono sentirmi, devo andare?
+vq_fuga_incidente: Ho urtato un'auto e me ne sono andato | Sono scappato dopo un incidente
+vq_identita_rubata: Qualcuno usa i miei dati per aprire contratti | Hanno creato un profilo finto con il mio nome
+vq_minacciato: Il vicino mi ha detto che mi brucia la casa | Mi arrivano messaggi di minaccia
+vq_testimone_sentito: Come si svolge l'esame di un testimone in tribunale?
+vq_diritto_voto: Chi è condannato può votare?
+vq_multa_altrui: Mi scalano i punti ma alla guida c'era mio figlio | La multa l'ha presa mio cognato con la mia auto | Devo dire chi guidava?
+vq_senza_assicurazione: Mi hanno fermato e l'assicurazione era scaduta
+vs_accusa_falsa: Mi accusano di una cosa che non ho fatto | La mia ex si è inventata una violenza
+vs_animale_ucciso: Hanno avvelenato il mio cane | Un automobilista ha travolto il mio gatto | Un tizio prende a calci il suo cane
+vs_atto_penale: Mi è arrivata una busta verde dal tribunale penale
+vs_auto_rimossa: Non trovo più la macchina, l'ha portata via il carro attrezzi
+vs_bugia_carabinieri: Ho detto una cosa falsa ai carabinieri
+vs_condannato_che_fare: Mi hanno condannato, che posso fare adesso?
+vs_eccesso_velocita: Ho preso una multa dell'autovelox | Andavo a ottanta dove c'è il cinquanta
+vs_figlio_ruba: Mio figlio di tredici anni ha rubato in un negozio | Mia figlia ha fatto un atto vandalico con gli amici
+vs_guida_droga: Mi hanno fermato in macchina e il tampone era positivo | Avevo fumato uno spinello e guidavo
+vs_incendio_auto: Mi hanno bruciato la macchina stanotte
+vs_multe_auto_venduta: Ho venduto la moto e arrivano ancora le multe a me
+vs_obbligo_testimone: Mi hanno citato come testimone, posso rifiutarmi? | Ho paura di andare a testimoniare
+vs_oggetto_trovato: Ho trovato un anello per terra | Ho trovato una busta di contanti, che faccio?
+vs_permesso_detenuto: Mio fratello è in carcere, può uscire per il funerale?
+vs_ricatto_video: Mi minacciano di mandare i miei video a tutti se non pago | Mi ricattano con una foto
+vs_sequestro_subito: La Finanza mi ha preso i computer dell'ufficio
+vs_targa_clonata: Ho ricevuto una multa da una città dove non sono mai stato
+vj_auto_sequestrata: Mi hanno sequestrato la macchina
+vx_appello_penale: Come si appella una condanna penale?
+vx_denuncia_querela: Che differenza c'è fra denuncia, querela ed esposto? | Come si fa un esposto?
+vx_imputabilita: Un malato di mente può essere condannato?
+vx_ingiusta_detenzione: Sono stato in carcere e poi assolto, mi risarciscono?
+vx_investigazioni: L'avvocato può raccogliere prove da solo?
+vx_liberazione: Quando può uscire prima chi è in carcere?
+vx_misure_sicurezza: Che cosa sono le misure di sicurezza?
+vx_nullita_atti: Quando un atto del processo penale è nullo?
+vx_pene: Quali sono le pene in Italia?
+vx_perizia_prove: Una prova raccolta in modo illegale vale?
+vx_prescrizione_reato: Dopo quanti anni un reato si prescrive?
+vx_reato_continuato: Più reati insieme, come si calcola la pena?
+vx_revisione: Ho una prova nuova dopo la condanna definitiva
+vy_ammonimento: Posso far ammonire dal questore chi mi perseguita?
+vy_avviso_orale: Mi hanno dato un avviso orale in questura
+vy_braccialetto: Quando si mette il braccialetto elettronico?
+vy_casellario: Come chiedo il certificato penale?
+vy_daspo: Mi hanno vietato di andare allo stadio
+vy_minorenne_reato: Un ragazzo di quindici anni va in prigione?
+vy_ne_bis_in_idem: Possono processarmi due volte per lo stesso fatto?
+vy_presunzione_innocenza: Finché non c'è la sentenza sono innocente?
+vy_procedibile_ufficio: Quali reati vanno avanti anche senza querela?
+vy_senza_patente: Mi hanno fermato e non ho mai preso la patente | Guidavo con la patente scaduta
+vy_segreto_avvocato: L'avvocato può raccontare quello che gli dico?
+vz_multa_penale: Non riesco a pagare la multa della condanna
+cds_multa_contestare: Ho preso una multa ingiusta | Come faccio ricorso contro una multa? | La multa riguarda un giorno in cui l'auto era ferma in officina
+cds_patente_ritirata: Mi hanno ritirato la patente | Per quanto tempo resto senza patente?
+cds_termini_multa: Quanti giorni ho per fare ricorso a una multa?
+cds_verbale_tardivo: La multa è arrivata dopo cinque mesi | Mi notificano ora una multa di un anno fa
+vj_esame_guida: Sono stato bocciato alla patente
+vj_prescrizione_multa: Mi chiedono una multa di sette anni fa | Dopo quanto si prescrive una multa?
+vu_punti_patente: Quanti punti mi restano? | Come recupero i punti della patente?
+vy_ztl: Sono entrato per sbaglio in ZTL
+vz_revisione_patente: Mi fanno rifare l'esame della patente

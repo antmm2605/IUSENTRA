@@ -1,0 +1,369 @@
+# Terza serie: gli argomenti che avevano poche frasi (26/12/2026)
+ban_interessi_su_interessi: Nel conto della ditta gli interessi vengono sommati al debito e poi ne producono altri | Pago interessi anche sugli interessi, è legale?
+cds_termini_multa: Quanti giorni ho per fare ricorso contro una multa? | Ho la multa in mano da un mese, posso ancora contestarla? | Entro quando si va dal prefetto per un verbale?
+civ_citazione: Vorrei iniziare una causa ordinaria in tribunale, come si parte? | Che cosa va scritto nell'atto con cui faccio causa?
+con_annullamento: Vorrei far togliere valore a un contratto firmato per errore | Quanto tempo ho per far annullare un contratto?
+dr_animali_condominio: Il condominio mi vieta di tenere il cane | Possono impedirmi di avere un gatto nel palazzo? | L'amministratore dice che gli animali sono proibiti dal regolamento
+dr_revoca_amministratore: Come si manda via un amministratore che fa sparire i conti? | L'amministratore non convoca più nessuno da due anni | Vorrei che il giudice togliesse l'incarico all'amministratore
+fam_separazione_o_divorzio: Che differenza c'è fra separarsi e divorziare? | Bisogna prima separarsi e poi divorziare? | Possiamo divorziare direttamente?
+ist_ist-cc-patto-di-famiglia: Vorrei passare l'azienda a uno solo dei miei figli mentre sono in vita | Come lascio la ditta a mia figlia senza litigi con gli altri?
+ist_ist-rinuncia-eredita: Non voglio l'eredità di mio zio, come faccio? | Come si rinuncia all'eredità? | Voglio dire di no all'eredità di papà perché ci sono solo debiti
+lav_licenziamento_malattia: Sono in malattia e temo di perdere il posto | Ho finito i giorni di malattia e mi licenziano | Un mio dipendente è malato da un anno, posso licenziarlo?
+obb_prescrizione_decadenza: Che differenza c'è fra prescrizione e decadenza? | Un diritto quando si perde per il tempo passato?
+ordini_protezione: Vorrei che il giudice lo allontanasse da casa | Si può ordinare a mio marito di andarsene perché mi maltratta? | Come ottengo che non si avvicini più a me e ai bambini?
+ottemperanza: Il TAR mi ha dato ragione e il Comune non fa niente | L'ufficio non esegue la sentenza che ho vinto | Il Ministero non paga nonostante la sentenza
+pen_abbreviato: Conviene il rito abbreviato? | Quanto sconto di pena c'è con l'abbreviato? | L'avvocato mi propone di farmi giudicare solo sulle carte
+pen_delitto_contravvenzione: Quando un reato è un delitto e quando una contravvenzione? | Il mio è un reato grave o una contravvenzione?
+pen_dolo_colpa: Non l'ho fatto apposta, cambia qualcosa? | Che vuol dire che ho agito con colpa?
+pen_furto_rapina: Mi hanno strappato la borsa, è furto o rapina? | Perché per lui è rapina e non furto?
+pen_indagato_imputato: Sono indagato o imputato? | Che differenza c'è fra essere indagato ed essere a processo?
+pen_omicidio_stradale: Ho investito una persona ed è morta | Mio figlio guidava e l'amico è morto nello schianto | Mi accusano di omicidio stradale
+pen_opposizione_decreto_penale: Mi hanno condannato a una multa senza processo | Ho ricevuto un decreto penale e non sono d'accordo | Ho quindici giorni per oppormi a una condanna arrivata per posta
+pen_parte_civile: Come chiedo il risarcimento dentro il processo penale? | Voglio costituirmi contro chi mi ha picchiato | Posso avere i danni dall'imputato?
+pen_patteggiamento: Vorremmo chiedere l'applicazione della pena concordata | Quanto si riduce la pena se patteggio?
+pen_riesame: Entro quanti giorni si fa il riesame? | Mio marito è in custodia in carcere, voglio contestarlo
+pen_tenuita: Ho preso una cosa da pochi euro al supermercato, finisco sotto processo? | È una sciocchezza, il giudice può lasciar perdere? | Il fatto era lievissimo, posso non essere punito?
+per_residenza_domicilio: Che differenza c'è fra residenza e domicilio? | Posso avere la residenza in una casa e vivere in un'altra?
+pro_notaio_rifiuto: Il notaio può dire di no a un atto? | Nessun notaio vuole farmi il rogito
+proc_accertamento_tecnico: Devo riparare subito ma voglio che un perito veda i danni prima | Si può nominare un perito del tribunale senza fare ancora la causa?
+proc_arbitrato: Nel contratto c'è scritto che decide un arbitro | Che cos'è un arbitrato e quanto costa? | Possiamo far decidere la lite a una persona scelta da noi?
+proc_computo_termini: Se l'ultimo giorno è domenica, il termine slitta? | Come si contano i giorni per una scadenza? | Il primo giorno si conta?
+proc_errore_materiale: Il giudice ha sbagliato a scrivere una data nella sentenza | Nel provvedimento c'è un nome al posto di un altro
+proc_giudicato: Quando una sentenza diventa definitiva? | È passato un anno e nessuno ha fatto appello, è finita? | Che vuol dire che la sentenza è passata in giudicato?
+proc_ingiunzione_in_causa: Durante la causa lui ammette una parte del debito, posso farmi pagare subito? | Si può avere un ordine di pagamento mentre la causa va avanti?
+proc_scrittura_privata: Un foglio firmato senza notaio che valore ha? | Abbiamo fatto una scrittura fra di noi, posso usarla in causa?
+proc_sentenza_esecutiva: La sentenza di primo grado si deve pagare subito? | Posso far partire il pignoramento anche se c'è l'appello?
+proc_senza_avvocato: Fino a che cifra posso andare in causa da solo? | Vorrei presentarmi io davanti al giudice
+proc_sequestro: Il mio debitore sta svuotando i conti | Prima che scappi con i soldi posso far bloccare le sue proprietà?
+proc_sospensione_feriale: Ad agosto i termini si fermano? | Mi scade un termine a Ferragosto, che succede? | La pausa estiva dei tribunali vale per tutte le cause?
+proc_urgenza: Mi serve un giudice domani mattina, è una cosa gravissima | Come si chiede un provvedimento d'urgenza? | Se aspetto la sentenza perdo tutto
+prova_registrazione_conversazione: Ho registrato il mio capo di nascosto, posso usarlo? | È legale registrare una telefonata? | Ho una registrazione in cui ammette di avermi preso i soldi
+rc_sinistro_termini: Quanto tempo ho per chiedere i danni dell'incidente? | L'incidente è di tre anni fa, posso ancora chiedere il risarcimento?
+ricorso_straordinario: Si può scrivere al Presidente della Repubblica contro un atto? | Ho perso i sessanta giorni del TAR, c'è altro da fare?
+ricorso_tributario: Voglio fare ricorso contro l'Agenzia delle Entrate | A quale giudice vado per contestare una tassa? | Quanti giorni ho per il ricorso contro un accertamento?
+risc_cartella_ricevuta: Ho una cartella da pagare entro sessanta giorni, che faccio? | Mi è arrivata la cartella della vecchia tassa sull'auto
+termine_querela: Entro quanto si può fare querela? | Sono passati quattro mesi, posso ancora querelarlo? | Ho scoperto solo adesso chi è stato, i tre mesi da quando partono?
+trib_adesione: Posso mettermi d'accordo con il Fisco sulla cifra? | Vorrei trattare sull'accertamento senza fare causa
+trib_definizione_agevolata: C'è una rottamazione per le mie cartelle? | Posso pagare le cartelle senza sanzioni? | Ho saltato una rata della rottamazione
+trib_ipoteca: L'Agenzia ha iscritto ipoteca sul mio appartamento | Per cinquemila euro di cartelle possono ipotecarmi la casa?
+trib_rateizzazione: Posso dividere la cartella in tante rate? | Quante rate mi danno per le cartelle? | Non ho i soldi per pagare la cartella tutta insieme
+vb_accessione: Ho costruito una casetta sul terreno di mio suocero, di chi è? | Ho fatto una casa sul terreno dei miei genitori | Il vicino ha costruito per sbaglio sul mio suolo
+vb_accrescimento_giacente: Un erede ha rinunciato, la sua parte a chi va? | Nessuno ha ancora accettato l'eredità, chi se ne occupa?
+vb_adozione_maggiorenne: Mia moglie ha un figlio di trent'anni e vorrei adottarlo | Si può adottare una persona adulta?
+vb_associazioni: Vorremmo fondare un'associazione culturale | Siamo un gruppo di amici e vogliamo fare una onlus | Chi paga i debiti di un'associazione?
+vb_condizione: Il contratto vale solo se ottengo il mutuo | Abbiamo scritto che la vendita dipende dal permesso del Comune
+vb_credito_consumo: Ho comprato i mobili a rate e voglio chiudere prima | Posso ripensarci dopo aver firmato un finanziamento? | La finanziaria non mi ha spiegato i costi
+vb_esecutore: Nel testamento sono nominato per far rispettare le volontà di zia | Chi controlla che il testamento venga eseguito?
+vb_esecuzione_specifica: Il venditore non vuole più fare il rogito e io voglio la casa | Posso obbligarlo a vendermi la casa promessa?
+vb_gestione_affari: Ho pagato io le riparazioni della casa del vicino che era via | Mi sono occupato delle cose di un amico assente e voglio le spese
+vb_indegnita: Mio fratello ha picchiato nostro padre, può ereditare? | Ha falsificato il testamento, perde l'eredità?
+vb_interpretazione: Una frase del contratto si può leggere in due modi | Non siamo d'accordo su che cosa vuol dire una clausola
+vb_mora_creditore: Voglio pagarlo ma non accetta i soldi | Il padrone di casa rifiuta l'affitto che gli porto | Come mi libero di un debito se l'altro non vuole incassare?
+vb_multiproprieta: Mi hanno venduto due settimane l'anno in un villaggio e non le uso | Vorrei uscire da una casa vacanze a turno
+vb_obbligazione_naturale: Ho pagato un debito di gioco, posso riavere i soldi? | Ho pagato per sbaglio un debito già prescritto
+vb_operazioni_societa: Vogliamo unire due società | Vorrei trasformare la mia snc in srl | Dividiamo l'azienda in due società
+vb_parentela: Mio cugino che grado di parentela ha con me? | Che differenza c'è fra parenti e affini? | La cognata è una parente?
+vb_patti_successori: Mio padre vuole farci firmare adesso come dividere la sua eredità | Posso promettere oggi di rinunciare all'eredità di mamma?
+vb_possessorie: Hanno messo un lucchetto al cancello che usavo ogni giorno | Il mio ex ha cambiato la serratura e sono rimasta fuori | Mi hanno tolto il possesso del garage da un giorno all'altro
+vb_prescrizioni_presuntive: L'idraulico mi chiede un conto di quattro anni fa che ho pagato in contanti | Il ristoratore vuole un pagamento vecchissimo
+vb_rappresentanza: Ha firmato a nome mio senza permesso | Un parente ha concluso un affare per me | Posso comprare una casa per conto di un'altra persona?
+vb_requisiti_contratto: Quando un contratto è valido? | Per vendere un terreno basta una stretta di mano? | Un accordo a voce ha valore?
+vb_rescissione: Avevo urgenza di soldi e ho svenduto i gioielli | Mi hanno pagato la casa meno della metà del valore perché ero nei guai
+vb_ricognizione_debito: Ha scritto e firmato che mi deve diecimila euro | Un messaggio dove dice «ti ridò i soldi» basta?
+vb_ritenzione_commissorio: Mi presta i soldi ma se non pago si tiene la mia casa | Abbiamo scritto che se non restituisco il prestito la macchina è sua
+vb_rivendica: Un parente si comporta da padrone sul mio campo | Come dimostro che quel terreno è mio?
+vb_scritture_contabili: Quanti anni devo tenere le fatture? | Ho perso i registri della ditta
+vb_soci_assemblea: Il bilancio è stato approvato senza spiegarci niente
+vb_successione_apertura: Da quando parte l'eredità? | Dove si apre la successione di chi viveva all'estero?
+vb_surrogatoria: Il mio debitore ha un credito e non lo riscuote | Lui non vuole l'eredità per non pagarmi
+vb_surrogazione: Ho pagato io il debito di mio fratello, ora prendo il posto della banca? | Vorrei spostare il mutuo in un'altra banca
+vb_trascrizione: Ha venduto la stessa casa a due persone | A che serve trascrivere l'atto? | Come faccio a rendere sicuro il mio acquisto?
+vb_vendita: Ho comprato una cosa che non era del venditore | Vendo a rate, resto proprietario fino alla fine?
+vb_vizi_consenso: Mi hanno raccontato bugie per farmi firmare | Credevo di comprare un quadro vero ed è falso
+vc_maggioranze: Con quanti voti si cambia l'amministratore? | Per il cappotto termico quanti devono essere d'accordo?
+vc_parti_comuni: Il cortile è di tutti o solo di chi sta al piano terra? | Come si calcolano i millesimi? | Un condomino usa il sottotetto comune come suo
+vd_abitazione_superficie: Mia madre vedova può restare nella casa di famiglia? | Vorrei concedere a mio figlio di costruire sul mio terreno
+vd_possesso: Abito in una casa non mia da tanto, che diritti ho?
+ve_collazione: Papà aveva pagato la casa a mio fratello, ora si conta? | Ho avuto dei soldi da mamma, devo metterli nel conto dell'eredità?
+ve_legato: Che differenza c'è fra erede e chi riceve solo una cosa? | Nonno mi ha lasciato l'orologio nel testamento
+ve_rappresentazione: Mia madre è morta prima di suo padre, tocca a me? | Mio zio ha rinunciato, subentrano i suoi figli?
+ve_testamento_pubblico: Quanti tipi di testamento ci sono? | Quanto costa fare testamento dal notaio?
+ve_trust: Vorrei mettere i beni in un trust | A che cosa serve un trust?
+vg_acquiescenza: Ho pagato quanto diceva la sentenza, posso ancora fare appello? | Se accetto la sentenza che succede?
+vg_ctu: Il tribunale ha scelto un perito, posso averne uno mio? | Quanto costa il consulente del giudice?
+vg_curatore_speciale: Il giudice ha nominato una persona per mio figlio nella causa | Chi difende il bambino se i genitori litigano?
+vg_esibizione: La banca non mi dà i documenti che mi servono in causa | Come obbligo l'altra parte a tirare fuori una carta?
+vg_estinzione: La causa si è fermata perché è morto l'altro | Se nessuno si presenta più la causa muore?
+vg_inibitoria: Ho perso e devo pagare centomila euro, posso fermare tutto? | Come si blocca una sentenza in attesa dell'appello?
+vg_irreperibile: Come notifico un atto a uno che è sparito? | Il debitore ha cambiato casa e nessuno sa dove
+vg_lite_temeraria: Mi trascina in tribunale senza nessun motivo | Posso chiedere i danni a chi mi fa cause inventate?
+vg_mediazione: Quanto dura la mediazione? | Prima della causa per l'eredità devo passare dal mediatore?
+vg_negoziazione: Quando è obbligatoria la negoziazione fra avvocati? | Ho ricevuto un invito dall'avvocato dell'altra parte, devo rispondere?
+vg_notifica_nulla: L'atto l'hanno dato a mio nipote di dieci anni | Mi hanno notificato la multa nella vecchia casa
+vg_penalita_mora: Il giudice può fargli pagare una somma per ogni giorno di ritardo? | Non obbedisce all'ordine del giudice, lo si può multare?
+vg_precisazione_conclusioni: Che vuol dire precisare le conclusioni? | La mia causa è alla fine, che udienza è questa?
+vg_prescrizione_interrotta: Se gli scrivo una lettera il debito non scade? | Come fermo il tempo che sta per scadere?
+vg_ricorso_citazione: Il mio avvocato ha fatto un ricorso e non una citazione, che cambia? | Quando si usa il ricorso e quando la citazione?
+vg_ricusazione: Il giudice conosce l'avvocato dell'altro | Vorrei un altro giudice per la mia causa
+vg_rimessione_termini: Il termine è scaduto ma non è stata colpa mia | Mi hanno operato d'urgenza e ho perso la scadenza
+vg_sentenza_ordinanza: Il giudice ha fatto un'ordinanza, è come una sentenza? | Che differenza c'è fra decreto e sentenza?
+vg_sospensione_processo: La causa civile aspetta quella penale? | Il giudice ha messo in pausa la mia causa
+vi_amministratore: Sono amministratore e la società non ha pagato le tasse | I soci possono fare causa all'amministratore?
+vi_concordato: Un'azienda in crisi può mettersi d'accordo con i creditori? | Il mio cliente ha chiesto il concordato, quanto recupero?
+vi_conservazione_dati: Per quanto tempo posso tenere i dati dei clienti? | Il vecchio datore ha ancora i miei documenti
+vi_dpo: La mia azienda deve nominare il responsabile dei dati? | Chi risponde se si perdono i dati dei clienti?
+vi_informativa: Che foglio devo far firmare ai clienti per la privacy? | Il mio sito deve avere l'informativa?
+vi_liquidazione_giudiziale: La mia ditta rischia il fallimento | Quando si fallisce? | Il mio datore è stato dichiarato fallito
+vi_marchio: Ho inventato un nome per i miei prodotti e voglio proteggerlo | Quanto costa registrare un marchio?
+vi_societa_persone: Ho una snc con mio fratello, i miei beni sono al sicuro? | Conviene una società di persone o di capitali?
+vi_srl_spa: Che differenza c'è fra srl e spa? | Con quanti soldi si apre una srl?
+vj_auto_sequestrata: I vigili mi hanno sequestrato l'auto, come la riprendo? | Quanto costa tenere la macchina al deposito del sequestro?
+vj_cancella_ipoteca: Ho finito di pagare il mutuo, l'ipoteca si toglie da sola? | Il mutuo è chiuso ma risulta ancora l'ipoteca
+vj_conformita_catastale: La piantina del catasto non corrisponde alla casa | Il notaio dice che la planimetria è sbagliata
+vj_debitore_morto: Chi mi doveva i soldi è morto, a chi li chiedo? | Il mio inquilino moroso è deceduto, pagano i figli?
+vj_doppia_cittadinanza: Posso avere due passaporti? | Se divento italiano perdo la cittadinanza del mio Paese?
+vj_esame_guida: Mi hanno bocciato all'esame della patente ingiustamente | Quante volte posso rifare l'esame di guida?
+vj_giudice_popolare: Mi hanno chiamato a fare il giudice popolare | Posso rifiutarmi di fare il giurato?
+vj_polizia_telefono: La polizia può guardarmi il telefono? | Devo dare il codice del cellulare ai carabinieri?
+vj_prescrizione_multa: Una multa di sei anni fa la devo ancora pagare? | Dopo quanto scade una multa?
+vj_quota_ereditata: Posso vendere la mia quota senza dirlo ai fratelli? | Ho un sesto di un terreno e lo voglio vendere
+vj_rifare_causa: Ho perso la causa dieci anni fa, posso rifarla? | Il giudice ha già deciso, ma io ho altre ragioni
+vj_sospensione_scuola: La scuola ha punito mio figlio per una rissa | Hanno messo sette in condotta e lo hanno sospeso
+vj_tasse_vendita_casa: Ho comprato casa due anni fa e la rivendo, ci sono tasse? | Vendo la casa dei nonni, devo pagare qualcosa allo Stato?
+vk_41bis: Che cos'è il carcere duro? | Mio cugino è al quarantuno bis, possiamo vederlo?
+vk_affidamento_prova: Gli hanno dato tre anni, può stare fuori con i servizi sociali? | Come funziona l'affidamento in prova?
+vk_difensore_ufficio: Non ho un avvocato, me ne danno uno loro? | Voglio togliere l'avvocato d'ufficio e prenderne uno mio
+vk_flagranza: Il ladro l'abbiamo bloccato noi, si può? | Dopo quante ore dall'arresto vede il giudice?
+vk_immediato_direttissimo: L'hanno arrestato ieri e domani c'è già il processo | Che cos'è il processo per direttissima?
+vk_incidente_probatorio: Vogliono sentire la bambina prima del processo | Che cos'è l'incidente probatorio?
+vk_intercettazioni: Possono ascoltare le mie telefonate? | Mi hanno messo una microspia in macchina
+vk_interrogatorio_garanzia: Mio figlio deve parlare con il giudice dopo l'arresto | All'interrogatorio posso stare zitto?
+vk_misure_cautelari: Perché lo tengono in carcere prima della condanna? | Quanto può durare la custodia prima del processo?
+vk_misure_interdittive: Mi hanno sospeso dal lavoro per l'indagine | Non posso più fare l'amministratore per ordine del giudice
+vk_obbligo_firma: Ho l'obbligo di firma, posso andare in vacanza? | Mi tocca firmare in caserma tre volte la settimana
+vk_perquisizione: Mi hanno perquisito la casa all'alba | Che diritti ho durante una perquisizione? | I carabinieri hanno aperto tutti i cassetti
+vk_persona_offesa: Sono stata aggredita, mi avvisano del processo? | Che diritti ha chi ha subito il reato?
+vk_riesame: Il tribunale può annullare l'arresto? | Vogliamo contestare gli arresti domiciliari
+vk_udienza_preliminare: Che succede all'udienza preliminare? | Il giudice decide se fare il processo
+vl_appalto_solidale: Pulivamo gli uffici per una ditta esterna che è fallita | Lavoro in un cantiere e la mia impresa non paga
+vl_apprendistato: Faccio l'apprendista da due anni, dopo mi assumono? | Un apprendista può essere licenziato?
+vl_conciliazione: Mi hanno convocato all'ispettorato per un accordo | Il datore vuole chiudere con una firma al sindacato
+vl_trasferimento: Mi spostano da Roma a Bologna da un giorno all'altro | Posso rifiutare il trasferimento?
+vn_amnistia_indulto: Quest'anno c'è un indulto? | Come si chiede la grazia al Presidente?
+vn_attenuanti: Era la prima volta, la pena si abbassa? | Ho risarcito il danno, conta qualcosa?
+vn_concorso: Ho solo prestato la macchina per il furto | Eravamo in tre ma l'idea era sua
+vn_confisca: Dopo la condanna si prendono anche la casa? | Che differenza c'è fra sequestro e confisca?
+vn_oblazione: Con i soldi si può cancellare una contravvenzione?
+vn_omissione_soccorso: Ho visto un ferito e sono andato via | Un passante non ha aiutato mio padre che stava male
+vn_recidiva: Ha già dei precedenti, prende di più? | Ho un'altra condanna, la pena aumenta?
+vn_ricettazione: Ho comprato un cellulare a poco prezzo e forse era rubato | Mi hanno trovato in casa roba rubata
+vn_simulazione_reato: Ho detto che mi avevano rubato l'auto ma non era vero | Ha inventato un'aggressione
+vn_stato_necessita: Ho guidato senza patente per portare mio padre in ospedale | Sono entrato in casa d'altri per spegnere un incendio
+vn_tentativo: Hanno provato a entrare in casa ma l'allarme li ha fatti scappare | Ha cercato di uccidermi ma non c'è riuscito
+vn_truffa_appropriazione: Gli ho dato i soldi in custodia e li ha spesi, è truffa? | Che differenza c'è fra truffa e appropriazione?
+vp_atto_pubblico: Quanto vale un atto fatto dal notaio? | Un verbale dei vigili si può contestare?
+vp_chiamata_terzo: Mi accusano dei danni ma la colpa è dell'operaio | Posso far venire in causa anche il costruttore?
+vp_competenza: Chi decide la mia causa, tribunale o giudice di pace? | Ho sbagliato tribunale, che succede?
+vp_connessione: Ho due cause legate fra loro, si possono unire? | Ci sono due giudici diversi per la stessa storia
+vp_giuramento: Posso chiedergli di giurare davanti al giudice? | Senza prove posso farlo giurare?
+vp_impugna_gdp: Il giudice di pace mi ha dato torto | Come si fa appello contro il giudice di pace?
+vp_interesse_agire: Posso fare causa solo per una questione di principio? | Il giudice dice che non ho interesse
+vp_intervento: Mio fratello è in causa e la cosa riguarda anche me | Posso entrare in una causa fra altri?
+vp_legittimazione: Posso fare causa al posto di mio padre? | Ho citato la persona sbagliata
+vp_litisconsorzio: Devo chiamare in causa tutti gli eredi? | Manca una persona nella causa e il giudice la vuole
+vp_litispendenza: Mi ha fatto la stessa causa in due tribunali
+vp_onere_prova: Senza prove posso vincere? | Chi deve portare le prove?
+vp_presunzioni: Non ho prove dirette ma tanti indizi | Il giudice può decidere sugli indizi?
+vp_querela_falso: Il messo dice di avermi consegnato l'atto ma non è vero | Come dimostro che un documento ufficiale è falso?
+vp_riconvenzionale: Mi chiede l'affitto ma mi deve i danni della casa | Nella sua causa posso fare anche la mia richiesta?
+vp_valore_causa: La mia causa quanto vale per il tribunale? | Come decido il valore da scrivere nella causa?
+vq_aborto: Sono incinta e non voglio portare avanti la gravidanza | Fino a quando si può abortire? | Una minorenne può abortire senza dirlo ai genitori?
+vq_albergo_diverso: L'albergo era tutto diverso dalle foto | Avevo prenotato vista mare e mi hanno dato il cortile
+vq_autentica_firma: Dove faccio autenticare una firma? | Mi serve la firma autenticata per vendere l'auto
+vq_bestemmia: Mi hanno multato per una bestemmia | Bestemmiare in pubblico è reato?
+vq_bocciatura: La scuola ha fermato mia figlia per due materie | Si può impugnare la bocciatura?
+vq_cambio_sesso: Voglio cambiare sesso e nome sui documenti | Come si fa la transizione per legge?
+vq_carichi_pendenti: Mi chiedono il certificato dei carichi pendenti | Dove vedo se ho processi in corso?
+vq_cassetta_sicurezza: Papà aveva una cassetta in banca e non ce la fanno aprire | Come si apre la cassetta di sicurezza di un morto?
+vq_causa_piccola: Vale la pena fare causa per trecento euro? | Mi devono quattrocento euro, che faccio?
+vq_cinghiale: Un cinghiale mi è venuto addosso in macchina | Ho investito un capriolo e ho l'auto distrutta
+vq_corte_costituzionale: Una legge ingiusta si può cancellare? | Chi decide se una legge è contro la Costituzione?
+vq_decreto_legge: Quanto dura un decreto legge? | Che succede se il Parlamento non converte il decreto?
+vq_diritto_voto: Mi hanno condannato, posso ancora votare? | Vivo all'estero, come voto?
+vq_eutanasia: Mio padre soffre e vuole morire | In Italia si può scegliere di morire? | È possibile il suicidio assistito?
+vq_figlio_malato: Ho la bambina malata, posso restare a casa dal lavoro? | Quanti giorni ho per il figlio con la febbre?
+vq_fine_usufrutto: È morta l'usufruttuaria, la casa è tutta mia? | Quando finisce un usufrutto?
+vq_gdpr: Che cosa prevede la legge sulla privacy? | La mia ditta deve rispettare il regolamento europeo sui dati?
+vq_holding: Conviene fare una holding? | Ho tre società e vorrei metterle sotto una sola
+vq_imu: Devo pagare l'IMU sulla casa dei miei? | La seconda casa quanto paga di IMU? | Sono residente, pago lo stesso l'IMU?
+vq_indennita_licenziamento: Se vinco contro il licenziamento quanti soldi prendo? | Quanti mesi di stipendio mi spettano se mi hanno cacciato ingiustamente?
+vq_inquilino_lavori: Ho rifatto il bagno della casa in affitto, mi rimborsano? | L'inquilino ha abbattuto un muro senza dirmelo
+vq_interdittiva_antimafia: La mia impresa ha ricevuto un'interdittiva | La Prefettura mi blocca gli appalti per sospetti di mafia
+vq_iva_non_incassata: Il cliente non mi ha pagato ma io devo versare l'IVA | Posso recuperare l'IVA di una fattura mai incassata?
+vq_lascito_a_estranei: Posso lasciare tutto a un'amica? | Mio padre ha lasciato una casa alla vicina
+vq_lavori_straordinari: Il palazzo rifà il tetto, chi paga? | Ho venduto casa e mi chiedono i lavori decisi prima
+vq_maternita_surrogata: Vorremmo un figlio con una madre surrogata | È reato andare all'estero per l'utero in affitto?
+vq_naspi_indebita: L'INPS rivuole la disoccupazione che ho preso | Ho lavorato due settimane mentre prendevo la disoccupazione
+vq_nomina_amministratore: Quando è obbligatorio l'amministratore? | Siamo in sei famiglie, dobbiamo nominarlo?
+vq_nomina_curatore: Mi hanno nominato curatore di una persona, che cosa devo fare?
+vq_omessa_dichiarazione: Non ho mai dichiarato i redditi del 2023 | Che rischio se non presento la dichiarazione?
+vq_partita_iva: Vendo cose fatte da me su internet, serve la partita IVA? | Come si apre la partita IVA?
+vq_passo_carrabile: Parcheggiano sempre davanti al mio garage | Come ottengo il cartello del passo carrabile?
+vq_pausa_lavoro: Lavoro otto ore senza una pausa | Quanto deve durare la pausa pranzo?
+vq_pec: Una PEC vale come una raccomandata? | Sono obbligato ad avere la PEC?
+vq_prestito_eredita: Papà aveva prestato soldi a mio fratello, ora che è morto? | Mamma mi ha aiutato con la casa, dovrò dividerlo?
+vq_quota_srl: Vorrei vendere la mia parte della srl | Il mio socio può vendere la quota a uno sconosciuto?
+vq_reddito_liberta: Sono in un centro antiviolenza e non ho soldi | C'è un aiuto economico per le donne maltrattate?
+vq_referendum: Come funziona un referendum? | Quante firme servono per un referendum?
+vq_registra_contratto: Entro quando si registra un contratto? | Devo registrare una scrittura privata?
+vq_revisione_costituzione: Come si cambia la Costituzione?
+vq_rinuncia_dopo_accettazione: Ho accettato l'eredità e ho scoperto dei debiti | Posso tornare indietro dopo aver accettato?
+vq_sanzioni_privacy: Che multa rischio per la privacy? | Ho mandato una mail con tutti gli indirizzi in chiaro
+vq_sciopero: Posso scioperare senza avvisare? | Se faccio sciopero mi pagano? | Il capo minaccia chi sciopera
+vq_scontrino: Il bar non mi ha fatto lo scontrino | Ho dimenticato di battere uno scontrino e mi hanno multato
+vq_senza_abitabilita: La casa che ho comprato non ha l'agibilità | Posso vendere una casa senza abitabilità?
+vq_senza_assicurazione: Mi hanno fermato con l'assicurazione scaduta | Ho dimenticato di pagare la polizza della macchina
+vq_tasse_eredita: Quante tasse si pagano su un'eredità? | Eredito da mia zia, quanto va allo Stato?
+vq_tempi_ufficio: Quanto tempo ha il Comune per rispondermi? | L'ufficio deve rispondere entro un termine?
+vq_testamento_biologico: Vorrei scrivere che non voglio essere attaccato alle macchine | Posso rifiutare le cure se un giorno non sarò cosciente?
+vq_testimone_sentito: Domani devo testimoniare, che cosa mi chiedono? | L'avvocato dell'altro può farmi domande?
+vq_tipo_societa: Che società mi conviene aprire? | Siamo tre amici e vogliamo metterci in affari insieme
+vq_tredicesima: Non mi hanno dato la tredicesima | La colf ha diritto alla tredicesima?
+vq_whistleblowing: Ho scoperto che in azienda rubano, come lo segnalo senza rischi? | Ho denunciato irregolarità e adesso mi puniscono
+vr_abusivo_professione: Fa l'estetista senza titolo | Il fisioterapista non è laureato
+vr_abuso_edilizio_penale: Ho costruito senza permesso, rischio il penale? | Mi hanno denunciato per la veranda
+vr_associazione: Lo accusano di far parte di una banda | Che cos'è l'associazione mafiosa?
+vr_bancarotta: Il titolare ha fatto sparire i beni prima del fallimento | Mi accusano di bancarotta
+vr_concussione: Un funzionario mi ha obbligato a dargli soldi | Il vigile ha detto che senza soldi mi chiudeva il negozio
+vr_favoreggiamento: Ho ospitato mio cugino ricercato | Ho mentito alla polizia per coprire un amico
+vr_furto: Quanto si rischia per un furto? | Rubare in un supermercato che pena ha?
+vr_influenze: Un tale mi ha chiesto soldi per parlare con un assessore
+vr_inosservanza: Non ho rispettato l'ordine del sindaco | Ho violato un ordine del prefetto
+vr_insolvenza_fraudolenta: Ha mangiato al mio ristorante ed è scappato senza pagare | Ha preso la merce sapendo di non poter pagare
+vr_procurato_allarme: Mio figlio ha telefonato dicendo che c'era una bomba a scuola | Ho chiamato i pompieri per scherzo
+vr_spaccio: Quanti anni si rischiano per spaccio? | Vendeva pasticche in discoteca
+vr_turbativa: Alla gara si sono messi d'accordo sul prezzo | All'asta mi hanno offerto soldi per non partecipare
+vs_ascensore_nuovo: Vorremmo mettere l'ascensore ma due vicini si oppongono | Mia madre è disabile e nel palazzo manca l'ascensore
+vs_atto_penale: Ho una busta verde del tribunale penale | Mi è arrivata una citazione come imputato
+vs_auto_rimossa: Non trovo più la macchina, l'hanno rimossa i vigili | Quanto pago per riavere l'auto rimossa?
+vs_brevetto: Ho inventato una macchina e me l'hanno copiata | Come proteggo una mia invenzione?
+vs_bugia_carabinieri: Ho detto una cosa falsa ai carabinieri | Ho mentito al pubblico ministero, che rischio?
+vs_carta_soggiorno: Vivo qui da sei anni con lavoro fisso, posso avere la carta di soggiorno?
+vs_debiti_di_una_persona: Come scopro se una persona ha debiti prima di fare affari? | Vorrei sapere se il mio futuro socio è protestato
+vs_dipendente_sparito: Il mio cameriere non viene da venti giorni | Un operaio non risponde più e non si presenta
+vs_evitare_causa: Vorrei risolvere senza tribunale | C'è un modo per non arrivare in causa?
+vs_firma_spid: Ho firmato con lo SPID, vale? | Una firma fatta sul tablet è valida?
+vs_foglio_in_bianco: Il capo mi ha fatto firmare un foglio bianco | Ho dato un assegno in bianco e l'ha riempito con una cifra enorme
+vs_fratello_scoperto: Alla morte di papà è spuntato un altro figlio | Mio padre aveva una figlia che non conoscevamo
+vs_furto_ponteggi: I ladri sono saliti dall'impalcatura dei lavori | Con i ponteggi montati ci hanno svaligiato casa
+vs_incendio_auto: Il vicino ha dato fuoco al mio capanno | Hanno incendiato il mio negozio
+vs_ispezione_lavoro: Sono arrivati gli ispettori nel mio ristorante | L'ispettorato ha trovato un ragazzo senza contratto
+vs_km_truccati: Ho comprato una macchina e i chilometri erano stati scalati | Il contachilometri era manomesso
+vs_lascito_associazione: Voglio lasciare la casa a un canile | Posso lasciare tutto in beneficenza?
+vs_lavori_usuranti: Faccio le notti da trent'anni, vado prima in pensione? | Lavoro in fonderia, ho diritto alla pensione prima?
+vs_licenziata_matrimonio: Mi sono sposata e un mese dopo mi hanno licenziata | Ho detto che mi sposo e il capo mi ha mandata via
+vs_licenziato_malato: Mi è arrivato il licenziamento mentre avevo il certificato medico
+vs_multe_auto_venduta: Ho venduto lo scooter e le multe arrivano a me | L'acquirente non ha fatto il passaggio e pago io
+vs_nome_ditta: Un'altra ditta ha il mio stesso nome | Hanno aperto un negozio con un'insegna uguale alla mia
+vs_oggetto_trovato: Ho trovato un portafoglio con dei soldi | Ho trovato un anello in spiaggia, è mio?
+vs_paga_diversa: Prendo meno di un collega uomo che fa lo stesso lavoro | Il nuovo assunto guadagna più di me
+vs_prove_ignorate: Il giudice non ha guardato le foto che avevo portato | Nella sentenza non parla dei miei documenti
+vs_punito_sindacato: Da quando mi sono iscritto al sindacato mi danno i turni peggiori
+vs_rinuncia_firmata: Mi hanno fatto firmare che non pretendo altro | Ho firmato una liberatoria all'azienda
+vs_sentenza_ignorata: Il giudice gli ha ordinato di togliere il muro e lui non lo fa | Non rispetta quello che ha deciso il tribunale
+vs_terreno_in_affitto: Vorrei affittare i miei campi a un contadino | Il contadino che ha in affitto il terreno non se ne va
+vs_tfr_badante: Quanto devo di liquidazione alla badante? | La colf se ne va dopo sei anni, quanto le spetta?
+vs_vedova_straniera: Mio marito italiano è morto, posso restare qui? | Ero qui con il permesso di famiglia e lui è mancato
+vs_verifica_fiscale: È arrivata la Finanza in negozio | I finanzieri vogliono vedere tutti i conti della ditta
+vt_agenzia: Faccio l'agente di commercio e mi hanno tolto la zona | La casa mandante non mi paga le provvigioni
+vt_buona_fede: Mi aveva promesso il contratto e poi l'ha dato a un altro
+vt_clausola_risolutiva: Nel contratto c'è scritto che se ritardo finisce tutto subito
+vt_colpa_concorso: Non avevo la cintura, mi pagano meno? | Dicono che è metà colpa mia
+vt_compensazione: Ci dobbiamo soldi a vicenda, si pareggia?
+vt_danno_emergente: L'auto ferma mi ha fatto perdere tre lavori | Oltre alla riparazione posso chiedere i guadagni persi?
+vt_danno_morale: Mi hanno umiliato e sto male, mi spetta qualcosa? | Mio fratello è morto per colpa di un altro, che cosa possiamo chiedere?
+vt_eccezione_inadempimento: Se lui non finisce i lavori posso non pagare? | Non mi consegna la merce, smetto di versare le rate?
+vt_impossibilita: Il volo è stato annullato per il vulcano e non ho potuto fare il lavoro | Non posso consegnare perché mi si è bruciato il magazzino
+vt_leasing_franchising: Ho preso il furgone in leasing e non riesco a pagare | Vorrei aprire un negozio in franchising
+vt_mandato: Ho incaricato un amico di comprarmi l'auto e ha fatto di testa sua | Chi agisce per me deve rendermi conto?
+vt_mutuo_estinzione: Ho dei risparmi e vorrei finire prima il mutuo | Quanto costa chiudere un prestito in anticipo?
+vt_prelazione: Il proprietario vende il negozio che ho in affitto, posso comprarlo prima io? | Coltivo quel campo e lo vendono a un altro
+vt_privilegi_pegno: L'azienda è fallita, noi operai veniamo pagati prima? | Chi viene pagato per primo fra i creditori?
+vt_recesso: Posso uscire da un contratto firmato ieri? | Ho cambiato idea sul contratto, come lo disdico?
+vt_remissione_novazione: Gli ho detto di lasciar perdere il debito, posso ripensarci? | Mio padre si è preso il mio debito
+vt_responsabilita: Quanto tempo ho per chiedere un danno? | Il danno viene dal contratto o no, cambia qualcosa?
+vt_risarcimento_diretto: Dopo il tamponamento chi mi paga la macchina? | La mia assicurazione può pagarmi i danni fatti da un altro?
+vt_risoluzione: Non ha pagato e voglio sciogliere la vendita | Come si chiude un contratto se l'altro non rispetta i patti?
+vt_simulazione: La casa risulta sua ma l'ho pagata io | Abbiamo fatto finta di vendere
+vt_transazione: Ci siamo accordati sulla cifra, che cosa firmiamo? | Vogliono chiudere con cinquemila euro, accetto?
+vu_autocertificazione: Al posto del certificato di residenza posso scriverlo io? | Che rischio se dichiaro il falso in un modulo?
+vu_autotutela: Il Comune può cancellare da solo un suo errore? | Mi hanno tolto un permesso che mi avevano dato due anni fa
+vu_avvio_procedimento: Il Comune mi ha scritto che ha avviato un procedimento | Chi è il responsabile della mia pratica?
+vu_contraddittorio: Il Fisco mi ha mandato una bozza prima dell'accertamento | Ho sessanta giorni per dire la mia all'Agenzia
+vu_danno_erariale: Sono un dipendente pubblico e la Corte dei conti mi chiede soldi
+vu_difensore_civico: Esiste qualcuno a cui lamentarsi del Comune senza avvocato?
+vu_firma_digitale: Come si firma un documento digitale? | Una firma digitale vale come quella a penna?
+vu_interpello: Vorrei chiedere prima al Fisco se posso farlo | Come faccio una domanda ufficiale all'Agenzia delle Entrate?
+vu_preavviso_rigetto: Il Comune mi ha scritto che sta per dire di no | Ho dieci giorni per rispondere prima del rifiuto
+vu_punti_patente: Mi hanno tolto dieci punti | Come so quanti punti mi restano?
+vu_ravvedimento: Ho dimenticato di pagare l'IMU, come rimedio? | Ho versato in ritardo le ritenute
+vu_ricorso_gerarchico: Posso fare ricorso al capo dell'ufficio? | Contro una decisione del questore scrivo al prefetto?
+vu_ricorso_tar: Il ministero ha respinto la mia domanda, dove faccio ricorso? | Quanto tempo ho per andare al TAR?
+vw_contratto_progetto: Ho una collaborazione ma lavoro come un dipendente | Mi hanno fatto un contratto a progetto
+vw_convenuto: Mi hanno fatto causa, entro quando devo rispondere? | Ho ricevuto una citazione, che cosa devo fare?
+vw_non_definitiva: Il giudice ha deciso solo una parte della causa
+vw_terreno_agricolo: Voglio comprare un terreno agricolo | Compro un campo, il vicino può opporsi?
+vw_udienza_persa: Mi sono dimenticato dell'udienza | Ho sbagliato giorno e l'udienza c'è già stata
+vw_visura_ipoteca: Come so se la casa che compro ha un'ipoteca? | Dove controllo i debiti di un appartamento?
+vx_appello_penale: Mio figlio è stato condannato e vogliamo l'appello | Quanti giorni ho per appellare una condanna?
+vx_beni_indivisi: Il creditore di mio fratello può vendere anche la mia metà? | Hanno pignorato la casa che ho con la mia ex
+vx_imputabilita: Chi mi ha aggredito è malato di mente | Un ragazzo di tredici anni può essere punito?
+vx_ingiusta_detenzione: Mio fratello è stato dentro otto mesi e poi assolto | Chi paga per i giorni di carcere ingiusti?
+vx_intervento_creditori: La casa del mio debitore è già all'asta per un altro, posso entrare anch'io?
+vx_investigazioni: Il mio avvocato può cercare testimoni per conto suo? | Posso ingaggiare un investigatore per difendermi?
+vx_liberazione: Quanti giorni di sconto si hanno ogni sei mesi? | Ha scontato metà pena, può uscire?
+vx_lodo: Gli arbitri mi hanno dato torto, posso contestarlo?
+vx_misure_sicurezza: Che cos'è la libertà vigilata? | Lo mandano in una struttura per malati psichiatrici invece che in carcere
+vx_nullita_atti: L'atto aveva un errore grave, è nullo?
+vx_opposizione_terzo: C'è una sentenza fra altre persone che mi danneggia
+vx_pene: Invece del carcere possono dargli i lavori utili? | Che pene esistono in Italia?
+vx_prescrizione_reato: Il reato è di nove anni fa, è prescritto? | Dopo quanti anni non possono più condannarmi?
+vx_reato_continuato: Ha fatto tre furti, le pene si sommano? | Ho due condanne per fatti simili, si uniscono?
+vx_revisione: Dopo la condanna un altro ha confessato | Ho trovato la prova che ero innocente
+vx_revocazione: Dopo la sentenza ho scoperto un documento decisivo | La sentenza si basa su un documento falso
+vx_rinvio: La Cassazione ha annullato e rimandato indietro, e adesso?
+vy_ammonimento: La polizia può ammonirlo senza processo? | Vorrei fermarlo ma senza denunciarlo
+vy_ascensore: Abito al piano terra, devo pagare l'ascensore? | Come si dividono le spese delle scale?
+vy_avviso_orale: Il questore mi ha dato un avviso orale | Mi hanno messo la sorveglianza speciale
+vy_braccialetto: Gli mettono il braccialetto elettronico? | Che succede se rompe il braccialetto?
+vy_cambiare_testamento: Come annullo il testamento che ho fatto? | Posso rifare il testamento dal notaio?
+vy_casellario: Dove chiedo il certificato penale? | La mia condanna si vede nel certificato?
+vy_cedolare: Affitto una casa, pago il ventuno per cento? | Che differenza c'è fra cedolare e tasse normali?
+vy_citazione_nulla: Nella citazione manca la data dell'udienza | L'atto che mi è arrivato è incompleto
+vy_class_action: In tanti siamo stati fregati dalla stessa banca
+vy_comprare_casa: Quali documenti devo chiedere a chi mi vende casa? | Compro da un privato, che rischi ho?
+vy_costituzione_attore: Dopo aver notificato la citazione, quanti giorni ho per iscrivere la causa?
+vy_daspo: Mi hanno dato il divieto di andare allo stadio | Mio figlio ha preso un DASPO
+vy_equita: Il giudice di pace può decidere secondo buon senso?
+vy_lavoro_chiamata: Mi chiamano solo quando serve, è regolare? | Ho un contratto a chiamata e non mi chiamano mai
+vy_minorenne_reato: Che cosa rischia un quindicenne che ruba? | Il tribunale dei minorenni ha chiamato mia figlia
+vy_modello_231: La mia società deve avere il modello organizzativo? | Un dipendente ha commesso un reato, paga la società?
+vy_modificare_domanda: Posso chiedere di più mentre la causa è in corso?
+vy_ne_bis_in_idem: Mi hanno già assolto, possono riprocessarmi? | Posso essere punito due volte per la stessa cosa?
+vy_negoziazione_famiglia: Possiamo separarci con gli avvocati senza andare dal giudice?
+vy_presunzione_innocenza: Sono indagato e tutti mi trattano da colpevole
+vy_procedibile_ufficio: Se non denuncio, il processo parte lo stesso?
+vy_rinvio_udienza: Sono malato e domani ho l'udienza, si può rinviare?
+vy_segreto_avvocato: Quello che dico a lei resta fra noi?
+vy_senza_eredi: Un amico è morto solo, chi prende le sue cose?
+vy_startup: Vorrei aprire una startup innovativa
+vy_ztl: Il navigatore mi ha fatto entrare nella zona vietata | Ho un permesso disabili e mi hanno multato in ZTL
+vz_appalto_pubblico: Come si partecipa a una gara del Comune? | Il Comune ha dato i lavori senza gara
+vz_contratto_rete: Siamo cinque ditte e vorremmo collaborare con un contratto
+vz_costo_mediazione: Quanto costa andare dal mediatore? | Chi paga la mediazione?
+vz_deposito_telematico: Come si deposita un atto per via telematica? | Il deposito è stato rifiutato dalla cancelleria
+vz_durc: Non mi pagano perché il DURC non è in regola | Come si ottiene il DURC?
+vz_ordinanza_sindaco: Il sindaco mi obbliga a sistemare un muro | L'ordinanza dice di non usare l'acqua
+vz_perdita_chance: Per colpa loro ho perso la possibilità di vincere il concorso
+vz_riservatezza: Prima di mostrare la mia idea vorrei far firmare qualcosa | Un collaboratore ha raccontato i segreti dell'azienda
+vz_termini_impugnazione: Mi hanno notificato la sentenza ieri, quanto tempo ho? | Se la sentenza non è notificata quanto dura il termine?

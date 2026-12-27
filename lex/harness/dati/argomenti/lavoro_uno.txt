@@ -1,0 +1,132 @@
+# Lavoro visto dal lavoratore e dal datore, primo lotto (26/12/2026).
+@ ar_licenziato_oggi | lavoro | licenziamento appena ricevuto: che cosa fare subito
++ Ci sono sessanta giorni da quando si riceve la lettera per contestare il licenziamento per iscritto. {l604:6 entro sessanta giorni dalla ricezione della sua comunicazione in forma scritta}
++ Poi, entro altri centottanta giorni, bisogna andare dal giudice o chiedere la conciliazione, altrimenti la contestazione non vale più. {l604:6 entro il successivo termine di centottanta giorni}
+> Non firmare niente che parli di rinuncia o accordo. Manda subito la contestazione con PEC o raccomandata e chiedi la NASpI: la domanda va fatta entro sessantotto giorni.
+? lettera e data di ricevimento; contratto; ultime buste paga; numero di dipendenti
+~ Stamattina mi hanno consegnato la lettera di licenziamento | Mi hanno appena licenziato, cosa faccio? | Ho ricevuto una raccomandata di licenziamento | Quanto tempo ho per oppormi al licenziamento? | Mi hanno mandato via dopo quindici anni | L'azienda mi ha dato la lettera e vuole che la firmi | Devo firmare la lettera di licenziamento? | Mi hanno licenziato e non so da dove cominciare | Dopo quanti giorni non posso più fare niente contro il licenziamento?
+@ ar_motivo_economico | lavoro | licenziamento perché il posto viene tolto o l'azienda è in crisi
++ Il datore può licenziare per ragioni che riguardano l'attività e l'organizzazione del lavoro. {l604:3 ragioni inerenti all'attività produttiva, all'organizzazione del lavoro e al regolare funzionamento di essa}
++ Deve essere lui a provare che il motivo è vero. {l604:5 L'onere della prova della sussistenza della giusta causa o del giustificato motivo di licenziamento spetta al datore di lavoro}
+> Deve anche dimostrare che non poteva usarti in un altro posto. Segna se dopo di te hanno assunto qualcuno o dato il tuo lavoro ad altri.
+? lettera con il motivo; assunzioni dopo il licenziamento; numero di dipendenti
+~ Mi licenziano per soppressione del posto ma hanno assunto un altro | Dicono che c'è crisi ma l'azienda va benissimo | Hanno chiuso il mio reparto | Mi hanno lasciato a casa per motivi economici | Il mio posto non esiste più, così dicono | Al posto mio hanno messo uno più giovane | Possono licenziarmi perché c'è poco lavoro? | Hanno esternalizzato il mio ufficio e io sono fuori
+@ ar_reintegro | lavoro | tornare al lavoro dopo un licenziamento ingiusto
++ Per chi è stato assunto dal sette marzo 2015 il giudice fa riprendere il posto nei casi più gravi: licenziamento discriminatorio, nullo, detto a voce, o quando il fatto contestato non esiste. {dlgs23_2015:2 ordina al datore di lavoro, imprenditore o non imprenditore, la reintegrazione del lavoratore nel posto di lavoro}
++ Il lavoratore può scegliere al posto del rientro quindici mensilità, da chiedere entro trenta giorni. {dlgs23_2015:2 un'indennità pari a quindici mensilità dell'ultima retribuzione di riferimento}
+> Dal 2024 vale anche quando il motivo economico è inventato (Corte costituzionale, sentenza 128 del 2024). Negli altri casi si hanno soldi e non il posto. Per chi è stato assunto prima vale lo Statuto dei lavoratori.
+? data di assunzione; numero di dipendenti; motivo scritto
+~ Voglio riavere il mio posto di lavoro | Il giudice può farmi riassumere? | Preferisco i soldi invece di tornare lì | Mi hanno accusato di una cosa che non ho fatto e licenziato | Ho vinto la causa, devono riprendermi? | Se vinco torno a lavorare o mi danno i soldi? | Dopo il reintegro mi trattano male | Quando il lavoratore ha diritto alla reintegra?
+@ ar_dimissioni_costretto | lavoro | dimissioni per colpa del datore
++ Se il datore si è comportato in modo così grave da non poter continuare nemmeno un giorno, si può andare via subito, senza preavviso. {cc:2119 qualora si verifichi una causa che non consenta la prosecuzione, anche provvisoria, del rapporto}
++ In questo caso spettano l'indennità di mancato preavviso e la disoccupazione. {cc:2119 compete l'indennità indicata nel secondo comma dell'articolo precedente} {dlgs22:3 dimissioni per giusta causa}
+> Prima scrivi al datore che cosa non va, per esempio gli stipendi non pagati. Le dimissioni si danno in via telematica, scegliendo «giusta causa».
+? motivo; mensilità non pagate; messaggi o testimoni
+~ Non mi pagano da tre mesi, posso andarmene subito? | Il capo mi umilia e voglio licenziarmi | Se do le dimissioni prendo la disoccupazione? | Non ce la faccio più, posso lasciare senza preavviso? | Mi costringono a lavorare senza sicurezza e voglio andare via | Mi hanno fatto capire che devo andarmene io | Dimissioni per giusta causa: come si fanno? | Mi hanno tolto tutto il lavoro per farmi dimettere
+@ ar_foglio_dimissioni_bianco | lavoro | dimissioni firmate in bianco o fatte firmare con l'inganno
++ Le dimissioni valgono solo se fatte con la procedura telematica; quelle su carta non hanno effetto. {dlgs151_2015:26 sono fatte, a pena di inefficacia, esclusivamente con modalità telematiche}
++ Dopo l'invio ci sono sette giorni per ripensarci. {dlgs151_2015:26 Entro sette giorni dalla data di trasmissione del modulo}
+> Se ti hanno fatto firmare un foglio, scrivi subito che non hai mai voluto dimetterti e che sei a disposizione per lavorare.
+? foglio firmato; data; invio telematico fatto da chi
+~ All'assunzione mi hanno fatto firmare le dimissioni senza data | Il capo mi ha fatto firmare un foglio e adesso dice che mi sono dimessa | Hanno mandato le mie dimissioni dal consulente senza che io volessi | Mi hanno detto di firmare e poi era una lettera di dimissioni | Ho dato le dimissioni a voce, valgono? | Ho scritto su WhatsApp che me ne andavo, sono dimesso? | Mi hanno chiuso in ufficio finché non ho firmato | Valgono le dimissioni scritte su un foglio?
+@ ar_assenza_ingiustificata | lavoro | assenza dal lavoro senza giustificazione
++ Dopo un'assenza ingiustificata più lunga di quella prevista dal contratto collettivo, o di quindici giorni se il contratto non dice nulla, il datore può avvisare l'Ispettorato e il rapporto si considera chiuso per volontà del lavoratore. {dlgs151_2015:26 In caso di assenza ingiustificata del lavoratore protratta oltre il termine previsto dal contratto collettivo nazionale di lavoro applicato al rapporto di lavoro o, in mancanza di previsione contrattuale, superiore a quindici giorni}
++ Non vale se il lavoratore prova che non poteva comunicare il motivo, per forza maggiore o per colpa del datore. {dlgs151_2015:26 l'impossibilità, per causa di forza maggiore o per fatto imputabile al datore di lavoro, di comunicare i motivi che giustificano la sua assenza}
+> Così si perde la disoccupazione. Se eri malato manda subito il certificato, anche in ritardo.
+? giorni di assenza; motivo e prove; comunicazioni al datore
+~ Non sono andato al lavoro per tre settimane | Ho smesso di presentarmi e ora non mi danno la NASpI | Mi contestano un'assenza ma avevo avvisato per telefono | Ero in ospedale e non ho mandato il certificato | Se non vado più al lavoro mi licenziano? | Mi sono assentato due giorni per un problema di famiglia | Un dipendente è sparito, posso chiudere il rapporto? | Ho dimenticato di mandare il certificato medico
+@ ar_permessi_visite | lavoro | permessi per visite mediche, lutto o matrimonio
++ Per la morte o una malattia grave di un parente stretto spettano tre giorni di permesso pagato all'anno. {l53_2000:4 tre giorni lavorativi all'anno}
++ Le lavoratrici in gravidanza hanno permessi pagati per esami e visite che si fanno in orario di lavoro. {dlgs151:14 permessi retribuiti per l'effettuazione di esami prenatali, accertamenti clinici ovvero visite mediche specialistiche}
+> Per le altre visite, il matrimonio e i permessi in generale decide il contratto collettivo: di solito quindici giorni per le nozze. Porta sempre un certificato con l'orario.
+? contratto collettivo; certificato; parentela
+~ È morto mio suocero, quanti giorni mi spettano? | Devo fare una visita, devo usare le ferie? | Mi sposo, quanti giorni di permesso ho? | Mi tolgono dalla busta paga le ore del dottore | Mia madre è grave in ospedale, posso assentarmi? | Sono incinta e devo fare l'ecografia in orario di lavoro | Il capo non mi dà il permesso per il funerale | Ho diritto a permessi per portare mio padre alle visite?
+@ ar_congedo_straordinario | lavoro | due anni di congedo per assistere un familiare disabile
++ Chi vive con una persona con disabilità grave può assentarsi dal lavoro fino a due anni in tutta la vita lavorativa. {dlgs151:42 non può superare la durata complessiva di due anni}
++ Durante il congedo spetta un'indennità pari all'ultima retribuzione. {dlgs151:42 il richiedente ha diritto a percepire un'indennità corrispondente all'ultima retribuzione}
+> C'è un ordine di precedenza fra i parenti: prima il coniuge o convivente, poi genitori, figli, fratelli. La domanda si fa all'INPS.
+? verbale di disabilità grave; chi convive; parenti che possono assistere
+~ Mia madre è invalida al cento per cento, posso stare a casa per assisterla? | Quanto dura il congedo per un familiare disabile? | Mio marito ha la 104 grave e non può restare solo | Durante il congedo straordinario mi pagano? | Devo vivere con mio padre per avere i due anni? | Mio fratello ha già preso il congedo, posso prenderlo anch'io? | L'azienda dice che non può darmi il congedo per mia figlia disabile | Il congedo di due anni conta per la pensione?
+@ ar_104_sospesa | lavoro | uso sbagliato dei permessi della legge 104
++ I tre giorni al mese servono ad assistere la persona con disabilità grave; chi li usa per altro li perde. {l104:33 decade dai diritti di cui al presente articolo}
++ Il datore può contestarlo come mancanza grave, ma deve prima ascoltare le giustificazioni. {l300:7 senza avergli preventivamente contestato l'addebito e senza averlo sentito a sua difesa}
+> Assistere non vuol dire stare in casa tutto il giorno: contano anche spese, medicine e commissioni fatte per la persona. Raccogli scontrini e testimonianze.
+? lettera di contestazione; giorni contestati; prove dell'assistenza
+~ Mi accusano di aver usato la 104 per andare al mare | L'azienda mi ha fatto seguire da un investigatore durante i permessi | Con la 104 posso uscire a fare la spesa? | Mi vogliono licenziare per i permessi di mia madre | Ero al bar mezz'ora durante il permesso 104 | Il datore può controllarmi nei giorni di 104? | Mi hanno contestato i permessi per mio figlio disabile | Il mio dipendente usa la 104 per il secondo lavoro
+@ ar_turni_cambiati | lavoro | turni cambiati all'ultimo momento
++ Fra un turno e l'altro devono passare almeno undici ore di riposo. {dlgs66:7 undici ore di riposo consecutivo ogni ventiquattro ore}
++ Ogni sette giorni spettano almeno ventiquattro ore di riposo di fila, di regola la domenica. {dlgs66:9 a un periodo di riposo di almeno ventiquattro ore consecutive}
+> Il preavviso per cambiare i turni è scritto nel contratto collettivo. Per chi è a tempo parziale la variazione va accettata nel contratto e compensata.
+? contratto collettivo; turni assegnati; tipo di orario
+~ Mi cambiano il turno la sera per la mattina | Finisco a mezzanotte e devo tornare alle sei | Mi chiamano nel giorno libero | Lavoro dieci giorni di fila senza riposo | Il capo pubblica i turni il giorno prima | Posso rifiutare un turno non previsto? | Sono part time e mi cambiano sempre l'orario | Quante ore devono passare fra due turni?
+@ ar_lavoro_notturno | lavoro | lavoro di notte
++ Chi lavora di notte non può superare in media otto ore su ventiquattro. {dlgs66:13 non può superare le otto ore in media nelle ventiquattro ore}
++ Non si può obbligare una donna in gravidanza o con un figlio fino a un anno; e chi ha un figlio sotto i tre anni o assiste un disabile può rifiutare. {dlgs66:11 dall'accertamento dello stato di gravidanza fino al compimento di un anno di età del bambino} {dlgs66:11 la lavoratrice madre di un figlio di età inferiore a tre anni}
+> Le visite mediche periodiche sono a carico del datore. Se il medico dice che non puoi più lavorare di notte, vai spostato di giorno, se c'è posto.
+? numero di notti; figli e loro età; certificati
+~ Mi obbligano a fare le notti e ho un bambino di un anno | Posso rifiutarmi di lavorare di notte? | Faccio solo turni notturni da anni e sto male | Sono incinta e mi mettono di notte | Le ore di notte vanno pagate di più? | Il medico dice che non posso fare notti ma l'azienda insiste | Mia moglie è disabile, devo fare lo stesso il turno di notte? | Lavoro come guardia di notte dodici ore
+@ ar_buca_paga_sbagliata | lavoro | busta paga sbagliata o con voci mancanti
++ Il datore deve consegnare la busta paga con tutte le voci e le trattenute. {l4_1953:1 tutti gli altri elementi che, comunque, compongono detta retribuzione, nonché, distintamente, le singole trattenute}
++ Lo stipendio e gli arretrati si possono chiedere entro cinque anni; per i dipendenti che possono perdere il posto il tempo corre dalla fine del rapporto. {cc:2948 in generale, tutto ciò che deve pagarsi periodicamente ad anno o in termini più brevi}
+> Fai controllare i conti a un sindacato o a un consulente e chiedi le differenze per iscritto: la lettera ferma la prescrizione.
+? buste paga; contratto; ore lavorate davvero
+~ In busta paga mancano gli straordinari | Mi pagano meno di quello che c'è scritto nel contratto | La busta paga non corrisponde al bonifico | Non mi danno mai la busta paga | Mi hanno inquadrato a un livello più basso | Mi restituisco ogni mese una parte in contanti al capo | Mi trattengono soldi e non so perché | Quanti anni indietro posso chiedere gli arretrati?
+@ ar_firma_quietanza | lavoro | firma della busta paga senza aver ricevuto i soldi
++ Lo stipendio va pagato con mezzi tracciabili e la firma sulla busta paga non prova che è stato pagato. {l205_2017:1 La firma apposta dal lavoratore sulla busta paga non costituisce prova dell'avvenuto pagamento della retribuzione}
+> Conserva gli estratti conto: chi deve provare il pagamento è il datore. Pagare in contanti lo espone a una sanzione.
+? buste paga firmate; estratti conto; messaggi
+~ Mi fanno firmare la busta paga ma i soldi non arrivano | Firmo per milleduecento euro e me ne danno ottocento | Il datore dice che ho firmato e quindi mi ha pagato | Mi paga in contanti e poi mi fa firmare | Ho firmato le buste ma non ho mai visto la tredicesima | Vale la firma sulla busta paga come ricevuta? | Il titolare mi dà lo stipendio a mano | Dicono che mi hanno già pagato perché ho firmato
+@ ar_lavoro_a_nero_malattia | lavoro | infortunio mentre si lavorava in nero
++ L'INAIL paga anche chi lavorava in nero: l'assicurazione vale per legge, non serve che il datore abbia versato. {dpr1124:67 hanno diritto alle prestazioni da parte dell'Istituto assicuratore anche nel caso in cui il datore di lavoro non abbia adempiuto agli obblighi}
++ Il datore che non ha garantito la sicurezza deve risarcire il resto del danno. {cc:2087 le misure che, secondo la particolarità del lavoro, l'esperienza e la tecnica, sono necessarie a tutelare l'integrità fisica}
+> Al pronto soccorso di' che è successo sul lavoro e per chi lavoravi: se dici che è successo in casa, dopo è molto più difficile.
+? referto; prove del lavoro; testimoni; messaggi con il titolare
+~ Sono caduto dal ponteggio ma lavoravo in nero | Il capo mi ha detto di dire che mi sono fatto male a casa | Lavoravo senza contratto e mi sono tagliato una mano | Ho diritto all'INAIL se ero in nero? | Mio figlio si è fatto male il primo giorno, non era ancora assunto | Il titolare non vuole denunciare l'infortunio | Mi sono ustionato in cucina ma non ero in regola | Mi offre dei soldi per non dire che ero al lavoro
+@ ar_infortunio_itinere | lavoro | incidente andando o tornando dal lavoro
++ È infortunio sul lavoro anche l'incidente sul normale percorso fra casa e lavoro. {dpr1124:2 durante il normale percorso di andata e ritorno dal luogo di abitazione a quello di lavoro}
++ L'auto privata è coperta solo se il suo uso era necessario; la bicicletta è sempre coperta. {dpr1124:2 anche nel caso di utilizzo del mezzo di trasporto privato, purché necessitato} {dpr1124:2 L'uso del velocipede}
+> Le deviazioni per ragioni personali tolgono la copertura, salvo casi necessari. Avvisa il datore subito e fatti scrivere nel certificato che andavi al lavoro.
+? percorso e orario; mezzo usato; certificato
+~ Ho avuto un incidente mentre andavo in ufficio | Sono caduta in bicicletta tornando dal lavoro | Mi hanno tamponato la mattina prima del turno | L'INAIL non riconosce l'incidente perché ero in macchina | Ho accompagnato i bambini a scuola e poi ho avuto l'incidente | Sono scivolato uscendo di casa per andare a lavorare | È infortunio se cado alla fermata dell'autobus? | Ho avuto un incidente nella pausa pranzo
+@ ar_sicurezza_rifiuto | lavoro | lavoro pericoloso o senza protezioni
++ Il datore deve proteggere la salute di chi lavora. {cc:2087 L'imprenditore è tenuto ad adottare nell'esercizio dell'impresa le misure}
++ Chi si allontana da un pericolo grave e immediato non può essere punito né pagato di meno. {dlgs81_2008:44 si allontana dal posto di lavoro o da una zona pericolosa, non può subire pregiudizio alcuno}
+> Segnala il rischio per iscritto al datore e al rappresentante per la sicurezza. Se non cambia nulla, avvisa l'ASL o l'Ispettorato, anche senza dare il nome al datore.
+? foto; segnalazioni fatte; ordini ricevuti
+~ Mi fanno salire sul tetto senza imbracatura | Lavoriamo senza guanti con prodotti chimici | Posso rifiutarmi di usare una macchina rotta? | Nel magazzino non ci sono uscite di sicurezza | Il capo dice che il casco non serve | Respiriamo polvere tutto il giorno senza maschere | Ho paura di farmi male ma se mi rifiuto mi licenziano | A chi denuncio che il cantiere non è sicuro?
+@ ar_stress_burnout | lavoro | malattia causata dal lavoro o dallo stress
++ Il datore risponde se le condizioni di lavoro che ha creato o tollerato hanno fatto ammalare il lavoratore. {cc:2087 a tutelare l'integrità fisica e la personalità morale dei prestatori di lavoro}
++ Anche una malattia non scritta nelle tabelle può essere riconosciuta dall'INAIL, se si prova che viene dal lavoro. {dpr1124:3 L'assicurazione è altresì obbligatoria per le malattie professionali}
+> Servono certificati di uno specialista che colleghino la malattia al lavoro e prove di orari, carichi e comportamenti.
+? certificati; orari e carichi; segnalazioni al datore
+~ Ho avuto un esaurimento per colpa del lavoro | Il medico dice che è burnout | Lavoro dodici ore al giorno e mi sono ammalato | Posso chiedere i danni per lo stress sul lavoro? | Sono in cura dallo psichiatra per come mi trattano in ufficio | Mi è venuta l'ernia a forza di sollevare pesi | La depressione può essere malattia professionale? | Mi danno il lavoro di tre persone
+@ ar_visita_medico_competente | lavoro | non idoneo alla mansione per motivi di salute
++ Se il medico competente dice che non si può più fare quel lavoro, il datore deve cercare un altro compito, anche di livello più basso ma con lo stesso stipendio. {dlgs81_2008:42 garantendo il trattamento corrispondente alle mansioni di provenienza}
++ Contro il giudizio del medico si fa ricorso entro trenta giorni all'ASL. {dlgs81_2008:41 è ammesso ricorso, entro trenta giorni dalla data di comunicazione del giudizio medesimo, all'azienda sanitaria locale territorialmente competente}
+> Il licenziamento è possibile solo se non c'è davvero nessun altro posto adatto, nemmeno con piccoli adattamenti ragionevoli.
+? giudizio del medico e data; mansioni; posti disponibili
+~ Il medico dell'azienda dice che non sono idoneo | Dopo l'infarto non posso più fare l'operaio | Non posso più sollevare pesi e mi vogliono licenziare | Ho avuto un'inidoneità parziale, cosa succede? | Il medico competente ha sbagliato, posso fare ricorso? | Mi hanno dato un lavoro inferiore per la mia schiena | L'azienda dice che non ha un posto adatto a me | Sono diventato disabile e ho paura di perdere il lavoro
+@ ar_categoria_protetta | lavoro | assunzione e tutela dei lavoratori disabili
++ Le aziende con almeno quindici dipendenti devono assumere una quota di lavoratori disabili. {l68_1999:3 sono tenuti ad avere alle loro dipendenze lavoratori appartenenti alle categorie}
++ Per iscriversi al collocamento mirato serve di regola un'invalidità superiore al quarantacinque per cento. {l68_1999:1 superiore al 45 per cento}
+> Ci si iscrive al centro per l'impiego con il verbale di invalidità e la relazione sulle capacità di lavoro.
+? verbale di invalidità; iscrizione al collocamento; numero di dipendenti
+~ Ho il sessanta per cento di invalidità, come trovo lavoro? | L'azienda è obbligata ad assumere disabili? | Come mi iscrivo alle categorie protette? | Mi hanno licenziato e sono una categoria protetta | Sono invalido e nessuno mi assume | La ditta preferisce pagare la multa che prendermi | Devo dire al colloquio che sono invalido? | Quanti disabili deve avere un'azienda di venti persone?
+@ ar_colloquio_discriminazione | lavoro | domande o rifiuto discriminatorio a un colloquio
++ Al colloquio non si può chiedere di gravidanza, famiglia, religione, politica o sindacato, né scartare qualcuno per questo. {l300:8 È fatto divieto al datore di lavoro, ai fini dell'assunzione} {dlgs198:27 È vietata qualsiasi discriminazione per quanto riguarda l'accesso al lavoro}
++ Chi è stato discriminato può andare dal giudice, che fa smettere e può dare i danni. {dlgs150:28 può condannare il convenuto al risarcimento del danno anche non patrimoniale e ordinare la cessazione del comportamento}
+> Segna subito domande, nomi e data, e conserva annuncio e messaggi. Ci si può rivolgere anche alla consigliera di parità, gratis.
+? annuncio; messaggi; domande fatte e da chi
+~ Al colloquio mi hanno chiesto se voglio avere figli | Non mi hanno presa perché sono incinta | Cercano solo uomini sotto i trent'anni | Mi hanno scartato per il mio cognome straniero | Mi hanno chiesto per chi voto | Non mi assumono perché porto il velo | L'annuncio di lavoro dice solo donne di bella presenza | Dicono che sono troppo vecchio per il posto
+@ ar_prestito_personale_lavoro | lavoro | lavoratore mandato a lavorare per un'altra azienda
++ Il distacco è valido solo se è temporaneo e se serve anche a chi manda il lavoratore. {dlgs276:30 per soddisfare un proprio interesse, pone temporaneamente uno o più lavoratori a disposizione di altro soggetto}
++ Se è finto, il lavoratore può chiedere al giudice di essere dipendente di chi lo usa davvero. {dlgs276:30 la costituzione di un rapporto di lavoro alle dipendenze di quest'ultimo}
+> Se la nuova sede è a più di cinquanta chilometri servono ragioni tecniche, organizzative o produttive.
+? lettera di distacco; chi dà gli ordini; durata
+~ Lavoro per una ditta ma gli ordini me li dà un'altra | Mi hanno prestato a un'altra azienda | La cooperativa mi paga ma lavoro da anni nello stesso supermercato | Mi hanno distaccato a cento chilometri da casa | Posso chiedere l'assunzione all'azienda dove lavoro davvero? | Cambia la ditta di appalto ma io faccio sempre lo stesso lavoro | Il mio datore è una società che non ho mai visto | È legale essere mandato a lavorare da un altro?
+@ ar_cambio_appalto | lavoro | perdita del lavoro quando cambia la ditta dell'appalto
++ Quando un appalto passa a un'altra impresa il contratto collettivo o il bando possono obbligarla ad assumere chi c'era già. {dlgs36:57 la stabilità occupazionale del personale impiegato}
++ Per stipendi e contributi non pagati si può chiedere anche al committente, entro due anni dalla fine dell'appalto. {dlgs276:29 entro il limite di due anni dalla cessazione dell'appalto}
+> Scrivi subito alla nuova ditta che sei disponibile e chiedi l'assunzione alle stesse condizioni; avvisa il sindacato.
+? contratto collettivo; data del cambio; ultime buste paga
+~ È cambiata la ditta delle pulizie e non mi hanno preso | La nuova cooperativa mi assume con meno ore | Ho lavorato dieci anni nella mensa e ora cambia l'appalto | Il nuovo appaltatore non vuole tutti i lavoratori | La ditta vecchia non mi ha pagato gli ultimi mesi | Cambia l'appalto della vigilanza, perdo l'anzianità? | Posso chiedere i soldi alla banca dove facevo le pulizie? | Mi vogliono riassumere con un contratto peggiore

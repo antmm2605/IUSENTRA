@@ -1,0 +1,58 @@
+# Uffici pubblici, salute, cause ed esecuzioni, primo lotto (27/12/2026).
+@ ar_vincitore_concorso | amministrativo | concorso vinto e nessuna chiamata
++ Le graduatorie dei concorsi pubblici valgono di regola due anni dall'approvazione. {dlgs165:35 Le graduatorie dei concorsi per il reclutamento del personale presso le amministrazioni pubbliche rimangono vigenti per un termine di due anni dalla data di approvazione}
++ Per l'assunzione di chi ha già vinto decide il giudice del lavoro; per gli errori del concorso decide il TAR. {dlgs165:63 incluse le controversie concernenti l'assunzione al lavoro} {dlgs165:63 Restano devolute alla giurisdizione del giudice amministrativo le controversie in materia di procedure concorsuali per l'assunzione dei dipendenti delle pubbliche amministrazioni}
+> Chiedi per iscritto quando firmerai il contratto e chiedi di vedere gli atti: la graduatoria, le assunzioni fatte, i nuovi bandi. Il vincitore è più tutelato dell'idoneo. Per il TAR il termine è di sessanta giorni.
+? bando; graduatoria e data; posizione; risposte dell'ufficio
+~ Sono vincitrice di concorso e aspetto da un anno | Sono idoneo in graduatoria e hanno fatto un altro concorso | Quanto dura una graduatoria? | Mi avevano dato la data per la firma e poi più niente | Sono arrivata seconda e la prima ha rinunciato, tocca a me? | L'ASL chiama un'agenzia invece di assumere noi vincitori | La graduatoria sta per scadere | Dopo il concorso dicono che non ci sono più i soldi per assumermi
+@ ar_cure_minori | persona | genitori che non sono d'accordo sulle cure del figlio
++ Alle cure di un minorenne dicono sì o no i genitori, tenendo conto di quello che vuole il figlio. {l219:3 Il consenso informato al trattamento sanitario del minore è espresso o rifiutato dagli esercenti la responsabilità genitoriale}
++ Se i genitori non sono d'accordo fra loro su una scelta importante decide il giudice. {cc:316 ciascuno dei genitori può ricorrere senza formalità al giudice indicando i provvedimenti che ritiene più idonei}
++ Se rifiutano una cura che il medico ritiene necessaria decide il giudice tutelare. {l219:3 rifiuti le cure proposte e il medico ritenga invece che queste siano appropriate e necessarie, la decisione è rimessa al giudice tutelare}
+> Nelle urgenze il medico interviene comunque. Per lo psicologo serve il sì di tutti e due i genitori. Porta il parere scritto del medico: il giudice decide su quello.
+? età del figlio; cura proposta; parere del medico; affidamento
+~ La mamma non vuole far operare nostro figlio | Lui non firma per lo psicologo della bambina | Serve il consenso di tutti e due i genitori per le cure? | Il mio ex ha portato nostro figlio dallo psichiatra senza dirmelo | I medici vogliono fare una trasfusione e noi siamo contrari | Mia figlia di sedici anni rifiuta la terapia | Il padre non vuole che il bambino metta l'apparecchio | L'ospedale chiede la firma dell'altro genitore che non si trova
+@ ar_rifiuto_cure | persona | rifiutare una cura o uscire dall'ospedale
++ Ogni persona capace può rifiutare un esame o una cura e può cambiare idea in ogni momento. {l219:1 Ogni persona capace di agire ha il diritto di rifiutare, in tutto o in parte, con le stesse forme di cui al comma 4, qualsiasi accertamento diagnostico o trattamento sanitario} {l219:1 il diritto di revocare in qualsiasi momento, con le stesse forme di cui al comma 4, il consenso prestato}
++ Le cure sono di norma volontarie. {l833:33 Gli accertamenti ed i trattamenti sanitari sono di norma volontari}
+> Il rifiuto si scrive nella cartella clinica: prima fatti spiegare i rischi. Puoi firmare e uscire anche contro il parere dei medici. Se il malato non è più in grado di decidere serve un amministratore di sostegno.
+? reparto e diagnosi; foglio firmato; stato del malato
+~ Voglio uscire dall'ospedale anche se i medici non vogliono | Mia madre rifiuta la chemioterapia | Posso rifiutare un intervento? | Mi obbligano a restare ricoverato | Papà non vuole più farsi curare | Il medico mi ha detto che se firmo non mi curano più | Ho firmato per l'operazione ma ho cambiato idea | Possono curarmi contro la mia volontà?
+@ ar_causa_troppo_lunga | procedura | soldi per una causa durata troppi anni
++ Chi aspetta troppo la fine di una causa può chiedere un indennizzo allo Stato. Il tempo giusto è tre anni in primo grado, due in appello, uno in Cassazione. {l89_2001:2 il processo non eccede la durata di tre anni in primo grado, di due anni in secondo grado, di un anno nel giudizio di legittimità}
++ Di regola spettano da quattrocento a ottocento euro per ogni anno in più. {l89_2001:2bis una somma di denaro non inferiore a euro 400 e non superiore a euro 800 per ciascun anno}
++ La domanda si fa al più tardi entro sei mesi dalla decisione definitiva. {l89_2001:4 entro sei mesi dal momento in cui la decisione che conclude il procedimento è divenuta definitiva}
+> Durante la causa bisogna aver usato i rimedi per accelerarla: controlla che il tuo avvocato lo abbia fatto. La domanda va alla corte d'appello.
+? data di inizio della causa; gradi fatti; data della decisione definitiva
+~ La mia causa dura da dodici anni | Lo Stato mi risarcisce per un processo troppo lungo? | Come funziona la legge Pinto? | Ho aspettato nove anni per una sentenza | Quanto si prende per una causa durata troppo? | Il fallimento dove ho un credito è aperto da quindici anni | La causa è finita l'anno scorso, posso ancora chiedere i danni per il ritardo? | Il processo penale contro di me è durato dieci anni e sono stato assolto
+@ ar_rinuncia_causa | procedura | rinunciare a una causa già iniziata
++ Si può rinunciare alla causa; se l'altra parte si è già difesa deve accettare. {cpc:306 Il processo si estingue per rinuncia agli atti del giudizio quando questa è accettata dalle parti costituite che potrebbero aver interesse alla prosecuzione}
++ Chi rinuncia rimborsa le spese agli altri, salvo un accordo diverso. {cpc:306 Il rinunciante deve rimborsare le spese alle altre parti, salvo diverso accordo tra loro}
+> Rinunciare alla causa non è rinunciare al diritto: la causa si può rifare, se non è passato troppo tempo. Prima di ritirarti, prova a trattare le spese.
+? a che punto è la causa; perché vuoi smettere; spese già fatte
+~ Ho iniziato una causa e voglio ritirarmi | Se rinuncio alla causa devo pagare le spese all'altro? | Mi sono messo d'accordo con lui, come chiudo la causa? | Non ho più soldi per continuare la causa | Posso ritirare la causa contro mio fratello? | L'avversario vuole rinunciare, mi conviene accettare? | Se ritiro la causa la posso rifare più avanti? | Voglio fermare tutto, la causa mi sta rovinando
+@ ar_conversione_pignoramento | esecuzione | pagare a rate per fermare il pignoramento della casa
++ Prima che sia ordinata la vendita, il debitore può chiedere di sostituire la casa pignorata con i soldi, versando subito almeno un sesto del debito. {cpc:495 Prima che sia disposta la vendita o l'assegnazione a norma degli articoli 530, 552 e 569, il debitore può chiedere di sostituire alle cose o ai crediti pignorati una somma di denaro} {cpc:495 dell'importo del credito per cui è stato eseguito il pignoramento} {cpc:495 non inferiore a un sesto}
++ Per giusti motivi il resto si paga a rate, fino a quarantotto mesi. {cpc:495 di quarantotto mesi}
+> Si può chiedere una volta sola. Se salti le rate la casa va in vendita e perdi quello che hai versato nel conto. Fai i calcoli prima, con interessi e spese.
+? atto di pignoramento; data dell'udienza; debito totale; soldi disponibili
+~ Mi hanno pignorato la casa, posso pagare a rate? | Come fermo l'asta della mia casa? | Ho trovato una parte dei soldi per salvare la casa | Quanto devo versare per bloccare il pignoramento? | La casa va all'asta fra due mesi e voglio pagare | Posso sostituire il pignoramento con dei soldi? | Ho saltato una rata della conversione | La banca può rifiutare le rate se la casa è già pignorata?
+@ ar_beni_di_altri_pignorati | esecuzione | pignorate cose che non sono del debitore
++ Chi è proprietario di una cosa pignorata a un altro può opporsi, prima che sia venduta. {cpc:619 Il terzo che pretende avere la proprietà o altro diritto reale sui beni pignorati può proporre opposizione con ricorso al giudice dell'esecuzione, prima che sia disposta la vendita o l'assegnazione dei beni}
++ Per le cose trovate in casa del debitore servono prove scritte con una data certa. {cpc:621 Il terzo opponente non può provare con testimoni il suo diritto sui beni mobili pignorati nella casa o nell'azienda del debitore}
+> Mostra subito all'ufficiale giudiziario le fatture a tuo nome, il contratto di comodato registrato, l'elenco dei mobili nel contratto d'affitto. Chi ospita un parente con debiti faccia un elenco scritto prima.
+? verbale di pignoramento; fatture; contratto; chi abita nella casa
+~ Hanno pignorato la mia televisione per i debiti di mio figlio | L'ufficiale giudiziario ha preso i mobili ma sono dei miei genitori | Mio marito ha debiti, possono pignorare le mie cose? | Il mio coinquilino ha debiti e vogliono i miei mobili | Hanno pignorato una macchina che è mia ma la usa mio fratello | Come dimostro che i mobili sono miei? | Mia figlia vive da me e ha debiti, vengono a casa mia? | Hanno pignorato gli attrezzi che avevo prestato
+@ ar_casa_asta_uscire | esecuzione | quando si deve lasciare la casa pignorata
++ Chi abita la casa pignorata con la famiglia di regola ci resta fino al decreto che la passa a chi l'ha comprata. {cpc:560 il giudice dell'esecuzione ordina la liberazione dell'immobile occupato dal debitore e dal suo nucleo familiare con provvedimento emesso contestualmente al decreto di trasferimento}
++ Deve uscire prima se ostacola le visite o non tiene bene la casa. {cpc:560 ordina la liberazione dell'immobile pignorato quando è ostacolato il diritto di visita}
+> Fai entrare il custode e chi viene a vedere la casa. Avvisa i servizi sociali se ci sono bambini, malati o anziani. Chi ha un contratto d'affitto registrato prima del pignoramento può restare fino alla scadenza.
+? ordine del giudice; data dell'asta; chi abita in casa
+~ La mia casa è stata venduta all'asta, quando devo uscire? | Il custode dice che dobbiamo lasciare la casa pignorata | Posso restare in casa fino all'asta? | Sono in affitto in una casa pignorata, devo andarmene? | Vengono a visitare la casa all'asta e non voglio farli entrare | Ho comprato all'asta e il vecchio proprietario non esce | Abbiamo due bambini e la casa è stata aggiudicata | Quanto tempo ho dopo che hanno comprato la mia casa all'asta?
+@ ar_debito_pagato_per_altri | obbligazioni | chi ha pagato tutto e vuole la parte degli altri
++ Chi paga un debito comune per intero può chiedere a ciascuno la sua parte. {cc:1299 Il debitore in solido che ha pagato l'intero debito può ripetere dai condebitori soltanto la parte di ciascuno di essi}
++ Se uno non ha soldi, la sua parte si divide fra gli altri. {cc:1299 Se uno di questi è insolvente, la perdita si ripartisce per contributo tra gli altri condebitori}
++ Le parti si presumono uguali. {cc:1298 Le parti di ciascuno si presumono uguali}
+> Conserva la ricevuta e scrivi subito a ciascuno quanto ti deve. Hai dieci anni, ma prima chiedi e più è facile.
+? contratto o sentenza; ricevuta; quanti eravate
+~ Ho pagato io tutto il mutuo cointestato con la mia ex | Il creditore ha preso tutto da me, gli altri mi devono qualcosa? | Eravamo in tre nel prestito e ho pagato solo io | Ho pagato la multa di tutti, come me la faccio ridare? | Mio fratello non mi ridà la metà delle spese della casa comune | Siamo stati condannati in due e hanno pignorato solo me | Il mio socio non vuole darmi la sua parte del debito | Ho pagato le bollette intestate a tutti e due

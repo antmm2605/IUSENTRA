@@ -13,7 +13,7 @@ from __future__ import annotations
 
 import re
 
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from datetime import date
 from typing import Any
 
@@ -84,7 +84,12 @@ _SERVE_IMPORTO = frozenset({"consumatore", "competenza_pagamento", "negoziazione
 def _nome_regola(regola: str) -> str:
     from .significato import voci
 
-    return next((v.nome for v in voci() if v.regola == regola), regola.replace("_", " "))
+    from .fattispecie.materia_base import NOMI as nomi_di_base
+
+    from . import argomenti, voce_istituto
+
+    return (next((v.nome for v in voci() if v.regola == regola), nomi_di_base.get(regola))
+            or argomenti.nome(regola) or voce_istituto.nome(regola) or regola.replace("_", " "))
 
 
 AFFIDABILITA_STRUMENTO_PROPOSTO = 0.7   # risposta pronta su uno strumento non certo: al più «media» (alta da 0,8)
@@ -92,7 +97,46 @@ DISTACCO_MASSIMO = 0.12     # una proposta resta solo se non è più lontana di 
 SOGLIA_SIGNIFICATO = 0.22   # somiglianza minima per proporre uno strumento: fuori materia <= 0,16, in materia >= 0,26 (24/11)
 
 
+def domanda_generale(domanda: str, c: Comprensione, *, per_significato: bool = True) -> tuple[Comprensione, str | None]:
+    """Domanda di diritto fatta in generale: (comprensione, regola della scheda di base che risponde, se c'è).
+
+    - una sola scheda di base («il vicino fa rumore di notte, che posso fare?»): la regola è quella, senza ricerche per
+      vicinanza di parole né scelte da proporre;
+    - una questione raccontata con parole non previste: la riconosce il significato, e Lex propone le voci vicine.
+
+    La usa anche ``http.payload_harness``, che prima di chiamare il motore scarta le domande non giuridiche: senza, 230
+    domande comuni su 1.091 non arrivavano mai alla loro risposta (prova sulla strada completa della voce, 26/12/2026).
+    """
+    if c.tipo in {"redazione", "norma"}:
+        return c, None
+    from . import argomenti, decisione, voce_istituto, voci_vicine
+    from .fattispecie.materia_base import scheda_di_base
+    from .fattispecie.materia_domande_frequenti import piu_completa
+
+    if "(strumento:" in domanda:
+        # La voce è già scelta (a voce, con un clic o dal modello): la domanda è di legge, senza rileggerla da capo. Prima
+        # 306 voci su 1.299 restavano senza risposta se la frase da sola non sembrava una domanda di diritto (27/12/2026).
+        c = replace(c, tipo="parere" if c.tipo not in {"parere", "termine"} else c.tipo, giuridica=True)
+    di_base = argomenti.chiesto(domanda) or piu_completa(domanda, scheda_di_base(domanda)) or voce_istituto.regola_chiesta(domanda)
+    if decisione.scartata(di_base):  # l'avvocato ha detto «nessuna di queste»: decide il modello fra le altre voci
+        di_base = None
+    if di_base or (per_significato and not c.per_harness and voci_vicine.questione_di_legge(domanda)):
+        c = replace(c, tipo="parere", giuridica=True)
+    return c, di_base
+
+
 def rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensione | None = None) -> RispostaHarness | None:
+    from . import glossario_latino, partizioni
+
+    if scritta := glossario_latino.rispondi(domanda) or partizioni.rispondi(domanda):
+        return scritta
+    esito = _rispondi(domanda, oggi=oggi, comprensione=comprensione)
+    if esito is not None and esito.regola in {"chiarimento_strumento", "fuori_materia"} and (latino := glossario_latino.al_posto_della_scelta(domanda)):
+        return latino
+    return esito
+
+
+def _rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensione | None = None) -> RispostaHarness | None:
     c = comprensione or comprendi(domanda)
     from .fattispecie.monitorio import opposizione_gia_introdotta, testo_giudizio_opposizione
 
@@ -105,16 +149,29 @@ def rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensio
                 norme_verificate=["cpc:645"],
                 registro={"rule": "giudizio_opposizione_pendente"},
             )
+    from . import argomenti, conferma, decisione, generica, voce_avvocato, voce_istituto, voci_vicine
+    from .fattispecie.materia_base import scheda_di_base
+
+    c, di_base = domanda_generale(domanda, c)
     if not c.per_harness:
         return None
     if c.tipo == "norma":
         return risposta_norma(domanda)
+    if generica.senza_oggetto(domanda):
+        from .chiarimenti import testo_chiedi_fatti
+
+        return RispostaHarness(testo_chiedi_fatti(), "chiarimento", "chiedi_fatti", 1.0, registro={"rule": "chiedi_fatti"})
+    dell_avvocato = scheda_di_base(domanda) == di_base and voce_avvocato.strumento(domanda, c, di_base, oggi) if di_base else None
+    if dell_avvocato:
+        di_base = None
+    if di_base and scheda_di_base(domanda) == di_base and (dubbia := conferma.scheda_di_base(domanda, di_base, oggi)):
+        return dubbia
     from .chiarimenti import (impugnazione_generica, materia_da_chiarire, testo_chiarimento, testo_chiarimento_lato, testo_chiarimento_strumento,
                               testo_chiedi_fatti, testo_dati_mancanti, testo_di_che_si_tratta, testo_fuori_materia,
                               testo_risposta_pronta)
     from . import querela
 
-    if impugnazione_generica(domanda):
+    if not di_base and impugnazione_generica(domanda):
         return RispostaHarness(
             "**Serve una precisazione**\n"
             "Che tipo di decisione hai ricevuto (civile, penale, amministrativa, tributaria o di altra materia)? "
@@ -123,7 +180,7 @@ def rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensio
             "chiarimento", "chiarimento_impugnazione", 1.0,
             registro={"rule": "chiarimento_impugnazione"},
         )
-    scelte = materia_da_chiarire(domanda)
+    scelte = None if di_base else materia_da_chiarire(domanda)
     if scelte:
         return RispostaHarness(testo_chiarimento(scelte), "chiarimento", "chiarimento_materia", 1.0,
                                registro={"rule": "chiarimento_materia", "scelte": scelte})
@@ -133,7 +190,7 @@ def rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensio
     from .fattispecie import REGOLE
     from .significato import area, cerca, strumento_indicato
 
-    indicata = strumento_indicato(domanda)
+    indicata = di_base or strumento_indicato(domanda)
     dal_classificatore, scelta = False, None
     if not indicata and c.tipo == "parere":
         # Nessuna importazione di «re» o «piano» qui dentro: renderebbe locali i due nomi in tutta la funzione e chi li usa
@@ -141,10 +198,13 @@ def rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensio
         # «piano» è quello di ``norme``, importato in testa al modulo: ``significato.piano`` è lo stesso oggetto.
         quesito = piano(domanda)
         if re.search(r"\be (?:obbligatori[ao]|necessari[ao]) (?:la )?mediazione\b|"
-                     r"\bla mediazione e (?:obbligatoria|necessaria)\b", quesito):
+                     r"\bla mediazione e (?:obbligatoria|necessaria)\b|"
+                     r"^(?:quando|(?:per|in) (?:quali|che) (?:cause|materie|liti|casi)) (?:serve|occorre|ci vuole|bisogna fare|si fa) "
+                     r"(?:la )?mediazione(?: obbligatoria)?\W*$", quesito):
             indicata = "mediazione_obbligatoria"
     if indicata:
-        regola = next((r for r in REGOLE if r[0] == indicata), None)
+        regola = (next((r for r in REGOLE if r[0] == indicata), None) or argomenti.regola_harness(indicata)
+                  or voce_istituto.regola_harness(indicata, domanda))
     else:
         scelta = scegli_scelta(c, f)
         regola, dal_classificatore = scelta.regola, scelta.fonte != "regole"
@@ -152,7 +212,17 @@ def rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensio
             # Domande di termine e di calcolo che le regole non riconoscono restano ai motori certi (calcolatori): i soli
             # vicini non bastano a togliere la domanda al calcolo.
             regola = None
+        if regola is not None and not dell_avvocato and c.tipo == "parere" and (dubbia := conferma.strumento(domanda, regola[0], f.oggi)):
+            return dubbia
+        if regola is not None and (dell_avvocato or c.tipo == "termine") and (precisa := conferma.punto_preciso(domanda, regola[0], f.oggi)):
+            return precisa
         nomi_scelte = [_nome_regola(x) for x in scelta.precisazione]
+        if regola is None and c.tipo == "parere" and not dell_avvocato and (
+                certa := voci_vicine.pronta(domanda, f.oggi, anche_con_fatti=True)):
+            return certa  # nessuno strumento è sicuro, il modello di decisione sì (o abbastanza da dire che cosa ha capito)
+        if regola is None and c.tipo == "parere" and not dell_avvocato and (
+                chiesta := conferma.strumenti_incerti(domanda, scelta.precisazione)):
+            return chiesta
         if regola is None and len(nomi_scelte) >= 2 and c.tipo in {"parere", "redazione", "termine"}:
             # Riconoscimento incerto (classificatore, vicini, schede o voto): Lex chiede di scegliere fra le prime 2-3 scelte.
             base = domanda.strip()
@@ -189,6 +259,9 @@ def rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensio
                                       "strumento_proposto": {"regola": scelta.precisazione[0], "nome": nomi_scelte[0]},
                                       "alternative": alternative, "riconoscimento": riconoscimento}
                 return anteprima
+            if c.tipo == "parere" and (vicina := voci_vicine.pronta(domanda, f.oggi)
+                                       or voci_vicine.risposta(domanda, decisione.CONTESA)):
+                return vicina
             if anteprima is not None:
                 riferimenti = "\n".join(f"- {fonte['title']}: {fonte['url']}" for fonte in anteprima.fonti)
                 chiarimento = (f"**Se il caso riguarda {nomi_scelte[0]}**\n\n"
@@ -202,10 +275,17 @@ def rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensio
                                    registro={"rule": "chiarimento_strumento", "scelte": scelte,
                                              "nomi_scelte": nomi_scelte, "risposta_pronta_esclusa": esclusa,
                                              "riconoscimento": riconoscimento})
+        if regola is None and c.tipo in {"parere", "termine"} and (
+                proposta := voci_vicine.pronta(domanda, f.oggi) or voci_vicine.risposta(domanda)):
+            # Domanda di diritto in generale detta con altre parole: le voci più simili per significato, a scelta.
+            return proposta
         if regola is None and scelta.materie and (c.tipo in {"parere", "redazione"}
                                                   or (c.tipo == "termine" and len(domanda.split()) <= 13)):
             # Domanda vaga: Lex chiede di che cosa si tratta, con le materie possibili (non tace e non propone regole
-            # prese per vicinanza di parole). Le domande di termine con dei fatti restano ai motori certi.
+            # prese per vicinanza di parole). Le domande di termine con dei fatti restano ai motori certi. Prima, se il
+            # modello ha qualche lettura («mi deve quindicimila euro e rimanda»), chiede fra quelle.
+            if c.tipo == "parere" and (chiesta := voci_vicine.risposta(domanda, anche_con_fatti=True)):
+                return chiesta
             return RispostaHarness(testo_di_che_si_tratta(list(scelta.materie)), "chiarimento", "chiarimento_materie", 1.0,
                                    registro={"rule": "chiarimento_materie", "materie": list(scelta.materie),
                                              "riconoscimento": {"fonte": scelta.fonte, "confidenza": scelta.confidenza,
@@ -230,7 +310,8 @@ def rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensio
                                                                                        primo_punteggio - DISTACCO_MASSIMO)][:4]
         racconto = c.racconto or f.importi or f.eventi or re.search(
             r"\b(?:mio|mia|miei|mie|nostr[oaie]|mi|ci|ho|abbiamo|hanno|e morto|e morta|il cliente|la cliente)\b", piano(domanda))
-        if len(proposte) == 1 and not racconto:
+        sola = len(proposte) == 1
+        if sola and not racconto:
             # Domanda di diritto senza fatti con un solo strumento vicino: rispondono i motori certi o la rubrica ufficiale.
             return None
         # Richiesta di aiuto vaga, senza fatti (nessuna data, importo o evento, poche parole): non si sceglie una regola
@@ -238,9 +319,18 @@ def rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensio
         vaga = (not (c.racconto or f.importi or f.eventi) and len(piano(domanda).split()) < 12
                 and re.search(r"mi serve|ho bisogno|aiut|consiglio|cosa (?:posso|devo|faccio|rischio)|come (?:posso|faccio)|"
                               r"rischio|problema|urgent", piano(domanda)))
-        if len(proposte) == 1 and vaga:
+        if len(proposte) == 1:
+            # Una scelta sola non è una scelta: si aggiunge lo strumento della stessa area subito dopo.
+            proposte = [v for v, _ in vicine if area(v.regola) == primo_area][:2]
+        if len(proposte) == 1 and not vaga and (chiesta := conferma.strumenti_incerti(domanda, (proposte[0].regola,))):
+            return chiesta  # il modello legge altro («trecento euro per dieci minuti, senza ricevuta»): si chiede fra le voci
+        if len(proposte) == 1 and not vaga and (unica := voci_vicine.con_il_dubbio(domanda, proposte[0].regola, [], vicine[0][1], f.oggi)):
+            return unica
+        if sola and vaga:
             return RispostaHarness(testo_fuori_materia(), "chiarimento", "fuori_materia", 1.0,
                                    registro={"rule": "fuori_materia", "vicine": [proposte[0].regola]})
+        if (not proposte or vaga) and (vicina := voci_vicine.risposta(domanda, anche_con_fatti=True)):
+            return vicina
         if not proposte:
             return RispostaHarness(testo_fuori_materia(), "chiarimento", "fuori_materia", 1.0,
                                    registro={"rule": "fuori_materia"})
@@ -298,6 +388,9 @@ def rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensio
     from .vigenza_tributaria import applica as _vigenza_tributaria
 
     _vigenza_tributaria(analisi, f.oggi)
+    from .vigenza_differita import applica as _vigenza_differita
+
+    _vigenza_differita(analisi, f.oggi)
     esito = verifica_analisi(analisi)
     if c.tipo == "parere" and analisi.rimedio and not any(
         p.rif for p in [*analisi.conclusione, *analisi.inquadramento]

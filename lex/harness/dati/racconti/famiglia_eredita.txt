@@ -1,0 +1,120 @@
+fam_affidamento: I bambini devono stare sempre con la madre o metà e metà? | Voglio l'affido esclusivo perché lui è un padre assente | Chi decide dove vivono i figli dopo la separazione? | La mia assistita chiede l'affidamento esclusivo del minore | Il giudice può togliere i figli a uno dei genitori?
+fam_amministrazione_sostegno: Mio zio non riesce più a gestire i suoi soldi | Mia madre ha l'Alzheimer e deve firmare delle carte in banca | Mio figlio disabile compie diciotto anni, chi firma per lui? | Papà ha avuto un ictus e non può più decidere | Come faccio a farmi nominare per aiutare mia nonna con la pensione?
+fam_andare_via_di_casa: Non ne posso più e voglio lasciare la casa dove vivo con mio marito | Se esco di casa prima della separazione perdo dei diritti? | Mia moglie se n'è andata da un giorno all'altro | Posso dormire altrove senza che lui mi accusi? | Il mio cliente ha lasciato il tetto coniugale, quali rischi ha?
+fam_assegno_divorzio: Dopo trent'anni di matrimonio mi spetta qualcosa dal mio ex? | Lei lavora e vuole comunque soldi da me dopo il divorzio | Ho rinunciato alla carriera per la famiglia e adesso divorziamo | La mia ex convive con un altro, le devo ancora versare l'assegno? | Quando spetta l'assegno divorzile all'ex coniuge?
+fam_casa_coniugale: La casa è mia ma ci vivono lei e i bambini | Chi resta nella casa dopo che ci separiamo? | Se la casa è dei miei suoceri devo andarmene? | Mio marito vuole che lasci l'appartamento dove cresco i figli | Quando finisce l'assegnazione della casa familiare?
+fam_comunione_beni: Ho comprato un terreno da sposato, metà è di mia moglie? | La casa l'ho comprata prima delle nozze, è solo mia? | Mio marito ha venduto l'auto comprata insieme | I soldi ricevuti in eredità entrano nella comunione?
+fam_consensuale_o_giudiziale: Siamo d'accordo su tutto, facciamo una separazione insieme? | Lui vuole litigare davanti al giudice, io vorrei un accordo | Conviene separarsi con un accordo o fare causa?
+fam_convivente_casa: Il mio compagno è morto e i suoi figli mi vogliono fuori di casa | Non eravamo sposati, lui è mancato e io vivo ancora lì | La casa era intestata alla mia compagna che è deceduta, posso restarci?
+fam_costo_separazione: Quanto mi costa separarmi? | Non ho molti soldi, quanto si spende per divorziare? | Quali spese ci sono per una separazione consensuale?
+fam_divorzio_quando: Siamo separati da otto mesi, possiamo già divorziare? | Quanto devo aspettare dopo la separazione per il divorzio? | Lui non vuole concedermi il divorzio, può impedirlo? | Mia moglie non è d'accordo a divorziare
+fam_figli_estero: Ho trovato lavoro in Germania e vorrei portare con me la bambina | Lei vuole trasferirsi a Milano con nostro figlio | Il padre vuole andare a vivere all'estero con i ragazzi | Posso cambiare città con i figli se l'altro non è d'accordo?
+fam_figli_non_visti: Ogni volta che vado a prenderli trovo la porta chiusa | Non mi risponde quando chiamo per sentire mio figlio | Il sabato dovrei avere la bambina ma lei inventa sempre una scusa | La madre ostacola le visite del mio assistito | Non mi passa i figli al telefono
+fam_figlio_adulto: Mia figlia ha ventotto anni e rifiuta ogni lavoro | Fino a che età devo pagare per mio figlio? | Mio figlio si è laureato ma vive ancora con la madre | Il ragazzo ha lasciato l'università, continuo a versare i soldi?
+fam_mantenimento: Quanto deve darmi per i bambini? | Lui dice che duecento euro al mese bastano | Devo versare qualcosa a mia moglie che non ha un lavoro? | Come si calcola quanto pagare per i figli? | Mi spetta un assegno per me e per la piccola?
+fam_mantenimento_non_pagato: Il mio ex non manda i soldi da sei mesi | Non versa niente per i figli e dice che non ne ha | Il padre salta sempre l'assegno mensile | Come recupero gli arretrati del mantenimento? | Il giudice gli ha ordinato di pagare ma lui se ne frega
+fam_riconoscimento_figlio: È nato il bambino e il padre non vuole dargli il cognome | Non siamo sposati, come si registra nostro figlio? | Voglio che il padre biologico venga dichiarato tale | Mio padre non mi ha mai riconosciuto, posso fare causa?
+fam_separarsi: Non amo più mia moglie, da dove comincio? | Vorrei lasciare mio marito, che passi devo fare? | Come si inizia una separazione? | Il matrimonio è finito, che si fa adesso?
+fam_separazione_o_divorzio: Che cambia fra separarsi e divorziare? | Se sono separato posso risposarmi? | Posso chiedere tutte e due le cose insieme?
+fam_spese_straordinarie: Chi paga l'apparecchio dei denti di mia figlia? | Lui non vuole dividere la gita scolastica | Ho pagato io l'università, posso chiedere metà all'altro genitore? | La palestra del bambino è compresa nell'assegno?
+fam_violenza_in_casa: Mio marito alza le mani | Ho paura di tornare a casa perché lui diventa violento | Mio fratello picchia nostra madre | Mio padre insulta e minaccia mamma tutti i giorni | Il compagno di mia figlia l'ha riempita di botte | La mia ragazza è stata presa a schiaffi dal suo ex
+modifica_condizioni: Ho perso il lavoro e non ce la faccio con l'assegno deciso dal giudice | Vorrei cambiare quello che ha stabilito il tribunale per i figli | Guadagno meno di prima, posso ridurre il mantenimento? | Le condizioni della separazione vanno riviste perché lui adesso è benestante
+ordini_protezione: Voglio che un giudice lo allontani subito da casa | Può il tribunale vietargli di avvicinarsi a me? | Serve un provvedimento urgente per tenerlo lontano dalla famiglia
+vf_addebito: Mi ha tradita e voglio che risulti colpa sua | Ho scoperto mio marito con un'altra | Lei aveva una relazione, cambia qualcosa nella separazione? | Mio marito ha un'altra donna e un figlio con lei | Se ho tradito perdo il mantenimento?
+vf_adozione: Vorremmo adottare un bambino | Che requisiti servono per l'adozione? | Siamo una coppia senza figli, come facciamo domanda? | Quanto tempo ci vuole per adottare un minore?
+vf_affidamento: Che vuol dire affido condiviso? | Che differenza c'è fra affidamento e collocamento?
+vf_alimenti: Mio padre è povero, devo aiutarlo io? | Mia madre non ha di che vivere e i miei fratelli non danno nulla | Che differenza c'è fra alimenti e mantenimento? | Sono obbligato a mantenere un genitore anziano?
+vf_cittadinanza_matrimonio: Mia moglie è brasiliana, può diventare italiana? | Sono sposata con un italiano da tre anni, chiedo la cittadinanza? | Quanto ci vuole per la cittadinanza dopo le nozze?
+vf_cognome: Vorrei togliere un cognome imbarazzante | Posso aggiungere il cognome di mia madre? | Come si cambia il nome all'anagrafe? | Non voglio più portare il cognome di mio padre
+vf_comunione_beni: Ci sposiamo, meglio comunione o separazione dei beni? | Possiamo cambiare il regime patrimoniale dopo il matrimonio?
+vf_conviventi: Che diritti ha chi vive insieme senza essere sposato? | Il mio compagno e io vogliamo un contratto di convivenza | La mia compagna può venire in ospedale a decidere per me? | Conviviamo da tanto, se ci lasciamo mi spetta qualcosa?
+vf_fine_assegno: Quando smetto di pagare l'assegno all'ex? | Lei si è risposata, posso interrompere i versamenti? | La mia ex vive con il nuovo compagno, devo continuare a pagare?
+vf_fondo_patrimoniale: Vorrei proteggere la casa dai creditori con un fondo | Il fondo patrimoniale mi salva dai debiti dell'azienda? | La banca può prendere i beni messi nel fondo?
+vf_nonni: Mia nuora non mi fa più vedere il nipotino | Dopo la separazione non vedo più i figli di mio figlio | I nonni hanno diritto di stare con i nipoti?
+vf_paternita: Ho dei dubbi che il bambino sia mio | Ho scoperto che non sono il vero padre | Come faccio a togliere la paternità? | Mi chiedono l'esame del DNA per un figlio
+vf_responsabilita_genitoriale: Quando un genitore perde la patria potestà? | Il padre è pericoloso, gli possono togliere la responsabilità sul figlio? | Chi firma i documenti del minore?
+vf_tutore: Che differenza c'è fra tutore e amministratore di sostegno? | Un orfano minorenne chi lo rappresenta? | Mi hanno proposto di fare il tutore di mio nipote
+vf_unione_civile: Siamo due donne e vogliamo unirci civilmente | Che diritti dà l'unione civile? | Come si scioglie un'unione civile?
+vj_cognome_figlio: Nostro figlio può avere tutti e due i cognomi? | Vogliamo dare al bambino solo il cognome della madre | Che cognome prende un neonato se non siamo sposati?
+vj_coniuge_sparito: Mio marito è tornato al suo paese e non so dove sia | Non ho più notizie di mia moglie, come mi separo? | Lui è irreperibile da anni e io voglio divorziare
+vj_doppia_cittadinanza: Se divento italiano perdo la mia cittadinanza? | Posso avere due passaporti? | Mio nonno era italiano, posso chiedere la cittadinanza?
+vb_adozione_maggiorenne: Vorrei adottare il figlio della mia compagna che ha trent'anni | Si può adottare un adulto? | Non ho figli e vorrei adottare mia nipote maggiorenne
+vb_nullita_matrimonio: Mi ha sposata solo per i documenti | Ho saputo dopo le nozze che era già sposato | Vorrei annullare il matrimonio in chiesa | Si può cancellare un matrimonio celebrato per inganno?
+vb_parentela: Mio cugino che grado di parentela è? | Il marito di mia sorella è un mio parente? | Fino a che grado si è parenti per la legge?
+vb_promessa_matrimonio: Mi ha lasciata a un mese dalle nozze, avevo già pagato tutto | Il fidanzato ha annullato il matrimonio, chi paga il ristorante? | Devo restituire l'anello di fidanzamento?
+vb_scomparsa: Mio fratello è sparito da dieci anni e non se ne sa nulla | Mio marito è disperso in mare | Quando si può dichiarare morta una persona scomparsa?
+vq_adozione_figlio_partner: Sono la compagna del papà e vorrei che il bambino fosse anche mio figlio | Il nuovo marito di mia sorella vuole adottare il suo bambino | Posso diventare genitore del figlio di chi ho sposato?
+vq_assegno_unico: Quanto prendo di assegno unico per due figli? | L'INPS mi ha ridotto i soldi per i bambini | Chi incassa l'assegno unico se siamo separati?
+vq_cambio_sesso: Mia figlia sta facendo la transizione e vuole cambiare i documenti | Come si cambia il sesso sulla carta d'identità?
+vq_convivenza_finita: Ci siamo lasciati dopo anni di convivenza e la casa l'abbiamo pagata insieme | La mia ex compagna vuole indietro i soldi della ristrutturazione | Non eravamo sposati, come dividiamo mobili e conto?
+vq_figlio_cambia_casa: Mia figlia di quattordici anni non vuole più stare dalla madre | Il ragazzo dice che preferisce vivere con me | A che età un figlio sceglie con chi abitare?
+vq_maternita_surrogata: Una coppia vuole andare all'estero per l'utero in affitto | È reato avere un figlio con la gestazione per altri fuori Italia?
+vq_sposarsi_straniero: Voglio sposare una ragazza ucraina, che documenti servono? | Il mio fidanzato è senza permesso, possiamo sposarci? | Mi sono sposato a Las Vegas, vale in Italia? | Ci siamo sposati all'estero, dobbiamo registrare il matrimonio?
+vr_sottrazione_minore: Lei ha preso il bambino ed è scomparsa | Il padre non ha riportato la bambina dopo il weekend | Ha portato via nostro figlio senza dirmi niente
+vs_animale_conteso: Ci separiamo e tutti e due vogliamo il cane | La mia ex si è tenuta il gatto che avevo comprato io | Chi si tiene il cane quando una coppia si lascia?
+vs_genitore_sparito: Il padre di mia figlia non si fa vedere da anni | Lui non chiama mai i bambini e non se ne occupa | Mio padre ci ha abbandonati da piccoli, posso chiedergli i danni? | Non mi ha mai cresciuto né aiutato, posso fare causa a mio padre?
+vs_mantenimento_nero: Dichiara mille euro ma gira con la macchina di lusso | Lui lavora senza contratto così risulta povero | Il mio ex ha intestato tutto alla madre per non pagarmi | In tribunale dice di non avere lavoro ma incassa in contanti
+vs_spese_famiglia: Mio marito non mette un euro per la spesa | Mia moglie guadagna ma non paga niente in casa | Lui tiene lo stipendio per sé e io pago tutto
+vw_figli_portati_estero: La madre ha portato mio figlio in Romania e non torna | Mio marito è partito con i bambini per il Marocco senza dirmelo | Come faccio a far rientrare in Italia mia figlia?
+vw_scelte_figli: Lui vuole la scuola privata, io quella pubblica | La madre non vuole vaccinare il bambino | Non siamo d'accordo se battezzare nostra figlia | Per il passaporto del bambino lui non vuole firmare
+vy_mantenimento_figli: Fino a quando si mantengono i figli? | I genitori sono sempre obbligati a mantenere i figli?
+vy_negoziazione_famiglia: Possiamo separarci senza andare in tribunale? | Ci si può separare con gli avvocati o in Comune? | Vogliamo divorziare davanti al sindaco
+vz_patto_prematrimoniale: Prima di sposarci vorrei mettere per iscritto chi si tiene cosa | In Italia valgono gli accordi prematrimoniali? | Il mio futuro marito vuole farmi firmare un patto sui soldi
+vz_via_con_figli: Posso andarmene di casa portando i bambini? | Voglio tornare dai miei con i figli, rischio qualcosa? | Lei è andata via con i ragazzi mentre ero al lavoro
+suc_casa_occupata_coerede: Mio fratello abita nella casa di papà e non ci paga niente | La casa è di tutti noi eredi ma ci vive solo mia sorella | Posso chiedere l'affitto al coerede che usa l'immobile?
+suc_debiti_defunto: Papà aveva dei prestiti, tocca a noi pagarli? | Arrivano lettere dei creditori di mia madre defunta | Devo pagare le cartelle di mio marito che è morto? | Se accetto l'eredità mi prendo anche i debiti?
+suc_dichiarazione: Entro quando va presentata la successione? | Che documenti servono per la dichiarazione di successione? | Non abbiamo fatto la successione di nonno, che succede?
+suc_diseredare: Mio figlio non si è mai occupato di me e non voglio lasciargli niente | Posso escludere mia moglie dal testamento? | Vorrei lasciare tutto a uno solo dei figli
+suc_divisione_casa: Siamo tre fratelli e uno non vuole vendere | Io voglio la mia parte ma gli altri eredi si oppongono | Come si divide la casa dei nonni fra cugini? | Mio fratello blocca la vendita dell'immobile ereditato
+suc_donazione_contestata: Mamma aveva regalato la casa a mia sorella prima di morire | Papà ha donato i terreni a un solo figlio, posso oppormi? | Mio zio ha avuto tutto in vita dal nonno e noi nulla
+suc_lasciato_fuori: Mio padre ha lasciato tutto alla nuova moglie | Nel testamento non sono nominato | Mia madre mi ha escluso dall'eredità | Il testamento dà ogni cosa a mio fratello
+suc_legittima: Che parte mi spetta per forza dell'eredità? | Quanto posso lasciare liberamente se ho due figli? | Alla moglie quanto tocca per legge?
+suc_primi_passi: È morto mio padre, che cosa dobbiamo fare? | Mia madre è mancata ieri, da dove si comincia con le carte? | Mio marito è deceduto e non so come muovermi
+suc_quote_senza_testamento: Papà non ha fatto testamento, come si divide? | Quanto spetta alla vedova e quanto ai figli? | È morto mio fratello celibe, noi fratelli ereditiamo?
+suc_testamento_olografo: Vorrei scrivere io il testamento a casa | Basta un foglio firmato per fare testamento? | Il testamento scritto a mano da nonna è valido? | Come faccio a lasciare qualcosa a chi mi ha assistito? | Voglio lasciare la casa alla signora che si prende cura di me
+ist_ist-cc-patto-di-famiglia: Vorrei passare l'azienda a mia figlia mentre sono in vita | Come trasferisco le quote della ditta a un figlio senza liti con gli altri?
+ist_ist-rinuncia-eredita: Non voglio l'eredità di mio padre perché ha solo debiti | Come si rifiuta un'eredità? | Quanto tempo ho per rinunciare? | Se rinuncio io, l'eredità passa ai miei figli?
+vb_accrescimento_giacente: Nessuno vuole l'eredità, chi si occupa dei beni? | Un erede ha rinunciato, la sua parte a chi va? | Serve un curatore dell'eredità giacente
+vb_beneficio_inventario: Vorrei accettare ma senza pagare i debiti coi miei soldi | Non so se papà aveva debiti, come mi proteggo? | Il minore come accetta l'eredità?
+vb_esecutore: Mio zio mi ha nominato per eseguire le sue volontà | Che poteri ha l'esecutore testamentario?
+vb_indegnita: Mio fratello ha maltrattato papà e ora eredita | Chi ha ucciso il genitore può ereditare? | Ha falsificato il testamento, può essere escluso?
+vb_patti_successori: Mio padre vuole che firmi adesso che non chiederò nulla dopo la sua morte | Possiamo accordarci fra fratelli prima che mamma muoia?
+vb_rendita_vita: Ho un'assicurazione sulla vita, chi prende i soldi? | L'assicurazione di papà va divisa fra gli eredi? | Cedo la casa in cambio di una rendita finché vivo
+vb_revoca_donazione: Ho donato la casa a mia figlia e lei adesso mi insulta | Posso riprendermi quello che ho regalato? | Ho intestato l'appartamento a mio nipote e lui mi ha abbandonato
+vb_successione_apertura: Dove si apre la successione se è morto all'estero? | Quando si apre un'eredità?
+ve_accettazione: Come si accetta un'eredità? | Ho pagato una bolletta di papà, ho già accettato? | Entro quando devo decidere se accettare?
+ve_collazione: Mio fratello ha avuto centomila euro da papà, contano nella divisione? | Le donazioni ai figli vanno rimesse nel conto?
+ve_legato: Che differenza c'è fra erede e legatario? | La nonna mi ha lasciato solo un quadro, sono erede?
+ve_legittima: Come si calcola la quota di riserva? | Chi sono i legittimari?
+ve_rappresentazione: Mio padre è morto prima del nonno, eredito io al suo posto? | I nipoti prendono la parte del genitore già morto?
+ve_successione_legittima: Chi eredita se non c'è il testamento? | Che succede quando uno muore senza lasciare scritto nulla?
+ve_testamento_pubblico: Meglio il testamento dal notaio o scritto in casa? | Quanti tipi di testamento esistono?
+ve_trust: Vorrei mettere i beni in un trust per mio figlio disabile | A che serve un trust?
+vj_debitore_morto: L'uomo che mi doveva dei soldi è morto | Il mio debitore è deceduto, a chi chiedo? | Posso farmi pagare dagli eredi?
+vj_quota_ereditata: Posso vendere la mia parte della casa ereditata? | Un fratello ha venduto la sua quota a un estraneo
+vq_cassetta_sicurezza: Papà aveva una cassetta di sicurezza, chi può aprirla? | La banca non ci fa aprire la cassetta della zia morta
+vq_impugna_testamento: Quel testamento è falso, la firma non è sua | Mia nonna non era lucida quando ha firmato il testamento | Sono spuntati due testamenti e dicono cose diverse | Come si contesta un testamento? | Il testamento più recente annulla il primo?
+vq_lascito_a_estranei: Papà ha lasciato la casa alla vicina | Il nonno ha dato tutto alla parrocchia | Uno sconosciuto risulta erede di mia zia
+vq_prestito_eredita: Avevo prestato soldi a mio padre, li recupero dall'eredità? | Papà aveva aiutato mio fratello con l'anticipo della casa, conta?
+vq_reversibilita: Mio marito è morto, prendo la sua pensione? | Quanto spetta alla vedova della pensione? | Sono divorziata, mi tocca la reversibilità?
+vq_rinuncia_dopo_accettazione: Ho accettato e poi sono usciti i debiti | Posso tornare indietro dopo aver accettato l'eredità?
+vq_tasse_eredita: Quanto si paga di tasse su un'eredità? | Eredito da uno zio, quanto prende lo Stato? | Fino a che cifra i figli non pagano l'imposta?
+vq_testamento_biologico: Non voglio essere tenuto in vita da una macchina | Come lascio scritto quali cure rifiuto? | Mia sorella non è cosciente, chi decide sulle terapie?
+vq_eutanasia: Un malato terminale può chiedere di morire? | È legale il suicidio assistito in Italia?
+vs_beni_presi: Mia sorella ha svuotato casa di mamma prima della divisione | Mio fratello ha prelevato i soldi dal conto di papà dopo la morte | Sono spariti i gioielli della nonna | Prima che morisse qualcuno le ha svuotato il libretto
+vs_casa_riposo: La casa di riposo chiede i soldi a noi figli | Mamma non riesce a pagare la retta della RSA | Il ricovero dell'anziano con Alzheimer lo paga la famiglia?
+vs_casa_venduta_eredi: Hanno venduto la casa di famiglia senza la mia firma | Mio zio ha ceduto l'immobile ereditato senza dirci nulla
+vs_eredita_estero: Mio nonno è morto in Argentina e aveva una casa lì | Papà viveva in Francia, che legge vale per l'eredità? | Come si fa con un conto ereditato in Svizzera?
+vs_fratello_scoperto: Alla morte di papà è spuntato un figlio che nessuno conosceva | Una donna dice di essere nostra sorella e vuole la sua parte
+vs_lascito_associazione: Voglio lasciare i miei risparmi a un canile | Posso donare la casa a una ONLUS dopo la mia morte?
+vs_senza_figli: Non abbiamo figli, se muoio va tutto a mia moglie? | Zia senza figli né marito, chi eredita? | Sono single, a chi vanno i miei beni?
+vs_venduta_a_poco: Mio padre ha venduto l'appartamento a mia sorella per due soldi | Quella vendita al fratello era in realtà un regalo | Hanno finto una vendita per togliermi l'eredità
+vw_eredita_usata: Ho usato la macchina di papà, posso ancora rinunciare? | Ho venduto i mobili della nonna e adesso vorrei rinunciare
+vy_cambiare_testamento: Ho fatto testamento anni fa e ho cambiato idea | Come annullo un testamento dal notaio?
+vy_senza_eredi: Chi prende i beni se uno non ha parenti? | Il vicino è morto solo, la casa va allo Stato?
+vz_trovare_testamento: Non sappiamo se papà ha lasciato un testamento | Dove si cerca un testamento? | Mia madre diceva di averlo dato a un notaio
+vs_venduta_a_poco: Mio cognato si è fatto intestare la casa del nonno con una vendita finta
+vs_firma_incapace: Papà non riconosceva più i figli eppure ha firmato la vendita | Hanno fatto firmare un contratto a mia nonna che ha la demenza | Mio zio malato ha dato una procura senza capire | Si può annullare un atto firmato da chi non era lucido?
+vs_delega_banca: Mia sorella ha la delega sul conto di mamma e preleva di continuo | Il nipote con la carta di nonno spende per sé | Chi aveva la firma sul conto di papà deve spiegare i prelievi?
+vr_circonvenzione: La badante si è fatta intestare la casa dal nonno | Un uomo ha convinto mia zia malata a dargli i risparmi | Un sedicente guaritore ha approfittato di mia madre fragile
+vs_vedova_straniera: Mio marito italiano è morto, posso restare in Italia? | Sono vedova di un cittadino italiano e il permesso scade

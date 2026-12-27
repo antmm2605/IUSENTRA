@@ -378,7 +378,7 @@ REINTEGRAZIONE = Scheda(
     regola="pos_reintegrazione", materia="possessorio", nome="azione di reintegrazione (spoglio)",
     segnali=(r"spogli|reintegr|cambiat\w* (?:la )?serratura|(?:chiuso|bloccato)[^.]{0,30}(?:cancello|accesso|passaggio)|"
              r"non (?:puo|possiamo|posso) piu (?:entrare|accedere)|staccat\w* (?:l acqua|la luce)|tolto il possesso",),
-    esclusi=(_NON_CIVILE, r"sfratt|esecuzion|pignor"), punteggio=6,
+    esclusi=(_NON_CIVILE, r"sfratt|esecuzion|pignor|dirigent|licenzi|dipendent|datore"), punteggio=6,
     capito="Privazione violenta o clandestina del possesso o della detenzione.",
     rimedio="ricorso per reintegrazione nel possesso al tribunale del luogo",
     conclusione=[

@@ -1561,7 +1561,8 @@
    "nome": "Opposizione agli atti esecutivi (art. 617)",
    "regole": [
     "opposizione_atti_esecutivi",
-    "opposizione_precetto"
+    "opposizione_precetto",
+    "es_titolo_non_notificato"
    ],
    "norme": [
     {

@@ -17,6 +17,8 @@ from functools import lru_cache
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
+from pct.tariffario_scaglioni import colonne_particolari
+
 
 class Materia(str, Enum):
     CIVILE_COGN = "Civile di cognizione"
@@ -508,7 +510,7 @@ def _snapshot_table(
             return []
         return [Scaglione(0.0, float("inf"), single_label, fasi)]
 
-    labels = _snapshot_scaglione_sources(raw)
+    labels = colonne_particolari(codice) or _snapshot_scaglione_sources(raw)
     scaglioni: list[Scaglione] = []
     for source_idx, valore_da, valore_a, label in labels:
         fasi: Dict[str, ScaglioneFase] = {}
@@ -1021,7 +1023,7 @@ def _tabella_per_calcolo(
         return tabella, 1.0, "A13", exact, note
 
     if materia == Materia.AFFARI_IPOTECARI:
-        tabella = _snapshot_table("A19", single_label="Affari ipotecari / tavolari")
+        tabella = _tabella_snapshot("A19")
         if tabella:
             note.append("Tabella 19 per iscrizione ipotecaria e affari tavolari.")
             return tabella, 1.0, "A19", True, note
@@ -1030,7 +1032,7 @@ def _tabella_per_calcolo(
         return tabella, 1.0, "A25", exact, note
 
     if materia == Materia.CRISI_IMPRESA:
-        tabella = _snapshot_table("A20", single_label="Crisi d'impresa / apertura procedura")
+        tabella = _tabella_snapshot("A20")
         if tabella:
             note.append("Tabella 20 per procedimenti di apertura della procedura concorsuale.")
             return tabella, 1.0, "A20", True, note

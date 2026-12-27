@@ -1,0 +1,117 @@
+# Acquisti, servizi, viaggi e salute, primo lotto (26/12/2026).
+@ ar_acquisto_mai_arrivato | consumatori | acquisto online mai consegnato
++ Il venditore deve consegnare entro trenta giorni, se non c'è una data diversa. {dlgs206:61 al più tardi entro trenta giorni dalla data di conclusione del contratto}
++ Se non consegna nemmeno dopo un ultimo termine dato dal cliente, il contratto si può sciogliere e i soldi tornano subito. {dlgs206:61 è legittimato a risolvere il contratto} {dlgs206:61 il professionista è tenuto a rimborsargli senza indebito ritardo tutte le somme versate}
+> Se hai pagato con la carta chiedi alla banca lo storno. Se il sito è sparito fai denuncia alla polizia postale.
+? ordine e pagamento; data promessa; messaggi del venditore
+~ Ho comprato su internet e non mi è arrivato niente | Il sito non risponde più dopo che ho pagato | Aspetto un divano da quattro mesi | Il venditore dice che il pacco è partito ma non arriva | Voglio annullare un ordine che non arriva | Ho pagato con PayPal un oggetto mai spedito | Mi hanno consegnato la scatola vuota | Quanto deve aspettare un cliente per la consegna?
+@ ar_palestra_disdetta | consumatori | disdetta della palestra o di un corso
++ Le clausole che fanno pagare una somma troppo alta a chi recede sono nulle, se il cliente è un consumatore. {dlgs206:33 imporre al consumatore, in caso di inadempimento o di ritardo nell'adempimento, il pagamento di una somma di denaro a titolo di risarcimento, clausola penale o altro titolo equivalente d'importo manifestamente eccessivo} {dlgs206:36 sono nulle mentre il contratto rimane valido per il resto}
++ Se non si può più usare il servizio per una causa seria, per esempio una malattia, il contratto si può sciogliere. {cc:1463 non può chiedere la controprestazione, e deve restituire quella che abbia già ricevuta}
+> Manda la disdetta con raccomandata o PEC e allega il certificato medico, se c'è. Controlla il rinnovo automatico: dev'essere scritto chiaro e con un termine ragionevole.
+? contratto; durata; motivo; pagamenti
+~ La palestra non mi fa disdire l'abbonamento | Mi sono rotto una gamba e devo pagare lo stesso la palestra | Il corso di inglese non mi piace e vogliono tutta la somma | Vorrei smettere il corso di yoga ma mi fanno pagare lo stesso | Mi hanno rinnovato l'abbonamento senza dirmelo | Ho firmato per tre anni di palestra, posso uscire? | La scuola di danza non mi ridà i soldi | Posso avere il rimborso di un corso che non ho seguito?
+@ ar_matrimonio_fornitori | consumatori | matrimonio o festa rovinati da un fornitore
++ Chi non fa, o fa male, il servizio pattuito deve risarcire. {cc:1218 Il debitore che non esegue esattamente la prestazione dovuta è tenuto al risarcimento del danno}
++ Se la mancanza è grave il contratto si scioglie e i soldi tornano indietro. {cc:1453 può a sua scelta chiedere l'adempimento o la risoluzione del contratto, salvo, in ogni caso, il risarcimento del danno}
+> Scrivi subito al fornitore, conserva foto e messaggi degli invitati, e non pagare il saldo prima di aver contestato.
+? contratto; pagamenti; foto; testimoni
+~ Il fotografo del matrimonio ha perso le foto | Il ristorante ci ha servito metà dei piatti al matrimonio | Il fiorista non si è presentato il giorno delle nozze | L'abito da sposa è arrivato sbagliato | La sala ha preso un'altra festa nello stesso giorno | Il DJ non è venuto alla festa di mia figlia | Abbiamo annullato il matrimonio e il ristorante vuole tutto | Il video delle nozze non arriva da un anno
+@ ar_caparra_sala | consumatori | annullare una prenotazione e riavere l'anticipo
++ Se la somma data è una caparra confirmatoria, chi si tira indietro la perde; se è solo un acconto, va restituita, salvo i danni provati. {cc:1385 Se la parte che ha dato la caparra è inadempiente, l'altra può recedere dal contratto, ritenendo la caparra}
++ Una penale troppo alta si può far ridurre dal giudice. {cc:1384 La penale può essere diminuita equamente dal giudice}
+> Rileggi che cosa c'è scritto: «caparra» e «acconto» sono cose diverse. Avvisa presto e per iscritto: se la sala o la camera viene presa da altri, il danno si riduce.
+? contratto o messaggi; somma versata; giorni di anticipo
+~ Ho disdetto l'albergo e non mi ridanno i soldi | Un cliente ha annullato la camera il giorno prima, posso tenere l'anticipo? | Ho prenotato una casa vacanza e devo rinunciare | Il ristorante non mi rende l'acconto della comunione | Gestisco un B&B e l'ospite non si è presentato | Ho bloccato la sala con cinquecento euro e ora non mi serve | La prenotazione era non rimborsabile ma mi sono ammalato | L'ospite pretende il rimborso perché pioveva
+@ ar_garage_danno | consumatori | meccanico o carrozziere che sbaglia o fa un danno
++ Chi ripara male deve rifare il lavoro gratis o ridurre il prezzo, e pagare i danni. {cc:1668 Il committente può chiedere che le difformità o i vizi siano eliminati a spese dell'appaltatore, oppure che il prezzo sia proporzionalmente diminuito} {cc:2226 I diritti del committente nel caso di difformità o di vizi dell'opera sono regolati dall'art. 1668}
++ I difetti del lavoro dell'artigiano si denunciano entro otto giorni e la causa si fa entro un anno dalla consegna. {cc:2226 entro otto giorni dalla scoperta} {cc:2226 si prescrive entro un anno dalla consegna}
+> Fai vedere l'auto a un altro meccanico e fatti scrivere che cosa non va, prima di farla riparare di nuovo.
+? fattura o preventivo; data di riconsegna; parere di un altro tecnico
+~ Il meccanico mi ha rovinato il motore | Ho ripreso l'auto e ha lo stesso problema di prima | Il carrozziere mi ha verniciato la portiera di un altro colore | Mi ha cambiato pezzi che andavano bene | L'auto in officina è stata danneggiata | Ho pagato mille euro e la macchina non parte | Il gommista ha montato male le ruote e ho avuto un incidente | L'elettrauto dice che non è colpa sua
+@ ar_lavanderia | consumatori | vestito rovinato in lavanderia o dal sarto
++ Chi prende in custodia una cosa per lavorarla deve restituirla intera: se si rovina o si perde paga, salvo che provi che non è stata colpa sua. {cc:1768 Il depositario deve usare nella custodia la diligenza del buon padre di famiglia} {cc:1218 se non prova che l'inadempimento o il ritardo è stato determinato da impossibilità della prestazione derivante da causa a lui non imputabile}
+> I cartelli «non rispondiamo dei danni» non bastano a togliere la responsabilità per colpa grave. Tieni lo scontrino e una foto del capo.
+? ricevuta; foto; valore e anno di acquisto
+~ La tintoria mi ha rovinato il cappotto | Hanno perso il mio vestito in lavanderia | La camicia è tornata con una macchia che non c'era | Il sarto mi ha tagliato male i pantaloni | Il tappeto è tornato scolorito | La lavanderia vuole darmi solo venti euro | Mi hanno ristretto il maglione di lana | Il cartello dice che non rispondono dei danni, è vero?
+@ ar_bolletta_prescritta | consumatori | bolletta di anni fa o maxi conguaglio
++ Per luce, gas e acqua si possono chiedere solo i consumi degli ultimi due anni. {l205_2017:1 il diritto al corrispettivo si prescrive in due anni}
+> Contesta per iscritto la parte più vecchia di due anni: deve solo il resto. Se non rispondono in tempo si va alla conciliazione dell'Autorità, gratis, prima del giudice.
+? bolletta con il periodo; letture; pagamenti
+~ Mi è arrivato un conguaglio dell'acqua di sei anni | Mi chiedono una bolletta del gas del duemiladiciannove | La luce mi ha mandato tremila euro di arretrati | Devo pagare consumi di quattro anni fa? | Il contatore era rotto e ora vogliono tutto insieme | Dopo quanto si prescrive una bolletta? | L'acquedotto non leggeva il contatore da anni | La società dice che il ritardo è colpa mia
+@ ar_cambio_gestore_truffa | consumatori | contratto cambiato con l'inganno al telefono
++ Un contratto fatto al telefono vale solo se il cliente lo ha accettato per iscritto o con un altro supporto durevole, dopo aver ricevuto l'offerta. {dlgs206:51 è vincolato solo dopo aver firmato l'offerta o dopo averla accettata per iscritto}
++ Ci sono comunque quattordici giorni per ripensarci. {dlgs206:52 dispone di un periodo di quattordici giorni per recedere}
+> Chiedi copia della registrazione, scrivi che non riconosci il contratto e chiedi di tornare al vecchio fornitore senza spese.
+? telefonata con data; bollette del nuovo fornitore; registrazione
+~ Mi hanno chiamato e mi ritrovo con un altro gestore della luce | Ho detto sì al telefono e mi hanno attivato un contratto | Mia madre anziana ha cambiato fornitore senza capire | Dicevano di essere il mio operatore ma non era vero | Mi arrivano bollette da una società che non conosco | Ho risposto sì a una domanda e hanno registrato | Mi hanno detto che il mio contratto scadeva ed era falso | Come annullo un contratto fatto per telefono?
+@ ar_volo_overbooking | consumatori | imbarco negato perché l'aereo è pieno
++ Se l'imbarco è negato contro la propria volontà, spettano subito i soldi: da duecentocinquanta a seicento euro secondo la distanza. {reg261:7 250 EUR per tutte le tratte aeree inferiori o pari a 1 500 chilometri} {reg261:7 600 EUR per le tratte aeree che non rientrano nelle lettere a) o b)}
++ E si può scegliere fra il rimborso e un altro volo, con pasti e albergo se si aspetta. {reg261:8 verso la destinazione finale, in condizioni di trasporto comparabili, non appena possibile} {reg261:9 a pasti e bevande in congrua relazione alla durata dell'attesa}
+> Fatti dare per iscritto il motivo e tieni la carta d'imbarco. Non accettare un buono se vuoi i soldi.
+? biglietto; motivo scritto; spese fatte
+~ Non mi hanno fatto salire sull'aereo perché era pieno | Avevo il biglietto ma i posti erano finiti | Ci hanno divisi e mio marito è rimasto a terra | Mi hanno offerto un voucher per non partire | La compagnia ha venduto più posti del dovuto | Ho perso il volo per la coda ai controlli | Mi hanno negato l'imbarco per il nome sbagliato | Quanto mi spetta se non mi fanno imbarcare?
+@ ar_crociera_pacchetto | consumatori | agenzia di viaggi che non risponde o fallisce
++ Chi organizza il pacchetto risponde di tutti i servizi, anche se li fanno altri. {dlgs79:42 L'organizzatore è responsabile dell'esecuzione dei servizi turistici previsti dal contratto di pacchetto turistico}
++ Se l'agenzia fallisce c'è una garanzia obbligatoria che rimborsa e fa tornare a casa. {dlgs79:47 nei casi di insolvenza o fallimento dell'organizzatore o del venditore}
+> Cerca nel contratto il nome del fondo o della polizza e scrivi subito: molte garanzie hanno termini brevi.
+? contratto di viaggio; pagamenti; nome del fondo di garanzia
+~ L'agenzia di viaggi ha chiuso e avevo pagato tutto | Il tour operator è fallito e siamo bloccati all'estero | L'agenzia dice che la colpa è dell'albergo | Non mi hanno mai mandato i biglietti del viaggio | Ho pagato un viaggio di gruppo che non si fa più | Il viaggio organizzato era tutto diverso dal programma | Come funziona il fondo di garanzia dei viaggi? | L'organizzatore ha cambiato la nave della crociera
+@ ar_scuola_guida_soldi | consumatori | scuola, asilo o corso privato pagato e non frequentato
++ Il contratto con una scuola privata vincola, ma la clausola che fa pagare tutto l'anno anche a chi si ritira presto può essere abusiva. {dlgs206:33 consentire al professionista di trattenere una somma di denaro versata dal consumatore se quest'ultimo non conclude il contratto o recede da esso}
++ Le clausole abusive non valgono. {dlgs206:36 Le clausole considerate vessatorie ai sensi degli articoli 33 e 34 sono nulle}
+> Comunica il ritiro per iscritto appena decidi: conta quanto tempo resta alla scuola per dare il posto a un altro.
+? contratto di iscrizione; data del ritiro; rate pagate
+~ Ho ritirato mio figlio dall'asilo privato e vogliono tutto l'anno | Il master costa diecimila euro e non lo frequento più | Mia figlia ha cambiato scuola e chiedono la retta | La scuola privata non mi rilascia i documenti perché devo dei soldi | Il doposcuola non rimborsa i mesi non fatti | Mi sono iscritto a un'università online e ci ho ripensato | L'asilo ha chiuso per settimane e pago lo stesso | Posso disdire l'iscrizione a un corso professionale?
+@ ar_medico_non_consenso | salute | operazione o cura fatta senza spiegare i rischi
++ Nessuna cura può cominciare senza il consenso libero e informato del paziente. {l219:1 nessun trattamento sanitario può essere iniziato o proseguito se privo del consenso libero e informato della persona interessata}
++ Chi non è stato informato può chiedere i danni, se prova che sapendo avrebbe rifiutato o che ha subito un danno alla sua libertà di scegliere. {cc:1218 Il debitore che non esegue esattamente la prestazione dovuta è tenuto al risarcimento del danno}
+> Chiedi copia della cartella e guarda il modulo firmato: un modulo generico, senza rischi e alternative, vale poco.
+? cartella clinica; modulo di consenso; conseguenze
+~ Mi hanno operato senza dirmi che potevo restare zoppo | Ho firmato un foglio ma nessuno mi ha spiegato niente | Mi hanno tolto un organo senza chiedermelo | Il chirurgo ha fatto un intervento diverso da quello previsto | Mia madre è stata operata e non sapevamo dei rischi | Il modulo del consenso l'ho firmato in barella | Vale il consenso firmato cinque minuti prima dell'operazione? | Il medico mi ha nascosto la diagnosi
+@ ar_infezione_ospedale | salute | infezione presa in ospedale
++ L'ospedale risponde se non prova di aver fatto tutto per evitare le infezioni. {l24:7 risponde, ai sensi degli articoli 1218 e 1228 del codice civile, delle loro condotte dolose o colpose}
++ Contro l'ospedale ci sono dieci anni. {cc:2946 i diritti si estinguono per prescrizione con il decorso di dieci anni}
+> Chiedi la cartella completa e i registri di pulizia e sterilizzazione. Prima della causa serve un accertamento tecnico o la mediazione.
+? cartella clinica; data del ricovero e dell'infezione; esami
+~ Dopo l'operazione ho preso un'infezione in ospedale | Mio padre è morto per un batterio preso in reparto | Mi hanno dovuto rioperare per un'infezione | Ha preso la sepsi durante il ricovero | L'ospedale dice che le infezioni capitano | Sono entrato per una frattura e uscito con un batterio resistente | Come si prova che l'infezione viene dall'ospedale? | Mia moglie ha preso un'infezione dopo il parto
+@ ar_diagnosi_tardiva | salute | malattia scoperta troppo tardi
++ Il medico e l'ospedale rispondono se un controllo fatto come si deve l'avrebbe scoperta prima, e questo ha tolto cure o tempo. {cc:1176 Nell'adempimento delle obbligazioni inerenti all'esercizio di un'attività professionale, la diligenza deve valutarsi con riguardo alla natura dell'attività esercitata} {l24:7 delle loro condotte dolose o colpose}
+> Raccogli tutti i referti in ordine di data e falli leggere da un medico legale con uno specialista: il punto è capire che cosa sarebbe cambiato.
+? referti con le date; visite fatte; diagnosi finale
+~ Il medico non si è accorto del tumore | La mammografia era chiara e nessuno me l'ha detto | Mi hanno detto che era ansia e invece era un infarto | Mio marito poteva essere salvato se lo vedevano prima | La radiografia mostrava la frattura e mi hanno mandato a casa | Ho aspettato un anno per una diagnosi che era evidente | Il pediatra ha sottovalutato la febbre del bambino | Al pronto soccorso mi hanno dimesso e poi sono peggiorata
+@ ar_parto_danni | salute | danni al bambino o alla madre durante il parto
++ L'ospedale risponde degli errori di medici e ostetriche durante il parto. {l24:7 La struttura sanitaria o sociosanitaria pubblica o privata che, nell'adempimento della propria obbligazione, si avvalga dell'opera di esercenti la professione sanitaria}
++ Il risarcimento spetta al bambino e anche ai genitori. {cc:2059 Il danno non patrimoniale deve essere risarcito}
+> Chiedi subito cartella e tracciato del battito: il tracciato è la prova più importante.
+? cartella del parto; tracciato; diagnosi del bambino
+~ Mio figlio è nato con un danno per il parto | Hanno aspettato troppo a fare il cesareo | La bambina ha avuto mancanza di ossigeno alla nascita | L'ostetrica non ha chiamato il medico | Durante il parto mi hanno lesionata | Il bambino è nato morto e nessuno ci spiega | Il braccio di mia figlia è rimasto paralizzato alla nascita | Quanto tempo c'è per chiedere i danni del parto?
+@ ar_chirurgia_estetica | salute | intervento estetico venuto male
++ Il chirurgo deve lavorare con la cura richiesta dalla sua professione e spiegare prima, in modo chiaro, il risultato che si può avere. {cc:1176 la diligenza deve valutarsi con riguardo alla natura dell'attività esercitata} {l219:1 di essere informata in modo completo, aggiornato e a lei comprensibile riguardo alla diagnosi, alla prognosi, ai benefici e ai rischi}
++ Si possono chiedere i soldi spesi, quelli per rimediare e il danno alla persona. {cc:1223 deve comprendere così la perdita subita dal creditore come il mancato guadagno}
+> Conserva le foto di prima e dopo, le promesse scritte e la pubblicità. Non far ritoccare niente prima della visita del medico legale.
+? foto prima e dopo; consenso; fatture
+~ Il naso rifatto è venuto storto | Il chirurgo estetico mi ha rovinato il seno | Il filler mi ha lasciato la faccia gonfia | Il trapianto di capelli non ha funzionato | Dopo la liposuzione ho dei buchi sulla pancia | Il laser mi ha bruciato la pelle | Mi avevano promesso un risultato e non è così | Mi sono operata all'estero ed è andata male
+@ ar_farmaco_sangue | salute | danni da vaccino, trasfusione o farmaco
++ Lo Stato paga un indennizzo a chi ha avuto un danno permanente da una vaccinazione obbligatoria o raccomandata, o da sangue infetto. {l210_1992:1 abbia riportato, a causa di vaccinazioni obbligatorie per legge} {l210_1992:1 ha diritto ad un indennizzo da parte dello Stato}
++ La domanda si presenta all'ASL entro tre anni per i vaccini e dieci per l'infezione da HIV, da quando si è saputo del danno. {l210_1992:3 entro il termine perentorio di tre anni nel caso di vaccinazioni}
+> L'indennizzo non toglie il diritto al risarcimento se c'è stata una colpa: sono due strade diverse.
+? certificati; data del vaccino o della trasfusione; data in cui si è saputo
+~ Dopo il vaccino ho avuto un problema grave al cuore | Ho preso l'epatite con una trasfusione | Mia figlia sta male da quando ha fatto il vaccino | C'è un risarcimento per i danni da vaccino? | Una medicina mi ha causato danni permanenti | Ho scoperto ora l'epatite presa con una trasfusione vecchia | Il vaccino Covid mi ha lasciato una paralisi | Entro quando si chiede l'indennizzo per i danni da vaccino?
+@ ar_medico_famiglia | salute | medico di base che non visita o rifiuta il certificato
++ Il medico che rifiuta senza motivo una visita urgente può commettere il reato di rifiuto di atti d'ufficio. {cp:328 per ragioni di giustizia o di sicurezza pubblica, o di ordine pubblico o di igiene e sanità, deve essere compiuto senza ritardo}
+> Per i casi non urgenti si scrive all'ASL e all'Ordine dei medici, e si può cambiare medico in ogni momento. Segna giorno, ora e che cosa ha risposto.
+? date delle richieste; risposte; conseguenze sulla salute
+~ Il medico di base non viene mai a casa | Il dottore si rifiuta di farmi il certificato di malattia | Non trovo un medico di famiglia nella mia zona | La guardia medica non è venuta | Il medico mi ha cancellato dai suoi pazienti | Il mio medico risponde solo per mail | Mia madre non può muoversi e il medico rifiuta la visita | Posso denunciare il medico che non è venuto?
+@ ar_privacy_ospedale | salute | notizie sulla salute date ad altri
++ I dati sulla salute non si possono far sapere ad altri senza il consenso o un motivo previsto dalla legge. {gdpr:9 dati relativi alla salute}
++ Il medico o l'infermiere che rivela un segreto senza giusta causa commette reato, punibile a querela. {cp:622 avendo notizia, per ragione del proprio stato o ufficio, o della propria professione o arte, di un segreto, lo rivela, senza giusta causa} {cp:622 a querela della persona offesa}
+> Si può fare reclamo al Garante della privacy, gratis per la segnalazione, e chiedere i danni.
+? chi ha parlato e a chi; prove; conseguenze
+~ L'infermiera ha detto a tutti che sono malato | Il datore ha saputo della mia diagnosi dall'ospedale | Il referto è stato mandato alla persona sbagliata | Il medico ha parlato con mio marito senza chiedermi | La farmacia ha detto ai vicini che medicine prendo | Il laboratorio ha dato i miei esami a un altro | Hanno pubblicato la lista dei malati | Il mio capo può sapere che malattia ho?
+@ ar_eredi_cartella_clinica | salute | cartella clinica di un parente morto
++ I diritti sui dati di chi è morto li può esercitare chi ha un interesse proprio, o ragioni di famiglia da proteggere. {privacy:2terdecies possono essere esercitati da chi ha un interesse proprio, o agisce a tutela dell'interessato, in qualità di suo mandatario, o per ragioni familiari meritevoli di protezione}
++ L'ospedale deve dare la documentazione entro sette giorni, salvo completarla entro trenta. {l24:4 entro sette giorni dalla presentazione della richiesta da parte degli interessati aventi diritto} {l24:4 entro il termine massimo di trenta giorni}
+> Scrivi alla direzione sanitaria con documento e certificato di morte o stato di famiglia.
+? ospedale; parentela; data del ricovero
+~ Voglio la cartella di mio padre morto in ospedale | L'ospedale non mi dà i documenti di mia madre perché è morta | Posso sapere di cosa è morto mio fratello? | Mi serve la cartella per capire se hanno sbagliato con papà | La clinica dice che serve il consenso di tutti gli eredi | Quanto tempo ha l'ospedale per darmi la cartella? | Sono la convivente, posso avere la sua cartella clinica? | Hanno perso la cartella di mio marito

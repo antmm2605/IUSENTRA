@@ -58,7 +58,7 @@ def test_template_builtin_include_master_senza_perdere_compilatore_legacy(tmp_pa
     assert stats["template_repository"] >= 700
 
 
-def test_catalogo_template_route_mostra_master_versionato(tmp_path: Path):
+def test_catalogo_nella_pagina_mostra_master_versionato(tmp_path: Path):
     cfg = {
         "TESTING": True,
         "AUTH_DB": str(tmp_path / "utenti.json"),
@@ -90,51 +90,23 @@ def test_catalogo_template_route_mostra_master_versionato(tmp_path: Path):
 
     with app.test_client() as client:
         client.post("/login", data={"username": "avvocato", "password": "Avv12345!"})
-        response = client.get("/template-atti/catalogo?_legacy=1")
+        response = client.get("/api/v1/ui/template-atti/catalogo")
 
     assert response.status_code == 200
-    html = response.get_data(as_text=True)
-    assert "Suite professionale completa" in html
-    assert "192 modelli operativi funzionanti" in html
-    assert "420 modelli del catalogo professionale" in html
-    assert "22 moduli professionali" in html
-    assert "7 canali telematici" in html
-    assert "Redazione guidata" in html
-    assert "Controlli deposito" in html
-    assert "Pre-verifica governata" in html
-    assert "Master professionale" not in html
-    assert 'id="viewMasterCatalog"' not in html
-    assert 'data-master-card="true"' not in html
-    assert html.count('class="cat-card cat-template-card"') == 612
-    assert "STR_DIFF_001" in html
-    assert "CIV_CIT_001" in html
-    assert "/template-atti/compila/STR_DIFF_001" in html
-    assert "/template-atti/compila/CIV_CIT_001" in html
-    assert "/template-atti/CIV_ORD_001/usa" not in html
-    for codice in [
-        "CIV_ORD_001",
-        "GDP_001",
-        "MON_001",
-        "FAM_001",
-        "VGS_001",
-        "LOC_001",
-        "PEN_001",
-        "TRI_001",
-        "AMM_001",
-        "STD_001",
-        "STD_002",
-        "STD_003",
-    ]:
-        assert codice in html
-    assert "Redigi atto" in html
-    assert "Controlli deposito" in html
-    assert "Riferimenti normativi" in html
-    assert "PST_GDP" in html
-    assert "PST / Procedure concorsuali" in html
-    assert 'data-catalog-filter="materia"' in html
-    assert 'data-catalog-filter="portale_deposito"' in html
-    assert 'data-catalog-filter="categoria_suite"' in html
-    assert 'data-catalog-filter="richiede_pdfa"' in html
+    dati = response.get_json()
+    voci = {voce["id"]: voce for voce in dati["records"] if voce["kind"] == "catalogo"}
+    misure = {misura["id"]: misura["value"] for misura in dati["metrics"]}
+    assert misure["catalogo"] == len(voci) == 612
+    assert misure["revisione"] == 0 and misure["scostamento"] == 0
+    assert {
+        "CIV_ORD_001", "GDP_001", "MON_001", "FAM_001", "VGS_001", "LOC_001", "PEN_001",
+        "TRI_001", "AMM_001", "STD_001", "STD_002", "STD_003",
+    } <= set(voci)
+    indirizzi = {voce["href"] for voce in voci.values()}
+    assert {"/template-atti/compila/STR_DIFF_001", "/template-atti/compila/CIV_CIT_001"} <= indirizzi
+    assert all(voce["channel"] for voce in voci.values())
+    # La scheda di compilazione accompagna i 420 modelli professionali; gli altri 192 hanno il compilatore.
+    assert sum(bool(voce["compilationGuideAvailable"]) for voce in voci.values()) == 420
 
 
 def test_catalogo_master_stats_espone_file_e_gruppi():

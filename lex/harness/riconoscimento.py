@@ -1,19 +1,21 @@
 """Varianti del riconoscimento dello strumento (quale regola di Lex risponde alla domanda), tutte con la stessa interfaccia.
 
 ``fattispecie.scegli(c, f, variante=…)`` e ``fattispecie.scegli_scelta`` scelgono la variante: argomento, altrimenti la
-variabile LEX_RICONOSCIMENTO, altrimenti «S» (che torna a «R» se l'indice dei vicini non c'è). Ogni variante restituisce una ``Scelta``: la regola, oppure le 2-3 scelte
+variabile LEX_RICONOSCIMENTO, altrimenti «R». Ogni variante restituisce una ``Scelta``: la regola, oppure le 2-3 scelte
 fra cui l'avvocato deve indicare quella giusta (precisazione). Norme, termini e testo della risposta restano sempre delle
 regole deterministiche: le varianti decidono solo quale regola applicare. Se un servizio esterno (modello, embedding) non
 risponde, ogni variante torna alle sole regole.
 
-- R: solo regole (riconoscimento a parole chiave e punteggi di fattispecie/).
+- R (predefinita): solo regole (riconoscimento a parole chiave e punteggi di fattispecie/). La seconda lettura la dà il modello
+  di decisione (decisione.py, conferma.py), che conosce tutte le voci. Misura del 27/12/2026: sulle 632 domande da avvocato
+  delle prove lo strumento giusto è il primo 618 volte con R e 430 con S; sulle 849 storie mai viste le due si equivalgono.
 - M: solo il classificatore addestrato (classificatore.py), con decodifica vincolata sugli id e i lati del catalogo.
 - C: prima le regole; M dove tacciono o sono incerte; in disaccordo su strumenti diversi, precisazione.
 - F: vicini più prossimi con embeddinggemma sugli esempi etichettati (vicini.py), voto pesato e soglia di confidenza.
 - W: schede di istituto (wiki.py): embedding con più vettori per scheda e BM25; dall'istituto alle regole collegate.
 - E: le regole e F propongono i primi 5 candidati; M sceglie solo fra quelli, con decodifica vincolata.
 - WM: W propone le prime 5 schede con il testo breve; M sceglie solo fra le loro regole e indica il lato.
-- S (predefinita): F come primo segnale, con le regole di sicurezza: coppie di rimedi gemelli → si chiede sempre;
+- S (predefinita fino al 27/12/2026): F come primo segnale, con le regole di sicurezza: coppie di rimedi gemelli → si chiede sempre;
   domande vaghe → precisazione fra 2-3 scelte o richiesta dei fatti; R conferma F o, in disaccordo, si chiede; W ordina
   soltanto le scelte da proporre. Senza indice dei vicini: R.
 - G: voto fra R, M, F, W e WM; se concordano si usa il risultato, se discordano Lex chiede fra le 2-3 scelte.
@@ -33,9 +35,9 @@ from .fatti import Fatti
 
 _log = logging.getLogger(__name__)
 VARIANTI: dict[str, Callable] = {}
-# Modalità predefinita dell'harness: S (vicini come primo segnale, con le regole di sicurezza). Senza l'indice dei vicini
-# o senza il servizio di embedding S torna da sola alle sole regole (R).
-PREDEFINITA = "S"
+# Modalità predefinita dell'harness: le regole, che il modello di decisione conferma, corregge o mette in dubbio
+# (conferma.py). Fino al 27/12/2026 era S (vicini come primo segnale), che resta disponibile con LEX_RICONOSCIMENTO.
+PREDEFINITA = "R"
 
 
 def variante(nome: str):
@@ -703,6 +705,12 @@ def _sicura_vicini(c: Comprensione, f: Fatti, punteggi):
     quote = esito.quote or (1.0,) * len(esito.candidati)
     primi = [x for k, (x, q) in enumerate(zip(esito.candidati, quote)) if k < QUANTI_VICINI and q >= QUOTA_VICINO and x in per_nome]
     sempre = os.environ.get("LEX_SICURA_GEMELLI", "").strip().lower() == "sempre"
+    if (r_nome and not vicini.conosce(r_nome) and regole_sicure(punteggi, dalle_regole)
+            and not esclusa_dal_testo(r_nome, f.testo)):
+        # 0. Lo strumento delle regole non ha esempi nell'indice (regola aggiunta dopo la sua costruzione): i vicini non
+        # possono né votarlo né smentirlo, e nemmeno dire che la domanda è vaga. Con il segnale sicuro delle regole decide
+        # la regola, come senza indice (prove del 25 e 26/12/2026: animali in condominio, danno da provvedimento).
+        return Scelta(dalle_regole, (), "regole: strumento non presente nell'indice dei vicini", conf)
     # Ogni domanda di precisazione usa i pesi dei vicini (due scelte invece di tre) e, se il testo esclude delle scelte,
     # le completa con gli altri vicini e con le altre regole riconosciute.
     chiedi = partial(_chiedi_fra, pesi=_pesi_dei_vicini(esito), riserve=(*esito.candidati, *_candidati_regole(punteggi)))
@@ -735,14 +743,12 @@ def _sicura_vicini(c: Comprensione, f: Fatti, punteggi):
                 and not esclusa_dal_testo(r_nome, f.testo)):
             return Scelta(dalle_regole, (), "nome dell'istituto+regole", conf)
         altre = vicine or [x for x, s in nomi[1:] if s >= SOGLIA_GEMELLO_NOMINATO and not equivalenti(x, nomi[0][0])]
-        if (not sempre and os.environ.get("LEX_SICURA_NOME_SCRITTO", "1").strip() != "0"
-                and re.search(r"^(?:spiegami|spiega|illustrami|cos e|che cos e|cosa e|in cosa consiste|come funziona)\b",
-                              piano(f.testo))):
-            # «Spiegami il rinvio pregiudiziale»: chi chiede di spiegare un istituto scritto non sceglie un rimedio
-            # per un caso; si risponde con quell'istituto. Le domande brevi che lo nominano soltanto («Messa alla
-            # prova.») restano alle scelte (DECIDE_BREVI, misura del valutatore del 28/11).
-            from .nomi_espliciti import scelta_dal_nome
+        from .nomi_espliciti import domanda_sull_istituto, scelta_dal_nome
 
+        if (not sempre and os.environ.get("LEX_SICURA_NOME_SCRITTO", "1").strip() != "0"
+                and domanda_sull_istituto(f.testo)):
+            # Le domande brevi che nominano soltanto l'istituto («Messa alla prova.») restano alle scelte
+            # (DECIDE_BREVI, misura del valutatore del 28/11).
             scritto = scelta_dal_nome([r_nome, nomi[0][0], *altre, *(x for x, _ in nomi[1:3])], f.testo)
             if scritto is not None and scritto in per_nome and not esclusa_dal_testo(scritto, f.testo):
                 if dalle_regole and equivalenti(dalle_regole[0], scritto):
@@ -835,11 +841,6 @@ def _sicura_vicini(c: Comprensione, f: Fatti, punteggi):
         return Scelta(dalle_regole, (), "vicini+regole", conf)
     if r_nome:
         # 3. Regole e primo vicino diversi.
-        if not vicini.conosce(r_nome) and regole_sicure(punteggi, dalle_regole) and not esclusa_dal_testo(r_nome, f.testo):
-            # 3-bis. Lo strumento delle regole non ha esempi nell'indice (regola aggiunta dopo la sua costruzione): i
-            # vicini non possono smentirlo. Con il segnale sicuro delle regole decide la regola, come senza indice
-            # (prova a voce del 25/12/2026: animali in condominio, art. 1138 c.c.).
-            return Scelta(dalle_regole, (), "regole: strumento non presente nell'indice dei vicini", conf)
         confermata = (CONFERMA_FRA_I_VICINI and not sempre and not esito.alta and any(equivalenti(r_nome, x) for x in primi)
                       and regole_sicure(punteggi, dalle_regole) and p.get(primo, 0) == 0
                       and not gemelli_aperti(r_nome, [primo, *primi], stretto=True))

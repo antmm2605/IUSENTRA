@@ -1,0 +1,96 @@
+# Tasse e cartelle, primo lotto (26/12/2026). Dal 01/01/2027 i testi unici cambiano i numeri: li traduce vigenza_tributaria.
+@ ar_cartella_mai_ricevuta | tributi | cartella mai ricevuta e scoperta dopo
++ La cartella deve essere notificata: se non è arrivata nel modo giusto si può contestare insieme al primo atto che arriva dopo. {dlgs546:19 La mancata notificazione di atti autonomamente impugnabili, adottati precedentemente all'atto notificato, ne consente l'impugnazione unitamente a quest'ultimo}
++ Contro il solo estratto di ruolo si può fare ricorso solo se si prova un danno preciso, per esempio una gara persa o un pagamento bloccato. {dpr602:12 L'estratto di ruolo non è impugnabile}
+> Chiedi all'Agenzia Riscossione la copia delle notifiche: decidi dopo averle viste. Il termine per il ricorso è di sessanta giorni dal primo atto che ti arriva davvero.
+? estratto di ruolo; copie delle notifiche; atto ricevuto adesso
+~ Ho scoperto di avere cartelle che non mi sono mai arrivate | Dal sito risulta un debito di diecimila euro e non ne sapevo nulla | Mi hanno pignorato per una cartella mai vista | Hanno mandato la cartella al vecchio indirizzo | L'ha ritirata il portiere e non me l'ha data | Posso fare ricorso contro l'estratto di ruolo? | La cartella era stata mandata a un indirizzo PEC che non uso | Come so se ho debiti con il fisco?
+@ ar_cartella_ricorso | tributi | ricorso contro una cartella o un avviso
++ Il ricorso alla Corte di giustizia tributaria va fatto entro sessanta giorni da quando arriva l'atto. {dlgs546:21 Il ricorso deve essere proposto a pena di inammissibilità entro sessanta giorni dalla data di notificazione dell'atto impugnato}
++ Fino a tremila euro si può fare senza avvocato. {dlgs546:12 Per le controversie di valore fino a tremila euro le parti possono stare in giudizio senza assistenza tecnica}
++ Si può chiedere di sospendere il pagamento se c'è il rischio di un danno grave. {dlgs546:47 se dall'atto impugnato può derivargli un danno grave ed irreparabile, può chiedere alla} {dlgs546:47 la sospensione dell'esecuzione dell'atto stesso}
+> Il ricorso da solo non ferma il pagamento: la sospensione va chiesta. Ad agosto i termini si fermano.
+? atto con la data di arrivo; importo; motivi e prove
+~ Voglio contestare una cartella esattoriale | Quanto tempo ho per fare ricorso contro l'Agenzia delle Entrate? | La cartella chiede soldi che ho già pagato | Posso fare ricorso da solo per una cartella di mille euro? | A quale giudice ci si rivolge per le tasse? | Se faccio ricorso devo pagare lo stesso? | L'avviso è sbagliato e non mi ascoltano | Mi è scaduto il termine per il ricorso tributario
+@ ar_pignoramento_fisco | tributi | conto o stipendio bloccato dall'Agenzia Riscossione
++ La Riscossione può ordinare direttamente alla banca o al datore di versarle i soldi, senza passare dal giudice, entro sessanta giorni. {dpr602:72bis l'ordine al terzo di pagare il credito direttamente al concessionario} {dpr602:72bis giorni dalla notifica dell'atto di pignoramento}
++ Sullo stipendio c'è un limite: un decimo fino a duemilacinquecento euro, un settimo fino a cinquemila, un quinto oltre. {dpr602:72ter euro e in misura pari ad un settimo per importi superiori a} {dpr602:72ter in misura pari ad un decimo per importi fino a}
+> Chiedere subito le rate può sbloccare la situazione: dopo il pagamento della prima rata si può chiedere di fermare il pignoramento. Muoviti prima dei sessanta giorni.
+? atto di pignoramento; cartelle; stipendio; saldo del conto
+~ L'Agenzia Riscossione mi ha bloccato il conto | Mi tolgono i soldi dallo stipendio per vecchie tasse | La banca dice che c'è un pignoramento di Equitalia | Se chiedo la rateizzazione mi sbloccano il conto? | Mi hanno preso tutto quello che avevo in banca per le tasse | Possono pignorarmi la pensione per le cartelle? | Quanto possono trattenere dallo stipendio per il fisco? | Mi hanno pignorato l'affitto che ricevo
+@ ar_casa_equitalia | tributi | rischio di perdere la casa per debiti con il fisco
++ La Riscossione non può vendere l'unica casa in cui si abita, se non è di lusso. {dpr602:76 non dà corso all'espropriazione se l'unico immobile di proprietà del debitore, con esclusione delle abitazioni di lusso}
++ Negli altri casi può farlo solo se il debito supera centoventimila euro. {dpr602:76 può procedere all'espropriazione immobiliare se l'importo complessivo del credito per cui procede supera centoventimila euro}
+> Attenzione: può comunque mettere un'ipoteca, e gli altri creditori, come la banca, la casa possono venderla.
+? immobili di proprietà; residenza; importo del debito
+~ Ho debiti con le tasse, possono prendermi la casa? | L'Agenzia delle Entrate può vendere la mia prima casa? | Ho una casa sola e trentamila euro di cartelle | Mi hanno messo l'ipoteca sulla casa per le tasse | Ho due case e tanti debiti col fisco | La casa è a metà con mia moglie e io devo delle tasse | Se intesto la casa a mio figlio la salvo dalle tasse? | Equitalia può mandare all'asta il mio negozio?
+@ ar_controllo_formale | tributi | richiesta di documenti o avviso bonario dopo la dichiarazione
++ L'Agenzia controlla la dichiarazione e, se trova una differenza, prima di chiedere i soldi manda una comunicazione per chiarire. {dpr600:36bis l'esito della liquidazione è comunicato al contribuente o al sostituto d'imposta} {dpr600:36ter Il contribuente o il sostituto d'imposta è invitato, anche telefonicamente o in forma scritta o telematica, a fornire chiarimenti in ordine ai dati contenuti nella dichiarazione}
+> Rispondi entro il termine scritto, di solito sessanta giorni per pagare con la sanzione ridotta. Se è un errore loro, porta i documenti allo sportello o con il servizio online: si annulla senza causa.
+? comunicazione; dichiarazione; ricevute delle spese
+~ L'Agenzia vuole le ricevute delle spese mediche | Mi chiedono i documenti del mutuo di tre anni fa | È arrivato un avviso bonario | Ho perso gli scontrini che avevo messo nel 730 | Il fisco dice che ho pagato meno del dovuto | Il CAF ha sbagliato e ora paghiamo noi | Quanto tempo ho per rispondere all'Agenzia delle Entrate? | Mi hanno negato la detrazione per le spese di mio figlio
+@ ar_caf_errore | tributi | errore del CAF o del commercialista
++ Se il CAF mette un visto sbagliato nel 730 paga una somma pari al trenta per cento della tassa in più, salvo che il contribuente lo abbia ingannato; la tassa resta del contribuente. {dlgs241_1997:39 al 30 per cento della maggiore imposta riscontrata, sempre che il visto infedele non sia stato indotto dalla condotta dolosa o gravemente colposa del contribuente}
++ Il commercialista che sbaglia deve pagare i danni: sanzioni e interessi, non la tassa che era dovuta comunque. {cc:1176 Nell'adempimento delle obbligazioni inerenti all'esercizio di un'attività professionale, la diligenza deve valutarsi con riguardo alla natura dell'attività esercitata} {cc:1223 deve comprendere così la perdita subita dal creditore}
+> Scrivi subito al professionista e chiedi che avvisi la sua assicurazione, che è obbligatoria. Intanto rispondi al fisco nei termini.
+? incarico e ricevute; atto del fisco; documenti consegnati
+~ Il commercialista non ha mandato la mia dichiarazione | Il CAF ha sbagliato il 730 e devo pagare io | Il ragioniere ha dimenticato di versare l'IVA | Mi sono fidato del commercialista e ho preso una multa | Chi paga le sanzioni se ha sbagliato il consulente? | Il commercialista è sparito con i miei documenti | Ha usato i miei soldi delle tasse per altro | Il patronato ha sbagliato la domanda
+@ ar_imu_separati | tributi | IMU su casa di marito e moglie con residenze diverse
++ La casa in cui si abita e si ha la residenza non paga l'IMU, salvo quelle di lusso. {l160_2019:1 abitazione principale}
++ Dopo la sentenza della Corte costituzionale 209 del 2022 conta dove abita ciascuno: anche marito e moglie con residenze diverse possono avere due esenzioni, se ci vivono davvero. {cost:53 Tutti sono tenuti a concorrere alle spese pubbliche in ragione della loro capacità contributiva}
+> Il Comune controlla i consumi di luce e acqua: conserva le bollette. Se hai pagato quando non dovevi puoi chiedere il rimborso entro cinque anni.
+? residenze; bollette; anni pagati
+~ Mio marito ha la residenza in un'altra città, paghiamo l'IMU? | Il Comune dice che non abito nella mia casa | Mi chiedono l'IMU della prima casa di cinque anni fa | Lavoro fuori e la mia casa è vuota tutta la settimana | Ho la casa assegnata dal giudice, pago io l'IMU? | Si paga l'IMU sulla casa data in uso ai figli? | Mia madre è in casa di riposo, deve pagare l'IMU? | Posso riavere l'IMU che ho pagato per sbaglio?
+@ ar_imu_terreno_rudere | tributi | IMU su terreni, ruderi e case inagibili
++ Per le case inagibili e non usate si paga metà. {l160_2019:1 fabbricati dichiarati inagibili o inabitabili e di fatto non utilizzati}
++ Un terreno edificabile paga sul suo valore di mercato, anche se non ci si costruisce. {l160_2019:1 per area fabbricabile si intende l'area utilizzabile a scopo edificatorio}
+> Serve la dichiarazione al Comune con la perizia o l'autodichiarazione: senza, lo sconto spesso viene negato.
+? visura; perizia; destinazione urbanistica
+~ Pago l'IMU su un rudere senza tetto | Il Comune mi tassa un terreno dove non si può costruire | La casa ereditata è inabitabile, devo pagare l'IMU? | Il mio campo è diventato edificabile e l'IMU è altissima | Si paga l'IMU sui terreni agricoli? | Ho una stalla abbandonata e mi arriva la tassa | Come dimostro che la casa è inagibile? | Il valore del terreno secondo il Comune è esagerato
+@ ar_vendita_online_tasse | tributi | tasse su chi vende online o fa lavoretti
++ I lavoretti ogni tanto si possono fare senza partita IVA, ma i guadagni vanno messi nella dichiarazione dei redditi. {dpr917:67 i redditi derivanti da attività di lavoro autonomo non esercitate abitualmente}
++ Se l'attività è abituale serve la partita IVA. {dpr633:5 l'esercizio per professione abituale, ancorché non esclusiva, di qualsiasi attività di lavoro autonomo}
+> Vendere le proprie cose usate di solito non è tassato, perché non c'è guadagno. Le piattaforme comunicano le vendite al fisco: conserva le prove di quanto avevi pagato gli oggetti.
+? tipo di attività; quante volte; guadagni dell'anno
+~ Vendo vestiti usati su Vinted, devo pagare le tasse? | Faccio torte in casa e le vendo agli amici | Do ripetizioni, serve la partita IVA? | Guadagno qualcosa con i video su internet | Faccio lavoretti da imbianchino nel fine settimana | Vinted mi ha chiesto il codice fiscale | Quanto posso guadagnare senza partita IVA? | Affitto una stanza ogni tanto, come la dichiaro?
+@ ar_affitto_tasse | tributi | tasse sugli affitti, cedolare secca e contratto non registrato
++ Il contratto va registrato entro trenta giorni, e se è di casa e non è registrato è nullo. {l431:13 nel termine perentorio di trenta giorni} {l311:1 sono nulli se, ricorrendone i presupposti, non sono registrati}
++ Chi affitta una casa può scegliere la cedolare secca, una tassa fissa sull'affitto. {dlgs23_11:3 nella forma della cedolare secca}
+> Con la cedolare non si può chiedere l'aumento annuale. Se l'inquilino non paga, l'affitto non incassato non si tassa più dopo l'intimazione di sfratto.
+? contratto; ricevuta di registrazione; affitti incassati
+~ Meglio la cedolare o la tassazione normale per il mio appartamento affittato? | Non ho registrato il contratto di affitto | Devo pagare le tasse sugli affitti che non ho incassato? | L'inquilino non paga e il fisco vuole le tasse lo stesso | Ho affittato in nero e ho paura dei controlli | Quanto si paga di tasse su un affitto? | Affitto a turisti, che percentuale pago? | L'inquilino mi minaccia di denunciare il nero
+@ ar_regali_fisco | tributi | bonifici e regali fra parenti e controlli del fisco
++ I regali fra genitori e figli non pagano imposta fino a un milione di euro per ciascuno. {dlgs346:56 per ciascun beneficiario, 1.000.000 di euro: 4 per cento}
++ Il fisco può però chiedere da dove vengono i soldi entrati sul conto: sui conti vale la presunzione che siano guadagni, se non si spiega. {dpr600:32 sono posti a base delle rettifiche}
+> Scrivi sempre una causale chiara nel bonifico, per esempio «regalo a mio figlio per la casa», e conserva la prova di chi ha dato i soldi.
+? bonifici e causali; parentela; importi
+~ Mio padre mi regala cinquantamila euro, paghiamo le tasse? | Il fisco controlla i bonifici fra parenti? | Mi chiedono da dove vengono i soldi sul conto | Ho versato contanti in banca e mi hanno fatto domande | Posso aiutare mia figlia a comprare casa senza problemi? | Che causale metto per un regalo in denaro? | Ho ricevuto un prestito da mio fratello, devo dichiararlo? | L'Agenzia mi contesta dei versamenti di anni fa
+@ ar_redditometro | tributi | spese più alte del reddito dichiarato
++ Il fisco può ricostruire il reddito dalle spese solo se supera di almeno un quinto quello dichiarato e di almeno dieci volte l'assegno sociale di un anno; prima deve chiamare il contribuente. {dpr600:38 ecceda di almeno un quinto quello dichiarato e, comunque, di almeno dieci volte l'importo corrispondente all'assegno sociale annuo} {dpr600:38 ha l'obbligo di invitare il contribuente a comparire}
++ Si può provare che i soldi venivano da risparmi, regali o altri redditi già tassati. {dpr600:38 il finanziamento delle spese è avvenuto con redditi diversi da quelli posseduti nello stesso periodo di imposta}
+> Presentati all'invito con estratti conto e documenti: chi non va perde un'occasione importante.
+? spese contestate; estratti conto; redditi della famiglia
+~ Ho comprato una macchina cara e il fisco vuole spiegazioni | Dicono che spendo più di quanto guadagno | Mi hanno convocato all'Agenzia per la barca | La casa l'hanno pagata i miei genitori ma mi controllano | Dichiaro poco ma vivo con i risparmi | Mi contestano le spese dei viaggi | Come dimostro che i soldi erano di mia moglie? | Cos'è il redditometro?
+@ ar_soldi_estero | tributi | soldi o case all'estero
++ Chi vive in Italia deve dichiarare ogni anno i conti, gli investimenti e le case all'estero. {dl167_1990:4 devono indicarli nella dichiarazione annuale dei redditi}
++ Chi non lo fa rischia una sanzione dal tre al quindici per cento, il doppio per i Paesi a fiscalità privilegiata. {dl167_1990:5 dal 3 al 15 per cento dell'ammontare degli importi non dichiarati}
+> Si può ancora rimediare con il ravvedimento, se non è già partito un controllo. I Paesi si scambiano i dati dei conti in automatico.
+? Paese; valore; da quando; dichiarazioni presentate
+~ Ho un conto in Svizzera mai dichiarato | Ho ereditato una casa in Romania, devo dichiararla? | Ho un conto online tedesco, lo devo dire al fisco? | Mi è arrivata una lettera per il conto estero | Ho lavorato in Francia e ho lasciato i soldi là | Ho delle criptovalute, vanno dichiarate? | Mio padre aveva soldi all'estero e ora sono miei | Che cos'è il quadro RW?
+@ ar_lavoro_estero_tasse | tributi | lavorare all'estero e pagare le tasse
++ Paga le tasse in Italia su tutto chi ci vive per la maggior parte dell'anno, o ha qui la residenza, la casa o la famiglia. {dpr917:2 per la maggior parte del periodo di imposta} {dpr917:3 per i residenti da tutti i redditi posseduti}
++ Le tasse già pagate all'estero si tolgono da quelle italiane. {dpr917:165 le imposte ivi pagate a titolo definitivo su tali redditi sono ammesse in detrazione dall'imposta netta dovuta}
+> Chi si trasferisce davvero deve iscriversi all'AIRE. Per i lavoratori di confine e i Paesi con un accordo ci sono regole speciali: controlla l'accordo.
+? Paese; giorni passati in Italia; famiglia; iscrizione AIRE
+~ Lavoro in Germania, devo pagare le tasse anche in Italia? | Mi sono trasferito a Londra ma non mi sono iscritto all'AIRE | Lavoro in Svizzera e vivo a Como | Sto sei mesi in Italia e sei in Spagna | L'Agenzia mi chiede le tasse sullo stipendio preso in Francia | Lavoro da casa per una ditta americana | Mia moglie vive in Italia e io all'estero, dove pago? | Torno in Italia dopo dieci anni, c'è uno sconto sulle tasse?
+@ ar_detrazione_figli | tributi | familiari a carico
++ Un familiare è a carico se guadagna meno di duemilaottocentoquaranta euro e cinquantuno l'anno; per i figli fino a ventiquattro anni il limite è quattromila. {dpr917:12 non superiore a 2.840,51 euro} {dpr917:12 è elevato a 4.000 euro}
+> Per i figli sotto i ventuno anni c'è l'assegno unico al posto della detrazione. Le spese di scuola, mediche e di sport dei figli a carico si possono ancora detrarre.
+? redditi del familiare; età; spese
+~ Mio figlio ha lavorato d'estate, è ancora a carico? | Posso mettere a carico mia madre? | Chi detrae i figli se siamo separati? | Mia moglie guadagna tremila euro l'anno, è a mio carico? | Il mio ex mette i figli a carico al cento per cento | Quanto può guadagnare un figlio per restare a carico? | Mio fratello disabile vive con me, è a carico? | Ho perso la detrazione perché mio figlio ha superato il limite
+@ ar_eredi_debiti_fisco | tributi | tasse e multe di una persona morta
++ Gli eredi rispondono delle tasse del defunto, ma le sanzioni non passano a loro. {dpr600:65 Gli eredi rispondono in solido delle obbligazioni tributarie il cui presupposto si è verificato anteriormente alla morte del dante causa} {dlgs472:8 L'obbligazione al pagamento della sanzione non si trasmette agli eredi}
++ Lo stesso vale per le multe stradali. {dlgs285:199 L'obbligazione di pagamento a titolo di sanzione amministrativa pecuniaria non si trasmette agli eredi}
+> Scrivi all'ufficio con il certificato di morte e chiedi di togliere le sanzioni. Chi rinuncia all'eredità non paga nulla.
+? certificato di morte; atti ricevuti; accettazione o rinuncia
+~ Mi arrivano le cartelle di mio padre morto | Le multe di mia madre defunta le devo pagare io? | L'Agenzia vuole da noi le tasse del nonno | Mio marito è morto e aveva debiti con il fisco | Devo fare la dichiarazione dei redditi di chi è morto? | Le sanzioni di mio padre passano a me? | Ho rinunciato all'eredità ma le cartelle continuano ad arrivare | Il rimborso del 730 di mia madre morta a chi va?

@@ -1,0 +1,187 @@
+ass_non_paga: L'assicurazione non mi liquida il danno | La compagnia rifiuta di pagarmi il furto della macchina | La polizza dice che il mio caso non è coperto
+ban_conto_svuotato: Mi hanno rubato i soldi dal conto con un SMS falso | Ho dato i codici a un finto operatore della banca | Mi hanno clonato la carta e speso duemila euro | Trovo prelievi al bancomat che non ho fatto
+ban_fideiussione: Ho firmato come garante per mio cognato | Mio fratello non paga il prestito e la banca chiede a me | Mio marito mi ha fatto firmare una garanzia per la sua ditta | Come esco da una fideiussione?
+ban_interessi_su_interessi: La banca mi fa pagare interessi sugli interessi
+ban_interessi_usurari: Il tasso del mio prestito è altissimo | Mi chiedono interessi da strozzini | Il finanziamento supera la soglia di usura?
+ban_mutuo_non_pagato: Non riesco più a pagare la rata della casa | Ho saltato quattro rate del mutuo, che fa la banca?
+con_annullamento: Mi hanno ingannato per farmi firmare | Ho sbagliato a firmare, posso annullare il contratto?
+con_diffida: Come si scrive una messa in mora? | Voglio mandare una lettera ufficiale a chi non rispetta il contratto
+con_donazione: Voglio regalare la casa a mio figlio | Serve il notaio per donare dei soldi? | Una donazione si può impugnare?
+con_firma_estorta: Mi hanno costretto a firmare con le minacce | Ho firmato perché avevo paura
+con_minorenne: Mio figlio di sedici anni ha firmato un abbonamento | La ragazzina ha comprato un telefono a rate, vale? | Il bambino ha fatto acquisti nel gioco con la mia carta di credito | Mia figlia ha ordinato roba su internet senza dirmelo
+con_nullo_o_annullabile: Che differenza c'è fra nullo e annullabile? | Quando un contratto non vale niente?
+con_penale: Se recedo mi chiedono una penale enorme | Il contratto prevede una penale per il ritardo
+con_procura: Mio padre vuole che firmi io al posto suo dal notaio | Come si revoca una procura?
+cons_bolletta: Mi è arrivata una bolletta esagerata del gas | Il contatore è rotto e mi fanno pagare troppo | Conguaglio di tremila euro per la luce
+cons_clausola_vessatoria: Nel contratto c'è una clausola scritta in piccolo | Una condizione troppo sbilanciata per il cliente vale?
+cons_prodotto_difettoso: Il frigorifero nuovo non funziona e non me lo cambiano | Ho preso un'auto usata e dopo un mese il motore è andato | Il telefono si è rotto dopo un anno, ho la garanzia? | Le scarpe si sono scollate e il negozio non vuole saperne
+cons_volo: L'aereo è partito con cinque ore di ritardo | Mi hanno cancellato il volo la mattina stessa | La compagnia aerea non mi ha fatto salire
+obb_cessione_credito: Una società che non conosco dice che ora devo pagare lei | La banca ha venduto il mio debito | Mi scrive una finanziaria che ha acquistato il mio prestito
+obb_interessi_mora: Il cliente paga in ritardo, posso chiedere gli interessi? | Che interessi si applicano fra imprese?
+obb_prescrizione_debito: Mi chiedono un debito di dodici anni fa | Dopo quanto tempo un debito non si paga più? | La finanziaria pretende una rata vecchissima
+obb_prescrizione_decadenza: Che differenza c'è fra prescrizione e decadenza?
+obb_recupero_credito: Un cliente non mi salda le fatture | Ho fatto un lavoro e non mi hanno pagato | Come mi faccio dare i soldi che mi devono? | Ho una ditta individuale e avanzo dei soldi da un committente
+obb_revocatoria: Il debitore ha regalato la casa alla moglie per non pagare | Chi mi deve i soldi sta vendendo tutto
+obb_solidale: Siamo in due a dover pagare e chiedono tutto a me | L'altro inquilino è sparito e devo pagare io la sua quota | Eravamo soci e il creditore pretende l'intera somma solo da me
+rc_auto_non_assicurata: Mi ha investito uno senza assicurazione | Chi mi ha tamponato è scappato, chi mi paga? | Un pirata della strada mi ha distrutto la macchina
+rc_buca_stradale: Sono inciampato in un tombino sporgente | Sono finito in una buca con lo scooter | Il marciapiede era rotto e mi sono fratturato il polso
+rc_danni_animali: Il cane del vicino mi ha morso | Il mio cane ha fatto cadere un ciclista | Il gatto di qualcuno mi ha graffiato la macchina
+rc_danno_biologico: Come si calcola il danno alla salute? | Quanto valgono i punti di invalidità dopo un incidente?
+rc_danno_del_figlio: Mio figlio ha rotto il vetro del vicino con il pallone | Mia figlia ha spinto una compagna che si è fatta male | Il ragazzo ha rigato un'auto, pago io?
+rc_errore_medico: Mi hanno operato male | Il chirurgo mi ha lasciato una garza dentro | Dopo l'intervento non muovo più il piede | Il dentista mi ha rovinato un dente sano | Mi hanno dato la diagnosi sbagliata e il tumore è avanzato
+rc_responsabilita_sanitaria: Mio padre è morto in ospedale per un errore | Vogliamo citare la struttura sanitaria per malpractice
+rc_errore_professionista: Il mio avvocato ha perso i termini | Il commercialista ha sbagliato la dichiarazione e ho preso la multa | L'ingegnere ha fatto male i calcoli | Il notaio non ha controllato l'ipoteca
+rc_sinistro: Ho avuto un incidente e l'altro dice che ho torto | Mi hanno tamponato al semaforo | Uno ha saltato lo stop e mi ha preso in pieno | Come chiedo i danni dell'incidente?
+rc_sinistro_termini: Quanto tempo ho per chiedere i danni di un incidente? | L'incidente è di tre anni fa, è tardi?
+vt_acquisto_online: Ho comprato un vestito su internet e non mi piace | Quanti giorni ho per restituire un acquisto online?
+vt_agenzia: Sono agente di commercio e mi hanno disdetto il mandato | L'azienda non mi paga le provvigioni
+vt_appalto: Entro quando denuncio i difetti dei lavori? | L'impresa chiede più soldi per lavori extra
+vt_assegno: Mi hanno dato un assegno scoperto | L'assegno del cliente è tornato indietro senza fondi | Che succede se emetto un assegno senza soldi sul conto?
+vt_buona_fede: Avevamo un accordo quasi fatto e si sono ritirati all'ultimo | Hanno interrotto le trattative senza motivo
+vt_clausola_risolutiva: Il contratto dice che se non pago si scioglie da solo
+vt_colpa_concorso: L'incidente è colpa di tutti e due | Non avevo la cintura, mi riducono il risarcimento?
+vt_compensazione: Lui deve dei soldi a me e io a lui, possiamo pareggiare?
+vt_danno_emergente: Per colpa loro ho perso guadagni, posso chiederli? | Che cos'è il lucro cessante?
+vt_danno_morale: Posso chiedere i danni morali? | Ho sofferto tanto, vale qualcosa in soldi?
+vt_eccessiva_onerosita: I prezzi sono raddoppiati e non riesco a rispettare il contratto
+vt_eccezione_inadempimento: Se loro non consegnano posso non pagare?
+vt_impossibilita: Il fornitore dice che è forza maggiore | Il concerto è saltato, mi restituiscono i soldi?
+vt_indebito: Ho pagato due volte la stessa fattura | Ho fatto un bonifico alla persona sbagliata | Mi hanno accreditato soldi per errore
+vt_interessi: Quanto sono gli interessi legali?
+vt_leasing_franchising: Non riesco a pagare il leasing del furgone | Ho aperto un negozio in franchising e voglio uscirne
+vt_mandato: Ho incaricato una persona di vendere per me | Che cos'è il mandato?
+vt_mutuo_estinzione: Voglio chiudere prima il mutuo, pago una penale?
+vt_privilegi_pegno: Chi viene pagato per primo fra i creditori? | Che cos'è il pegno?
+vt_recesso: Posso uscire da un contratto quando voglio?
+vt_remissione_novazione: Il creditore mi ha detto che lascia perdere, vale? | Mio figlio si accolla il mio debito
+vt_responsabilita: Che differenza c'è fra responsabilità contrattuale ed extracontrattuale?
+vt_revocatoria: Che cos'è l'azione revocatoria?
+vt_risarcimento_diretto: Chiedo i danni alla mia assicurazione o a quella dell'altro?
+vt_risoluzione: L'altra parte non rispetta il contratto, posso scioglierlo?
+vt_simulazione: Abbiamo scritto un prezzo diverso da quello vero | La vendita era finta
+vt_transazione: Ci siamo messi d'accordo per chiudere la lite, serve uno scritto?
+vt_vessatorie: Quali clausole sono vessatorie?
+vb_compenso_professionista: L'avvocato mi ha presentato una parcella altissima | Il geometra vuole essere pagato ma non avevamo un preventivo
+vb_condizione: Compro solo se la banca mi dà il mutuo, come lo scrivo?
+vb_credito_consumo: Voglio estinguere in anticipo un finanziamento | Ho un prestito a rate per la cucina
+vb_esecuzione_specifica: Il venditore non vuole fare il rogito, il giudice può farlo al posto suo?
+vb_gestione_affari: Ho pagato io le riparazioni urgenti del vicino assente
+vb_interpretazione: Il contratto è scritto male e ognuno lo legge a modo suo
+vb_mora_creditore: Voglio pagare ma il creditore non accetta i soldi
+vb_obbligazione_naturale: Ho perso a carte e mi chiedono i soldi | Ho pagato un debito prescritto, posso riaverlo?
+vb_prescrizioni_presuntive: L'idraulico mi chiede un conto di tre anni fa che ho già pagato
+vb_rappresentanza: Uno ha firmato a nome mio senza permesso | Compro per persona da nominare
+vb_requisiti_contratto: Un accordo a voce è valido? | Cosa serve perché un contratto sia valido?
+vb_rescissione: Ero disperato e ho venduto a metà prezzo
+vb_ricognizione_debito: Ho firmato una carta in cui dico che gli devo dei soldi
+vb_ritenzione_commissorio: Se non pago si tiene la casa, è valido l'accordo? | Il falegname può tenersi il mobile finché non pago?
+vb_surrogatoria: Il mio debitore non riscuote i suoi crediti
+vb_surrogazione: Vorrei spostare il mutuo in un'altra banca
+vb_titoli_credito: Ho firmato delle cambiali | Mi hanno protestato una cambiale
+vb_trascrizione: Hanno venduto la stessa casa a due persone | A che serve trascrivere un atto?
+vb_vendita: Che garanzie deve dare chi vende? | Ho venduto l'auto a rate e non finisce di pagare
+vb_vizi_consenso: Che cosa sono errore, violenza e dolo nel contratto?
+vq_albergo_diverso: La casa vacanze non era come nelle foto | In albergo mancavano la piscina e l'aria condizionata
+vq_animale_malato: Il cucciolo dell'allevamento era già malato | Ho preso un gattino e dopo una settimana stava malissimo
+vq_autentica_firma: Dove si autentica una firma?
+vq_causa_piccola: Mi devono trecento euro, vale la pena fare causa?
+vq_cinghiale: Un capriolo mi è saltato davanti alla macchina | Ho preso un cinghiale con l'auto, chi paga?
+vq_consegna_mancata: Ho pagato un mobile e non è mai arrivato | Il negozio online non spedisce e non risponde | L'artigiano ha preso l'anticipo ed è sparito
+vq_conto_cointestato: Il mio ex ha prelevato tutto dal conto in comune | Il conto è mio e di mia madre, chi può prendere i soldi?
+vq_debito_a_voce: Ho prestato soldi a un amico senza scrivere nulla | Mio cognato nega che gli ho dato cinquemila euro
+vq_registra_contratto: Dobbiamo registrare la scrittura privata?
+vq_trasloco: I traslocatori mi hanno perso due scatoloni | Durante il trasloco si è spaccata la credenza
+vs_artigiano_danni: L'elettricista mi ha bruciato il televisore | L'idraulico ha rotto le piastrelle
+vs_chiamate_recupero: Mi chiamano dieci volte al giorno per un debito | Il recupero crediti telefona anche a mia madre
+vs_comprato_rubato: Ho comprato una bici ed era rubata | Mi hanno venduto un telefono di provenienza furtiva
+vs_conto_bloccato: La banca mi ha congelato il conto | Non riesco a prelevare perché il conto è bloccato
+vs_contratto_mai_chiesto: Mi hanno cambiato gestore della luce senza che lo chiedessi | Pago un servizio telefonico che non ho attivato
+vs_corso_ingannevole: Mi hanno venduto un corso promettendo un lavoro che non esiste | Il prodotto dimagrante era una bufala
+vs_cosa_affidata: La lavanderia mi ha rovinato il cappotto | Ho lasciato l'auto al parcheggio custodito e l'hanno graffiata
+vs_disdetta_telefono: Voglio disdire internet e mi chiedono soldi | Il gestore telefonico non accetta la mia disdetta
+vs_evitare_causa: C'è un modo per non andare in tribunale? | Vorrei risolvere la lite senza avvocati
+vs_finanziamento_collegato: Pago le rate di un corso che non fanno più | Il dentista ha chiuso e io ho ancora il finanziamento
+vs_firma_spid: Un contratto firmato con lo SPID vale? | La firma sul tablet è valida?
+vs_foglio_in_bianco: Ho firmato un foglio bianco e lo hanno riempito dopo
+vs_investimenti_banca: La banca mi ha fatto comprare azioni che non valgono più niente | Il consulente mi ha fatto perdere i risparmi
+vs_km_truccati: L'auto usata aveva molti più chilometri | Mi hanno venduto una macchina col contachilometri scalato
+vs_meccanico_trattiene: Il meccanico non mi ridà la macchina finché non pago | L'orologiaio non mi restituisce l'orologio
+vs_non_letto: Ho firmato senza leggere | Non sapevo cosa stavo firmando
+vs_porta_a_porta: Un venditore è venuto a casa e mi ha fatto firmare | Mi hanno fermata in strada per un abbonamento
+vs_prestito_mai_chiesto: Risulta un finanziamento a mio nome che non ho mai chiesto | Mi chiedono rate per un prestito fatto da un altro coi miei dati
+vs_preventivo_superato: Il conto finale è il doppio del preventivo | Il carrozziere vuole più di quanto pattuito
+vs_prodotto_pericoloso: Il monopattino si è spezzato e sono caduto | La batteria è esplosa e mi ha ustionato
+vs_servizio_sbagliato: L'estetista mi ha bruciato la pelle | La tinta mi ha rovinato i capelli | Il tecnico ha aggiustato la caldaia ma non va lo stesso
+vs_viaggio_annullato: L'agenzia ha cancellato la crociera | Il tour operator mi dà un voucher invece dei soldi
+vs_caduta_autobus: L'autobus ha frenato e sono caduta | Mi sono fatto male scendendo dal tram
+vs_incidente_con_feriti: Nell'incidente si è fatto male il passeggero | Ho investito un ragazzo in motorino e ora che succede?
+vw_abbonamento: Ho disdetto la pay tv ma continuano a prendermi i soldi | Mi sono trasferita e la palestra non mi lascia andare via | Vorrei chiudere l'abbonamento annuale prima
+vw_acconto_ripensamento: Ho dato un acconto e non voglio più comprare | Il venditore dell'auto ha preso l'anticipo e l'ha data a un altro
+vw_cartella_clinica: L'ospedale non mi dà la cartella clinica
+vw_cattivi_pagatori: Sono segnalato e nessuno mi fa un prestito | Come esco dal CRIF?
+vw_consenso_informato: Mi hanno operato senza spiegarmi i rischi
+vw_mutuo_rifiutato: La banca non mi concede il mutuo e non dice perché
+vw_pacco_perso: Il pacco risulta consegnato ma non ce l'ho | Il corriere ha lasciato la scatola a uno sconosciuto | È arrivato tutto rotto
+vw_reso_negozio: Posso cambiare un regalo comprato in negozio? | Il negozio non accetta il reso
+vy_class_action: Siamo in tanti con lo stesso problema, possiamo fare causa insieme?
+vy_marchio_altrui: Posso usare il logo di un'altra ditta sul mio sito?
+vy_mora: Quando un debitore è in mora?
+vy_non_pago: Che cosa rischio se non pago un debito? | Se non pago le rate mi portano via la casa?
+vy_offerta_assicurazione: L'assicurazione mi offre pochissimo | Accetto i soldi della compagnia o vado in causa?
+vz_bagaglio: La valigia non è arrivata all'aeroporto | Mi hanno rotto il bagaglio
+vz_banca_chiude_conto: La mia banca ha deciso di chiudermi il conto | Ho ricevuto una lettera della banca che recede dal conto corrente | Possono chiudermi il conto da un giorno all'altro?
+vz_distacco_utenze: Mi hanno staccato la luce | Il condominio mi ha chiuso l'acqua | Vogliono tagliarmi il gas perché sono in ritardo
+vz_infortunio_scuola: Mia figlia è caduta all'asilo e si è rotta un dente | Il bambino si è fratturato il polso nella palestra della scuola | Durante la ricreazione mio figlio si è fatto male e la maestra non c'era
+vz_modulo_blu: Ho firmato il CID ma non è andata così | Come si compila la constatazione amichevole?
+vz_perdita_chance: Per colpa loro ho perso una possibilità importante
+vz_riservatezza: Vorrei far firmare un accordo di segretezza
+vz_vacanza_rovinata: Il viaggio di nozze è stato un disastro | Tutta la vacanza rovinata per colpa dell'agenzia
+imp_crisi: La mia azienda non riesce più a pagare i fornitori | Ho una ditta piena di debiti, che posso fare?
+imp_insinuazione_passivo: La ditta che mi doveva soldi è fallita | Come mi inserisco nel fallimento del mio cliente? | Il mio debitore è in liquidazione giudiziale
+ind_marchio_copiato: Un concorrente ha copiato il mio marchio | Vendono prodotti con il mio logo falso
+soc_chiudere_srl: Voglio chiudere la mia srl | Come si scioglie una società?
+soc_debiti_srl: La mia srl ha debiti, pago io personalmente?
+soc_recesso_socio: Voglio uscire dalla società | Il mio socio vuole la sua parte di soldi e andarsene
+vb_associazioni: Come si crea un'associazione? | Il presidente dell'associazione risponde dei debiti? | L'associazione sportiva mi ha espulso | Mi hanno buttato fuori dal circolo senza spiegazioni
+vb_azienda: Compro un bar già avviato, prendo anche i debiti? | Vorrei cedere la mia attività
+vb_concorrenza_sleale: Un concorrente parla male di me ai clienti | Mi copiano il negozio e i prodotti
+vb_operazioni_societa: Vogliamo unire due società
+vb_scritture_contabili: Quali libri contabili devo tenere?
+vb_soci_assemblea: I soci hanno approvato un bilancio che non mi convince
+vi_amministratore: L'amministratore ha rovinato la società, possiamo chiedergli i danni?
+vi_concordato: Come funziona la composizione negoziata? | L'azienda può accordarsi con i creditori?
+vi_diritto_autore: Hanno copiato il mio libro | Un sito usa la mia musica senza permesso | Hanno preso le foto che ho scattato io e le usano nella pubblicità
+vi_liquidazione_giudiziale: Quando fallisce un'impresa? | Un creditore ha chiesto il mio fallimento
+vi_marchio: Come registro il nome del mio prodotto?
+vi_societa_persone: Che differenza c'è fra snc e srl?
+vi_sovraindebitamento: Ho troppi debiti e non ce la farò mai a pagarli | Una famiglia sommersa dai debiti può ripartire da zero?
+vi_srl_spa: Meglio una srl o una spa?
+vq_holding: Vorrei creare una società che possiede le altre
+vq_interdittiva_antimafia: La prefettura ha bloccato la mia ditta per mafia
+vq_iva_non_incassata: Il cliente non mi ha pagato ma devo versare l'IVA?
+vq_nomina_curatore: Mi hanno nominato curatore di un fallimento
+vq_partita_iva: Voglio mettermi in proprio, come apro la partita IVA?
+vq_quota_srl: Voglio vendere la mia quota della srl
+vq_socio_escluso: Il mio socio decide tutto senza dirmi niente | Non mi fanno vedere i conti della società
+vq_tipo_societa: Apro un'attività con mia sorella, che società conviene? | Io e un amico vogliamo metterci in affari
+vs_aprire_locale: Vorrei aprire una pizzeria, che permessi servono?
+vs_brevetto: Ho inventato una cosa e me l'hanno copiata | Come proteggo la mia invenzione?
+vs_clienti_portati_via: Un mio ex venditore chiama tutti i miei clienti | Il vecchio dipendente ha aperto di fronte e mi porta via la clientela
+vs_nome_ditta: Un altro negozio usa lo stesso nome del mio
+vs_socio_ruba: Il mio socio si prende i soldi della cassa
+vs_debiti_di_una_persona: Come scopro se uno è pieno di debiti?
+vw_infedelta_amministratore: L'amministratore della società si è intascato dei soldi
+vx_piani_crisi: Che cos'è un accordo di ristrutturazione dei debiti?
+vy_modello_231: L'azienda deve avere il modello 231?
+vy_startup: Che vantaggi ha una startup innovativa?
+vz_appalto_pubblico: Come funziona un appalto con il Comune?
+vz_contratto_rete: Che cos'è un contratto di rete fra imprese?
+vz_durc: Il DURC è negativo e non mi pagano
+vi_conservazione_dati: Per quanto tempo posso tenere i dati dei clienti?
+vi_dpo: La mia azienda deve nominare un DPO?
+vi_informativa: Che cosa scrivo nell'informativa sulla privacy?
+vq_gdpr: Che cosa prevede il GDPR?
+vq_sanzioni_privacy: Che multa rischio se sbaglio con la privacy?
+priv_dati_cancellazione: Un'azienda usa i miei dati e non vuole cancellarli | Voglio che tolgano il mio nome da Google
+priv_telefonate_pubblicita: Mi tempestano di chiamate dei call center | Come blocco le telefonate commerciali?
+imm_foto_senza_consenso: Hanno messo una mia foto su un volantino senza chiedere | La scuola ha pubblicato il video di mia figlia | La mia faccia è finita su una pagina Instagram di un negozio

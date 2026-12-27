@@ -1,0 +1,339 @@
+# Significato delle locuzioni latine del diritto (richiesta dell'avvocato del 27/12/2026: Lex deve sapere il latino giuridico).
+# locuzione; altra forma | traduzione alla lettera | che cosa significa nel diritto | {norma parole della norma}, se una norma la esprime
+onus probandi; onus probandi incumbit ei qui dicit | onere di provare; la prova spetta a chi afferma | Chi fa valere un diritto deve provare i fatti che ne sono il fondamento; chi eccepisce che il diritto si è estinto o modificato deve provare i fatti su cui si fonda l'eccezione. | {cc:2697 deve provare i fatti che ne costituiscono il fondamento}
+tantum devolutum quantum appellatum | tanto è devoluto quanto è appellato | Il giudice d'appello decide solo sui punti che sono stati impugnati; le domande e le eccezioni non accolte e non riproposte si intendono rinunciate. | {cpc:346 non sono espressamente riproposte in appello, si intendono rinunciate}
+inadimplenti non est adimplendum; exceptio inadimpleti contractus | a chi non adempie non si deve adempiere | Nei contratti a prestazioni corrispettive ciascuno può rifiutarsi di adempiere se l'altro non adempie, salvo che il rifiuto sia contrario alla buona fede. | {cc:1460 può rifiutarsi di adempiere la sua obbligazione}
+prior in tempore potior in iure | primo nel tempo, più forte nel diritto | Fra più diritti in conflitto prevale quello sorto, o reso opponibile, per primo: per gli immobili conta l'ordine delle trascrizioni. | {cc:2644 non hanno effetto riguardo ai terzi}
+in claris non fit interpretatio | nelle cose chiare non si fa interpretazione | Quando il testo è chiaro non si cerca un senso diverso dalle parole. Per la legge si parte dal significato proprio delle parole secondo la connessione di esse; per i contratti si cerca comunque la comune intenzione delle parti. | {preleggi:12 significato proprio delle parole}
+lex specialis derogat generali; lex specialis | la legge speciale deroga a quella generale | Se due norme regolano lo stesso caso si applica quella speciale; vale anche fra norme penali. | {cp:15 la legge o la disposizione di legge speciale deroga}
+lex posterior derogat priori; lex posterior | la legge successiva deroga a quella precedente | Fra due norme dello stesso rango prevale la più recente: la nuova abroga la vecchia, in modo espresso o per incompatibilità. | {preleggi:15 per incompatibilità tra le nuove disposizioni e le precedenti}
+venire contra factum proprium; contra factum proprium | andare contro il proprio comportamento | Non è corretto contraddire il comportamento con cui si è creato un affidamento nell'altra parte: è un'applicazione della buona fede. | {cc:1375 secondo buona fede}
+negotium mixtum cum donatione | negozio misto a donazione | È il contratto oneroso con cui si vuole anche arricchire l'altra parte, come la vendita a un prezzo volutamente molto basso: è una donazione indiretta. | {cc:809 anche se risultano da atti diversi}
+impossibilium nulla obligatio | nessuna obbligazione per le cose impossibili | Nessuno è tenuto a ciò che è impossibile: l'oggetto del contratto deve essere possibile, e l'impossibilità sopravvenuta non imputabile estingue l'obbligazione. | {cc:1346 deve essere possibile}
+ne procedat iudex ex officio | il giudice non proceda d'ufficio | Il giudice civile non agisce da solo: ci vuole la domanda di chi vuole far valere il diritto. | {cpc:99 deve proporre domanda al giudice competente}
+ignorantia legis non excusat | l'ignoranza della legge non scusa | Nessuno può invocare a propria scusa di non conoscere la legge penale; fa eccezione l'ignoranza inevitabile, dopo la sentenza della Corte costituzionale numero 364 del 1988. | {cp:5 ignoranza della legge penale}
+nemo iudex in causa propria | nessuno è giudice nella propria causa | Il giudice che ha un interesse nella causa deve astenersi e, se non lo fa, può essere ricusato. | {cpc:51 il giudice ha l'obbligo di astenersi}
+verba volant scripta manent | le parole volano, gli scritti restano | Conviene mettere per iscritto gli accordi: una promessa a voce è difficile da provare.
+compensatio lucri cum damno | compensazione del guadagno con il danno | Dal risarcimento si toglie il vantaggio che il danneggiato ha avuto dallo stesso fatto, se quel vantaggio ha la funzione di riparare il danno. | {cc:1223 conseguenza immediata e diretta}
+commodum repraesentationis | vantaggio che prende il posto della cosa | Se la prestazione è diventata impossibile, il creditore può farsi dare ciò che il debitore ha ricevuto al posto della cosa, per esempio l'indennizzo. | {cc:1259 può esigere dal debitore}
+in pari causa turpitudinis | in pari situazione di immoralità | Chi ha pagato per uno scopo che, anche da parte sua, offende il buon costume non può farsi restituire quanto ha pagato. | {cc:2035 non può ripetere quanto ha pagato}
+perpetuatio iurisdictionis; perpetuatio | la giurisdizione resta ferma | Giurisdizione e competenza si fissano secondo la legge e i fatti del momento in cui la domanda è proposta; i cambiamenti successivi non contano. | {cpc:5 non hanno rilevanza rispetto ad esse i successivi mutamenti}
+id quod plerumque accidit | ciò che accade di solito | È la regola di esperienza su cui si fondano le presunzioni: da un fatto noto si risale a quello ignoto secondo ciò che accade normalmente. | {cc:2729 gravi, precise e concordanti}
+actor sequitur forum rei; forum rei | l'attore segue il foro del convenuto | Di regola la causa si propone davanti al giudice del luogo dove il convenuto ha la residenza o il domicilio. | {cpc:18 è competente il giudice del luogo in cui il convenuto ha la residenza o il domicilio}
+constitutum possessorium | costituto possessorio | Il proprietario vende la cosa ma continua a tenerla con un altro titolo, per esempio come inquilino: il possesso passa senza consegna materiale.
+semel heres semper heres | una volta erede, sempre erede | La qualità di erede non può avere un termine: il termine apposto all'istituzione di erede si considera non scritto. | {cc:637 Si considera non apposto}
+legitimatio ad processum; ad processum | legittimazione al processo | È la capacità di stare in giudizio da soli, che manca per esempio al minore: per lui agisce chi lo rappresenta. | {cpc:75 Sono capaci di stare in giudizio}
+legitimatio ad causam; ad causam | legittimazione alla causa | È il diritto di agire o di essere chiamati in giudizio come titolari, secondo la domanda, del rapporto di cui si discute. | {cpc:81 nessuno può far valere nel processo in nome proprio un diritto altrui}
+nemo tenetur se detegere | nessuno è tenuto ad accusarsi | L'indagato e l'imputato possono tacere e non sono obbligati a collaborare alla propria condanna. | {cpp:64 facoltà di non rispondere}
+exceptio doli; exceptio doli generalis | eccezione di dolo | È la difesa contro chi usa il proprio diritto in modo scorretto o abusivo: si fonda sulla buona fede. | {cc:1175 comportarsi secondo le regole della correttezza}
+ultra vires hereditatis; ultra vires | oltre le forze dell'eredità; oltre i propri poteri | Nelle successioni indica che l'erede che accetta puramente e semplicemente risponde dei debiti anche oltre il valore di ciò che riceve; lo evita accettando con beneficio d'inventario. Per gli enti indica l'atto che eccede i poteri. | {cc:490 oltre il valore dei beni a lui pervenuti}
+animus rem sibi habendi; animus possidendi | intenzione di tenere la cosa per sé | È la volontà di comportarsi come proprietario, che distingue il possessore da chi detiene la cosa per conto di altri. | {cc:1140 corrispondente all'esercizio della proprietà}
+actio finium regundorum | azione di regolamento dei confini | È l'azione per far stabilire dal giudice il confine fra due fondi quando è incerto; ogni mezzo di prova è ammesso. | {cc:950 confine tra due fondi è incerto}
+nullum crimen sine lege; nulla poena sine lege | nessun reato e nessuna pena senza legge | Nessuno può essere punito per un fatto che la legge non prevede come reato, né con pene che la legge non stabilisce. | {cp:1 espressamente preveduto come reato dalla legge}
+par condicio creditorum; par condicio | parità di trattamento dei creditori | I creditori hanno lo stesso diritto di essere soddisfatti sui beni del debitore, salve le cause legittime di prelazione: privilegi, pegno e ipoteche. | {cc:2741 eguale diritto di essere soddisfatti}
+forum commissi delicti | foro del luogo in cui il fatto è stato commesso | Per le obbligazioni da fatto illecito la causa può essere proposta anche davanti al giudice del luogo in cui l'obbligazione è sorta. Nel penale è competente il giudice del luogo in cui il reato è stato consumato. | {cpc:20 anche competente il giudice del luogo in cui è sorta} {cpp:8 dal luogo in cui il reato è stato consumato}
+exceptio rei iudicatae | eccezione di cosa giudicata | È la difesa di chi oppone che sulla stessa questione c'è già una sentenza definitiva fra le stesse parti. | {cc:2909 fa stato a ogni effetto tra le parti}
+versari in re illicita | trovarsi in una situazione illecita | È la vecchia idea per cui chi commette un illecito risponde di ogni conseguenza, anche non voluta. Oggi per l'evento non voluto serve almeno la colpa.
+restitutio in integrum; in integrum | rimessa nello stato di prima | È il ripristino della situazione precedente. Nel processo è la rimessione in termini: chi dimostra di essere decaduto per una causa non imputabile può chiedere al giudice di compiere l'atto. | {cpc:153 essere incorsa in decadenze per causa ad essa non imputabile}
+error in procedendo; errores in procedendo; in procedendo | errore nel procedere | È lo sbaglio del giudice sulle regole del processo; se comporta la nullità della sentenza o del procedimento è motivo di ricorso per cassazione. | {cpc:360 nullità della sentenza o del procedimento}
+error in iudicando; errores in iudicando; in iudicando | errore nel giudicare | È lo sbaglio del giudice nell'applicare la legge al caso; in cassazione è il motivo della violazione o falsa applicazione di norme di diritto. | {cpc:360 violazione o falsa applicazione di norme di diritto}
+pactum de non petendo | patto di non chiedere | È l'accordo con cui il creditore promette di non pretendere il pagamento, per sempre o per un certo tempo. Il debito resta, ma non si può esigere.
+iudicium rescindens | giudizio che annulla | È la prima fase dell'impugnazione, quella che elimina la decisione impugnata.
+iudicium rescissorium | giudizio che decide di nuovo | È la seconda fase, quella che sostituisce la decisione annullata con una nuova, come nel giudizio di rinvio. | {cpc:383 rinvia la causa ad altro giudice}
+obligatio propter rem; propter rem | obbligazione a causa della cosa | È l'obbligo che grava su chi è proprietario della cosa e passa a chi la compra, come le spese per la cosa comune. | {cc:1104 contribuire nelle spese necessarie}
+inaudita altera parte | senza sentire l'altra parte | È il provvedimento d'urgenza dato con decreto prima di convocare la controparte, quando convocarla potrebbe pregiudicarne l'attuazione; poi si fissa l'udienza. | {cpc:669sexies la convocazione della controparte potrebbe pregiudicare l'attuazione del provvedimento}
+audita altera parte | dopo aver sentito l'altra parte | È il contraddittorio: il giudice non decide su una domanda se l'altra parte non è stata regolarmente citata. | {cpc:101 non può statuire sopra alcuna domanda}
+condicio sine qua non; conditio sine qua non | condizione senza la quale non | È la causa senza la quale l'evento non ci sarebbe stato: si toglie con la mente la condotta e si vede se l'evento viene meno. Le cause sopravvenute che da sole bastano a determinare l'evento escludono il rapporto di causalità. | {cp:41 sole sufficienti a determinare l'evento}
+uti possidetis; uti possidetis iuris | come possedete | Nel possesso vuol dire che si tutela la situazione di fatto esistente. Nel diritto internazionale è la regola per cui i nuovi Stati conservano i confini amministrativi precedenti.
+animus derelinquendi | intenzione di abbandonare | È la volontà di disfarsi di una cosa mobile: chi la trova può diventarne proprietario occupandola. | {cc:923 cose abbandonate}
+res derelicta | cosa abbandonata | È la cosa mobile di cui il proprietario si è disfatto volontariamente: si acquista con l'occupazione. | {cc:923 cose abbandonate}
+res nullius | cosa di nessuno | È la cosa mobile che non è di proprietà di nessuno e si acquista con l'occupazione. Gli immobili che non sono di nessuno spettano allo Stato. | {cc:827 spettano al patrimonio dello Stato}
+res communis | cosa di tutti | È il bene che tutti possono usare e nessuno può far proprio, come l'aria.
+res furtiva | cosa rubata | È il bene sottratto con il furto.
+ius excludendi alios | diritto di escludere gli altri | È il potere del proprietario di impedire agli altri di usare la cosa. | {cc:832 godere e disporre delle cose in modo pieno ed esclusivo}
+ubi lex voluit dixit | dove la legge ha voluto, ha detto | Se la legge non prevede un caso, si presume che non abbia voluto regolarlo: è un argomento contro l'interpretazione estensiva.
+donatio mortis causa | donazione a causa di morte | È la donazione destinata ad avere effetto alla morte di chi dona. È nulla, perché aggira il divieto dei patti successori. | {cc:458 nulla ogni convenzione con cui taluno dispone della propria successione}
+mortis causa | a causa di morte | Si dice dell'acquisto che avviene per successione, contrapposto a quello fra vivi.
+inter vivos | fra vivi | Si dice dell'atto che ha effetto durante la vita di chi lo compie, come la vendita e la donazione.
+res inter alios acta | cosa fatta fra altri | Il contratto ha forza di legge tra le parti e, salvo i casi previsti dalla legge, non produce effetto rispetto ai terzi. | {cc:1372 non produce effetto rispetto ai terzi}
+aliunde perceptum | percepito altrove | È quanto il lavoratore licenziato ha guadagnato con un altro lavoro: si toglie dall'indennità dovuta per il licenziamento illegittimo. | {l300:18 dedotto quanto il lavoratore ha percepito}
+aliunde percipiendum | che si poteva percepire altrove | È quanto il lavoratore licenziato avrebbe potuto guadagnare cercando con diligenza un altro lavoro: anche questo può ridurre l'indennità. | {l300:18 avrebbe potuto percepire dedicandosi con diligenza}
+culpa in contrahendo | colpa nel contrattare | È la responsabilità di chi si comporta in modo scorretto nelle trattative, per esempio interrompendole senza motivo quando l'altro contava ormai sul contratto. | {cc:1337 comportarsi secondo buona fede}
+causa petendi; iusta causa petendi | ragione della domanda | Sono i fatti e gli elementi di diritto su cui si fonda la domanda: vanno indicati nell'atto di citazione. | {cpc:163 costituenti le ragioni della domanda}
+petitum | ciò che si chiede | È l'oggetto della domanda: il provvedimento chiesto al giudice e il bene che si vuole ottenere. | {cpc:163 la determinazione della cosa oggetto della domanda}
+genus numquam perit | il genere non perisce mai | Chi deve cose generiche, come denaro o grano, non è liberato se le sue vanno distrutte: può sempre procurarsene altre.
+interposita persona | persona interposta | È chi figura in un contratto al posto del vero interessato, che resta nascosto. | {cc:1414 ha effetto tra esse il contratto dissimulato}
+petitio hereditatis | petizione di eredità | È l'azione con cui l'erede chiede il riconoscimento della sua qualità e la restituzione dei beni ereditari a chi li possiede senza titolo. Non si prescrive, salvi gli effetti dell'usucapione. | {cc:533 allo scopo di ottenere la restituzione dei beni medesimi}
+de cuius | della cui eredità si tratta | È la persona morta della cui successione si discute.
+de cuius hereditate | della cui eredità | È l'inizio della formula che indica la persona morta della cui successione si discute.
+affectio societatis | volontà di stare in società | È l'intenzione dei soci di esercitare insieme un'attività economica per dividerne gli utili. | {cc:2247 allo scopo di dividerne gli utili}
+pacta sunt servanda | i patti si devono rispettare | Il contratto ha forza di legge tra le parti e non può essere sciolto che per mutuo consenso o per le cause ammesse dalla legge. | {cc:1372 ha forza di legge tra le parti}
+rebus sic stantibus | stando così le cose | Il contratto vale finché le circostanze restano quelle di partenza: se fatti straordinari e imprevedibili rendono la prestazione eccessivamente onerosa si può chiedere la risoluzione. | {cc:1467 eccessivamente onerosa}
+reformatio in peius | riforma in peggio | Se fa appello il solo imputato, il giudice non può dare una pena più grave. | {cpp:597 non può irrogare una pena più grave}
+in peius | in peggio | Si dice della modifica sfavorevole, come la riforma della sentenza a danno di chi ha impugnato.
+in melius | in meglio | Si dice della modifica favorevole a chi la riceve, come il patto che dà al lavoratore più della legge o del contratto collettivo.
+sic et simpliciter | così e semplicemente | Vuol dire senza altre condizioni, senza motivazione o senza distinzioni.
+exceptio veritatis | prova della verità | Nella diffamazione l'autore, di regola, non può difendersi provando che il fatto è vero; la prova è ammessa nei casi indicati dalla legge, come il fatto determinato attribuito a un pubblico ufficiale nell'esercizio delle sue funzioni. | {cp:596 la prova della verità del fatto medesimo è però sempre ammessa}
+contra proferentem | contro chi ha scritto la clausola | Le clausole preparate da uno solo dei contraenti, se sono dubbie, si interpretano a favore dell'altro. | {cc:1370 nel dubbio, a favore dell'altro}
+mortis causa capio | acquisto a causa di morte | È ogni acquisto che dipende dalla morte di una persona e non è eredità né legato.
+culpa in vigilando; in vigilando | colpa nel sorvegliare | È la responsabilità di chi doveva sorvegliare: i genitori per i figli minori, i maestri per gli allievi, chi è tenuto alla sorveglianza dell'incapace. | {cc:2048 non aver potuto impedire il fatto}
+culpa in eligendo | colpa nello scegliere | È la responsabilità di chi ha scelto male la persona a cui ha affidato un compito: si richiama per il fatto dei dipendenti, di cui rispondono i padroni e i committenti. | {cc:2049 sono responsabili per i danni arrecati dal fatto illecito dei loro domestici e commessi}
+probatio diabolica | prova diabolica | È la prova quasi impossibile, come quella della proprietà attraverso tutti i passaggi precedenti fino a un acquisto originario.
+probatio | prova | È la dimostrazione di un fatto nel processo.
+tempus regit actum | il tempo regola l'atto | Ogni atto è regolato dalla legge in vigore quando viene compiuto; la legge di regola dispone solo per l'avvenire. | {preleggi:11 non dispone che per l'avvenire}
+translatio iudicii | trasferimento del giudizio | La causa iniziata davanti al giudice sbagliato prosegue davanti a quello giusto senza perdere gli effetti della domanda, se si riassume nel termine. | {cpc:50 il processo continua davanti al nuovo giudice}
+aberratio ictus | errore nel colpo | Chi, per errore nell'uso dei mezzi, colpisce una persona diversa da quella che voleva offendere risponde come se avesse colpito quella voluta. | {cp:82 persona diversa da quella alla quale l'offesa era diretta}
+aberratio delicti | errore sul delitto | Chi per errore nell'uso dei mezzi causa un evento diverso da quello voluto ne risponde a titolo di colpa, se la legge lo prevede come delitto colposo. | {cp:83 a titolo di colpa}
+iure successionis; iure hereditatis | per diritto di successione | Si dice del diritto che si acquista come eredi, per esempio il risarcimento che spettava già alla vittima prima di morire.
+iure proprio | per diritto proprio | Si dice del diritto che spetta alla persona stessa e non come erede, per esempio il danno dei familiari per la perdita del congiunto.
+litis contestatio | contestazione della lite | Oggi è il momento in cui la causa è iniziata e il rapporto fra le parti e il giudice è formato: la notificazione della citazione determina la pendenza della lite. | {cpc:39 notificazione della citazione}
+quisque de populo | chiunque fra il popolo | Indica che un atto può essere compiuto da qualunque persona, come la denuncia di un reato perseguibile d'ufficio.
+consilium fraudis; scientia fraudis | intesa per danneggiare; conoscenza del danno | Nell'azione revocatoria è la consapevolezza del pregiudizio che l'atto arreca al creditore. | {cc:2901 conoscesse il pregiudizio}
+eventus damni | verificarsi del danno | Nell'azione revocatoria è il pregiudizio che l'atto del debitore arreca alle ragioni del creditore. | {cc:2901 atti di disposizione del patrimonio}
+petitio principii | petizione di principio | È il ragionamento sbagliato che dà per dimostrato proprio ciò che si deve dimostrare.
+periculum in mora; periculum | pericolo nel ritardo | È il rischio che, aspettando la fine della causa, il diritto subisca un danno: serve, insieme al fumus boni iuris, per ottenere un provvedimento cautelare. | {cpc:700 pregiudizio imminente e irreparabile}
+fumus boni iuris; fumus | parvenza di buon diritto | È la probabilità che il diritto esista davvero: serve, insieme al pericolo nel ritardo, per ottenere un provvedimento cautelare. | {cpc:700 assicurare provvisoriamente gli effetti della decisione sul merito}
+incidenter tantum | solo in via incidentale | Il giudice esamina una questione solo per decidere quella principale, senza efficacia di giudicato su di essa. | {cpc:34 con efficacia di giudicato}
+emendatio libelli | correzione della domanda | È la precisazione o la modifica della domanda già proposta, ammessa entro i termini delle memorie integrative. | {cpc:171ter precisare o modificare le domande}
+mutatio libelli | mutamento della domanda | È la proposizione di una domanda nuova e diversa, di regola non ammessa; in appello le domande nuove sono inammissibili. | {cpc:345 non possono proporsi domande nuove}
+negotiorum gestio | gestione di affari altrui | Chi, senza esservi obbligato, si occupa consapevolmente di un affare altrui deve continuarlo finché l'interessato non può provvedere da sé. | {cc:2028 assume scientemente la gestione di un affare altrui}
+tamquam non esset | come se non ci fosse | Si dice di un atto o di una clausola che si considera come mai esistita.
+mutatis mutandis | cambiate le cose da cambiare | Si applica una regola a un caso simile con gli adattamenti necessari.
+usque ad sidera; usque ad inferos | fino alle stelle; fino al profondo della terra | La proprietà del suolo si estende al sottosuolo e, in altezza, allo spazio sovrastante, ma il proprietario non può opporsi alle attività a tale profondità o altezza che non abbia interesse a escluderle. | {cc:840 tale profondità nel sottosuolo o a tale altezza}
+dolus in re ipsa | dolo nel fatto stesso | È l'idea che il dolo si ricavi dal fatto in sé: nel processo penale non basta, il dolo va provato.
+in re ipsa | nella cosa stessa | Si dice del danno o dell'elemento che si ricava dal fatto in sé, senza un'altra prova. Di regola il danno va comunque allegato e provato.
+res perit domino | la cosa perisce per il proprietario | Il rischio che la cosa vada distrutta per caso è a carico del proprietario: per questo, se la cosa venduta perisce dopo il passaggio della proprietà, l'acquirente deve comunque il prezzo. | {cc:1465 non libera l'acquirente dall'obbligo di eseguire la controprestazione}
+ius in re aliena | diritto su cosa altrui | È il diritto reale su un bene di un'altra persona, come l'usufrutto, la servitù e l'ipoteca.
+dura lex sed lex | la legge è dura, ma è la legge | La legge va rispettata anche quando sembra severa.
+hereditas iacens | eredità giacente | È l'eredità non ancora accettata, quando il chiamato non è nel possesso dei beni: il tribunale nomina un curatore. | {cc:528 nomina un curatore dell'eredità}
+interna corporis | fatti interni dell'organo | Sono gli atti e i regolamenti interni di un organo, come le Camere, su cui di regola il giudice non decide.
+de iure condendo | sul diritto da fare | È il ragionamento su come la legge dovrebbe essere, non su come è.
+de iure condito | sul diritto esistente | È il ragionamento sulla legge in vigore, così com'è.
+de iure | di diritto | Si dice di ciò che vale secondo la legge, contrapposto a ciò che esiste solo di fatto.
+de facto | di fatto | Si dice della situazione che esiste nella realtà anche senza un titolo giuridico, come il datore di lavoro di fatto o l'amministratore di fatto.
+quantum debeatur | quanto si deve | È la misura di ciò che è dovuto: il giudice può decidere prima se la somma è dovuta e poi quanto. | {cpc:278 è ancora controversa la quantità della prestazione dovuta}
+an debeatur | se si deve | È la questione se una prestazione è dovuta, distinta da quanto è dovuto. | {cpc:278 è ancora controversa la quantità della prestazione dovuta}
+datio in solutum | prestazione al posto di quella dovuta | Il debitore si libera dando una cosa diversa da quella dovuta, ma solo se il creditore è d'accordo e quando la diversa prestazione è eseguita. | {cc:1197 L'obbligazione si estingue quando la diversa prestazione è eseguita}
+ratione materiae | in ragione della materia | È la competenza stabilita secondo l'argomento della causa.
+ratione temporis | in ragione del tempo | Indica la legge applicabile secondo il momento in cui il fatto è avvenuto.
+ratione loci | in ragione del luogo | È la competenza stabilita secondo il territorio.
+favor testamenti | favore per il testamento | Nel dubbio si sceglie l'interpretazione che salva la volontà del testatore. Per esempio, la disposizione nulla resta valida se l'erede, conoscendo la nullità, l'ha confermata. | {cc:590 confermato la disposizione}
+favor debitoris | favore per il debitore | È la regola che, nel dubbio, sceglie la soluzione meno gravosa per il debitore, come il contratto a titolo gratuito, da intendere nel senso meno gravoso per l'obbligato. | {cc:1371 nel senso meno gravoso per l'obbligato}
+favor rei | favore per l'imputato | Se la legge del tempo del reato e quelle successive sono diverse, si applica la più favorevole, salvo che ci sia già una sentenza irrevocabile. | {cp:2 si applica quella le cui disposizioni sono più favorevoli al reo}
+lex mitior | legge più mite | È la legge penale più favorevole all'imputato: si applica anche se è venuta dopo il fatto, salvo il giudicato. | {cp:2 si applica quella le cui disposizioni sono più favorevoli al reo}
+in dubio pro reo | nel dubbio, a favore dell'imputato | Il giudice condanna solo se l'imputato risulta colpevole al di là di ogni ragionevole dubbio; altrimenti lo assolve. | {cpp:533 al di là di ogni ragionevole dubbio}
+intuitu personae | in considerazione della persona | Si dice del rapporto fondato sulle qualità personali dell'altra parte, come il mandato e la prestazione d'opera intellettuale: di regola non si trasmette ad altri. | {cc:2232 deve eseguire personalmente l'incarico assunto}
+iura novit curia | il giudice conosce il diritto | Le parti provano i fatti; la norma da applicare la trova il giudice, che deve seguire le norme del diritto. | {cpc:113 deve seguire le norme del diritto}
+iuris et de iure | di diritto e per diritto | È la presunzione assoluta: contro di essa non è ammessa la prova contraria. | {cc:2728 non può essere data prova contraria}
+iuris tantum | solo di diritto | È la presunzione relativa: vale finché non si prova il contrario.
+ius superveniens | diritto sopravvenuto | È la nuova legge entrata in vigore durante la causa: si applica ai processi in corso se la legge lo prevede o se ha effetto retroattivo.
+litis consortium | consorzio di lite | È la presenza di più parti nello stesso processo; è necessario quando la decisione non può pronunciarsi che in confronto di più parti. | {cpc:102 non può pronunciarsi che in confronto di più parti}
+notitia criminis | notizia di reato | È l'informazione di un reato, per esempio una denuncia: il pubblico ministero la iscrive immediatamente nel registro. | {cpp:335 iscrive immediatamente}
+thema decidendum | materia da decidere | È l'insieme delle domande e delle eccezioni su cui il giudice deve pronunciarsi; si fissa con gli atti introduttivi e le memorie integrative. | {cpc:171ter precisare o modificare le domande}
+thema probandum | materia da provare | È l'insieme dei fatti che le parti devono dimostrare; i fatti non specificatamente contestati si considerano provati. | {cpc:115 i fatti non specificatamente contestati}
+forum rei sitae | foro del luogo in cui si trova la cosa | Per le cause sui diritti reali su immobili è competente il giudice del luogo dove è posto l'immobile. | {cpc:21 giudice del luogo dove è posto l'immobile}
+prorogatio fori; electio fori | scelta del foro | È l'accordo con cui le parti spostano la competenza per territorio: deve riferirsi a uno o più affari determinati e risultare da atto scritto. | {cpc:29 risultare da atto scritto}
+electio iuris | scelta della legge | È l'accordo con cui le parti scelgono la legge di quale Stato regola il contratto.
+lex fori | legge del giudice | È la legge dello Stato in cui si svolge il processo. | {l218_1995:12 è regolato dalla legge italiana}
+lex loci | legge del luogo | È la legge del luogo in cui è avvenuto il fatto o è stato fatto l'atto.
+prorogatio | proroga | È la continuazione delle funzioni di un organo dopo la scadenza, fino alla nomina di quello nuovo.
+pactum sceleris | patto di delinquere | È l'accordo per commettere un reato. Se poi il reato non è commesso, l'accordo da solo di regola non è punibile. | {cp:115 nessuna di esse è punibile per il solo fatto dell'accordo}
+lex commissoria | patto commissorio | È l'accordo per cui, se il debitore non paga, la cosa data in pegno o ipotecata passa al creditore. È nullo. | {cc:2744 È nullo il patto}
+nemo plus iuris | nessuno può trasferire più diritti di quanti ne ha | Chi non è proprietario non può trasmettere la proprietà. Fa eccezione chi riceve in buona fede il possesso di un bene mobile con un titolo idoneo. | {cc:1153 ne acquista la proprietà mediante il possesso}
+a non domino | da chi non è proprietario | È l'acquisto di una cosa da chi non ne era proprietario: per i beni mobili vale se chi compra è in buona fede alla consegna e ha un titolo idoneo. | {cc:1153 ne acquista la proprietà mediante il possesso}
+in rem propriam | nel proprio interesse | È il mandato o la procura dati anche nell'interesse di chi li riceve: non si estinguono con la revoca, salvo giusta causa o patto diverso. | {cc:1723 conferito anche nell'interesse del mandatario}
+in absentia; in absentia rei | in assenza dell'imputato | È il processo penale che si svolge senza l'imputato, ammesso quando risulta che ne ha avuto conoscenza e ha scelto di non esserci. | {cpp:420bis procede in sua assenza}
+animus testandi | intenzione di fare testamento | È la volontà di disporre dei propri beni per dopo la morte: senza, una lettera o un appunto non valgono come testamento. | {cc:587 per il tempo in cui avrà cessato di vivere}
+animus solvendi | intenzione di pagare | È la volontà di estinguere un debito con il pagamento.
+animus donandi | intenzione di donare | È lo spirito di liberalità di chi arricchisce un altro senza chiedere nulla in cambio. | {cc:769 per spirito di liberalità}
+animus nocendi | intenzione di nuocere | È lo scopo di danneggiare: nel divieto degli atti emulativi il proprietario non può fare atti che hanno il solo scopo di nuocere o recare molestia. | {cc:833 nuocere o recare molestia ad altri}
+animus novandi | intenzione di sostituire l'obbligazione | È la volontà di estinguere il vecchio rapporto con uno nuovo: deve risultare in modo non equivoco. | {cc:1230 deve risultare in modo non equivoco}
+animus | intenzione | È l'elemento della volontà: la usano molte espressioni, come animus donandi, l'intenzione di donare.
+corpus | corpo, elemento materiale | Nel possesso è il potere di fatto sulla cosa, che si aggiunge all'intenzione di tenerla come propria. | {cc:1140 potere sulla cosa}
+ius retentionis | diritto di ritenzione | È il potere di trattenere la cosa altrui finché non si è pagati: spetta per esempio al possessore di buona fede per le indennità chieste in giudizio. | {cc:1152 può ritenere la cosa}
+numerus clausus | numero chiuso | Vuol dire che sono ammessi solo i casi previsti dalla legge: si dice dei diritti reali e, fuori dal diritto privato, dei posti a numero programmato.
+actio negatoria | azione negatoria | Il proprietario chiede di far dichiarare che altri non hanno diritti sulla sua cosa, quando ha motivo di temerne pregiudizio. | {cc:949 inesistenza di diritti affermati da altri sulla cosa}
+rei vindicatio | rivendicazione | È l'azione con cui il proprietario chiede la cosa a chi la possiede o la detiene. Non si prescrive, salvi gli effetti dell'usucapione. | {cc:948 può rivendicare la cosa}
+damnum emergens | danno emergente | È la perdita subita, cioè quanto esce dal patrimonio. Con il mancato guadagno forma il risarcimento. | {cc:1223 la perdita subita}
+lucrum cessans | lucro cessante | È il mancato guadagno: ciò che si sarebbe ricevuto senza l'inadempimento o il fatto illecito. | {cc:1223 il mancato guadagno}
+ratio decidendi | ragione della decisione | È il principio di diritto su cui si regge la sentenza, l'unico che conta come precedente.
+ratio legis; ratio | ragione della legge | È lo scopo per cui la norma è stata scritta: si usa per interpretarla, insieme al significato delle parole. | {preleggi:12 intenzione del legislatore}
+ratio essendi | ragione d'essere | È il motivo per cui un istituto o una regola esiste.
+obiter dictum | detto di passaggio | È l'osservazione che il giudice fa nella motivazione ma che non serve a decidere: vale meno del principio che regge la decisione.
+in bonam partem | a favore dell'imputato | L'analogia che favorisce l'imputato è di regola ammessa.
+in malam partem | a sfavore dell'imputato | L'analogia che danneggia l'imputato è vietata: le leggi penali non si applicano oltre i casi e i tempi in esse considerati. | {preleggi:14 oltre i casi e i tempi in esse considerati}
+in limine litis; in limine | alla soglia della lite | Vuol dire all'inizio del processo, nel primo atto o nella prima udienza: certe eccezioni vanno fatte subito, altrimenti si perdono. | {cpc:38 a pena di decadenza}
+ope exceptionis | per effetto dell'eccezione | Si dice dell'effetto che si produce solo se la parte lo eccepisce: per esempio il giudice non può rilevare d'ufficio la prescrizione non opposta. | {cc:2938 non può rilevare d'ufficio la prescrizione non opposta}
+ope legis; ex lege | per effetto della legge | Si dice dell'effetto che deriva direttamente dalla legge, senza bisogno di un accordo o di una decisione.
+ope iudicis | per opera del giudice | Si dice dell'effetto che deriva dalla decisione del giudice, non direttamente dalla legge.
+solve et repete | paga e poi chiedi la restituzione | È la clausola per cui una parte non può opporre eccezioni per evitare o ritardare la prestazione. Non vale per le eccezioni di nullità, di annullabilità e di rescissione del contratto. | {cc:1462 al fine di evitare o ritardare la prestazione dovuta}
+vexata quaestio | questione tormentata | È il problema discusso da tempo e risolto in modi diversi.
+nulla quaestio | nessuna questione | Vuol dire che su quel punto non c'è nulla da discutere.
+quaestio facti | questione di fatto | È il problema che riguarda come sono andate le cose: in cassazione di regola non si può riaprire.
+quaestio iuris | questione di diritto | È il problema che riguarda quale norma si applica e come si interpreta: in cassazione si discute di questo. | {cpc:360 violazione o falsa applicazione di norme di diritto}
+quid iuris | che cosa dice il diritto | È la domanda che si fa davanti a un caso: quale regola si applica?
+quid novi | che cosa c'è di nuovo | È il fatto nuovo che giustifica una nuova decisione, per esempio per chiedere la modifica di un provvedimento cautelare. | {cpc:669decies mutamenti nelle circostanze}
+quid pluris | qualcosa in più | È l'elemento ulteriore che serve oltre a quelli già presenti.
+editio actionis | indicazione dell'azione | È la parte dell'atto che dice che cosa si chiede e perché: se manca o è assolutamente incerta la citazione è nulla. | {cpc:164 è omesso o risulta assolutamente incerto}
+vocatio in ius | chiamata in giudizio | È la parte della citazione che chiama il convenuto davanti al giudice, con l'udienza e gli avvertimenti: i vizi si sanano se il convenuto si costituisce. | {cpc:164 sana i vizi}
+aliud pro alio | una cosa per un'altra | Il venditore consegna un bene del tutto diverso da quello pattuito: non valgono i termini brevi della garanzia per i vizi e si può chiedere la risoluzione secondo le regole generali. | {cc:1453 può a sua scelta chiedere l'adempimento o la risoluzione del contratto}
+condicio iuris; conditio iuris | condizione di legge | È il requisito che la legge stessa richiede perché l'atto abbia effetto, come un'autorizzazione.
+condicio facti | condizione voluta dalle parti | È l'avvenimento futuro e incerto da cui le parti fanno dipendere l'efficacia del contratto. | {cc:1353 avvenimento futuro e incerto}
+sub condicione | sotto condizione | L'efficacia dell'atto dipende da un avvenimento futuro e incerto. | {cc:1353 avvenimento futuro e incerto}
+modus operandi | modo di agire | È il modo abituale di operare di una persona, usato anche per collegare più reati allo stesso autore.
+modus vivendi | modo di convivere | È un accordo provvisorio per andare avanti mentre la questione resta aperta.
+ultra dimidium | oltre la metà | È la lesione oltre la metà: il contratto concluso approfittando del bisogno altrui si può rescindere se la prestazione valeva più del doppio di quella ricevuta. | {cc:1448 eccede la metà del valore}
+ad adiuvandum | per aiutare | È l'intervento in causa di chi ha un proprio interesse a sostenere le ragioni di una delle parti. | {cpc:105 per sostenere le ragioni di alcuna delle parti}
+ad opponendum | per opporsi | È l'intervento, soprattutto nel processo amministrativo, di chi ha interesse a contrastare il ricorso.
+ad excludendum | per escludere | È l'intervento in causa di chi fa valere un proprio diritto contro tutte le parti. | {cpc:105 far valere, in confronto di tutte le parti}
+corpus delicti | corpo del reato | Sono le cose sulle quali o mediante le quali il reato è stato commesso, e quelle che ne sono il prodotto, il profitto o il prezzo: si sequestrano. | {cpp:253 sulle quali o mediante le quali il reato è stato commesso}
+quoad effectum | quanto all'effetto | Indica che si guarda solo all'effetto dell'atto e non alla sua natura o alla sua forma.
+quoad | quanto a | Si usa per limitare il discorso a un solo aspetto, come nella separazione quoad effectum, cioè quanto all'effetto.
+vis attractiva | forza di attrazione | È la regola per cui un giudice attrae a sé anche le cause collegate, come il tribunale della liquidazione giudiziale per le azioni che ne derivano. | {ccii:32 azioni che ne derivano}
+vis compulsiva | violenza che costringe | È la minaccia che spinge a fare qualcosa: la volontà c'è ma è viziata, e il contratto è annullabile. | {cc:1434 è causa di annullamento del contratto}
+vis absoluta | violenza assoluta | È la forza fisica che toglie ogni volontà: chi è costretto con violenza alla quale non poteva resistere non è punibile. | {cp:46 violenza fisica alla quale non poteva resistere}
+vis maior | forza maggiore | È l'avvenimento a cui non si può resistere: esclude la punibilità e, nelle obbligazioni, la responsabilità se rende impossibile la prestazione. | {cp:45 per caso fortuito o per forza maggiore}
+ne bis in idem | non due volte per la stessa cosa | Chi è stato prosciolto o condannato con sentenza irrevocabile non può essere sottoposto di nuovo a procedimento penale per lo stesso fatto. | {cpp:649 non può essere di nuovo sottoposto a procedimento penale per il medesimo fatto}
+ad abundantiam | in aggiunta, per abbondanza | Si dice dell'argomento che si aggiunge anche se non è necessario alla decisione.
+ad probationem | per la prova | La forma scritta serve solo a provare il contratto: senza scritto il contratto è valido, ma non si può provare con testimoni, salvo la perdita incolpevole del documento. | {cc:2725 deve essere provato per iscritto}
+ad substantiam | per la sostanza | La forma scritta è necessaria per la validità: senza, il contratto è nullo, come per la vendita di un immobile. | {cc:1350 sotto pena di nullità}
+secundum legem | secondo la legge | Si dice della consuetudine richiamata dalla legge: nelle materie regolate dalle leggi gli usi valgono solo se richiamati. | {preleggi:8 in quanto sono da essi richiamati}
+praeter legem | al di là della legge | È la consuetudine che regola le materie non toccate dalla legge.
+contra legem; contra ius | contro la legge; contro il diritto | Si dice dell'atto o dell'uso contrario alla legge.
+secundum ius | secondo il diritto | Si dice del comportamento conforme al diritto.
+forum shopping | scelta del giudice più comodo | È la ricerca del tribunale, spesso di un altro Stato, che si pensa più favorevole.
+ius postulandi | diritto di difendere in giudizio | È il potere dell'avvocato di compiere e ricevere gli atti del processo per la parte, quando questa sta in giudizio col suo ministero. | {cpc:84 può compiere e ricevere}
+ius poenitendi | diritto di ripensamento | È il recesso previsto dal contratto o dalla legge, come i quattordici giorni del consumatore per gli acquisti a distanza. | {dlgs206:52 quattordici giorni per recedere}
+ius variandi | diritto di modificare | È il potere di cambiare da soli le condizioni del rapporto: la banca può farlo solo se è previsto e per giustificato motivo; il datore di lavoro può cambiare le mansioni nei limiti di legge. | {tub:118 giustificato motivo} {cc:2103 mansioni}
+ius cogens | diritto inderogabile | Sono le norme imperative che nessun accordo può togliere: il contratto contrario è nullo. | {cc:1418 contrario a norme imperative}
+ius utendi; ius abutendi | diritto di usare; diritto di disporre | Sono i poteri del proprietario: usare la cosa e disporne, cioè venderla, consumarla o distruggerla, entro i limiti della legge. | {cc:832 godere e disporre delle cose in modo pieno ed esclusivo}
+ius tollendi | diritto di portare via | È il diritto di togliere le cose aggiunte al bene altrui, come le addizioni dell'inquilino che si possono togliere senza danno alla cosa. | {cc:1593 ha diritto di toglierle}
+ius soli | diritto del suolo | È la cittadinanza per nascita nel territorio dello Stato. In Italia vale solo in pochi casi, come i figli di genitori ignoti o apolidi. | {l91:1 nel territorio della Repubblica se entrambi i genitori sono ignoti o apolidi}
+ius sanguinis | diritto del sangue | È la cittadinanza che si acquista perché un genitore è cittadino. | {l91:1 il figlio di padre o di madre cittadini}
+summum ius | il massimo del diritto | È l'inizio del detto «summum ius, summa iniuria»: il diritto applicato con troppo rigore può diventare la più grande ingiustizia.
+per relationem | per rinvio | L'atto rimanda al contenuto di un altro atto, invece di ripeterlo: è ammesso se il documento richiamato è indicato e reso disponibile. | {l241:3 deve essere indicato e reso disponibile}
+per tabulas | dai documenti | Si dice del fatto che risulta provato direttamente dai documenti.
+per saltum | saltando un grado | È il ricorso che passa direttamente in cassazione: le parti possono accordarsi per omettere l'appello. | {cpc:360 omettere l'appello}
+obtorto collo | a collo torto | Vuol dire contro voglia, per forza.
+ex post facto | dopo il fatto | Si dice della regola o della valutazione che arriva dopo che il fatto è avvenuto.
+ex post | a posteriori | È la valutazione fatta dopo, conoscendo già com'è andata.
+ex ante | prima | È la valutazione fatta mettendosi al momento del fatto, con quello che si sapeva allora, come per la colpa del medico.
+ex nunc | da ora | L'effetto vale solo per il futuro, da questo momento.
+ex tunc | da allora | L'effetto torna indietro all'inizio, come se l'atto non ci fosse mai stato: per esempio la risoluzione per inadempimento ha effetto retroattivo tra le parti. | {cc:1458 ha effetto retroattivo tra le parti}
+ex novo | di nuovo, da capo | Vuol dire ricominciare dall'inizio.
+ab origine; ab initio | dall'origine, dall'inizio | Si dice dell'effetto o del vizio che esiste fin dall'inizio.
+ab externo | dall'esterno | Si dice di ciò che viene da fuori rispetto all'ente o al rapporto.
+in executivis | nella fase esecutiva | Vuol dire durante l'esecuzione forzata o, nel penale, davanti al giudice dell'esecuzione.
+ad referendum | per riferire | Si dice dell'accordo firmato con riserva di farlo approvare da chi ne ha il potere.
+ante litteram | prima del tempo | Si dice di ciò che anticipa qualcosa che avrà un nome solo più tardi.
+ante causam | prima della causa | È la domanda cautelare proposta prima di iniziare il giudizio di merito. | {cpc:669ter prima dell'inizio della causa di merito}
+lite pendente | mentre la causa è in corso | Si dice di ciò che accade durante il processo.
+lis pendens | litispendenza | La stessa causa è proposta davanti a giudici diversi: quello successivamente adito la dichiara e cancella la causa dal ruolo. | {cpc:39 dichiara con ordinanza la litispendenza}
+manu militari | con la forza | Vuol dire con l'uso della forza pubblica, come nello sfratto eseguito con l'ufficiale giudiziario. | {cpc:513 assistenza della forza pubblica}
+mora solvendi; mora debendi | ritardo del debitore | È il ritardo nel pagare: di regola serve una richiesta fatta per iscritto; non serve, per esempio, se il debito scaduto va pagato al domicilio del creditore. | {cc:1219 intimazione o richiesta fatta per iscritto}
+mora credendi | ritardo del creditore | Il creditore è in mora quando, senza motivo legittimo, non riceve il pagamento offerto o non fa quanto serve perché il debitore possa adempiere. | {cc:1206 senza motivo legittimo}
+lapsus calami; lapsus | errore di penna; svista | È lo sbaglio materiale nello scrivere: nella sentenza si corregge con un procedimento semplice. | {cpc:287 errori materiali o di calcolo}
+extrema ratio | ultima soluzione | È il rimedio da usare solo quando gli altri non bastano, come il licenziamento o la custodia in carcere. | {cpp:275 risultino inadeguate}
+habeas corpus | che tu abbia il corpo | È la garanzia della libertà personale: nessuno può essere arrestato se non per atto motivato dell'autorità giudiziaria e nei soli casi previsti dalla legge. | {cost:13 atto motivato}
+stricto sensu | in senso stretto | Si usa quando una parola è presa nel suo significato più preciso.
+lato sensu | in senso ampio | Si usa quando una parola è presa nel suo significato più largo.
+vacatio legis; vacatio | attesa della legge | È il tempo fra la pubblicazione e l'entrata in vigore: di regola le leggi diventano obbligatorie nel decimoquinto giorno successivo alla pubblicazione. | {preleggi:10 decimoquinto giorno successivo}
+uti singuli | come singoli | Si dice delle persone considerate una per una, per esempio il cittadino che paga un servizio usato da lui.
+uti universi | come collettività | Si dice delle persone considerate tutte insieme, come per i servizi rivolti a tutti.
+uti dominus | come proprietario | È il comportamento di chi usa la cosa come se fosse sua: serve per l'usucapione, che per gli immobili richiede venti anni di possesso continuato. | {cc:1158 in virtù del possesso continuato per venti anni}
+motu proprio | di propria iniziativa | È l'atto deciso spontaneamente, senza richiesta; è anche il nome di alcuni atti del Papa.
+apud iudicem | davanti al giudice | Si dice di ciò che si svolge davanti al giudice.
+pro indiviso | senza divisione | È la comproprietà in cui ciascuno ha una quota del tutto e non una parte separata; ognuno può chiedere lo scioglimento. | {cc:1111 può sempre domandare lo scioglimento della comunione}
+pro diviso | in parti divise | Si dice del bene già diviso in parti distinte, ciascuna di una sola persona.
+pro quota; pro rata | in proporzione alla parte | Ciascuno paga o riceve secondo la propria quota, come i coeredi per i debiti ereditari. | {cc:752 in proporzione delle loro quote ereditarie}
+ultra petita; extra petita | oltre ciò che è stato chiesto; fuori da ciò che è stato chiesto | La sentenza che dà più del richiesto, o una cosa diversa, è viziata: il giudice deve pronunciare su tutta la domanda e non oltre i limiti di essa. | {cpc:112 non oltre i limiti di essa}
+infra petita; minus petita | meno di ciò che è stato chiesto | È il vizio della sentenza che non decide su una parte della domanda: il giudice deve pronunciare su tutta la domanda. | {cpc:112 deve pronunciare su tutta la domanda}
+in rem verso | arricchimento senza causa | È l'azione contro chi, senza una giusta causa, si è arricchito a danno di un'altra persona. Si può usare solo se non c'è un'altra azione. | {cc:2041 senza una giusta causa, si è arricchito}
+in abstracto | in astratto | Si dice di ciò che si valuta in generale, senza guardare il caso preciso.
+in concreto | nel caso concreto | Si dice di ciò che si valuta guardando i fatti di quel caso.
+a priori | in partenza | È il giudizio dato prima di esaminare i fatti.
+a posteriori | dopo | È il giudizio dato dopo avere esaminato i fatti.
+a fortiori | a maggior ragione | Se una regola vale in un caso, vale a maggior ragione in un altro ancora più evidente.
+a contrario | per il contrario | È l'argomento per cui, se la legge prevede un solo caso, gli altri sono esclusi.
+fictio iuris | finzione del diritto | La legge considera vero ciò che non lo è, per ottenere un certo effetto: per esempio la condizione si considera avverata se manca per causa di chi aveva interesse contrario. | {cc:1359 si considera avverata}
+flatus vocis | soffio di voce | È una parola senza contenuto o senza effetto.
+culpa lata; gravis culpa | colpa grave | È la negligenza molto grande: il patto che esclude prima la responsabilità del debitore per dolo o colpa grave è nullo. | {cc:1229 per dolo o per colpa grave}
+culpa levis | colpa lieve | È la mancanza della diligenza normale, quella del buon padre di famiglia. | {cc:1176 diligenza del buon padre di famiglia}
+res iudicata | cosa giudicata | È la sentenza definitiva, non più soggetta alle impugnazioni ordinarie: vale fra le parti, i loro eredi o aventi causa. | {cc:2909 fa stato a ogni effetto tra le parti}
+pro solvendo | salvo buon fine | Chi cede il credito garantisce che il debitore pagherà: se non paga, risponde nei limiti di quanto ha ricevuto. | {cc:1267 ne abbia assunto la garanzia}
+pro soluto | senza garanzia di pagamento | Chi cede il credito garantisce solo che esiste, non che il debitore pagherà. | {cc:1267 non risponde della solvenza del debitore}
+pro veritate | secondo verità | È il parere dato in modo imparziale, dicendo com'è il diritto e non che cosa conviene a chi lo chiede.
+pro tempore | in quel periodo | Si dice di chi ricopre la carica in un dato momento, come il legale rappresentante pro tempore.
+pro bono | gratuitamente | È l'assistenza prestata senza compenso.
+dies a quo; a quo | giorno da cui; da cui | È il giorno da cui parte il termine: nel calcolo dei giorni non si conta. «Giudice a quo» è invece quello da cui proviene la questione o la decisione impugnata. | {cpc:155 si escludono il giorno o l'ora iniziali}
+dies ad quem; ad quem | giorno fino al quale; al quale | È il giorno in cui il termine scade; se è festivo la scadenza è prorogata al primo giorno seguente non festivo. «Giudice ad quem» è quello a cui la causa passa. | {cpc:155 prorogata di diritto al primo giorno seguente non festivo}
+ab intestato | senza testamento | È la successione legittima: se manca, in tutto o in parte, il testamento, l'eredità va ai parenti indicati dalla legge. | {cc:457 Non si fa luogo alla successione legittima se non quando manca, in tutto o in parte, quella testamentaria}
+inter partes | fra le parti | L'effetto vale solo per chi ha partecipato all'atto o alla causa.
+erga omnes | verso tutti | L'effetto vale nei confronti di tutti, come per i diritti reali.
+iusta causa | giusta causa | È il motivo riconosciuto dal diritto: nel lavoro è la causa che non consente la prosecuzione, anche provvisoria, del rapporto. | {cc:2119 non consenta la prosecuzione, anche provvisoria, del rapporto}
+dolus malus | dolo cattivo | È l'inganno che fa sbagliare l'altra parte: se senza i raggiri non avrebbe contrattato, il contratto è annullabile. | {cc:1439 l'altra parte non avrebbe contrattato}
+dolus bonus | dolo buono | È la normale vanteria del venditore, che di regola non rende annullabile il contratto. Verso i consumatori però le pratiche ingannevoli sono vietate. | {dlgs206:20 pratiche commerciali scorrette sono vietate}
+mala gestio | cattiva gestione | È l'amministrazione scorretta. Nell'assicurazione è il ritardo colpevole dell'assicuratore, che può dover pagare anche oltre il massimale.
+ex professo | di proposito, a fondo | Si dice di un argomento trattato in modo diretto e completo.
+ex cathedra | dalla cattedra | Si dice di chi parla con autorità, senza ammettere repliche.
+in extremis | all'ultimo momento | Vuol dire poco prima che sia troppo tardi.
+ad iudicium | per il giudizio | È l'interrogatorio o la procura che serve per il processo; la procura alle liti può essere generale o speciale. | {cpc:83 La procura alle liti può essere generale o speciale}
+ad litem | per la causa | È la procura data all'avvocato per il processo; se non dice altro, si presume conferita soltanto per un determinato grado. | {cpc:83 soltanto per un determinato grado del processo}
+legis actio | azione di legge | Nel diritto romano più antico era il modo solenne di iniziare una causa.
+post mortem | dopo la morte | Si dice di ciò che ha effetto dopo la morte di una persona, come il mandato a compiere un incarico dopo la morte.
+ex plurimis; ex multis | fra le molte | Si scrive prima di citare una sentenza, per dire che ce ne sono molte altre uguali.
+ad personam | per una persona precisa | Si dice del trattamento o della norma pensati per una sola persona, come l'assegno ad personam.
+longa manus | mano lunga | È chi agisce per conto di un altro che resta dietro.
+more uxorio | come marito e moglie | È la convivenza stabile di due persone non sposate, unite da legami affettivi di coppia e di reciproca assistenza. | {l76:1 stabilmente da legami affettivi di coppia}
+prima facie | a prima vista | È la valutazione iniziale, che un esame più attento può cambiare.
+sine titulo | senza titolo | È chi occupa o detiene un bene senza un contratto o un altro diritto.
+sine die | senza un giorno fissato | È il rinvio senza data.
+sui generis | di un genere tutto suo | Si dice di ciò che non rientra nelle categorie conosciute.
+sui iuris | padrone di sé | Nel diritto romano era chi non era soggetto al potere di un altro.
+nomen iuris | nome giuridico | È il nome dato a un contratto o a un reato: il giudice guarda la sostanza e non è legato al nome usato dalle parti.
+ictu oculi | a colpo d'occhio | Si dice di ciò che si vede subito, senza bisogno di accertamenti.
+actus reus | fatto del reato | È l'elemento materiale del reato nel diritto inglese e internazionale: la condotta e l'evento.
+mens rea | mente colpevole | È l'elemento psicologico del reato, cioè il dolo o la colpa. | {cp:42 se non l'ha commessa con coscienza e volontà}
+ad interim | nel frattempo | Si dice dell'incarico provvisorio, in attesa del titolare.
+ad libitum | a piacere | Vuol dire a propria scelta, senza limiti.
+ad nutum | a un cenno | È il recesso o la revoca che si può fare in ogni momento e senza motivo; per i dirigenti e i lavoratori domestici, con il preavviso. | {cc:2118 dando il preavviso}
+ad hoc | per questo | Si dice di ciò che è fatto apposta per un caso.
+ad acta | per gli atti | Il commissario ad acta è nominato dal giudice amministrativo per fare al posto dell'amministrazione ciò che questa non ha fatto. | {cpa:21 commissario ad acta}
+de residuo | sul resto | Si dice di ciò che resta o si aggiunge in via secondaria.
+in itinere | durante il tragitto | È l'infortunio sul percorso normale fra casa e lavoro: l'assicurazione lo copre, salvo interruzioni o deviazioni del tutto indipendenti dal lavoro. | {dpr1124:2 percorso di andata e ritorno dal luogo di abitazione a quello di lavoro}
+in fieri | in formazione | Si dice di ciò che non è ancora completo, come una pratica in corso.
+in nuce | in germe | Si dice di ciò che c'è già ma solo in forma iniziale.
+in toto | del tutto | Vuol dire completamente.
+in solidum | in solido | Ciascun debitore può essere costretto a pagare tutto, e chi paga libera gli altri. | {cc:1292 costretto all'adempimento per la totalità}
+in primis | prima di tutto | Vuol dire anzitutto.
+in iure | in diritto; davanti al magistrato | Oggi vuol dire «sul piano del diritto». Nel processo romano era la prima fase, davanti al pretore.
+ex officio | d'ufficio | Il giudice o l'autorità agisce da sola, senza richiesta di parte.
+ex adverso | dalla parte avversa | Si dice di ciò che ha dedotto o prodotto la controparte.
+una tantum | una volta sola | È il pagamento fatto in una sola volta, come l'assegno divorzile versato in unica soluzione su accordo delle parti. | {l898:5 in unica soluzione}
+brevi manu | a mano | È la consegna diretta, senza posta. Nel possesso è il caso di chi ha già la cosa e ne diventa proprietario senza una nuova consegna.
+ipso facto | per il fatto stesso | L'effetto si produce subito, solo perché il fatto è accaduto.
+ipso iure | di diritto | L'effetto si produce da solo, senza una dichiarazione o una sentenza: per esempio con la clausola risolutiva espressa la risoluzione si verifica di diritto quando la parte interessata dichiara di volersene avvalere. | {cc:1456 si verifica di diritto}
+status quo | situazione attuale | È lo stato delle cose com'è adesso, da conservare o da cambiare.
+sub iudice | davanti al giudice | Si dice della questione su cui il giudice non ha ancora deciso.
+bona fide | in buona fede | È chi agisce senza sapere di ledere il diritto altrui; la buona fede si presume. | {cc:1147 La buona fede è presunta}
+mala fide | in mala fede | È chi agisce sapendo di avere torto o di ledere il diritto altrui. In giudizio la parte può essere condannata anche al risarcimento dei danni. | {cpc:96 mala fede o colpa grave}
+de relato | per averlo sentito da altri | È la testimonianza di chi riferisce fatti saputi da un'altra persona: nel penale, se la parte lo chiede, il giudice chiama a deporre chi ha visto. | {cpp:195 si riferisce, per la conoscenza dei fatti, ad altre persone}
+de visu | con i propri occhi | È la testimonianza di chi ha visto direttamente il fatto.
+delibatio | esame sommario; riconoscimento | È la valutazione rapida di una questione; delibazione si chiama anche il riconoscimento in Italia di una sentenza straniera o del tribunale ecclesiastico.
+negotium | negozio, affare | È il contenuto dell'accordo, distinto dal documento che lo contiene.
+a latere | a fianco | È il giudice che affianca il presidente in un collegio, o l'accordo separato accanto a quello principale.
+receptum | responsabilità di chi riceve le cose | È la responsabilità più severa di chi riceve cose altrui per mestiere, come l'albergatore e il vettore. | {cc:1693 è responsabile della perdita e dell'avaria}
+de plano | senza difficoltà | Si dice della decisione presa subito, senza udienza o senza altre indagini.
+exceptio | eccezione | È la difesa con cui si oppone un fatto che impedisce, modifica o estingue il diritto dell'altro. | {cc:2697 Chi eccepisce l'inefficacia di tali fatti}
+actio | azione | È il potere di rivolgersi al giudice per far valere un diritto. | {cpc:99 Chi vuole far valere un diritto in giudizio}
+relatio | rinvio | È il richiamo a un altro atto, che completa quello che si legge.
+dominus | proprietario; titolare | È il proprietario della cosa. Fra avvocati è anche il titolare della pratica o dello studio.
+unicum | caso unico | È la cosa o il caso che non ha uguali.
+vulnus | ferita | È la lesione di un diritto o di un principio.
+de quo; de qua | del quale; della quale | Indica la persona o la cosa di cui si sta parlando.
+contra | in senso contrario | Si scrive prima di citare una sentenza o un autore che la pensa diversamente.
+heres | erede | È chi succede in tutti i rapporti della persona morta o in una quota di essi. | {cc:588 attribuiscono la qualità di erede}
+supra | sopra | Rimanda a una parte precedente dello stesso testo.
+infra | sotto | Rimanda a una parte successiva dello stesso testo.
+ibidem; ivi | nello stesso luogo | Rimanda alla stessa opera, pagina o sentenza appena citata.
+passim | qua e là | Indica che l'argomento si trova in più punti dell'opera citata.

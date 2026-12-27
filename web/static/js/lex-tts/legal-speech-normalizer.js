@@ -133,7 +133,7 @@
         if (/^[A-ZÀ-Ý]/.test(written) && /(?:^|[.!?]\s+)$/.test(whole.slice(0, offset) + before)) {
           spoken = spoken.charAt(0).toUpperCase() + spoken.slice(1);
         }
-        return before + spoken + (closes ? '.' : '');
+        return before + spoken + (closes ? '.' : /^[0-9A-Za-zÀ-ÿ]/.test(after) ? ' ' : '');
       });
     });
     clean = clean.replace(/\b[Tt]rib\.\s+(?:di\s+)?(?=[A-ZÀ-Ý])/g, 'Tribunale di ');

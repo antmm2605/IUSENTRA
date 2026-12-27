@@ -31,6 +31,10 @@ from lex.harness.norme_materie import NORME_MATERIE  # noqa: E402
 
 
 def _documento(conn: sqlite3.Connection, urn: str) -> tuple[int, str] | None:
+    if urn == "regio.decreto:1942-03-16;262:1":  # preleggi: nella biblioteca hanno l'estremo del codice civile
+        riga = conn.execute("SELECT id, coalesce(vigenza,'') FROM normative_documents WHERE collection_name='Lex fonti: preleggi' "
+                            "AND urn LIKE '%regio.decreto:1942-03-16;262' ORDER BY id DESC").fetchone()
+        return (riga[0], riga[1]) if riga else None
     righe = conn.execute(
         "SELECT d.id, coalesce(d.vigenza,''), count(a.id) n FROM normative_documents d JOIN normative_articles a "
         "ON a.document_id=d.id WHERE d.urn LIKE ? GROUP BY d.id", (f"%{urn}",)).fetchall()
@@ -98,7 +102,9 @@ def main() -> int:
                              "origine": f"testo anteriore vigente al {a['vigente_al']} (Normattiva, multivigenza)",
                              "sha256": hashlib.sha256(a["testo"].encode()).hexdigest()}
             continue
-        estratto = voce[6] if len(voce) > 6 else None   # (inizio, fine): solo i commi utili di un articolo molto lungo
+        # (inizio, fine), o più coppie: solo i commi utili di un articolo molto lungo
+        estratto = voce[6] if len(voce) > 6 else ()
+        coppie = (estratto,) if estratto and isinstance(estratto[0], str) else estratto
         doc = _documento(conn, urn)
         if doc is None:
             mancanti[chiave] = "atto non presente nella biblioteca"
@@ -109,12 +115,12 @@ def main() -> int:
             mancanti[chiave] = f"articolo {numero} non trovato nell'edizione {doc[0]}"
             continue
         testo = " ".join((r[1] or "").split())
-        if estratto:
-            i, j = testo.find(estratto[0]), testo.find(estratto[1])
-            if i < 0 or j <= i:
+        if coppie:
+            limiti = [(testo.find(inizio), testo.find(fine)) for inizio, fine in coppie]
+            if any(i < 0 or j <= i for i, j in limiti):
                 mancanti[chiave] = f"commi {estratto} non trovati nell'articolo"
                 continue
-            testo = testo[i:j].strip()
+            testo = " (…) ".join(testo[i:j].strip() for i, j in limiti)
         if re.search(r"\(\(\s*(?:ARTICOLO|PROVVEDIMENTO) ABROGAT", testo[:200]):
             mancanti[chiave] = "articolo abrogato nel testo vigente"
             continue

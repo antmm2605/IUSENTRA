@@ -1,0 +1,392 @@
+# Questioni dette come le dice un avvocato (e come le racconta il cliente): processo, esecuzione, lavoro, crisi, penale, fisco.
+@ ar_morosita_sanata | locazioni | pagare gli affitti arretrati in udienza
++ Nell'affitto di casa l'inquilino può pagare in udienza tutto l'arretrato, con interessi e spese: così il contratto non si scioglie. {l392:55 alla prima udienza versa l'importo dovuto per tutti i canoni scaduti} {l392:55 esclude la risoluzione del contratto}
++ Se è in difficoltà provata, il giudice può dargli fino a novanta giorni. Si può fare al massimo tre volte in quattro anni. {l392:55 un termine non superiore a giorni novanta} {l392:55 non più di tre volte nel corso di un quadriennio}
++ La convalida per morosità serve solo se il proprietario attesta che il debito c'è ancora. {cpc:663 la morosità persiste}
+> prepari il conteggio completo di canoni, oneri, interessi e spese: un pagamento parziale non basta
+? canoni e oneri scaduti; data dell'udienza; quante volte è già successo negli ultimi quattro anni
+~ l'inquilino ha pagato tutto davanti al giudice, lo sfratto va avanti lo stesso? | il conduttore versa gli arretrati alla prima udienza: il giudice può ancora convalidare? | possiamo chiedere il termine di grazia per la morosità? | quante volte si può sanare la morosità in quattro anni? | ho trovato i soldi per gli affitti arretrati, se li porto in tribunale resto in casa? | il termine di grazia di novanta giorni vale anche per il mio assistito? | l'inquilino paga sempre all'ultimo momento quando siamo già dal giudice | se saldo il debito con il proprietario il giorno dell'udienza lo sfratto si ferma? | il conduttore ha pagato i canoni ma non le spese legali: la morosità è sanata? | il giudice mi ha dato tre mesi per mettermi in pari con l'affitto | la purga della mora nello sfratto come funziona? | l'intimato chiede tempo per pagare i canoni scaduti
+
+@ ar_fatti_non_contestati | processo civile | fatti non contestati nella causa
++ Il giudice deve considerare veri i fatti che l'altra parte, costituita in causa, non ha contestato in modo specifico: non serve provarli. {cpc:115 i fatti non specificatamente contestati dalla parte costituita}
++ Il convenuto deve prendere posizione sui fatti in modo chiaro e specifico nella comparsa di risposta. {cpc:167 prendendo posizione in modo chiaro e specifico sui fatti}
++ Per chi non si è costituito, cioè il contumace, questa regola non vale: i fatti vanno provati. {cpc:115 dalla parte costituita}
+> una contestazione generica non basta: bisogna dire quale fatto è falso e perché
+? comparsa di risposta della controparte; fatti rimasti senza risposta; memorie già depositate
+~ controparte non ha detto niente su quel pagamento: dobbiamo provarlo lo stesso? | il convenuto contesta tutto in modo generico, vale come contestazione? | che cosa succede se nella comparsa non si contesta un fatto? | il principio di non contestazione si applica al contumace? | l'altra parte in causa non ha mai negato di avermi dato quei soldi | la controparte ha saltato un punto della nostra citazione | se non rispondo a quello che scrivono nella citazione il giudice pensa che è vero? | il giudice ha dato per provato un fatto che non avevamo contestato | come si contesta in modo specifico un fatto? | i fatti pacifici fra le parti vanno provati con i testimoni? | nella memoria l'avversario ammette senza dirlo che il contratto esisteva
+
+@ ar_fallimento_inquilino | crisi d'impresa | affitto e fallimento di una delle parti
++ Se fallisce chi è in affitto, il contratto non finisce da solo: il curatore può però recedere quando vuole, pagando un equo indennizzo. {ccii:185 il curatore può in qualunque tempo, previa autorizzazione del comitato dei creditori, recedere dal contratto}
++ Se fallisce il proprietario, il contratto continua e il curatore prende il suo posto. {ccii:185 nei confronti del locatore non scioglie il contratto di locazione di immobili e il curatore subentra nel contratto}
+> per i canoni rimasti da pagare prima del fallimento serve la domanda di ammissione al passivo
+? data di apertura della liquidazione giudiziale; contratto di affitto; canoni non pagati
+~ la ditta che ha in affitto il mio capannone è fallita, il contratto finisce? | è fallito il conduttore del negozio: il curatore può lasciare i locali? | il proprietario del mio negozio è fallito, devo andarmene? | dopo il fallimento dell'inquilino chi mi paga l'affitto? | la liquidazione giudiziale del locatore travolge l'affitto? | il curatore ci ha scritto che recede dalla locazione del magazzino | quale indennizzo spetta al locatore se il curatore recede? | l'azienda in affitto da me è in liquidazione giudiziale e i locali sono ancora pieni | il curatore subentra nel contratto di affitto? | il proprietario dei muri è andato in fallimento e ho paura di perdere il locale
+
+@ ar_precetto_eccessivo | esecuzione | precetto per una somma più alta del dovuto
++ Se il precetto chiede più del dovuto non cade tutto: si contesta la parte in più con l'opposizione all'esecuzione, e per il resto il precetto resta valido. {cpc:615 il diritto della parte istante a procedere ad esecuzione forzata}
++ Prima che inizi il pignoramento l'opposizione si fa con atto di citazione. Se ci sono gravi motivi il giudice può sospendere l'efficacia del titolo. {cpc:615 si può proporre opposizione al precetto con citazione} {cpc:615 concorrendo gravi motivi, sospende}
++ Il precetto dà almeno dieci giorni per pagare. {cpc:480 un termine non minore di dieci giorni}
+> pagare subito la parte che si riconosce, con la prova del pagamento, evita spese ulteriori
+? precetto e data di notifica; sentenza o decreto; conteggio di interessi e spese
+~ nel precetto hanno messo più soldi di quelli scritti nella sentenza | il precetto contiene spese e interessi non dovuti: si può contestare solo in parte? | hanno sbagliato i conti nel precetto, chiedono il doppio | l'eccessività della somma rende nullo il precetto? | mi chiedono con il precetto anche gli interessi che non c'entrano | il precetto calcola l'IVA due volte: che opposizione facciamo? | l'importo del precetto non corrisponde al decreto ingiuntivo | ho già versato un acconto ma il precetto chiede tutta la somma | la controparte ha intimato una cifra gonfiata con spese legali inventate | il debitore contesta soltanto una parte della somma precettata
+
+@ ar_incentivo_esodo | lavoro | soldi offerti per lasciare il lavoro
++ Prima di firmare attenzione: con le dimissioni o con un accordo per andarsene, di regola si perde la disoccupazione. {dlgs22:3 che abbiano perduto involontariamente la propria occupazione}
++ La disoccupazione resta se l'accordo si firma all'ispettorato, nella procedura che precede il licenziamento per motivi economici. {dlgs22:3 nei casi di risoluzione consensuale del rapporto di lavoro intervenuta nell'ambito della procedura di cui all'articolo 7}
++ Se si firma in sede sindacale o all'ispettorato, la rinuncia ad altri diritti non si può più impugnare: altrove si può impugnare entro sei mesi. {cc:2113 entro sei mesi}
+> chieda la proposta per iscritto e faccia i conti di liquidazione, ferie, preavviso e disoccupazione prima di decidere
+? proposta scritta e importo; anni di lavoro; numero dei dipendenti; tipo di contratto
+~ l'azienda mi propone una buonuscita se me ne vado | mi danno sei mensilità se firmo le dimissioni, è una buona idea? | il capo dice che è meglio se me ne vado io con un po' di soldi | mi hanno messo davanti un accordo per lasciare il posto | con l'incentivo all'esodo ho diritto alla disoccupazione? | il lavoratore che accetta una somma per andarsene perde la NASpI? | risoluzione consensuale con incentivo: dove conviene firmarla? | l'azienda vuole mandarmi via senza licenziarmi e mi offre dei soldi | quanto devo chiedere per accettare di andarmene dal lavoro? | mi fanno pressione perché accetti la buonuscita entro venerdì | hanno proposto a tutti i colleghi anziani dei soldi per uscire prima
+
+@ ar_raddoppio_contributo | processo civile | raddoppio del contributo unificato in appello e cassazione
++ Chi fa appello o ricorso e lo vede respinto del tutto, dichiarato inammissibile o improcedibile, deve pagare un'altra volta il contributo unificato. {dpr115:13 è respinta integralmente o è dichiarata inammissibile o improcedibile} {dpr115:13 un ulteriore importo a titolo di contributo unificato}
++ La legge parla solo di questi esiti. In Cassazione non si paga se il ricorso si estingue perché, dopo la proposta di decisione accelerata, non si chiede la decisione. {dpr115:13 non si applicano quando il ricorso per cassazione viene dichiarato estinto ai sensi dell'articolo 380-bis} {cpc:380bis il ricorso si intende rinunciato}
+> prima di impugnare metta nel conto anche questo costo
+? esito dell'impugnazione; valore della causa; contributo già versato
+~ abbiamo perso l'appello e ci chiedono di nuovo il contributo unificato | quando si paga il doppio contributo unificato? | se rinunciamo all'appello dobbiamo pagare un altro contributo? | il ricorso è stato dichiarato inammissibile: dobbiamo versare ancora il contributo? | la sentenza dice che sussistono i presupposti per il raddoppio del contributo | mi è arrivata una richiesta di pagamento dal tribunale dopo che ho perso in appello | l'appello accolto solo in parte fa scattare il raddoppio? | proposta di definizione accelerata in Cassazione: se non chiediamo la decisione paghiamo il doppio? | ulteriore importo a titolo di contributo unificato: chi lo paga? | ho perso in Cassazione e devo pagare ancora la tassa del ricorso
+
+@ ar_concordato_azioni_ferme | crisi d'impresa | concordato del debitore e pignoramenti in corso
++ Se il debitore lo chiede nella domanda, da quando questa è pubblicata nel registro delle imprese i creditori non possono iniziare né continuare pignoramenti e sequestri. {ccii:54 i creditori non possono iniziare o proseguire azioni esecutive e cautelari}
++ In quel periodo la prescrizione resta ferma. {ccii:54 le prescrizioni rimangono sospese}
++ Il concordato approvato dal tribunale vale per tutti i creditori precedenti, ma chi ha un garante può ancora chiedere tutto a lui. {ccii:117 è obbligatorio per tutti i creditori anteriori} {ccii:117 conservano impregiudicati i diritti contro i coobbligati, i fideiussori del debitore}
+> controlli nel registro delle imprese se le misure protettive sono state chieste e confermate
+? visura della società debitrice; data della domanda; pignoramenti già iniziati; garanti
+~ il mio debitore ha chiesto il concordato, posso continuare a pignorarlo? | la società che mi deve i soldi è entrata in concordato e il pignoramento si è bloccato | con il concordato preventivo del debitore l'esecuzione si ferma? | le misure protettive bloccano anche il sequestro? | possiamo agire contro il fideiussore se il debitore è in concordato? | il cliente che non mi paga ha fatto domanda di concordato | avevo già il pignoramento in banca e ora mi dicono che è tutto sospeso per il concordato | il creditore anteriore è vincolato dal concordato omologato? | durante il concordato la prescrizione del credito corre? | la ditta mi propone il venti per cento con il concordato, posso rifarmi sul garante?
+
+@ ar_coniuge_senza_figli | successioni | eredità del marito o della moglie senza figli
++ Se non ci sono figli né testamento, al coniuge vanno due terzi quando il defunto lascia genitori, fratelli o sorelle: a loro resta l'altro terzo. {cc:582 Al coniuge sono devoluti i due terzi dell'eredità}
++ Se non ci sono nemmeno loro, il coniuge prende tutto. {cc:583 al coniuge si devolve tutta l'eredità}
++ In ogni caso può restare a vivere nella casa di famiglia, se era del defunto o di tutti e due. {cc:540 i diritti di abitazione sulla casa adibita a residenza familiare}
+> con un testamento a favore del coniuge i fratelli non possono chiedere nulla: la legge non riserva loro una quota
+? testamento; parenti in vita del defunto; casa e conti
+~ è morto mio marito, non avevamo figli, i suoi fratelli vogliono una parte | mia cognata dice che le spetta un pezzo della casa di mio marito | il defunto lascia la vedova e i genitori: come si divide? | mia moglie è mancata senza figli e senza testamento, eredito tutto io? | concorso del coniuge con fratelli e sorelle: quali quote? | mio marito aveva solo una sorella, devo dividere con lei? | i fratelli del defunto hanno diritto all'eredità se c'è la moglie? | siamo sposati senza figli, a chi vanno i miei beni se muoio? | i suoceri possono chiedere una parte dell'eredità di mio marito? | non abbiamo figli e voglio che resti tutto a mia moglie | i nipoti di mio marito pretendono la casa dove vivo
+
+@ ar_sposati_estero | famiglia | matrimonio celebrato all'estero
++ Un matrimonio fatto all'estero vale anche in Italia se è valido nel Paese dove è stato celebrato, oppure per la legge di almeno uno degli sposi. {l218_1995:28 è considerato tale dalla legge del luogo di celebrazione o dalla legge nazionale di almeno uno dei coniugi}
++ Gli italiani devono comunque rispettare le condizioni della legge italiana: per esempio non essere già sposati. {cc:115 anche quando contrae matrimonio in paese straniero} {cc:86 è vincolato da un matrimonio}
++ L'atto va trascritto al Comune: lo manda il consolato italiano. {dpr396:17 trasmette ai fini della trascrizione copia degli atti}
+> chieda al consolato quali copie, traduzioni e legalizzazioni servono
+? certificato di matrimonio; Paese e data; cittadinanza degli sposi; Comune di residenza
+~ mi sono sposata in America, sono sposata anche qui? | abbiamo fatto il matrimonio su una spiaggia ai Caraibi, è valido? | come si registra in Italia un matrimonio fatto all'estero? | il matrimonio celebrato a Londra va trascritto in Comune? | ci siamo sposati in vacanza e non l'abbiamo mai detto al Comune | il matrimonio straniero non trascritto ha effetti in Italia? | ho sposato mio marito nel suo Paese e in Italia risulto ancora nubile | un matrimonio contratto all'estero da due italiani è valido? | per trascrivere le nozze fatte in Brasile che documenti servono? | mi sono sposato all'estero e ora voglio sposare un'altra persona qui
+
+@ ar_ctu_osservazioni | processo civile | perizia del tribunale da contestare
++ Il consulente del giudice deve mandare la relazione alle parti, ricevere le osservazioni e rispondere con una valutazione sintetica. {cpc:195 le osservazioni delle parti e una sintetica valutazione sulle stesse}
++ Se la risposta manca o la perizia è sbagliata, si chiede al giudice di farla integrare o rifare. Per gravi motivi il consulente si può sostituire. {cpc:196 la rinnovazione delle indagini e, per gravi motivi, la sostituzione del consulente tecnico}
+> le critiche tecniche vanno mandate nel termine dato dal giudice, meglio con un proprio consulente
+? relazione del consulente; termine per le osservazioni; osservazioni mandate
+~ il perito del giudice ha ignorato quello che gli abbiamo scritto | la consulenza d'ufficio è piena di errori: come la contestiamo? | il CTU non ha valutato le critiche del nostro consulente | possiamo chiedere una nuova perizia al giudice? | entro quando si mandano le osservazioni alla bozza del CTU? | il perito del tribunale ha dato ragione all'altro senza guardare i documenti | la perizia del tribunale dice cose non vere sulla mia casa | si può sostituire il consulente nominato dal giudice? | il consulente ha depositato la relazione senza mandarcela prima | la CTU è nulla se non risponde alle osservazioni?
+
+@ ar_avviso_firma | tributi | avviso di accertamento firmato da chi non poteva
++ L'avviso deve essere firmato dal capo dell'ufficio o da un funzionario direttivo che ha una sua delega. {dpr600:42 sottoscritti dal capo dell'ufficio o da altro impiegato della carriera direttiva da lui delegato}
++ Se la firma o la motivazione manca, l'accertamento è nullo. {dpr600:42 L'accertamento è nullo se l'avviso non reca la sottoscrizione}
++ Va detto nel ricorso, entro sessanta giorni dalla notifica: dopo non si può più. {dlgs546:21 entro sessanta giorni}
+> chieda nel ricorso che l'ufficio mostri la delega di firma
+? avviso e data di notifica; nome di chi ha firmato; delega
+~ chi deve firmare l'avviso di accertamento? | l'avviso porta la firma di un impiegato qualsiasi, è valido? | manca la delega di chi ha firmato l'accertamento | l'accertamento non è motivato: possiamo chiederne l'annullamento? | l'avviso del Fisco non ha nessuna firma | vizio di sottoscrizione dell'avviso di accertamento: come si eccepisce? | il funzionario che ha firmato l'atto dell'Agenzia non era un dirigente | nell'atto delle Entrate non spiegano perché devo pagare | l'ufficio deve provare la delega di firma? | l'avviso richiama un verbale che non mi hanno mai dato
+
+@ ar_arbitrato_statuto | società | clausola di arbitrato nello statuto
++ Lo statuto può mandare agli arbitri le liti fra i soci, o fra i soci e la società, se riguardano diritti di cui si può disporre. {cpc:838bis che abbiano ad oggetto diritti disponibili relativi al rapporto sociale}
++ Gli arbitri devono essere scelti tutti da un estraneo alla società, altrimenti la clausola è nulla. {cpc:838bis a pena di nullità, il potere di nomina di tutti gli arbitri a soggetto estraneo alla società}
++ Anche le decisioni dei soci si possono impugnare davanti agli arbitri, che possono sospenderle. {cpc:838ter la validità di delibere assembleari} {cpc:838ter la sospensione dell'efficacia della delibera}
+> controlli lo statuto prima di andare in tribunale: con una clausola valida la causa va agli arbitri
+? statuto; delibera o lite; data in cui se ne è avuta conoscenza
+~ nello statuto c'è scritto che decidono gli arbitri: posso andare in tribunale contro i soci? | la clausola compromissoria della società copre l'impugnazione della delibera? | chi nomina gli arbitri nelle liti fra soci? | la clausola che fa scegliere un arbitro a ogni socio è valida? | la delibera della srl va impugnata davanti all'arbitro o al tribunale? | litigo con il mio socio e l'atto costitutivo parla di un arbitro | l'arbitro può sospendere la decisione dell'assemblea dei soci? | lo statuto prevede l'arbitrato: vale anche per l'amministratore? | sono socio e mi dicono che non posso fare causa per via dello statuto | clausola arbitrale statutaria: quando è nulla?
+
+@ ar_documenti_separazione | famiglia | documenti da portare per separarsi o divorziare
++ Se si chiedono soldi o ci sono figli minori servono le dichiarazioni dei redditi e gli estratti conto degli ultimi tre anni. {cpc:473bis12 le dichiarazioni dei redditi degli ultimi tre anni} {cpc:473bis12 gli estratti conto dei rapporti bancari e finanziari relativi agli ultimi tre anni}
++ Servono anche i documenti su case, auto e quote di società. {cpc:473bis12 la titolarità di diritti reali su beni immobili e beni mobili registrati, nonché di quote sociali}
++ Per i figli minori si aggiunge il piano genitoriale: scuola, attività, vacanze. {cpc:473bis12 è allegato un piano genitoriale}
+> cominci a chiedere subito gli estratti conto alla banca: sono i documenti che tardano di più
+? redditi di tutti e due; case, auto e conti; figli e loro abitudini
+~ che carte servono per separarmi? | che cosa va allegato al ricorso per separazione? | bisogna depositare gli estratti conto nel divorzio? | il piano genitoriale è obbligatorio? | mia moglie non vuole dare le sue dichiarazioni dei redditi | quali documenti devo portare all'avvocato per il divorzio? | nel ricorso con figli minori quanti anni di redditi si depositano? | devo far vedere i miei conti in banca per separarmi? | se il marito nasconde i redditi nel procedimento di separazione che cosa facciamo? | mi hanno chiesto un piano per i figli, che cos'è?
+
+@ ar_ipoteca_dopo_preliminare | compravendita immobiliare | ipoteca scoperta sulla casa promessa
++ Se sulla casa c'è un'ipoteca o un pignoramento che il venditore ha taciuto, può sospendere il pagamento. {cc:1482 sospendere il pagamento del prezzo} {cc:1482 non dichiarati dal venditore e dal compratore stesso ignorati}
++ Può far fissare dal giudice un termine per liberare la casa: se scade inutilmente il contratto si scioglie, con i danni. {cc:1482 se la cosa non è liberata, il contratto è risoluto con obbligo del venditore di risarcire il danno}
++ Se vuole comunque la casa può chiedere la sentenza al posto del rogito. Il preliminare trascritto vince sulle ipoteche iscritte dopo. {cc:2932 può ottenere una sentenza che produca gli effetti del contratto non concluso} {cc:2645bis prevale sulle trascrizioni ed iscrizioni eseguite contro il promittente alienante dopo la trascrizione del contratto preliminare}
+> prima di versare altro denaro chieda una visura ipotecaria aggiornata
+? preliminare e se è trascritto; visura ipotecaria; somme già versate
+~ ho firmato il compromesso e scopro che la casa ha un'ipoteca | dopo il preliminare hanno iscritto ipoteca sulla casa | il venditore non mi aveva detto del mutuo sulla casa | la casa promessa è pignorata: posso riavere la caparra? | esecuzione in forma specifica del preliminare su un immobile ipotecato: è possibile? | il promittente venditore non cancella l'ipoteca: che azione abbiamo? | il notaio ha trovato un pignoramento sulla casa che sto comprando | la trascrizione del preliminare protegge dalle ipoteche successive? | posso fermare i pagamenti se scopro un'ipoteca? | sto comprando casa ma ci sono dei debiti sopra
+
+@ ar_revisione_fatta_male | consumatori | tecnico o artigiano che ha fatto male il lavoro
++ Chi fa una riparazione o una revisione deve lavorare a regola d'arte. Se il lavoro è fatto male può chiedere che lo rifaccia gratis, uno sconto o i danni. {cc:2224 a regola d'arte} {cc:1668 a spese dell'appaltatore, oppure che il prezzo sia proporzionalmente diminuito, salvo il risarcimento del danno}
++ Il difetto nascosto va denunciato entro otto giorni da quando lo scopre, e la causa si fa entro un anno dalla consegna. {cc:2226 entro otto giorni dalla scoperta} {cc:2226 si prescrive entro un anno dalla consegna}
++ Se il lavoro ha causato altri danni, per esempio un allagamento o un incendio, risponde anche di quelli. {cc:2043 Qualunque fatto doloso o colposo, che cagiona ad altri un danno ingiusto}
+> non faccia riparare da altri prima di aver fatto foto e raccolto una relazione di un tecnico
+? fattura o ricevuta del lavoro; data; foto e relazione di un altro tecnico
+~ il tecnico ha controllato la caldaia e dopo una settimana si è rotta | l'idraulico ha riparato il tubo e mi si è allagata la cucina | l'elettricista ha sbagliato l'impianto e adesso salta la corrente | hanno fatto la manutenzione del condizionatore e perde acqua dappertutto | l'antennista mi ha bucato il tetto e ora ci piove dentro | ho pagato la riparazione della lavatrice e non funziona ancora | il prestatore d'opera ha eseguito male il lavoro: entro quando si denuncia? | il caldaista ha montato male un pezzo ed è uscito il gas | mi hanno riparato il computer e ho perso tutto | chi risponde se la revisione dell'impianto è stata fatta male? | il fabbro ha rovinato la porta mentre cambiava la serratura
+
+@ ar_documento_tardivo | processo civile | documento trovato quando i termini sono scaduti
++ Dopo l'ultima memoria i documenti e i testimoni nuovi di regola non entrano più nella causa. {cpc:171ter a pena di decadenza}
++ Si può chiedere di essere rimessi in termini se si prova che il ritardo non dipende da propria colpa. {cpc:153 per causa ad essa non imputabile può chiedere al giudice di essere rimessa in termini}
+> la richiesta va fatta subito, appena trovato il documento, spiegando perché prima non era possibile
+? documento e data in cui è stato trovato; memorie già depositate; motivo del ritardo
+~ abbiamo trovato una prova importante ma i termini delle memorie sono scaduti | il documento è spuntato dopo la terza memoria: possiamo depositarlo? | ho ritrovato la ricevuta quando la causa era già avanti | si può produrre un documento dopo le memorie istruttorie? | un testimone si è fatto vivo solo adesso, la causa è quasi finita | la controparte ha depositato documenti fuori termine, come ci opponiamo? | documento formato dopo la scadenza dei termini istruttori: è ammissibile? | il cliente mi porta adesso il contratto che non trovava | si può essere rimessi in termini per una prova nuova? | ho scoperto una mail decisiva a causa iniziata da due anni
+
+@ ar_prove_in_appello | processo civile | nuove prove e nuove domande in appello
++ In appello non si possono fare domande nuove, né portare nuovi documenti o testimoni. {cpc:345 non possono proporsi domande nuove} {cpc:345 Non sono ammessi i nuovi mezzi di prova e non possono essere prodotti nuovi documenti}
++ L'unica eccezione: si prova che in primo grado non era possibile, senza propria colpa. {cpc:345 per causa ad essa non imputabile}
++ Si possono chiedere gli interessi e i danni maturati dopo la sentenza. {cpc:345 gli interessi, i frutti e gli accessori maturati dopo la sentenza impugnata}
+> verifichi che cosa è stato chiesto e depositato in primo grado: in appello si parte da lì
+? sentenza di primo grado; documento nuovo e data; motivo per cui non fu prodotto
+~ in appello possiamo portare un documento nuovo? | ho una prova che in primo grado non avevo mostrato | si possono sentire nuovi testimoni in appello? | la controparte in appello chiede una cosa che non aveva mai chiesto | è ammissibile una domanda nuova in secondo grado? | il giudice d'appello può ammettere documenti non prodotti prima? | ho perso la causa perché mancava una carta che ora ho trovato | possiamo sollevare in appello un'eccezione mai fatta prima? | si può chiedere di più nel secondo grado? | il divieto dei nova in appello vale anche per i documenti?
+
+@ ar_motivi_appello | processo civile | come si scrive l'appello per non farlo respingere subito
++ L'appello deve essere chiaro, sintetico e specifico: per ogni motivo si indica il punto della sentenza che si contesta, altrimenti è inammissibile. {cpc:342 deve essere motivato in modo chiaro, sintetico e specifico} {cpc:342 a pena di inammissibilità, l'appello deve individuare lo specifico capo della decisione impugnato}
++ Per ogni punto si spiega l'errore sui fatti, oppure la legge violata e perché conta. {cpc:342 le censure proposte alla ricostruzione dei fatti} {cpc:342 le violazioni di legge denunciate e la loro rilevanza}
+> non basta ripetere gli argomenti del primo grado: bisogna rispondere alla motivazione della sentenza
+? sentenza e data di notifica o pubblicazione; punti da contestare; atti di primo grado
+~ quali requisiti deve avere l'atto di appello? | l'appello è inammissibile se i motivi sono generici? | come si indicano i capi della sentenza impugnati? | controparte ha copiato la comparsa di primo grado nell'appello: è inammissibile? | specificità dei motivi di appello: che cosa serve? | come si scrive un motivo di appello civile? | che cosa deve contenere la citazione in appello? | la corte dice che il nostro appello non era specifico | basta richiamare gli atti di primo grado nell'appello? | quanti giorni devono passare fra la citazione d'appello e l'udienza?
+
+@ ar_appello_incidentale | processo civile | appello incidentale contro la stessa sentenza
++ Se l'altra parte fa appello, anche chi ha vinto solo in parte può contestare la sentenza: lo fa nella comparsa di risposta in appello, altrimenti decade. {cpc:343 L'appello incidentale si propone, a pena di decadenza, nella comparsa di risposta}
++ Si può fare anche se il proprio termine è già passato. {cpc:334 anche quando per esse è decorso il termine}
++ Attenzione: in quel caso, se l'appello principale è inammissibile, cade anche questo. {cpc:334 l'impugnazione incidentale perde ogni efficacia}
+> controlli subito la data dell'udienza d'appello: da lì si calcola il termine per costituirsi
+? sentenza; appello ricevuto e data dell'udienza; punti in cui si è perso
+~ l'altro ha fatto appello, posso contestare anch'io la parte che mi ha dato torto? | entro quando si propone l'appello incidentale? | il nostro termine per appellare è scaduto ma la controparte ha impugnato: possiamo reagire? | appello incidentale tardivo: quando perde efficacia? | ho vinto a metà e adesso l'avversario impugna | dove si scrive l'appello incidentale? | se rinunciano all'appello principale il nostro incidentale resta in piedi? | il giudice mi aveva dato solo una parte dei soldi e ora loro ricorrono | come ci difendiamo in appello se vogliamo anche riformare la sentenza? | possiamo chiedere di più se è l'altra parte che ha fatto appello?
+
+@ ar_morte_in_causa | processo civile | una parte muore durante la causa
++ Se muore una delle parti e il suo avvocato lo dichiara, la causa si ferma. {cpc:300 questi lo dichiara in udienza o lo notifica alle altre parti} {cpc:300 il processo è interrotto}
++ Va ripresa entro tre mesi dall'interruzione, altrimenti finisce. {cpc:305 proseguito o riassunto entro il termine perentorio di} {cpc:305 dall'interruzione, altrimenti si estingue}
++ Entro un anno dalla morte l'atto si può notificare agli eredi tutti insieme, all'ultimo domicilio del defunto. {cpc:303 collettivamente e impersonalmente agli eredi, nell'ultimo domicilio del defunto}
+> se l'avvocato non dichiara la morte la causa va avanti come se la parte fosse viva
+? data della morte e della dichiarazione; eredi conosciuti; stato della causa
+~ mio padre è morto mentre era in causa, che cosa succede? | la controparte è deceduta: come proseguiamo il processo? | la persona a cui ho fatto causa è morta | entro quanto si riassume la causa interrotta? | è morto l'attore: gli eredi devono fare qualcosa? | a chi notifico la riassunzione se non conosco gli eredi? | il processo si interrompe con la morte della parte? | il mio avversario è morto prima della sentenza, perdo tutto? | sono erede di uno che aveva una causa in corso | il termine per riassumere è scaduto: il processo è estinto?
+
+@ ar_prove_non_ammesse | processo civile | prove richieste e non ammesse dal giudice
++ La decisione sulle prove si può cambiare: il giudice che l'ha presa può modificarla o revocarla. {cpc:177 le ordinanze possono essere sempre modificate o revocate dal giudice che le ha pronunciate}
++ Quella decisione non vincola la sentenza. {cpc:177 non possono mai pregiudicare la decisione della causa}
+> ripeta la richiesta quando precisa le conclusioni: se non la ripete rischia di averla abbandonata, anche per l'appello
+? ordinanza del giudice; prove chieste e memorie; prossima udienza
+~ il giudice non ha voluto sentire i miei testimoni | l'ordinanza ha rigettato le nostre prove: come la contestiamo? | si può chiedere la revoca dell'ordinanza istruttoria? | il giudice ha detto che i testimoni non servono | la nostra richiesta di CTU è stata respinta | contro l'ordinanza che non ammette la prova si fa reclamo? | dobbiamo ripetere le istanze istruttorie nelle conclusioni? | il giudice ha deciso senza ascoltare chi aveva visto tutto | hanno ammesso solo i testimoni dell'altra parte | prove non ammesse in primo grado: si possono riproporre in appello?
+
+@ ar_nessuno_in_udienza | processo civile | nessuno si è presentato all'udienza
++ Se non si presenta nessuno il giudice fissa un'altra udienza e la cancelleria avvisa le parti. {cpc:181 il giudice fissa un'udienza successiva, di cui il cancelliere dà comunicazione alle parti costituite}
++ Se anche alla seconda non viene nessuno, la causa si cancella e si estingue. La regola vale per tutte le udienze. {cpc:181 ordina che la causa sia cancellata dal ruolo e dichiara l'estinzione del processo} {cpc:309 nessuna delle parti si presenta all'udienza}
+> se la causa si estingue il diritto può restare, ma attenzione alla prescrizione prima di ricominciare
+? data delle due udienze; avvisi della cancelleria; note scritte depositate
+~ non è andato nessuno all'udienza, la causa è persa? | il giudice ha rinviato perché mancavano tutti e due gli avvocati | che cosa succede con il rinvio ai sensi dell'articolo 309? | nessuna delle parti è comparsa alla seconda udienza: il processo si estingue? | io e l'altro ci siamo messi d'accordo e non andiamo più in tribunale | cancellazione della causa dal ruolo: si può riaprire? | abbiamo mancato due udienze di fila | se lasciamo morire la causa che conseguenze ci sono? | la causa è stata cancellata perché non c'era nessuno | conviene far estinguere il processo non comparendo?
+
+@ ar_spese_all_avvocato | processo civile | spese pagate direttamente all'avvocato
++ L'avvocato può chiedere che la parte che perde paghi direttamente a lui gli onorari non riscossi e le spese anticipate. {cpc:93 distragga in favore suo e degli altri difensori gli onorari non riscossi e le spese che dichiara di avere anticipate}
++ Se il cliente lo ha già pagato, può chiedere al giudice di togliere questa disposizione. {cpc:93 qualora dimostri di aver soddisfatto il credito del difensore}
+> la richiesta si scrive nelle conclusioni, con la dichiarazione di aver anticipato le spese
+? conclusioni depositate; pagamenti già ricevuti; sentenza
+~ come si chiede la distrazione delle spese? | possiamo farci pagare gli onorari direttamente dalla controparte? | l'avvocato si dichiara antistatario: che significa? | il giudice ha distratto le spese in favore del difensore | il mio avvocato vuole i soldi delle spese direttamente dall'altro | la sentenza dice spese da distrarsi al procuratore antistatario | ho già pagato l'avvocato ma le spese vanno a lui, è giusto? | il giudice ha dimenticato la distrazione delle spese: che rimedio c'è? | chi può mettere in esecuzione la condanna alle spese distratte? | dove si scrive la richiesta di distrazione?
+
+@ ar_pignoramento_non_iscritto | esecuzione | pignoramento non depositato in tempo
++ Dopo il pignoramento il creditore deve iscrivere la causa a ruolo, con titolo, precetto e atto, altrimenti il pignoramento perde efficacia. {cpc:557 a pena di inefficacia del pignoramento stesso}
++ Per la casa e per i mobili ha quindici giorni dalla consegna dell'atto; per conto, stipendio e altri crediti trenta giorni. {cpc:518 entro quindici giorni dalla consegna, a pena di inefficacia del pignoramento} {cpc:557 entro quindici giorni dalla consegna dell'atto di pignoramento} {cpc:543 entro trenta giorni dalla consegna, a pena di inefficacia del pignoramento}
+> controlli in cancelleria la data di iscrizione a ruolo: è la prima cosa da verificare
+? data in cui l'atto è stato riconsegnato al creditore; data di iscrizione a ruolo; tipo di pignoramento
+~ il creditore non ha iscritto a ruolo il pignoramento: che cosa succede? | entro quanti giorni si iscrive a ruolo il pignoramento presso terzi? | il pignoramento immobiliare è stato depositato in ritardo | mi hanno bloccato il conto ma in tribunale non risulta niente | il pignoramento è inefficace se manca la nota di iscrizione? | quando scade il termine per depositare il pignoramento della casa? | abbiamo dimenticato di iscrivere a ruolo il pignoramento | il conto resta bloccato anche se il creditore non è andato avanti | che copie vanno depositate con l'iscrizione a ruolo del pignoramento? | il fascicolo dell'esecuzione non esiste in cancelleria e sono passati due mesi
+
+@ ar_terzo_pignorato | esecuzione | datore o banca che ricevono un pignoramento
++ Chi riceve un pignoramento per i debiti di un altro non deve più pagare quella somma al debitore. Entro dieci giorni comunica al creditore quanto gli deve. {cpc:543 di non disporne senza ordine di giudice} {cpc:543 entro dieci giorni}
++ Se non risponde e non si presenta alla nuova udienza, il credito si considera ammesso così come lo dice il creditore. {cpc:548 si considera non contestato ai fini del procedimento in corso}
++ Dopo l'ordinanza del giudice paga direttamente il creditore. {cpc:553 L'obbligo di pagamento decorre, per il terzo, dalla notifica dell'ordinanza di assegnazione}
+> anche se non deve nulla conviene rispondere: il silenzio può costare l'intera somma
+? atto ricevuto e data; somme dovute al debitore; altri pignoramenti o cessioni
+~ sono il datore di lavoro e mi è arrivato il pignoramento dello stipendio di un dipendente | hanno pignorato i soldi che devo a un mio fornitore | il terzo pignorato non ha risposto: che cosa chiediamo al giudice? | la banca non manda la dichiarazione di terzo | come si fa la dichiarazione del terzo pignorato? | la mia ditta deve trattenere la paga di un operaio per i suoi debiti? | che cosa rischia il terzo se non dichiara niente? | ho pagato il mio fornitore dopo che mi avevano notificato un pignoramento | l'inquilino ha ricevuto un pignoramento dei canoni che paga al proprietario | il terzo non paga dopo l'ordinanza di assegnazione: che facciamo? | il datore del debitore dice che non lavora più da lui
+
+@ ar_troppi_pignoramenti | esecuzione | pignorati più beni di quanto vale il debito
++ Se i beni pignorati valgono molto più del debito e delle spese, si chiede al giudice di ridurre il pignoramento. {cpc:496 quando il valore dei beni pignorati è superiore all'importo delle spese e dei crediti} {cpc:496 può disporre la riduzione del pignoramento}
++ Il creditore può usare insieme più tipi di pignoramento, ma il giudice può limitarlo a uno solo. {cpc:483 può limitare l'espropriazione al mezzo che il creditore sceglie}
+> porti una stima dei beni e il conteggio aggiornato del debito
+? beni pignorati e loro valore; somma dovuta; procedure in corso
+~ per tremila euro mi hanno pignorato la casa e lo stipendio | il creditore ha pignorato tre appartamenti per un debito piccolo | si può chiedere la riduzione del pignoramento? | mi hanno bloccato conto, auto e paga tutti insieme | il cumulo dei mezzi di espropriazione si può limitare? | il valore dell'immobile è dieci volte il credito: che istanza facciamo? | hanno pignorato molto più di quello che devo | possono pignorarmi due conti per lo stesso debito? | il debitore lamenta che il pignoramento è sproporzionato | è legale prendere una casa per una multa di pochi euro?
+
+@ ar_esecuzione_sospesa_accordo | esecuzione | sospendere la vendita all'asta con un accordo
++ Se tutti i creditori con un titolo sono d'accordo, il giudice può sospendere l'esecuzione fino a ventiquattro mesi. {cpc:624bis su istanza di tutti i creditori muniti di titolo esecutivo} {cpc:624bis sospendere il processo fino a ventiquattro mesi}
++ Si può fare una volta sola, e va chiesto almeno venti giorni prima della scadenza per le offerte. {cpc:624bis La sospensione è disposta per una sola volta} {cpc:624bis fino a venti giorni prima della scadenza del termine per il deposito delle offerte di acquisto}
+> metta l'accordo per iscritto, con le rate e che cosa succede se una salta
+? creditori intervenuti; data dell'asta; proposta di pagamento
+~ mi sono accordato con la banca, si può fermare l'asta? | il creditore accetta le rate ma la vendita è già fissata | sospensione concordata dell'esecuzione: chi la chiede? | per quanto tempo si può sospendere l'esecuzione con l'accordo dei creditori? | tutti i creditori sono d'accordo a rinviare la vendita | stiamo trattando il saldo a stralcio e vogliamo bloccare l'asta | si può chiedere due volte la sospensione su istanza delle parti? | ho trovato un accordo con chi mi ha pignorato la casa | un creditore solo può far revocare la sospensione? | entro quando va depositata l'istanza per sospendere la vendita?
+
+@ ar_asta_prezzo_basso | esecuzione | casa venduta all'asta a un prezzo troppo basso
++ Il giudice può fermare la vendita se il prezzo offerto è molto più basso di quello giusto. {cpc:586 può sospendere la vendita quando ritiene che il prezzo offerto sia notevolmente inferiore a quello giusto}
++ Lo può fare prima di firmare il decreto che trasferisce la casa: dopo è troppo tardi per questa strada. {cpc:586 ovvero pronunciare decreto col quale trasferisce all' aggiudicatario il bene espropriato}
+> l'istanza va motivata con una stima e con fatti precisi, per esempio irregolarità o offerte pilotate
+? prezzo di aggiudicazione e stima; data dell'asta; decreto di trasferimento
+~ hanno venduto la mia casa all'asta per due soldi | l'immobile è stato aggiudicato a un quarto del valore: si può bloccare? | prezzo vile all'asta: che cosa può fare il debitore? | la casa valeva duecentomila euro e l'hanno presa a cinquantamila | si può sospendere il decreto di trasferimento per prezzo ingiusto? | dopo tanti ribassi stanno svendendo la mia casa | il giudice dell'esecuzione può fermare la vendita a prezzo troppo basso? | l'asta è andata a una cifra ridicola | il mio appartamento è stato svenduto in tribunale | articolo 586: quando il prezzo è notevolmente inferiore al giusto?
+
+@ ar_aggiudicatario_non_paga | esecuzione | chi vince l'asta e poi non paga
++ Se non versa il prezzo nel termine perde l'acquisto e la cauzione, e la casa torna all'asta. {cpc:587 dichiara la decadenza dell'aggiudicatario, pronuncia la perdita della cauzione a titolo di multa e quindi dispone un nuovo incanto}
++ Con le rate basta un ritardo di oltre dieci giorni su una sola rata, e si perdono anche quelle già pagate. {cpc:587 non ha versato anche una sola rata entro dieci giorni dalla scadenza del termine} {cpc:587 la perdita a titolo di multa anche delle rate già versate}
++ Se la nuova vendita rende meno, deve pagare la differenza. {cpc:587 l'aggiudicatario inadempiente è tenuto al pagamento della differenza}
+> se il mutuo ritarda avvisi subito il delegato e non lasci scadere il termine
+? termine per il saldo; cauzione versata; risposta della banca
+~ ho vinto l'asta ma la banca non mi dà il mutuo | non riesco a pagare il saldo della casa presa all'asta | l'aggiudicatario non ha versato il prezzo: che cosa succede? | perdo la cauzione se rinuncio alla casa vinta all'asta? | mi sono pentito di aver comprato all'asta | si può prorogare il termine per il saldo prezzo? | chi ha vinto la mia casa all'asta non ha pagato | decadenza dell'aggiudicatario: chi paga la differenza? | ho saltato una rata del prezzo dell'asta | mi sono aggiudicato un immobile e scopro che non ho abbastanza soldi
+
+@ ar_riparto_asta | esecuzione | come si dividono i soldi dell'asta
++ Dopo il pagamento del prezzo si prepara un progetto che dice chi viene pagato, e in quale ordine: prima chi ha ipoteche e privilegi. {cpc:596 alla formazione di un progetto di distribuzione, anche parziale, contenente la graduazione dei creditori che vi partecipano}
++ Le parti vengono convocate e possono contestarlo: decide il giudice. {cpc:596 l'audizione delle parti per la discussione sul progetto di distribuzione} {cpc:512 sorge controversia tra i creditori concorrenti}
++ Se tutti approvano, i pagamenti sono ordinati entro sette giorni. {cpc:598 ordina il pagamento agli aventi diritto delle singole quote entro sette giorni}
+> depositi in tempo la nota con capitale, interessi e spese: chi non la precisa rischia di restare fuori
+? prezzo ricavato; creditori e ipoteche; progetto di distribuzione
+~ la casa è stata venduta, quando prendo i miei soldi? | come contestiamo il progetto di distribuzione? | in che ordine vengono pagati i creditori dopo l'asta? | nel piano di riparto manca una parte del nostro credito | il delegato ha dato tutto alla banca e a me niente | avanza qualcosa al proprietario dopo la vendita all'asta? | entro quando si discute il piano di riparto? | il creditore ipotecario viene pagato prima di noi? | la casa all'asta ha reso più del debito, il resto a chi va? | la controversia in sede di distribuzione come si propone?
+
+@ ar_ingiunzione_notificata_tardi | monitorio | decreto ingiuntivo notificato in ritardo
++ Il decreto ingiuntivo va notificato entro sessanta giorni da quando è stato emesso, novanta se all'estero: altrimenti perde efficacia. {cpc:644 diventa inefficace qualora la notificazione non sia eseguita nel termine di}
++ Il creditore però può chiederne un altro. {cpc:644 la domanda può essere riproposta}
+> anche se il decreto è tardivo conviene fare opposizione nei quaranta giorni, senza ignorarlo
+? data del decreto; data di notifica; prova del debito
+~ il decreto ingiuntivo mi è arrivato dopo tre mesi, è valido? | entro quanto tempo si notifica il decreto ingiuntivo? | abbiamo notificato l'ingiunzione al settantesimo giorno: è inefficace? | il decreto porta una data di mezzo anno fa e me lo danno adesso | se il decreto ingiuntivo scade si può chiedere di nuovo? | la notifica del decreto non è andata a buon fine e i sessanta giorni sono passati | ingiunzione notificata fuori termine: che opposizione facciamo? | il termine per notificare il decreto si sospende ad agosto? | il creditore si è dimenticato di mandarmi il decreto in tempo | come si dichiara l'inefficacia del decreto ingiuntivo non notificato?
+
+@ ar_ipoteca_giudiziale | esecuzione | mettere ipoteca sui beni di chi ha perso la causa
++ Con una sentenza che condanna a pagare si può iscrivere ipoteca sulle case del debitore, senza chiedergli il permesso. {cc:2818 è titolo per iscrivere ipoteca sui beni del debitore}
++ Vale anche con il decreto ingiuntivo, se è esecutivo o l'opposizione è stata respinta. {cpc:655 costituiscono titolo per l'iscrizione dell'ipoteca giudiziale}
++ L'ipoteca dura venti anni e va rinnovata prima che scadano. {cc:2847 venti anni}
+> chi iscrive prima viene pagato prima: conviene muoversi appena si ha il provvedimento
+? sentenza o decreto; visura dei beni del debitore; somma da garantire
+~ ho vinto la causa, posso mettere ipoteca sulla casa di chi mi deve i soldi? | con il decreto ingiuntivo esecutivo si iscrive ipoteca? | come si iscrive l'ipoteca giudiziale? | mi hanno messo un'ipoteca sulla casa dopo una sentenza | la sentenza di primo grado basta per iscrivere ipoteca? | il creditore ha iscritto ipoteca per una somma esagerata | voglio garantirmi prima che venda la casa | l'ipoteca giudiziale va rinnovata dopo venti anni? | posso far cancellare l'ipoteca se vinco in appello? | il decreto provvisoriamente esecutivo vale per l'ipoteca giudiziale?
+
+@ ar_licenziamento_revocato | lavoro | licenziamento ritirato dal datore
++ Il datore può revocarlo entro quindici giorni da quando riceve l'impugnazione: il rapporto riprende come se nulla fosse, con la paga del periodo di mezzo. {dlgs23_2015:5 entro il termine di quindici giorni dalla comunicazione al datore di lavoro dell'impugnazione} {dlgs23_2015:5 si intende ripristinato senza soluzione di continuità}
++ Se la revoca arriva in tempo non c'è più l'indennità. {dlgs23_2015:5 non trovano applicazione i regimi sanzionatori}
+> dopo la revoca valida bisogna tornare al lavoro: l'assenza può diventare un nuovo motivo di licenziamento
+? data dell'impugnazione e della revoca; data di assunzione; lettera del datore
+~ mi avevano licenziato e adesso dicono di tornare al lavoro | il datore ha cambiato idea sul licenziamento, devo rientrare? | entro quando si può revocare il licenziamento? | ho contestato il licenziamento e mi hanno richiamato in azienda | la revoca arrivata dopo venti giorni è efficace? | se il datore ritira il licenziamento mi spettano i mesi persi? | possiamo revocare il licenziamento dopo la lettera dell'avvocato del lavoratore? | non voglio più tornare da chi mi ha licenziato, sono obbligato? | il lavoratore può rifiutare la revoca del licenziamento? | mi hanno mandato a casa e il giorno dopo dicono che era uno sbaglio
+
+@ ar_offerta_conciliativa | lavoro | assegno offerto dopo il licenziamento
++ Per chi è stato assunto dal sette marzo duemilaquindici il datore può offrire una mensilità per ogni anno di lavoro, da tre a ventisette, senza tasse e contributi. {dlgs23_2015:6 pari a una mensilità della retribuzione} {dlgs23_2015:6 non inferiore a tre e non superiore a ventisette mensilità}
++ Va offerta entro il termine per impugnare e in una sede protetta, con un assegno circolare. {dlgs23_2015:6 entro i termini di impugnazione stragiudiziale del licenziamento} {dlgs23_2015:6 mediante consegna al lavoratore di un assegno circolare}
++ Chi accetta l'assegno rinuncia a contestare il licenziamento. {dlgs23_2015:6 la rinuncia alla impugnazione del licenziamento}
+> prima di accettare confronti l'offerta con quello che potrebbe riconoscere il giudice
+? data di assunzione; anni di lavoro; ultima retribuzione; sede dell'incontro
+~ dopo avermi licenziato mi offrono un assegno per chiudere | l'offerta di conciliazione nel licenziamento quanto vale? | se accetto l'assegno circolare posso ancora fare causa? | il datore vuole chiudere il licenziamento con una mensilità per anno | l'importo dell'offerta conciliativa è tassato? | mi hanno convocato in sede sindacale per darmi un assegno | conviene accettare la conciliazione dopo il licenziamento? | entro quando il datore può fare l'offerta conciliativa? | quante mensilità si possono offrire al lavoratore licenziato? | l'azienda propone quattro mensilità esentasse e la rinuncia alla causa
+
+@ ar_prova_licenziamento | lavoro | chi deve provare il motivo del licenziamento
++ Deve provarlo il datore: tocca a lui dimostrare che la giusta causa o il giustificato motivo esiste. {l604:5 L'onere della prova della sussistenza della giusta causa o del giustificato motivo di licenziamento spetta al datore di lavoro}
++ Il motivo va scritto nella lettera di licenziamento. {l604:2 La comunicazione del licenziamento deve contenere la specificazione dei motivi}
+> il lavoratore deve invece provare i fatti che aggiunge lui, per esempio una discriminazione o una ritorsione
+? lettera di licenziamento; contestazione; documenti e testimoni
+~ il capo dice che ho rubato ma non ha prove | tocca a me dimostrare che non ho fatto niente? | l'onere della prova nel licenziamento su chi grava? | mi hanno licenziato per un fatto che non è mai successo | il datore deve provare la giusta causa? | nella lettera non c'è scritto perché mi licenziano | come si prova che il licenziamento è una ritorsione? | la ditta dice che c'è crisi ma non lo dimostra | è la mia parola contro quella del direttore | il datore può aggiungere in causa motivi diversi da quelli della lettera?
+
+@ ar_figli_urgenza | famiglia | decisione urgente del giudice sui figli
++ Se c'è un pericolo immediato e grave, il giudice può decidere subito, anche senza sentire prima l'altro genitore. {cpc:473bis15 In caso di pregiudizio imminente e irreparabile} {cpc:473bis15 adotta con decreto provvisoriamente esecutivo i provvedimenti necessari nell'interesse dei figli}
++ Entro quindici giorni si tiene l'udienza per confermare, cambiare o togliere la decisione. {cpc:473bis15 fissa entro i successivi quindici giorni l'udienza}
+> servono prove concrete del pericolo: referti, messaggi, relazioni della scuola o dei servizi
+? pericolo e prove; provvedimenti già esistenti; dove si trovano i figli
+~ il padre vuole portare via i bambini domani, serve un giudice subito | come si chiede un provvedimento indifferibile per i figli? | ho paura che la madre faccia del male a mio figlio | il giudice può decidere senza ascoltare l'altro genitore? | provvedimenti inaudita altera parte in materia di famiglia: quando? | l'ex beve e guida con i bambini in macchina | serve una decisione urgente sull'affidamento, non possiamo aspettare mesi | che cosa succede dopo il decreto urgente sui figli? | mia figlia torna dal padre piena di lividi | l'altro genitore minaccia di sparire con il bambino
+
+@ ar_reclamo_famiglia | famiglia | contestare i provvedimenti provvisori della separazione
++ Contro le prime decisioni su figli, casa e assegno si fa reclamo alla corte d'appello. {cpc:473bis24 Si può proporre reclamo con ricorso alla corte d'appello} {cpc:473bis24 contro i provvedimenti temporanei e urgenti}
++ Ci sono solo dieci giorni da quando il giudice lo dice in udienza, o dalla comunicazione. {cpc:473bis24 entro il termine perentorio di dieci giorni}
++ Se invece sono cambiati i fatti ci si rivolge al giudice della causa. {cpc:473bis24 Eventuali circostanze sopravvenute sono dedotte davanti al giudice di merito}
+> segni subito la data dell'udienza o della comunicazione: il termine è brevissimo
+? ordinanza e data; che cosa si contesta; fatti nuovi
+~ il giudice ha dato la casa a mia moglie alla prima udienza, posso oppormi? | entro quando si fa reclamo contro i provvedimenti provvisori della separazione? | l'assegno provvisorio è troppo alto: che rimedio abbiamo? | l'ordinanza presidenziale mi ha tolto i figli | reclamo in corte d'appello contro i provvedimenti temporanei: dieci giorni da quando? | alla prima udienza mi hanno fissato un mantenimento che non posso pagare | si può cambiare la decisione provvisoria sui figli? | i provvedimenti temporanei e urgenti sono impugnabili? | il giudice ha deciso in fretta senza guardare i miei redditi | dopo l'udienza ho perso il lavoro: reclamo o modifica?
+
+@ ar_parte_civile_impugna | procedura penale | assoluzione dell'imputato e risarcimento della vittima
++ Se l'imputato è assolto, la parte civile può impugnare la sentenza da sola, ma soltanto per il risarcimento. {cpp:576 ai soli effetti della responsabilità civile, contro la sentenza di proscioglimento}
++ In appello, se l'impugnazione è ammissibile, la causa passa al giudice civile, che usa anche le prove del processo penale. {cpp:573 rinviano per la prosecuzione, rispettivamente, al giudice o alla sezione civile competente}
++ La vittima non può far riaprire la condanna penale: quello può farlo solo il pubblico ministero. {cpp:576 ai soli effetti della responsabilità civile}
+> i termini sono quelli dell'appello penale: vanno calcolati dal deposito dei motivi
+? sentenza e data di deposito; costituzione di parte civile; danni richiesti
+~ hanno assolto chi mi ha fatto del male, posso fare appello io? | la parte civile può impugnare l'assoluzione? | l'imputato è stato prosciolto e io non ho avuto un euro | il pubblico ministero non fa appello: che cosa può fare la vittima? | impugnazione per i soli interessi civili: a chi va la causa? | sono parte civile e il giudice ha assolto tutti | la persona offesa non costituita può appellare? | dopo l'assoluzione posso ancora chiedere i danni? | se la parte civile vince in appello l'imputato viene condannato? | la sentenza di assoluzione mi toglie il risarcimento
+
+@ ar_lista_testi_penale | procedura penale | testimoni da indicare nel processo penale
++ Chi vuole far sentire testimoni o consulenti deve depositare la lista almeno sette giorni prima dell'udienza, spiegando su che cosa devono parlare. {cpp:468 almeno sette giorni prima della data fissata per il dibattimento, la lista con la indicazione delle circostanze}
++ Se è tardiva, la lista è inammissibile. {cpp:468 a pena di inammissibilità}
+> prepari subito nomi, indirizzi e fatti su cui ognuno può riferire
+? data della prima udienza; nomi e recapiti dei testimoni; fatti da provare
+~ devo portare dei testimoni al mio processo, come faccio? | entro quando si deposita la lista testi? | la lista dei testimoni è stata depositata in ritardo | il termine di sette giorni per la lista testi è libero? | voglio far sentire mio fratello al processo penale | abbiamo dimenticato di indicare un testimone nella lista | che cosa deve contenere la lista testimoniale? | il pubblico ministero ha depositato la lista fuori termine | come si citano i testimoni della difesa? | ho una persona che può dire che non c'ero, a chi lo comunico?
+
+@ ar_notifiche_al_difensore | procedura penale | atti penali mandati all'avvocato invece che a casa
++ Dopo il primo atto le notifiche all'indagato libero si fanno al suo avvocato, di fiducia o d'ufficio. {cpp:157bis sono eseguite mediante consegna al difensore di fiducia o di ufficio}
++ Alcuni atti vanno invece sempre alla persona: l'avviso dell'udienza preliminare, la citazione a giudizio e il decreto penale di condanna. {cpp:157bis diverse dalla notificazione dell'avviso di fissazione dell'udienza preliminare, della citazione in giudizio}
++ Per questo bisogna lasciare all'avvocato un recapito sempre valido. {cpp:161 ha l'onere di indicare al difensore ogni recapito, anche telefonico}
+> se cambia casa o telefono lo dica subito al difensore, anche a quello d'ufficio
+? primo atto ricevuto; domicilio dichiarato o eletto; nome del difensore
+~ gli avvisi del processo arrivano solo al mio avvocato, è normale? | ho cambiato casa e non ho più ricevuto niente dal tribunale penale | la notifica all'imputato presso il difensore è valida? | che cosa significa eleggere domicilio presso l'avvocato? | mi hanno fatto firmare un foglio con il domicilio per le notifiche | l'avvocato d'ufficio non mi ha mai avvisato dell'udienza | la citazione a giudizio va notificata all'imputato di persona? | elezione di domicilio nel processo penale: conviene? | quali atti penali non si possono notificare al difensore? | il difensore non riesce a trovare il suo assistito
+
+@ ar_appello_peggiora | procedura penale | rischio che l'appello aumenti la pena
++ Se fa appello solo l'imputato, il giudice non può dargli una pena più grave. {cpp:597 Quando appellante è il solo imputato, il giudice non può irrogare una pena più grave}
++ Se fa appello anche il pubblico ministero, la pena può aumentare e un'assoluzione può diventare condanna. {cpp:597 aumentare la quantità della pena} {cpp:597 il giudice può pronunciare condanna}
+> prima di decidere verifichi se il pubblico ministero ha impugnato o è ancora in tempo
+? sentenza; chi ha impugnato; termini
+~ se faccio appello rischio di prendere più anni? | l'appello può peggiorare la condanna? | il divieto di reformatio in peius come funziona? | anche il pubblico ministero ha fatto appello, che cosa rischio? | ho avuto due anni, in appello possono darmene tre? | conviene appellare una condanna lieve? | sono stato assolto ma il pm ha impugnato | il giudice d'appello può togliere la sospensione condizionale? | mi dicono di non fare appello perché può andare peggio | possono cambiare il reato in appello con uno più grave?
+
+@ ar_concordato_appello_penale | procedura penale | accordo sulla pena in appello
++ In appello difesa e accusa possono accordarsi su alcuni motivi e sulla nuova pena, rinunciando agli altri. {cpp:599bis Le parti possono dichiarare di concordare sull'accoglimento, in tutto o in parte, dei motivi di appello, con rinuncia agli altri eventuali motivi}
++ L'accordo si presenta almeno quindici giorni prima dell'udienza, a pena di decadenza. {cpp:599bis previsto a pena di decadenza, di quindici giorni prima dell'udienza}
+> la rinuncia agli altri motivi è definitiva se il giudice accoglie l'accordo: va decisa con il cliente
+? sentenza; motivi di appello; data dell'udienza; pena proposta
+~ si può patteggiare in appello? | concordato in appello nel processo penale: entro quando? | il procuratore generale propone una pena più bassa se rinunciamo ai motivi | possiamo accordarci sulla pena in secondo grado? | con il concordato in appello si rinuncia agli altri motivi? | il mio avvocato dice che in appello possiamo trovare un accordo | che cosa serve per l'accordo sui motivi di appello? | è tardi per patteggiare, ho già la condanna di primo grado | nel concordato ex articolo 599 bis si può chiedere la pena sostitutiva? | se il giudice rifiuta l'accordo in appello che cosa succede?
+
+@ ar_mandato_impugnare | procedura penale | imputato assente e mandato per fare appello
++ Se l'imputato è stato giudicato in assenza, il difensore d'ufficio può impugnare solo con un mandato specifico. {cpp:581 Nel caso di imputato rispetto al quale si è proceduto in assenza, con l'atto d'impugnazione del difensore} {cpp:581 di ufficio}
++ Il mandato deve essere rilasciato dopo la sentenza e contenere la dichiarazione o l'elezione di domicilio, altrimenti l'impugnazione è inammissibile. {cpp:581 a pena d'inammissibilità, specifico mandato ad impugnare, rilasciato dopo la pronuncia della sentenza e contenente la dichiarazione o l'elezione di domicilio}
++ Per impugnare il difensore dell'imputato assente ha quindici giorni in più del termine normale. {cpp:585 sono aumentati di quindici giorni per l'impugnazione del difensore dell'imputato giudicato in assenza}
+> il difensore dell'assente ha quindici giorni in più per impugnare: conviene usarli per rintracciare il cliente
+? sentenza e data; se l'imputato era assente; tipo di difensore; mandato
+~ il difensore d'ufficio può fare appello senza il cliente? | l'imputato assente è irreperibile: possiamo impugnare? | serve un mandato specifico per appellare la sentenza penale? | il mandato a impugnare firmato prima della sentenza è valido? | l'appello è stato dichiarato inammissibile perché mancava il mandato | sono stato condannato mentre ero all'estero, come faccio appello? | il difensore di fiducia dell'assente ha bisogno del mandato? | che cosa deve contenere il mandato ad impugnare? | elezione di domicilio con l'atto di appello penale: è obbligatoria? | il mio assistito non risponde e i termini per l'appello scadono
+
+@ ar_sospensione_atto_fiscale | tributi | sospendere la cartella o l'avviso durante il ricorso
++ Il ricorso da solo non blocca il pagamento. Se la somma causa un danno grave e irreparabile, si chiede ai giudici tributari di sospenderla. {dlgs546:47 un danno grave ed irreparabile} {dlgs546:47 la sospensione dell'esecuzione dell'atto stesso}
++ La richiesta si fa nel ricorso o con un atto a parte, e va trattata entro trenta giorni. {dlgs546:47 con istanza motivata proposta nel ricorso o con atto separato} {dlgs546:47 non oltre il trentesimo giorno dalla presentazione}
+> alleghi bilanci, conti e redditi: il danno va dimostrato, non solo affermato
+? atto impugnato; ricorso; prova della difficoltà economica
+~ ho fatto ricorso ma intanto l'Agenzia vuole i soldi | si può bloccare la cartella mentre aspetto il giudice tributario? | istanza di sospensione dell'atto impugnato: come si propone? | se pago la cartella la mia ditta chiude, si può fermare? | il ricorso tributario sospende la riscossione? | quanto tempo ci mette il giudice a decidere sulla sospensione? | possiamo chiedere la sospensiva anche in appello tributario? | hanno iniziato a pignorarmi anche se ho fatto ricorso contro l'avviso | come si prova il danno grave e irreparabile davanti al giudice tributario? | la sospensione della cartella vale fino alla sentenza?
+
+@ ar_testimoni_tributario | tributi | testimoni nella causa contro il Fisco
++ Anche nella causa tributaria il giudice può ammettere testimoni, ma solo con dichiarazioni scritte su un modulo. {dlgs546:7 può ammettere la prova testimoniale, assunta con le forme di cui}
++ Lo fa se lo ritiene necessario, anche senza l'accordo delle parti. Contro un verbale ufficiale si può provare solo su fatti diversi da quelli attestati. {dlgs546:7 ove lo ritenga necessario ai fini della decisione e anche senza l'accordo delle parti} {dlgs546:7 soltanto su circostanze di fatto diverse da quelle attestate dal pubblico ufficiale}
+> chieda la prova già nel ricorso, indicando i nomi e i fatti precisi
+? ricorso; nomi dei testimoni; verbale contestato
+~ posso portare testimoni contro l'Agenzia delle Entrate? | la prova testimoniale è ammessa nel processo tributario? | il giudice tributario può sentire i miei clienti? | come si chiede la testimonianza scritta davanti alla corte tributaria? | la Finanza ha scritto cose false nel verbale e ho dei testimoni | dichiarazioni di terzi nel giudizio tributario: valgono? | ho persone che possono confermare che quei soldi erano un prestito | testimoni e verbale della Guardia di Finanza: che limiti ci sono? | si può fare il giuramento nel processo tributario? | il giudice delle tasse ascolta i testimoni?
+
+@ ar_termine_accertamento | tributi | fino a quando il Fisco può controllare
++ L'avviso di accertamento va notificato entro il trentuno dicembre del quinto anno dopo quello della dichiarazione. {dpr600:43 entro il 31 dicembre del quinto anno successivo a quello in cui è stata presentata la dichiarazione}
++ Se arriva dopo è decaduto, ma bisogna dirlo nel ricorso entro sessanta giorni. {dpr600:43 a pena di decadenza} {dlgs546:21 entro sessanta giorni}
++ Se la dichiarazione non è stata presentata, il tempo è più lungo: sette anni. {dpr600:43 del settimo anno successivo}
+> controlli la data in cui l'atto è stato spedito o notificato, non quella scritta sull'avviso
+? anno controllato; data della dichiarazione; data di notifica
+~ quanti anni indietro può andare l'Agenzia delle Entrate? | mi controllano una dichiarazione di sei anni fa, possono farlo? | entro quando va notificato l'avviso di accertamento? | decadenza dell'accertamento: come si calcola? | il Fisco mi chiede le tasse di tanti anni fa | per quanti anni devo conservare le carte delle tasse? | l'avviso è arrivato a gennaio per il quinto anno: è tardivo? | non avevo fatto la dichiarazione, fino a quando possono chiedermi le tasse? | l'accertamento notificato oltre il termine è nullo? | dopo quanto tempo una dichiarazione non si può più controllare?
+
+@ ar_credito_tardivo | crisi d'impresa | credito presentato in ritardo nel fallimento
++ Se ha saltato il termine per la domanda, può ancora presentarla come tardiva entro sei mesi da quando lo stato passivo è esecutivo. {ccii:208 non oltre quello di sei mesi dal deposito del decreto di esecutività dello stato passivo sono considerate tardive}
++ Dopo, serve provare che il ritardo non dipende da propria colpa. {ccii:208 non imputabile}
+> chi arriva tardi rischia di trovare già distribuita una parte dei soldi: conviene non aspettare
+? sentenza e data; decreto di esecutività; documenti del credito
+~ ho saputo tardi che la ditta era fallita, posso ancora chiedere i miei soldi? | il termine per l'ammissione al passivo è scaduto: che facciamo? | domanda tardiva di ammissione al passivo: entro quando? | nessuno mi ha avvisato del fallimento del mio debitore | insinuazione ultratardiva: quando è ammessa? | sono un ex dipendente e non ho fatto domanda al curatore in tempo | il curatore non ci ha mandato l'avviso: siamo ancora in termine? | posso entrare nel fallimento dopo l'udienza di verifica? | ho una fattura non pagata e il fallimento è di un anno fa | i creditori tardivi partecipano ai riparti già fatti?
+
+@ ar_credito_escluso | crisi d'impresa | credito non ammesso dal giudice del fallimento
++ Se il credito viene escluso o ridotto si fa opposizione al tribunale, contro il curatore. {ccii:206 Con l'opposizione il creditore o il titolare di diritti su beni mobili o immobili contestano che la propria domanda sia stata accolta in parte o sia stata respinta}
++ Ci sono trenta giorni dalla comunicazione. {ccii:207 entro il termine perentorio di trenta giorni dalla comunicazione}
++ Tutte le prove e le eccezioni vanno indicate subito nel ricorso. {ccii:207 a pena di decadenza}
+> rilegga il motivo dell'esclusione: spesso manca un documento con data certa
+? comunicazione del curatore e data; domanda presentata; documenti del credito
+~ il curatore non ha riconosciuto il mio credito | opposizione allo stato passivo: qual è il termine? | mi hanno ammesso solo per metà della somma | il giudice delegato ha escluso il privilegio: come ci opponiamo? | la mia fattura è stata scartata nel fallimento | come si impugna lo stato passivo? | hanno ammesso al passivo un credito falso di un altro | nell'opposizione allo stato passivo si possono produrre nuovi documenti? | non mi hanno riconosciuto il TFR nel fallimento della ditta | contro chi si propone l'opposizione allo stato passivo?
+
+@ ar_preliminare_fallimento | crisi d'impresa | costruttore fallito prima del rogito
++ Il curatore può sciogliersi dal preliminare e lasciare la casa nel fallimento. {ccii:173 Il curatore può sciogliersi dal contratto preliminare di vendita immobiliare}
++ Se il preliminare era trascritto, i soldi versati si chiedono nel passivo con un privilegio, ma senza danni. {ccii:173 ha diritto di far valere il proprio credito nel passivo, senza che gli sia dovuto il risarcimento del danno, e gode del privilegio}
+> controlli subito se aveva la fideiussione del costruttore: è la strada più rapida per riavere gli acconti
+? preliminare e trascrizione; acconti versati; fideiussione; data del fallimento
+~ il costruttore è fallito e io avevo già dato gli acconti per la casa | ho il compromesso ma il venditore è fallito prima del notaio | il curatore può sciogliersi dal preliminare? | perdo i soldi versati se l'impresa fallisce prima del rogito? | preliminare trascritto e liquidazione giudiziale del promittente venditore | la ditta che mi vendeva l'appartamento ha chiuso per fallimento | domanda di esecuzione specifica trascritta prima del fallimento: vale? | il curatore mi ha scritto che non mi vende più la casa | abito già nell'appartamento ma il costruttore è fallito | quale privilegio ha il promissario acquirente nel fallimento?
+
+@ ar_far_fallire | crisi d'impresa | chiedere il fallimento di chi non paga
++ Il creditore può chiederlo se il debitore è un'impresa commerciale che non riesce più a pagare. {ccii:37 La domanda di apertura della liquidazione giudiziale è proposta con ricorso del debitore} {ccii:121 siano in stato di insolvenza}
++ Le imprese piccole sono escluse: attivo fino a trecentomila euro, ricavi fino a duecentomila e debiti fino a cinquecentomila, tutti insieme. {ccii:2 non superiore ad euro trecentomila} {ccii:2 non superiore ad euro duecentomila} {ccii:2 non superiore ad euro cinquecentomila}
++ I debiti scaduti devono essere almeno trentamila euro. {ccii:49 inferiore a euro trentamila}
+> prima guardi bilanci e protesti: se l'impresa è piccola la strada è la liquidazione controllata
+? bilanci del debitore; credito e titolo; pignoramenti andati a vuoto
+~ una ditta mi deve cinquantamila euro, posso farla fallire? | chi può chiedere la liquidazione giudiziale? | quali sono le soglie di fallibilità? | il debitore è insolvente: conviene l'istanza di fallimento? | per quale importo si può chiedere il fallimento di una società? | la ditta individuale piccola può fallire? | voglio che la società che non mi paga venga chiusa dal tribunale | il pignoramento è andato a vuoto, chiediamo la liquidazione giudiziale? | come si presenta la domanda per far fallire un debitore? | un artigiano può essere dichiarato fallito?
+
+@ ar_motivi_aggiunti | diritto amministrativo | nuovi atti scoperti durante il ricorso al TAR
++ Se durante la causa esce un altro atto o si scopre un vizio nuovo, si aggiunge al ricorso con i motivi aggiunti. {cpa:43 possono introdurre con motivi aggiunti nuove ragioni a sostegno delle domande già proposte, ovvero domande nuove purché connesse}
++ Valgono gli stessi termini del ricorso, quindi di regola sessanta giorni da quando si conosce l'atto. {cpa:43 si applica la disciplina prevista per il ricorso, ivi compresa quella relativa ai termini} {cpa:29 nel termine di decadenza di sessanta giorni}
+> segni il giorno in cui ha avuto l'atto nuovo: il termine riparte da lì solo per quello
+? ricorso già presentato; atto nuovo e data; vizi scoperti
+~ dopo il ricorso al TAR il Comune ha fatto un altro atto | abbiamo avuto i documenti solo ora e c'è un vizio nuovo | motivi aggiunti al TAR: qual è il termine? | dall'accesso agli atti è venuto fuori un altro motivo contro la gara | posso aggiungere qualcosa al ricorso già depositato al TAR? | il ministero ha emesso un nuovo provvedimento mentre siamo in causa | serve un nuovo ricorso o bastano i motivi aggiunti? | la commissione ha rifatto la graduatoria dopo il mio ricorso | i motivi aggiunti vanno notificati alle controparti? | hanno sostituito l'ordinanza che avevo impugnato
+
+@ ar_pec_non_consegnata | processo civile | notifica PEC non riuscita
++ Se la PEC non arriva per colpa di chi la riceve, per esempio la casella piena, l'avvocato inserisce l'atto nel portale dei servizi telematici. {l53:3ter non ha esito positivo per causa imputabile al destinatario, l'avvocato la esegue mediante inserimento dell'atto da notificare nel portale dei servizi telematici}
++ La notifica vale dal decimo giorno dopo l'inserimento, o prima se il destinatario apre l'atto. {l53:3ter nel decimo giorno successivo a quello in cui è compiuto l'inserimento ovvero, se anteriore, nella data in cui egli accede all'area riservata}
++ Se il problema non dipende dal destinatario, si notifica per posta o con l'ufficiale giudiziario. {l53:3ter non ha esito positivo per causa non imputabile al destinatario, essa è eseguita dall'avvocato a mezzo del servizio postale o dall'ufficiale giudiziario}
+> conservi l'avviso di mancata consegna: dice la causa e serve come prova
+? ricevute della PEC; motivo della mancata consegna; termine che scade
+~ la PEC della controparte risulta piena, la notifica vale? | mi è tornato l'avviso di mancata consegna della notifica | casella PEC del destinatario satura: come procediamo? | l'indirizzo PEC della società non esiste più | che cosa si fa se la notifica telematica non va a buon fine? | la mia PEC era piena e hanno notificato lo stesso | l'azienda ha lasciato scadere la PEC: come le notifichiamo il decreto? | notifica nel portale dei servizi telematici: quando si perfeziona? | la ricevuta dice errore di consegna, il termine è salvo? | il destinatario non ha una PEC nei registri pubblici

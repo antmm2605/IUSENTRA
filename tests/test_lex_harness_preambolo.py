@@ -11,6 +11,7 @@ from datetime import date
 import pytest
 
 from lex.harness import rispondi
+from tests.lex_materie_casi import equivale
 from lex.harness.fattispecie.schede import senza_importi
 from lex.harness.norme import ISTANTANEA
 from lex.harness.richiesta import separa
@@ -63,7 +64,7 @@ CASI = [
 @pytest.mark.parametrize("regola,domanda", CASI, ids=[r for r, _ in CASI])
 def test_preambolo_estraneo_non_decide_lo_strumento(regola, domanda):
     r = rispondi(domanda + OGGI, oggi=date(2026, 11, 24))
-    assert r is not None and r.regola == regola, (r.regola if r else None)
+    assert r is not None and equivale(r.regola, regola), (r.regola if r else None)
     assert not r.affermazioni_tolte and not r.citazioni_non_verificate
 
 

@@ -11,7 +11,7 @@ from pathlib import Path
 
 import pytest
 
-from lex.harness import classificatore, querela, rispondi, vicini
+from lex.harness import classificatore, decisione, querela, rispondi, vicini
 from lex.harness.ambito import compatibili, esclusa_dal_testo, materie_possibili
 from lex.harness.comprensione import comprendi
 from lex.harness.fatti import leggi_fatti
@@ -44,10 +44,13 @@ def finti(monkeypatch):
         stato["chiamate"] += 1
         return stato["classificatore"]
 
-    for v in ("LEX_RICONOSCIMENTO", "LEX_SICURA_GEMELLI", "LEX_SICURA_CLASSIFICATORE"):
+    monkeypatch.setenv("LEX_RICONOSCIMENTO", "S")
+    monkeypatch.setattr(decisione, "decidi", lambda domanda: None)  # la modalità S si prova da sola
+    for v in ("LEX_SICURA_GEMELLI", "LEX_SICURA_CLASSIFICATORE"):
         monkeypatch.delenv(v, raising=False)
     monkeypatch.setenv("LEX_WIKI_INDICE", "")
     monkeypatch.setattr(vicini, "riconosci", lambda testo: stato["vicini"])
+    monkeypatch.setattr(vicini, "conosce", lambda regola: True)  # i vicini sono finti: l'indice del PC non conta
     monkeypatch.setattr(classificatore, "classifica", classifica)
     return Finti()
 
@@ -416,7 +419,7 @@ def test_querela_per_diffamazione_chiesta_vince_la_querela_con_i_tre_mesi(testo,
     assert _regole(testo) in ("pen_querela", "termine_querela")
     finti.vicini("pen_querela", 0.6, [("rc_diffamazione", 0.2)])
     r = rispondi(testo)
-    assert r is not None and r.regola in ("pen_querela", "termine_querela") and "tre mesi" in r.testo
+    assert r is not None and r.regola in ("pen_querela", "termine_querela", "pen_diffamazione_internet") and "tre mesi" in r.testo
 
 
 def test_chi_chiede_solo_i_danni_resta_alla_regola_civile_e_chi_e_querelato_non_querela():

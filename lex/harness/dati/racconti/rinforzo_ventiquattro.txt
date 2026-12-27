@@ -1,0 +1,119 @@
+# Storie inventate: impresa, processo penale, processo civile, pubblica amministrazione, spiegati con parole comuni.
+vi_amministratore: Faccio l'amministratore di una srl e temo per i miei beni | L'amministratore della nostra società ha fatto debiti senza dirci niente | Mi vogliono nominare amministratore, che rischi corro?
+vi_concordato: La mia ditta può mettersi d'accordo con tutti i creditori? | Il nostro fornitore ha chiesto il concordato, quanto prendo? | Che differenza c'è fra concordato e liquidazione?
+vi_conservazione_dati: Per quanto tempo posso tenere i documenti dei clienti? | Dopo quanti anni devo cancellare i curriculum ricevuti? | Un ex cliente vuole sapere per quanto tengo i suoi dati
+vi_diritto_autore: Hanno copiato i testi del mio sito | Posso usare una canzone in un video aziendale? | Il fotografo dice che le foto del matrimonio sono sue
+vi_dpo: La mia ditta deve nominare un responsabile della privacy? | Chi risponde se il consulente paghe perde i dati? | Che cosa fa il DPO?
+vi_informativa: Che cosa devo far firmare ai clienti per la privacy? | Il modulo della privacy è obbligatorio per il mio negozio? | Ho già spuntato il consenso, posso toglierlo?
+vi_liquidazione_giudiziale: Che cosa mi succede se fallisco? | Quando un'impresa può essere dichiarata fallita?
+vi_marchio: Voglio proteggere il nome del mio prodotto | Quanto dura un marchio registrato? | Dove si registra un logo?
+vi_societa_persone: In una snc rispondo con i miei soldi? | Siamo in due e vogliamo fare una società semplice | Il socio accomandante paga i debiti?
+vi_sovraindebitamento: Ho debiti con tutti e uno stipendio solo | C'è una legge per chi non ce la fa più a pagare? | Posso cancellare i debiti e ripartire?
+vi_srl_spa: Conviene una srl o una spa? | Quanto capitale serve per aprire una srl? | Posso fare una srl da solo?
+vk_415bis: Ho venti giorni per dire la mia al pubblico ministero? | È arrivata la carta che chiude le indagini
+vk_41bis: Che cosa vuol dire carcere duro? | Mio zio è al 41 bis, possiamo vederlo? | Quante telefonate ha chi è al carcere duro?
+vk_affidamento_prova: Mio figlio può scontare la pena lavorando fuori? | Come si chiede l'affidamento ai servizi?
+vk_archiviazione_assoluzione: Hanno archiviato la mia denuncia, posso oppormi? | Che differenza c'è fra archiviato e assolto? | Il pubblico ministero vuole chiudere il caso
+vk_difensore_ufficio: Mi hanno dato un avvocato d'ufficio, lo devo pagare? | Non ho un avvocato, chi mi difende? | Posso cambiare il difensore che mi hanno assegnato?
+vk_domiciliari: Mio marito è ai domiciliari, può andare dal medico? | Ai domiciliari si può ricevere gente in casa? | Che cosa succede se si esce dai domiciliari?
+vk_flagranza: L'hanno preso mentre rubava, ora che cosa succede? | Un privato può fermare un ladro? | Quando possono arrestare senza un ordine del giudice?
+vk_immediato_direttissimo: Mio fratello viene processato subito, è normale? | Che cos'è il processo per direttissima?
+vk_incidente_probatorio: Vogliono sentire il testimone prima del processo | Il giudice farà un incidente probatorio, che cos'è?
+vk_indagato_imputato: Sono solo indagato, vuol dire che sono colpevole? | Quando uno diventa imputato?
+vk_informazione_garanzia: Ho ricevuto un'informazione di garanzia, devo preoccuparmi? | Che cosa significa ricevere un avviso di garanzia?
+vk_intercettazioni: Penso di avere il telefono sotto controllo | Quando possono ascoltare le telefonate? | Le mie chiamate con l'avvocato possono essere registrate?
+vk_interrogatorio_garanzia: Domani il giudice interroga mio figlio in carcere | Conviene parlare o stare zitti davanti al giudice?
+vk_misure_alternative: Mia sorella ha due anni di pena e un bambino piccolo | Detenzione domiciliare, chi la può avere?
+vk_misure_cautelari: Perché l'hanno messo in carcere se non c'è ancora la condanna? | Quanto può durare la custodia prima del processo? | Il giudice ha vietato a mio fratello di tornare a casa
+vk_misure_interdittive: Il giudice mi ha sospeso dal lavoro in ospedale | Mi hanno vietato di fare l'imprenditore per sei mesi
+vk_obbligo_firma: Devo firmare in caserma tre volte a settimana | Posso chiedere di togliere l'obbligo di firma?
+vk_perquisizione: Sono venuti alle sei di mattina a controllare tutta la casa | Possono perquisire senza un foglio del giudice? | Durante la perquisizione può venire il mio avvocato?
+vk_persona_offesa: Sono la vittima, che diritti ho nel processo? | Come chiedo i danni nel processo penale? | Posso avere un avvocato anche se sono la vittima?
+vk_riesame: Come si fa a far uscire uno dal carcere prima del processo? | Quanti giorni ci sono per il riesame? | Il tribunale può annullare l'arresto?
+vk_udienza_preliminare: Che cosa succede all'udienza preliminare? | Il giudice può prosciogliermi prima del processo?
+vn_amnistia_indulto: Che differenza c'è fra amnistia e indulto? | Si può chiedere la grazia al Presidente? | L'indulto cancella il reato?
+vn_appropriazione: Ha tenuto i soldi della cassa comune | Gli ho affidato la barca e se l'è venduta | L'amministratore si è tenuto le quote
+vn_attenuanti: Se risarcisco prima del processo la pena scende? | Ho confessato, avrò uno sconto? | Che cosa sono le aggravanti?
+vn_calunnia_diffamazione: Mi ha denunciato sapendo che ero innocente | Parla male di me con tutto il paese | L'ingiuria è ancora un reato?
+vn_concorso: Ero in macchina con chi ha rubato, rischio anch'io? | Ho solo fatto il palo, è reato lo stesso?
+vn_confisca: Lo Stato si prende la macchina usata per lo spaccio | Mi confiscano la casa anche se l'ho comprata onestamente?
+vn_estorsione: Mi chiedono soldi per non bruciarmi il negozio | Se non pago dicono che mi fanno chiudere | Vuole soldi per ridarmi la bici rubata
+vn_falsa_testimonianza: Il testimone ha mentito al giudice | Ho detto una cosa non vera in tribunale, posso correggere?
+vn_furto_rapina: Mi ha strappato la collana dal collo, è furto o rapina? | Quanto si rischia per una rapina? | Rubare in un supermercato quanti anni sono?
+vn_legittima_difesa: Se uno mi entra in casa di notte posso difendermi? | Ho colpito l'aggressore, mi possono condannare?
+vn_oblazione: Posso chiudere un reato pagando una somma? | Quando si può pagare per estinguere il reato?
+vn_omissione_soccorso: Ho visto uno a terra e non mi sono fermato | Che cosa rischia chi non aiuta un ferito?
+vn_peculato_corruzione: Un impiegato si è preso i soldi dell'ufficio | Il funzionario vuole una bustarella | Ho regalato qualcosa a un dipendente comunale, è corruzione?
+vn_recidiva: Ho già una condanna, stavolta la pena sarà più alta? | Che cosa vuol dire essere recidivi?
+vn_riabilitazione: Ho scontato tutto dieci anni fa, posso ripulire il passato? | Come si chiede la riabilitazione?
+vn_ricettazione: Che cosa rischia chi rivende merce rubata?
+vn_simulazione_reato: Ho denunciato un furto che non c'è stato | Ha finto una rapina per i soldi dell'assicurazione
+vn_sospensione_condizionale: È la prima condanna, finisco in carcere? | Che cosa succede se rifaccio un reato con la pena sospesa?
+vn_stato_necessita: Ho rubato il pane perché avevo fame | Ho sfondato una porta per salvare un bambino
+vn_tentativo: Non è riuscito a rubare niente, è reato lo stesso?
+vn_truffa: Con documenti falsi si è fatto dare un anticipo | Mi hanno raggirato con la scusa di un'eredità
+vp_atto_pubblico: Che valore ha un atto fatto dal notaio rispetto a uno privato? | Una scrittura privata si può contestare?
+vp_chiamata_terzo: Mi fanno causa ma la colpa è del fornitore | Posso far entrare nella causa la mia assicurazione?
+vp_competenza: In quale città devo fare la causa? | Abito a Lecce e lui a Torino, dove si va? | Giudice di pace o tribunale?
+vp_confessione: Ha ammesso tutto in un messaggio, vale come prova? | Quello che ho detto all'altro avvocato può essere usato contro di me?
+vp_foro_consumatore: Il contratto dice che la causa si fa a Milano ma io vivo in Calabria | Ho comprato online, in quale tribunale vado?
+vp_giuramento: L'altro avvocato vuole farmi giurare in tribunale | Che cosa succede se giuro il falso in una causa?
+vp_impugna_gdp: Ho perso dal giudice di pace, dove faccio appello? | Si può appellare una causa da ottocento euro?
+vp_intervento: Vorrei entrare in una causa fra altri che mi riguarda | Posso inserirmi nella causa di mio fratello?
+vp_onere_prova: Chi deve dimostrare che ho pagato? | Tocca a me provare il danno? | Non ho prove, posso vincere?
+vp_presunzioni: Il giudice può decidere per indizi in una causa civile? | Bastano tre indizi per vincere?
+vp_querela_falso: Sul documento c'è una firma che non è mia | Come dimostro che un atto del notaio è falso?
+vp_riconvenzionale: Mi fa causa ma è lui che mi deve dei soldi | Posso chiedere i danni nella stessa causa?
+vp_testimoni: Quanti testimoni posso portare? | Il testimone è un mio amico, vale?
+vp_valore_causa: Come si calcola il valore di una causa? | Non so quanto chiedere di danni, che cosa scrivo?
+vp_litispendenza: Ha aperto due cause uguali in due tribunali | Che cosa succede se la stessa causa è già da un'altra parte?
+vu_accesso_civico: Posso vedere quanto ha speso il Comune per la festa? | Un cittadino qualunque può chiedere le carte del Comune?
+vu_asilo: Sono scappato dalla guerra, come chiedo protezione? | Mi hanno negato l'asilo, posso ricorrere? | Ho presentato domanda di asilo e aspetto da un anno
+vu_autocertificazione: Al posto del certificato posso scrivere io una dichiarazione? | L'ufficio pretende un certificato che ha già | Che cosa rischio se scrivo il falso in un'autocertificazione?
+vu_autotutela: Il Comune può togliermi un permesso dopo due anni? | L'ufficio ha annullato la mia concessione da solo
+vu_avvio_procedimento: Mi scrivono che hanno aperto un procedimento su di me | Chi è il responsabile della mia pratica?
+vu_contraddittorio: L'Agenzia mi manda uno schema di atto prima dell'accertamento | Ho sessanta giorni per rispondere al fisco prima della richiesta?
+vu_danno_erariale: La Corte dei conti mi chiede dei soldi | Un dirigente ha sprecato soldi pubblici, chi paga? | Ho fatto un errore in Comune, rispondo io?
+vu_difensore_civico: Il Comune non mi ascolta, c'è qualcuno che mi difende gratis? | A che cosa serve il difensore civico?
+vu_firma_digitale: Che valore ha un documento firmato digitalmente? | La PEC vale come la raccomandata?
+vu_interpello: Posso chiedere al fisco prima se una cosa è permessa? | Vorrei un parere ufficiale dell'Agenzia delle Entrate
+vu_preavviso_rigetto: Il Comune mi scrive che sta per dirmi di no | Ho dieci giorni per rispondere prima del rifiuto?
+vu_punti_patente: Quanti punti mi restano sulla patente? | Ho finito i punti, che cosa succede? | Come si recuperano i punti persi?
+vu_ravvedimento: Ho dimenticato di pagare l'Iva a marzo, come rimedio? | Pago in ritardo le tasse da solo, quanto costa? | Mi sono accorto di un errore nella dichiarazione
+vu_ricongiungimento: Voglio far venire mia madre dal Perù | Mia figlia è rimasta in Senegal, come la porto qui? | Quanto devo guadagnare per far venire la famiglia?
+vu_ricorso_gerarchico: Posso rivolgermi al capo dell'ufficio che mi ha detto no? | Si può ricorrere al superiore senza andare dal giudice?
+vu_ricorso_tar: Vorrei contestare una decisione della Regione | Entro quando si va al TAR? | Il Prefetto ha deciso contro di me
+vu_scia_permesso: Per rifare il bagno serve un permesso? | Che lavori posso fare con la SCIA? | Devo spostare un muro, che cosa presento?
+vu_silenzio: Il Comune non ha risposto entro i termini, la domanda è accolta? | Quando il silenzio vale come un sì?
+vx_appello_penale: Mio marito è stato condannato, come si fa appello? | Quanti giorni per appellare una condanna? | In appello la pena può aumentare?
+vx_denuncia_querela: Che differenza c'è fra denuncia e querela? | Vorrei solo segnalare un fatto ai carabinieri | Si può denunciare senza dire il proprio nome?
+vx_imputabilita: Chi è malato di mente può essere condannato? | Ha tredici anni, può andare a processo? | Era ubriaco, è meno colpevole?
+vx_ingiusta_detenzione: Sono stato in carcere otto mesi ed ero innocente | Mi hanno assolto dopo un anno ai domiciliari, mi pagano?
+vx_intervento_creditori: Ho anch'io un credito verso chi è all'asta
+vx_investigazioni: Il mio avvocato può cercare prove da solo? | Posso assumere un investigatore per difendermi?
+vx_liberazione: Quanti giorni di sconto si hanno per buona condotta? | Può avere un permesso premio per Natale?
+vx_misure_sicurezza: L'hanno assolto perché malato ma lo tengono in una struttura | Che cos'è la libertà vigilata?
+vx_nullita_atti: Un atto sbagliato fa cadere il processo?
+vx_opposizione_terzo: Hanno pignorato mobili che sono miei e non del debitore | Una sentenza fra altri mi danneggia
+vx_pene: Che differenza c'è fra multa e ammenda? | La pena si può trasformare in lavoro utile? | Che cos'è l'interdizione dai pubblici uffici?
+vx_perizia_prove: Il perito del tribunale è contro di me, posso nominarne uno mio? | Una prova presa in modo illegale vale?
+vx_prescrizione_reato: Dopo quanti anni non mi possono più processare? | Il processo va avanti da nove anni, scade? | Un furto del 2015 è prescritto?
+vx_reato_continuato: Ho tre condanne per fatti simili, si possono unire? | La pena si somma se ho fatto più furti?
+vx_revisione: È uscita una prova nuova dopo la condanna definitiva | Si può riaprire un processo finito?
+vx_revocazione: Ho scoperto dopo la sentenza che il documento era falso | Il giudice ha letto male le carte, posso far rivedere la decisione?
+vx_rilascio: Ho una sentenza che ordina di liberare la casa e non se ne vanno | Quando viene l'ufficiale giudiziario a liberare l'appartamento?
+vx_sequestri: Che tipi di sequestro esistono?
+ese_limiti_stipendio_pensione: Prendo novecento euro di pensione, me la toccano? | Ho già una trattenuta, ne possono fare un'altra?
+ese_precetto_durata: Il precetto quanto dura? | Ho ricevuto un precetto quattro mesi fa e non è venuto nessuno
+ese_prima_casa: Possono pignorarmi l'unica casa che ho? | Ho un solo appartamento e un debito con la banca
+ese_sentenza_vinta: La sentenza dice che mi deve cinquemila euro ma non li vedo
+ese_titolo_esecutivo: Che cosa serve per pignorare? | Un assegno basta per andare dall'ufficiale giudiziario?
+ese_debitore_senza_beni: Quello che mi deve i soldi non ha niente a suo nome | Il mio debitore vive di espedienti e non possiede nulla
+ar_soldi_del_figlio: Il papà ha speso i risparmi della bambina
+imp_insinuazione_passivo: Avevo una carta regalo e la catena di negozi è fallita | Il mobilificio ha chiuso per fallimento con il mio acconto
+fam_violenza_in_casa: Mio marito non mi lascia lavorare e controlla ogni euro | Mi impedisce di uscire e di vedere le amiche
+suc_primi_passi: Mi scrive un notaio per l'eredità di un parente mai visto | È morto un cugino lontano e pare che io sia erede
+lav_stipendio_non_pagato: Assistevo un'anziana e dopo la sua morte la famiglia non mi salda | Mi devono ancora due mensilità e la liquidazione
+ar_prestanome: Un conoscente vuole mettere il furgone a mio nome | Mi chiedono di intestarmi una società in cambio di soldi
+modifica_condizioni: La mia ex ora lavora, posso pagare di meno? | Ho cominciato a lavorare e lui vuole smettere di versare per i figli
+vf_fine_assegno: La mia ex convive con un altro, devo ancora pagarla? | Mi risposo, perdo l'assegno del primo marito?

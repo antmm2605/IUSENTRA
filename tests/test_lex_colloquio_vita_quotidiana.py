@@ -151,7 +151,7 @@ def test_agenda_del_giorno_con_una_scadenza(chiamata, monkeypatch, senza_lex_ai)
     monkeypatch.setattr(studio.db, "appointments", lambda *_: [])
     monkeypatch.setattr(studio.db, "deadlines", lambda *_: [(lunedi, scadenza)])
     testo = chiamata.dico("Lunedì vado in palestra la mattina o la sera?")["text"]
-    assert testo.startswith(f"{ONESTA}. Le posso dire però che lunedì {lunedi.day} ha 1 scadenza."), testo
+    assert testo.startswith(f"{ONESTA}. Le posso dire però che {studio._giorno_parlato(lunedi, oggi)} ha 1 scadenza."), testo
 
 
 def test_senza_permesso_dell_agenda_resta_la_frase_onesta(chiamata, monkeypatch, senza_lex_ai):

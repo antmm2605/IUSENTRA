@@ -1,0 +1,75 @@
+# Imprese, soci, crediti e banche, primo lotto (26/12/2026).
+@ ar_ditta_chiusa_credito | crediti | soldi da avere da una società chiusa
++ Dopo la cancellazione i creditori possono chiedere i soldi ai soci, fino a quello che hanno preso con la chiusura, e ai liquidatori se è stata colpa loro. {cc:2495 possono far valere i loro crediti nei confronti dei soci, fino alla concorrenza delle somme da questi riscosse in base al bilancio finale di liquidazione, e nei confronti dei liquidatori, se il mancato pagamento è dipeso da colpa di questi}
++ Entro un anno dalla cancellazione si può ancora chiedere la liquidazione giudiziale. {ccii:33 entro un anno dalla cessazione dell'attività del debitore}
+> Prendi la visura e il bilancio finale: dicono a chi sono andati i soldi. Se era una ditta individuale o una snc, i titolari rispondono con i loro beni.
+? visura; fatture; data della cancellazione; bilancio finale
+~ La ditta che mi deve dei soldi ha chiuso | La società è stata cancellata e non mi ha pagato | Il mio datore ha chiuso e mi deve tre stipendi | Il cliente ha aperto una nuova società e la vecchia non paga | Posso chiedere i soldi ai soci di una srl chiusa? | L'impresa che mi ha fatto i lavori non esiste più | Hanno chiuso la società apposta per non pagarmi | Il liquidatore ha pagato gli altri e non me
+@ ar_fornitore_fallito | crediti | cliente o fornitore in liquidazione giudiziale
++ I creditori devono presentare la domanda al curatore almeno trenta giorni prima dell'udienza. {ccii:201 almeno trenta giorni prima dell'udienza fissata per l'esame dello stato passivo}
++ Da quando si apre la procedura nessuno può più iniziare o continuare pignoramenti da solo. {ccii:150 anche per crediti maturati durante la liquidazione giudiziale, può essere iniziata o proseguita} {ccii:150 nessuna azione individuale esecutiva o}
+> Segui le PEC del curatore. Con la perdita sul credito puoi recuperare l'IVA con una nota di variazione.
+? fatture; PEC del curatore; data dell'udienza
+~ Un mio cliente è fallito e mi deve ventimila euro | Mi è arrivata la PEC di un curatore | Il fornitore è fallito e avevo pagato la merce | Come chiedo i miei soldi in un fallimento? | Ho perso il termine per la domanda al curatore | Riavrò qualcosa dal fallimento del cliente? | Stavo pignorando il debitore e hanno aperto il fallimento | Il curatore mi chiede indietro un pagamento ricevuto
+@ ar_revocatoria_curatore | crediti | curatore che chiede indietro un pagamento
++ Il curatore può far tornare indietro i pagamenti fatti nei sei mesi prima, se chi li ha presi sapeva che la ditta era in crisi. {ccii:166 se compiuti dal debitore dopo il deposito della domanda cui è seguita l'apertura della liquidazione giudiziale o nei sei mesi anteriori}
++ Non si toccano i pagamenti normali, fatti nei termini d'uso. {ccii:166 i pagamenti di beni e servizi effettuati nell'esercizio dell'attività d'impresa nei termini d'uso}
+> Non pagare subito: raccogli fatture ed estratti conto che mostrano che i pagamenti sono sempre avvenuti così.
+? lettera del curatore; pagamenti con le date; rapporti precedenti
+~ Il curatore vuole che restituisca i soldi che mi ha dato il cliente | Mi chiedono indietro un pagamento di cinque mesi prima del fallimento | Sono stato pagato regolarmente e ora vogliono i soldi | Il fallimento mi ha fatto causa per una revocatoria | Ho comprato una casa da una ditta poi fallita | La banca ha dovuto restituire i versamenti? | Come mi difendo dalla richiesta del curatore? | Ho ricevuto merce al posto dei soldi da una ditta fallita
+@ ar_socio_escluso | società | socio che non lavora o fa concorrenza e va escluso
++ Nelle società di persone gli altri soci, a maggioranza, possono escludere chi viola gravemente i suoi doveri. {cc:2286 L'esclusione di un socio può avere luogo per gravi inadempienze delle obbligazioni che derivano dalla legge o dal contratto sociale} {cc:2287 L'esclusione è deliberata dalla maggioranza dei soci}
++ Il socio escluso può opporsi davanti al giudice entro trenta giorni. {cc:2287 ha effetto decorsi trenta giorni dalla data della comunicazione al socio escluso} {cc:2287 può fare opposizione davanti al tribunale}
+> Se i soci sono solo due decide il giudice. Nella srl l'esclusione c'è solo se lo statuto la prevede per giusta causa.
+? contratto sociale; fatti con le date; comunicazioni
+~ Il mio socio non viene mai a lavorare | Siamo in due e lui non fa niente ma prende la metà | Il socio ha aperto un negozio uguale al nostro | Mi hanno escluso dalla società | Come mando via un socio? | Il mio socio beve e perdiamo i clienti | Ho trenta giorni per oppormi all'esclusione? | Mio cognato è socio e ci sta rovinando
+@ ar_soci_bloccati | società | due soci al cinquanta per cento che non si accordano
++ Se l'assemblea non riesce più a decidere, la società si scioglie. {cc:2484 per l'impossibilità di funzionamento o per la continuata inattività dell'assemblea}
+> Prima di arrivarci si può proporre che uno compri la quota dell'altro, o usare la mediazione. Guarda se lo statuto prevede un modo per uscire dallo stallo.
+? statuto; verbali delle assemblee; proposte fatte
+~ Siamo due soci a metà e non riusciamo a decidere niente | Il bilancio non viene approvato perché siamo in disaccordo | Io e mio cugino abbiamo il cinquanta per cento e litighiamo | L'assemblea non si riesce mai a fare | Il socio blocca tutte le spese | Come si scioglie una società se i soci non parlano più? | Voglio comprare la parte del socio ma chiede troppo | La società è ferma per colpa delle liti
+@ ar_prestanome | società | prestanome o amministratore solo sulla carta
++ Chi accetta la carica risponde come amministratore, anche se decide tutto un altro. {cc:2476 Gli amministratori sono solidalmente responsabili verso la società dei danni derivanti dall'inosservanza dei doveri ad essi imposti dalla legge e dall'atto costitutivo}
++ Risponde anche chi amministra davvero senza essere nominato. {cc:2639 chi esercita in modo continuativo e significativo i poteri tipici inerenti alla qualifica o alla funzione}
+> Dimettiti subito per iscritto e controlla che la modifica sia al Registro delle imprese. Raccogli messaggi e ordini che mostrano chi comandava.
+? visura; messaggi; firme sui conti; atti ricevuti
+~ Mi hanno intestato una società e non sapevo niente | Ho fatto il prestanome per un amico | Sono amministratore solo sulla carta e mi arrivano le cartelle | Mio zio mi ha fatto firmare come titolare della ditta | Mi hanno dato cinquecento euro per intestarmi una srl | Come esco da una società di cui sono amministratore finto? | La polizia mi cerca per una ditta che non gestisco | Il vero capo è un altro ma ho firmato io
+@ ar_fattura_contestata | crediti | cliente che non paga perché contesta il lavoro
++ Chi ha fatto il lavoro può chiedere un'ingiunzione di pagamento con fatture e documenti. {cpc:633 il giudice competente pronuncia ingiunzione di pagamento o di consegna} {cpc:634 gli estratti autentici delle scritture contabili}
++ Il cliente ha quaranta giorni per opporsi. {cpc:641 nel termine di quaranta giorni}
+> Prima manda una messa in mora per PEC. Se c'erano difetti veri, conviene proporre di sistemarli: il giudice può ridurre il prezzo.
+? preventivo accettato; fatture; messaggi; consegna
+~ Il cliente dice che il lavoro è fatto male e non paga | Ho finito il lavoro e il committente non mi salda | Mi devono diecimila euro di fatture | Un'azienda mi paga sempre dopo un anno | Il cliente ha preso la merce e contesta il prezzo | Ho lavorato senza contratto scritto e non mi pagano | Come recupero una fattura non pagata? | Il cliente ha trovato una scusa per non pagare
+@ ar_ente_non_paga | crediti | Comune o ente pubblico che non paga le fatture
++ Gli enti pubblici devono pagare entro trenta giorni, sessanta nei casi speciali, poi partono gli interessi da soli. {dlgs231:4 quando ciò sia oggettivamente giustificato dalla natura particolare del contratto} {dlgs231:4 senza che sia necessaria la costituzione in mora}
++ Dopo la condanna l'ente ha centoventi giorni prima che si possa pignorare. {dl669:14 centoventi giorni dalla notificazione del titolo esecutivo}
+> Chiedi la certificazione del credito sulla piattaforma dello Stato: serve per compensare le tasse o farsi anticipare i soldi dalla banca.
+? contratto; fattura elettronica; determina di spesa
+~ Il Comune non mi paga da un anno | L'ASL mi deve centomila euro | Ho fatto un lavoro per la scuola e non mi pagano | Come si pignora un ente pubblico? | La Regione dice che non ha i fondi | Il Comune dice che manca la delibera e non mi paga | Quanto tempo ha un ente per pagare una fattura? | Ho vinto contro il Ministero ma non mi pagano
+@ ar_cliente_sparito_acconto | crediti | artigiano che prende l'acconto e sparisce
++ Si può chiedere di sciogliere il contratto, riavere i soldi e i danni. {cc:1453 può a sua scelta chiedere l'adempimento o la risoluzione del contratto, salvo, in ogni caso, il risarcimento del danno}
++ Prima si dà un termine per iscritto di almeno quindici giorni: se passa, il contratto è sciolto. {cc:1454 Il termine non può essere inferiore a quindici giorni}
++ Se fin dall'inizio non aveva intenzione di fare il lavoro è truffa. {cp:640 con artifizi o raggiri, inducendo taluno in errore}
+> La querela per truffa va fatta entro tre mesi da quando si capisce l'inganno. Cerca altre persone nella stessa situazione.
+? preventivo; bonifici; messaggi; nome e partita IVA
+~ Ho dato l'acconto all'idraulico e non si è più visto | Il mobiliere ha preso i soldi e non risponde | Ho pagato metà cucina e non arriva | L'impresa ha preso l'anticipo e ha lasciato il cantiere | Il falegname non mi consegna gli infissi e non richiama | Ho pagato in anticipo il giardiniere ed è sparito | Il tecnico ha portato via il computer e non me lo ridà | L'artigiano dice che ha speso l'acconto
+@ ar_franchising | impresa | negozio in franchising
++ Chi offre un marchio in franchising deve consegnare il contratto completo almeno trenta giorni prima della firma. {l129_2004:4 Almeno trenta giorni prima della sottoscrizione di un contratto di affiliazione commerciale}
++ Il contratto a tempo deve durare abbastanza per rientrare delle spese, comunque non meno di tre anni. {l129_2004:3 comunque non inferiore a tre anni}
++ Se le informazioni erano false si può chiedere l'annullamento e i danni. {l129_2004:8 Se una parte ha fornito false informazioni, l'altra parte può chiedere l'annullamento del contratto}
+> Confronta gli incassi promessi con quelli veri e chiedi agli altri affiliati.
+? contratto; informazioni ricevute prima; bilanci
+~ Ho aperto un negozio in franchising e perdo soldi | Il marchio mi aveva promesso incassi che non esistono | Posso uscire dal franchising prima della scadenza? | La casa madre mi manda merce che non vendo | Mi chiedono la penale se chiudo il negozio affiliato | Non mi hanno dato il contratto prima della firma | Hanno aperto un altro negozio uguale vicino al mio | Cosa controllo prima di firmare un franchising?
+@ ar_affitto_negozio | impresa | affitto del negozio troppo caro o da lasciare
++ Il contratto di un negozio dura almeno sei anni, più altri sei. {l392:27 La durata delle locazioni e sublocazioni di immobili urbani non può essere inferiore a sei anni} {l392:28 il contratto si rinnova tacitamente di sei anni in sei anni}
++ Chi affitta può uscire per gravi motivi con sei mesi di preavviso. {l392:27 qualora ricorrano gravi motivi, può recedere in qualsiasi momento dal contratto con preavviso di almeno sei mesi}
++ Se è il proprietario a mandare via, di solito deve diciotto mensilità. {l392:34 ad una indennità pari a 18 mensilità dell'ultimo canone corrisposto}
+> Un calo forte e non voluto degli incassi può essere un grave motivo: prova con i bilanci e scrivilo nella lettera.
+? contratto; incassi; motivo; canone
+~ Non riesco più a pagare l'affitto del negozio | Voglio chiudere il bar ma il contratto dura altri quattro anni | Il proprietario del locale mi ha dato la disdetta | Ho diritto alla buonuscita se lascio il negozio? | Il padrone vuole raddoppiare l'affitto del locale | Gli incassi sono crollati, posso lasciare il capannone? | Quanto preavviso devo dare per lasciare l'ufficio? | Ho venduto l'attività, l'affitto passa a chi compra?
+@ ar_fornitore_ritardo | impresa | merce consegnata tardi o sbagliata a una ditta
++ Fra imprese i difetti vanno segnalati entro otto giorni dalla scoperta, o dalla consegna se si vedono subito. {cc:1495 entro otto giorni dalla scoperta} {cc:1511 il termine per la denunzia dei vizi e dei difetti di qualità apparenti decorre dal giorno del ricevimento}
++ Il ritardo che fa perdere un affare va risarcito, se era prevedibile. {cc:1225 il risarcimento è limitato al danno che poteva prevedersi nel tempo in cui è sorta l'obbligazione}
+> Annota la riserva sul documento di trasporto e manda la PEC il giorno stesso.
+? ordine; bolla di consegna; foto; danno subito
+~ La merce è arrivata rotta e devo consegnarla domani | Il fornitore è in ritardo di due mesi e perdo il cliente | Mi hanno mandato il materiale sbagliato per il cantiere | Il fornitore ha aumentato il prezzo dopo l'ordine | Ho ricevuto meno pezzi di quelli fatturati | Il corriere ha danneggiato la mia spedizione | Posso rifiutare la merce arrivata tardi? | Il prodotto comprato all'ingrosso è difettoso

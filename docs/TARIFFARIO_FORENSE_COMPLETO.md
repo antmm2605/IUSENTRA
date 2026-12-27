@@ -32,6 +32,8 @@ Le regole specialistiche aggiunte includono lavoro dirigenziale, demansionamento
 
 Tutte le tabelle a scaglioni selezionano esplicitamente `Oltre EUR 520.000` per valori `> 520000`, inclusi `520001`, `1000000` e `5000000`.
 
+Le tabelle `A6` (precetto), `A8` (monitori) e `A9` (istruzione preventiva) hanno cinque colonne, la prima fino a EUR 5.200; `A26` (arbitrato) quattro, la prima fino a EUR 26.000: le colonne sono in `pct/tariffario_scaglioni.py`, usato sia dal calcolo sia dal catalogo. `tests/test_tariffario_tabelle_ufficiali.py` confronta ogni importo con le tabelle della Gazzetta Ufficiale versionate in `docs/specs/ministero/fonti_ufficiali/2026-12-27/`.
+
 La settima colonna dello snapshot, quando rappresenta il valore indeterminabile e non una progressione di valore, non viene trattata come scaglione alto. Il motore mantiene separata la logica dell'indeterminabile e usa la fonte progressiva corretta per la fascia alta.
 
 ## Valore indeterminabile

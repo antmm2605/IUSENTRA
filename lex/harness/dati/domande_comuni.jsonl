@@ -1,0 +1,788 @@
+{"domanda": "Il vicino fa rumore di notte, che posso fare?", "regola": "prop_rumori_vicino"}
+{"domanda": "Come si ottiene l'affidamento esclusivo dei figli?", "regola": "fam_affidamento"}
+{"domanda": "Mio figlio maggiorenne non lavora, devo ancora mantenerlo?", "regola": "fam_figlio_adulto"}
+{"domanda": "Posso rinunciare all'eredità se ci sono debiti?", "regola": "suc_debiti_defunto"}
+{"domanda": "Il datore di lavoro non mi paga lo stipendio, che faccio?", "regola": "lav_stipendio_non_pagato"}
+{"domanda": "Come funziona l'amministrazione di sostegno?", "regola": "fam_amministrazione_sostegno"}
+{"domanda": "Il medico ha sbagliato l'operazione, posso chiedere i danni?", "regola": "rc_errore_medico"}
+{"domanda": "Hanno pubblicato una mia foto senza permesso, cosa posso fare?", "regola": "imm_foto_senza_consenso"}
+{"domanda": "La banca mi chiede soldi di un vecchio debito, è prescritto?", "regola": "obb_prescrizione_debito"}
+{"domanda": "Come si fa opposizione a un decreto ingiuntivo?", "regola": "ese_opposizione_decreto"}
+{"domanda": "Il cliente vuole patteggiare, conviene?", "regola": "pen_patteggiamento"}
+{"domanda": "Cos'è la messa alla prova?", "regola": "pen_messa_alla_prova_generale"}
+{"domanda": "Posso installare una telecamera sul mio balcone?", "regola": "priv_telecamera_casa"}
+{"domanda": "Ho comprato un'auto usata con un difetto, che posso fare?", "regola": "cons_prodotto_difettoso"}
+{"domanda": "Come si scioglie una società a responsabilità limitata?", "regola": "soc_chiudere_srl"}
+{"domanda": "Il Comune non risponde alla mia richiesta di accesso agli atti", "regola": "pa_accesso_atti"}
+{"domanda": "Quanto dura una causa civile?", "regola": "proc_durata_causa"}
+{"domanda": "Come si fa un ricorso al giudice di pace?", "regola": "proc_giudice_di_pace"}
+{"domanda": "Entro quando si può impugnare una delibera condominiale?", "regola": "cond_delibera_contraria"}
+{"domanda": "Il condomino non paga le spese, cosa può fare l'amministratore?", "regola": "cond_moroso"}
+{"domanda": "Che cos'è la negoziazione assistita?", "regola": "vg_negoziazione"}
+{"domanda": "Quando si può chiedere la revisione dell'assegno di divorzio?", "regola": "modifica_condizioni"}
+{"domanda": "Chi paga le spese straordinarie dei figli?", "regola": "fam_spese_straordinarie"}
+{"domanda": "Mia moglie vuole portare i bambini all'estero, posso oppormi?", "regola": "fam_figli_estero"}
+{"domanda": "Come si riconosce un figlio nato fuori dal matrimonio?", "regola": "fam_riconoscimento_figlio"}
+{"domanda": "Si può diseredare un figlio?", "regola": "vb_indegnita"}
+{"domanda": "Cos'è la quota di legittima?", "regola": "suc_legittima"}
+{"domanda": "Ho ricevuto una donazione, gli altri eredi possono contestarla?", "regola": "suc_donazione_contestata"}
+{"domanda": "Come si fa la divisione di una casa tra fratelli?", "regola": "suc_divisione_casa"}
+{"domanda": "Mio fratello vive nella casa ereditata e non paga niente, che posso fare?", "regola": "suc_casa_occupata_coerede"}
+{"domanda": "Il conduttore ha danneggiato l'appartamento, posso trattenere il deposito cauzionale?", "regola": "va_cauzione"}
+{"domanda": "Quanto dura un contratto di affitto?", "regola": "va_durata"}
+{"domanda": "Come si manda la disdetta di un contratto di locazione?", "regola": "loc_disdetta"}
+{"domanda": "Il proprietario può entrare in casa senza il mio permesso?", "regola": "loc_proprietario_entra"}
+{"domanda": "Come si recupera un credito verso una società?", "regola": "obb_recupero_credito"}
+{"domanda": "Il debitore non ha niente intestato, cosa si può fare?", "regola": "ese_debitore_senza_beni"}
+{"domanda": "Che cos'è il pignoramento presso terzi?", "regola": "ese_pignoramento_terzi"}
+{"domanda": "Possono pignorarmi la prima casa?", "regola": "ese_prima_casa"}
+{"domanda": "Quanto dura un precetto?", "regola": "ese_precetto_durata"}
+{"domanda": "Il debitore ha venduto la casa per non pagare, che facciamo?", "regola": "obb_revocatoria"}
+{"domanda": "Come si contesta una bolletta sbagliata?", "regola": "cons_bolletta"}
+{"domanda": "Ho firmato un contratto a distanza, posso ripensarci?", "regola": "vt_acquisto_online"}
+{"domanda": "L'impresa ha fatto male i lavori in casa, cosa posso fare?", "regola": "app_lavori_fatti_male"}
+{"domanda": "Il fornitore non consegna la merce, posso risolvere il contratto?", "regola": "vt_risoluzione"}
+{"domanda": "Cosa sono gli interessi di mora?", "regola": "vt_interessi"}
+{"domanda": "Quando si prescrive un credito?", "regola": "obb_prescrizione_debito"}
+{"domanda": "Quanto tempo ho per chiedere i danni di un incidente?", "regola": "rc_sinistro_termini"}
+{"domanda": "L'assicurazione non mi paga, che faccio?", "regola": "ass_non_paga"}
+{"domanda": "Sono caduto in una buca per strada, chi mi risarcisce?", "regola": "rc_buca_stradale"}
+{"domanda": "Il mio cane ha morso una persona, cosa rischio?", "regola": "rc_danni_animali"}
+{"domanda": "Mi hanno diffamato su internet, che posso fare?", "regola": "pen_diffamazione_internet"}
+{"domanda": "Cosa rischia chi non paga gli alimenti ai figli?", "regola": "vf_alimenti"}
+{"domanda": "Che cosa succede dopo una denuncia?", "regola": "pen_dopo_la_denuncia"}
+{"domanda": "Posso ritirare una querela?", "regola": "pen_ritirare_querela"}
+{"domanda": "Cosa succede se vengo rinviato a giudizio?", "regola": "vk_udienza_preliminare"}
+{"domanda": "Che cos'è l'avviso di conclusione delle indagini?", "regola": "vk_415bis"}
+{"domanda": "Quali sono i termini per l'appello penale?", "regola": "vx_appello_penale"}
+{"domanda": "Cosa rischia chi viene trovato con della droga?", "regola": "pen_droga"}
+{"domanda": "Quando si ha la sospensione condizionale della pena?", "regola": "vn_sospensione_condizionale"}
+{"domanda": "Che differenza c'è tra furto e rapina?", "regola": "pen_furto_rapina"}
+{"domanda": "Mio marito mi picchia, cosa devo fare?", "regola": "fam_violenza_in_casa"}
+{"domanda": "Come si chiede un ordine di protezione?", "regola": "ordini_protezione"}
+{"domanda": "Cos'è lo stalking?", "regola": "pen_stalking"}
+{"domanda": "Mi hanno truffato online, posso riavere i soldi?", "regola": "pen_truffa_online"}
+{"domanda": "Cosa succede se non mi presento all'udienza penale?", "regola": "pen_assenza_udienza"}
+{"domanda": "Come si diventa parte civile?", "regola": "pen_parte_civile"}
+{"domanda": "Si può cancellare una condanna dalla fedina penale?", "regola": "pen_riabilitazione"}
+{"domanda": "Mi hanno ritirato la patente, come faccio ricorso?", "regola": "cds_patente_ritirata"}
+{"domanda": "Entro quando si contesta una multa?", "regola": "cds_multa_contestare"}
+{"domanda": "Il verbale mi è arrivato dopo quattro mesi, è valido?", "regola": "cds_verbale_tardivo"}
+{"domanda": "Mi hanno licenziato, quanto tempo ho per fare ricorso?", "regola": "impugnazione_licenziamento"}
+{"domanda": "Il lavoratore in malattia può essere licenziato?", "regola": "lav_licenziamento_malattia"}
+{"domanda": "Quanto preavviso devo dare per dimettermi?", "regola": "vl_preavviso"}
+{"domanda": "Lavoro in nero, cosa posso chiedere?", "regola": "lav_in_nero"}
+{"domanda": "Come si dimostra il mobbing?", "regola": "lav_mobbing"}
+{"domanda": "Ho avuto un infortunio sul lavoro, cosa mi spetta?", "regola": "lav_infortunio"}
+{"domanda": "Mi hanno cambiato mansioni, è legittimo?", "regola": "lav_mansioni_trasferimento"}
+{"domanda": "Possono trasferirmi in un'altra sede?", "regola": "lav_mansioni_trasferimento"}
+{"domanda": "Mi spetta la disoccupazione se mi dimetto?", "regola": "vl_naspi"}
+{"domanda": "Come si contesta una sanzione disciplinare?", "regola": "lav_sanzione_disciplinare"}
+{"domanda": "La gravidanza protegge dal licenziamento?", "regola": "lav_licenziamento_gravidanza"}
+{"domanda": "Come si impugna un avviso di accertamento?", "regola": "trib_avviso_accertamento"}
+{"domanda": "Posso rateizzare una cartella esattoriale?", "regola": "vs_rate_fisco"}
+{"domanda": "Che cos'è l'autotutela?", "regola": "trib_richiesta_autotutela"}
+{"domanda": "Quando si prescrivono i tributi?", "regola": "trib_prescrizione"}
+{"domanda": "Mi hanno messo il fermo amministrativo sull'auto, che faccio?", "regola": "trib_fermo_auto"}
+{"domanda": "Mi hanno iscritto un'ipoteca per debiti fiscali, posso oppormi?", "regola": "trib_ipoteca"}
+{"domanda": "Come si fa ricorso contro il diniego di un permesso di costruire?", "regola": "edil_diniego_permesso"}
+{"domanda": "Il vicino ha costruito senza permesso, cosa posso fare?", "regola": "prop_abuso_del_vicino"}
+{"domanda": "Come si sana un abuso edilizio?", "regola": "edil_sanatoria"}
+{"domanda": "Sono stato escluso da un concorso pubblico, posso fare ricorso?", "regola": "pa_concorso"}
+{"domanda": "Come si impugna una gara d'appalto?", "regola": "pa_gara_appalto"}
+{"domanda": "Mi hanno negato il permesso di soggiorno, che faccio?", "regola": "imm_permesso_espulsione"}
+{"domanda": "Come si ottiene la cittadinanza italiana?", "regola": "pa_cittadinanza"}
+{"domanda": "Il Comune vuole espropriare il mio terreno, quanto mi spetta?", "regola": "espr_indennita"}
+{"domanda": "Che cos'è il ricorso straordinario al Presidente della Repubblica?", "regola": "ricorso_straordinario"}
+{"domanda": "Come si usa il sovraindebitamento per cancellare i debiti?", "regola": "vi_sovraindebitamento"}
+{"domanda": "La mia azienda non riesce a pagare i debiti, cosa devo fare?", "regola": "imp_crisi"}
+{"domanda": "Come ci si insinua al passivo di un fallimento?", "regola": "imp_insinuazione_passivo"}
+{"domanda": "Un socio vuole uscire dalla società, come si fa?", "regola": "soc_recesso_socio"}
+{"domanda": "L'amministratore della società risponde dei debiti?", "regola": "vi_amministratore"}
+{"domanda": "Il socio di una srl risponde dei debiti della società?", "regola": "soc_debiti_srl"}
+{"domanda": "Come si impugna una delibera dell'assemblea dei soci?", "regola": "vb_soci_assemblea"}
+{"domanda": "La banca mi ha applicato interessi troppo alti, che posso fare?", "regola": "ban_interessi_usurari"}
+{"domanda": "Cos'è l'anatocismo?", "regola": "ban_interessi_su_interessi"}
+{"domanda": "Mi hanno segnalato alla centrale rischi, posso chiedere la cancellazione?", "regola": "vw_cattivi_pagatori"}
+{"domanda": "Ho fatto da garante per un prestito, cosa rischio?", "regola": "ban_fideiussione"}
+{"domanda": "Mi hanno svuotato il conto con una truffa, la banca deve rimborsare?", "regola": "ban_conto_svuotato"}
+{"domanda": "Un sito usa i miei dati senza consenso, cosa faccio?", "regola": "priv_dati_cancellazione"}
+{"domanda": "Come si chiede la cancellazione dei dati personali?", "regola": "priv_dati_cancellazione"}
+{"domanda": "Hanno copiato il mio marchio, cosa posso fare?", "regola": "ind_marchio_copiato"}
+{"domanda": "Il volo è stato cancellato, ho diritto al rimborso?", "regola": "cons_volo"}
+{"domanda": "Il negozio non vuole cambiare un prodotto difettoso, che faccio?", "regola": "cons_prodotto_difettoso"}
+{"domanda": "Cos'è una servitù di passaggio?", "regola": "vd_servitu"}
+{"domanda": "Il vicino ha piantato alberi sul confine, può farlo?", "regola": "prop_alberi_confine"}
+{"domanda": "L'acqua del piano di sopra mi ha rovinato il soffitto, chi paga?", "regola": "rc_infiltrazioni"}
+{"domanda": "Chi paga il lastrico solare?", "regola": "vc_lastrico"}
+{"domanda": "Posso tenere un cane in condominio?", "regola": "dr_animali_condominio"}
+{"domanda": "Posso fare un bed and breakfast in condominio?", "regola": "cond_bnb"}
+{"domanda": "Come si fa la voltura catastale dopo una successione?", "regola": "suc_dichiarazione"}
+{"domanda": "Quanto tempo c'è per la dichiarazione di successione?", "regola": "suc_primi_passi"}
+{"domanda": "Come si scrive un testamento olografo?", "regola": "suc_testamento_olografo"}
+{"domanda": "Mia madre non è più capace di gestirsi, cosa possiamo fare?", "regola": "fam_amministrazione_sostegno"}
+{"domanda": "Cosa cambia tra separazione consensuale e giudiziale?", "regola": "fam_consensuale_o_giudiziale"}
+{"domanda": "Dopo quanto tempo dalla separazione si può divorziare?", "regola": "fam_divorzio_quando"}
+{"domanda": "A chi va la casa coniugale?", "regola": "fam_casa_coniugale"}
+{"domanda": "Mi spetta l'assegno di divorzio?", "regola": "fam_assegno_divorzio"}
+{"domanda": "La convivente ha diritto alla casa se il compagno muore?", "regola": "fam_convivente_casa"}
+{"domanda": "Che cos'è la comunione dei beni?", "regola": "vf_comunione_beni"}
+{"domanda": "Posso andare via di casa prima della separazione?", "regola": "fam_andare_via_di_casa"}
+{"domanda": "Come si notifica un atto per posta elettronica certificata?", "regola": "proc_notifica_pec"}
+{"domanda": "Quando si deposita la comparsa di risposta?", "regola": "vw_convenuto"}
+{"domanda": "Quali sono i termini delle memorie integrative?", "regola": "civ_memorie_171ter"}
+{"domanda": "Quando si può andare in Cassazione?", "regola": "proc_cassazione"}
+{"domanda": "Che cos'è un'ordinanza di ingiunzione in corso di causa?", "regola": "proc_ingiunzione_in_causa"}
+{"domanda": "Come si chiede un provvedimento d'urgenza?", "regola": "proc_urgenza"}
+{"domanda": "Come funziona il sequestro conservativo?", "regola": "vx_sequestri"}
+{"domanda": "Che valore ha una scrittura privata?", "regola": "proc_scrittura_privata"}
+{"domanda": "Un messaggio WhatsApp vale come prova?", "regola": "proc_prova_messaggi"}
+{"domanda": "Il testimone può rifiutarsi di venire?", "regola": "proc_testimone_assente"}
+{"domanda": "Cosa succede se il convenuto non si costituisce?", "regola": "vp_contumacia"}
+{"domanda": "La sentenza di primo grado si può eseguire subito?", "regola": "proc_sentenza_esecutiva"}
+{"domanda": "Quanto costa il contributo unificato?", "regola": "proc_contributo_unificato"}
+{"domanda": "Cosa succede se perdo l'appello?", "regola": "proc_perdere_appello"}
+{"domanda": "Che cos'è l'accertamento tecnico preventivo?", "regola": "proc_accertamento_tecnico"}
+{"domanda": "Come si chiede il risarcimento per una causa durata troppo?", "regola": "proc_durata_causa"}
+{"domanda": "L'avvocato ha sbagliato, posso chiedergli i danni?", "regola": "rc_errore_professionista"}
+{"domanda": "Come si corregge un errore materiale in una sentenza?", "regola": "proc_errore_materiale"}
+{"domanda": "Che differenza c'è tra nullità e annullabilità?", "regola": "con_nullo_o_annullabile"}
+{"domanda": "Ho firmato sotto minaccia, il contratto vale?", "regola": "con_firma_estorta"}
+{"domanda": "Mi hanno venduto una casa con un'ipoteca nascosta, cosa posso fare?", "regola": "con_ipoteca_nascosta"}
+{"domanda": "Il notaio può rifiutarsi di fare l'atto?", "regola": "pro_notaio_rifiuto"}
+{"domanda": "Posso recedere da un contratto preliminare?", "regola": "con_recesso_preliminare"}
+{"domanda": "Che cos'è una clausola vessatoria?", "regola": "vt_vessatorie"}
+{"domanda": "Quando si paga la penale?", "regola": "con_penale"}
+{"domanda": "Che cos'è il comodato?", "regola": "con_comodato"}
+{"domanda": "Il cane del vicino abbaia tutta la notte, posso denunciarlo?", "regola": "prop_rumori_vicino"}
+{"domanda": "Sotto casa mia c'è un locale con la musica alta, cosa posso fare?", "regola": "prop_rumori_vicino"}
+{"domanda": "Che succede se un condomino non paga mai le quote?", "regola": "cond_moroso"}
+{"domanda": "Il mio inquilino non paga da tre mesi, come lo mando via?", "regola": "loc_moroso"}
+{"domanda": "Vorrei affittare casa per un anno solo, si può?", "regola": "loc_transitorio"}
+{"domanda": "Il padrone di casa ha le chiavi e viene quando vuole, è legale?", "regola": "loc_proprietario_entra"}
+{"domanda": "Mi piove in casa dal terrazzo di sopra, a chi chiedo i danni?", "regola": "rc_infiltrazioni"}
+{"domanda": "Il vicino ha una telecamera puntata sul mio cancello, può farlo?", "regola": "priv_telecamera_casa"}
+{"domanda": "I rami del vicino entrano nel mio giardino, posso tagliarli?", "regola": "prop_alberi_confine"}
+{"domanda": "Il mio terreno non ha un'uscita sulla strada, cosa posso chiedere?", "regola": "prop_servitu"}
+{"domanda": "Il vicino ha costruito troppo vicino al confine, cosa posso fare?", "regola": "prop_distanze_costruzioni"}
+{"domanda": "Ho chiuso il balcone senza permesso, che rischio?", "regola": "edil_abuso_mio"}
+{"domanda": "Mi vogliono espropriare un pezzo di terra, quanto mi pagano?", "regola": "espr_indennita"}
+{"domanda": "L'assemblea ha deciso dei lavori e io non ero d'accordo, posso oppormi?", "regola": "cond_delibera_contraria"}
+{"domanda": "Mio padre ha lasciato tutto a mio fratello, cosa posso fare?", "regola": "suc_lasciato_fuori"}
+{"domanda": "È morto mio marito, cosa devo fare per la successione?", "regola": "suc_primi_passi"}
+{"domanda": "Mio padre aveva tanti debiti, devo pagarli io?", "regola": "suc_debiti_defunto"}
+{"domanda": "Posso scrivere il testamento da solo a casa?", "regola": "suc_testamento_olografo"}
+{"domanda": "Quanto spetta alla moglie se ci sono due figli?", "regola": "suc_quote_senza_testamento"}
+{"domanda": "Mia sorella non vuole vendere la casa dei nostri genitori, come si fa?", "regola": "suc_divisione_casa"}
+{"domanda": "Mio padre ha regalato la casa a mia sorella prima di morire, posso fare qualcosa?", "regola": "suc_donazione_contestata"}
+{"domanda": "Mia moglie se n'è andata di casa, cosa rischia?", "regola": "fam_andare_via_di_casa"}
+{"domanda": "Voglio separarmi, da dove comincio?", "regola": "fam_separarsi"}
+{"domanda": "Quanto costa separarsi?", "regola": "fam_costo_separazione"}
+{"domanda": "Il mio ex marito non mi versa il mantenimento, cosa faccio?", "regola": "fam_mantenimento_non_pagato"}
+{"domanda": "Il padre di mio figlio non lo ha mai riconosciuto, che si può fare?", "regola": "fam_riconoscimento_figlio"}
+{"domanda": "Non mi fa vedere i bambini, cosa posso fare?", "regola": "fam_figli_non_visti"}
+{"domanda": "Mia figlia ha ventotto anni e studia ancora, devo pagarle il mantenimento?", "regola": "fam_figlio_adulto"}
+{"domanda": "La mia ex convive con un altro, devo ancora pagare l'assegno?", "regola": "fam_assegno_divorzio"}
+{"domanda": "Mio padre ha l'Alzheimer, chi può firmare per lui?", "regola": "fam_amministrazione_sostegno"}
+{"domanda": "Abbiamo la comunione dei beni, la casa che ho ereditato è anche di mia moglie?", "regola": "fam_comunione_beni"}
+{"domanda": "Il mio compagno mi minaccia, a chi mi rivolgo?", "regola": "fam_violenza_in_casa"}
+{"domanda": "Un cliente non mi paga le fatture, come recupero i soldi?", "regola": "obb_recupero_credito"}
+{"domanda": "Ho prestato dei soldi a un amico e non me li restituisce, che faccio?", "regola": "obb_recupero_credito"}
+{"domanda": "Mi è arrivato un decreto ingiuntivo, quanto tempo ho?", "regola": "ese_opposizione_decreto"}
+{"domanda": "Mi hanno bloccato lo stipendio, è legale?", "regola": "ese_limiti_stipendio_pensione"}
+{"domanda": "La banca può prendermi la casa se non pago il mutuo?", "regola": "ban_mutuo_non_pagato"}
+{"domanda": "Mi chiedono un debito di quindici anni fa, devo pagarlo?", "regola": "obb_prescrizione_debito"}
+{"domanda": "Dopo quanti anni non devo più pagare una bolletta?", "regola": "cons_bolletta"}
+{"domanda": "Ho firmato come garante per mio fratello e ora la banca vuole i soldi da me, che faccio?", "regola": "ban_fideiussione"}
+{"domanda": "Mi hanno rubato i soldi dalla carta, la banca me li ridà?", "regola": "ban_conto_svuotato"}
+{"domanda": "La bolletta della luce è altissima, come la contesto?", "regola": "cons_bolletta"}
+{"domanda": "Ho comprato un telefono online e non funziona, posso restituirlo?", "regola": "cons_prodotto_difettoso"}
+{"domanda": "Ho versato una caparra e il venditore si è tirato indietro, cosa mi spetta?", "regola": "vw_acconto_ripensamento"}
+{"domanda": "Ho firmato un contratto e me ne sono pentito, posso annullarlo?", "regola": "con_annullamento"}
+{"domanda": "L'idraulico ha fatto un disastro, chi paga?", "regola": "app_lavori_fatti_male"}
+{"domanda": "La ditta ha lasciato i lavori a metà, cosa posso fare?", "regola": "app_lavori_fatti_male"}
+{"domanda": "L'aereo è partito con cinque ore di ritardo, mi rimborsano?", "regola": "cons_volo"}
+{"domanda": "Ho perso la valigia in aereo, cosa mi spetta?", "regola": "cons_volo"}
+{"domanda": "Il dentista mi ha rovinato un dente, posso fargli causa?", "regola": "rc_errore_medico"}
+{"domanda": "Ho fatto un incidente e l'altro non era assicurato, chi mi paga?", "regola": "rc_auto_non_assicurata"}
+{"domanda": "Mio figlio ha rotto il telefono di un compagno, devo pagare io?", "regola": "rc_danno_del_figlio"}
+{"domanda": "Mi hanno tamponato, come chiedo i danni?", "regola": "rc_sinistro"}
+{"domanda": "Il mio datore non mi paga gli straordinari, che posso fare?", "regola": "lav_stipendio_non_pagato"}
+{"domanda": "Mi hanno licenziato senza motivo, cosa posso fare?", "regola": "impugnazione_licenziamento"}
+{"domanda": "Voglio dare le dimissioni, quanti giorni prima devo avvisare?", "regola": "lav_preavviso_dimissioni"}
+{"domanda": "Sono incinta e ho paura di essere licenziata, possono farlo?", "regola": "lav_licenziamento_gravidanza"}
+{"domanda": "Mi sono fatto male al lavoro, cosa devo fare?", "regola": "lav_infortunio"}
+{"domanda": "Il capo mi insulta davanti a tutti, è mobbing?", "regola": "lav_mobbing"}
+{"domanda": "Mi vogliono mandare a lavorare in un'altra città, posso rifiutare?", "regola": "lav_mansioni_trasferimento"}
+{"domanda": "Ho ricevuto una lettera di richiamo, devo rispondere?", "regola": "lav_sanzione_disciplinare"}
+{"domanda": "Lavoro da due anni senza contratto, posso fare causa?", "regola": "lav_in_nero"}
+{"domanda": "Quante ferie mi spettano?", "regola": "vl_ferie"}
+{"domanda": "Mi hanno pignorato la pensione, quanto possono prendere?", "regola": "ese_limiti_stipendio_pensione"}
+{"domanda": "Che differenza c'è tra licenziamento per giusta causa e giustificato motivo?", "regola": "lav_giusta_causa"}
+{"domanda": "Mi hanno fermato ubriaco alla guida, cosa rischio?", "regola": "vr_guida_ebbrezza"}
+{"domanda": "Mi hanno denunciato, cosa devo fare?", "regola": "pen_sono_denunciato"}
+{"domanda": "Ho ricevuto un avviso di garanzia, che significa?", "regola": "vk_informazione_garanzia"}
+{"domanda": "Quanto dura un processo penale?", "regola": "pen_durata_processo"}
+{"domanda": "Mio figlio è stato trovato con dell'erba, cosa rischia?", "regola": "pen_droga"}
+{"domanda": "Il mio ex mi manda cento messaggi al giorno, è stalking?", "regola": "pen_stalking"}
+{"domanda": "Mi hanno rubato la macchina, cosa faccio?", "regola": "pen_furto_subito"}
+{"domanda": "Una persona mi ha insultato su Facebook, posso querelarla?", "regola": "pen_diffamazione_internet"}
+{"domanda": "Se mi condannano a un anno vado in carcere?", "regola": "pen_condanna_carcere"}
+{"domanda": "Ho una vecchia condanna, posso toglierla dal casellario?", "regola": "pen_riabilitazione"}
+{"domanda": "Posso patteggiare e non andare in carcere?", "regola": "pen_patteggiamento"}
+{"domanda": "La polizia può entrare in casa mia senza mandato?", "regola": "pen_perquisizione"}
+{"domanda": "Mi hanno sequestrato il telefono, quando me lo ridanno?", "regola": "vs_sequestro_subito"}
+{"domanda": "Come funziona il gratuito patrocinio?", "regola": "proc_patrocinio_stato"}
+{"domanda": "Mi è arrivata una multa di sei mesi fa, devo pagarla?", "regola": "cds_verbale_tardivo"}
+{"domanda": "Ho preso una multa ingiusta, come la contesto?", "regola": "cds_multa_contestare"}
+{"domanda": "Mi hanno sospeso la patente per il telefono, posso fare ricorso?", "regola": "cds_patente_ritirata"}
+{"domanda": "Ho una cartella di vecchie tasse, è prescritta?", "regola": "trib_prescrizione"}
+{"domanda": "Mi hanno messo le ganasce fiscali, che faccio?", "regola": "trib_fermo_auto"}
+{"domanda": "Il Fisco mi ha mandato un accertamento, cosa conviene fare?", "regola": "trib_avviso_accertamento"}
+{"domanda": "Il Comune mi chiede l'IMU di otto anni fa, devo pagare?", "regola": "trib_prescrizione"}
+{"domanda": "Mi hanno bocciato al concorso per errore, che posso fare?", "regola": "pa_concorso"}
+{"domanda": "Il Comune non risponde alla mia domanda, cosa posso fare?", "regola": "pa_silenzio"}
+{"domanda": "Vivo in Italia da dieci anni, posso chiedere la cittadinanza?", "regola": "pa_cittadinanza"}
+{"domanda": "Mio marito è straniero, può avere il permesso di soggiorno?", "regola": "imm_permesso_espulsione"}
+{"domanda": "Vorrei chiudere la mia società, come si fa?", "regola": "soc_chiudere_srl"}
+{"domanda": "La mia ditta è piena di debiti, rischio il fallimento?", "regola": "imp_crisi"}
+{"domanda": "La società del mio cliente è fallita, come recupero i soldi?", "regola": "imp_insinuazione_passivo"}
+{"domanda": "Un concorrente usa il nome del mio negozio, posso fermarlo?", "regola": "ind_marchio_copiato"}
+{"domanda": "Mi chiamano di continuo i call center, come li faccio smettere?", "regola": "priv_telefonate_pubblicita"}
+{"domanda": "Hanno messo la foto di mio figlio su internet senza chiedere, cosa faccio?", "regola": "imm_foto_senza_consenso"}
+{"domanda": "Quanto costa fare una causa?", "regola": "proc_contributo_unificato"}
+{"domanda": "La mia causa dura da dieci anni, posso chiedere un risarcimento?", "regola": "proc_durata_causa"}
+{"domanda": "Ho perso la causa, conviene fare appello?", "regola": "proc_appello_generale"}
+{"domanda": "Ho vinto la causa ma non mi pagano, che faccio?", "regola": "ese_sentenza_vinta"}
+{"domanda": "Ho registrato una telefonata, posso usarla in tribunale?", "regola": "prova_registrazione_conversazione"}
+{"domanda": "Il giudice ha sbagliato il mio nome nella sentenza, come si corregge?", "regola": "proc_errore_materiale"}
+{"domanda": "Devo per forza prendere un avvocato per una causa piccola?", "regola": "proc_senza_avvocato"}
+{"domanda": "Cosa succede se ignoro una citazione?", "regola": "proc_contumacia"}
+{"domanda": "Sono stato chiamato come testimone, devo andarci per forza?", "regola": "proc_testimone_assente"}
+{"domanda": "Il mio avvocato ha fatto scadere i termini, posso chiedergli i danni?", "regola": "rc_errore_professionista"}
+{"domanda": "Che cos'è un preliminare di vendita?", "regola": "con_preliminare"}
+{"domanda": "Cos'è l'usucapione?", "regola": "prop_usucapione_spiegata"}
+{"domanda": "Come funziona il divorzio breve?", "regola": "fam_divorzio_quando"}
+{"domanda": "Che cos'è un'ipoteca?", "regola": "gar_ipoteca"}
+{"domanda": "Che differenza c'è tra residenza e domicilio?", "regola": "per_residenza_domicilio"}
+{"domanda": "Cos'è un usufrutto?", "regola": "prop_usufrutto"}
+{"domanda": "Che cos'è la responsabilità solidale?", "regola": "obb_solidale"}
+{"domanda": "Come si fa una procura?", "regola": "con_procura"}
+{"domanda": "Cosa vuol dire patteggiamento?", "regola": "pen_patteggiamento_spiegato"}
+{"domanda": "Che cos'è una diffida?", "regola": "con_diffida"}
+{"domanda": "Cos'è una raccomandata di messa in mora?", "regola": "con_diffida"}
+{"domanda": "Che cos'è il TFR e quando lo prendo?", "regola": "lav_tfr"}
+{"domanda": "Un minorenne può firmare un contratto?", "regola": "con_minorenne"}
+{"domanda": "Che cos'è la legittima difesa?", "regola": "vn_legittima_difesa"}
+{"domanda": "Posso difendermi da un ladro in casa?", "regola": "vn_legittima_difesa"}
+{"domanda": "Quanti giorni ha il convenuto per costituirsi?", "regola": "comparsa_risposta"}
+{"domanda": "Quali sono i termini per l'appello civile?", "regola": "vg_appello_termini"}
+{"domanda": "Che differenza c'è tra nullità e inesistenza della notifica?", "regola": "vg_notifica_nulla"}
+{"domanda": "Come si impugna una sentenza del giudice di pace?", "regola": "vp_impugna_gdp"}
+{"domanda": "Quando va fatta la mediazione prima della causa?", "regola": "vg_mediazione"}
+{"domanda": "Cosa succede se l'attore non fa la mediazione obbligatoria?", "regola": "vg_mediazione"}
+{"domanda": "Quando serve la negoziazione assistita?", "regola": "vg_negoziazione"}
+{"domanda": "Come si chiede la sospensione della sentenza in appello?", "regola": "vg_inibitoria"}
+{"domanda": "Che differenza c'è tra ricorso e citazione?", "regola": "vg_ricorso_citazione"}
+{"domanda": "Quando si perfeziona la notifica PEC per chi notifica?", "regola": "proc_notifica_pec"}
+{"domanda": "Quando si usa il rito semplificato?", "regola": "rito_semplificato"}
+{"domanda": "Come si chiede la correzione di un errore nella sentenza?", "regola": "proc_errore_materiale"}
+{"domanda": "Che termini ho per il controricorso in Cassazione?", "regola": "proc_cassazione"}
+{"domanda": "Cos'è la litispendenza?", "regola": "vp_litispendenza"}
+{"domanda": "Cosa vuol dire legittimazione passiva?", "regola": "vp_legittimazione"}
+{"domanda": "Che cos'è l'onere della prova?", "regola": "vp_onere_prova"}
+{"domanda": "Cosa si intende per giuramento decisorio?", "regola": "vp_giuramento"}
+{"domanda": "Quando è ammessa la prova testimoniale?", "regola": "vp_testimoni"}
+{"domanda": "Che valore ha la confessione?", "regola": "vp_confessione"}
+{"domanda": "Che cos'è la chiamata in causa del terzo?", "regola": "vp_chiamata_terzo"}
+{"domanda": "Come si interrompe la prescrizione?", "regola": "vg_prescrizione_interrotta"}
+{"domanda": "Quando un termine cade di sabato, slitta?", "regola": "proc_computo_termini"}
+{"domanda": "I termini si sospendono ad agosto?", "regola": "proc_sospensione_feriale"}
+{"domanda": "Che cosa si può pignorare?", "regola": "vg_pignorabile"}
+{"domanda": "Quali beni non si possono pignorare?", "regola": "vg_pignorabile"}
+{"domanda": "Come si fa un pignoramento immobiliare?", "regola": "vg_pignoramento_immobiliare"}
+{"domanda": "Che differenza c'è tra opposizione all'esecuzione e opposizione agli atti esecutivi?", "regola": "vz_opposizioni_esecutive"}
+{"domanda": "Quanto tempo ho per impugnare un licenziamento?", "regola": "vl_impugna_licenziamento"}
+{"domanda": "Come funziona la conciliazione con l'ispettorato?", "regola": "vl_conciliazione"}
+{"domanda": "Che cos'è il periodo di comporto?", "regola": "vl_comporto"}
+{"domanda": "Quante ore di straordinario si possono fare?", "regola": "vl_straordinario"}
+{"domanda": "Il datore può controllare la mia email?", "regola": "vl_controlli"}
+{"domanda": "Quando scade un contratto a termine?", "regola": "vl_contratto_termine"}
+{"domanda": "Che cos'è il patto di non concorrenza?", "regola": "vl_non_concorrenza"}
+{"domanda": "Quando spetta la NASpI?", "regola": "vl_naspi"}
+{"domanda": "Come si contesta un verbale dell'INPS?", "regola": "vl_verbale_inps"}
+{"domanda": "Quanto tempo ho per fare querela?", "regola": "termine_querela"}
+{"domanda": "Quali reati si estinguono con la remissione della querela?", "regola": "pen_ritirare_querela"}
+{"domanda": "Cosa rischia chi non paga il mantenimento?", "regola": "fam_mantenimento_non_pagato"}
+{"domanda": "Che differenza c'è tra truffa e appropriazione indebita?", "regola": "vn_truffa_appropriazione"}
+{"domanda": "Che cos'è la particolare tenuità del fatto?", "regola": "pen_tenuita"}
+{"domanda": "Quando si applica il rito abbreviato?", "regola": "pen_abbreviato"}
+{"domanda": "Che cos'è l'incidente probatorio?", "regola": "vk_incidente_probatorio"}
+{"domanda": "Che differenza c'è tra assoluzione e archiviazione?", "regola": "vk_archiviazione_assoluzione"}
+{"domanda": "Cosa succede se non pago una multa penale?", "regola": "vz_multa_penale"}
+{"domanda": "Che cos'è il ricorso per riesame?", "regola": "vk_riesame"}
+{"domanda": "Quanto dura una misura cautelare?", "regola": "vk_misure_cautelari"}
+{"domanda": "Come funziona l'affidamento in prova?", "regola": "vk_affidamento_prova"}
+{"domanda": "Che cos'è l'accertamento con adesione?", "regola": "trib_adesione"}
+{"domanda": "Come funziona la rateizzazione delle cartelle?", "regola": "trib_rateizzazione"}
+{"domanda": "Come si fa un ricorso al TAR?", "regola": "vu_ricorso_tar"}
+{"domanda": "Quanto tempo ho per impugnare un provvedimento amministrativo?", "regola": "vu_ricorso_tar"}
+{"domanda": "Che cos'è il ricorso straordinario al Capo dello Stato?", "regola": "ricorso_straordinario"}
+{"domanda": "Cosa fa il difensore civico?", "regola": "vu_difensore_civico"}
+{"domanda": "Che differenza c'è tra SCIA e permesso di costruire?", "regola": "vu_scia_permesso"}
+{"domanda": "Come si registra un contratto di affitto?", "regola": "va_registrazione"}
+{"domanda": "Quanto si può aumentare l'affitto?", "regola": "va_aumento"}
+{"domanda": "Chi paga le spese condominiali, il proprietario o l'inquilino?", "regola": "va_spese_inquilino"}
+{"domanda": "Quando mi devono restituire la cauzione dell'affitto?", "regola": "va_cauzione"}
+{"domanda": "L'inquilino può subaffittare?", "regola": "va_subaffitto"}
+{"domanda": "Che maggioranza serve per rifare la facciata?", "regola": "vc_maggioranze"}
+{"domanda": "Come si revoca l'amministratore di condominio?", "regola": "dr_revoca_amministratore"}
+{"domanda": "Posso staccarmi dal riscaldamento centralizzato?", "regola": "vc_riscaldamento"}
+{"domanda": "Chi paga i danni se cade un albero sulla mia macchina?", "regola": "vd_albero_caduto"}
+{"domanda": "Un cane mi ha morso, chi mi risarcisce?", "regola": "rc_danni_animali"}
+{"domanda": "Sono scivolato in un supermercato, posso chiedere i danni?", "regola": "rc_buca_stradale"}
+{"domanda": "Che cos'è il concorso di colpa?", "regola": "vt_colpa_concorso"}
+{"domanda": "Come funziona il risarcimento diretto?", "regola": "vt_risarcimento_diretto"}
+{"domanda": "Che cos'è il danno morale?", "regola": "vt_danno_morale"}
+{"domanda": "Che differenza c'è tra contratto nullo e annullabile?", "regola": "con_nullo_o_annullabile"}
+{"domanda": "Quando un contratto si può risolvere?", "regola": "vt_risoluzione"}
+{"domanda": "Che cos'è la clausola risolutiva espressa?", "regola": "vt_clausola_risolutiva"}
+{"domanda": "Posso recedere da un abbonamento in palestra?", "regola": "vt_recesso"}
+{"domanda": "Entro quando posso restituire un acquisto online?", "regola": "vt_acquisto_online"}
+{"domanda": "Quanto dura la garanzia di un prodotto?", "regola": "cons_prodotto_difettoso"}
+{"domanda": "Che cos'è la fideiussione?", "regola": "ban_fideiussione"}
+{"domanda": "Come si estingue un mutuo in anticipo?", "regola": "vt_mutuo_estinzione"}
+{"domanda": "Che cos'è l'anatocismo?", "regola": "ban_interessi_su_interessi"}
+{"domanda": "Come si apre una pratica di sovraindebitamento?", "regola": "vi_sovraindebitamento"}
+{"domanda": "Che differenza c'è tra SRL e SPA?", "regola": "vi_srl_spa"}
+{"domanda": "Cosa rischia l'amministratore di una società?", "regola": "vi_amministratore"}
+{"domanda": "Che cos'è la liquidazione giudiziale?", "regola": "vi_liquidazione_giudiziale"}
+{"domanda": "Come si registra un marchio?", "regola": "vi_marchio"}
+{"domanda": "Che cos'è il diritto d'autore?", "regola": "vi_diritto_autore"}
+{"domanda": "Per quanto tempo si conservano i dati personali?", "regola": "vi_conservazione_dati"}
+{"domanda": "Cosa deve contenere un'informativa privacy?", "regola": "vi_informativa"}
+{"domanda": "Come si adotta un bambino?", "regola": "vf_adozione"}
+{"domanda": "Che cos'è l'unione civile?", "regola": "vf_unione_civile"}
+{"domanda": "Che diritti hanno i conviventi?", "regola": "vf_conviventi"}
+{"domanda": "Quando si perde l'assegno di mantenimento?", "regola": "vf_fine_assegno"}
+{"domanda": "I nonni possono vedere i nipoti?", "regola": "vf_nonni"}
+{"domanda": "Come si cambia cognome?", "regola": "vf_cognome"}
+{"domanda": "Che cos'è il fondo patrimoniale?", "regola": "vf_fondo_patrimoniale"}
+{"domanda": "Come si accetta un'eredità?", "regola": "ve_accettazione"}
+{"domanda": "Come si rinuncia all'eredità?", "regola": "ist_ist-rinuncia-eredita"}
+{"domanda": "Entro quando si paga la tassa di successione?", "regola": "suc_primi_passi"}
+{"domanda": "Che differenza c'è tra erede e legatario?", "regola": "ve_legato"}
+{"domanda": "Il testamento a mano è valido?", "regola": "suc_testamento_olografo"}
+{"domanda": "Che cos'è un trust?", "regola": "ve_trust"}
+{"domanda": "Come si nomina un tutore?", "regola": "vf_tutore"}
+{"domanda": "Che cos'è la procura alle liti?", "regola": "con_procura"}
+{"domanda": "Cosa vuol dire sentenza di primo grado?", "regola": "vg_primo_grado"}
+{"domanda": "Cos'è un'ordinanza?", "regola": "vg_sentenza_ordinanza"}
+{"domanda": "Che differenza c'è tra sentenza e ordinanza?", "regola": "vg_sentenza_ordinanza"}
+{"domanda": "Che cosa fa un curatore speciale?", "regola": "vg_curatore_speciale"}
+{"domanda": "Come si diventa cittadino italiano per matrimonio?", "regola": "vf_cittadinanza_matrimonio"}
+{"domanda": "Cosa succede se perdo il permesso di soggiorno?", "regola": "imm_permesso_espulsione"}
+{"domanda": "Lex, mi spieghi cos'è l'avviso orale?", "regola": "vy_avviso_orale"}
+{"domanda": "Scusa, che cos'è il ricorso per decreto ingiuntivo?", "regola": "decreto_ingiuntivo"}
+{"domanda": "Volevo sapere quanto dura il segreto professionale dell'avvocato", "regola": "vy_segreto_avvocato"}
+{"domanda": "Se uno muore senza parenti a chi vanno i beni?", "regola": "vy_senza_eredi"}
+{"domanda": "Che succede se non mi presento in udienza?", "regola": "vy_assenza_udienza"}
+{"domanda": "Posso cambiare avvocato a metà causa?", "regola": "vy_cambiare_avvocato"}
+{"domanda": "Chi paga l'avvocato se vinco la causa?", "regola": "vy_spese_vittoria"}
+{"domanda": "Come si calcola il compenso dell'avvocato?", "regola": "vb_compenso_professionista"}
+{"domanda": "Il giudice può respingere una richiesta di rinvio?", "regola": "vy_rinvio_udienza"}
+{"domanda": "Quando si può chiedere il gratuito patrocinio?", "regola": "proc_patrocinio_stato"}
+{"domanda": "Che limite di reddito c'è per il patrocinio a spese dello Stato?", "regola": "proc_patrocinio_stato"}
+{"domanda": "Che cos'è la negoziazione familiare?", "regola": "vy_negoziazione_famiglia"}
+{"domanda": "Mi puoi dire cosa sono le memorie integrative?", "regola": "civ_memorie_171ter"}
+{"domanda": "Che cosa si scrive nella prima memoria 171 ter?", "regola": "civ_memorie_171ter"}
+{"domanda": "Entro quando l'attore si deve costituire?", "regola": "vy_costituzione_attore"}
+{"domanda": "Che termine c'è fra la notifica della citazione e l'udienza?", "regola": "vy_costituzione_attore"}
+{"domanda": "Cosa succede se la citazione è nulla?", "regola": "vy_citazione_nulla"}
+{"domanda": "Si può modificare la domanda durante la causa?", "regola": "vy_modificare_domanda"}
+{"domanda": "Quando il giudice decide secondo equità?", "regola": "vy_equita"}
+{"domanda": "Che cos'è il principio del contraddittorio?", "regola": "vy_contraddittorio"}
+{"domanda": "Cosa vuol dire ne bis in idem?", "regola": "vy_ne_bis_in_idem"}
+{"domanda": "Che cos'è la presunzione di innocenza?", "regola": "vy_presunzione_innocenza"}
+{"domanda": "Quando un reato è procedibile d'ufficio?", "regola": "vy_procedibile_ufficio"}
+{"domanda": "Cosa rischio se guido senza patente?", "regola": "vy_senza_patente"}
+{"domanda": "Quanto si rischia per la guida in stato di ebbrezza?", "regola": "vr_guida_ebbrezza"}
+{"domanda": "Che cos'è l'omicidio stradale?", "regola": "pen_omicidio_stradale"}
+{"domanda": "Se rubo al supermercato cosa rischio?", "regola": "vj_accusato_furto"}
+{"domanda": "Che pena c'è per lo spaccio?", "regola": "vr_spaccio"}
+{"domanda": "Quando scatta il carcere per evasione fiscale?", "regola": "vr_reati_tributari"}
+{"domanda": "Cos'è la bancarotta fraudolenta?", "regola": "vr_bancarotta"}
+{"domanda": "Che differenza c'è tra denuncia ed esposto?", "regola": "vx_denuncia_querela"}
+{"domanda": "Come si ritira una denuncia?", "regola": "pen_ritirare_querela"}
+{"domanda": "Dopo quanto si prescrive un reato?", "regola": "pen_durata_processo"}
+{"domanda": "Che cos'è la prescrizione del reato?", "regola": "vx_prescrizione_reato"}
+{"domanda": "Mi hanno assolto dopo un anno di carcere, ho diritto a qualcosa?", "regola": "pen_condanna_carcere"}
+{"domanda": "Un minorenne può andare in carcere?", "regola": "vy_minorenne_reato"}
+{"domanda": "Cosa sono i domiciliari?", "regola": "vk_domiciliari"}
+{"domanda": "Che cos'è il braccialetto elettronico?", "regola": "vy_braccialetto"}
+{"domanda": "Quando si può evitare il carcere?", "regola": "vk_misure_alternative"}
+{"domanda": "Che cos'è la liberazione anticipata?", "regola": "vk_misure_alternative"}
+{"domanda": "Cosa significa pena sospesa?", "regola": "vn_sospensione_condizionale"}
+{"domanda": "Quanto resta una condanna sul casellario?", "regola": "vy_casellario"}
+{"domanda": "Che cos'è il DASPO?", "regola": "vy_daspo"}
+{"domanda": "Che cos'è un ammonimento del questore?", "regola": "vy_ammonimento"}
+{"domanda": "Il mio vicino ha aperto una finestra sul mio cortile, può farlo?", "regola": "vb_luci_vedute"}
+{"domanda": "Posso recintare il mio terreno?", "regola": "vy_confini_muri"}
+{"domanda": "Chi deve potare la siepe al confine?", "regola": "prop_alberi_confine"}
+{"domanda": "Quanto deve essere lontano un muro dal confine?", "regola": "vy_confini_muri"}
+{"domanda": "Che cos'è la servitù di passaggio?", "regola": "vd_servitu"}
+{"domanda": "Dopo quanti anni si usucapisce una casa?", "regola": "prop_usucapione_spiegata"}
+{"domanda": "Che cos'è la nuda proprietà?", "regola": "prop_usufrutto"}
+{"domanda": "Se compro casa e ha dei difetti nascosti cosa faccio?", "regola": "vy_casa_difettosa"}
+{"domanda": "Il venditore non vuole fare il rogito, che posso fare?", "regola": "vb_esecuzione_specifica"}
+{"domanda": "Cosa controllo prima di comprare una casa?", "regola": "vy_comprare_casa"}
+{"domanda": "Che differenza c'è tra caparra e acconto?", "regola": "con_caparre"}
+{"domanda": "Quanto preavviso devo dare per lasciare la casa in affitto?", "regola": "loc_recesso_conduttore"}
+{"domanda": "Il padrone di casa può entrare quando vuole?", "regola": "loc_proprietario_entra"}
+{"domanda": "Che cos'è la cedolare secca?", "regola": "vy_cedolare"}
+{"domanda": "L'inquilino non se ne va, quanto ci vuole per lo sfratto?", "regola": "vy_durata_sfratto"}
+{"domanda": "Si può affittare una casa senza contratto scritto?", "regola": "vy_affitto_senza_contratto"}
+{"domanda": "In condominio chi paga l'ascensore?", "regola": "vy_ascensore"}
+{"domanda": "Il condominio può vietare il bed and breakfast?", "regola": "cond_bnb"}
+{"domanda": "Come si impugna una delibera condominiale?", "regola": "cond_delibera_contraria"}
+{"domanda": "Chi risponde se cade un cornicione?", "regola": "vd_albero_caduto"}
+{"domanda": "Mia moglie vuole il divorzio, quanto tempo ci vuole?", "regola": "fam_divorzio_quando"}
+{"domanda": "A chi resta la casa quando ci si separa?", "regola": "fam_casa_coniugale"}
+{"domanda": "Che cos'è l'assegno divorzile?", "regola": "fam_assegno_divorzio"}
+{"domanda": "Quanto devo pagare per i figli?", "regola": "vy_mantenimento_figli"}
+{"domanda": "Mio figlio ha 25 anni, devo ancora mantenerlo?", "regola": "fam_figlio_adulto"}
+{"domanda": "Un genitore può portare il figlio all'estero senza permesso?", "regola": "fam_figli_estero"}
+{"domanda": "Che cos'è la separazione dei beni?", "regola": "vf_comunione_beni"}
+{"domanda": "Quando si può disconoscere un figlio?", "regola": "vf_paternita"}
+{"domanda": "Due conviventi hanno diritto all'eredità?", "regola": "fam_convivente_casa"}
+{"domanda": "Che cos'è la legittima?", "regola": "suc_legittima"}
+{"domanda": "Mio padre ha lasciato tutto a mio fratello, posso fare qualcosa?", "regola": "suc_lasciato_fuori"}
+{"domanda": "Come si divide una casa ereditata?", "regola": "suc_quote_senza_testamento"}
+{"domanda": "Posso rifiutare l'eredità se ci sono debiti?", "regola": "suc_debiti_defunto"}
+{"domanda": "Quanto costa fare la successione?", "regola": "suc_dichiarazione"}
+{"domanda": "Chi eredita se non ci sono figli?", "regola": "suc_quote_senza_testamento"}
+{"domanda": "Che cos'è il legato?", "regola": "ve_legato"}
+{"domanda": "Il testamento si può cambiare?", "regola": "vy_cambiare_testamento"}
+{"domanda": "Che cos'è l'inventario dell'eredità?", "regola": "vb_beneficio_inventario"}
+{"domanda": "Il mio capo non mi paga da due mesi, che faccio?", "regola": "lav_stipendio_non_pagato"}
+{"domanda": "Mi hanno licenziato a voce, è valido?", "regola": "vs_licenziato_messaggio"}
+{"domanda": "Quanti giorni di malattia posso fare?", "regola": "vl_comporto"}
+{"domanda": "Mi possono controllare con le telecamere al lavoro?", "regola": "vl_controlli"}
+{"domanda": "Che cos'è il demansionamento?", "regola": "vl_mansioni"}
+{"domanda": "Ho diritto alla disoccupazione se mi dimetto?", "regola": "vl_naspi"}
+{"domanda": "Che cos'è una vertenza sindacale?", "regola": "vy_vertenza"}
+{"domanda": "Quanto tempo ho per chiedere gli stipendi arretrati?", "regola": "lav_stipendio_non_pagato"}
+{"domanda": "Che cos'è il lavoro a chiamata?", "regola": "vy_lavoro_chiamata"}
+{"domanda": "Che differenza c'è tra partita IVA e dipendente?", "regola": "vl_subordinato_autonomo"}
+{"domanda": "Mi è arrivata una cartella esattoriale, cosa faccio?", "regola": "risc_cartella_ricevuta"}
+{"domanda": "Dopo quanti anni si prescrive il bollo auto?", "regola": "trib_prescrizione"}
+{"domanda": "Che cos'è la rottamazione delle cartelle?", "regola": "trib_definizione_agevolata"}
+{"domanda": "Possono pignorarmi la casa per le tasse?", "regola": "ese_prima_casa"}
+{"domanda": "Che cos'è il ravvedimento?", "regola": "vu_ravvedimento"}
+{"domanda": "Posso oppormi a una multa dell'autovelox?", "regola": "cds_multa_contestare"}
+{"domanda": "Che cos'è la ZTL?", "regola": "vy_ztl"}
+{"domanda": "Quanto tempo ha il Comune per mandarmi la multa?", "regola": "cds_termini_multa"}
+{"domanda": "Come faccio ricorso al prefetto?", "regola": "cds_multa_contestare"}
+{"domanda": "Ho preso una buca con la macchina, chi paga?", "regola": "rc_buca_stradale"}
+{"domanda": "L'assicurazione mi offre poco, devo accettare?", "regola": "vy_offerta_assicurazione"}
+{"domanda": "Che cos'è il danno biologico?", "regola": "rc_danno_biologico"}
+{"domanda": "L'ospedale ha sbagliato l'operazione, cosa posso fare?", "regola": "rc_errore_medico"}
+{"domanda": "Quanto tempo ho per fare causa a un medico?", "regola": "rc_errore_medico"}
+{"domanda": "Ho comprato un telefono difettoso, mi devono rimborsare?", "regola": "cons_prodotto_difettoso"}
+{"domanda": "Il volo è stato cancellato, quanto mi spetta?", "regola": "cons_volo"}
+{"domanda": "Che cos'è una class action?", "regola": "vy_class_action"}
+{"domanda": "Che cos'è la mora?", "regola": "vy_mora"}
+{"domanda": "Mi hanno clonato la carta, la banca mi rimborsa?", "regola": "ban_conto_svuotato"}
+{"domanda": "Che cos'è la segnalazione al CRIF?", "regola": "vw_cattivi_pagatori"}
+{"domanda": "Che cos'è un decreto ingiuntivo provvisoriamente esecutivo?", "regola": "mon_provvisoria_esecuzione"}
+{"domanda": "Quanto mi possono pignorare dello stipendio?", "regola": "ese_limiti_stipendio_pensione"}
+{"domanda": "Si può pignorare la pensione?", "regola": "ese_limiti_stipendio_pensione"}
+{"domanda": "Che cos'è il pignoramento del conto corrente?", "regola": "ese_pignoramento_terzi"}
+{"domanda": "Cosa succede se non pago un debito?", "regola": "vy_non_pago"}
+{"domanda": "Un socio di SRL risponde dei debiti?", "regola": "soc_debiti_srl"}
+{"domanda": "Come si chiude una società?", "regola": "soc_chiudere_srl"}
+{"domanda": "Che cos'è una start up innovativa?", "regola": "vy_startup"}
+{"domanda": "Che cos'è il codice etico 231?", "regola": "vy_modello_231"}
+{"domanda": "Posso usare il logo di un'altra azienda?", "regola": "vy_marchio_altrui"}
+{"domanda": "Posso registrare una telefonata?", "regola": "prova_registrazione_conversazione"}
+{"domanda": "Che cos'è il diritto all'oblio?", "regola": "priv_dati_cancellazione"}
+{"domanda": "Hanno pubblicato una mia foto senza permesso, che posso fare?", "regola": "imm_foto_senza_consenso"}
+{"domanda": "Il Comune non mi risponde, cosa faccio?", "regola": "pa_silenzio"}
+{"domanda": "Che cos'è il silenzio assenso?", "regola": "vu_silenzio"}
+{"domanda": "Che cos'è l'esproprio?", "regola": "vy_esproprio"}
+{"domanda": "Che cos'è il permesso di soggiorno per lavoro?", "regola": "vy_permesso_lavoro"}
+{"domanda": "Che cos'è la doppia cittadinanza?", "regola": "vj_doppia_cittadinanza"}
+{"domanda": "Lex, se un cliente non mi paga la parcella che faccio?", "regola": "obb_recupero_credito"}
+{"domanda": "Quanto tempo ho per impugnare una sentenza civile?", "regola": "vz_termini_impugnazione"}
+{"domanda": "Da quando decorrono i termini per appellare?", "regola": "vz_termini_impugnazione"}
+{"domanda": "I termini si fermano ad agosto?", "regola": "proc_sospensione_feriale"}
+{"domanda": "Che cosa sono i termini perentori?", "regola": "vg_rimessione_termini"}
+{"domanda": "Si può depositare un atto il giorno dopo la scadenza?", "regola": "vg_rimessione_termini"}
+{"domanda": "Che cos'è la remissione in termini?", "regola": "vg_rimessione_termini"}
+{"domanda": "Come funziona il processo telematico?", "regola": "vz_deposito_telematico"}
+{"domanda": "Che valore ha la notifica via PEC?", "regola": "proc_notifica_pec"}
+{"domanda": "Se la PEC è piena la notifica è valida?", "regola": "proc_notifica_pec"}
+{"domanda": "Cosa succede se il destinatario non ritira la raccomandata?", "regola": "vg_irreperibile"}
+{"domanda": "Dopo quanti giorni si perfeziona la compiuta giacenza?", "regola": "vg_irreperibile"}
+{"domanda": "Che cos'è una querela di falso?", "regola": "vp_querela_falso"}
+{"domanda": "Le chat di WhatsApp valgono come prova?", "regola": "proc_prova_messaggi"}
+{"domanda": "Un parente può testimoniare?", "regola": "vz_parenti_testimoni"}
+{"domanda": "Che cos'è la confessione?", "regola": "vp_confessione"}
+{"domanda": "Che cos'è il giuramento decisorio?", "regola": "vp_giuramento"}
+{"domanda": "Che differenza c'è tra mediazione e arbitrato?", "regola": "proc_arbitrato"}
+{"domanda": "La mediazione è obbligatoria per il condominio?", "regola": "vg_mediazione"}
+{"domanda": "Quanto costa la mediazione?", "regola": "vz_costo_mediazione"}
+{"domanda": "Che cos'è il tentativo di conciliazione?", "regola": "vz_conciliazione"}
+{"domanda": "Che cos'è un provvedimento d'urgenza?", "regola": "proc_urgenza"}
+{"domanda": "Quando si può chiedere un sequestro dei beni del debitore?", "regola": "vx_sequestri"}
+{"domanda": "Che cos'è un titolo esecutivo?", "regola": "ese_titolo_esecutivo"}
+{"domanda": "Come si recupera un credito all'estero?", "regola": "obb_recupero_credito"}
+{"domanda": "Che cos'è l'ingiunzione europea?", "regola": "ue_opposizione_ingiunzione_europea"}
+{"domanda": "Il debitore ha regalato la casa alla moglie, posso fare qualcosa?", "regola": "obb_revocatoria"}
+{"domanda": "Cosa succede se la vendita all'asta va deserta?", "regola": "vz_asta"}
+{"domanda": "Posso comprare casa mia all'asta?", "regola": "vz_asta"}
+{"domanda": "Il garante può liberarsi?", "regola": "ban_fideiussione"}
+{"domanda": "La banca può chiudermi il conto?", "regola": "vz_banca_chiude_conto"}
+{"domanda": "Il tasso del mio mutuo è troppo alto, come lo controllo?", "regola": "ban_interessi_usurari"}
+{"domanda": "Che cos'è un leasing?", "regola": "vt_leasing_franchising"}
+{"domanda": "Che cos'è un contratto di rete?", "regola": "vz_contratto_rete"}
+{"domanda": "Che cos'è il franchising?", "regola": "vt_leasing_franchising"}
+{"domanda": "Che cos'è un accordo di riservatezza?", "regola": "vz_riservatezza"}
+{"domanda": "L'impresa ha lasciato i lavori a metà, che posso fare?", "regola": "app_lavori_fatti_male"}
+{"domanda": "Quanto dura la garanzia di una casa nuova?", "regola": "vy_casa_difettosa"}
+{"domanda": "Posso restituire un acquisto fatto su internet?", "regola": "vt_acquisto_online"}
+{"domanda": "La palestra non mi fa disdire l'abbonamento, posso farlo?", "regola": "vt_recesso"}
+{"domanda": "Ho perso il bagaglio in aereo, cosa mi spetta?", "regola": "vz_bagaglio"}
+{"domanda": "La vacanza era un disastro, posso chiedere i danni?", "regola": "vz_vacanza_rovinata"}
+{"domanda": "Mi hanno staccato la corrente, è legale?", "regola": "vz_distacco_utenze"}
+{"domanda": "Il cane del vicino mi ha morso, chi paga?", "regola": "rc_danni_animali"}
+{"domanda": "Mio figlio si è fatto male a scuola, chi risponde?", "regola": "vz_infortunio_scuola"}
+{"domanda": "Sono caduto al supermercato, posso chiedere i danni?", "regola": "rc_buca_stradale"}
+{"domanda": "Quanto vale un punto di invalidità?", "regola": "rc_danno_biologico"}
+{"domanda": "Che cos'è la perdita di chance?", "regola": "vz_perdita_chance"}
+{"domanda": "Che cos'è la constatazione amichevole?", "regola": "vz_modulo_blu"}
+{"domanda": "L'altra auto non era assicurata, chi mi risarcisce?", "regola": "rc_auto_non_assicurata"}
+{"domanda": "Mi hanno tamponato e sono scappati, che faccio?", "regola": "rc_auto_non_assicurata"}
+{"domanda": "Che cos'è il fermo amministrativo?", "regola": "trib_fermo_auto"}
+{"domanda": "Mi hanno sospeso la patente, posso fare ricorso?", "regola": "cds_patente_ritirata"}
+{"domanda": "Quanti punti si perdono col cellulare alla guida?", "regola": "wb_cellulare_guida"}
+{"domanda": "Che cos'è la revisione della patente?", "regola": "vz_revisione_patente"}
+{"domanda": "Che cos'è l'amministratore di sostegno?", "regola": "fam_amministrazione_sostegno"}
+{"domanda": "Mia madre non capisce più, come posso aiutarla con la banca?", "regola": "fam_amministrazione_sostegno"}
+{"domanda": "Che cos'è l'interdizione?", "regola": "vf_tutore"}
+{"domanda": "Che differenza c'è tra separazione e divorzio?", "regola": "fam_separazione_o_divorzio"}
+{"domanda": "Che cos'è l'addebito?", "regola": "vf_addebito"}
+{"domanda": "Mio marito mi ha tradita, cosa ottengo?", "regola": "vf_addebito"}
+{"domanda": "Posso andare via di casa con i figli?", "regola": "vz_via_con_figli"}
+{"domanda": "Che cos'è l'affido esclusivo?", "regola": "fam_affidamento"}
+{"domanda": "Che cos'è un patto prematrimoniale?", "regola": "vz_patto_prematrimoniale"}
+{"domanda": "Che cos'è un contratto di convivenza?", "regola": "vf_conviventi"}
+{"domanda": "Mio marito non paga il mantenimento, che faccio?", "regola": "fam_mantenimento_non_pagato"}
+{"domanda": "Che cos'è una donazione indiretta?", "regola": "con_donazione"}
+{"domanda": "Posso regalare la casa a mio figlio?", "regola": "con_donazione"}
+{"domanda": "Che cos'è il testamento olografo?", "regola": "suc_testamento_olografo"}
+{"domanda": "Dove si conserva il testamento?", "regola": "vz_trovare_testamento"}
+{"domanda": "Come si scopre se c'è un testamento?", "regola": "vz_trovare_testamento"}
+{"domanda": "Che cos'è la collazione?", "regola": "ve_collazione"}
+{"domanda": "Mio fratello vive nella casa ereditata e non paga, che posso fare?", "regola": "suc_casa_occupata_coerede"}
+{"domanda": "Che cos'è la tutela?", "regola": "vf_tutore"}
+{"domanda": "Che cos'è il licenziamento per giusta causa?", "regola": "lav_giusta_causa"}
+{"domanda": "Ho firmato le dimissioni sotto pressione, posso annullarle?", "regola": "vs_dimissioni_ripensate"}
+{"domanda": "Quanto mi spetta di TFR?", "regola": "lav_tfr"}
+{"domanda": "Che cos'è il mobbing?", "regola": "lav_mobbing"}
+{"domanda": "Le ferie non godute me le pagano?", "regola": "lav_ferie"}
+{"domanda": "Che cos'è il contratto a termine?", "regola": "vl_contratto_termine"}
+{"domanda": "Quante ore di straordinario posso fare?", "regola": "vl_straordinario"}
+{"domanda": "Che cos'è la cassa integrazione?", "regola": "vz_cassa_integrazione"}
+{"domanda": "Il datore è fallito, chi mi paga?", "regola": "vz_datore_fallito"}
+{"domanda": "Che cos'è il DURC?", "regola": "vz_durc"}
+{"domanda": "Che cos'è l'invalidità civile?", "regola": "vz_invalidita_civile"}
+{"domanda": "Che cos'è l'indennità di accompagnamento?", "regola": "vz_invalidita_civile"}
+{"domanda": "L'INPS mi chiede soldi indietro, è giusto?", "regola": "vz_indebito_inps"}
+{"domanda": "Come si contesta un avviso di accertamento?", "regola": "trib_avviso_accertamento"}
+{"domanda": "Che cos'è il TAR?", "regola": "vu_ricorso_tar"}
+{"domanda": "Quanto tempo ho per il ricorso al TAR?", "regola": "vu_ricorso_tar"}
+{"domanda": "Mi hanno escluso da un concorso, cosa faccio?", "regola": "pa_concorso"}
+{"domanda": "Che cos'è un appalto pubblico?", "regola": "vz_appalto_pubblico"}
+{"domanda": "Che cos'è la SCIA?", "regola": "vu_scia_permesso"}
+{"domanda": "Il mio vicino ha costruito senza permesso, cosa posso fare?", "regola": "prop_abuso_del_vicino"}
+{"domanda": "Che cos'è un'ordinanza del sindaco?", "regola": "vz_ordinanza_sindaco"}
+{"domanda": "Mi è arrivato un avviso di garanzia, che faccio?", "regola": "vk_informazione_garanzia"}
+{"domanda": "Che cos'è il patteggiamento?", "regola": "pen_patteggiamento_spiegato"}
+{"domanda": "Che cos'è il rito abbreviato?", "regola": "pen_abbreviato"}
+{"domanda": "Che cos'è la messa alla prova?", "regola": "pen_messa_alla_prova_generale"}
+{"domanda": "Posso avere un avvocato d'ufficio gratis?", "regola": "vk_difensore_ufficio"}
+{"domanda": "Che cos'è la parte civile?", "regola": "pen_parte_civile"}
+{"domanda": "Mi minacciano al telefono, cosa posso fare?", "regola": "vr_minaccia"}
+{"domanda": "Che cos'è lo stalking?", "regola": "pen_stalking"}
+{"domanda": "Mi hanno diffamato su Facebook, come mi difendo?", "regola": "pen_diffamazione_internet"}
+{"domanda": "Che cos'è la truffa?", "regola": "vn_truffa"}
+{"domanda": "Mi hanno truffato online, riavrò i soldi?", "regola": "pen_truffa_online"}
+{"domanda": "Che cos'è l'estorsione?", "regola": "vn_estorsione"}
+{"domanda": "Che cos'è la concussione?", "regola": "vr_concussione"}
+{"domanda": "Quando la legittima difesa è valida?", "regola": "vn_legittima_difesa"}
+{"domanda": "Che cos'è l'omissione di soccorso?", "regola": "vn_omissione_soccorso"}
+{"domanda": "Che cos'è il reato di abbandono di minore?", "regola": "vr_abbandono"}
+{"domanda": "Mio fratello non vuole vendere la casa dei nostri genitori, come si fa?", "regola": "suc_divisione_casa"}
+{"domanda": "Il condominio può vietarmi di tenere il cane?", "regola": "dr_animali_condominio"}
+{"domanda": "Sono stato bocciato all'esame di Stato, posso fare ricorso?", "regola": "pa_concorso"}
+{"domanda": "Quanto tempo ha l'ospedale per darmi la cartella clinica?", "regola": "vw_cartella_clinica"}
+{"domanda": "Un cliente non mi ha pagato la fattura, quanto tempo ho per chiederla?", "regola": "obb_recupero_credito"}
+{"domanda": "La mia ex non mi fa vedere i bambini, cosa posso fare?", "regola": "fam_figli_non_visti"}
+{"domanda": "Che succede se muoio senza testamento e ho solo la moglie?", "regola": "suc_quote_senza_testamento"}
+{"domanda": "Il muro del vicino sta crollando sul mio giardino", "regola": "vw_edificio_pericolante"}
+{"domanda": "Ho comprato una macchina usata con i chilometri scalati", "regola": "cons_prodotto_difettoso"}
+{"domanda": "Posso registrare una telefonata senza dirlo?", "regola": "prova_registrazione_conversazione"}
+{"domanda": "Il mio datore mi controlla con le telecamere, può farlo?", "regola": "vl_controlli"}
+{"domanda": "Se il testimone non si presenta cosa succede?", "regola": "proc_testimone_assente"}
+{"domanda": "Che differenza c'è tra decadenza e prescrizione?", "regola": "obb_prescrizione_decadenza"}
+{"domanda": "Come si calcola il termine a ritroso?", "regola": "proc_computo_termini"}
+{"domanda": "Il giudice può decidere anche se nessuno si presenta?", "regola": "vy_assenza_udienza"}
+{"domanda": "Cosa vuol dire passaggio in giudicato?", "regola": "proc_giudicato"}
+{"domanda": "Ho ricevuto una citazione, entro quando devo costituirmi?", "regola": "vw_convenuto"}
+{"domanda": "Se perdo la causa devo pagare l'avvocato dell'altro?", "regola": "vy_spese_vittoria"}
+{"domanda": "Quanto dura una causa di lavoro?", "regola": "proc_durata_causa"}
+{"domanda": "Il mio inquilino ha smesso di pagare, quanto ci vuole a mandarlo via?", "regola": "loc_moroso"}
+{"domanda": "Mi hanno fermato e avevo bevuto due birre, cosa rischio?", "regola": "vr_guida_ebbrezza"}
+{"domanda": "Sono stato licenziato via WhatsApp, è valido?", "regola": "vs_licenziato_messaggio"}
+{"domanda": "Mi spetta il TFR se mi dimetto?", "regola": "lav_tfr"}
+{"domanda": "Chi eredita se non ho figli?", "regola": "vs_senza_figli"}
+{"domanda": "Mio padre ha lasciato tutto a mia sorella, posso oppormi?", "regola": "suc_lasciato_fuori"}
+{"domanda": "Posso rinunciare all'eredità dopo aver usato i soldi del conto?", "regola": "vw_eredita_usata"}
+{"domanda": "La banca non mi dà il mutuo, può farlo?", "regola": "vw_mutuo_rifiutato"}
+{"domanda": "Che cos'è la sospensione feriale?", "regola": "proc_sospensione_feriale"}
+{"domanda": "Che cos'è l'astreinte?", "regola": "vg_penalita_mora"}
+{"domanda": "Che cos'è il giudizio di ottemperanza?", "regola": "ottemperanza"}
+{"domanda": "Il Comune non risponde alla mia domanda, cosa faccio?", "regola": "pa_silenzio"}
+{"domanda": "Come si impugna un'ordinanza di demolizione?", "regola": "vw_demolizione"}
+{"domanda": "Quanto tempo ho per impugnare una cartella esattoriale?", "regola": "ricorso_tributario"}
+{"domanda": "Mi hanno pignorato lo stipendio, quanto possono prendere?", "regola": "ese_limiti_stipendio_pensione"}
+{"domanda": "Ho una causa in corso e l'altra parte è morta, che succede?", "regola": "vg_estinzione"}
+{"domanda": "Si può fare causa allo Stato per la durata del processo?", "regola": "proc_durata_causa"}
+{"domanda": "Che cos'è la legge Pinto?", "regola": "proc_durata_causa"}
+{"domanda": "Che cos'è il concordato preventivo?", "regola": "vi_concordato"}
+{"domanda": "La mia società ha troppi debiti, cosa devo fare?", "regola": "vi_sovraindebitamento"}
+{"domanda": "L'amministratore della società ha rubato i soldi, che azione si fa?", "regola": "vw_infedelta_amministratore"}
+{"domanda": "Posso uscire dalla srl quando voglio?", "regola": "soc_recesso_socio"}
+{"domanda": "Che cos'è un patto di famiglia?", "regola": "ist_ist-cc-patto-di-famiglia"}
+{"domanda": "Che cos'è il trust?", "regola": "ve_trust"}
+{"domanda": "Posso adottare il figlio della mia compagna?", "regola": "vq_adozione_figlio_partner"}
+{"domanda": "Mio figlio di vent'anni non lavora, devo mantenerlo?", "regola": "fam_figlio_adulto"}
+{"domanda": "Mio marito non versa l'assegno, è reato?", "regola": "fam_mantenimento_non_pagato"}
+{"domanda": "Possiamo divorziare in Comune?", "regola": "vy_negoziazione_famiglia"}
+{"domanda": "Mi hanno rubato il portafoglio, devo fare denuncia?", "regola": "pen_furto_subito"}
+{"domanda": "Un cane mi ha morso, chi paga?", "regola": "rc_danni_animali"}
+{"domanda": "Sono inciampata in una buca, il Comune risponde?", "regola": "rc_buca_stradale"}
+{"domanda": "Mi hanno operato male, entro quanto posso fare causa?", "regola": "rc_errore_medico"}
+{"domanda": "Che cos'è il consenso informato?", "regola": "vw_consenso_informato"}
+{"domanda": "Chi paga se cado sulle scale del condominio?", "regola": "vw_caduta_scale"}
+{"domanda": "Come si fa a cambiare amministratore di condominio?", "regola": "vq_nomina_amministratore"}
+{"domanda": "Posso non pagare le spese condominiali se non sono d'accordo?", "regola": "cond_moroso"}
+{"domanda": "Il mio vicino ha costruito a due metri dalla mia casa", "regola": "prop_distanze_costruzioni"}
+{"domanda": "Che cos'è l'usucapione?", "regola": "prop_usucapione_spiegata"}
+{"domanda": "Cosa serve per comprare un terreno agricolo?", "regola": "vw_terreno_agricolo"}
+{"domanda": "Ho versato un acconto e il venditore ci ripensa, cosa mi spetta?", "regola": "vw_acconto_ripensamento"}
+{"domanda": "Il corriere ha perso il mio pacco", "regola": "vw_pacco_perso"}
+{"domanda": "Posso restituire un vestito comprato in negozio?", "regola": "vw_reso_negozio"}
+{"domanda": "Ho disdetto l'abbonamento della palestra ma continuano a prendermi i soldi", "regola": "vw_abbonamento"}
+{"domanda": "Mi chiamano di continuo i call center, come li fermo?", "regola": "priv_telefonate_pubblicita"}
+{"domanda": "Hanno pubblicato una mia foto senza permesso", "regola": "imm_foto_senza_consenso"}
+{"domanda": "Che cos'è un decreto penale di condanna?", "regola": "pen_opposizione_decreto_penale"}
+{"domanda": "Ho ricevuto un decreto penale, conviene opporsi?", "regola": "pen_opposizione_decreto_penale"}
+{"domanda": "Cosa succede se non mi presento a testimoniare?", "regola": "proc_testimone_assente"}
+{"domanda": "Quanto può durare la custodia cautelare?", "regola": "vk_misure_cautelari"}
+{"domanda": "Che cos'è il tribunale del riesame?", "regola": "vk_riesame"}
+{"domanda": "Mio figlio è stato arrestato stanotte, cosa faccio?", "regola": "pen_arresto_convalida"}
+{"domanda": "Posso avere i domiciliari invece del carcere?", "regola": "vk_domiciliari"}
+{"domanda": "Che cos'è l'affidamento in prova?", "regola": "vk_affidamento_prova"}
+{"domanda": "Come si cancella una condanna dal casellario?", "regola": "pen_riabilitazione"}
+{"domanda": "Mio nipote straniero può venire in Italia?", "regola": "vu_ricongiungimento"}
+{"domanda": "Il permesso di soggiorno è scaduto, cosa rischio?", "regola": "vy_permesso_lavoro"}
+{"domanda": "Ho lavorato in nero, posso chiedere i soldi?", "regola": "lav_in_nero"}
+{"domanda": "Il capo mi ha cambiato mansioni, può farlo?", "regola": "lav_mansioni_trasferimento"}
+{"domanda": "Mi vogliono trasferire in un'altra città", "regola": "lav_mansioni_trasferimento"}
+{"domanda": "Sono incinta, possono licenziarmi?", "regola": "lav_licenziamento_gravidanza"}
+{"domanda": "Che cos'è un contratto a progetto?", "regola": "vw_contratto_progetto"}
+{"domanda": "Mi hanno contestato un ritardo, come rispondo?", "regola": "vl_contestazione"}
+{"domanda": "Cosa sono i permessi della 104?", "regola": "vl_permessi_104"}
+{"domanda": "Quando si può andare in pensione anticipata?", "regola": "vw_pensione_anticipata"}
+{"domanda": "Che cos'è il patrocinio a spese dello Stato?", "regola": "proc_patrocinio_stato"}
+{"domanda": "Che documenti servono per il gratuito patrocinio?", "regola": "proc_patrocinio_stato"}
+{"domanda": "L'altra parte non mi ha notificato niente, la sentenza vale lo stesso?", "regola": "vw_mai_notificato"}
+{"domanda": "Che cos'è una sentenza non definitiva?", "regola": "vw_non_definitiva"}
+{"domanda": "Posso portare nuovi documenti in appello?", "regola": "proc_appello_generale"}
+{"domanda": "Che cos'è la domanda riconvenzionale?", "regola": "vp_riconvenzionale"}
+{"domanda": "Come si chiama in causa un terzo?", "regola": "comparsa_risposta"}
+{"domanda": "Posso mettere le piante sul pianerottolo?", "regola": "vw_pianerottolo"}
+{"domanda": "La mia vicina stende i panni che gocciolano sul mio balcone", "regola": "vw_acqua_dal_vicino"}
+{"domanda": "Mi hanno sospeso il reddito di cittadinanza", "regola": "vw_assegno_inclusione"}
+{"domanda": "Come faccio a sapere se qualcuno ha un'ipoteca sulla casa?", "regola": "vw_visura_ipoteca"}
+{"domanda": "Il mio commercialista ha sbagliato la dichiarazione", "regola": "rc_errore_professionista"}
+{"domanda": "Il notaio non ha controllato l'ipoteca", "regola": "rc_errore_professionista"}
+{"domanda": "Posso far togliere il mio nome dai cattivi pagatori?", "regola": "vw_cattivi_pagatori"}
+{"domanda": "Il datore di lavoro non mi dà la busta paga", "regola": "lav_stipendio_non_pagato"}
+{"domanda": "Che succede se il debitore vende la casa al figlio?", "regola": "obb_revocatoria"}
+{"domanda": "Mia moglie è scappata con i bambini in Germania", "regola": "vw_figli_portati_estero"}
+{"domanda": "Chi decide la scuola dei figli se non siamo d'accordo?", "regola": "vw_scelte_figli"}
+{"domanda": "Mi hanno sfrattato ma ho un bimbo piccolo", "regola": "vw_sfratto_famiglia"}
+{"domanda": "Posso registrare la riunione di condominio?", "regola": "prova_registrazione_conversazione"}
+{"domanda": "Ho perso l'udienza, come rimedio?", "regola": "vw_udienza_persa"}
+{"domanda": "Il giudice è amico dell'avversario", "regola": "vg_ricusazione"}
+{"domanda": "Mi hanno clonato la carta di credito, la banca deve ridarmi i soldi?", "regola": "ban_conto_svuotato"}
+{"domanda": "Il mio ex marito non mi versa l'assegno, posso denunciarlo?", "regola": "fam_mantenimento_non_pagato"}
+{"domanda": "Quanto tempo ho per impugnare il licenziamento?", "regola": "vl_impugna_licenziamento"}
+{"domanda": "Mia madre ha l'Alzheimer, chi può gestire i suoi soldi?", "regola": "fam_amministrazione_sostegno"}
+{"domanda": "Il Comune mi ha mandato una tassa sui rifiuti che ho già pagato", "regola": "trib_richiesta_autotutela"}
+{"domanda": "Posso registrare una riunione di lavoro col telefono?", "regola": "prova_registrazione_conversazione"}
+{"domanda": "Il condominio mi ha tolto il posto auto, è legale?", "regola": "vj_posto_auto"}
+{"domanda": "Ho comprato una macchina usata e il motore è rotto", "regola": "cons_prodotto_difettoso"}
+{"domanda": "Dopo quanto tempo si prescrive una multa?", "regola": "vj_prescrizione_multa"}
+{"domanda": "Che succede se non mi presento a testimoniare?", "regola": "proc_testimone_assente"}
+{"domanda": "Il mio datore mi ha messo in ferie forzate, può farlo?", "regola": "vl_ferie"}
+{"domanda": "Posso vendere la mia quota di casa ereditata senza il consenso dei fratelli?", "regola": "vj_quota_ereditata"}
+{"domanda": "Ho firmato un assegno senza soldi sul conto, che rischio?", "regola": "vt_assegno"}
+{"domanda": "La polizia può guardare il mio telefono?", "regola": "vj_polizia_telefono"}
+{"domanda": "Quanto costa separarsi in Comune?", "regola": "fam_costo_separazione"}
+{"domanda": "Mio marito è sparito da due anni, posso divorziare?", "regola": "vj_coniuge_sparito"}
+{"domanda": "Il vicino ha piantato un albero troppo vicino al confine", "regola": "prop_alberi_confine"}
+{"domanda": "Ho perso il treno per colpa di un ritardo, ho diritto al rimborso?", "regola": "vj_treno_ritardo"}
+{"domanda": "La clinica privata mi ha fatto un'operazione sbagliata", "regola": "rc_errore_medico"}
+{"domanda": "Il mio socio vuole uscire dalla società, cosa succede?", "regola": "soc_recesso_socio"}
+{"domanda": "Posso rifiutarmi di fare gli straordinari?", "regola": "vl_straordinario"}
+{"domanda": "Mi hanno accusato di aver rubato al supermercato", "regola": "vj_accusato_furto"}
+{"domanda": "Che differenza c'è tra furto e appropriazione indebita?", "regola": "vn_appropriazione"}
+{"domanda": "Il giudice può cambiare l'assegno di mantenimento?", "regola": "modifica_condizioni"}
+{"domanda": "Sono stato bocciato all'esame di guida, posso fare ricorso?", "regola": "vj_esame_guida"}
+{"domanda": "Ho ricevuto un atto di citazione, cosa devo fare?", "regola": "vw_convenuto"}
+{"domanda": "Quanto può durare un contratto a tempo determinato?", "regola": "vl_contratto_termine"}
+{"domanda": "Il notaio mi chiede i documenti catastali, perché servono?", "regola": "vj_conformita_catastale"}
+{"domanda": "Possono licenziarmi mentre sono in malattia?", "regola": "lav_licenziamento_malattia"}
+{"domanda": "Il cane del vicino mi ha morso", "regola": "rc_danni_animali"}
+{"domanda": "Posso togliere il cognome del padre a mio figlio?", "regola": "vj_cognome_figlio"}
+{"domanda": "Come si fa a cancellare un'ipoteca dopo aver finito il mutuo?", "regola": "vj_cancella_ipoteca"}
+{"domanda": "Ho avuto un incidente con un'auto senza assicurazione", "regola": "rc_auto_non_assicurata"}
+{"domanda": "Mi hanno occupato la casa delle vacanze", "regola": "vj_casa_occupata"}
+{"domanda": "Che valore ha un testamento scritto a mano?", "regola": "suc_testamento_olografo"}
+{"domanda": "Posso essere pignorato se ho solo la pensione minima?", "regola": "ese_limiti_stipendio_pensione"}
+{"domanda": "Il proprietario non mi restituisce la caparra dell'affitto", "regola": "va_cauzione"}
+{"domanda": "Quanti giorni di preavviso devo dare alla badante?", "regola": "vj_colf_preavviso"}
+{"domanda": "Se muoio senza figli chi eredita?", "regola": "vs_senza_figli"}
+{"domanda": "La mia azienda è in crisi, come evito il fallimento?", "regola": "imp_crisi"}
+{"domanda": "Posso costruire una piscina nel giardino senza permesso?", "regola": "vj_piscina_giardino"}
+{"domanda": "Il tribunale ha rigettato la mia domanda, posso rifarla?", "regola": "vj_rifare_causa"}
+{"domanda": "Mi hanno sequestrato l'auto, come la riprendo?", "regola": "vj_auto_sequestrata"}
+{"domanda": "Cosa succede se non pago le spese condominiali?", "regola": "cond_moroso"}
+{"domanda": "Mio nonno ha donato la casa a mio zio prima di morire", "regola": "suc_donazione_contestata"}
+{"domanda": "Posso avere due cittadinanze?", "regola": "vj_doppia_cittadinanza"}
+{"domanda": "Hanno pubblicato una recensione falsa sul mio ristorante", "regola": "pen_diffamazione_internet"}
+{"domanda": "Il medico non mi ha detto i rischi dell'intervento", "regola": "vw_consenso_informato"}
+{"domanda": "Devo pagare le tasse se vendo la casa ereditata?", "regola": "vj_tasse_vendita_casa"}
+{"domanda": "Quanto tempo ci vuole per avere il divorzio?", "regola": "fam_divorzio_quando"}
+{"domanda": "La scuola ha sospeso mio figlio, posso oppormi?", "regola": "vj_sospensione_scuola"}
+{"domanda": "Sono in cassa integrazione, posso fare un altro lavoro?", "regola": "vz_cassa_integrazione"}
+{"domanda": "Mi hanno investito sulle strisce pedonali", "regola": "vj_pedone_investito"}
+{"domanda": "Posso far vedere i messaggi di mia moglie al giudice?", "regola": "proc_prova_messaggi"}
+{"domanda": "La ditta ha lasciato i lavori a metà", "regola": "app_lavori_fatti_male"}
+{"domanda": "Che succede se il debitore muore?", "regola": "vj_debitore_morto"}
+{"domanda": "Posso annullare un matrimonio in chiesa?", "regola": "vb_nullita_matrimonio"}
+{"domanda": "Mi hanno chiamato come giurato, posso rifiutare?", "regola": "vj_giudice_popolare"}

@@ -137,7 +137,7 @@ def _attributo(html: str, nome: str) -> str:
 # ------------------------------------------------------------------ pagina React
 
 
-def test_login_serve_la_pagina_react_e_la_vista_classica_resta(tmp_path: Path):
+def test_login_serve_la_pagina_react_anche_dal_vecchio_indirizzo(tmp_path: Path):
     app = _app_studio(tmp_path)
     with app.test_client() as client:
         risposta = client.get("/login?next=/agenda")
@@ -154,8 +154,8 @@ def test_login_serve_la_pagina_react_e_la_vista_classica_resta(tmp_path: Path):
     if 'type="module"' in html:
         # Il modulo parte solo con il parametro di versione (main.tsx).
         assert ".js?v=" in html
-    assert classica.status_code == 200
-    assert 'class="auth-shell"' in classica.get_data(as_text=True)
+    # Regola «solo React»: la vista classica non c'è più, il vecchio indirizzo apre la stessa pagina.
+    assert classica.status_code == 200 and 'id="accesso-react-root"' in classica.get_data(as_text=True)
 
 
 def test_login_react_scarta_next_esterni_nella_pagina(tmp_path: Path):
@@ -189,8 +189,7 @@ def test_verifica_2fa_serve_la_pagina_react_solo_con_verifica_in_corso(tmp_path:
     assert pagina.status_code == 200
     assert 'data-vista="2fa"' in pagina.get_data(as_text=True)
     assert "no-store" in pagina.headers["Cache-Control"]
-    assert classica.status_code == 200
-    assert "Conferma la tua identità" in classica.get_data(as_text=True)
+    assert classica.status_code == 200 and 'data-vista="2fa"' in classica.get_data(as_text=True)
 
 
 def test_cambio_password_obbligatorio_nella_pagina_react(tmp_path: Path):
@@ -221,7 +220,7 @@ def test_cambio_password_obbligatorio_nella_pagina_react(tmp_path: Path):
         assert client.get(f"{API}/stato").get_json()["messaggi"] == []
 
         classica = client.get("/profilo?password_obbligatoria=1&_legacy=1")
-        assert "accesso-react-root" not in classica.get_data(as_text=True)
+        assert "accesso-react-root" in classica.get_data(as_text=True)
 
         cambio = client.post(
             "/profilo",
@@ -269,7 +268,8 @@ def test_login_json_messaggio_generico_non_rivela_l_utente(tmp_path: Path):
     with app.test_client() as client:
         esistente = client.post(f"{API}/login", json={"username": "admin", "password": "sbagliata"}, headers=_ip())
         inesistente = client.post(f"{API}/login", json={"username": "nessuno", "password": "sbagliata"}, headers=_ip())
-        html = client.post("/login", data={"username": "nessuno", "password": "sbagliata"}, headers=_ip())
+        modulo = client.post("/login", data={"username": "nessuno", "password": "sbagliata"}, headers=_ip())
+        messaggi = [m["testo"] for m in client.get(f"{API}/stato").get_json()["messaggi"]]
 
     for risposta in (esistente, inesistente):
         corpo = risposta.get_json()
@@ -280,7 +280,8 @@ def test_login_json_messaggio_generico_non_rivela_l_utente(tmp_path: Path):
     assert {k: v for k, v in esistente.get_json().items() if k != "csrf_token"} == {
         k: v for k, v in inesistente.get_json().items() if k != "csrf_token"
     }
-    assert MESSAGGIO_GENERICO in html.get_data(as_text=True)
+    # Dal modulo senza JavaScript il messaggio passa alla pagina React con lo stato.
+    assert modulo.status_code == 200 and MESSAGGIO_GENERICO in messaggi
     assert _audit(app.config["AUDIT_DB"]).count("auth.login_fallito") >= 3
 
 

@@ -3,18 +3,16 @@
 - le 14 funzioni che la vista storica serviva solo nella cabina (utility e
   verifiche) hanno la pagina React `/applicazioni/<id>`: i calcoli restano
   quelli di `web/services/applicazioni_runtime._utility_result`, confrontati
-  qui sia con la funzione sia con la vista storica (POST `/applicazioni/`);
+  qui con la funzione;
 - le voci che nella vista storica rispondevano «Presidio operativo attivo» a
   qualunque input non inventano risultati: la pagina le dichiara non disponibili;
 - le voci di calcolo forense rimandano a Strumenti forensi con lo strumento, il
   preset di `TOOL_PRESET_OVERRIDES` e il precompilato della pratica;
 - `/applicazioni` e `/applicazioni/<id>` sono servite dalla shell React, la vista
-  storica resta raggiungibile con `?_legacy=1`.
+  storica è stata tolta (regola «solo React»): `?_legacy=1` apre la stessa pagina.
 """
 
 from __future__ import annotations
-
-import html
 
 import pytest
 
@@ -72,7 +70,7 @@ def _esegui(client, app_id: str, valori: dict):
 
 
 @pytest.mark.parametrize("app_id", sorted(CASI_CALCOLO))
-def test_utility_in_pagina_danno_il_risultato_della_vista_storica(tmp_path, app_id):
+def test_utility_in_pagina_danno_il_risultato_della_funzione_di_calcolo(tmp_path, app_id):
     from web.services.applicazioni_runtime import _utility_result
 
     valori, attese = CASI_CALCOLO[app_id]
@@ -92,16 +90,10 @@ def test_utility_in_pagina_danno_il_risultato_della_vista_storica(tmp_path, app_
         for etichetta, valore in attese.items():
             assert righe.get(etichetta) == valore, (etichetta, righe)
 
-        # Stesso calcolo della funzione storica...
+        # Stesso calcolo della funzione di dominio.
         storico = _utility_result(get_applicazione(app_id), valori)
         assert [(m["label"], m["value"]) for m in storico["metrics"]] == [(r["label"], r["value"]) for r in esito["rows"]]
         assert storico["notes"] == esito["notes"]
-        # ...e della vista storica.
-        pagina = client.post("/applicazioni/", data={"app": app_id, "app_id": app_id, **valori})
-        testo = html.unescape(pagina.get_data(as_text=True))
-        assert pagina.status_code == 200
-        for valore in attese.values():
-            assert valore in testo, (app_id, valore)
 
 
 def test_verifiche_formali_segnalano_i_codici_non_validi(tmp_path):
@@ -229,7 +221,7 @@ def test_api_protetta_e_voci_sconosciute(tmp_path):
     assert collegamento["type"] == "collegamento" and collegamento["href"] == "/template-atti"
 
 
-def test_shell_react_per_applicazioni_e_vista_storica_su_richiesta(tmp_path):
+def test_shell_react_per_applicazioni_anche_dal_vecchio_indirizzo(tmp_path):
     from web.blueprints import react_shell
     from web.bootstrap.react_route_gate import _excluded, _is_react_route
 
@@ -244,6 +236,6 @@ def test_shell_react_per_applicazioni_e_vista_storica_su_richiesta(tmp_path):
             assert risposta.status_code == 200, percorso
             assert "iusentra-react-bootstrap" in risposta.get_data(as_text=True), percorso
         storica = client.get("/applicazioni/?_legacy=1&app=verifica_iban", headers=HTML)
-        assert storica.status_code == 200 and "Cabina applicativa unificata" in storica.get_data(as_text=True)
+        assert storica.status_code == 200 and "iusentra-react-bootstrap" in storica.get_data(as_text=True)
         dettaglio = client.get("/applicazioni/verifica_iban?_legacy=1", headers=HTML)
-        assert dettaglio.status_code == 302 and "app=verifica_iban" in dettaglio.headers["Location"]
+        assert dettaglio.status_code == 200 and "iusentra-react-bootstrap" in dettaglio.get_data(as_text=True)

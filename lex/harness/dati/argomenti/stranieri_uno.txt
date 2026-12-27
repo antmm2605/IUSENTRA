@@ -1,0 +1,95 @@
+# Stranieri, uffici pubblici, scuola e previdenza, primo lotto (26/12/2026).
+@ ar_espulsione | stranieri | decreto di espulsione
++ Contro l'espulsione del prefetto si fa ricorso al giudice di pace entro venti giorni, quaranta se si vive all'estero. {dlgs150:18 entro venti giorni dalla notificazione del provvedimento, ovvero entro quaranta giorni} {dlgs150:18 se il ricorrente risiede all'estero}
++ Non può essere espulso, salvo casi gravi, chi ha meno di diciotto anni, chi vive con parenti stretti italiani , la donna incinta o che ha partorito da meno di sei mesi e, per la Corte costituzionale, il marito che vive con lei. {dlgs286:19 degli stranieri conviventi con parenti entro il secondo grado o con il coniuge, di nazionalità italiana} {dlgs286:19 delle donne in stato di gravidanza o nei sei mesi successivi alla nascita del figlio cui provvedono}
+> Il termine è brevissimo: porta subito il decreto a un avvocato. Chi non può pagare ha il patrocinio a spese dello Stato.
+? decreto con la data; famiglia in Italia; figli; motivo
+~ Mi hanno dato un foglio di via dall'Italia | Mio marito straniero ha ricevuto l'espulsione | La questura mi ha detto di lasciare l'Italia in sette giorni | Sono stato fermato senza documenti e mi hanno espulso | Quanto tempo ho per fare ricorso contro l'espulsione? | Ho un figlio nato in Italia, mi possono mandare via? | Sono incinta e mi vogliono espellere | Mi hanno portato in un centro per il rimpatrio
+@ ar_coesione_italiano | stranieri | straniero sposato con un italiano
++ Il familiare straniero di un cittadino italiano può avere una carta di soggiorno per familiari, che dura cinque anni. {dlgs30_2007:10 ha una validità di cinque anni dalla data del rilascio}
++ La cittadinanza si può chiedere dopo due anni di residenza in Italia, tre se si vive all'estero, la metà se ci sono figli. {l91:5 quando, dopo il matrimonio, risieda legalmente da almeno due anni nel territorio della Repubblica, oppure dopo tre anni dalla data del matrimonio se residente all'estero}
+> Un matrimonio finto fa perdere il permesso ed è reato organizzarlo. Conserva le prove della vita insieme.
+? atto di matrimonio; residenza; figli
+~ Ho sposato una ragazza brasiliana, può restare in Italia? | Mio marito è egiziano, che documenti deve chiedere? | Dopo quanto tempo mia moglie diventa italiana? | Ci vogliamo sposare ma lui non ha il permesso di soggiorno | Se ci separiamo perdo il permesso di soggiorno? | La questura non crede al nostro matrimonio | Il mio compagno straniero convive con me, può avere il permesso? | Mia moglie straniera non parla italiano, può avere la cittadinanza?
+@ ar_permesso_lavoro_perso | stranieri | straniero che perde il lavoro
++ Chi perde il lavoro non perde il permesso: può iscriversi al centro per l'impiego per almeno un anno, o finché dura la disoccupazione. {dlgs286:22 La perdita del posto di lavoro non costituisce motivo di revoca del permesso di soggiorno} {dlgs286:22 per un periodo non inferiore ad un anno}
+> Iscriviti subito e conserva la ricevuta: serve per il rinnovo. Contano anche i redditi dei familiari che vivono con te.
+? permesso e scadenza; lettera di licenziamento; iscrizione al centro per l'impiego
+~ Ho perso il lavoro e ho il permesso per lavoro | Mi hanno licenziato e il permesso scade fra due mesi | Senza lavoro mi mandano via dall'Italia? | Non ho abbastanza reddito per rinnovare il permesso | Lavoro in nero e devo rinnovare il permesso | La ditta è fallita e sono straniero | La questura mi chiede il contratto di lavoro | Posso aprire una partita IVA con il permesso per lavoro dipendente?
+@ ar_sfruttato_straniero | stranieri | straniero senza documenti sfruttato sul lavoro
++ Chi sfrutta un lavoratore approfittando del suo bisogno commette reato. {cp:603bis sottoponendo i lavoratori a condizioni di sfruttamento ed approfittando del loro stato di bisogno}
++ Chi denuncia e collabora può avere un permesso di soggiorno speciale. {dlgs286:18ter contribuisca utilmente all'emersione dei fatti}
++ La paga per il lavoro fatto è dovuta anche senza permesso. {cc:2126 ha in ogni caso diritto alla retribuzione}
+> Rivolgiti a un sindacato o a un'associazione prima di andare alla polizia: ti accompagnano nella domanda di protezione.
+? luogo di lavoro; orari e paga; testimoni; messaggi
+~ Lavoro nei campi per tre euro l'ora e non ho documenti | Il padrone mi ha tolto il passaporto | Mi minacciano di chiamare la polizia se chiedo la paga | Dormiamo in dieci in una baracca vicino ai campi | Sono senza permesso, posso denunciare il datore? | Un caporale mi porta al lavoro e si tiene metà paga | Ho pagato seimila euro per il visto e il lavoro non c'è | Sono clandestino e non mi pagano da mesi
+@ ar_ospitare_straniero | stranieri | ospitare uno straniero in casa
++ Chi ospita uno straniero, anche parente, deve comunicarlo alla polizia entro quarantotto ore. {dlgs286:7 è tenuto a darne comunicazione scritta, entro quarantotto ore, all'autorità locale di pubblica sicurezza}
++ È reato affittare a chi non ha il permesso per guadagnarci sopra in modo ingiusto. {dlgs286:12 a titolo oneroso, al fine di trarre ingiusto profitto}
+> La comunicazione si fa in questura o al Comune, con copia dei documenti. Per l'invito serve anche la prova che puoi mantenere l'ospite.
+? documenti dell'ospite; durata; rapporto di parentela
+~ Mia cugina viene dall'Ucraina a stare da me | Devo dire alla polizia che ospito uno straniero? | Ho affittato a una persona senza permesso di soggiorno | Voglio invitare un amico dal Senegal | Come si fa la lettera di invito per il visto turistico? | Ospito un ragazzo senza documenti, rischio qualcosa? | Mi hanno multato per la mancata comunicazione di ospitalità | La badante dorme da me, devo comunicarlo?
+@ ar_guardie_documenti | stranieri | controllo dei documenti per strada
++ Lo straniero deve mostrare il permesso di soggiorno se la polizia lo chiede; chi non lo mostra senza un motivo commette reato. {dlgs286:6 non ottempera, senza giustificato motivo, all'ordine di esibizione}
++ Tutti devono dire chi sono: rifiutare le proprie generalità è reato. {cp:651 rifiuta di dare indicazioni sulla propria identità personale, sul proprio stato, o su altre qualità personali}
+> Porta sempre una copia. Se ti accompagnano in questura per identificarti, possono trattenerti di regola fino a dodici ore.
+? luogo e ora; verbale; documenti che avevi
+~ La polizia mi ferma sempre per i documenti | Mi hanno portato in questura perché non avevo la carta d'identità | Sono obbligato a dare il nome a un poliziotto? | Mi hanno preso le impronte digitali | Ho dimenticato il permesso di soggiorno a casa | Mi hanno tenuto in questura tutta la notte | Posso filmare un controllo di polizia? | La polizia può perquisirmi lo zaino per strada?
+@ ar_comune_buca_domanda | pubblica amministrazione | domanda al Comune respinta o ignorata
++ L'ufficio deve chiudere la pratica entro trenta giorni, se non è scritto un altro termine. {l241:2 entro il termine di trenta giorni}
++ Prima di dire no deve spiegare i motivi e dare dieci giorni per rispondere. {l241:10bis Entro il termine di dieci giorni dal ricevimento della comunicazione}
++ Contro il no si va al TAR entro sessanta giorni. {cpa:29 termine di decadenza di sessanta giorni}
+> Chiedi il nome del responsabile e scrivi una PEC di sollecito: se non basta, c'è chi deve sostituirlo.
+? domanda con la data; risposta; responsabile
+~ Il Comune mi ha detto di no senza spiegare | Ho fatto una domanda e nessuno risponde da tre mesi | L'ufficio dice che manca sempre un documento | Mi hanno respinto la domanda per il contributo affitto | A chi mi rivolgo se il Comune non risponde? | Il funzionario si è perso la mia pratica | Aspetto l'autorizzazione da un anno e perdo soldi | Il no del Comune mi sembra ingiusto
+@ ar_marciapiede_segnalazione | pubblica amministrazione | albero, lampione o strada pericolosi non riparati dal Comune
++ Il Comune risponde dei danni causati dalle cose che ha in custodia, salvo il caso fortuito. {cc:2051 Ciascuno è responsabile del danno cagionato dalle cose che ha in custodia, salvo che provi il caso fortuito}
++ Il sindaco può intervenire subito per i pericoli gravi. {tuel:54 al fine di prevenire e di eliminare gravi pericoli che minacciano l'incolumità pubblica e la sicurezza urbana}
+> Manda una PEC con foto e posizione: se poi succede un danno, quella segnalazione prova che il Comune sapeva.
+? foto; data della segnalazione; danno eventuale
+~ C'è un albero pericolante davanti a casa mia e il Comune non fa niente | Il lampione della mia via è spento da mesi | La strada è piena di buche e nessuno la ripara | Dopo il temporale un ramo del viale pende sulla strada | Il tombino davanti al garage è rotto | Il ponte vicino a casa ha delle crepe | I bambini giocano in un parco con i giochi rotti | Ho segnalato la buca e poi qualcuno è caduto
+@ ar_dipendente_pubblico | lavoro | problemi di un dipendente pubblico
++ Le cause di lavoro dei dipendenti pubblici vanno al giudice del lavoro, tranne militari, polizia, magistrati e pochi altri. {dlgs165:63 Sono devolute al giudice ordinario, in funzione di giudice del lavoro, tutte le controversie relative ai rapporti di lavoro alle dipendenze delle pubbliche amministrazioni}
++ La contestazione disciplinare deve arrivare entro trenta giorni e il procedimento chiudersi in centoventi. {dlgs165:55bis con immediatezza e comunque non oltre trenta giorni} {dlgs165:55bis entro centoventi giorni dalla contestazione dell'addebito}
+> Per i concorsi, invece, si va al TAR: il termine è di sessanta giorni.
+? contratto; atto ricevuto con la data; ente
+~ Lavoro in Comune e mi hanno trasferito | Sono un infermiere dell'ASL e non mi pagano gli straordinari | Ho ricevuto una contestazione disciplinare dal Ministero | Sono insegnante precaria da dieci anni | Il mio ente non mi riconosce la carriera precedente | Posso fare un secondo lavoro se sono statale? | La scuola mi ha sospeso dal servizio | Sono un militare, a chi faccio ricorso?
+@ ar_precario_scuola | lavoro | insegnante precario
++ Dopo trentasei mesi di contratti su posti liberi l'abuso dà diritto a un risarcimento, non al posto fisso. {dlgs165:36 non può comportare la costituzione di rapporti di lavoro a tempo indeterminato} {dlgs165:36 Il lavoratore interessato ha diritto al risarcimento del danno}
+> Si possono chiedere anche la carta del docente e gli scatti di anzianità come i colleghi di ruolo: molti giudici li hanno riconosciuti. La prescrizione è di cinque anni.
+? contratti con le date; cedolini; scuole
+~ Faccio supplenze da otto anni nella stessa scuola | La carta del docente spetta anche ai precari? | Non mi hanno chiamato per la supplenza anche se ero primo | Mi hanno tolto punti in graduatoria | Il servizio nella scuola privata vale? | Mi licenziano ogni giugno e mi riprendono a settembre | Sono personale ATA precario, ho diritto al risarcimento? | Il preside mi ha revocato la supplenza
+@ ar_disabile_scuola | scuola | diritti di un alunno con disabilità o DSA
++ L'alunno con disabilità ha diritto a un piano scritto su misura, il PEI, fatto anche con i genitori. {dlgs66_2017:7 è elaborato e approvato dal Gruppo di Lavoro Operativo per l'inclusione}
++ Chi ha la dislessia o altri disturbi dell'apprendimento ha diritto a strumenti e tempi adatti. {l170_2010:5 hanno diritto a fruire di appositi provvedimenti dispensativi e compensativi di flessibilità didattica}
+> Chiedi il piano per iscritto entro ottobre. Se la scuola non lo rispetta e il ragazzo viene bocciato, il piano ignorato è un motivo di ricorso.
+? certificazione; piano della scuola; comunicazioni
+~ Mio figlio è dislessico e i professori non ne tengono conto | La scuola non ha fatto il piano per mia figlia | L'insegnante gli vieta la calcolatrice anche se ha la discalculia | Hanno bocciato mio figlio con DSA | La maestra dice che è solo pigro | Come si chiede il PDP? | Non mi hanno invitato alla riunione per il PEI | Mio figlio autistico viene tenuto fuori dalla classe
+@ ar_assistenza_domiciliare | previdenza | aiuti economici per chi assiste un malato in casa
++ Chi assiste un familiare grave ha tre giorni al mese di permesso pagato. {l104:33 ha diritto a fruire di tre giorni di permesso mensile retribuito coperto da contribuzione figurativa}
++ E può chiedere un congedo pagato fino a due anni. {dlgs151:42 non può superare la durata complessiva di due anni}
++ Chi non è autonomo può avere l'indennità di accompagnamento, senza limiti di reddito. {l18_1980:1 di deambulare senza l'aiuto permanente di un accompagnatore}
+> Chiedi al Comune e alla Regione anche l'assegno di cura e l'assistenza a casa: hanno bandi e scadenze.
+? verbale di invalidità o handicap; convivenza; lavoro
+~ Assisto mia madre con l'Alzheimer, che aiuti ci sono? | Ho lasciato il lavoro per curare mio marito | Mia nonna non è più autosufficiente | Esiste un assegno per chi fa il caregiver? | La badante costa troppo, ci sono contributi? | Mio padre ha avuto un ictus e non cammina | L'accompagnamento spetta anche se ha una buona pensione? | Mia moglie è malata e devo starle vicino, posso avere permessi?
+@ ar_verbale_invalidita | previdenza | verbale di invalidità troppo basso
++ Contro il verbale si va in tribunale entro sei mesi, passando prima da una visita di un medico nominato dal giudice. {cpc:445bis istanza di accertamento tecnico per la verifica preventiva delle condizioni sanitarie} {dl269_2003:42 sei mesi dalla data di comunicazione all'interessato}
+> Porta certificati recenti di specialisti dell'ospedale. Se la salute peggiora si può sempre fare una nuova domanda di aggravamento.
+? verbale con la data; certificati; percentuale riconosciuta
+~ Mi hanno dato solo il sessanta per cento di invalidità | L'INPS non ha riconosciuto l'accompagnamento a mia madre | La commissione mi ha visitato in tre minuti | Ho un tumore e mi hanno dato poca invalidità | Quanto tempo ho per contestare il verbale? | A mio figlio hanno tolto la frequenza | Mi serve il settantaquattro per cento per l'assegno | Non mi hanno dato la 104 grave
+@ ar_pensione_estero | previdenza | contributi versati in più Paesi o in più casse
++ I contributi versati in casse diverse si possono sommare gratis per avere una sola pensione. {l228_2012:1 facoltà di cumulare i periodi assicurativi non coincidenti}
+> Anche i periodi di lavoro nell'Unione europea si sommano. Prima di pagare un riscatto o una ricongiunzione chiedi il calcolo a un patronato: è gratis.
+? estratto conto dei contributi; Paesi; date
+~ Ho lavorato dieci anni in Germania e venti in Italia | Ho contributi come artigiano e come dipendente | Conviene riscattare la laurea? | Mancano due anni di contributi per la pensione | Ho lavorato in Svizzera e il secondo pilastro è rimasto lì | Come sommo i contributi della cassa avvocati con l'INPS? | Il militare vale per la pensione? | Ho dei buchi nei contributi, posso pagarli io?
+@ ar_assegno_sociale | previdenza | anziano senza pensione
++ Chi ha almeno sessantasette anni e poco reddito può avere l'assegno sociale, se vive in Italia da almeno dieci anni. {l335:3 corrisposto un assegno di base non reversibile} {dl112_2008:20 per almeno dieci anni nel territorio nazionale}
+> Conta anche il reddito del coniuge. Chi si separa e rinuncia al mantenimento può vedersi chiedere spiegazioni dall'INPS.
+? età; redditi della coppia; residenza
+~ Mia madre ha settant'anni e non ha mai versato contributi | Sono casalinga, avrò una pensione? | Mi hanno tolto l'assegno sociale perché sono andata all'estero | Quanto deve avere di reddito chi chiede l'assegno sociale? | Mio padre straniero può avere la pensione sociale? | L'INPS dice che devo chiedere il mantenimento a mio marito | Ho versato solo dodici anni di contributi | Cosa spetta a un anziano che non ha niente?
+@ ar_disoccupazione_dimissioni | previdenza | disoccupazione dopo dimissioni o accordo
++ La disoccupazione spetta a chi perde il lavoro senza volerlo; con le dimissioni solo se sono per giusta causa o durante la maternità. {dlgs22:3 abbiano perduto involontariamente la propria occupazione} {dlgs22:3 che hanno rassegnato le dimissioni per giusta causa}
++ La domanda va fatta entro sessantotto giorni. {dlgs22:6 entro il termine di decadenza di sessantotto giorni dalla cessazione del rapporto di lavoro}
+> Il mancato pagamento di più stipendi è giusta causa: scrivilo nelle dimissioni. Chi si dimette e poi viene licenziato da un nuovo lavoro entro poco deve avere un minimo di settimane.
+? lettera di fine rapporto; motivo; settimane lavorate
+~ Mi dimetto perché non mi pagano, prendo la disoccupazione? | Ho firmato un accordo per andarmene, ho la NASpI? | Mi hanno convinto a dimettermi | Mi sono dimessa per seguire mio marito in un'altra città | Entro quando devo chiedere la disoccupazione? | Ho perso il termine per la domanda di disoccupazione | Se trovo un lavoretto perdo la disoccupazione? | Il datore dice che se mi dimetto poi mi riassume

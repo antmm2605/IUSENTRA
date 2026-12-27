@@ -1,0 +1,118 @@
+# Strada, incidenti e assicurazioni, primo lotto (26/12/2026).
+@ ar_tamponamento | circolazione stradale | tamponamento e chi ha torto
++ Chi guida deve tenere una distanza che gli permetta di fermarsi in tempo: di regola chi tampona ha torto. {dlgs285:149 una distanza di sicurezza tale che sia garantito in ogni caso l'arresto tempestivo e siano evitate collisioni}
++ Se non si riesce a capire chi ha sbagliato, si presume che la colpa sia di tutti e due in parti uguali. {cc:2054 si presume, fino a prova contraria, che ciascuno dei conducenti abbia concorso ugualmente}
+> Nei tamponamenti a catena fra auto ferme paga chi ha dato il primo colpo. Fai foto prima di spostare le auto e compila il modulo blu.
+? modulo blu; foto; testimoni; danni
+~ Ero fermo al rosso e mi hanno tamponato | Ho tamponato una macchina che ha frenato di colpo | Quello davanti ha inchiodato, di chi è la colpa? | Sono in mezzo a un tamponamento a catena | Mi sono venuti addosso da dietro in autostrada | Ho urtato l'auto davanti ma lei ha fatto retromarcia | Chi tampona ha sempre torto? | Mi hanno tamponato e ho dolore al collo
+@ ar_precedenza | circolazione stradale | incidente a un incrocio e precedenza non data
++ Agli incroci bisogna essere molto prudenti e dare la precedenza a chi viene da destra, se non ci sono altri segnali. {dlgs285:145 ha l'obbligo di dare la precedenza a chi proviene da destra, salvo diversa segnalazione}
++ Anche chi aveva la precedenza può avere una parte di colpa, per esempio se correva: il giudice divide la responsabilità. {cc:2054 se non prova di aver fatto tutto il possibile per evitare il danno}
+> Conta il verbale della polizia: chiedine copia. Segna subito segnali, visibilità e testimoni.
+? verbale; schema dell'incrocio; testimoni; velocità
+~ Non mi ha dato la precedenza e mi è venuto addosso | È passato con lo stop e mi ha preso la fiancata | Ci siamo scontrati alla rotonda | Avevo la precedenza ma l'assicurazione dice metà e metà | Chi ha ragione se due auto si scontrano a un incrocio? | Una macchina è uscita da un parcheggio e l'ho presa | Mi accusano di non aver rispettato lo stop | L'altro dice che il semaforo era verde per lui
+@ ar_sportello_aperto | circolazione stradale | ciclista o motociclista colpito da uno sportello aperto
++ È vietato aprire le porte dell'auto senza essere sicuri che non ci sia pericolo per gli altri. {dlgs285:157 È fatto divieto a chiunque di aprire le porte di un veicolo, di discendere dallo stesso, nonché di lasciare aperte le porte, senza essersi assicurato che ciò non costituisca pericolo o intralcio per gli altri utenti della strada}
++ Paga l'assicurazione dell'auto, anche se a scendere era un passeggero. {cc:2054 Il conducente di un veicolo senza guida di rotaie è obbligato a risarcire il danno prodotto a persone o a cose dalla circolazione del veicolo}
+> Chiama la polizia locale anche se sembra poca cosa, e vai al pronto soccorso in giornata.
+? targa; verbale; referto; foto della bicicletta
+~ Mi hanno aperto lo sportello in faccia mentre ero in bici | Un tizio è sceso dal taxi e sono finito a terra | Andavo in motorino e una portiera si è aperta | Ho aperto lo sportello e un ciclista ci è finito contro | Il passeggero ha aperto e ha fatto cadere un ragazzo, chi paga? | Sono caduto in bici per colpa di un'auto parcheggiata | La portiera mi ha rotto la clavicola | Chi risponde se apre la porta il passeggero?
+@ ar_passeggero_ferito | circolazione stradale | passeggero ferito in un incidente
++ Il passeggero viene risarcito dall'assicurazione dell'auto su cui viaggiava, chiunque abbia avuto torto. {dlgs209:141 il danno subito dal terzo trasportato è risarcito dall'impresa di assicurazione del veicolo sul quale era a bordo al momento del sinistro}
+> Vale anche per i parenti di chi guidava. Se non aveva la cintura il risarcimento si riduce, non si perde.
+? auto su cui viaggiava; referti; cintura
+~ Ero passeggero e mi sono rotto un braccio | Guidava mio marito e mi sono fatta male io | Ero sul sedile dietro senza cintura | Il mio amico guidava ubriaco e sono rimasto ferito | Chi paga i danni a chi viaggiava in macchina? | Mio figlio era nell'auto di un amico che si è schiantata | Ero su un taxi quando c'è stato l'incidente | Ero in moto dietro al mio ragazzo e siamo caduti
+@ ar_morte_strada | circolazione stradale | familiare morto in un incidente stradale
++ Chi causa la morte di una persona violando le regole della strada risponde di omicidio stradale. {cp:589bis Chiunque cagioni per colpa la morte di una persona con violazione delle norme sulla disciplina della circolazione stradale} {cp:589bis è punito con la reclusione da due a sette anni}
++ I familiari hanno diritto al risarcimento, anche del dolore, e possono chiederlo anche nel processo penale. {cc:2059 Il danno non patrimoniale deve essere risarcito solo nei casi determinati dalla legge} {cpp:74 può essere esercitata nel processo penale dal soggetto al quale il reato ha recato danno}
+> Non firmare subito le offerte dell'assicurazione. Nomina un consulente per l'autopsia e per la ricostruzione dell'incidente: si fanno nei primi giorni.
+? verbale e procedimento penale; rapporto di parentela; convivenza; redditi della vittima
+~ Mio padre è morto investito da un'auto | Ho perso mio figlio in un incidente in moto | L'assicurazione ci offre dei soldi per la morte di mia moglie | Mio fratello è morto e chi guidava era ubriaco | Quanto spetta ai familiari per un morto in un incidente? | Ho investito un anziano e purtroppo non ce l'ha fatta | Il processo per la morte di mamma non parte | I nonni hanno diritto al risarcimento?
+@ ar_colpo_frusta | circolazione stradale | colpo di frusta e piccole lesioni
++ Le lesioni leggere da incidente si pagano con le tabelle di legge, fino a nove punti. {dlgs209:139 lesioni di lieve entità}
++ Servono esami strumentali o segni visibili: il solo dolore riferito non basta per il danno permanente. {dlgs209:139 non siano suscettibili di accertamento clinico strumentale obiettivo, ovvero visivo}
+> Vai al pronto soccorso entro un giorno, conserva scontrini e giorni di malattia, e fatti visitare da un medico legale prima della visita dell'assicurazione.
+? referto; esami; giorni di malattia; spese
+~ Ho il colpo di frusta dopo l'incidente | L'assicurazione non mi paga il dolore al collo | Quanto vale un colpo di frusta? | Mi hanno dato dieci giorni di prognosi | Il medico dell'assicurazione dice che non ho niente | Porto il collare da due settimane per colpa di un incidente | Devo fare la risonanza per avere il risarcimento? | Quanti punti di invalidità per una distorsione?
+@ ar_auto_sostitutiva | circolazione stradale | auto ferma dopo un incidente: noleggio e valore perso
++ Chi ha torto deve pagare tutte le conseguenze dirette del danno, quindi anche il noleggio provato e la svalutazione dell'auto. {cc:1223 deve comprendere così la perdita subita dal creditore come il mancato guadagno, in quanto ne siano conseguenza immediata e diretta} {cc:2056 si deve determinare secondo le disposizioni degli articoli 1223, 1226 e 1227}
++ Se riparare costa molto più del valore dell'auto, il giudice può far pagare solo il valore. {cc:2058 il giudice può disporre che il risarcimento avvenga solo per equivalente, se la reintegrazione in forma specifica risulta eccessivamente onerosa per il debitore}
+> Conserva fattura del noleggio, preventivi e foto. Il solo fatto di non avere l'auto va provato con le spese sostenute.
+? fatture; valore dell'auto; giorni di fermo
+~ L'auto è dal carrozziere da un mese e ho dovuto noleggiarne una | L'assicurazione dice che la macchina vale meno della riparazione | Mi vogliono dare solo il valore commerciale | La mia auto nuova dopo l'incidente vale molto meno | Chi mi paga i taxi mentre l'auto è in officina? | Mi serve la macchina per lavorare e non ce l'ho | L'assicurazione vuole rottamare la mia auto | Posso scegliere io il carrozziere?
+@ ar_incidente_parcheggio | circolazione stradale | danno all'auto parcheggiata senza un biglietto
++ Chi danneggia un'auto e se ne va deve fermarsi e dare i suoi dati: chi non lo fa prende una multa. {dlgs285:189 ha l'obbligo di fermarsi} {dlgs285:189 con danno alle sole cose}
++ Chi ha causato il danno, se si trova, lo paga. {cc:2054 è obbligato a risarcire il danno prodotto a persone o a cose dalla circolazione del veicolo}
+> Cerca telecamere e testimoni nelle prime ore e fai denuncia. Se il colpevole non si trova, il Fondo di garanzia di regola non paga i danni alle sole cose: serve una polizza per atti vandalici o cristalli.
+? foto; telecamere vicine; targa; polizza
+~ Mi hanno rigato la macchina nel parcheggio e se ne sono andati | Ho trovato lo specchietto rotto e nessun biglietto | Un vicino ha urtato la mia auto e nega | Ho la targa di chi mi ha preso la macchina parcheggiata | Ho toccato un'auto in sosta e sono andato via | Mi hanno ammaccato l'auto al supermercato | Il parcheggio a pagamento risponde dei danni? | Qualcuno mi ha graffiato tutta la fiancata
+@ ar_multa_non_contestata | circolazione stradale | multa senza essere stati fermati
++ La violazione va contestata subito, se possibile; altrimenti il verbale deve spiegare perché non ti hanno fermato e arrivare entro novanta giorni. {dlgs285:200 immediatamente contestata tanto al trasgressore} {dlgs285:201 entro novanta giorni dall'accertamento}
++ Per autovelox, semafori e zone a traffico limitato non serve fermare l'auto. {dlgs285:201 la contestazione immediata non è necessaria}
+> Conta novanta giorni dalla data della violazione a quella in cui il verbale è stato spedito.
+? verbale con busta; data della violazione; motivo scritto
+~ Mi è arrivata una multa ma nessuno mi ha fermato | I vigili hanno scritto che non potevano fermarmi | Il verbale me l'hanno spedito cinque mesi dopo il fatto | Possono multarmi senza fermarmi? | Mi accusano di avere usato il telefono ma non mi hanno fermato | La multa dice che non è stato possibile contestare | Quanto tempo hanno per spedirmi il verbale? | Un vigile mi ha segnato la targa da lontano
+@ ar_multa_sconto | circolazione stradale | pagare la multa in ritardo o con lo sconto
++ Pagando entro cinque giorni c'è lo sconto del trenta per cento; entro sessanta giorni si paga il minimo. {dlgs285:202 Tale somma è ridotta del 30 per cento se il pagamento è effettuato entro cinque giorni} {dlgs285:202 entro sessanta giorni dalla contestazione o dalla notificazione}
++ Dopo i sessanta giorni il verbale diventa una somma molto più alta e va in riscossione. {dlgs285:203 costituisce titolo esecutivo per una somma pari alla metà del massimo della sanzione amministrativa edittale}
+> Chi paga non può più fare ricorso. Se la somma supera duecento euro e il reddito è basso si possono chiedere le rate.
+? verbale; data di notifica; importo pagato
+~ Ho pagato la multa il sesto giorno | Ho pagato in ritardo e mi chiedono il doppio | Entro quando si paga la multa scontata? | Posso pagare a rate una multa? | Ho pagato cinque euro in meno e mi è arrivata un'altra richiesta | Se pago la multa posso ancora fare ricorso? | Mi sono dimenticato di pagare la multa | La multa da cento euro è diventata trecento
+@ ar_dati_conducente | circolazione stradale | comunicare chi guidava dopo una multa
++ Il proprietario deve dire entro sessanta giorni chi guidava; se non lo fa senza un motivo prende un'altra multa. {dlgs285:126bis entro sessanta giorni dalla data di notifica del verbale di contestazione, i dati personali e della patente del conducente al momento della commessa violazione}
+> La comunicazione va fatta anche se paghi la multa o fai ricorso. Se davvero non sai chi guidava, spiega per iscritto perché: basta un motivo serio e provato.
+? verbale; data di notifica; chi usa l'auto
+~ Mi chiedono chi guidava la macchina | Non mi ricordo chi guidava quel giorno | Se non dico chi guidava cosa succede? | Ho pagato la multa ma non ho mandato i dati del conducente | Mi è arrivata una seconda multa perché non ho comunicato la patente | L'auto è aziendale e non sappiamo chi la usava | Posso dare i punti a mia moglie? | Entro quanto devo mandare i dati di chi guidava?
+@ ar_autovelox_nascosto | circolazione stradale | autovelox non segnalato o non regolare
++ Le postazioni di controllo della velocità devono essere segnalate prima e ben visibili. {dlgs285:142 devono essere preventivamente segnalate e ben visibili}
++ L'apparecchio deve essere approvato o omologato e controllato ogni anno: chi fa ricorso può chiedere all'ente di provarlo. {dlgs285:142 debitamente omologate}
+> La Cassazione dal 2024 ha annullato multe fatte con apparecchi solo approvati e non omologati: chiedi all'ente i documenti prima della scadenza del ricorso, trenta giorni al giudice di pace o sessanta al prefetto.
+? verbale; tipo e matricola dell'apparecchio; foto dei cartelli
+~ L'autovelox non era segnalato | Il cartello dell'autovelox era nascosto da un albero | Ho letto che gli autovelox non omologati non valgono | Come faccio a sapere se l'autovelox è in regola? | Mi hanno fatto cinque multe con lo stesso autovelox | L'autovelox era dietro un'auto in borghese | Posso contestare il tutor in autostrada? | La multa non dice la taratura dell'apparecchio
+@ ar_neopatentato | circolazione stradale | limiti per chi ha la patente da poco
++ Chi ha la patente da meno di tre anni, o meno di ventuno anni, non può bere niente prima di guidare. {dlgs285:186bis i conducenti di età inferiore a ventuno anni e i conducenti nei primi tre anni dal conseguimento della patente di guida di categoria B}
++ Nei primi tre anni ha limiti di velocità più bassi: cento in autostrada e novanta sulle strade extraurbane principali. {dlgs285:117 non è consentito il superamento della velocità di 100 km/h per le autostrade e di 90 km/h per le strade extraurbane principali}
+> C'è anche un limite alla potenza dell'auto: controlla prima sul portale dell'automobilista. I punti persi sono il doppio.
+? data della patente; età; auto usata; verbale
+~ Mio figlio ha preso la patente da un mese, che auto può guidare? | Sono neopatentato e avevo bevuto una birra | Un neopatentato può guidare la macchina del padre? | Ho la patente da un anno e mi hanno tolto dieci punti | Quanto può correre un neopatentato? | Mia figlia neopatentata ha avuto un incidente, l'assicurazione paga? | Ho vent'anni e l'etilometro segnava zero virgola due | Per quanti anni si è neopatentati?
+@ ar_alcoltest_rifiuto | circolazione stradale | rifiuto dell'alcoltest o del test antidroga
++ Chi rifiuta il test viene punito come il caso più grave di guida in stato di ebbrezza. {dlgs285:186 In caso di rifiuto dell'accertamento di cui ai commi 3, 4 o 5, il conducente è punito con le pene di cui al comma 2, lettera c)}
++ Prima del test bisogna essere avvisati che si può chiamare un avvocato. {dispattcpp:114 avverte la persona sottoposta alle indagini, se presente, che ha facoltà di farsi assistere dal difensore di fiducia}
+> Controlla nel verbale l'avviso, gli orari delle due prove e i dati dell'apparecchio. L'avvocato può essere chiamato, ma il test non aspetta a lungo.
+? verbale; orari delle prove; avviso del difensore; motivo del rifiuto
+~ Ho rifiutato di soffiare nell'etilometro | Non sono riuscito a soffiare e dicono che ho rifiutato | Mi hanno chiesto il test della droga e ho detto di no | Nessuno mi ha detto che potevo chiamare l'avvocato | Cosa succede se non faccio l'alcoltest? | L'etilometro era scaduto | Tra la prima e la seconda prova sono passati due minuti | Mi hanno fatto il prelievo del sangue in ospedale senza chiedere
+@ ar_incidente_bevuto | circolazione stradale | incidente dopo aver bevuto
++ Se chi ha bevuto provoca un incidente le pene raddoppiano e, con più di uno e mezzo grammi per litro, la patente viene revocata. {dlgs285:186 le sanzioni di cui al comma 2 del presente articolo e al comma 3 dell'articolo 186-bis sono raddoppiate} {dlgs285:186 la patente di guida è sempre revocata}
++ L'assicurazione paga i danneggiati ma può chiedere i soldi a chi guidava, se la polizza lo prevede. {dlgs209:144 L'impresa di assicurazione ha tuttavia diritto di rivalsa verso l'assicurato}
+> Il lavoro di pubblica utilità non è ammesso se c'è stato un incidente; resta la messa alla prova. Parlane subito con il difensore.
+? verbale e valori; feriti; polizza
+~ Avevo bevuto e ho preso un palo | Ho fatto un incidente dopo una cena e avevo il tasso alto | Mi hanno trovato uno virgola otto dopo un incidente | Ho tamponato ed ero positivo all'alcol | L'assicurazione mi chiede i soldi perché avevo bevuto | Mio figlio ha avuto un incidente ed era ubriaco | Perdo la patente se ho causato un incidente bevuto? | Posso fare i lavori socialmente utili dopo un incidente in stato di ebbrezza?
+@ ar_patente_straniera | circolazione stradale | guidare in Italia con una patente estera
++ Chi ha una patente di un Paese fuori dall'Unione può guidare in Italia finché non ha la residenza da più di un anno. {dlgs285:135 a condizione che non siano residenti in Italia da oltre un anno}
++ Dopo deve convertirla, se c'è un accordo con quel Paese, oppure rifare l'esame. {dlgs285:136 a condizioni di reciprocità}
+> Se la patente non è in alfabeto latino serve la traduzione o il permesso internazionale.
+? Paese della patente; data di residenza in Italia
+~ Ho la patente marocchina, posso guidare in Italia? | Mi hanno fatto la multa per la patente straniera | Vivo in Italia da due anni con la patente ucraina | Come converto la patente albanese? | La badante può guidare la mia macchina con la sua patente? | Con la patente inglese dopo la Brexit cosa devo fare? | Mio marito ha la patente americana | Mi hanno sequestrato l'auto perché la patente non era convertita
+@ ar_auto_estera | circolazione stradale | auto con targa straniera
++ Chi abita in Italia da più di tre mesi non può guidare un'auto immatricolata all'estero di sua proprietà: deve reimmatricolarla. {dlgs285:93bis entro tre mesi dall'acquisizione della residenza siano immatricolati}
+> Se l'auto è di un altro, serve un documento con data certa che dice a che titolo la usi, e la registrazione se la usi più di trenta giorni.
+? data di residenza; proprietario dell'auto; documento d'uso
+~ Guido una macchina con targa romena | Mi hanno fermato con la targa bulgara e mi hanno multato | Mio cugino mi ha lasciato la sua auto tedesca | Lavoro in Svizzera e ho l'auto aziendale svizzera | Quanto tempo posso usare un'auto con targa estera? | Ho comprato un'auto in Germania, che devo fare? | Mi hanno fermato l'auto straniera e non me la ridanno | Mia sorella vive all'estero, posso usare la sua macchina?
+@ ar_bici_regole | circolazione stradale | multa o incidente in bicicletta
++ La bicicletta è un veicolo e deve rispettare le regole della strada; di notte servono le luci. {dlgs285:182 I ciclisti devono procedere su unica fila in tutti i casi in cui le condizioni della circolazione lo richiedano} {dlgs285:68 per le segnalazioni visive}
++ Chi supera una bicicletta deve lasciare spazio e andare piano. {dlgs285:148 deve essere effettuato con adeguato distanziamento laterale in funzione della velocità rispettiva e dell'ingombro del veicolo a motore}
+> Chi va in bici non perde punti dalla patente. Se una buca o un'auto ti ha fatto cadere, chiama la polizia locale e fai le foto.
+? verbale; luogo; luci; testimoni
+~ Mi hanno fatto la multa in bicicletta | Ero in bici senza luci e un'auto mi ha preso | Un'auto mi ha stretto e sono caduto dalla bici | Posso andare in bici contromano? | Un ciclista mi ha graffiato la macchina, chi paga? | In bici si perdono i punti della patente? | Sono passato col rosso in bicicletta | Mio figlio in bici ha urtato una signora
+@ ar_cinture_casco | circolazione stradale | cinture, casco e seggiolino
++ La cintura è obbligatoria per tutti, anche dietro; se un minore è senza cintura paga chi guida. {dlgs285:172 hanno l'obbligo di utilizzarle in qualsiasi situazione di marcia} {dlgs285:172 della violazione risponde il conducente ovvero, se presente sul veicolo al momento del fatto, chi è tenuto alla sorveglianza del minore stesso}
++ In moto il casco è obbligatorio per tutti e due, e senza casco il mezzo viene fermato. {dlgs285:171 di indossare e di tenere regolarmente allacciato un casco protettivo conforme}
+> Per i bambini sotto i quattro anni serve il dispositivo che avvisa se restano in auto.
+? verbale; chi era a bordo; età del minore
+~ Mi hanno multato perché mio figlio non aveva la cintura | Il passeggero dietro non aveva la cintura, chi paga? | Fino a che età serve il seggiolino? | Mi hanno fermato in motorino senza casco | Ho il certificato medico per non mettere la cintura | Il casco non era omologato e mi hanno tolto lo scooter | Porto mia nipote in macchina senza seggiolino | Mi tolgono punti se il passeggero è senza cintura?
+@ ar_noleggio_auto | circolazione stradale | multe e danni con un'auto a noleggio
++ La multa la paga chi ha noleggiato l'auto, perché la società dà i suoi dati. {dlgs285:196 il locatario, in vece del proprietario, risponde solidalmente con l'autore della violazione}
++ I danni si pagano fino al limite scritto nel contratto, se sono provati. {cc:1588 Il conduttore risponde della perdita e del deterioramento della cosa che avvengono nel corso della locazione}
+> Fai un video dell'auto quando la prendi e quando la rendi. Se addebitano un danno mai fatto, contesta subito alla società e alla banca della carta.
+? contratto; foto; addebito sulla carta; verbale
+~ L'autonoleggio mi ha addebitato un graffio che c'era già | Mi è arrivata una multa di quando avevo l'auto a noleggio | Mi hanno preso ottocento euro dalla carta per un danno | Il noleggio vuole cinquanta euro per avermi dato la multa | Ho avuto un incidente con la macchina a noleggio | Il noleggio a lungo termine mi chiede i danni alla riconsegna | La franchigia del noleggio la devo pagare anche se non ho colpa? | Mi hanno rubato l'auto noleggiata

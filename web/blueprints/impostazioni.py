@@ -10,7 +10,6 @@ Routes:
 """
 from __future__ import annotations
 
-import os
 from functools import wraps
 from pathlib import Path
 
@@ -283,65 +282,8 @@ def _salva_upload_firma(storage, prefix: str, allowed_exts: set[str]) -> str:
     return dest.as_posix()
 
 
-def _applica_ad_app(cfg):
-    """Sincronizza la configurazione salvata con app.config (nessun restart)."""
-    from pct.local_ai import strip_api_suffix
-    from pct.studio_address import compose_studio_address
-
-    app = current_app._get_current_object()
-    s = cfg.studio
-    # Dati studio
-    app.config["STUDIO_NOME"]      = s.nome
-    app.config["STUDIO_AVVOCATO"]  = s.avvocato
-    app.config["STUDIO_NUMERO_ISCRIZIONE_ALBO"] = s.numero_iscrizione_albo
-    app.config["STUDIO_ORDINE_AVVOCATI"] = s.ordine_avvocati
-    app.config["STUDIO_PIVA"]      = s.piva
-    app.config["STUDIO_CF"]        = s.cf
-    app.config["STUDIO_INDIRIZZO_VIA"] = s.indirizzo
-    app.config["STUDIO_CAP"]       = getattr(s, "cap", "")
-    app.config["STUDIO_CITY"]      = s.city
-    app.config["STUDIO_PROVINCE"]  = s.province
-    app.config["STUDIO_INDIRIZZO"] = compose_studio_address(
-        indirizzo=s.indirizzo,
-        cap=getattr(s, "cap", ""),
-        city=s.city,
-        province=s.province,
-    )
-    app.config["STUDIO_IBAN"]      = s.iban
-    app.config["STUDIO_BANCA"]     = s.banca
-    app.config["STUDIO_BIC_SWIFT"] = getattr(s, "bic_swift", "")
-    # SMTP
-    app.config["SMTP_HOST"]      = cfg.smtp.host
-    app.config["SMTP_PORT"]      = cfg.smtp.port
-    app.config["SMTP_IMAP_HOST"] = getattr(cfg.smtp, "imap_host", "")
-    app.config["SMTP_IMAP_PORT"] = getattr(cfg.smtp, "imap_port", 993)
-    app.config["SMTP_IMAP_USE_SSL"] = getattr(cfg.smtp, "imap_use_ssl", True)
-    app.config["SMTP_USER"]      = cfg.smtp.username
-    app.config["SMTP_PASS"]      = cfg.smtp.password
-    app.config["SMTP_FROM"]      = cfg.smtp.from_address
-    app.config["SMTP_FROM_NAME"] = cfg.smtp.from_name or s.nome
-    app.config["SMTP_USE_TLS"]   = cfg.smtp.use_tls
-    # WhatsApp
-    app.config["TWILIO_SID"]    = cfg.whatsapp.twilio_sid
-    app.config["TWILIO_TOKEN"]  = cfg.whatsapp.twilio_token
-    app.config["TWILIO_NUMERO"] = cfg.whatsapp.twilio_numero
-    app.config["CALLMEBOT_KEY"] = cfg.whatsapp.callmebot_key
-    # Gli orari dello studio sono persistiti dal chiamante. Il cron
-    # backup_giornaliero usa i percorsi globali e ha una propria programmazione.
-    impostazioni_globali = not (app.config.get("MULTI_TENANT") and g.get("tenant") is not None)
-    if impostazioni_globali:
-        app.config["BACKUP_ORA"] = cfg.scheduler.backup_ora
-        app.config["WA_REMINDER_ORA"] = cfg.scheduler.wa_reminder_ora
-    # AI locale / compat legacy assistente Ollama
-    app.config["LOCAL_AI_ENABLED"] = cfg.ai.enabled
-    app.config["LOCAL_AI_BASE_URL"] = cfg.ai.base_url
-    app.config["LOCAL_AI_AUTO_BOOTSTRAP"] = cfg.ai.auto_bootstrap
-    app.config["LOCAL_AI_CHAT_MODEL"] = cfg.ai.chat_model
-    app.config["LOCAL_AI_EMBED_MODEL"] = cfg.ai.embed_model
-    app.config["LOCAL_AI_KEEP_ALIVE"] = cfg.ai.keep_alive
-    app.config["LOCAL_AI_AUTO_INDEX_DOCUMENTS"] = cfg.ai.auto_index_documents
-    app.config["OLLAMA_URL"] = strip_api_suffix(cfg.ai.base_url)
-    app.config["OLLAMA_MODEL"] = cfg.ai.chat_model or app.config.get("OLLAMA_MODEL", "mistral")
+def _applica_sdi(app, cfg):
+    """Canale di fatturazione elettronica dell'installazione con un solo studio."""
     sdi = getattr(cfg, "sdi", None)
     sdi_mode = getattr(sdi, "modalita_normalizzata", "manuale") if sdi is not None else "manuale"
     sdi_configured = bool(getattr(sdi, "canale_configurato", False)) if sdi is not None else False
@@ -359,6 +301,35 @@ def _applica_ad_app(cfg):
     app.config["FATTURAPA_EMAIL_COMMERCIALISTA"] = getattr(sdi, "email_commercialista", "") if sdi is not None else ""
     app.config["FATTURAPA_NOME_COMMERCIALISTA"] = getattr(sdi, "nome_commercialista", "") if sdi is not None else ""
     app.config["FATTURAPA_SDI_AUTO_INVIO"] = sdi_auto
+
+
+def _applica_ad_app(cfg):
+    """Sincronizza la configurazione salvata con app.config (nessun restart)."""
+    from pct.local_ai import strip_api_suffix
+    from web.services.config_per_studio import dati_dello_studio, dimentica
+
+    app = current_app._get_current_object()
+    dimentica()
+    # Gli orari dello studio sono persistiti dal chiamante. Il cron
+    # backup_giornaliero usa i percorsi globali e ha una propria programmazione.
+    impostazioni_globali = not (app.config.get("MULTI_TENANT") and g.get("tenant") is not None)
+    # Dati professionali e credenziali restano dello studio che li salva: con più studi si leggono
+    # da ``ConfigPerStudio`` e non entrano mai nella memoria comune dell'installazione.
+    if impostazioni_globali:
+        app.config.update(dati_dello_studio(cfg))
+        _applica_sdi(app, cfg)
+        app.config["BACKUP_ORA"] = cfg.scheduler.backup_ora
+        app.config["WA_REMINDER_ORA"] = cfg.scheduler.wa_reminder_ora
+    # AI locale / compat legacy assistente Ollama
+    app.config["LOCAL_AI_ENABLED"] = cfg.ai.enabled
+    app.config["LOCAL_AI_BASE_URL"] = cfg.ai.base_url
+    app.config["LOCAL_AI_AUTO_BOOTSTRAP"] = cfg.ai.auto_bootstrap
+    app.config["LOCAL_AI_CHAT_MODEL"] = cfg.ai.chat_model
+    app.config["LOCAL_AI_EMBED_MODEL"] = cfg.ai.embed_model
+    app.config["LOCAL_AI_KEEP_ALIVE"] = cfg.ai.keep_alive
+    app.config["LOCAL_AI_AUTO_INDEX_DOCUMENTS"] = cfg.ai.auto_index_documents
+    app.config["OLLAMA_URL"] = strip_api_suffix(cfg.ai.base_url)
+    app.config["OLLAMA_MODEL"] = cfg.ai.chat_model or app.config.get("OLLAMA_MODEL", "mistral")
     clear_ollama_runtime_resolution_cache()
     # Reschedule job se lo scheduler è attivo
     if impostazioni_globali:

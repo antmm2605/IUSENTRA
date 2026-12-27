@@ -1,0 +1,124 @@
+# Penale, secondo lotto: temi non coperti dalle voci esistenti (26/12/2026).
+@ ar_querela_scaduta | penale | tre mesi per la querela già passati
++ La querela va fatta entro tre mesi dal giorno in cui si è saputo del fatto. {cp:124 decorsi tre mesi dal giorno della notizia del fatto che costituisce il reato}
++ Per violenza sessuale ci sono dodici mesi, per lo stalking sei. {cp:609septies Il termine per la proposizione della querela è di} {cp:612bis Il termine per la proposizione della querela è di sei mesi}
+> Conta il giorno in cui hai capito chi è stato, non quello del fatto. Se il termine è passato resta la causa civile per i danni.
+? data del fatto; giorno in cui lo hai saputo; prove
+~ Sono passati quattro mesi, posso ancora denunciare? | Ho aspettato troppo per fare querela | Il fatto è di un anno fa ma ho scoperto ora chi è stato | Entro quando devo querelare chi mi ha insultato? | Mi hanno detto che la denuncia è fuori termine | Mi vergognavo e non ho denunciato subito | Quanto tempo ho per denunciare lo stalking? | Il mio capo mi ha toccata otto mesi fa, è tardi?
+@ ar_remissione_accordo | penale | accordo economico per chiudere un processo
++ Se il reato è a querela e chi l'ha fatto ripara tutto il danno prima del processo, il giudice può dichiararlo chiuso. {cp:162ter quando l'imputato ha riparato interamente, entro il termine massimo della dichiarazione di apertura del dibattimento di primo grado, il danno cagionato dal reato}
+> Conviene fare un'offerta vera e scritta, anche se l'altro la rifiuta: il giudice può ritenerla giusta lo stesso. Il ritiro della querela va accettato.
+? capo di accusa; danno; offerta fatta; data dell'udienza
+~ Se pago i danni il processo finisce? | L'altro vuole cinquemila euro per ritirare la denuncia | Ho offerto dei soldi ma lui rifiuta | Posso mettermi d'accordo prima dell'udienza? | Quanto devo offrire per chiudere la querela? | Ho risarcito tutto, mi condannano lo stesso? | Vogliono troppi soldi per ritirare la querela | Il giudice può chiudere il processo se risarcisco?
+@ ar_fatto_lieve | penale | fatto poco grave e nessuna pena
++ Per i reati con pena minima fino a due anni il giudice può non punire, se il danno è minimo e il comportamento non è abituale. {cp:131bis Nei reati per i quali è prevista la pena detentiva non superiore nel minimo a due anni} {cp:131bis l'offesa è di particolare tenuità e il comportamento risulta non abituale}
+> Resta una traccia nel casellario che vedono solo i giudici, e chi è stato danneggiato può ancora chiedere i soldi in una causa civile.
+? capo di accusa; valore del danno; precedenti
+~ Ho rubato una merendina, vado a processo? | È una cosa da niente, possono non punirmi? | Mi hanno denunciato per un furto da dieci euro | Cos'è la particolare tenuità del fatto? | Se il giudice dice che è lieve resta sulla fedina? | Ho staccato un cartello per scherzo | È la prima volta e il danno è piccolissimo | Il pubblico ministero vuole archiviare per tenuità
+@ ar_processo_minorenne | penale | processo a un minorenne e messa alla prova
++ Il giudice può sospendere il processo e mettere il ragazzo alla prova; se va bene il reato si cancella. {dpr448:28 quando ritiene di dover valutare la personalità del minorenne all'esito della prova} {dpr448:29 dichiara con sentenza estinto il reato se, tenuto conto del comportamento del minorenne e della evoluzione della sua personalità, ritiene che la prova abbia dato esito positivo}
++ Sotto i quattordici anni non c'è processo. {cp:97 Non è imputabile chi, nel momento in cui ha commesso il fatto, non aveva compiuto i quattordici anni}
+> I genitori vanno avvisati e possono stare vicino al figlio in ogni fase. I servizi sociali preparano il progetto: collaborare conta molto.
+? età al momento del fatto; accusa; scuola e lavoro
+~ Mio figlio di sedici anni ha il processo al tribunale dei minorenni | Come funziona la messa alla prova per un ragazzo? | Mia figlia ha rubato in un negozio con le amiche | I servizi sociali fanno il progetto per mio figlio | A tredici anni si può essere processati? | Mio figlio era con altri quando hanno picchiato uno | Resta la fedina sporca a un minorenne? | Hanno arrestato mio figlio di diciassette anni
+@ ar_figlio_droga | penale | figlio trovato con una canna
++ Chi ha droga solo per uso personale non commette reato, ma il prefetto può sospendergli patente e documenti per l'estero. {dpr309:75 sospensione della patente di guida, del certificato di abilitazione professionale per la guida di motoveicoli e del certificato di idoneità alla guida di ciclomotori} {dpr309:75 sospensione del passaporto e di ogni altro documento equipollente}
+> Il ragazzo viene chiamato in prefettura a un colloquio: conviene andarci. La prima volta, se il caso è lieve, spesso finisce con un invito a smettere.
+? verbale; quantità; precedenti; età
+~ Hanno trovato una canna a mio figlio | Mia figlia è stata segnalata al prefetto per il fumo | I carabinieri mi hanno preso con due grammi di hashish | Mi sospendono la patente per uno spinello? | Mi è arrivata la convocazione in prefettura per la droga | Avevo dell'erba per me, è reato? | Coltivo una pianta di marijuana sul balcone | La cannabis light si può tenere?
+@ ar_droga_gruppo | penale | accusa di spaccio per una piccola quantità
++ Se il fatto è di lieve entità la pena è molto più bassa. {dpr309:73 è di lieve entità}
+> Contano la quantità, i soldi trovati, il bilancino e i messaggi. Chi è tossicodipendente può chiedere un programma di cura al posto del carcere.
+? quantità; oggetti trovati; messaggi; dipendenza certificata
+~ Mi accusano di spaccio ma la droga era per me e un amico | Ho comprato per il gruppo e mi hanno arrestato | Mi hanno trovato dieci dosi | Dai messaggi dicono che vendevo | Mio fratello è tossicodipendente e lo hanno arrestato | Che differenza c'è fra spaccio e uso personale? | Ho dato una canna a un amico, è spaccio? | Si può andare in comunità invece che in carcere?
+@ ar_testimone_omerta | penale | video di un reato girato con il telefono
++ Chi ha un video può consegnarlo alla polizia o al difensore: vale come prova se è autentico. {cpp:234 È consentita l'acquisizione di scritti o di altri documenti che rappresentano fatti, persone o cose mediante la fotografia, la cinematografia, la fonografia o qualsiasi altro mezzo}
+> Conserva il file originale e il telefono, non tagliare e non pubblicare il video. Puoi segnare chi c'era e a che ora.
+? file originale; data e ora; chi ha ripreso
+~ Ho filmato una rissa con il cellulare | Ho il video del vicino che mi riga la macchina | Il dashcam ha ripreso l'incidente, vale in tribunale? | Posso usare le telecamere del negozio come prova? | Ho registrato chi ruba nella cassetta della posta | Devo dare il mio video alla polizia? | Il video girato di nascosto vale al processo? | Le telecamere si cancellano dopo pochi giorni, come le blocco?
+@ ar_furto_dipendente | penale | dipendente che ruba al datore
++ Prendere merce o soldi del datore è furto o appropriazione indebita. {cp:624 impossessa della cosa mobile altrui, sottraendola a chi la detiene} {cp:646 si appropria il denaro o la cosa mobile altrui}
++ È anche una giusta causa di licenziamento, dopo la contestazione scritta e cinque giorni per difendersi. {cc:2119 una causa che non consenta la prosecuzione, anche provvisoria, del rapporto} {l300:7 non possono essere applicati prima che siano trascorsi cinque giorni dalla contestazione per iscritto del fatto}
+> Non perquisire il dipendente e non usare telecamere nascoste senza farti consigliare: le prove potrebbero non valere.
+? ammanchi con le date; testimoni; registrazioni; regolamento
+~ Una commessa prende i soldi dalla cassa | Il magazziniere porta via la merce | Ho scoperto che il mio impiegato gonfia i rimborsi | Posso controllare le borse dei dipendenti? | Un operaio ruba il gasolio dal furgone | Mi accusano di aver rubato al lavoro ma non è vero | Il cassiere non batte gli scontrini e si tiene i soldi | Posso licenziare subito chi ruba?
+@ ar_atti_vandalici_scritte | penale | scritte sui muri e atti vandalici
++ Chi sporca o imbratta case e muri altrui è punito, anche senza querela se sono edifici. {cp:639 deturpa o imbratta cose mobili} {cp:639 su beni immobili o su mezzi di trasporto pubblici o privati}
+> Il giudice può ordinare di ripulire a spese di chi ha sporcato. Cerca subito le telecamere della via.
+? foto; data; telecamere; spese di pulizia
+~ Hanno riempito di scritte il muro di casa mia | Mio figlio è stato preso a fare graffiti | Mi hanno buttato vernice sul portone | Hanno rotto i vetri del negozio di notte | Chi paga la pulizia del muro del condominio? | Un gruppo di ragazzi distrugge le panchine sotto casa | Mi hanno denunciato per una scritta | Hanno bruciato i cassonetti davanti al mio portone
+@ ar_incidente_cantiere_reato | penale | incidente con feriti e accusa di lesioni colpose
++ Chi ferisce qualcuno per distrazione risponde di lesioni colpose, di regola solo se c'è querela. {cp:590 Chiunque cagiona ad altri per colpa una lesione personale} {cp:590 Il delitto è punibile a querela della persona offesa}
+> Avvisa subito l'assicurazione: se il danno viene pagato, spesso la querela viene ritirata. Per le lesioni gravi sulla strada o sul lavoro le regole sono più severe.
+? referti; dinamica; polizza; querela
+~ Il mio cane ha morso un bambino e mi hanno denunciato | Un cliente è scivolato nel mio negozio e mi querela | Ho ferito un collega senza volerlo | Mi accusano di lesioni colpose | Un vaso è caduto dal mio balcone su un passante | Il mio operaio si è fatto male e sono indagato | Ho urtato un anziano con il carrello e si è rotto il femore | Mio figlio giocando ha accecato un amico
+@ ar_medico_indagato | penale | morte in ospedale e accusa al medico
++ Il medico che ha seguito le linee guida giuste non è punibile per un errore di manualità non dovuto a leggerezza. {cp:590sexies Qualora l'evento si sia verificato a causa di imperizia, la punibilità è esclusa quando sono rispettate le raccomandazioni previste dalle linee guida}
+> I familiari possono chiedere l'autopsia con una denuncia prima della sepoltura e nominare un loro consulente.
+? cartella clinica; data della morte; terapia
+~ Mio padre è morto in ospedale e vogliamo l'autopsia | Un medico è indagato per la morte di mia madre | Sono un infermiere e mi hanno indagato | Prima del funerale voglio sapere di cosa è morto | La procura ha sequestrato la cartella clinica | Possiamo fermare la cremazione per fare l'autopsia? | Sono medico e la famiglia del paziente mi ha denunciato | Mio fratello è morto dopo le dimissioni dal pronto soccorso
+@ ar_stalking_condominio | penale | vicino che perseguita
++ Molestie e minacce ripetute che fanno vivere nella paura o costringono a cambiare abitudini sono stalking, anche fra vicini. {cp:612bis con condotte reiterate, minaccia o molesta taluno in modo da cagionare un perdurante e grave stato di ansia o di paura}
+> Tieni un diario con date, ore e testimoni. Prima della querela si può chiedere al questore l'ammonimento.
+? episodi con le date; testimoni; referti; registrazioni
+~ Il vicino mi insulta e mi segue ogni giorno | La signora di sotto mi butta l'acqua addosso e mi minaccia | Il vicino bussa al muro tutta la notte per farmi impazzire | Ho paura di uscire di casa per colpa del vicino | Un condomino mi buca le gomme e mi aspetta sotto casa | Il vicino uccide le mie piante e mi minaccia | Per colpa del vicino ho dovuto cambiare casa | Mi filma ogni volta che esco
+@ ar_truffa_affitto | penale | truffa della casa in affitto o delle vacanze
++ Affittare una casa che non esiste o che non è propria, e farsi pagare, è truffa. {cp:640 con artifizi o raggiri, inducendo taluno in errore, procura a sé o ad altri un ingiusto profitto con altrui danno}
+> Fai querela entro tre mesi con annuncio, messaggi e IBAN. Chiama subito la banca per provare a bloccare il bonifico.
+? annuncio; IBAN; messaggi; ricevute
+~ Ho pagato la caparra per una casa al mare che non esiste | Siamo arrivati e l'appartamento era di un altro | Mi hanno chiesto due mesi di anticipo e poi sono spariti | L'annuncio della casa in affitto era falso | Ho dato i documenti per un affitto finto | Il finto proprietario mi ha mandato le chiavi sbagliate | Usano le foto di casa mia per truffare la gente | Ho prenotato una villa su internet ed è una truffa
+@ ar_truffa_sentimentale | penale | soldi dati a una persona conosciuta in rete
++ Chi finge un amore per farsi dare soldi commette truffa. {cp:640 procura a sé o ad altri un ingiusto profitto con altrui danno}
+> Smetti di pagare, non cancellare le chat e fai querela alla polizia postale. Se chi paga è molto fragile può esserci un reato più grave, la circonvenzione.
+? chat; pagamenti; profilo usato
+~ Ho conosciuto un uomo in chat e gli ho mandato ventimila euro | Mia madre manda soldi a un militare americano mai visto | Diceva di amarmi e voleva i soldi per l'aereo | Mio padre si è fidanzato online e svuota il conto | Non l'ho mai incontrata e le ho pagato l'operazione | La ragazza della chat era finta | Mi vergogno ma mi hanno truffato in amore | Mi chiede ancora soldi per venire in Italia
+@ ar_truffa_investimenti | penale | finto investimento o trading in rete
++ Promettere guadagni inventati per farsi dare soldi è truffa; offrire investimenti senza autorizzazione è reato. {cp:640 con artifizi o raggiri} {tuf:166 senza esservi abilitato ai sensi del presente decreto}
+> Non pagare «tasse» per sbloccare i guadagni: è la seconda truffa. Controlla sul sito della Consob se la società è autorizzata e fai querela.
+? sito e nomi; bonifici; messaggi; app installate
+~ Ho messo i soldi in una piattaforma di trading e non me li ridanno | Mi chiedono di pagare le tasse per riavere l'investimento | Un consulente al telefono mi ha fatto investire in bitcoin | Sul sito vedo i guadagni ma non posso prelevare | Mi hanno fatto installare un programma sul computer | Mio zio ha perso tutto in criptovalute con una finta società | Ho visto la pubblicità con un personaggio famoso | Mi ha chiamato una società che promette di recuperare i soldi persi
+@ ar_animali_avvelenati | penale | bocconi avvelenati per cani e gatti
++ Uccidere un animale per crudeltà o senza necessità è reato. {cp:544bis Chiunque, per crudeltà o senza necessità, cagiona la morte di un animale}
+> Porta subito l'animale dal veterinario, che deve segnalare il sospetto avvelenamento, e fai la denuncia: il Comune deve bonificare la zona.
+? referto del veterinario; luogo; foto
+~ Hanno messo polpette avvelenate nel parco | Il mio gatto è stato avvelenato | Qualcuno semina veleno per i cani nella mia via | Il vicino ha avvelenato il mio cane | Ho trovato esche con i chiodi | Chi controlla se c'è veleno ai giardinetti? | Il veterinario dice che è stato il topicida | Come dimostro chi ha avvelenato i gatti della colonia?
+@ ar_foto_minore_adescamento | penale | adulto che contatta un minore in rete
++ Contattare un minore di sedici anni con l'inganno per scopi sessuali è reato, anche se non si incontrano. {cp:609undecies adesca un minore di anni sedici}
+> Non rispondere al posto del figlio e non cancellare nulla: consegna il telefono alla polizia postale. Il ragazzo va aiutato, non sgridato.
+? chat; profilo; età del minore
+~ Un adulto scrive a mia figlia di dodici anni | Ho trovato messaggi strani sul tablet di mio figlio | Un uomo ha chiesto foto a una ragazzina | Mio figlio gioca online con uno sconosciuto che lo vuole incontrare | L'allenatore manda messaggi alla mia bambina | Hanno chiesto foto intime a mia nipote | A chi denuncio un adescamento su internet? | Mia figlia ha mandato una foto a uno conosciuto su Instagram
+@ ar_revenge_coppia_video | penale | essere ripresi di nascosto in momenti intimi
++ Riprendere di nascosto la vita privata in casa è reato. {cp:615bis si procura indebitamente notizie o immagini attinenti alla vita privata} {cp:615bis nei luoghi indicati nell'articolo 614}
+> Non affrontare chi lo ha fatto prima di avere le prove: rischi che cancelli tutto. La querela va fatta entro tre mesi.
+? dispositivo trovato; luogo; chi poteva entrare
+~ Ho trovato una microspia in camera da letto | Il mio ex mi registrava con una telecamera nascosta | Il padrone di casa ha messo una telecamera nel bagno | Mio marito mi ha messo un localizzatore in macchina | Il mio compagno mi controlla il telefono con un'app | Ho scoperto un registratore sotto il divano | Mia moglie mi spia con il telefono di casa | Come scopro se ho il telefono sotto controllo?
+@ ar_posta_aperta | penale | lettere, pacchi o mail aperti da altri
++ Aprire la posta chiusa di un altro, o farla sparire, è reato a querela; vale anche per le mail. {cp:616 Chiunque prende cognizione del contenuto di una corrispondenza chiusa, a lui non diretta} {cp:616 quella epistolare, telegrafica, telefonica, informatica o telematica}
+> Segna date e pacchi mancanti e chiedi alle Poste o al corriere la prova di consegna.
+? lettere o pacchi; chi ha accesso; prove
+~ Il vicino mi apre le lettere | Mio marito legge le mie mail | La portinaia tiene la mia posta | Qualcuno ruba dalla cassetta delle lettere | La mia ex ha ritirato la mia raccomandata | Il datore di lavoro apre la mia posta personale | Mia suocera mi apre i pacchi | Ho aperto per sbaglio una busta di un altro
+@ ar_incendio_bosco | penale | incendio di un bosco o di sterpaglie
++ Chi incendia un bosco va in carcere, e anche chi lo fa per distrazione è punito. {cp:423bis Chiunque, al di fuori dei casi di uso legittimo delle tecniche di controfuoco e di fuoco prescritto} {cp:423bis cagioni un incendio su boschi}
+> Bruciare le potature è permesso solo in certi periodi e quantità: controlla l'ordinanza della Regione e del Comune. Chi causa l'incendio paga anche i soccorsi.
+? luogo e data; ordinanza; autorizzazioni
+~ Bruciavo le sterpaglie e il fuoco è scappato | Il vicino ha dato fuoco al campo e mi ha bruciato gli ulivi | Mi accusano di aver appiccato un incendio | Posso bruciare i rami secchi nel mio terreno? | Mi hanno multato per un fuoco in campagna | Il mio terreno è bruciato, non posso più costruire? | Chi mi paga gli alberi bruciati? | Un mozzicone dall'auto ha fatto partire il fuoco
+@ ar_pesca_caccia | penale | cacciatori vicino a casa e caccia vietata
++ È vietato cacciare a meno di cento metri dalle case e sparare verso una casa da meno di centocinquanta metri. {l157_1992:21 cento metri da immobili, fabbricati e stabili adibiti ad abitazione o a posto di lavoro} {l157_1992:21 sparare da distanza inferiore a centocinquanta metri}
+> Per vietare la caccia nel proprio terreno serve la richiesta alla Regione o una recinzione vera. Chiama la polizia provinciale o i carabinieri forestali.
+? luogo e distanza; foto; targhe; recinzioni
+~ I cacciatori sparano vicino a casa mia | Un cacciatore è entrato nel mio terreno | I pallini sono arrivati sul tetto | Mi hanno ucciso il cane durante la caccia | Posso vietare la caccia nel mio campo? | Mi hanno sequestrato il fucile a caccia | A che distanza dalle case si può sparare? | Ho preso una multa per la pesca senza licenza
+@ ar_guida_soccorso_dopo_fuga | penale | affidare l'auto a chi non può guidare
++ Chi lascia guidare la sua auto a chi non ha la patente prende una multa salata. {dlgs285:116 avendo la materiale disponibilità di un veicolo, lo affida o ne consente la guida a persona che non abbia conseguito la corrispondente patente}
+> In caso di incidente l'assicurazione paga i danneggiati ma può chiedere i soldi a chi ha affidato l'auto.
+? chi guidava; patente; assicurazione; verbale
+~ Ho prestato la macchina a un amico senza patente | Mio figlio di sedici anni ha preso la mia auto di nascosto | Ho fatto guidare mia moglie che ha la patente scaduta | Il mio dipendente guidava il furgone senza patente | Mi sequestrano l'auto se guidava un altro senza patente? | Mio nipote ha usato la mia moto senza dirmelo | Rischio qualcosa se chi guida la mia auto è ubriaco? | Ho insegnato a guidare a mia figlia in un parcheggio
+@ ar_domiciliari_lavoro | esecuzione penale | lavorare o uscire quando si è ai domiciliari
++ Il giudice può permettere di uscire per lavorare o per bisogni indispensabili, se in casa nessuno può provvedere. {cpp:284 può autorizzarlo ad assentarsi nel corso della giornata dal luogo di arresto per il tempo strettamente necessario per provvedere alle suddette esigenze ovvero per esercitare una attività lavorativa}
+> La richiesta la fa il difensore, con il contratto o la promessa di lavoro e gli orari precisi. Non uscire mai prima del sì del giudice.
+? provvedimento; proposta di lavoro; orari; condizioni della famiglia
+~ Sono ai domiciliari e ho trovato un lavoro | Posso accompagnare mia figlia a scuola se sono ai domiciliari? | Devo andare dal medico e sono agli arresti in casa | Mio marito è ai domiciliari e non abbiamo soldi | Si può cambiare casa durante i domiciliari? | Possono venire amici se sono ai domiciliari? | Posso usare internet ai domiciliari? | Il giudice mi ha negato di andare al lavoro
+@ ar_visita_detenuto | esecuzione penale | colloqui, pacchi e telefonate con un detenuto
++ I detenuti hanno diritto a colloqui e telefonate con i familiari. {l354:18 I detenuti e gli internati sono ammessi ad avere colloqui e corrispondenza con i congiunti e con altre persone}
+> Chiedi all'ufficio colloqui del carcere giorni, documenti e che cosa si può portare. I conviventi e gli amici devono avere un'autorizzazione.
+? carcere; parentela; documenti; trasferimenti
+~ Come faccio a visitare mio figlio in carcere? | Non mi fanno entrare al colloquio con il mio compagno | Hanno trasferito mio marito in un carcere lontano | Che cosa posso portare a un detenuto? | Quante telefonate può fare chi è in prigione? | Posso portare i bambini a vedere il papà in carcere? | Mio fratello in carcere sta male e non lo curano | Vorrei avvicinare mio padre a un carcere più vicino

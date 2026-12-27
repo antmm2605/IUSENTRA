@@ -256,6 +256,10 @@ import pytest
     {"keep_alive": "24h"},
     {"keep_alive": "999m"},
     {"think": "sì"},
+    {"options": {"num_ctx": 512}},
+    {"logprobs": "sì"},
+    {"top_logprobs": 200},
+    {"top_logprobs": True},
 ])
 def test_opzioni_e_permanenza_del_modello_limitate(monkeypatch, campi):
     """Chi ha la chiave non può far generare all'infinito né tenere il modello in memoria per sempre sul PC."""
@@ -297,7 +301,7 @@ def test_modelli_predefiniti_solo_quelli_presenti_sul_pc(monkeypatch, tmp_path):
     monkeypatch.setenv("LEX_BRIDGE_PEERS", "100.121.124.9")
     monkeypatch.setenv("LEX_BRIDGE_KEY_FILE", str(chiave))
     monkeypatch.delenv("LEX_BRIDGE_OLLAMA_MODELS", raising=False)
-    assert bridge.configuration()[3] == {"gemma3:4b"}
+    assert bridge.configuration()[3] == {"gemma3:4b", "iusentra-lex:9b"}
 
 
 def test_generazione_sempre_limitata_anche_senza_opzioni():
@@ -310,3 +314,12 @@ def test_generazione_sempre_limitata_anche_senza_opzioni():
     assert con["options"] == {"temperature": 0.3, "num_predict": 1024}
     breve = json.loads(bridge.ollama_body(b'{"model":"gemma3:4b","stream":false,"options":{"num_predict":80}}', ammessi))
     assert breve["options"] == {"num_predict": 80}
+
+
+def test_la_seconda_lettura_passa_con_le_sue_probabilita():
+    """Il modello di Lex AI dice quanto crede a ciascun argomento: una parola sola, con le probabilità (26/12/2026)."""
+    import json as _json
+
+    corpo = {"model": "iusentra-lex:9b", "stream": False, "messages": [{"role": "user", "content": "x"}], "logprobs": True,
+             "top_logprobs": 12, "think": False, "options": {"temperature": 0, "num_predict": 1, "num_ctx": 8192}}
+    assert _json.loads(bridge.ollama_body(_json.dumps(corpo).encode(), {"iusentra-lex:9b"})) == corpo

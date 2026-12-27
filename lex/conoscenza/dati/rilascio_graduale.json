@@ -1,7 +1,7 @@
 {
  "criterio": "schede che superano i controlli di qualità del rilascio: scheda attiva, nessun errore della revisione giuridica aperto, almeno una norma con testo vigente verificato nella biblioteca e nessuna norma abrogata usata come riferimento, nessuna segnalazione del controllo della wiki, fonti invariate dalla generazione (decisione dell'avvocato del 09/12/2026)",
  "dicitura": "Da verificare da parte dell'avvocato",
- "revisione": "2026-12-26",
+ "revisione": "2026-12-27",
  "stato": "793 schede esposte con la dicitura «Da verificare da parte dell'avvocato», 0 escluse con il motivo. Le dieci schede della prima revisione giuridica conservano voti e note; le altre non sono ancora state rilette da un giurista.",
  "controlli": [
   "scheda attiva",

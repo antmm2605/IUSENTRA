@@ -8,14 +8,14 @@ from __future__ import annotations
 import pytest
 
 from lex.harness import riconoscimento as ric
-from lex.harness import rispondi, vicini
+from lex.harness import decisione, rispondi, vicini
 from lex.harness.comprensione import comprendi
 from lex.harness.fatti import leggi_fatti
 from lex.harness.fattispecie import scegli_scelta
 from lex.harness.gemelli import coppie, gemelli
 from lex.harness.lato import lato_della_parte, lato_dichiarato
 from lex.harness.normalizzazione import normalizza_richiesta
-from lex.harness.riconoscimento import PREDEFINITA, variante_attiva
+from lex.harness.riconoscimento import variante_attiva
 
 
 @pytest.fixture
@@ -32,7 +32,8 @@ def vicini_finti(monkeypatch):
                                             tuple(q for _, q in candidati))
         return stato
 
-    monkeypatch.delenv("LEX_RICONOSCIMENTO", raising=False)
+    monkeypatch.setenv("LEX_RICONOSCIMENTO", "S")
+    monkeypatch.setattr(decisione, "decidi", lambda domanda: None)  # la modalità S si prova da sola
     monkeypatch.delenv("LEX_SICURA_GEMELLI", raising=False)
     monkeypatch.setenv("LEX_WIKI_INDICE", "")
     monkeypatch.setattr(vicini, "riconosci", riconosci)
@@ -49,8 +50,8 @@ def _regole(testo: str):
     return s.regola[0] if s.regola else None
 
 
-def test_la_predefinita_e_s_e_senza_vicini_restano_le_regole(vicini_finti):
-    assert PREDEFINITA == "S" and variante_attiva() == "S"
+def test_senza_vicini_restano_le_regole(vicini_finti):
+    assert variante_attiva() == "S"
     testo = "Il venditore non si è presentato al rogito e avevamo dato 15.000 euro di caparra confirmatoria: che facciamo?"
     s = _scelta(testo)                                  # nessun esito: indice o embedding non disponibili
     assert s.fonte == "regole" and s.regola[0] == "caparra_confirmatoria" == _regole(testo)

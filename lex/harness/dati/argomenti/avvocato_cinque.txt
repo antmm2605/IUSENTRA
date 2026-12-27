@@ -1,0 +1,85 @@
+# Punti precisi mancati nella prova del 27/12/2026 con frasi mai viste (banco 29). Le storie qui sotto sono nuove.
+@ ar_proprietario_stacca | locazioni | proprietario che stacca la luce o cambia la serratura
++ Il proprietario deve lasciarti vivere in pace nella casa finché dura l'affitto, anche se sei in ritardo con i pagamenti. {cc:1575 garantirne il pacifico godimento durante la locazione}
++ Staccare le utenze o cambiare la serratura per mandarti via è reato: per liberare la casa deve passare dal giudice. {cp:392 si fa arbitrariamente ragione da sé medesimo, mediante violenza sulle cose} {cp:610 con violenza o minaccia, costringe altri a fare, tollerare od omettere qualche cosa}
++ Entro un anno si può chiedere al giudice di rientrare in casa. {cc:1168 può, entro l'anno dal sofferto spoglio, chiedere contro l'autore di esso la reintegrazione del possesso}
+> Chiama subito i carabinieri o la polizia e fai mettere tutto a verbale.
+? contratto di affitto; foto della serratura o del contatore; verbale
+~ il proprietario ci ha tolto l'acqua per mandarci via | sono tornato a casa e la chiave non entra più, è stato il padrone | la padrona di casa mi chiude il gas perché sono indietro con l'affitto | può il locatore staccare la corrente all'inquilino? | il proprietario ha messo le mie cose sul pianerottolo | mi ha cambiato la serratura mentre ero al lavoro | il locatore entra in casa mia con le sue chiavi quando non ci sono | sfrattato senza giudice dal proprietario | il padrone minaccia di toglierci il contatore se non ce ne andiamo | cosa rischia il proprietario che caccia l'inquilino da solo?
+
+@ ar_mantenimento_compensa | famiglia | compensare il mantenimento con un altro credito
++ Chi deve il mantenimento non può scalare quello che l'altro gli deve: il credito per gli alimenti non si compensa, nemmeno per gli arretrati. {cc:447 non può opporre all'altra parte la compensazione, neppure quando si tratta di prestazioni arretrate}
++ La legge esclude la compensazione anche per i crediti che non si possono pignorare. {cc:1246 di credito dichiarato impignorabile}
+> Paga l'assegno per intero e chiedi il tuo credito a parte, con un decreto ingiuntivo.
+? provvedimento del giudice; prova dell'altro credito
+~ posso togliere dal mantenimento i soldi che lei mi deve? | il mio ex scala dall'assegno le spese che ha pagato per la macchina | ho pagato io il dentista del bambino e l'ho tolto dall'assegno | compensazione fra assegno per i figli e altri debiti | mia moglie mi deve metà del mutuo: la trattengo dal mantenimento? | mi versa meno perché dice che gli devo dei soldi | si possono compensare gli arretrati del mantenimento? | ha comprato i vestiti ai figli e ha pagato di meno l'assegno | posso non pagare il mese perché i bambini sono stati da me? | trattenere una parte dell'assegno di divorzio per un credito
+
+@ ar_finto_appalto | lavoro | finto appalto o prestito di manodopera
++ L'appalto è vero solo se la ditta organizza da sé i mezzi e i lavoratori e corre il rischio dell'impresa. {dlgs276:29 per la organizzazione dei mezzi necessari da parte dell'appaltatore} {dlgs276:29 del rischio d'impresa}
++ Se è finto, il lavoratore può chiedere al giudice di essere assunto da chi lo ha usato davvero. {dlgs276:29 la costituzione di un rapporto di lavoro alle dipendenze di quest'ultimo}
+> Conserva ordini, turni e messaggi: mostrano chi ti dava le istruzioni.
+? contratto; buste paga; ordini ricevuti
+~ sono assunto da una cooperativa ma gli ordini me li dà il supermercato | appalto non genuino: che diritti ha il lavoratore? | lavoro da anni nel magazzino di un'azienda ma mi paga un'altra ditta | somministrazione illecita di manodopera | la ditta appaltatrice non ha niente di suo, ci mette solo le persone | posso farmi assumere da chi mi fa lavorare davvero? | intermediazione di manodopera e finto appalto | l'ispettorato dice che il nostro contratto di appalto è fittizio | i miei capi sono quelli della fabbrica ma il contratto è con la cooperativa | cosa rischia l'azienda che usa un appalto finto?
+
+@ ar_eredita_in_parte | successioni | accettare solo una parte dell'eredità
++ No: chi accetta prende tutto, beni e debiti. Un'accettazione parziale è nulla. {cc:475 Parimenti è nulla la dichiarazione di accettazione parziale di eredità}
++ Non si può nemmeno accettare con una condizione o solo per un certo tempo. {cc:475 È nulla la dichiarazione di accettare sotto condizione o a termine}
++ Per non rischiare i propri soldi c'è l'accettazione con beneficio di inventario: si pagano i debiti solo con i beni ricevuti. {cc:490 non è tenuto al pagamento dei debiti ereditari e dei legati oltre il valore dei beni a lui pervenuti}
+> Prima di toccare qualunque cosa del defunto, controlla i debiti.
+? elenco dei beni; debiti; testamento
+~ voglio la casa di mio zio ma non i suoi debiti | posso prendere solo i soldi in banca e rinunciare al terreno? | accettazione parziale dell'eredità | mi interessa solo la macchina di papà, il resto no | si può rinunciare a una parte dell'eredità? | posso accettare a patto che non ci siano debiti? | accetto il conto ma non la quota della ditta | eredità con condizione | vorrei tenere i mobili della nonna senza diventare erede | scegliere quali beni ereditare
+
+@ ar_quota_coniuge | successioni | quota di eredità riservata al marito o alla moglie
++ Senza figli, al marito o alla moglie spetta per legge almeno metà del patrimonio, anche contro il testamento. {cc:540 A favore del coniuge è riservata la metà del patrimonio dell'altro coniuge}
++ Con un figlio la quota è un terzo; con più figli è un quarto. {cc:542 un terzo del patrimonio ed un altro terzo spetta al coniuge} {cc:542 al coniuge spetta un quarto del patrimonio del defunto}
++ In più può restare nella casa di famiglia per tutta la vita. {cc:540 sono riservati i diritti di abitazione sulla casa adibita a residenza familiare}
+> Se il testamento toglie questa quota si può chiedere la riduzione.
+? stato di famiglia; testamento; beni
+~ mio marito non mi ha lasciato niente nel testamento | siamo sposati senza figli: quanto mi spetta se lui muore? | quota riservata alla moglie | mia moglie ha lasciato tutto ai nipoti | quanto spetta al coniuge con due figli? | mio marito ha lasciato tutto a sua sorella | legittima del coniuge senza figli | può un testamento escludere la moglie? | la vedova con un figlio solo quanto prende? | mio marito ha dato tutto in beneficenza e non abbiamo figli
+
+@ ar_prova_prolungata | lavoro | periodo di prova troppo lungo o prolungato
++ La prova non può durare più di sei mesi, o meno se lo dice il contratto collettivo. {dlgs104_2022:7 questo non puo' essere superiore a sei mesi}
++ Nei contratti a termine è più breve e, se rinnovano per le stesse mansioni, non si può rifare. {dlgs104_2022:7 e' stabilito in misura proporzionale alla durata del contratto} {dlgs104_2022:7 il rapporto di lavoro non puo' essere soggetto ad un nuovo periodo di prova}
++ Si allunga solo per i giorni di malattia, infortunio o maternità. {dlgs104_2022:7 il periodo di prova e' prolungato in misura corrispondente alla durata dell'assenza}
+> Dopo la fine della prova, per mandarti via serve un vero licenziamento.
+? contratto; data di inizio; contratto collettivo
+~ mi hanno detto che la prova continua altri tre mesi | sono in prova da otto mesi | possono allungare il periodo di prova? | mi rinnovano il contratto e vogliono rifare la prova | proroga del patto di prova | ero malato durante la prova e me la allungano | dopo la prova mi hanno tenuto senza dirmi niente | quanto può durare al massimo la prova? | nuova prova dopo il rinnovo del contratto a termine | mi hanno lasciato a casa per mancato superamento della prova dopo sette mesi
+
+@ ar_furto_casa_ufficio | penale | denuncia per il furto in casa e procedura d'ufficio
++ Il furto in una casa o nelle sue pertinenze è un reato a parte e più grave: da quattro a sette anni. {cp:624bis mediante introduzione in un edificio o in altro luogo destinato in tutto o in parte a privata dimora o nelle pertinenze di essa} {cp:624bis con la reclusione da quattro a sette anni}
++ Si procede anche senza querela: quella serve per il furto semplice. {cp:624 Il delitto è punibile a querela della persona offesa} {cpp:50 Quando non è necessaria la querela, la richiesta, l'istanza o l'autorizzazione a procedere, l'azione penale è esercitata di ufficio}
+> Fai comunque la denuncia subito, con l'elenco delle cose: serve anche all'assicurazione.
+? denuncia; elenco delle cose rubate; polizza
+~ mi sono entrati i ladri in casa: devo fare querela? | furto in abitazione, si procede d'ufficio? | hanno rubato nella cantina del palazzo | posso ritirare la denuncia per il furto nel mio appartamento? | che pena c'è per chi ruba in una casa? | hanno rubato le biciclette dal garage condominiale | ladri nella casa al mare mentre non c'eravamo | il furto in casa va sempre avanti anche senza di me? | la donna delle pulizie ha rubato in casa mia | hanno svaligiato l'appartamento di mia madre
+
+@ ar_venduto_usato_reclama | contratti | ho venduto una cosa usata e il compratore si lamenta
++ Fra privati si risponde solo dei difetti nascosti, non di quelli che il compratore conosceva o poteva vedere facilmente. {cc:1491 Non è dovuta la garanzia se al momento del contratto il compratore conosceva i vizi della cosa} {cc:1491 se i vizi erano facilmente riconoscibili}
++ Deve dirtelo entro otto giorni da quando lo scopre e fare causa entro un anno dalla consegna. {cc:1495 entro otto giorni dalla scoperta} {cc:1495 L'azione si prescrive, in ogni caso, in un anno dalla consegna}
++ Se hai taciuto il difetto sapendolo, la frase «visto e piaciuto» non ti protegge. {cc:1490 se il venditore ha in mala fede taciuto al compratore i vizi della cosa}
+> Conserva annuncio, foto e messaggi: provano che cosa avevi detto.
+? annuncio; messaggi; data della consegna
+~ ho venduto la bici su internet e ora l'acquirente vuole i soldi indietro | dopo un mese chi mi ha comprato la moto dice che ha un difetto | ho venduto un divano usato e la signora si lamenta | il compratore del mio computer usato minaccia di denunciarmi | sono un privato: devo dare la garanzia su quello che vendo? | ho ceduto la macchina vecchia e adesso il motore si è rotto | l'acquirente dice che il cellulare non funziona, devo riprenderlo? | avevo scritto visto e piaciuto nell'annuncio | mi chiede il rimborso di una borsa venduta su un'app dell'usato | ho venduto una lavatrice di seconda mano e mi hanno mandato una diffida
+
+@ ar_vendere_casa_assegnata | famiglia | vendere la casa assegnata all'altro genitore
++ Il proprietario può venderla, ma chi ci vive con i figli può restare anche contro chi compra, se l'assegnazione è stata trascritta. {cc:337sexies Il provvedimento di assegnazione e quello di revoca sono trascrivibili e opponibili a terzi}
++ Il diritto finisce se chi l'ha avuta non ci abita più stabilmente. {cc:337sexies viene meno nel caso che l'assegnatario non abiti o cessi di abitare stabilmente nella casa familiare}
+> Chi ha avuto la casa trascriva subito il provvedimento; chi vende lo dichiari al compratore.
+? provvedimento di assegnazione; trascrizione; visura
+~ la casa dove vive la mia ex con i figli è mia: la posso vendere? | il mio ex marito vuole vendere la casa dove abito con i bambini | comprare una casa assegnata alla moglie separata | se vende l'appartamento devo andarmene con mio figlio? | vendita della casa familiare assegnata | l'agenzia mi propone una casa abitata da una madre separata | ho comprato casa e dentro ci vive l'ex moglie del venditore | posso vendere la mia metà della casa data a lei dal giudice? | trascrivere l'assegnazione della casa | mio padre vende la casa dove viviamo con mamma
+
+@ ar_anziano_firma_porta | consumatori | anziano che ha firmato un contratto con un venditore a domicilio
++ Dal contratto firmato in casa si può uscire senza dare motivi entro quattordici giorni, trenta se il venditore è venuto senza essere chiamato. {dlgs206:52 quattordici giorni per recedere da un contratto a distanza o negoziato fuori dei locali commerciali} {dlgs206:52 è prolungato a trenta giorni, per i contratti conclusi nel contesto di visite non richieste}
++ Se il venditore non ha informato di questo diritto c'è un anno in più. {dlgs206:53 il periodo di recesso termina dodici mesi dopo la fine del periodo di recesso iniziale}
++ Se in quel momento la persona non era capace di capire, il contratto si può annullare anche dopo. {cc:428 incapace d'intendere o di volere al momento in cui gli atti sono stati compiuti, possono essere annullati}
+> Manda subito una raccomandata o una PEC di recesso e blocca il finanziamento.
+? contratto; data della firma; certificati medici
+~ hanno fatto firmare a mia nonna un aspirapolvere da duemila euro | mio padre ha la demenza e ha comprato un depuratore da un venditore porta a porta | mia zia di ottantacinque anni ha firmato per una poltrona elettrica | un venditore è entrato in casa di mamma e le ha fatto firmare un finanziamento | mio nonno ha firmato per un nuovo contratto della luce alla porta | come annullo un contratto firmato da un anziano confuso? | porta a porta e persona anziana | mia madre non ricorda di aver comprato delle pentole costosissime | hanno venduto a mio suocero un materasso dopo una gita gratuita | recesso per un contratto firmato in casa da una persona malata
+
+@ ar_dimesso_ospedale | sanità | anziano dimesso dall'ospedale che non è autonomo
++ Prima che esca, chiedete per iscritto al reparto di segnalare il caso al distretto sanitario: la richiesta di valutazione può partire anche dall'ospedale. {dlgs29_2024:27 su segnalazione della rete ospedaliera}
++ Se ne occupa il punto unico di accesso, che valuta di quale aiuto c'è bisogno e avvia la presa in carico. {dlgs29_2024:27 avviando l'iter per la presa in carico}
++ Se la persona non è più autonoma, distretto e servizi sociali devono attivare le cure a casa previste dal suo progetto di assistenza. {dlgs29_2024:29 prestazioni coordinate di cure domiciliari di base e integrate}
++ Le nuove regole della valutazione unica partono dal 1° gennaio 2027 in alcune province e dal 2028 nel resto d'Italia: fino ad allora valgono le procedure della vostra regione. {dlgs29_2024:27 a decorrere dal 1° gennaio 2028}
+> Scrivete al direttore del reparto e al distretto prima della data di uscita, spiegando che a casa non c'è chi può assistere.
+? lettera di dimissione; valutazione del medico curante; composizione della famiglia
+~ hanno mandato via dal reparto mia madre che non riesce ad alzarsi dal letto | la nonna esce domani dalla clinica e in casa nessuno la può seguire | l'ospedale dice che papà deve tornare a casa ma ha bisogno di qualcuno giorno e notte | possono dimettere un malato che non cammina se la famiglia lavora? | ci hanno chiamato per riprendere il nonno dopo il femore rotto ma non è in grado di stare solo | mio suocero ha il catetere e l'ossigeno e il primario vuole rimandarlo a casa | a chi chiedo l'assistenza domiciliare quando mia mamma lascia l'ospedale? | dopo l'ictus mio marito non parla e non si muove e fra due giorni lo dimettono | vorrei che la struttura non lo rimandasse finché non troviamo un posto | dimissioni protette per una persona non autosufficiente

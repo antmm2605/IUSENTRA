@@ -182,10 +182,11 @@ class WhisperFinto:
     def __init__(self, cartella, *, device, compute_type, local_files_only, cpu_threads=None):
         if device == "cuda" and WhisperFinto.guasto_cuda_al_caricamento:
             raise RuntimeError("CUDA failed with error out of memory")
-        self.device = device
+        self.device, self.cartella, self.opzioni = device, cartella, {}
         WhisperFinto.creati.append({"device": device, "compute_type": compute_type, "cpu_threads": cpu_threads})
 
-    def transcribe(self, pcm, **_opzioni):
+    def transcribe(self, pcm, **opzioni):
+        self.opzioni = opzioni
         if self.device == "cuda" and WhisperFinto.guasto_cuda_al_riconoscimento:
             raise RuntimeError("cuDNN failed with status CUDNN_STATUS_EXECUTION_FAILED")
         parte = types.SimpleNamespace(text=f" riconosciuto su {self.device} ", avg_logprob=-0.2, no_speech_prob=0.01)
@@ -272,6 +273,37 @@ def test_errore_della_scheda_video_a_meta_chiamata_la_frase_si_riconosce_sul_pro
     monkeypatch.setattr(voce.stt, "transcribe", lambda *_a, **_k: (_ for _ in ()).throw(RuntimeError("audio non valido")))
     with pytest.raises(RuntimeError):
         voce.transcribe(_wav())
+
+
+def test_sulla_scheda_video_il_modello_piu_capace_e_senza_elenco_di_parole(motore, monkeypatch, tmp_path):
+    """Misura del 26/12/2026 su 80 frasi nuove: «large-v3-turbo» sbaglia il 4,2% delle parole contro l'8,7% di «small»;
+    con l'elenco di parole («hotwords») ripete all'infinito la stessa frase, quindi l'elenco resta al modello piccolo."""
+    speech_engine, _schede = motore
+    (tmp_path / "grande").mkdir()
+    monkeypatch.setenv("LEX_VOICE_STT_DIR_SCHEDA", str(tmp_path / "grande"))
+    provati = []
+    monkeypatch.setattr(speech_engine, "dispositivo_riconoscimento", lambda cartella: provati.append(cartella) or "cuda")
+    voce = speech_engine.Speech()
+    assert provati == [str(tmp_path / "grande")] and voce.stt.cartella == str(tmp_path / "grande")
+    voce.transcribe(_wav())
+    assert voce.stt.opzioni["hotwords"] is None and voce.stt.opzioni["initial_prompt"]
+    # Scheda occupata a metà chiamata: si passa al modello piccolo sul processore, con il suo elenco di parole.
+    WhisperFinto.guasto_cuda_al_riconoscimento = True
+    assert voce.transcribe(_wav()) == "riconosciuto su cpu"
+    assert voce.stt.cartella == str(tmp_path / "stt") and "udienza" in voce.stt.opzioni["hotwords"]
+
+
+def test_senza_scheda_video_o_senza_modello_capace_resta_quello_piccolo(motore, monkeypatch, tmp_path):
+    speech_engine, _schede = motore
+    (tmp_path / "grande").mkdir()
+    monkeypatch.setenv("LEX_VOICE_STT_DIR_SCHEDA", str(tmp_path / "grande"))
+    monkeypatch.setattr(speech_engine, "dispositivo_riconoscimento", lambda cartella: "cpu")
+    assert speech_engine.Speech().stt.cartella == str(tmp_path / "stt")
+    monkeypatch.setenv("LEX_VOICE_STT_DIR_SCHEDA", str(tmp_path / "manca"))
+    monkeypatch.setattr(speech_engine, "dispositivo_riconoscimento", lambda cartella: "cuda")
+    voce = speech_engine.Speech()
+    voce.transcribe(_wav())
+    assert voce.stt.cartella == str(tmp_path / "stt") and voce.stt.opzioni["hotwords"]
 
 
 def test_sul_processore_restano_due_processori_alla_sintesi(motore, monkeypatch):

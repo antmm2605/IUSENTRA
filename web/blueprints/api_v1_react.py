@@ -16501,6 +16501,8 @@ def ricerca_legale_search_page():
 
 
 def _preventivi_ui_payload(route: str):
+    from web.blueprints.preventivi import _studio_forense_context
+
     utente = g.get("utente_corrente")
     if not utente:
         return jsonify(build_react_preventivi_error_payload("Sessione utente richiesta.", route=route)), 403
@@ -16515,6 +16517,7 @@ def _preventivi_ui_payload(route: str):
                 current_user=utente,
                 query=dict(request.args),
                 route=route,
+                studio=_studio_forense_context(),
             )
         )
     except Exception as exc:

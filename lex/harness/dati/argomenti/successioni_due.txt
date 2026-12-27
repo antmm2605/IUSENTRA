@@ -1,0 +1,42 @@
+# Successioni e donazioni, secondo lotto (27/12/2026).
+@ ar_casa_vedova | successioni | vedovo o vedova che vuole restare nella casa di famiglia
++ Chi resta vedovo ha diritto di abitare per tutta la vita nella casa di famiglia e di usare i mobili, anche se ci sono i figli, quando la casa era del defunto o di tutti e due. {cc:540 sono riservati i diritti di abitazione sulla casa adibita a residenza familiare e di uso sui mobili che la corredano, se di proprietà del defunto o comuni}
+> I figli non possono mandarti via né chiederti l'affitto. Il diritto vale anche se il testamento non ne parla. Se la casa era anche di altre persone, come un fratello del defunto, la cosa cambia: portaci l'atto.
+? atto di proprietà; testamento; altri eredi
+~ Mio marito è morto e i suoi figli vogliono che lasci la casa | Sono vedova, posso restare nella nostra casa? | I miei figli vogliono vendere la casa dove vivo da quarant'anni | La casa era intestata solo a lui, ora mi mandano via? | Devo pagare l'affitto ai figli di mia moglie morta? | Papà si era risposato e lei vive ancora nella casa di famiglia | La vedova di mio padre può restare per sempre nella casa? | Mia moglie è morta e suo fratello vuole la metà della casa
+@ ar_quota_rinunciante | successioni | a chi va la quota di chi rinuncia all'eredità
++ Se chi rinuncia ha figli, la quota passa a loro. {cc:467 nel luogo e nel grado del loro ascendente, in tutti i casi in cui questi non può o non vuole accettare l'eredità o il legato} {cc:467 La rappresentazione fa subentrare i discendenti}
++ Se non ha figli la sua parte si aggiunge a quella degli altri eredi. {cc:522 la parte di colui che rinunzia si accresce a coloro che avrebbero concorso col rinunziante}
+> Se rinunci per i debiti devono rinunciare anche i tuoi figli; per i minorenni serve il permesso del giudice. Non si può rinunciare a favore di una persona scelta: quella è una donazione o una vendita.
+? chi rinuncia; figli e loro età; debiti
+~ Se rinuncio all'eredità la mia parte a chi va? | Voglio rinunciare in favore di mia sorella | Ho rinunciato e ora i creditori cercano i miei figli | Mio fratello ha rinunciato, la sua quota viene a me? | Devo far rinunciare anche i miei bambini? | Rinunciamo tutti così resta tutto alla mamma | Mio zio ha rinunciato e adesso chiamano noi nipoti | La quota di chi rinuncia si divide fra gli altri?
+@ ar_creditori_rinuncia | successioni | erede con debiti che rinuncia per non pagare
++ Se una persona piena di debiti rinuncia all'eredità, i suoi creditori possono farsi autorizzare ad accettarla al suo posto per farsi pagare. {cc:524 questi possono farsi autorizzare ad accettare l'eredità in nome e luogo del rinunziante, al solo scopo di soddisfarsi sui beni ereditari fino alla concorrenza dei loro crediti}
++ Hanno cinque anni dalla rinuncia. {cc:524 Il diritto dei creditori si prescrive in cinque anni dalla rinunzia}
+> Chi ha debiti e rinuncia a una casa non la mette al sicuro. Chi ha un credito controlli le rinunce nel registro del tribunale.
+? data della rinuncia; credito o debito; beni dell'eredità
+~ Ho dei debiti e se eredito la casa me la pignorano, posso rinunciare? | Il mio debitore ha rinunciato all'eredità di suo padre | Mio fratello è pieno di debiti e vuole rinunciare | I creditori possono prendersi la mia parte di eredità? | Ha rinunciato a un appartamento per non pagarmi | Quanto tempo ho per contestare la rinuncia di chi mi deve dei soldi? | Se non accetto l'eredità la banca può farlo per me? | Conviene rinunciare se ho cartelle da pagare?
+@ ar_testamento_insieme | successioni | testamento fatto insieme da marito e moglie
++ Marito e moglie non possono fare un solo testamento in due: sarebbe nullo. {cc:589 Non si può fare testamento da due o più persone nel medesimo atto}
+> Ne fate due separati, ognuno scritto a mano, con data e firma. Potete scrivere la stessa cosa, ma ciascuno può cambiare il suo quando vuole. Per esserne sicuri portateli da un notaio.
+? copia del foglio; chi lo ha scritto e firmato; figli
+~ Io e mia moglie vogliamo fare un testamento insieme | I nostri genitori hanno firmato tutti e due lo stesso testamento | Possiamo scrivere un unico foglio dove lasciamo tutto l'uno all'altra? | Il testamento è scritto da papà e firmato anche da mamma | Vale un testamento di coppia? | Vogliamo lasciarci tutto a vicenda | Io e il mio compagno possiamo fare un testamento comune? | Marito e moglie devono fare due testamenti diversi?
+@ ar_legato_testamento | successioni | una cosa precisa lasciata per testamento
++ Chi riceve una cosa precisa la acquista subito, senza dover accettare, ma può rinunciare. {cc:649 Il legato si acquista senza bisogno di accettazione, salva la facoltà di rinunziare}
++ Deve però chiedere la consegna agli eredi. {cc:649 Il legatario però deve domandare all'onerato il possesso della cosa legata}
++ Non paga i debiti del defunto, se non entro il valore di quello che ha ricevuto quando il testamento lo prevede. {cc:756 Il legatario non è tenuto a pagare i debiti ereditari} {cc:671 Il legatario è tenuto all'adempimento del legato e di ogni altro onere a lui imposto entro i limiti del valore della cosa legata}
+> Scrivi agli eredi con raccomandata o PEC e allega il testamento. Se la cosa è una casa, va registrato il passaggio.
+? testamento; che cosa è stato lasciato; risposta degli eredi
+~ Mia zia mi ha lasciato i gioielli e i cugini non me li danno | Nel testamento c'è scritto che la macchina va a me | Mi hanno lasciato una somma per testamento, chi me la paga? | Ho ricevuto un quadro in eredità, devo pagare anche i debiti? | Un'amica mi ha lasciato la sua casa al mare | Posso rifiutare quello che mi hanno lasciato? | Il nonno ha lasciato la collezione a me e il resto ai figli | Gli eredi hanno già venduto la cosa che era per me
+@ ar_eredita_altri_possesso | successioni | estraneo o parente che tiene i beni dell'eredità
++ L'erede può chiedere indietro i beni a chiunque li tenga dicendo di essere erede o senza alcun diritto. {cc:533 L'erede può chiedere il riconoscimento della sua qualità ereditaria contro chiunque possiede tutti o parte dei beni ereditari a titolo di erede o senza titolo alcuno}
++ La richiesta non scade, ma chi possiede da molti anni può aver acquistato il bene per usucapione. {cc:533 L'azione è imprescrittibile, salvi gli effetti della usucapione rispetto ai singoli beni}
+> Fatti rilasciare il certificato di morte, lo stato di famiglia e l'elenco dei conti e delle case. Prima di tutto scrivi a chi tiene i beni.
+? prova della parentela; beni e chi li tiene; da quando
+~ Un cugino si è preso tutto e io sono l'unico figlio | Ho scoperto dopo vent'anni di essere erede di mio padre naturale | La convivente di mio fratello tiene i suoi soldi e la sua macchina | Un vicino usa la casa di mia nonna morta | Il testamento nuovo dice che l'erede sono io, ma i beni li ha un altro | Entro quando posso chiedere la mia eredità? | Hanno diviso tutto senza sapere che esistevo | Gli amici del defunto si sono portati via i mobili
+@ ar_erede_vende_estraneo | successioni | fratello che vende la sua quota di eredità a un estraneo
++ Il coerede che vuole vendere la sua quota a un estraneo deve avvisare gli altri, che hanno due mesi per comprarla allo stesso prezzo. {cc:732 deve notificare la proposta di alienazione, indicandone il prezzo, agli altri coeredi, i quali hanno diritto di prelazione} {cc:732 Questo diritto deve essere esercitato nel termine di due mesi dall'ultima delle notificazioni}
++ Se non avvisa, gli altri possono riprendersi la quota da chi l'ha comprata finché l'eredità non è divisa. {cc:732 i coeredi hanno diritto di riscattare la quota dall'acquirente e da ogni successivo avente causa, finchè dura lo stato di comunione ereditaria}
+> La regola vale fra eredi, non fra chi ha comprato insieme. Se arriva la lettera segnati la data: due mesi passano presto.
+? lettera ricevuta e data; prezzo; se l'eredità è già stata divisa
+~ Mio fratello vuole vendere la sua parte di casa a un estraneo | Mia sorella ha già venduto la sua quota senza avvisarci | Ho ricevuto una lettera con il prezzo della quota di mio cugino, quanto tempo ho? | Uno sconosciuto dice di essere proprietario di un terzo della casa di papà | Possiamo comprare noi la quota di nostro fratello? | Voglio vendere la mia parte, devo dirlo ai miei fratelli? | Una società compra quote di eredità, è regolare? | La quota è stata venduta a un prezzo più basso di quello detto a noi

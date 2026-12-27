@@ -30,6 +30,17 @@ def _domanda_sul_fascicolo(domanda: str) -> bool:
     return re.search(_SUL_FASCICOLO, normalizza(domanda)) is not None
 
 
+def _manca_un_dato(domanda: str, risposta: str) -> bool:
+    """Il calcolatore chiede una data o una somma e la domanda non ne contiene nessuna: «il licenziamento orale entro quando
+    si impugna?» chiede la regola, non il calcolo di un caso (banco del 27/12/2026)."""
+    return risposta.startswith("Per il calcolo «") and "mi manca un dato:" in risposta and not re.search(r"\d", domanda)
+
+
+def _ha_una_regola(domanda: str) -> bool:
+    esito = rispondi(domanda)
+    return esito is not None and esito.regola not in {"chiarimento_strumento", "fuori_materia"}
+
+
 def _etichetta(valore: float) -> str:
     return "alta" if valore >= 0.8 else "media" if valore >= 0.55 else "bassa"
 
@@ -51,6 +62,14 @@ def payload_harness(domanda: str, *, risposta_certa: Callable[[str], str] | None
             }]},
         )
         return payload
+    from . import glossario_latino, partizioni
+
+    if latino := glossario_latino.rispondi(domanda):
+        return _payload(domanda, latino.testo, latino.affidabilita, "Glossario del latino giuridico di IUSENTRA, con la norma vigente.",
+                        latino.fonti, latino.regola)
+    if struttura := partizioni.rispondi(domanda):
+        return _payload(domanda, struttura.testo, struttura.affidabilita, "Struttura ufficiale del codice su Normattiva.",
+                        struttura.fonti, struttura.regola)
     # Chi dichiara di assistere la parte che subisce passa dal controllo del lato dell'harness: i calcolatori di chi
     # agisce non rispondono prima (collaudo in chat del 06/12/2026: al datore di lavoro arrivava il termine del lavoratore).
     from .lato import difesa_dichiarata
@@ -136,11 +155,16 @@ def payload_harness(domanda: str, *, risposta_certa: Callable[[str], str] | None
 
         if nuovo_calcolo_richiesto(domanda):
             risposta = risposta_certa(domanda)
-            if risposta:
+            if risposta and not (_manca_un_dato(domanda, risposta) and _ha_una_regola(domanda)):
                 return _payload(domanda, risposta, 0.9,
                                 "Calcolo tramite gli Strumenti legali di IUSENTRA.", [], "motori_certi")
     if not c.per_harness and not (fascicolo_id and _domanda_sul_fascicolo(domanda)):
-        return None
+        from . import domanda_generale
+
+        # Dentro una pratica aperta le frasi libere possono parlare dei suoi fatti: lì conta solo la scheda certa.
+        c, _ = domanda_generale(domanda, c, per_significato=not fascicolo_id)
+        if not c.per_harness:
+            return None
     try:
         esito = rispondi(domanda, comprensione=c)
     except Exception as exc:
@@ -214,14 +238,17 @@ def _scelte_a_un_clic(payload: dict[str, Any], esito) -> None:
     if registro.get("scelta") == "proposta":
         proposto, alternative = registro["strumento_proposto"], registro["alternative"]
         payload["lex_harness"].update(scelta="proposta", strumento_proposto=proposto, alternative=alternative)
-        payload["confidence_reason"] = (f"Strumento non certo: risposta preparata per «{proposto['nome']}», con "
-                                        f"{len(alternative)} alternativa/e a un clic. " + payload["confidence_reason"])
+        a_un_clic = f", con {len(alternative)} alternativa/e a un clic" if alternative else ""
+        payload["confidence_reason"] = (f"Strumento non certo: risposta preparata per «{proposto['nome']}»{a_un_clic}. "
+                                        + payload["confidence_reason"])
         titolo, sopra = "Se invece il caso è…", True
         voci = [(a["nome"], a["domanda"]) for a in alternative]
     elif esito.regola == "chiarimento_strumento" and registro.get("nomi_scelte"):
         titolo, sopra = "Scegli lo strumento", False
         voci = list(zip(registro["nomi_scelte"], registro["scelte"]))
     else:
+        return
+    if not voci:
         return
     # Le alternative di una risposta pronta stanno sopra la risposta (placement «top»): il dubbio si vede subito.
     blocchi: list[dict[str, Any]] = [{"type": "actions", "title": titolo, **({"placement": "top"} if sopra else {}), "items": [

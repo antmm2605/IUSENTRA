@@ -53,17 +53,13 @@ def test_conferimento_da_preventivo_riallinea_cliente_stale_senza_500(tmp_path):
         )
 
         assert response.status_code == 302
-        assert f"/preventivi/conferimento/nuovo/{cliente.id}" in response.location
+        # Pagina React: il cliente giusto è quello del preventivo, qualunque cosa dica l'indirizzo.
         assert f"id_preventivo={preventivo.id}" in response.location
+        dati = client.get(f"/api/v1/ui{response.location}").get_json()
 
-        destinazione = response.location
-        final = client.get(destinazione if "_legacy=1" in destinazione else f"{destinazione}&_legacy=1", follow_redirects=False)
-        body = final.get_data(as_text=True)
-
-    assert final.status_code == 200
-    assert "Preventivo collegato" in body
-    assert "Mario Rossi" in body
-    assert "Assistenza e conferimento incarico" in body
+    assert dati["ok"] is True
+    assert dati["defaults"]["id_cliente"] == cliente.id
+    assert dati["defaults"]["oggetto"] == "Assistenza e conferimento incarico"
 
 
 def test_login_conferimento_preserva_id_preventivo_nel_next(tmp_path):
@@ -105,16 +101,13 @@ def test_conferimento_prefilla_dati_forensi_da_impostazioni_studio(tmp_path):
 
     with app.test_client() as client:
         _login(client)
-        response = client.get(
-            f"/preventivi/conferimento/nuovo/{cliente.id}?_legacy=1",
-            follow_redirects=False,
-        )
-        body = response.get_data(as_text=True)
+        dati = client.get(f"/api/v1/ui/preventivi/conferimento/nuovo?id_cliente={cliente.id}").get_json()
 
-    assert response.status_code == 200
-    assert 'value="Avv. Titolare Studio"' in body
-    assert 'value="4567"' in body
-    assert 'value="Ordine degli Avvocati di Palmi"' in body
+    proposti = dati["form"]["defaults"]
+    assert proposti["id_cliente"] == cliente.id
+    assert proposti["avvocato_referente"] == "Avv. Titolare Studio"
+    assert proposti["numero_iscrizione_albo"] == "4567"
+    assert proposti["ordine_avvocati"] == "Ordine degli Avvocati di Palmi"
 
 
 def test_stato_preventivo_get_non_genera_500(tmp_path):

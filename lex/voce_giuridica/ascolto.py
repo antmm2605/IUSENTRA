@@ -285,12 +285,14 @@ def domanda_da_parlato(testo: str) -> str:
     Idempotente: una domanda già scritta in forma giuridica («art. 2051 c.c.») resta com'è.
     """
     from lex.voce_giuridica.comandi_detti import comandi_da_parlato
+    from lex.voce_giuridica.latino_sentito import significato_chiesto
+    from lex.voce_giuridica.sigle_sentite import sigle_da_parlato
 
-    testo = comandi_da_parlato(testo)
+    testo = sigle_da_parlato(comandi_da_parlato(testo))
     if not testo:
         return ""
     for regola, canonico in _sigle_dette():
         testo = regola.sub(canonico, testo)
     testo = _numeri_detti(testo)
     testo = _fonti(_codici(_articoli(testo)))
-    return _latino(_sentenze(testo))
+    return significato_chiesto(_latino(_sentenze(testo)))

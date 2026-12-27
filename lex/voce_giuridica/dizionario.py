@@ -15,7 +15,10 @@ from pathlib import Path
 
 PERCORSO = Path(__file__).with_name("dizionario.json")
 CATEGORIE_SIGLE = ("codici", "fonti", "organi", "provvedimenti", "sigle_processo", "abbreviazioni", "titoli")
-_NUMERO_DOPO = r"(?=\s*(?:n\.\s*|numero\s+)?(?:\d|[IVX]+\b))"
+_NUMERO_DOPO = r"(?=\s*(?:n\.\s*|numero\s+)?(?:\d|[IVX]+\b(?!\.)))"
+# «U.S.R.» non è «u.s.» seguito da una R: una sigla puntata finisce dove non comincia un'altra lettera col punto
+# (resta ammesso «n.», come in «d.lgs.n. 150»).
+_SIGLA_FINITA = r"(?!(?![nN]\.)[A-Za-zÀ-ÿ]\.)"
 _DATA_DOPO = r"(?=\s*(?:del\s+)?(?:n\.\s*|numero\s+)?\d)"
 
 
@@ -52,7 +55,7 @@ def parti_regola(forma: str, voce: Voce) -> tuple[bool, str, str]:
             pezzi.append(re.escape(carattere))
     corpo = "".join(pezzi)
     if corpo.endswith(r"\.\s?"):
-        corpo = corpo[:-3]
+        corpo = corpo[:-3] + (_SIGLA_FINITA if re.search(r"(?:^|\.)[A-Za-z]\.$", forma) else "")
     else:
         corpo += r"(?![\wÀ-ÿ])"
     dopo = ""
@@ -151,7 +154,7 @@ def controlla() -> list[str]:
     for voce in dati["latino"]:
         if len(voce["detto"].split()) != len(voce["scritto"].split()):
             difetti.append(f"latinismo «{voce['scritto']}»: la pronuncia deve avere le stesse parole")
-    for nome in ("suffissi", "sezioni", "preposizioni", "non_letti", "lettere"):
+    for nome in ("suffissi", "sezioni", "preposizioni", "non_letti", "lettere", "numerali"):
         if not isinstance(dati.get(nome), dict) or not dati[nome]:
             difetti.append(f"sezione «{nome}» mancante")
     return difetti

@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "pipeline": "schede-istituto/1",
- "aggiornato_il": "2026-12-25T23:27:32+01:00",
+ "aggiornato_il": "2026-12-27T13:14:45+01:00",
  "schede": {
   "ist-abbreviato": {
    "id": "ist-abbreviato",
@@ -4478,7 +4478,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "2a98b667c3d09a22"
+         "versione": "44cc434e88d62a80"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -4792,7 +4792,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "2a98b667c3d09a22"
+     "versione": "44cc434e88d62a80"
     },
     {
      "tipo": "norma",
@@ -4930,7 +4930,7 @@
     "norma:cpc:112": "c96e9319aa0379db",
     "norma:cc:2934": "2ee6bf29315198c9",
     "norma:dlgs28:5": "0316e6a116391430",
-    "norma:cc:2948": "2a98b667c3d09a22",
+    "norma:cc:2948": "44cc434e88d62a80",
     "norma:cc:2935": "2f938970c298cd9b",
     "norma:cc:2943": "0bc42deb2daabefc",
     "norma:cc:2697": "96cac2d7c8ce98b8",
@@ -4938,10 +4938,11 @@
     "norma:cpc:115": "8874c35c61f6d6de",
     "norma:cpc:116": "37ef8c82fd389102"
    },
-   "impronta": "7170b9ace8ef9b434c3f2d3f5910f2910ac4e929665232486d05f85a8da2ad92",
-   "revisione": 17,
-   "generata_il": "2026-11-26T10:59:31+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "cd89765263e0d8e758b44d27f870e0ba37651c3482564eceed764ec2d375e7c7",
+   "revisione": 18,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -5044,9 +5045,14 @@
      "data": "2026-11-26T10:59:31+01:00",
      "impronta": "7170b9ace8ef9b43",
      "motivo": "fonti cambiate: norma:ccii:272"
+    },
+    {
+     "revisione": 18,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "cd89765263e0d8e7",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-anatocismo": {
    "id": "ist-anatocismo",
@@ -8329,7 +8335,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "a8a512cd9b78ba36"
+         "versione": "26b0c8f1c7896b7c"
         },
         {
          "testo_anteriore": {
@@ -8505,7 +8511,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "a8a512cd9b78ba36"
+         "versione": "26b0c8f1c7896b7c"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -8779,7 +8785,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "a8a512cd9b78ba36",
+     "versione": "26b0c8f1c7896b7c",
      "stato_biblioteca": "vigente"
     },
     {
@@ -9037,7 +9043,7 @@
    "dipendenze": {
     "norma:cpc:339": "0d89355652eae1fb",
     "norma:cpc:342": "c964ed32fdb6e1aa",
-    "norma:cpc:325": "a8a512cd9b78ba36",
+    "norma:cpc:325": "26b0c8f1c7896b7c",
     "norma:cpc:327": "3e877539f1fa0e9a",
     "norma:cpc:348bis": "cd06750c2ddea34f",
     "norma:cpc:434": "db27e1a9dede2312",
@@ -9052,10 +9058,11 @@
     "pronuncia:Corte di Cassazione — civile|28409/2026": "c090ef102e7f2a47",
     "pronuncia:Corte di Cassazione — civile|29351/2026": "dbe2cd2b5ced5ba8"
    },
-   "impronta": "88950284e7b0f86fcb213173aa53dd96f35b508b7601724119b3220109a98c70",
-   "revisione": 17,
-   "generata_il": "2026-12-25T23:27:32+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "8411d7675bbabd77ecf8cb4f5a42eaa15c5df648b2d13a31173f6b31d4e0d1fb",
+   "revisione": 18,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -9158,9 +9165,14 @@
      "data": "2026-12-25T23:27:32+01:00",
      "impronta": "88950284e7b0f86f",
      "motivo": "fonti cambiate: norma:cpc:163bis, norma:cpc:343, norma:cpc:347, norma:cpc:473bis30"
+    },
+    {
+     "revisione": 18,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "8411d7675bbabd77",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-appello-famiglia": {
    "id": "ist-appello-famiglia",
@@ -9291,7 +9303,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "a8a512cd9b78ba36"
+         "versione": "26b0c8f1c7896b7c"
         },
         {
          "testo_anteriore": {
@@ -9379,7 +9391,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "a8a512cd9b78ba36"
+         "versione": "26b0c8f1c7896b7c"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -9716,7 +9728,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "a8a512cd9b78ba36",
+     "versione": "26b0c8f1c7896b7c",
      "stato_biblioteca": "vigente"
     },
     {
@@ -9880,7 +9892,7 @@
     "norma:cpc:473bis30": "2217c6917cde6cc8",
     "norma:cpc:473bis31": "bcf302231326ef5d",
     "norma:cpc:473bis32": "06420a8da23b2e3c",
-    "norma:cpc:325": "a8a512cd9b78ba36",
+    "norma:cpc:325": "26b0c8f1c7896b7c",
     "norma:cpc:327": "3e877539f1fa0e9a",
     "norma:cpc:326": "358eb8a805aa88ab",
     "norma:cpc:473bis22": "0c2c6e1a4cf78380",
@@ -9889,19 +9901,25 @@
     "pronuncia:Corte di Cassazione — civile|28409/2026": "c090ef102e7f2a47",
     "pronuncia:Corte di Cassazione — civile|29351/2026": "dbe2cd2b5ced5ba8"
    },
-   "impronta": "83641b6e498b4dccffda0880d935c1a3f67dc462dcf409cc26e995850c5281ef",
-   "revisione": 1,
-   "generata_il": "2026-12-09T16:02:43+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "7b66fe3edc61eb4e830393461191db71e07f274043b7186d1281f1de0040ed1e",
+   "revisione": 2,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
      "data": "2026-12-09T16:02:43+01:00",
      "impronta": "83641b6e498b4dcc",
      "motivo": "prima generazione"
+    },
+    {
+     "revisione": 2,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "7b66fe3edc61eb4e",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-appello-lavoro": {
    "id": "ist-appello-lavoro",
@@ -11178,7 +11196,7 @@
        "etichetta": "Disciplina futura (testo unico della giustizia tributaria)"
       },
       {
-       "testo": "Dal 1° gennaio 2027 la disciplina dell'art. 53 d.lgs. 546/1992 è ripresa dall'art. 107 d.lgs. 175/2024 (testo unico della giustizia tributaria) («Termine per appellare»); fino ad allora si applica il d.lgs. 546/1992.",
+       "testo": "Dal 1° gennaio 2027 la disciplina dell'art. 53 d.lgs. 546/1992 è ripresa dall'art. 107 d.lgs. 175/2024 (testo unico della giustizia tributaria) («Forma dell'appello»); fino ad allora si applica il d.lgs. 546/1992.",
        "fonti": [
         {
          "applicabile_dal": "01/01/2027",
@@ -11201,7 +11219,7 @@
          "tipo": "norma",
          "chiave": "dlgs175:107",
          "citazione": "art. 107 d.lgs. 175/2024 (testo unico della giustizia tributaria)",
-         "rubrica": "Termine per appellare",
+         "rubrica": "Forma dell'appello",
          "comma": "",
          "ancora": "del decreto legislativo n. 546 del 1992",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art107",
@@ -11326,7 +11344,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "f1ebbf5161663be7"
+         "versione": "3a55fe1b01f68da9"
         },
         {
          "tipo": "norma",
@@ -11589,7 +11607,7 @@
      "tipo": "norma",
      "chiave": "dlgs175:107",
      "citazione": "art. 107 d.lgs. 175/2024 (testo unico della giustizia tributaria)",
-     "rubrica": "Termine per appellare",
+     "rubrica": "Forma dell'appello",
      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art107",
      "aggiornamento": "24/11/2026",
      "origine": "istantanea dell'archivio",
@@ -11622,7 +11640,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "f1ebbf5161663be7"
+     "versione": "3a55fe1b01f68da9"
     },
     {
      "tipo": "norma",
@@ -11705,15 +11723,16 @@
     "norma:dlgs175:105": "063848e8fc90c28b",
     "norma:dlgs175:107": "98740030ffdb4afd",
     "norma:dlgs546:52": "5450f57114a3364b",
-    "norma:dlgs546:38": "f1ebbf5161663be7",
+    "norma:dlgs546:38": "3a55fe1b01f68da9",
     "norma:cpc:327": "3e877539f1fa0e9a",
     "pronuncia:Corte di Cassazione — civile|27904/2026": "8d9843d3ff36f5c3",
     "pronuncia:Corte di Cassazione — civile|29351/2026": "dbe2cd2b5ced5ba8"
    },
-   "impronta": "3e17d22adb47c4cc56c37783b82f6f008f5cbfe0a1c3c83e4afdc5e22d147229",
-   "revisione": 10,
-   "generata_il": "2026-11-26T05:54:31+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "f358b6632abe4785dbecd743bfe54fbacd3c4e0cef82416318f8c222b480643f",
+   "revisione": 11,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -11774,9 +11793,14 @@
      "data": "2026-11-26T05:54:31+01:00",
      "impronta": "3e17d22adb47c4cc",
      "motivo": "fonti cambiate: pronuncia:Corte di Cassazione — civile|27904/2026, pronuncia:Corte di Cassazione — civile|29351/2026"
+    },
+    {
+     "revisione": 11,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "f358b6632abe4785",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-atp": {
    "id": "ist-atp",
@@ -14421,7 +14445,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "4144b4ba08129e6d"
+         "versione": "04df0f1185852071"
         },
         {
          "tipo": "norma",
@@ -14737,7 +14761,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "4144b4ba08129e6d"
+     "versione": "04df0f1185852071"
     },
     {
      "tipo": "norma",
@@ -14821,14 +14845,15 @@
     "norma:cc:484": "a7feb73017c418ba",
     "norma:cc:485": "e9995b00ed463c54",
     "norma:cc:487": "f2fdb7b69916674e",
-    "norma:cc:519": "4144b4ba08129e6d",
+    "norma:cc:519": "04df0f1185852071",
     "norma:cc:480": "1512d31b2d9be96a",
     "norma:cc:471": "1ec65defd6479d91"
    },
-   "impronta": "fac494e97c8b5edd00e2299ff9d22f2fc3d6e435bb7f790b89d52512f04f6531",
-   "revisione": 14,
-   "generata_il": "2026-11-28T18:06:14+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "44954b3940ffa23726e1446786e3ebe98ca7f6d742289e49e9e60a7f3ed31ebc",
+   "revisione": 15,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -14913,9 +14938,14 @@
      "data": "2026-11-28T18:06:14+01:00",
      "impronta": "fac494e97c8b5edd",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 15,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "44954b3940ffa237",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-canone-nero": {
    "id": "ist-canone-nero",
@@ -15241,7 +15271,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "2a98b667c3d09a22"
+         "versione": "44cc434e88d62a80"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -15690,7 +15720,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "2a98b667c3d09a22"
+     "versione": "44cc434e88d62a80"
     },
     {
      "tipo": "norma",
@@ -15850,7 +15880,7 @@
     "norma:cc:2938": "32b6891035863c22",
     "norma:cpc:112": "c96e9319aa0379db",
     "norma:cc:2934": "2ee6bf29315198c9",
-    "norma:cc:2948": "2a98b667c3d09a22",
+    "norma:cc:2948": "44cc434e88d62a80",
     "norma:cc:2935": "2f938970c298cd9b",
     "norma:cc:2943": "0bc42deb2daabefc",
     "norma:cc:2969": "e37c9a7a4052dc35",
@@ -15859,17 +15889,12 @@
     "norma:cpc:115": "8874c35c61f6d6de",
     "norma:cpc:116": "37ef8c82fd389102"
    },
-   "impronta": "ae8886cb1d49edd56ecf072d8e4616884222928232ba903cc447c403c7b6a30a",
-   "revisione": 21,
-   "generata_il": "2026-11-26T15:16:09+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "d4a594d4b06643ac7abb184fffe0f71aac2bc477456a2106d92bc9cf802fd4c2",
+   "revisione": 22,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
-    {
-     "revisione": 2,
-     "data": "2026-11-24T01:07:27+01:00",
-     "impronta": "dc92cdafe88e9796",
-     "motivo": "contenuto delle regole cambiato con le stesse fonti"
-    },
     {
      "revisione": 3,
      "data": "2026-11-24T01:12:08+01:00",
@@ -15983,9 +16008,14 @@
      "data": "2026-11-26T15:16:09+01:00",
      "impronta": "ae8886cb1d49edd5",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 22,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "d4a594d4b06643ac",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-caparra": {
    "id": "ist-caparra",
@@ -17621,7 +17651,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "2a98b667c3d09a22"
+         "versione": "44cc434e88d62a80"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -17665,7 +17695,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "2a98b667c3d09a22"
+         "versione": "44cc434e88d62a80"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -18208,7 +18238,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "2a98b667c3d09a22"
+     "versione": "44cc434e88d62a80"
     },
     {
      "tipo": "norma",
@@ -18439,7 +18469,7 @@
     "norma:cpc:420": "288cd4959fa66d5c",
     "norma:cpc:37": "f1bb0e5c6533e2d4",
     "norma:rd1611:11": "acb9a3053a3dc4b5",
-    "norma:cc:2948": "2a98b667c3d09a22",
+    "norma:cc:2948": "44cc434e88d62a80",
     "norma:l742:3": "261cf56a55f7c3a2",
     "norma:cpc:413": "f3a69b5c4f2b6203",
     "norma:cpc:414": "0e10ab5081c2b964",
@@ -18454,17 +18484,12 @@
     "prassi:Agenzia delle Entrate|Circolare 14/2023": "faa02aedc348e448",
     "prassi:Agenzia delle Entrate|Circolare 7/2021": "6e3db7439cf213ee"
    },
-   "impronta": "80a4c7b87a3cdb3973ca20d35768d4dcc14c8633373237d0069fa191e2b6fec8",
-   "revisione": 24,
-   "generata_il": "2026-11-26T10:53:45+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "13b973b258547c9c1a9a770e805f4c301e6aa2af6b114778e9b64b5c7ddef597",
+   "revisione": 25,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
-    {
-     "revisione": 5,
-     "data": "2026-11-24T04:26:46+01:00",
-     "impronta": "007bc4347c90e5bf",
-     "motivo": "contenuto delle regole cambiato con le stesse fonti"
-    },
     {
      "revisione": 6,
      "data": "2026-11-24T04:27:27+01:00",
@@ -18578,9 +18603,14 @@
      "data": "2026-11-26T10:53:45+01:00",
      "impronta": "80a4c7b87a3cdb39",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 25,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "13b973b258547c9c",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-cassazione-civile": {
    "id": "ist-cassazione-civile",
@@ -18873,7 +18903,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "a8a512cd9b78ba36"
+         "versione": "26b0c8f1c7896b7c"
         },
         {
          "tipo": "norma",
@@ -18932,7 +18962,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "a8a512cd9b78ba36"
+         "versione": "26b0c8f1c7896b7c"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -19233,7 +19263,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "a8a512cd9b78ba36",
+     "versione": "26b0c8f1c7896b7c",
      "stato_biblioteca": "vigente"
     },
     {
@@ -19373,7 +19403,7 @@
     "norma:cpc:360": "cbf080d9733b408b",
     "norma:cpc:365": "ba2bf7fd3900b848",
     "norma:cpc:366": "b5172ef4a6f56383",
-    "norma:cpc:325": "a8a512cd9b78ba36",
+    "norma:cpc:325": "26b0c8f1c7896b7c",
     "norma:cpc:327": "3e877539f1fa0e9a",
     "norma:cpc:380bis": "fefd87d6d35f62ba",
     "norma:l742:1": "d2f33fde36c6cab2",
@@ -19381,10 +19411,11 @@
     "pronuncia:Corte costituzionale|13/2022": "cc1:d708a568bfff",
     "pronuncia:Corte di Cassazione — civile|29351/2026": "dbe2cd2b5ced5ba8"
    },
-   "impronta": "343dd92a86f959ec089ef0e7476688c071639283855aa0a8eebc46ddfe261dff",
-   "revisione": 16,
-   "generata_il": "2026-11-28T18:06:14+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "9735cb7cd4b86e104eb3d5b2d872fedcb6dab595ab3742d558da2e9e91b01982",
+   "revisione": 17,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -19481,9 +19512,14 @@
      "data": "2026-11-28T18:06:14+01:00",
      "impronta": "343dd92a86f959ec",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 17,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "9735cb7cd4b86e10",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-cassazione-penale": {
    "id": "ist-cassazione-penale",
@@ -122826,7 +122862,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "cedfd1c0e3506f94"
+         "versione": "cc57e2c2d4f09d13"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -123758,7 +123794,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "cedfd1c0e3506f94"
+     "versione": "cc57e2c2d4f09d13"
     },
     {
      "tipo": "norma",
@@ -124069,7 +124105,7 @@
     "norma:cc:1496": "9917257502e6b28b",
     "norma:cc:1497": "8772bc620240e628",
     "norma:dlgs206:133": "6f6c72b871a2e608",
-    "norma:dlgs206:135": "cedfd1c0e3506f94",
+    "norma:dlgs206:135": "cc57e2c2d4f09d13",
     "norma:cpc:12": "1bd86e47e95380d1",
     "norma:cpc:7": "478fa694a3a229b4",
     "norma:cpc:9": "3513c78f4e954cde",
@@ -124088,10 +124124,11 @@
     "pronuncia:Corte di Cassazione — civile|25139/2026": "dbf9f0cc2eb83a3a",
     "pronuncia:Corte di Cassazione — civile|15632/2026": "30504ead3de79e84"
    },
-   "impronta": "f70196136ccaa3d1e54d0cedc39515630ed85c6317aca7507d62abc66259dc11",
-   "revisione": 14,
-   "generata_il": "2026-11-28T18:54:30+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "9caa8b3b9ab0dbbf4d5ca89473d0758bf0b86f9731c4cf2951b90575c931e36f",
+   "revisione": 15,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -124176,9 +124213,14 @@
      "data": "2026-11-28T18:54:30+01:00",
      "impronta": "f70196136ccaa3d1",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 15,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "9caa8b3b9ab0dbbf",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-cc-obbligazioni-in-generale-disposizioni-preliminari": {
    "id": "ist-cc-obbligazioni-in-generale-disposizioni-preliminari",
@@ -136235,7 +136277,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "2a98b667c3d09a22"
+         "versione": "44cc434e88d62a80"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -136327,7 +136369,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "2a98b667c3d09a22"
+         "versione": "44cc434e88d62a80"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -136475,7 +136517,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "2a98b667c3d09a22",
+     "versione": "44cc434e88d62a80",
      "stato_biblioteca": "vigente"
     },
     {
@@ -136631,7 +136673,7 @@
    "errori_segnalati": [],
    "dipendenze": {
     "norma:cc:2947": "f792d4d582c83466",
-    "norma:cc:2948": "2a98b667c3d09a22",
+    "norma:cc:2948": "44cc434e88d62a80",
     "norma:cc:2949": "4ce0de036e914aa4",
     "norma:cc:2950": "051aaaca621eddf7",
     "norma:cc:2951": "184e4863846cf2eb",
@@ -136641,10 +136683,11 @@
     "pronuncia:Corte costituzionale|365/1995": "cc1:9920a99c45aa",
     "prassi:INPS|Circolare 70/2023": "fa1b6efe16d11a4c"
    },
-   "impronta": "60e57956518de56983749e68a0288d8c8795fcf34c4c8e3142d55e8c0e5e86d9",
-   "revisione": 11,
-   "generata_il": "2026-11-26T10:59:31+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "e16763d5e4c157aec1cd1b15b1ee70984d98a77457d745ebbdd4097c243b502a",
+   "revisione": 12,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -136711,9 +136754,14 @@
      "data": "2026-11-26T10:59:31+01:00",
      "impronta": "60e57956518de569",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 12,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "e16763d5e4c157ae",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-cc-prescrizioni-presuntive": {
    "id": "ist-cc-prescrizioni-presuntive",
@@ -136914,7 +136962,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "2a98b667c3d09a22"
+         "versione": "44cc434e88d62a80"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -137096,7 +137144,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "2a98b667c3d09a22"
+     "versione": "44cc434e88d62a80"
     },
     {
      "tipo": "pronuncia",
@@ -137173,13 +137221,14 @@
     "norma:cc:2959": "32fabccc905d7cd8",
     "norma:cc:2960": "8244ef293502b268",
     "norma:cc:2961": "120a852f93059d50",
-    "norma:cc:2948": "2a98b667c3d09a22",
+    "norma:cc:2948": "44cc434e88d62a80",
     "pronuncia:Corte di Cassazione — civile|29530/2026": "2c19edfc49731c99"
    },
-   "impronta": "e939a4c8c551d67c8290b294c67cf915d7d7a7aea0a056563ac0dbe0454796f3",
-   "revisione": 12,
-   "generata_il": "2026-11-28T18:06:14+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "c81e353b64f0bb8b625999c545a4fb0a3f14689df4549574e1edde483c55bc15",
+   "revisione": 13,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -137252,9 +137301,14 @@
      "data": "2026-11-28T18:06:14+01:00",
      "impronta": "e939a4c8c551d67c",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 13,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "c81e353b64f0bb8b",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-cc-presunzione-di-paternita": {
    "id": "ist-cc-presunzione-di-paternita",
@@ -157685,7 +157739,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "4144b4ba08129e6d"
+         "versione": "04df0f1185852071"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -157934,7 +157988,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "4144b4ba08129e6d",
+     "versione": "04df0f1185852071",
      "stato_biblioteca": "vigente"
     },
     {
@@ -158129,7 +158183,7 @@
    "stato_verifica": "lacune",
    "errori_segnalati": [],
    "dipendenze": {
-    "norma:cc:519": "4144b4ba08129e6d",
+    "norma:cc:519": "04df0f1185852071",
     "norma:cc:520": "c7f0493ee3648e7e",
     "norma:cc:521": "35d8c247f327afee",
     "norma:cc:522": "bd57165c58a43202",
@@ -158142,10 +158196,11 @@
     "pronuncia:Corte di Cassazione — civile|29678/2026": "4cdcde24d589ef26",
     "pronuncia:Corte di Cassazione — civile|18652/2026": "e377aa889a2ba7a1"
    },
-   "impronta": "6fb187ea131ecb42ef6fac296854c65781eefea8bfaf6324907c0fef3f864001",
-   "revisione": 9,
-   "generata_il": "2026-11-28T18:06:14+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "179acc13cfe015532f25a9be5e102cab22010550cbf8e87afae0f5027bdda364",
+   "revisione": 10,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -158200,9 +158255,14 @@
      "data": "2026-11-28T18:06:14+01:00",
      "impronta": "6fb187ea131ecb42",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 10,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "179acc13cfe01553",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-cc-riproduzioni-meccaniche": {
    "id": "ist-cc-riproduzioni-meccaniche",
@@ -232693,7 +232753,7 @@
        "etichetta": "Competenza dalla pena scritta nell'articolo"
       },
       {
-       "testo": "art. 571 c.p., fatto base («e' punito, se dal fatto deriva il pericolo di una malattia nel corpo o nella mente, con la reclusione fino a sei mesi»): pena massima: reclusione fino a sei mesi, non superiore nel massimo a quattro anni → artt. 6, 33-ter, comma 2, e 550, comma 1, c.p.p. → tribunale in composizione monocratica; citazione diretta: sì.",
+       "testo": "art. 571 c.p., fatto base («è punito, se dal fatto deriva il pericolo di una malattia nel corpo o nella mente, con la reclusione fino a sei mesi»): pena massima: reclusione fino a sei mesi, non superiore nel massimo a quattro anni → artt. 6, 33-ter, comma 2, e 550, comma 1, c.p.p. → tribunale in composizione monocratica; citazione diretta: sì.",
        "fonti": [
         {
          "tipo": "norma",
@@ -232701,14 +232761,14 @@
          "citazione": "art. 571 c.p.",
          "rubrica": "Abuso dei mezzi di correzione o di disciplina",
          "comma": "",
-         "ancora": "e' punito, se dal fatto deriva il pericolo di una malattia nel corpo o nella mente, con la reclusione fino a sei mesi",
+         "ancora": "è punito, se dal fatto deriva il pericolo di una malattia nel corpo o nella mente, con la reclusione fino a sei mesi",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art571",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "cd470381347295d4"
+         "versione": "c377449e6e5707cf"
         },
         {
          "tipo": "norma",
@@ -233107,7 +233167,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "cd470381347295d4",
+     "versione": "c377449e6e5707cf",
      "stato_biblioteca": "vigente"
     },
     {
@@ -233393,7 +233453,7 @@
     "norma:cp:570": "96f34330a280c2c4",
     "norma:cp:570bis": "e6ab91f7dff195f0",
     "norma:cp:570ter": "2ca6dab034ddf387",
-    "norma:cp:571": "cd470381347295d4",
+    "norma:cp:571": "c377449e6e5707cf",
     "norma:cp:572": "96965ef055c02c87",
     "norma:cp:572bis": "ae75ec3bf9246311",
     "norma:cp:573": "699175a3fb4daf43",
@@ -233413,10 +233473,11 @@
     "pronuncia:Corte di Cassazione — penale|19922/2026": "482dbcd4caf889bd",
     "pronuncia:Corte costituzionale|7/2026": "cc1:01f8e20f1ac5"
    },
-   "impronta": "2afdfe230077044fde28f18b3a6039a60486cfcf0f44374d86365daed1e71249",
-   "revisione": 15,
-   "generata_il": "2026-11-28T18:47:17+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "e547a425509a9a1f96fb4f8448ce13eadfeeed1e84b1acaa9abbb72c4351288b",
+   "revisione": 16,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -233507,9 +233568,14 @@
      "data": "2026-11-28T18:47:17+01:00",
      "impronta": "2afdfe230077044f",
      "motivo": "fonti cambiate: norma:cp:56, norma:cpp:33bis"
+    },
+    {
+     "revisione": 16,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "e547a425509a9a1f",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-cp-delitti-contro-l-attivita-giudiziaria": {
    "id": "ist-cp-delitti-contro-l-attivita-giudiziaria",
@@ -235974,14 +236040,14 @@
          "citazione": "art. 385 c.p.",
          "rubrica": "Evasione",
          "comma": "",
-         "ancora": "anni se il colpevole commette il fatto usando violenza o minaccia verso le persone, ovvero mediante effrazione; ed e' da tre a",
+         "ancora": "anni se il colpevole commette il fatto usando violenza o minaccia verso le persone, ovvero mediante effrazione; ed è da tre a",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art385",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "9ccb11d0ff8814d5"
+         "versione": "bf3dfcd27faa4d5b"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -235997,14 +236063,14 @@
          "citazione": "art. 385 c.p.",
          "rubrica": "Evasione",
          "comma": "",
-         "ancora": "Quando l'evaso si costituisce in carcere prima della condanna, la pena e' diminuita",
+         "ancora": "Quando l'evaso si costituisce in carcere prima della condanna, la pena è diminuita",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art385",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "9ccb11d0ff8814d5"
+         "versione": "bf3dfcd27faa4d5b"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -236999,7 +237065,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "9ccb11d0ff8814d5",
+     "versione": "bf3dfcd27faa4d5b",
      "stato_biblioteca": "vigente"
     },
     {
@@ -237332,7 +237398,7 @@
    "stato_verifica": "lacune",
    "errori_segnalati": [],
    "dipendenze": {
-    "norma:cp:385": "9ccb11d0ff8814d5",
+    "norma:cp:385": "bf3dfcd27faa4d5b",
     "norma:cp:386": "6d03396ed4fe95c5",
     "norma:cp:387": "613d0c83e3b9d57b",
     "norma:cp:387bis": "ba5b3c46e40f0dab",
@@ -237355,10 +237421,11 @@
     "norma:cp:56": "4229589bd70f366d",
     "norma:cpp:33bis": "04b875a9eb484889"
    },
-   "impronta": "5f7af2fa9405e2b58e1cc815420ecd389942ab92711aaecf2749aa3f1d5f25c8",
-   "revisione": 17,
-   "generata_il": "2026-11-28T18:47:17+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "aab168ef1fe02d91e85f0e39fe3284fa0cf5e9e3728a0d33fd1576bdd0537980",
+   "revisione": 18,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -237461,9 +237528,14 @@
      "data": "2026-11-28T18:47:17+01:00",
      "impronta": "5f7af2fa9405e2b5",
      "motivo": "fonti cambiate: norma:cp:56, norma:cpp:33bis"
+    },
+    {
+     "revisione": 18,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "aab168ef1fe02d91",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-cp-delitti-contro-l-economia-pubblica": {
    "id": "ist-cp-delitti-contro-l-economia-pubblica",
@@ -256322,7 +256394,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "9a2235f389722157",
+     "versione": "d3688973c86d22b7",
      "stato_biblioteca": "vigente"
     },
     {
@@ -256839,7 +256911,7 @@
     "norma:cp:314bis": "dcb6b7f2feacfae2",
     "norma:cp:316": "13a2c36465e721fa",
     "norma:cp:316bis": "47e9f4084cd3936d",
-    "norma:cp:316ter": "9a2235f389722157",
+    "norma:cp:316ter": "d3688973c86d22b7",
     "norma:cp:317": "0b756f41ba80576c",
     "norma:cp:317bis": "a87d421c99916bf4",
     "norma:cp:318": "9cea2d7784b06853",
@@ -256876,10 +256948,11 @@
     "pronuncia:Corte di Cassazione — penale|37732/2026": "2f8a1deef7565c08",
     "pronuncia:Corte di Cassazione — penale|37985/2026": "921f4b7eb356b0ff"
    },
-   "impronta": "2fbb70295d1b8a131db0434a46e9f3cb7338582876dc41df201f000f00969d2b",
-   "revisione": 16,
-   "generata_il": "2026-11-28T18:47:17+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "8105fdbe10493697cd9cb849097fbfff1ea03898568c529534ccbd9b5fa31993",
+   "revisione": 17,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -256976,9 +257049,14 @@
      "data": "2026-11-28T18:47:17+01:00",
      "impronta": "2fbb70295d1b8a13",
      "motivo": "fonti cambiate: norma:cp:56"
+    },
+    {
+     "revisione": 17,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "8105fdbe10493697",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-cp-delitti-di-comune-pericolo-mediante-frode": {
    "id": "ist-cp-delitti-di-comune-pericolo-mediante-frode",
@@ -263068,14 +263146,14 @@
          "citazione": "art. 385 c.p.",
          "rubrica": "Evasione",
          "comma": "",
-         "ancora": "anni se il colpevole commette il fatto usando violenza o minaccia verso le persone, ovvero mediante effrazione; ed e' da tre a",
+         "ancora": "anni se il colpevole commette il fatto usando violenza o minaccia verso le persone, ovvero mediante effrazione; ed è da tre a",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art385",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "9ccb11d0ff8814d5"
+         "versione": "bf3dfcd27faa4d5b"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -263091,14 +263169,14 @@
          "citazione": "art. 385 c.p.",
          "rubrica": "Evasione",
          "comma": "",
-         "ancora": "Quando l'evaso si costituisce in carcere prima della condanna, la pena e' diminuita",
+         "ancora": "Quando l'evaso si costituisce in carcere prima della condanna, la pena è diminuita",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art385",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "9ccb11d0ff8814d5"
+         "versione": "bf3dfcd27faa4d5b"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -263229,7 +263307,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "9ccb11d0ff8814d5",
+     "versione": "bf3dfcd27faa4d5b",
      "stato_biblioteca": "vigente"
     },
     {
@@ -263324,15 +263402,16 @@
    "stato_verifica": "lacune",
    "errori_segnalati": [],
    "dipendenze": {
-    "norma:cp:385": "9ccb11d0ff8814d5",
+    "norma:cp:385": "bf3dfcd27faa4d5b",
     "norma:cp:185": "b7c0af0a619561d4",
     "norma:cpp:74": "71863bccd2fd8eeb",
     "norma:cpp:550": "885fa4c346379d04"
    },
-   "impronta": "c7b16e2d681fa84a87f128a321858a24f3beca4c220308e405e82bbdc7dcab56",
-   "revisione": 9,
-   "generata_il": "2026-11-28T13:09:09+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "bf206403d87cc0f49aaa504b6014ac0d26f01449a0be82796a3760cf4872d8e9",
+   "revisione": 10,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -263387,9 +263466,14 @@
      "data": "2026-11-28T13:09:09+01:00",
      "impronta": "c7b16e2d681fa84a",
      "motivo": "fonti cambiate: norma:cpp:550"
+    },
+    {
+     "revisione": 10,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "bf206403d87cc0f4",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-cp-falsa-attestazione-o-dichiarazione-a-un-pubblico-ufficiale-sulla-id": {
    "id": "ist-cp-falsa-attestazione-o-dichiarazione-a-un-pubblico-ufficiale-sulla-id",
@@ -270478,14 +270562,14 @@
          "citazione": "art. 316-ter c.p.",
          "rubrica": "Indebita percezione di erogazioni pubbliche",
          "comma": "",
-         "ancora": "Salvo che il fatto costituisca il reato previsto dall'articolo 640-bis, chiunque mediante l'utilizzo o la presentazione di dichiarazioni o di documenti falsi o attestanti cose non vere, ovvero mediante l'omissione di informazioni dovute, consegue indebitamente, per se' o per altri, contributi",
+         "ancora": "Salvo che il fatto costituisca il reato previsto dall'articolo 640-bis, chiunque mediante l'utilizzo o la presentazione di dichiarazioni o di documenti falsi o attestanti cose non vere, ovvero mediante l'omissione di informazioni dovute, consegue indebitamente, per sé o per altri, contributi",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art316ter",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "9a2235f389722157"
+         "versione": "d3688973c86d22b7"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -270501,14 +270585,14 @@
          "citazione": "art. 316-ter c.p.",
          "rubrica": "Indebita percezione di erogazioni pubbliche",
          "comma": "",
-         "ancora": "La pena e' della reclusione da uno a quattro anni se il fatto e' commesso da un pubblico ufficiale o da un incaricato di un pubblico servizio con abuso della sua qualita' o dei suoi poteri",
+         "ancora": "La pena è della reclusione da uno a quattro anni se il fatto è commesso da un pubblico ufficiale o da un incaricato di un pubblico servizio con abuso della sua qualità o dei suoi poteri",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art316ter",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "9a2235f389722157"
+         "versione": "d3688973c86d22b7"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -270524,14 +270608,14 @@
          "citazione": "art. 316-ter c.p.",
          "rubrica": "Indebita percezione di erogazioni pubbliche",
          "comma": "",
-         "ancora": "La pena e' della reclusione da sei mesi a quattro anni se il fatto offende gli interessi finanziari dell'Unione europea e il danno o il profitto sono superiori a euro 100.000",
+         "ancora": "La pena è della reclusione da sei mesi a quattro anni se il fatto offende gli interessi finanziari dell'Unione europea e il danno o il profitto sono superiori a euro 100.000",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art316ter",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "9a2235f389722157"
+         "versione": "d3688973c86d22b7"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -270547,14 +270631,14 @@
          "citazione": "art. 316-ter c.p.",
          "rubrica": "Indebita percezione di erogazioni pubbliche",
          "comma": "",
-         "ancora": "Quando la somma indebitamente percepita e' pari o inferiore a lire sette milioni settecentoquarantacinquemila si applica soltanto la sanzione amministrativa del pagamento di una somma di denaro da dieci a cinquanta milioni di lire",
+         "ancora": "Quando la somma indebitamente percepita è pari o inferiore a lire sette milioni settecentoquarantacinquemila si applica soltanto la sanzione amministrativa del pagamento di una somma di denaro da dieci a cinquanta milioni di lire",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art316ter",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "9a2235f389722157"
+         "versione": "d3688973c86d22b7"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -270738,7 +270822,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "9a2235f389722157",
+     "versione": "d3688973c86d22b7",
      "stato_biblioteca": "vigente"
     },
     {
@@ -270860,17 +270944,18 @@
    "stato_verifica": "lacune",
    "errori_segnalati": [],
    "dipendenze": {
-    "norma:cp:316ter": "9a2235f389722157",
+    "norma:cp:316ter": "d3688973c86d22b7",
     "norma:cp:185": "b7c0af0a619561d4",
     "norma:cpp:74": "71863bccd2fd8eeb",
     "norma:cpp:33bis": "04b875a9eb484889",
     "norma:cpp:4": "1ec8325e464af2d2",
     "norma:cp:56": "4229589bd70f366d"
    },
-   "impronta": "458d072ce4bf98f42ef0a07c8e56635e7bc5c37e1eb4b85e76a886d305102cf0",
-   "revisione": 13,
-   "generata_il": "2026-11-28T18:47:17+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "6393e7a9e7a946423076481f765ca9ecc83af4c0f6c64c630f6bab0df3772b4a",
+   "revisione": 14,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -270949,9 +271034,14 @@
      "data": "2026-11-28T18:47:17+01:00",
      "impronta": "458d072ce4bf98f4",
      "motivo": "fonti cambiate: norma:cp:56"
+    },
+    {
+     "revisione": 14,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "6393e7a9e7a94642",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-cp-indebito-utilizzo-e-falsificazione-di-strumenti-di-pagamento-divers": {
    "id": "ist-cp-indebito-utilizzo-e-falsificazione-di-strumenti-di-pagamento-divers",
@@ -323158,7 +323248,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "a8a512cd9b78ba36"
+         "versione": "26b0c8f1c7896b7c"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -323181,7 +323271,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "a8a512cd9b78ba36"
+         "versione": "26b0c8f1c7896b7c"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -323383,7 +323473,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "a8a512cd9b78ba36",
+     "versione": "26b0c8f1c7896b7c",
      "stato_biblioteca": "vigente"
     },
     {
@@ -323695,7 +323785,7 @@
    "dipendenze": {
     "norma:cpc:323": "fefefaa31ad85cc6",
     "norma:cpc:324": "5105899fcdcefe48",
-    "norma:cpc:325": "a8a512cd9b78ba36",
+    "norma:cpc:325": "26b0c8f1c7896b7c",
     "norma:cpc:326": "358eb8a805aa88ab",
     "norma:cpc:327": "3e877539f1fa0e9a",
     "norma:cpc:328": "b9072842d3cdbbf6",
@@ -323715,10 +323805,11 @@
     "pronuncia:Corte di Cassazione — civile|29351/2026": "dbe2cd2b5ced5ba8",
     "pronuncia:Corte costituzionale|41/1986": "cc1:cdbf306f3035"
    },
-   "impronta": "9702fabcd7cc19d3a63ab51c17766c124573432a89c08bcac924c9b31c26460a",
-   "revisione": 10,
-   "generata_il": "2026-11-28T18:06:14+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "afb026a434aed7ae5615e94ad830ee8db12a4e74fcce241e15877bde19e50d7c",
+   "revisione": 11,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -323779,9 +323870,14 @@
      "data": "2026-11-28T18:06:14+01:00",
      "impronta": "9702fabcd7cc19d3",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 11,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "afb026a434aed7ae",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-cpc-impugnazioni-procedimento": {
    "id": "ist-cpc-impugnazioni-procedimento",
@@ -341695,7 +341791,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "ef6c6dfb4ad047de"
+         "versione": "d698f45eab654ca1"
         }
        ],
        "verifica": "dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione)",
@@ -341865,7 +341961,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "736050f30d4d71ef"
+         "versione": "d052665f98b468be"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -342008,7 +342104,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "3798af16206abf88"
+         "versione": "31922aca57f21b38"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -342031,7 +342127,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "3798af16206abf88"
+         "versione": "31922aca57f21b38"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -342247,7 +342343,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "3798af16206abf88",
+     "versione": "31922aca57f21b38",
      "stato_biblioteca": "vigente"
     },
     {
@@ -342317,7 +342413,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "736050f30d4d71ef",
+     "versione": "d052665f98b468be",
      "stato_biblioteca": "vigente"
     },
     {
@@ -342429,7 +342525,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "ef6c6dfb4ad047de",
+     "versione": "d698f45eab654ca1",
      "stato_biblioteca": "vigente"
     },
     {
@@ -342608,12 +342704,12 @@
     "norma:cpc:634": "1c95e3d4a35eafef",
     "norma:cpc:635": "6929deccc6366741",
     "norma:cpc:636": "3a91536eb356aed5",
-    "norma:cpc:637": "3798af16206abf88",
+    "norma:cpc:637": "31922aca57f21b38",
     "norma:cpc:638": "b763c8e016bb356a",
     "norma:cpc:639": "924826e179e3b09b",
     "norma:cpc:640": "cc8485c4bdfdc00a",
     "norma:cpc:641": "257353832d5720c4",
-    "norma:cpc:642": "736050f30d4d71ef",
+    "norma:cpc:642": "d052665f98b468be",
     "norma:cpc:643": "1d9a826da0acbd24",
     "norma:cpc:644": "5e162b8609e86369",
     "norma:cpc:645": "7ef93b76460dece9",
@@ -342621,7 +342717,7 @@
     "norma:cpc:647": "7080c3effadf1185",
     "norma:cpc:648": "1f562281b531456d",
     "norma:cpc:649": "b030b5e8f30a3e16",
-    "norma:cpc:650": "ef6c6dfb4ad047de",
+    "norma:cpc:650": "d698f45eab654ca1",
     "norma:cpc:652": "75fd44a13f17bc9e",
     "norma:cpc:653": "f10c221d13edf650",
     "norma:cpc:654": "16329159cd532016",
@@ -342633,10 +342729,11 @@
     "pronuncia:Corte di Cassazione — civile|24031/2026": "c814fd6235ccf4a7",
     "prassi:Agenzia delle Entrate|Circolare 2/2025": "7a85dcc103416b24"
    },
-   "impronta": "9ff692d4a711504979b702f4442215060107a49d4a4922a9be8f5e6385e8d144",
-   "revisione": 15,
-   "generata_il": "2026-11-28T18:06:14+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "9fb527765f377f458a859da3a4db4031d07943ded10f6a3b85a7e8d241b1841e",
+   "revisione": 16,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -342727,9 +342824,14 @@
      "data": "2026-11-28T18:06:14+01:00",
      "impronta": "9ff692d4a7115049",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 16,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "9fb527765f377f45",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-cpc-procedimento-davanti-al-giudice-di-pace": {
    "id": "ist-cpc-procedimento-davanti-al-giudice-di-pace",
@@ -355661,7 +355763,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "977c41c096aa7888"
+         "versione": "9600da7ca19e7822"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -355684,7 +355786,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "977c41c096aa7888"
+         "versione": "9600da7ca19e7822"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -355952,7 +356054,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "977c41c096aa7888",
+     "versione": "9600da7ca19e7822",
      "stato_biblioteca": "vigente"
     },
     {
@@ -356050,16 +356152,17 @@
     "norma:cpc:152": "b3abfa7bf39b8e9f",
     "norma:cpc:153": "4246adfe0e97b15f",
     "norma:cpc:154": "cc8abf6bf299e27d",
-    "norma:cpc:155": "977c41c096aa7888",
+    "norma:cpc:155": "9600da7ca19e7822",
     "pronuncia:Corte di Cassazione — civile|29677/2026": "dc6a253779f49586",
     "pronuncia:Corte di Cassazione — civile|29292/2026": "bc3fa868a4739b08",
     "pronuncia:Corte costituzionale|75/2019": "cc1:53780ec3a1d4",
     "pronuncia:Corte costituzionale|85/2012": "cc1:21ce359f3555"
    },
-   "impronta": "10cb950533c488d1f380105c23afeabf140b7af9b9a3c11bb189ee37118772a7",
-   "revisione": 8,
-   "generata_il": "2026-11-26T10:59:31+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "1d9d59a7122eac7a3e42e49dd7c922ce16fb86ef4aafbe5804f3b45c7ce0a455",
+   "revisione": 9,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -356108,9 +356211,14 @@
      "data": "2026-11-26T10:59:31+01:00",
      "impronta": "10cb950533c488d1",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 9,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "1d9d59a7122eac7a",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-cpc-trattazione-della-causa": {
    "id": "ist-cpc-trattazione-della-causa",
@@ -386398,7 +386506,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "4126aedfdd933ec5"
+         "versione": "2f9b1b376b0f41d5"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -386437,14 +386545,14 @@
          "citazione": "art. 289 c.p.p.",
          "rubrica": "Sospensione dall'esercizio di un pubblico ufficio o servizio",
          "comma": "",
-         "ancora": "Con il provvedimento che dispone la sospensione dall'esercizio di un pubblico ufficio o servizio, il giudice interdice temporaneamente all'imputato, in tutto o in parte, le attivita' a essi inerenti",
+         "ancora": "Con il provvedimento che dispone la sospensione dall'esercizio di un pubblico ufficio o servizio, il giudice interdice temporaneamente all'imputato, in tutto o in parte, le attività a essi inerenti",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art289",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "f9672701e3ea2b32"
+         "versione": "2eefe73e8e991c7c"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -386460,14 +386568,14 @@
          "citazione": "art. 289 c.p.p.",
          "rubrica": "Sospensione dall'esercizio di un pubblico ufficio o servizio",
          "comma": "",
-         "ancora": "Se la sospensione dall'esercizio di un pubblico ufficio o servizio e' disposta dal giudice in luogo di una misura coercitiva richiesta dal pubblico ministero, l'interrogatorio ha luogo nei termini di cui al comma 1-bis dell'articolo 294",
+         "ancora": "Se la sospensione dall'esercizio di un pubblico ufficio o servizio è disposta dal giudice in luogo di una misura coercitiva richiesta dal pubblico ministero, l'interrogatorio ha luogo nei termini di cui al comma 1-bis dell'articolo 294",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art289",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "f9672701e3ea2b32"
+         "versione": "2eefe73e8e991c7c"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -386483,14 +386591,14 @@
          "citazione": "art. 290 c.p.p.",
          "rubrica": "Divieto temporaneo di esercitare determinate attività professionali o imprenditoriali",
          "comma": "",
-         "ancora": "Con il provvedimento che dispone il divieto di esercitare determinate professioni, imprese o uffici direttivi delle persone giuridiche e delle imprese, il giudice interdice temporaneamente all'imputato, in tutto o in parte, le attivita' a essi inerenti",
+         "ancora": "Con il provvedimento che dispone il divieto di esercitare determinate professioni, imprese o uffici direttivi delle persone giuridiche e delle imprese, il giudice interdice temporaneamente all'imputato, in tutto o in parte, le attività a essi inerenti",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art290",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "3505a934c1fe24f2"
+         "versione": "4cbefe92d1c586a0"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -386518,7 +386626,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "f9672701e3ea2b32"
+         "versione": "2eefe73e8e991c7c"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -386616,7 +386724,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "4126aedfdd933ec5",
+     "versione": "2f9b1b376b0f41d5",
      "stato_biblioteca": "vigente"
     },
     {
@@ -386644,7 +386752,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "f9672701e3ea2b32",
+     "versione": "2eefe73e8e991c7c",
      "stato_biblioteca": "vigente"
     },
     {
@@ -386672,7 +386780,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "3505a934c1fe24f2",
+     "versione": "4cbefe92d1c586a0",
      "stato_biblioteca": "vigente"
     },
     {
@@ -386747,17 +386855,18 @@
    "stato_verifica": "lacune",
    "errori_segnalati": [],
    "dipendenze": {
-    "norma:cpp:287": "4126aedfdd933ec5",
+    "norma:cpp:287": "2f9b1b376b0f41d5",
     "norma:cpp:288": "8a73a785d853f4f5",
-    "norma:cpp:289": "f9672701e3ea2b32",
+    "norma:cpp:289": "2eefe73e8e991c7c",
     "norma:cpp:289bis": "4a07e202dfdf2648",
-    "norma:cpp:290": "3505a934c1fe24f2",
+    "norma:cpp:290": "4cbefe92d1c586a0",
     "pronuncia:Corte di Cassazione — penale|33122/2026": "f245c9c0d5daad22"
    },
-   "impronta": "cf3d6ff488e9339eded9f6ec5f2b6fbe9a9e0c3a62db27ac96aff7a50f1d3d5a",
-   "revisione": 8,
-   "generata_il": "2026-11-26T10:59:31+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "7e4f79c41be94cc14ac1b62428515a0f82309fc13c123a24032dfef610bfe961",
+   "revisione": 9,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -386806,9 +386915,14 @@
      "data": "2026-11-26T10:59:31+01:00",
      "impronta": "cf3d6ff488e9339e",
      "motivo": "fonti cambiate: norma:cc:2942, norma:dlgs206:110"
+    },
+    {
+     "revisione": 9,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "7e4f79c41be94cc1",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-cpp-notificazioni": {
    "id": "ist-cpp-notificazioni",
@@ -406436,7 +406550,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "736050f30d4d71ef"
+         "versione": "d052665f98b468be"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -406725,7 +406839,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "3798af16206abf88"
+         "versione": "31922aca57f21b38"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -406818,7 +406932,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "3798af16206abf88"
+         "versione": "31922aca57f21b38"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -407002,7 +407116,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "736050f30d4d71ef"
+     "versione": "d052665f98b468be"
     },
     {
      "tipo": "norma",
@@ -407126,7 +407240,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "3798af16206abf88"
+     "versione": "31922aca57f21b38"
     },
     {
      "tipo": "norma",
@@ -407235,7 +407349,7 @@
     "norma:cpc:634": "1c95e3d4a35eafef",
     "norma:cpc:641": "257353832d5720c4",
     "norma:cpc:644": "5e162b8609e86369",
-    "norma:cpc:642": "736050f30d4d71ef",
+    "norma:cpc:642": "d052665f98b468be",
     "norma:dl132:3": "71186d080e513109",
     "norma:dlgs28:5": "0316e6a116391430",
     "norma:cc:2938": "32b6891035863c22",
@@ -407244,22 +407358,17 @@
     "norma:cc:2946": "171d36c6eb2e8610",
     "norma:cc:2935": "2f938970c298cd9b",
     "norma:cc:2943": "0bc42deb2daabefc",
-    "norma:cpc:637": "3798af16206abf88",
+    "norma:cpc:637": "31922aca57f21b38",
     "norma:cc:1218": "c49340df4521815e",
     "pronuncia:Corte costituzionale|137/1975": "cc1:baeb736d6330",
     "prassi:Agenzia delle Entrate|Circolare 2/2025": "7a85dcc103416b24"
    },
-   "impronta": "dd565096f5a2e92bb4d37952d199f774e7a393a69750cc4e330fd74754345374",
-   "revisione": 24,
-   "generata_il": "2026-12-25T23:27:32+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "b379c9e5b251c5e0a87b1b891f6b03b4cd1d6e1bad339ee322c894701356d698",
+   "revisione": 25,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
-    {
-     "revisione": 5,
-     "data": "2026-11-24T04:13:33+01:00",
-     "impronta": "1beab4e4490c3134",
-     "motivo": "fonti cambiate: pronuncia:Corte costituzionale|78/2012"
-    },
     {
      "revisione": 6,
      "data": "2026-11-24T04:14:14+01:00",
@@ -407373,9 +407482,14 @@
      "data": "2026-12-25T23:27:32+01:00",
      "impronta": "dd565096f5a2e92b",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 25,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "b379c9e5b251c5e0",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-definizioni-agevolate": {
    "id": "ist-definizioni-agevolate",
@@ -408902,7 +409016,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "2a98b667c3d09a22"
+         "versione": "44cc434e88d62a80"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -409328,7 +409442,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "2a98b667c3d09a22"
+     "versione": "44cc434e88d62a80"
     },
     {
      "tipo": "norma",
@@ -409481,7 +409595,7 @@
     "norma:dlgs28:5": "0316e6a116391430",
     "norma:dl132:3": "71186d080e513109",
     "norma:cc:2946": "171d36c6eb2e8610",
-    "norma:cc:2948": "2a98b667c3d09a22",
+    "norma:cc:2948": "44cc434e88d62a80",
     "norma:cpc:21": "a49b022144e077b5",
     "norma:cpc:7": "478fa694a3a229b4",
     "norma:cpc:9": "3513c78f4e954cde",
@@ -409490,10 +409604,11 @@
     "norma:cpc:115": "8874c35c61f6d6de",
     "norma:cpc:116": "37ef8c82fd389102"
    },
-   "impronta": "a76c58474643abe9dfd9e327bbe0da290e2d6b89bd74c904a91e3453f74e295b",
-   "revisione": 19,
-   "generata_il": "2026-11-26T15:16:09+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "17cb62da3a6c0bf7d156648952a359c1c818855c3ab0fd8e2f8ca7cb2de33f44",
+   "revisione": 20,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -409608,9 +409723,14 @@
      "data": "2026-11-26T15:16:09+01:00",
      "impronta": "a76c58474643abe9",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 20,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "17cb62da3a6c0bf7",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-di-retribuzioni": {
    "id": "ist-di-retribuzioni",
@@ -409667,7 +409787,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "736050f30d4d71ef"
+         "versione": "d052665f98b468be"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -409756,7 +409876,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "2a98b667c3d09a22"
+         "versione": "44cc434e88d62a80"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -409865,7 +409985,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "2a98b667c3d09a22"
+         "versione": "44cc434e88d62a80"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -410004,7 +410124,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "2a98b667c3d09a22"
+         "versione": "44cc434e88d62a80"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -410101,7 +410221,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "2a98b667c3d09a22"
+         "versione": "44cc434e88d62a80"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -410144,7 +410264,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "3798af16206abf88"
+         "versione": "31922aca57f21b38"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -410203,7 +410323,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "736050f30d4d71ef"
+         "versione": "d052665f98b468be"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -410343,7 +410463,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "736050f30d4d71ef"
+         "versione": "d052665f98b468be"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -410473,7 +410593,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "3798af16206abf88"
+         "versione": "31922aca57f21b38"
         },
         {
          "tipo": "norma",
@@ -410731,7 +410851,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "736050f30d4d71ef",
+     "versione": "d052665f98b468be",
      "stato_biblioteca": "vigente"
     },
     {
@@ -410791,7 +410911,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "2a98b667c3d09a22"
+     "versione": "44cc434e88d62a80"
     },
     {
      "tipo": "norma",
@@ -410947,7 +411067,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "3798af16206abf88"
+     "versione": "31922aca57f21b38"
     },
     {
      "tipo": "norma",
@@ -411167,11 +411287,11 @@
    "errori_segnalati": [],
    "dipendenze": {
     "norma:cpc:633": "650f7095d9bfba54",
-    "norma:cpc:642": "736050f30d4d71ef",
+    "norma:cpc:642": "d052665f98b468be",
     "norma:dl132:3": "71186d080e513109",
     "norma:dlgs28:5": "0316e6a116391430",
     "norma:cpc:429": "bd356badf417fb65",
-    "norma:cc:2948": "2a98b667c3d09a22",
+    "norma:cc:2948": "44cc434e88d62a80",
     "norma:cpc:410": "5fd598e16753a87a",
     "norma:cc:2938": "32b6891035863c22",
     "norma:cpc:112": "c96e9319aa0379db",
@@ -411183,7 +411303,7 @@
     "norma:l742:3": "261cf56a55f7c3a2",
     "norma:cpc:645": "7ef93b76460dece9",
     "norma:cpc:414": "0e10ab5081c2b964",
-    "norma:cpc:637": "3798af16206abf88",
+    "norma:cpc:637": "31922aca57f21b38",
     "norma:cpc:649": "b030b5e8f30a3e16",
     "norma:cpc:634": "1c95e3d4a35eafef",
     "norma:cpc:413": "f3a69b5c4f2b6203",
@@ -411196,17 +411316,12 @@
     "pronuncia:Corte di Cassazione — civile|24031/2026": "c814fd6235ccf4a7",
     "prassi:Agenzia delle Entrate|Circolare 2/2025": "7a85dcc103416b24"
    },
-   "impronta": "a8645aeaced8f252645cc5bec7acca7fbcbb829a4b382e7dfdf70a0f82a2f28f",
-   "revisione": 28,
-   "generata_il": "2026-12-25T23:27:32+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "4e7d7a35e0feccaace7b351f75e7cc5e06513256cec96a7d67526b27e98fa47d",
+   "revisione": 29,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
-    {
-     "revisione": 9,
-     "data": "2026-11-24T04:24:43+01:00",
-     "impronta": "46913b1efaa067d6",
-     "motivo": "fonti cambiate: norma:cc:2729, norma:cc:2934, norma:cc:2938, norma:cpc:112, norma:cpc:115, norma:cpc:116"
-    },
     {
      "revisione": 10,
      "data": "2026-11-24T04:26:46+01:00",
@@ -411320,9 +411435,14 @@
      "data": "2026-12-25T23:27:32+01:00",
      "impronta": "a8645aeaced8f252",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 29,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "4e7d7a35e0feccaa",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-difesa-azione-riduzione": {
    "id": "ist-difesa-azione-riduzione",
@@ -414294,7 +414414,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "2a98b667c3d09a22"
+         "versione": "44cc434e88d62a80"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -414447,7 +414567,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "2a98b667c3d09a22"
+         "versione": "44cc434e88d62a80"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -414540,7 +414660,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "2a98b667c3d09a22"
+         "versione": "44cc434e88d62a80"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -414642,7 +414762,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "2a98b667c3d09a22"
+         "versione": "44cc434e88d62a80"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -415002,7 +415122,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "2a98b667c3d09a22",
+     "versione": "44cc434e88d62a80",
      "stato_biblioteca": "vigente"
     },
     {
@@ -415332,7 +415452,7 @@
    "errori_segnalati": [],
    "dipendenze": {
     "norma:cpc:414": "0e10ab5081c2b964",
-    "norma:cc:2948": "2a98b667c3d09a22",
+    "norma:cc:2948": "44cc434e88d62a80",
     "norma:cc:2099": "778f854c2773f93a",
     "norma:cpc:429": "bd356badf417fb65",
     "norma:cpc:410": "5fd598e16753a87a",
@@ -415355,10 +415475,11 @@
     "pronuncia:Corte di Cassazione — civile|28745/2026": "9060d3cb4b531dc7",
     "prassi:INPS|Circolare 70/2023": "fa1b6efe16d11a4c"
    },
-   "impronta": "04aa9c63b68700bb3b10489c937d3e09e715df29b65bfe99cef83c8f5fb354bb",
-   "revisione": 18,
-   "generata_il": "2026-11-26T10:53:45+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "efc2c13c77832f4f445fdea5985aa4767d5552abaa1af260c8b5a8890ea9148b",
+   "revisione": 19,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -415467,9 +415588,14 @@
      "data": "2026-11-26T10:53:45+01:00",
      "impronta": "04aa9c63b68700bb",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 19,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "efc2c13c77832f4f",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-diffida-1454": {
    "id": "ist-diffida-1454",
@@ -418664,6 +418790,29 @@
      "stato": "compilata",
      "voci": [
       {
+       "testo": "In tutti i predetti casi, per la proposizione della domanda di scioglimento o di cessazione degli effetti civili del matrimonio, le separazioni devono essersi protratte ininterrottamente da almeno dodici mesi dalla data dell'udienza di comparizione dei coniugi nella procedura di separazione personale e da sei mesi nel caso di separazione consensuale, anche quando il giudizio contenzioso si sia trasformato in consensuale, ovvero dalla data certificata nell'accordo di separazione raggiunto a seguito di convenzione di negoziazione assistita da un avvocato ovvero dalla data dell'atto contenente l'accordo di separazione concluso innanzi all'ufficiale dello stato civile.",
+       "fonti": [
+        {
+         "tipo": "norma",
+         "chiave": "l898:3",
+         "citazione": "art. 3 l. 898/1970",
+         "rubrica": "Casi di scioglimento",
+         "comma": "",
+         "ancora": "In tutti i predetti casi, per la proposizione della domanda di scioglimento o di cessazione degli effetti civili del matrimonio, le separazioni devono essersi protratte ininterrottamente da almeno dodici mesi dalla data dell'udienza di comparizione dei coniugi nella procedura di separazione personale e da sei mesi nel caso di separazione consensuale, anche quando il giudizio contenzioso si sia tra",
+         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1970-12-01;898~art3",
+         "aggiornamento": "",
+         "origine": "istantanea dell'archivio",
+         "vigente": true,
+         "stato": "vigente",
+         "nota_abrogazione": "",
+         "versione": "38d2eda3a5d4f27d"
+        }
+       ],
+       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
+       "provenienza": "frase di art. 3 l. 898/1970 (norma di riferimento dell'istituto)",
+       "etichetta": "Termine nel testo della norma"
+      },
+      {
        "testo": "L'eventuale interruzione della separazione deve essere eccepita dalla parte convenuta; nella separazione di fatto iniziatasi ai sensi del comma precedente, i cinque anni decorrono dalla cessazione effettiva della convivenza. c) il procedimento penale promosso per i delitti previsti dalle lettere b) e c) del numero 1) del presente articolo si è concluso con sentenza di non doversi procedere per estinzione del reato, quando il giudice competente a pronunciare lo scioglimento o la cessazione degli effetti civili del matrimonio ritiene che nei fatti commessi sussistano gli elementi costitutivi e le condizioni di punibilità dei delitti stessi; d) il procedimento penale per incesto si è concluso con sentenza di proscioglimento o di assoluzione che dichiari non punibile il fatto per mancanza di pubblico scandalo; e) l'altro coniuge, cittadino straniero, ha ottenuto all'estero l'annullamento o lo scioglimento del matrimonio o ha contratto all'estero nuovo matrimonio; f) il matrimonio non è stato consumato; g) è passata in giudicato sentenza di rettificazione di attribuzione di sesso a norma della legge 14 aprile 1982, n.",
        "fonti": [
         {
@@ -418672,48 +418821,18 @@
          "citazione": "art. 3 l. 898/1970",
          "rubrica": "Casi di scioglimento",
          "comma": "",
-         "ancora": "L'eventuale interruzione della separazione deve essere eccepita dalla parte convenuta; nella separazione di fatto iniziatasi ai sensi del comma precedente, i cinque anni decorrono dalla cessazione effettiva della convivenza. c) il procedimento penale promosso per i delitti previsti dalle lettere b) e c) del numero 1) del presente articolo si e' concluso con sentenza di non doversi procedere per es",
+         "ancora": "c) il procedimento penale promosso per i delitti previsti dalle lettere b) e c) del numero 1) del presente articolo si è concluso con sentenza di non doversi procedere per estinzione del reato, quando il giudice competente a pronunciare lo scioglimento o la cessazione degli effetti civili del matrimonio ritiene che nei fatti commessi sussistano gli elementi costitutivi e le condizioni di punibilit",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1970-12-01;898~art3",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "49c52561e587ccb1"
+         "versione": "38d2eda3a5d4f27d"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
        "provenienza": "frase di art. 3 l. 898/1970 (norma di riferimento dell'istituto)",
-       "etichetta": "Termine nel testo della norma"
-      },
-      {
-       "testo": "La sentenza emessa all'esito dei procedimenti di cui al presente articolo contiene autonomi capi per le diverse domande e determina la decorrenza dei diversi contributi economici eventualmente previsti.",
-       "fonti": [
-        {
-         "testo_anteriore": {
-          "stato": "assente al 17/10/2022 (articolo introdotto dalla riforma)",
-          "vigente_al": "17/10/2022",
-          "versione": "",
-          "url": "",
-          "decorrenza_letta": "AGGIORNAMENTO (173) Il D.Lgs. 10 ottobre 2022, n. 149, come modificato dalla L. 29 dicembre 2022, n. 197, ha disposto (con l'art. 35, comma 1) che \"Le disposizioni del presente decreto, salvo che non sia diversamente disposto, hanno effetto a decorrere dal 28 febbraio 2023 e si applicano ai procedimenti instaurati successivamente a tale data. Ai procedimenti pendenti alla data del 28 febbraio 2023 si applicano le disposizioni anteriormente vigenti\"."
-         },
-         "tipo": "norma",
-         "chiave": "cpc:473bis49",
-         "citazione": "art. 473-bis.49 c.p.c.",
-         "rubrica": "Cumulo di domande di separazione e divorzio",
-         "comma": "",
-         "ancora": "La sentenza emessa all'esito dei procedimenti di cui al presente articolo contiene autonomi capi per le diverse domande e determina la decorrenza dei diversi contributi economici eventualmente previsti",
-         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis.49",
-         "aggiornamento": "05/03/2026",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "0fc6c49e1123a6df"
-        }
-       ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 473-bis.49 c.p.c. (norma di riferimento dell'istituto)",
        "etichetta": "Termine nel testo della norma"
       }
      ]
@@ -418788,7 +418907,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "49c52561e587ccb1"
+         "versione": "38d2eda3a5d4f27d"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -418810,7 +418929,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "49c52561e587ccb1"
+         "versione": "38d2eda3a5d4f27d"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -418832,7 +418951,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "49c52561e587ccb1"
+         "versione": "38d2eda3a5d4f27d"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -419007,7 +419126,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "49c52561e587ccb1",
+     "versione": "38d2eda3a5d4f27d",
      "stato_biblioteca": "vigente"
     },
     {
@@ -419235,7 +419354,7 @@
    "stato_verifica": "verificata",
    "errori_segnalati": [],
    "dipendenze": {
-    "norma:l898:3": "49c52561e587ccb1",
+    "norma:l898:3": "38d2eda3a5d4f27d",
     "norma:l898:5": "914e53e1a5b477cc",
     "norma:cpc:473bis49": "0fc6c49e1123a6df",
     "norma:cc:151": "36a8e7b216b18181",
@@ -419246,10 +419365,11 @@
     "norma:cpc:473bis": "d2c209461fe64ceb",
     "pronuncia:Corte di Cassazione — civile|34143/2025": "d90769a46a8da677"
    },
-   "impronta": "fbf00b4faae6d73ef9089f50ba2354d865061707c96c3ab08cb8c888ae1c5ad2",
-   "revisione": 18,
-   "generata_il": "2026-11-28T18:25:14+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "ea199fd5953c1c054db4b9968bd028fe0165cc7b01752accad17f6b2c4a0e66d",
+   "revisione": 19,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -419358,9 +419478,14 @@
      "data": "2026-11-28T18:25:14+01:00",
      "impronta": "fbf00b4faae6d73e",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 19,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "ea199fd5953c1c05",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-dlgs165-contrattazione-collettiva-e-rappresentativita-sindacale": {
    "id": "ist-dlgs165-contrattazione-collettiva-e-rappresentativita-sindacale",
@@ -423325,7 +423450,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "e556f04a38a39150"
+         "versione": "2ffd5e638216261f"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -423341,14 +423466,14 @@
          "citazione": "art. 61 d.lgs. 206/2005 (codice del consumo)",
          "rubrica": "Consegna",
          "comma": "",
-         "ancora": "Il consumatore non e' gravato dall'onere di concedere al professionista il termine supplementare di cui al comma 3 se: a) il professionista si e' espressamente rifiutato di consegnare i beni, ovvero; b) se il rispetto del termine pattuito dalle parti per la consegna del bene deve considerarsi essenziale, tenuto conto di tutte le circostanze che hanno accompagnato la conclusione del contratto, ovve",
+         "ancora": "Il consumatore non è gravato dall'onere di concedere al professionista il termine supplementare di cui al comma 3 se: a) il professionista si è espressamente rifiutato di consegnare i beni, ovvero; b) se il rispetto del termine pattuito dalle parti per la consegna del bene deve considerarsi essenziale, tenuto conto di tutte le circostanze che hanno accompagnato la conclusione del contratto, ovvero",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art61",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "e556f04a38a39150"
+         "versione": "2ffd5e638216261f"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -423394,7 +423519,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "ab15442a7efbeaf5"
+         "versione": "4d4327f139ecdded"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -423438,14 +423563,14 @@
          "citazione": "art. 63 d.lgs. 206/2005 (codice del consumo)",
          "rubrica": "Passaggio del rischio",
          "comma": "",
-         "ancora": "Tuttavia, il rischio si trasferisce al consumatore gia' nel momento della consegna del bene al vettore qualora quest'ultimo sia stato scelto dal consumatore e tale scelta non sia stata proposta dal professionista, fatti salvi i diritti del consumatore nei confronti del vettore",
+         "ancora": "Tuttavia, il rischio si trasferisce al consumatore già nel momento della consegna del bene al vettore qualora quest'ultimo sia stato scelto dal consumatore e tale scelta non sia stata proposta dal professionista, fatti salvi i diritti del consumatore nei confronti del vettore",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art63",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "ab15442a7efbeaf5"
+         "versione": "4d4327f139ecdded"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -423466,14 +423591,14 @@
          "citazione": "art. 61 d.lgs. 206/2005 (codice del consumo)",
          "rubrica": "Consegna",
          "comma": "",
-         "ancora": "Salva diversa pattuizione delle parti del contratto di vendita, il professionista e' obbligato a consegnare i beni al consumatore senza ritardo ingiustificato e al piu' tardi entro trenta giorni dalla data di conclusione del contratto",
+         "ancora": "Salva diversa pattuizione delle parti del contratto di vendita, il professionista è obbligato a consegnare i beni al consumatore senza ritardo ingiustificato e al più tardi entro trenta giorni dalla data di conclusione del contratto",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art61",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "e556f04a38a39150"
+         "versione": "2ffd5e638216261f"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -423494,14 +423619,14 @@
          "citazione": "art. 61 d.lgs. 206/2005 (codice del consumo)",
          "rubrica": "Consegna",
          "comma": "",
-         "ancora": "Se il termine supplementare cosi' concesso scade senza che i beni gli siano stati consegnati, il consumatore e' legittimato a risolvere il contratto, salvo il diritto al risarcimento dei danni",
+         "ancora": "Se il termine supplementare così concesso scade senza che i beni gli siano stati consegnati, il consumatore è legittimato a risolvere il contratto, salvo il diritto al risarcimento dei danni",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art61",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "e556f04a38a39150"
+         "versione": "2ffd5e638216261f"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -423517,14 +423642,14 @@
          "citazione": "art. 61 d.lgs. 206/2005 (codice del consumo)",
          "rubrica": "Consegna",
          "comma": "",
-         "ancora": "Nei casi previsti dal comma 4, se non riceve in consegna il bene entro il termine pattuito con il professionista ovvero entro il termine di cui al comma 1, il consumatore e' legittimato a risolvere immediatamente il contratto, salvo il diritto al risarcimento dei danni",
+         "ancora": "Nei casi previsti dal comma 4, se non riceve in consegna il bene entro il termine pattuito con il professionista ovvero entro il termine di cui al comma 1, il consumatore è legittimato a risolvere immediatamente il contratto, salvo il diritto al risarcimento dei danni",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art61",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "e556f04a38a39150"
+         "versione": "2ffd5e638216261f"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -423540,14 +423665,14 @@
          "citazione": "art. 61 d.lgs. 206/2005 (codice del consumo)",
          "rubrica": "Consegna",
          "comma": "",
-         "ancora": "Nel caso di risoluzione posta in essere dal consumatore a norma dei commi 3 e 5, il professionista e' tenuto a rimborsargli senza indebito ritardo tutte le somme versate in esecuzione del contratto",
+         "ancora": "Nel caso di risoluzione posta in essere dal consumatore a norma dei commi 3 e 5, il professionista è tenuto a rimborsargli senza indebito ritardo tutte le somme versate in esecuzione del contratto",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art61",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "e556f04a38a39150"
+         "versione": "2ffd5e638216261f"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -423654,7 +423779,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "e556f04a38a39150",
+     "versione": "2ffd5e638216261f",
      "stato_biblioteca": "vigente"
     },
     {
@@ -423682,7 +423807,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "ab15442a7efbeaf5",
+     "versione": "4d4327f139ecdded",
      "stato_biblioteca": "vigente"
     },
     {
@@ -423778,17 +423903,18 @@
    "errori_segnalati": [],
    "dipendenze": {
     "norma:dlgs206:60": "1e8665549fd9b7f1",
-    "norma:dlgs206:61": "e556f04a38a39150",
+    "norma:dlgs206:61": "2ffd5e638216261f",
     "norma:dlgs206:62": "404b8bed0e999407",
-    "norma:dlgs206:63": "ab15442a7efbeaf5",
+    "norma:dlgs206:63": "4d4327f139ecdded",
     "norma:dlgs206:64": "e69be755c6dc62c3",
     "norma:dlgs206:65": "c7de8bae59531dfb",
     "norma:dlgs206:65bis": "50e2566c840145cb"
    },
-   "impronta": "b1716f7d7842fd4550d433016930095f8a61a799b0dd381fb14fde6f5ae5dc57",
-   "revisione": 7,
-   "generata_il": "2026-11-26T10:59:31+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "1f0a61571a398a1dfaed03eb7da6e4946476fae4222fbfdf69e1a868ad5e9e7e",
+   "revisione": 8,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -423831,9 +423957,14 @@
      "data": "2026-11-26T10:59:31+01:00",
      "impronta": "b1716f7d7842fd45",
      "motivo": "fonti cambiate: norma:dlgs206:33, norma:dlgs206:66bis"
+    },
+    {
+     "revisione": 8,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "1f0a61571a398a1d",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-dlgs206-commercializzazione-a-distanza-di-servizi-finanziari-ai-consum": {
    "id": "ist-dlgs206-commercializzazione-a-distanza-di-servizi-finanziari-ai-consum",
@@ -442778,7 +442909,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "c36a89f4f1ae99b3"
+         "versione": "19ac86b5de7333c4"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -442852,7 +442983,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "c36a89f4f1ae99b3"
+         "versione": "19ac86b5de7333c4"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -442949,7 +443080,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "c36a89f4f1ae99b3"
+         "versione": "19ac86b5de7333c4"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -442972,7 +443103,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "c36a89f4f1ae99b3"
+         "versione": "19ac86b5de7333c4"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -442995,7 +443126,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "c36a89f4f1ae99b3"
+         "versione": "19ac86b5de7333c4"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -443125,7 +443256,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "c36a89f4f1ae99b3",
+     "versione": "19ac86b5de7333c4",
      "stato_biblioteca": "vigente"
     },
     {
@@ -443231,16 +443362,17 @@
     "norma:dlgs286:28": "4229e201d309e9bb",
     "norma:dlgs286:29": "a1a009acd5554b43",
     "norma:dlgs286:29bis": "275df4a6b6472021",
-    "norma:dlgs286:30": "c36a89f4f1ae99b3",
+    "norma:dlgs286:30": "19ac86b5de7333c4",
     "norma:dlgs286:31": "dea35fa1386af164",
     "norma:dlgs286:32": "5be29cf484308f89",
     "norma:dlgs286:33": "fa43edff49ffd835",
     "pronuncia:Corte di Cassazione — civile|22027/2023": "466b1800e7a675f2"
    },
-   "impronta": "a2574a5302cd560a4deb2e286c5eab3400f521bb145c671a9810ed4b63ad7e59",
-   "revisione": 9,
-   "generata_il": "2026-11-28T18:25:14+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "f25cf5f15e0b455df31ef6490aacdd2c345128a8119fb1ebf9179ae1738e0ce7",
+   "revisione": 10,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -443295,9 +443427,14 @@
      "data": "2026-11-28T18:25:14+01:00",
      "impronta": "a2574a5302cd560a",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 10,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "f25cf5f15e0b455d",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-dlgs286-disciplina-del-lavoro": {
    "id": "ist-dlgs286-disciplina-del-lavoro",
@@ -454039,7 +454176,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "f1ebbf5161663be7"
+         "versione": "3a55fe1b01f68da9"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -454067,7 +454204,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "f1ebbf5161663be7"
+         "versione": "3a55fe1b01f68da9"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -454155,7 +454292,7 @@
        "etichetta": "Disciplina futura (testo unico della giustizia tributaria)"
       },
       {
-       "testo": "Dal 1° gennaio 2027 la disciplina dell'art. 38 d.lgs. 546/1992 è ripresa dall'art. 87 d.lgs. 175/2024 (testo unico della giustizia tributaria) («Sospensione del processo»); fino ad allora si applica il d.lgs. 546/1992.",
+       "testo": "Dal 1° gennaio 2027 la disciplina dell'art. 38 d.lgs. 546/1992 è ripresa dall'art. 87 d.lgs. 175/2024 (testo unico della giustizia tributaria) («Richiesta di copie e notificazione della sentenza»); fino ad allora si applica il d.lgs. 546/1992.",
        "fonti": [
         {
          "applicabile_dal": "01/01/2027",
@@ -454178,7 +454315,7 @@
          "tipo": "norma",
          "chiave": "dlgs175:87",
          "citazione": "art. 87 d.lgs. 175/2024 (testo unico della giustizia tributaria)",
-         "rubrica": "Sospensione del processo",
+         "rubrica": "Richiesta di copie e notificazione della sentenza",
          "comma": "",
          "ancora": "del decreto legislativo n. 546 del 1992",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art87",
@@ -454238,7 +454375,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "f1ebbf5161663be7"
+         "versione": "3a55fe1b01f68da9"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -454364,7 +454501,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "f1ebbf5161663be7",
+     "versione": "3a55fe1b01f68da9",
      "stato_biblioteca": "vigente"
     },
     {
@@ -454414,7 +454551,7 @@
      "tipo": "norma",
      "chiave": "dlgs175:87",
      "citazione": "art. 87 d.lgs. 175/2024 (testo unico della giustizia tributaria)",
-     "rubrica": "Sospensione del processo",
+     "rubrica": "Richiesta di copie e notificazione della sentenza",
      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art87",
      "aggiornamento": "24/11/2026",
      "origine": "istantanea dell'archivio",
@@ -454484,17 +454621,18 @@
    "dipendenze": {
     "norma:dlgs546:36": "a8bf201378dcb76f",
     "norma:dlgs546:37": "6e922690676c8a61",
-    "norma:dlgs546:38": "f1ebbf5161663be7",
+    "norma:dlgs546:38": "3a55fe1b01f68da9",
     "norma:dlgs175:131": "3f51c5dce49f7375",
     "norma:tu175:85": "db0f0fc8445f8dab",
     "norma:tu175:86": "50111debd0c15d2d",
     "norma:dlgs175:87": "f7b4e2f6ff391002",
     "pronuncia:Corte di Cassazione — civile|27904/2026": "8d9843d3ff36f5c3"
    },
-   "impronta": "74e2947df10185a5ec61bd11615f7ab601dc4ae42c8a51046df1dc6b285590cc",
-   "revisione": 11,
-   "generata_il": "2026-11-28T18:06:14+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "5fdec17db1819d696263b4fbbeec46b359277b41d61e99725e50fc237c032452",
+   "revisione": 12,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -454561,9 +454699,14 @@
      "data": "2026-11-28T18:06:14+01:00",
      "impronta": "74e2947df10185a5",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 12,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "5fdec17db1819d69",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-dlgs546-la-revocazione": {
    "id": "ist-dlgs546-la-revocazione",
@@ -463678,7 +463821,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "ce8f0339345b2aac"
+         "versione": "262194ff3c22d7ea"
         },
         {
          "tipo": "norma",
@@ -463737,7 +463880,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "cedfd1c0e3506f94"
+         "versione": "cc57e2c2d4f09d13"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -463774,7 +463917,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "cedfd1c0e3506f94"
+         "versione": "cc57e2c2d4f09d13"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -464051,7 +464194,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "6284256586d3379b"
+         "versione": "9072058fc7607e49"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -464139,7 +464282,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "c01023f1b0332ecb"
+         "versione": "af6f5f93bbd19d92"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -464393,7 +464536,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "1652f0074a3a5c65",
+     "versione": "5c183589b122c9b0",
      "stato_biblioteca": "vigente"
     },
     {
@@ -464421,7 +464564,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "ee8e411fd3fabebe",
+     "versione": "283084e15a375e40",
      "stato_biblioteca": "vigente"
     },
     {
@@ -464435,7 +464578,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "c01023f1b0332ecb",
+     "versione": "af6f5f93bbd19d92",
      "stato_biblioteca": "vigente"
     },
     {
@@ -464477,7 +464620,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "6284256586d3379b",
+     "versione": "9072058fc7607e49",
      "stato_biblioteca": "vigente"
     },
     {
@@ -464684,13 +464827,13 @@
     "norma:codcons:133": "b617cd966e9f9bcf",
     "norma:codcons:135": "35502f791a359225",
     "norma:dlgs206:129": "16d525f747ef74d5",
-    "norma:dlgs206:130": "1652f0074a3a5c65",
+    "norma:dlgs206:130": "5c183589b122c9b0",
     "norma:dlgs206:131": "b27f1a351ecfad72",
-    "norma:dlgs206:132": "ee8e411fd3fabebe",
-    "norma:dlgs206:134": "c01023f1b0332ecb",
+    "norma:dlgs206:132": "283084e15a375e40",
+    "norma:dlgs206:134": "af6f5f93bbd19d92",
     "norma:dlgs206:135bis": "3ad7decbe6df4893",
     "norma:dlgs206:135ter": "7c6e3af937f16056",
-    "norma:dlgs206:135quater": "6284256586d3379b",
+    "norma:dlgs206:135quater": "9072058fc7607e49",
     "norma:dlgs206:135quinquies": "057d1e2b9076cc86",
     "norma:dlgs206:135sexies": "a85268c2f0b9217c",
     "norma:dlgs206:135septies": "8d9039612e51f4ba",
@@ -464702,17 +464845,12 @@
     "norma:cpc:115": "8874c35c61f6d6de",
     "norma:cpc:116": "37ef8c82fd389102"
    },
-   "impronta": "cc0680326388bb94c046a0417bec0810e5a3e53149e8794caffd5e27193a0e5b",
-   "revisione": 25,
-   "generata_il": "2026-11-28T18:36:35+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "fdc319b1d286b50367e4af6a10e820c581a9b53e180593e518600de0fd914b70",
+   "revisione": 26,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
-    {
-     "revisione": 6,
-     "data": "2026-11-24T04:24:43+01:00",
-     "impronta": "007f86ff81683cc3",
-     "motivo": "fonti cambiate: norma:cc:2729, norma:cpc:115, norma:cpc:116"
-    },
     {
      "revisione": 7,
      "data": "2026-11-24T04:34:33+01:00",
@@ -464826,9 +464964,14 @@
      "data": "2026-11-28T18:36:35+01:00",
      "impronta": "cc0680326388bb94",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 26,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "fdc319b1d286b503",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-giustizia-riparativa": {
    "id": "ist-giustizia-riparativa",
@@ -469000,12 +469143,12 @@
          "comma": "",
          "ancora": "",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art34",
-         "aggiornamento": "21/11/2026",
+         "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "2438a4d4b5abfeda"
+         "versione": "e149d334f4d1d47d"
         }
        ],
        "verifica": "dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione)",
@@ -469086,29 +469229,6 @@
        "etichetta": "Termine nel testo della norma"
       },
       {
-       "testo": "Il conduttore ha diritto ad una ulteriore indennità pari all'importo di quelle rispettivamente sopra previste qualora l'immobile venga, da chiunque, adibito all'esercizio della stessa attività o di attività incluse nella medesima tabella merceologica che siano affini a quella già esercitata dal conduttore uscente ed ove il nuovo esercizio venga iniziato entro un anno dalla cessazione del precedente.",
-       "fonti": [
-        {
-         "tipo": "norma",
-         "chiave": "l392:34",
-         "citazione": "art. 34 l. 392/1978",
-         "rubrica": "Indennità per la perdita dell'avviamento",
-         "comma": "",
-         "ancora": "Il conduttore ha diritto ad una ulteriore indennita' pari all'importo di quelle rispettivamente sopra previste qualora l'immobile venga, da chiunque, adibito all'esercizio della stessa attivita' o di attivita' incluse nella medesima tabella merceologica che siano affini a quella gia' esercitata dal conduttore uscente ed ove il nuovo esercizio venga iniziato entro un anno dalla cessazione del prece",
-         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art34",
-         "aggiornamento": "21/11/2026",
-         "origine": "istantanea dell'archivio",
-         "vigente": true,
-         "stato": "vigente",
-         "nota_abrogazione": "",
-         "versione": "2438a4d4b5abfeda"
-        }
-       ],
-       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
-       "provenienza": "frase di art. 34 l. 392/1978 (norma di riferimento dell'istituto)",
-       "etichetta": "Termine nel testo della norma"
-      },
-      {
        "testo": "Il locatore può opporsi, per gravi motivi, entro trenta giorni dal ricevimento della comunicazione.",
        "fonti": [
         {
@@ -469129,6 +469249,29 @@
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
        "provenienza": "frase di art. 36 l. 392/1978 (norma di riferimento dell'istituto)",
+       "etichetta": "Termine nel testo della norma"
+      },
+      {
+       "testo": "Il conduttore deve esercitare il diritto di prelazione entro il termine di sessanta giorni dalla ricezione della comunicazione, con atto notificato al proprietario a mezzo di ufficiale giudiziario, offrendo condizioni uguali a quelle comunicategli. Ove il diritto di prelazione sia esercitato, il versamento del prezzo di acquisto, salvo diversa condizione indicata nella comunicazione del locatore, deve essere effettuato entro il termine di trenta giorni decorrenti dal sessantesimo giorno successivo a quello dell'avvenuta notificazione della comunicazione da parte del proprietario, contestualmente alla stipulazione del contratto di compravendita o del contratto preliminare.",
+       "fonti": [
+        {
+         "tipo": "norma",
+         "chiave": "l392:38",
+         "citazione": "art. 38 l. 392/1978",
+         "rubrica": "Diritto di prelazione",
+         "comma": "",
+         "ancora": "Ove il diritto di prelazione sia esercitato, il versamento del prezzo di acquisto, salvo diversa condizione indicata nella comunicazione del locatore, deve essere effettuato entro il termine di trenta giorni decorrenti dal sessantesimo giorno successivo a quello dell'avvenuta notificazione della comunicazione da parte del proprietario, contestualmente alla stipulazione del contratto di compravendi",
+         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art38",
+         "aggiornamento": "21/11/2026",
+         "origine": "istantanea dell'archivio",
+         "vigente": true,
+         "stato": "vigente",
+         "nota_abrogazione": "",
+         "versione": "c76ddb6e6fa95ad4"
+        }
+       ],
+       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
+       "provenienza": "frase di art. 38 l. 392/1978 (norma di riferimento dell'istituto)",
        "etichetta": "Termine nel testo della norma"
       }
      ]
@@ -469384,12 +469527,12 @@
      "citazione": "art. 34 l. 392/1978",
      "rubrica": "Indennità per la perdita dell'avviamento",
      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art34",
-     "aggiornamento": "21/11/2026",
+     "aggiornamento": "",
      "origine": "istantanea dell'archivio",
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "2438a4d4b5abfeda",
+     "versione": "e149d334f4d1d47d",
      "stato_biblioteca": "vigente"
     },
     {
@@ -469562,7 +469705,7 @@
     "norma:l392:31": "6e80d801ea9917c3",
     "norma:l392:32": "ab827dc08d8e30f9",
     "norma:l392:33": "13f585e33cd4a776",
-    "norma:l392:34": "2438a4d4b5abfeda",
+    "norma:l392:34": "e149d334f4d1d47d",
     "norma:l392:35": "4bff74748600c63b",
     "norma:l392:36": "3635ae6a95866991",
     "norma:l392:37": "5905a7693a87e319",
@@ -469572,10 +469715,11 @@
     "norma:l392:41": "63cb22eccfbd6baf",
     "norma:l392:42": "66058e22ad266550"
    },
-   "impronta": "2bbba936e0726dc3d36efea28396e5730c8a5b260ddeb236c57f7fd863e34b8d",
-   "revisione": 13,
-   "generata_il": "2026-11-28T18:25:14+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "427675381bf2d1e3fd2024f5765479f358089a1ef33a6f2527b783c8b4fc771e",
+   "revisione": 14,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -469654,9 +469798,14 @@
      "data": "2026-11-28T18:25:14+01:00",
      "impronta": "2bbba936e0726dc3",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 14,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "427675381bf2d1e3",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-l431-contratti-di-locazione-stipulati-in-base-ad-accordi-definiti-in-s": {
    "id": "ist-l431-contratti-di-locazione-stipulati-in-base-ad-accordi-definiti-in-s",
@@ -485094,7 +485243,8 @@
    "tipo": "istituto",
    "regole": [
     "opposizione_atti_esecutivi",
-    "opposizione_precetto"
+    "opposizione_precetto",
+    "es_titolo_non_notificato"
    ],
    "pipeline": "schede-istituto/1",
    "sezioni": {
@@ -485233,6 +485383,35 @@
        "verifica": "ancora letterale trovata nel testo vigente",
        "provenienza": "regola opposizione_precetto",
        "etichetta": "Condizione di procedibilità"
+      },
+      {
+       "testo": "Il precetto può essere scritto di seguito al titolo e notificato insieme: prima di opporsi va controllato se la notifica è avvenuta così.",
+       "fonti": [
+        {
+         "testo_anteriore": {
+          "stato": "testo anteriore",
+          "vigente_al": "17/10/2022",
+          "versione": "3a20435aa2acf9cf",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art479!vig=2022-10-17",
+          "decorrenza_letta": "AGGIORNAMENTO (173) Il D.Lgs. 10 ottobre 2022, n. 149, come modificato dalla L. 29 dicembre 2022, n. 197, ha disposto: - (con l'art. 35, comma 1) che \"Le disposizioni del presente decreto, salvo che non sia diversamente disposto, hanno effetto a decorrere dal 28 febbraio 2023 e si applicano ai procedimenti instaurati successivamente a tale data. Ai procedimenti pendenti alla data del 28 febbraio 2023 si applicano le disposizioni anteriormente vigenti\"; - (con l'art. 35, comma 8) che \"Le disposizioni di cui all'articolo 3, comma 34, lettere b), c), d) ed e), si applicano agli atti di precetto n"
+         },
+         "tipo": "norma",
+         "chiave": "cpc:479",
+         "citazione": "art. 479 c.p.c.",
+         "rubrica": "Notificazione del titolo esecutivo e del precetto",
+         "comma": "",
+         "ancora": "Il precetto puo' essere redatto di seguito al titolo esecutivo ed essere notificato insieme",
+         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art479",
+         "aggiornamento": "05/03/2026",
+         "origine": "istantanea dell'archivio",
+         "vigente": true,
+         "stato": "vigente",
+         "nota_abrogazione": "",
+         "versione": "1cac0925f6c5ae80"
+        }
+       ],
+       "verifica": "ancora letterale trovata nel testo vigente",
+       "provenienza": "regola es_titolo_non_notificato"
       }
      ]
     },
@@ -485389,6 +485568,72 @@
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
        "provenienza": "regola opposizione_precetto"
+      },
+      {
+       "testo": "Il pignoramento non è nullo in automatico: il titolo andava notificato prima, ma è il debitore che deve farlo valere con l'opposizione agli atti esecutivi, entro venti giorni.",
+       "fonti": [
+        {
+         "testo_anteriore": {
+          "stato": "testo anteriore",
+          "vigente_al": "17/10/2022",
+          "versione": "3a20435aa2acf9cf",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art479!vig=2022-10-17",
+          "decorrenza_letta": "AGGIORNAMENTO (173) Il D.Lgs. 10 ottobre 2022, n. 149, come modificato dalla L. 29 dicembre 2022, n. 197, ha disposto: - (con l'art. 35, comma 1) che \"Le disposizioni del presente decreto, salvo che non sia diversamente disposto, hanno effetto a decorrere dal 28 febbraio 2023 e si applicano ai procedimenti instaurati successivamente a tale data. Ai procedimenti pendenti alla data del 28 febbraio 2023 si applicano le disposizioni anteriormente vigenti\"; - (con l'art. 35, comma 8) che \"Le disposizioni di cui all'articolo 3, comma 34, lettere b), c), d) ed e), si applicano agli atti di precetto n"
+         },
+         "tipo": "norma",
+         "chiave": "cpc:479",
+         "citazione": "art. 479 c.p.c.",
+         "rubrica": "Notificazione del titolo esecutivo e del precetto",
+         "comma": "",
+         "ancora": "l'esecuzione forzata deve essere preceduta dalla notificazione",
+         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art479",
+         "aggiornamento": "05/03/2026",
+         "origine": "istantanea dell'archivio",
+         "vigente": true,
+         "stato": "vigente",
+         "nota_abrogazione": "",
+         "versione": "1cac0925f6c5ae80"
+        },
+        {
+         "tipo": "norma",
+         "chiave": "cpc:617",
+         "citazione": "art. 617 c.p.c.",
+         "rubrica": "Forma dell'opposizione agli atti esecutivi",
+         "comma": "",
+         "ancora": "nel termine perentorio di",
+         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art617",
+         "aggiornamento": "05/03/2026",
+         "origine": "istantanea dell'archivio",
+         "vigente": true,
+         "stato": "vigente",
+         "nota_abrogazione": "",
+         "versione": "79b4302774c6396a"
+        }
+       ],
+       "verifica": "ancora letterale trovata nel testo vigente",
+       "provenienza": "regola es_titolo_non_notificato"
+      },
+      {
+       "testo": "Se il pignoramento non c'è ancora stato, i venti giorni si contano dalla notifica del precetto; se il vizio riguarda la notificazione e l'esecuzione è già iniziata, dal primo atto di esecuzione.",
+       "fonti": [
+        {
+         "tipo": "norma",
+         "chiave": "cpc:617",
+         "citazione": "art. 617 c.p.c.",
+         "rubrica": "Forma dell'opposizione agli atti esecutivi",
+         "comma": "",
+         "ancora": "dalla notificazione del titolo esecutivo o del precetto",
+         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art617",
+         "aggiornamento": "05/03/2026",
+         "origine": "istantanea dell'archivio",
+         "vigente": true,
+         "stato": "vigente",
+         "nota_abrogazione": "",
+         "versione": "79b4302774c6396a"
+        }
+       ],
+       "verifica": "ancora letterale trovata nel testo vigente",
+       "provenienza": "regola es_titolo_non_notificato"
       }
      ]
     },
@@ -485481,6 +485726,30 @@
        "testo": "codice fiscale e PEC del creditore opposto",
        "fonti": [],
        "provenienza": "regola opposizione_precetto",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      },
+      {
+       "testo": "titolo esecutivo",
+       "fonti": [],
+       "provenienza": "regola es_titolo_non_notificato",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      },
+      {
+       "testo": "precetto e data della notifica",
+       "fonti": [],
+       "provenienza": "regola es_titolo_non_notificato",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      },
+      {
+       "testo": "atto di pignoramento e data",
+       "fonti": [],
+       "provenienza": "regola es_titolo_non_notificato",
+       "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
+      },
+      {
+       "testo": "relate di notifica",
+       "fonti": [],
+       "provenienza": "regola es_titolo_non_notificato",
        "verifica": "dato da raccogliere indicato dalla regola (non è un'affermazione giuridica)"
       }
      ]
@@ -485691,6 +485960,26 @@
      "versione": "0316e6a116391430"
     },
     {
+     "testo_anteriore": {
+      "stato": "testo anteriore",
+      "vigente_al": "17/10/2022",
+      "versione": "3a20435aa2acf9cf",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art479!vig=2022-10-17",
+      "decorrenza_letta": "AGGIORNAMENTO (173) Il D.Lgs. 10 ottobre 2022, n. 149, come modificato dalla L. 29 dicembre 2022, n. 197, ha disposto: - (con l'art. 35, comma 1) che \"Le disposizioni del presente decreto, salvo che non sia diversamente disposto, hanno effetto a decorrere dal 28 febbraio 2023 e si applicano ai procedimenti instaurati successivamente a tale data. Ai procedimenti pendenti alla data del 28 febbraio 2023 si applicano le disposizioni anteriormente vigenti\"; - (con l'art. 35, comma 8) che \"Le disposizioni di cui all'articolo 3, comma 34, lettere b), c), d) ed e), si applicano agli atti di precetto n"
+     },
+     "tipo": "norma",
+     "chiave": "cpc:479",
+     "citazione": "art. 479 c.p.c.",
+     "rubrica": "Notificazione del titolo esecutivo e del precetto",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art479",
+     "aggiornamento": "05/03/2026",
+     "origine": "istantanea dell'archivio",
+     "vigente": true,
+     "stato": "vigente",
+     "nota_abrogazione": "",
+     "versione": "1cac0925f6c5ae80"
+    },
+    {
      "tipo": "norma",
      "chiave": "cpc:624",
      "citazione": "art. 624 c.p.c.",
@@ -485797,6 +486086,12 @@
      "collegamento": "/template-atti?scheda=ESE_019"
     },
     {
+     "tipo": "regola_lex",
+     "id": "es_titolo_non_notificato",
+     "titolo": "Regola di Lex «es_titolo_non_notificato»",
+     "collegamento": ""
+    },
+    {
      "tipo": "calcolatore",
      "id": "calcola-termini",
      "titolo": "Calcolo dei termini processuali",
@@ -485805,7 +486100,7 @@
    ],
    "lacune": [
     "Sezioni senza fonte: Prove e oneri.",
-    "35 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 29520/2026, Corte di Cassazione — civile, sez. 3, n. 29404/2026, Corte di Cassazione — civile, sez. 3, n. 29409/2026, Corte costituzionale, n. 114/2024, Corte costituzionale, n. 190/2021, Corte di Cassazione — civile, sez. 3, n. 29522/2026."
+    "39 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 29520/2026, Corte di Cassazione — civile, sez. 3, n. 29404/2026, Corte di Cassazione — civile, sez. 3, n. 29409/2026, Corte costituzionale, n. 114/2024, Corte costituzionale, n. 190/2021, Corte di Cassazione — civile, sez. 3, n. 29522/2026."
    ],
    "sintesi": "atto di citazione in opposizione a precetto (art. 615, comma 1, c.p.c.) con istanza di sospensione dell'efficacia esecutiva del titolo per gravi motivi; giudice del luogo dell'esecuzione.",
    "norme_abrogate": [],
@@ -485824,7 +486119,7 @@
      "Collega, l'ordinanza del giudice dell'esecuzione ha un vizio formale: come la contestiamo?"
     ]
    },
-   "fonti_dirette": 15,
+   "fonti_dirette": 16,
    "sezioni_compilate": 8,
    "sezioni_mancanti": [
     "Prove e oneri"
@@ -485840,6 +486135,7 @@
     "norma:cpc:96": "7499cd86deae610d",
     "norma:dl132:3": "71186d080e513109",
     "norma:dlgs28:5": "0316e6a116391430",
+    "norma:cpc:479": "1cac0925f6c5ae80",
     "norma:cpc:624": "158a7a6ded98357b",
     "norma:cpc:27": "81d6ecb19fa3446b",
     "norma:cpc:163": "77209d0b61dd6ee9",
@@ -485848,10 +486144,11 @@
     "pronuncia:Corte di Cassazione — civile|23935/2026": "5fa4b27cb0c37a0e",
     "pronuncia:Corte costituzionale|139/2019": "cc1:6cbb3e5a87ca"
    },
-   "impronta": "d365cbea9a26921b7c75729799e8b0ed7aad36eb41dfee41d425245b15176ee9",
-   "revisione": 17,
-   "generata_il": "2026-11-26T05:54:31+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "9f3dfbaa8e30302114b58ab04f6258629e79a09373e7d19206bd40f0d95547f0",
+   "revisione": 18,
+   "generata_il": "2026-12-27T13:14:45+01:00",
+   "ultimo_controllo": "2026-12-27T13:14:45+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -485954,9 +486251,14 @@
      "data": "2026-11-26T05:54:31+01:00",
      "impronta": "d365cbea9a26921b",
      "motivo": "fonti cambiate: pronuncia:Corte costituzionale|109/2026, pronuncia:Corte costituzionale|139/2019, pronuncia:Corte di Cassazione — civile|23935/2026, pronuncia:Corte costituzionale|271/2017, pronuncia:Corte costituzionale|98/2014"
+    },
+    {
+     "revisione": 18,
+     "data": "2026-12-27T13:14:45+01:00",
+     "impronta": "9f3dfbaa8e303021",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-opposizione-convalida": {
    "id": "ist-opposizione-convalida",
@@ -486305,7 +486607,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "2a98b667c3d09a22"
+         "versione": "44cc434e88d62a80"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -486964,7 +487266,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "2a98b667c3d09a22"
+     "versione": "44cc434e88d62a80"
     },
     {
      "tipo": "norma",
@@ -487176,7 +487478,7 @@
     "norma:cc:2938": "32b6891035863c22",
     "norma:cpc:112": "c96e9319aa0379db",
     "norma:cc:2934": "2ee6bf29315198c9",
-    "norma:cc:2948": "2a98b667c3d09a22",
+    "norma:cc:2948": "44cc434e88d62a80",
     "norma:cc:2935": "2f938970c298cd9b",
     "norma:cc:2943": "0bc42deb2daabefc",
     "norma:cc:1455": "d714691cc81f983a",
@@ -487188,10 +487490,11 @@
     "norma:cpc:116": "37ef8c82fd389102",
     "pronuncia:Corte di Cassazione — civile|5328/2026": "cf9fa4ded5593e60"
    },
-   "impronta": "a0b81e5d35622b55bd2e8719f68477cb9af98834fdfbf9184ca719756fe86e0a",
-   "revisione": 19,
-   "generata_il": "2026-11-26T10:59:31+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "52469fe6ca1d165c837cbab01fe3f51c070bd24e5b715cb02ef5a4d270afb47b",
+   "revisione": 20,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -487306,9 +487609,14 @@
      "data": "2026-11-26T10:59:31+01:00",
      "impronta": "a0b81e5d35622b55",
      "motivo": "fonti cambiate: norma:cpc:28"
+    },
+    {
+     "revisione": 20,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "52469fe6ca1d165c",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-opposizione-di": {
    "id": "ist-opposizione-di",
@@ -489114,7 +489422,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "ef6c6dfb4ad047de"
+         "versione": "d698f45eab654ca1"
         },
         {
          "tipo": "norma",
@@ -489157,7 +489465,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "ef6c6dfb4ad047de"
+         "versione": "d698f45eab654ca1"
         }
        ],
        "verifica": "dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione)",
@@ -489184,7 +489492,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "ef6c6dfb4ad047de"
+         "versione": "d698f45eab654ca1"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -489219,7 +489527,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "ef6c6dfb4ad047de"
+         "versione": "d698f45eab654ca1"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -489241,7 +489549,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "ef6c6dfb4ad047de"
+         "versione": "d698f45eab654ca1"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -489352,7 +489660,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "ef6c6dfb4ad047de",
+     "versione": "d698f45eab654ca1",
      "stato_biblioteca": "vigente"
     },
     {
@@ -489437,15 +489745,16 @@
    "stato_verifica": "verificata",
    "errori_segnalati": [],
    "dipendenze": {
-    "norma:cpc:650": "ef6c6dfb4ad047de",
+    "norma:cpc:650": "d698f45eab654ca1",
     "norma:cpc:491": "864ac55402f605e0",
     "norma:cpc:645": "7ef93b76460dece9",
     "pronuncia:Corte costituzionale|37/1973": "cc1:6720354c0846"
    },
-   "impronta": "4fc9f17adea04387333b1d8aeda2dd1a3f913dd0ad0c0d31320853651b0e0554",
-   "revisione": 17,
-   "generata_il": "2026-12-25T23:27:32+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "283d09bc7dea51248048dd13c0e6349459f9d68e22b0c55f1be67ae3f79ba101",
+   "revisione": 18,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -489548,9 +489857,14 @@
      "data": "2026-12-25T23:27:32+01:00",
      "impronta": "4fc9f17adea04387",
      "motivo": "fonti cambiate: norma:cpc:491, pronuncia:Corte costituzionale|37/1973"
+    },
+    {
+     "revisione": 18,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "283d09bc7dea5124",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-opposizione-terzo": {
    "id": "ist-opposizione-terzo",
@@ -489707,7 +490021,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "a8a512cd9b78ba36"
+         "versione": "26b0c8f1c7896b7c"
         },
         {
          "testo_anteriore": {
@@ -489935,7 +490249,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "a8a512cd9b78ba36"
+     "versione": "26b0c8f1c7896b7c"
     },
     {
      "testo_anteriore": {
@@ -490009,13 +490323,14 @@
     "norma:cpc:406": "be1fa8b3ecc6d804",
     "norma:cpc:407": "6714d2f65c676267",
     "norma:cpc:408": "10679c47249c3401",
-    "norma:cpc:325": "a8a512cd9b78ba36",
+    "norma:cpc:325": "26b0c8f1c7896b7c",
     "norma:cpc:326": "358eb8a805aa88ab"
    },
-   "impronta": "d8045720ec566b66833423d664c6f464c03a606b3e5a81e35abb80cd03da3de6",
-   "revisione": 15,
-   "generata_il": "2026-11-26T10:31:00+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "8df1f1090eb1120396006e49f3ceaa06a890be5b5f4309c4b74a8da971008df0",
+   "revisione": 16,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -490106,9 +490421,14 @@
      "data": "2026-11-26T10:31:00+01:00",
      "impronta": "d8045720ec566b66",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 16,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "8df1f1090eb11203",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-opposizione-terzo-esecuzione": {
    "id": "ist-opposizione-terzo-esecuzione",
@@ -493468,7 +493788,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "c36a89f4f1ae99b3",
+         "versione": "19ac86b5de7333c4",
          "atto_dedotto": "atto dedotto dalle norme citate dalla stessa regola"
         }
        ],
@@ -493506,7 +493826,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "c36a89f4f1ae99b3"
+         "versione": "19ac86b5de7333c4"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -493608,7 +493928,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "c36a89f4f1ae99b3"
+         "versione": "19ac86b5de7333c4"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -493795,7 +494115,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "c36a89f4f1ae99b3",
+     "versione": "19ac86b5de7333c4",
      "atto_dedotto": "atto dedotto dalle norme citate dalla stessa regola"
     },
     {
@@ -493920,22 +494240,17 @@
    "dipendenze": {
     "norma:tui:5": "861e9ba3ef13d5cd",
     "norma:tui:13": "5406f2feadc56a99",
-    "norma:dlgs286:30": "c36a89f4f1ae99b3",
+    "norma:dlgs286:30": "19ac86b5de7333c4",
     "norma:dlgs286:6": "b99cbc0c0dcf2788",
     "norma:dlgs150:20": "01d43294774f21bf",
     "norma:dlgs150:18": "da4289ea27b2c9cc"
    },
-   "impronta": "2111c927f057816e654e6da6599babd608e4005ddd8b436bd890b797517f95c0",
-   "revisione": 20,
-   "generata_il": "2026-11-26T15:58:34+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "150c5eeb61fb4d49c37a39ae2c612da87a8a26eb89e2bf3e0102a64e664bad9f",
+   "revisione": 21,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
-    {
-     "revisione": 1,
-     "data": "2026-11-24T00:20:43+01:00",
-     "impronta": "9ad34f43dc4d316f",
-     "motivo": "prima generazione"
-    },
     {
      "revisione": 2,
      "data": "2026-11-24T01:07:27+01:00",
@@ -494049,9 +494364,14 @@
      "data": "2026-11-26T15:58:34+01:00",
      "impronta": "2111c927f057816e",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 21,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "150c5eeb61fb4d49",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-petizione-eredita": {
    "id": "ist-petizione-eredita",
@@ -502438,7 +502758,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "736050f30d4d71ef"
+         "versione": "d052665f98b468be"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -502707,7 +503027,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "3798af16206abf88"
+         "versione": "31922aca57f21b38"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -502729,7 +503049,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "736050f30d4d71ef"
+         "versione": "d052665f98b468be"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -502800,7 +503120,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "3798af16206abf88"
+         "versione": "31922aca57f21b38"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -502907,7 +503227,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "736050f30d4d71ef",
+     "versione": "d052665f98b468be",
      "stato_biblioteca": "vigente"
     },
     {
@@ -503033,7 +503353,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "3798af16206abf88"
+     "versione": "31922aca57f21b38"
     },
     {
      "tipo": "norma",
@@ -503128,7 +503448,7 @@
    "stato_verifica": "verificata",
    "errori_segnalati": [],
    "dipendenze": {
-    "norma:cpc:642": "736050f30d4d71ef",
+    "norma:cpc:642": "d052665f98b468be",
     "norma:cpc:648": "1f562281b531456d",
     "norma:cpc:633": "650f7095d9bfba54",
     "norma:cpc:634": "1c95e3d4a35eafef",
@@ -503137,21 +503457,16 @@
     "norma:cpc:641": "257353832d5720c4",
     "norma:cpc:645": "7ef93b76460dece9",
     "norma:cpc:644": "5e162b8609e86369",
-    "norma:cpc:637": "3798af16206abf88",
+    "norma:cpc:637": "31922aca57f21b38",
     "norma:cpc:649": "b030b5e8f30a3e16",
     "pronuncia:Corte di Cassazione — civile|24031/2026": "c814fd6235ccf4a7"
    },
-   "impronta": "1b1c689d261b21abd7ffa90d5bffe3dcb35018dedf21792943c15ba7c6d131f7",
-   "revisione": 25,
-   "generata_il": "2026-12-25T23:27:32+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "773cadf2e3fa5607a991b34296eb8a6b69914f1284948695f75f5782e4c01fd1",
+   "revisione": 26,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
-    {
-     "revisione": 6,
-     "data": "2026-11-24T04:20:29+01:00",
-     "impronta": "7bada162c28db52f",
-     "motivo": "contenuto delle regole cambiato con le stesse fonti"
-    },
     {
      "revisione": 7,
      "data": "2026-11-24T04:21:07+01:00",
@@ -503265,9 +503580,14 @@
      "data": "2026-12-25T23:27:32+01:00",
      "impronta": "1b1c689d261b21ab",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 26,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "773cadf2e3fa5607",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-querela": {
    "id": "ist-querela",
@@ -513131,7 +513451,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "d370401a6beed11e"
+         "versione": "c2a3c0d78d07ff27"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -513181,7 +513501,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "d370401a6beed11e"
+         "versione": "c2a3c0d78d07ff27"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -513215,7 +513535,7 @@
      "stato": "compilata",
      "voci": [
       {
-       "testo": "Chi intende esercitare un'azione innanzi al giudice civile relativa a una controversia di risarcimento del danno derivante da responsabilità sanitaria è tenuto preliminarmente a proporre ricorso ai sensi dell'articolo 696 bis del codice di procedura civile dinanzi al giudice competente.",
+       "testo": "Chi intende esercitare un'azione innanzi al giudice civile relativa a una controversia di risarcimento del danno derivante da responsabilità sanitaria è tenuto preliminarmente a proporre ricorso ai sensi dell'articolo 696-bis del codice di procedura civile dinanzi al giudice competente.",
        "fonti": [
         {
          "tipo": "norma",
@@ -513223,14 +513543,14 @@
          "citazione": "art. 8 l. 24/2017",
          "rubrica": "Tentativo obbligatorio di conciliazione",
          "comma": "",
-         "ancora": "Chi intende esercitare un'azione innanzi al giudice civile relativa a una controversia di risarcimento del danno derivante da responsabilita' sanitaria e' tenuto preliminarmente a proporre ricorso ai sensi dell'articolo 696 bis del codice di procedura civile dinanzi al giudice competente",
+         "ancora": "Chi intende esercitare un'azione innanzi al giudice civile relativa a una controversia di risarcimento del danno derivante da responsabilità sanitaria è tenuto preliminarmente a proporre ricorso ai sensi dell'articolo 696-bis del codice di procedura civile dinanzi al giudice competente",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2017-03-08;24~art8",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "d370401a6beed11e"
+         "versione": "c2a3c0d78d07ff27"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -513420,7 +513740,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "d370401a6beed11e",
+     "versione": "c2a3c0d78d07ff27",
      "stato_biblioteca": "vigente"
     },
     {
@@ -513714,7 +514034,7 @@
    "errori_segnalati": [],
    "dipendenze": {
     "norma:l24:7": "e9f98b46e60c08b8",
-    "norma:l24:8": "d370401a6beed11e",
+    "norma:l24:8": "c2a3c0d78d07ff27",
     "norma:l24:12": "77fc4efe69bbd03c",
     "norma:cpc:696bis": "5844a312565fba53",
     "norma:cc:2938": "32b6891035863c22",
@@ -513733,10 +514053,11 @@
     "norma:cpc:115": "8874c35c61f6d6de",
     "norma:cpc:116": "37ef8c82fd389102"
    },
-   "impronta": "97fad9951649c63b77d5956a8b114bc2068fd09f16e2471caf1536841dc2e5c4",
-   "revisione": 18,
-   "generata_il": "2026-11-26T15:16:09+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "299d246166f253665b74e39c4c38d1e4aee785a0b1e123b68cd5b179084df904",
+   "revisione": 19,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -513845,9 +514166,14 @@
      "data": "2026-11-26T15:16:09+01:00",
      "impronta": "97fad9951649c63b",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 19,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "299d246166f25366",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-revoca-amministratore": {
    "id": "ist-revoca-amministratore",
@@ -514598,7 +514924,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "a8a512cd9b78ba36"
+         "versione": "26b0c8f1c7896b7c"
         },
         {
          "testo_anteriore": {
@@ -514934,7 +515260,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "a8a512cd9b78ba36"
+     "versione": "26b0c8f1c7896b7c"
     },
     {
      "testo_anteriore": {
@@ -515043,15 +515369,16 @@
     "norma:cpc:402": "2ad3e30e44291036",
     "norma:cpc:403": "dae0e36f9128aa7e",
     "norma:l742:1": "d2f33fde36c6cab2",
-    "norma:cpc:325": "a8a512cd9b78ba36",
+    "norma:cpc:325": "26b0c8f1c7896b7c",
     "norma:cpc:326": "358eb8a805aa88ab",
     "norma:cpc:327": "3e877539f1fa0e9a",
     "pronuncia:Corte di Cassazione — civile|28911/2026": "d38704db8f79d87b"
    },
-   "impronta": "d48b68c1de55d76555569ee12724bdf70c131ef0514915e0f2ae63d1ba97fd90",
-   "revisione": 17,
-   "generata_il": "2026-11-26T15:58:34+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "3def4f1f05966f826e7304c0625923a6c27f9cb44c9ab144e72171d5c8fcd5cd",
+   "revisione": 18,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -515154,9 +515481,14 @@
      "data": "2026-11-26T15:58:34+01:00",
      "impronta": "d48b68c1de55d765",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 18,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "3def4f1f05966f82",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-ricerca-beni": {
    "id": "ist-ricerca-beni",
@@ -515747,7 +516079,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "2a98b667c3d09a22"
+         "versione": "44cc434e88d62a80"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -515922,7 +516254,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "2a98b667c3d09a22"
+         "versione": "44cc434e88d62a80"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -516075,7 +516407,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "2a98b667c3d09a22"
+         "versione": "44cc434e88d62a80"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -516759,7 +517091,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "2a98b667c3d09a22"
+     "versione": "44cc434e88d62a80"
     },
     {
      "tipo": "norma",
@@ -517074,7 +517406,7 @@
     "norma:cpc:413": "f3a69b5c4f2b6203",
     "norma:cpc:415": "4c73da4cf9658ba6",
     "norma:cpc:429": "bd356badf417fb65",
-    "norma:cc:2948": "2a98b667c3d09a22",
+    "norma:cc:2948": "44cc434e88d62a80",
     "norma:cpc:410": "5fd598e16753a87a",
     "norma:cpc:416": "9d996db86d16b772",
     "norma:cpc:420": "288cd4959fa66d5c",
@@ -517094,17 +517426,12 @@
     "pronuncia:Corte di Cassazione — civile|28745/2026": "9060d3cb4b531dc7",
     "pronuncia:Corte costituzionale|67/2023": "cc1:8b337f2b8297"
    },
-   "impronta": "5b20d39316e2744d07eeb30e69ab6d5e7ff86fbe9a1b51944f9404b5951dca75",
-   "revisione": 23,
-   "generata_il": "2026-11-26T10:53:45+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "37aae62e8834e3efc8f9f2df5d2f84cd3c804a2f08e0c221b5fdefb9eb407d92",
+   "revisione": 24,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
-    {
-     "revisione": 4,
-     "data": "2026-11-24T04:04:27+01:00",
-     "impronta": "39cdee6e76e4b6fa",
-     "motivo": "fonti cambiate: norma:cc:2697, norma:cc:2935, norma:cc:2943, pronuncia:Corte di Cassazione — civile|27991/2026"
-    },
     {
      "revisione": 5,
      "data": "2026-11-24T04:05:15+01:00",
@@ -517218,9 +517545,14 @@
      "data": "2026-11-26T10:53:45+01:00",
      "impronta": "5b20d39316e2744d",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 24,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "37aae62e8834e3ef",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-ricorso-442": {
    "id": "ist-ricorso-442",
@@ -520015,7 +520347,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "2a98b667c3d09a22"
+         "versione": "44cc434e88d62a80"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -520132,7 +520464,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "2a98b667c3d09a22"
+         "versione": "44cc434e88d62a80"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -520176,7 +520508,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "2a98b667c3d09a22"
+         "versione": "44cc434e88d62a80"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -520951,7 +521283,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "2a98b667c3d09a22"
+     "versione": "44cc434e88d62a80"
     },
     {
      "tipo": "norma",
@@ -521264,7 +521596,7 @@
     "norma:cc:2938": "32b6891035863c22",
     "norma:cpc:112": "c96e9319aa0379db",
     "norma:cc:2934": "2ee6bf29315198c9",
-    "norma:cc:2948": "2a98b667c3d09a22",
+    "norma:cc:2948": "44cc434e88d62a80",
     "norma:cc:2935": "2f938970c298cd9b",
     "norma:cc:2943": "0bc42deb2daabefc",
     "norma:rd1611:11": "acb9a3053a3dc4b5",
@@ -521283,17 +521615,12 @@
     "pronuncia:Corte di Cassazione — civile|13227/2026": "56fefd9600480714",
     "pronuncia:Corte di Cassazione — civile|28745/2026": "9060d3cb4b531dc7"
    },
-   "impronta": "f72f74f86326c006f902a26aa986fd7ab826fcb2c12b9fec5ae79a900d221428",
-   "revisione": 24,
-   "generata_il": "2026-11-26T10:53:45+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "48587983e47a21782c1d0196e17dffa5413c3c2b47f0bcd582f69b9a5c2c86de",
+   "revisione": 25,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
-    {
-     "revisione": 5,
-     "data": "2026-11-24T04:05:15+01:00",
-     "impronta": "8925bfc38759e7a2",
-     "motivo": "contenuto delle regole cambiato con le stesse fonti"
-    },
     {
      "revisione": 6,
      "data": "2026-11-24T04:24:43+01:00",
@@ -521407,9 +521734,14 @@
      "data": "2026-11-26T10:53:45+01:00",
      "impronta": "f72f74f86326c006",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 25,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "48587983e47a2178",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-ricorso-gdp-cds": {
    "id": "ist-ricorso-gdp-cds",
@@ -527419,7 +527751,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "4144b4ba08129e6d"
+         "versione": "04df0f1185852071"
         },
         {
          "tipo": "norma",
@@ -527461,7 +527793,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "4144b4ba08129e6d"
+         "versione": "04df0f1185852071"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -527558,7 +527890,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "4144b4ba08129e6d"
+         "versione": "04df0f1185852071"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -527757,7 +528089,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "4144b4ba08129e6d",
+     "versione": "04df0f1185852071",
      "stato_biblioteca": "vigente"
     },
     {
@@ -527922,7 +528254,7 @@
    "stato_verifica": "lacune",
    "errori_segnalati": [],
    "dipendenze": {
-    "norma:cc:519": "4144b4ba08129e6d",
+    "norma:cc:519": "04df0f1185852071",
     "norma:cc:480": "1512d31b2d9be96a",
     "norma:cc:525": "f9de5d2722e4cf5c",
     "norma:cc:485": "e9995b00ed463c54",
@@ -527932,10 +528264,11 @@
     "pronuncia:Corte di Cassazione — civile|17656/2026": "20a4444a831919c0",
     "pronuncia:Corte di Cassazione — civile|18652/2026": "e377aa889a2ba7a1"
    },
-   "impronta": "ef35d5e6a6d5e885c1902abf603a09e0b582942f4fd7c0ad43cbabc6bba95eb5",
-   "revisione": 15,
-   "generata_il": "2026-11-28T18:06:14+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "52c30f341f45525d99295b5cba32d1cbd6b161e17becfcc84142a472032e14fd",
+   "revisione": 16,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -528026,9 +528359,14 @@
      "data": "2026-11-28T18:06:14+01:00",
      "impronta": "ef35d5e6a6d5e885",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 16,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "52c30f341f45525d",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-rinvio-pregiudiziale-ue": {
    "id": "ist-rinvio-pregiudiziale-ue",
@@ -536571,7 +536909,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "2a98b667c3d09a22"
+         "versione": "44cc434e88d62a80"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -537514,7 +537852,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "2a98b667c3d09a22"
+     "versione": "44cc434e88d62a80"
     },
     {
      "tipo": "norma",
@@ -537787,7 +538125,7 @@
     "norma:cc:2938": "32b6891035863c22",
     "norma:cpc:112": "c96e9319aa0379db",
     "norma:cc:2934": "2ee6bf29315198c9",
-    "norma:cc:2948": "2a98b667c3d09a22",
+    "norma:cc:2948": "44cc434e88d62a80",
     "norma:cc:2935": "2f938970c298cd9b",
     "norma:cc:2943": "0bc42deb2daabefc",
     "norma:cc:1455": "d714691cc81f983a",
@@ -537803,17 +538141,12 @@
     "pronuncia:Corte di Cassazione — civile|33807/2025": "aad150b1bd81efa3",
     "pronuncia:Corte di Cassazione — civile|25889/2023": "8ca93da3d1f5b364"
    },
-   "impronta": "75c663c9700ef0fa9cfa285f0d03a16b3edd76bad3866abb5a8bcd8b2c7be87a",
-   "revisione": 24,
-   "generata_il": "2026-11-26T15:16:09+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "e32593c731d68292f0868fa921b83c04c34a1b5e7019dc3fdbbf0b2590feb6cb",
+   "revisione": 25,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
-    {
-     "revisione": 5,
-     "data": "2026-11-24T04:20:29+01:00",
-     "impronta": "810717827ad9dae5",
-     "motivo": "contenuto delle regole cambiato con le stesse fonti"
-    },
     {
      "revisione": 6,
      "data": "2026-11-24T04:24:43+01:00",
@@ -537927,9 +538260,14 @@
      "data": "2026-11-26T15:16:09+01:00",
      "impronta": "75c663c9700ef0fa",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 25,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "e32593c731d68292",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-silenzio": {
    "id": "ist-silenzio",
@@ -541334,7 +541672,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "2a98b667c3d09a22"
+         "versione": "44cc434e88d62a80"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -541401,7 +541739,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "736050f30d4d71ef"
+         "versione": "d052665f98b468be"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -541576,7 +541914,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "2a98b667c3d09a22"
+         "versione": "44cc434e88d62a80"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -541835,7 +542173,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "2a98b667c3d09a22"
+         "versione": "44cc434e88d62a80"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -541915,7 +542253,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "3798af16206abf88"
+         "versione": "31922aca57f21b38"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -541959,7 +542297,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "2a98b667c3d09a22"
+         "versione": "44cc434e88d62a80"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -542089,7 +542427,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "3798af16206abf88"
+         "versione": "31922aca57f21b38"
         },
         {
          "tipo": "norma",
@@ -542406,7 +542744,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "2a98b667c3d09a22",
+     "versione": "44cc434e88d62a80",
      "stato_biblioteca": "vigente"
     },
     {
@@ -542459,7 +542797,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "736050f30d4d71ef"
+     "versione": "d052665f98b468be"
     },
     {
      "tipo": "norma",
@@ -542661,7 +542999,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "3798af16206abf88"
+     "versione": "31922aca57f21b38"
     },
     {
      "tipo": "norma",
@@ -542879,11 +543217,11 @@
    "errori_segnalati": [],
    "dipendenze": {
     "norma:cc:2120": "2f1c918000c14f0b",
-    "norma:cc:2948": "2a98b667c3d09a22",
+    "norma:cc:2948": "44cc434e88d62a80",
     "norma:cpc:429": "bd356badf417fb65",
     "norma:cpc:410": "5fd598e16753a87a",
     "norma:cpc:633": "650f7095d9bfba54",
-    "norma:cpc:642": "736050f30d4d71ef",
+    "norma:cpc:642": "d052665f98b468be",
     "norma:dl132:3": "71186d080e513109",
     "norma:dlgs28:5": "0316e6a116391430",
     "norma:cpc:416": "9d996db86d16b772",
@@ -542898,7 +543236,7 @@
     "norma:l742:3": "261cf56a55f7c3a2",
     "norma:cpc:645": "7ef93b76460dece9",
     "norma:cpc:414": "0e10ab5081c2b964",
-    "norma:cpc:637": "3798af16206abf88",
+    "norma:cpc:637": "31922aca57f21b38",
     "norma:cpc:409": "7187a8d1f3c0e1ed",
     "norma:cpc:413": "f3a69b5c4f2b6203",
     "norma:cc:2697": "96cac2d7c8ce98b8",
@@ -542912,17 +543250,12 @@
     "prassi:INPS|Messaggio 2418/2026": "950342d86766064d",
     "prassi:INPS|Circolare 70/2023": "fa1b6efe16d11a4c"
    },
-   "impronta": "9d09d8c0c2fa1ef3f550bb4ef589babd972fc071e04441c09ae64f1dfe7814cc",
-   "revisione": 30,
-   "generata_il": "2026-12-25T23:27:32+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "aa4eabde1a166fe50ae38ea6146d6a5d1a6e0bd5c94a239c5ee1dfb23841efdc",
+   "revisione": 31,
+   "generata_il": "2026-12-27T13:13:06+01:00",
+   "ultimo_controllo": "2026-12-27T13:13:06+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
-    {
-     "revisione": 11,
-     "data": "2026-11-24T04:26:46+01:00",
-     "impronta": "e81577e5260616c5",
-     "motivo": "contenuto delle regole cambiato con le stesse fonti"
-    },
     {
      "revisione": 12,
      "data": "2026-11-24T04:34:33+01:00",
@@ -543036,9 +543369,14 @@
      "data": "2026-12-25T23:27:32+01:00",
      "impronta": "9d09d8c0c2fa1ef3",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 31,
+     "data": "2026-12-27T13:13:06+01:00",
+     "impronta": "aa4eabde1a166fe5",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-transazione": {
    "id": "ist-transazione",

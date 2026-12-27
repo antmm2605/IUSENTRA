@@ -43,6 +43,20 @@ dirmi scadono scaduta scaduto scadenziario esattamente""".split())
 # sentenza» fra sei mesi (prova scritta del 25/12/2026): le parole che non sono un titolo non scelgono una scadenza.
 
 
+# Parole comuni a molti titoli: da sole non dicono di quale scadenza si parla («l'opposizione a decreto ingiuntivo»
+# trovava «Notificare ricorso e decreto di fissazione dell'udienza», prova del 26/12/2026).
+_DEBOLI = {"decreto", "ricorso", "udienza", "notifica", "notificare", "istanza", "giudice", "tribunale", "sentenza", "causa"}
+
+
+def _piu_vicine(scadenze, parole: list[str]) -> list:
+    """Le scadenze con più parole in comune con la domanda; nessuna se in comune ci sono solo parole generiche."""
+    comuni = [(set(parole) & set(_norm(item.titolo).split()), (due, item)) for due, item in scadenze]
+    forti = set(parole) - _DEBOLI
+    valide = [(len(c), voce) for c, voce in comuni if c and (c & forti or not forti)]
+    massimo = max((n for n, _ in valide), default=0)
+    return [voce for n, voce in valide if n == massimo]
+
+
 def _parole(q: str) -> list[str]:
     return [w for w in q.split() if len(w) >= 5 and w not in _GENERICHE]
 
@@ -185,8 +199,7 @@ def _seguito_scadenza(q: str, state: dict):
     from web.services.lex_colloquio_studio import _di_quale_pratica
 
     oggi = datetime.now(db.ROME).date()
-    trovate = [(due, item) for due, item in db.deadlines(oggi - timedelta(days=30), oggi + timedelta(days=365), "", "")
-               if any(w in _norm(item.titolo).split() for w in parole)]
+    trovate = _piu_vicine(db.deadlines(oggi - timedelta(days=30), oggi + timedelta(days=365), "", ""), parole)
     if not trovate:
         return None
     due, item = _scadenza_indicata(trovate, oggi, state)

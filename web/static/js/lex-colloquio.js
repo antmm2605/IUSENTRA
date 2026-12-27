@@ -181,7 +181,15 @@ async function capture(signal, overlap) {
   const frames = []
   let listening = !overlap, waiting = 0, recent = [], consecutive = 0, sawPlayback = false
   let interrupted = false
+  let voiced = 0, quiet = 0, sopra = 0, muti = 0
   function ready() {
+    if (!listening && !interrupted && sopra >= 3) {
+      // Chi risponde sulle ultime parole di Lex sta già parlando: l'inizio della frase non si perde.
+      frames.push(...recent)
+      voiced = sopra
+      quiet = muti
+    }
+    recent = []
     listening = true
     if (!finished && !signal.aborted) {
       send.hidden = false
@@ -231,7 +239,7 @@ async function capture(signal, overlap) {
     if (signal.aborted) return
     source = ctx.createMediaStreamSource(stream)
     tap = new AudioWorkletNode(ctx,'lex-microfono')
-    let voiced = 0, quiet = 0, fondo = 0, taratura = 0
+    let fondo = 0, taratura = 0
     tap.port.onmessage = ({data})=>{
       if (finished || signal.aborted) return
       const energy = data.reduce((sum,v)=>sum+v*v,0)/data.length
@@ -250,15 +258,18 @@ async function capture(signal, overlap) {
         if (!sawPlayback) return
         // Disattiva l'interruzione tra due frammenti, ma conserva il breve
         // pre-roll: una correzione può cominciare proprio tra i frammenti.
+        // Finché chi parla non tace per quattro decimi di secondo si conserva la frase intera, al più tre secondi.
         recent.push(data)
-        if (recent.length > 10) recent.shift()
         consecutive = energy > 0.0009 ? consecutive + 1 : 0
+        if (consecutive) { sopra++; muti = 0 }
+        else if (++muti >= 10) sopra = 0
+        while (recent.length > (sopra >= 3 ? 75 : 10)) recent.shift()
         overlap.pending?.(consecutive)
         // La soglia è prudenziale, non una garanzia contro l'eco acustica.
         if (playing && consecutive >= 6) {
           frames.push(...recent)
           recent = []
-          voiced = consecutive
+          voiced = Math.max(consecutive, sopra)
           interrupted = true
           overlap.interrupt()
           ready()
@@ -268,7 +279,9 @@ async function capture(signal, overlap) {
       // Ogni blocco dura 40 ms. Il silenzio iniziale non consuma il
       // limite audio. Conserva l'attacco anche per risposte come “sì”.
       if (voiced < 3) {
-        if (++waiting > 350 && (!voiced || waiting > 360)) return stop('Non ho sentito la domanda. Riprova.')
+        // Quaranta secondi: chi legge la risposta o pensa alla domanda non deve toccare lo schermo per riprendere
+        // (prova a voce del 27/12/2026: dopo quattordici secondi la chiamata smetteva di ascoltare).
+        if (++waiting > 1000 && (!voiced || waiting > 1010)) return stop('Non ho sentito la domanda. Riprova.')
         if (frames.length >= 10) frames.shift()
         if (energy > voce) { voiced++; quiet=0 }
         else if (++quiet >= 3) voiced = 0

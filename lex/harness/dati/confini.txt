@@ -1,0 +1,150 @@
+# Confini fra le schede di base e gli altri strumenti: con queste parole la scheda non risponde, perché la domanda è di
+# un'altra regola. Una riga per scheda («regola: espressione»), su testo minuscolo e senza accenti; si aggiunge solo dopo
+# aver visto una domanda finita alla risposta sbagliata (prima raccolta: 27/12/2026, prove per materia).
+ban_fideiussione: garante (?:della |per la )?privacy|\bal garante\b|\bdel garante\b|dati (?:personali|sanitari)
+cond_delibera_contraria: \bspa\b|\bsrl\b|\bs r l\b|\bs p a\b|societa|soci[oa]?\b
+vb_soci_assemblea: impugn\w*|contest\w*|contrari\w*
+soc_debiti_srl: responsabilita|amministrator\w*
+vi_amministratore: distratt\w*|responsabilita|danni alla societa|agire
+vb_operazioni_societa: uscire|reced\w*|recesso|dissenzient\w*
+vi_concordato: composizione negoziata
+vi_sovraindebitamento: esdebitazion\w*|incapient\w*|ristrutturazione dei debiti
+vx_piani_crisi: consumator\w*|\bocc\b
+ese_prima_casa: divan\w*|mobil[ei]\b|mia proprieta|liquidazione controllata|iscrizione a ruolo|trascritt\w*|resto in casa|evitare la vendita|conversion\w*
+vq_ufficiale_a_casa: vendita|dopo il verbale|\bruolo\b|mia proprieta|in casa di mi\w+
+vy_costituzione_attore: pignorament\w*|termini a comparire|notificare un atto
+proc_sentenza_esecutiva: opposizione di terzo
+ese_opposizione_decreto: mediazione|tardiv\w*|mai (?:ricevut\w*|notificat\w*)|solo ora|vecchio indirizzo|va notificato|emission\w*|dopo quanto si notifica
+vx_sequestri: reclamo|riesame|preventiv\w*(?!.{0,30}probatori)|impignorabil\w*
+lav_stipendio_non_pagato: prescri\w*|prescritt\w*|monitori\w*|ingiuntiv\w*|ingiunzion\w*|\btfr\b|livello inferiore|azienda sanitaria|\basl\b
+vl_ferie: monitori\w*|ingiuntiv\w*|\btfr\b|docent\w*|ferie non godute alla cessazione
+lav_in_nero: affitt\w*|inquilin\w*|canon\w*|locator\w*|proprietari\w*
+lav_mansioni_trasferimento: demansiona\w*|isolan\w*|fotocopie
+vl_contratto_termine: impugn\w*|\basl\b|\bate\b|scuola|assunzione stabile
+vs_sostegno_scuola: contratti a termine|contratto a termine|precari\w*
+vl_permessi_104: verbale|ricorso|riconosciment\w*
+vl_naspi: giusta causa
+vl_preavviso: licenziare un
+vb_associazioni: garante|\binps\b|comitato provinciale|spettacolo|danni al comitato
+vq_convivenza_finita: separars\w*|separazione|coniuge
+fam_violenza_in_casa: divorzio|archivia\w*|ordine (?:di protezione|del giudice)|al lavoro|collegh\w*|superior[ei]
+fam_figli_estero: collocament\w*
+fam_affidamento: qual[ei] tribunale|quale giudice
+fam_andare_via_di_casa: separarci|separarmi|giudizialmente
+vf_paternita: disconosc\w*
+vs_fratello_scoperto: negoziazione|mantenimento|accordo
+suc_primi_passi: inventari\w*
+suc_quote_senza_testamento: non ci sono figli|senza figli|blocca la vendita
+vq_impugna_testamento: diseredat\w*|testamento falso
+vs_lascito_associazione: inventari\w*|minor[ei]|(?:ai|al|a mio|a mia|ai miei) nipot\w*
+vz_conciliazione: \bctu\b|\batp\b|bollett\w*|telefon\w*
+cons_bolletta: arera|conciliazione|coinquilin\w*
+vs_rate_fisco: definizione agevolata|rottamazion\w*
+trib_avviso_accertamento: ridurre|trattare|adesione
+vu_ricorso_tar: sospensiv\w*|cautelar\w*|contributo unificato|quanto (?:costa|si paga)
+vt_recesso: disdett\w*|fuori dai locali|iniz\w* dell esecuzione
+va_durata: reced\w*|recesso
+va_registrazione: oltre il canone|riconsegna
+obb_prescrizione_debito: mediazione
+vp_onere_prova: custod\w*|assegno divorzile
+vr_furto: prescri\w*|abbreviat\w*|patteggi\w*|messa alla prova|appell\w*|diffam\w*|facebook|scritto|calunni\w*
+vn_ricettazione: patteggi\w*|abbreviat\w*|messa alla prova
+vs_condannato_che_fare: appell\w*|fare ricorso
+vw_convenuto: parte civile|rito ordinario|cita la norma
+vk_415bis: messa alla prova
+proc_cassazione: bancarotta|imputat\w*|proscioglimento|sentenza di condanna|reato estinto
+proc_testimone_assente: querel\w*
+pen_dopo_la_denuncia: archivia\w*
+pen_furto_subito: querel\w*|mi (?:ha|hanno) (?:denunciat|querelat|accusat)\w*|(?:sono|stat[oa]) (?:denunciat|querelat|accusat|indagat)\w*
+pen_truffa_online: annullament\w*|\bdolo\b
+pen_diffamazione_internet: risarciment\w*|sede civile
+pen_durata_processo: prescri\w*
+wb_cellulare_guida: prefetto
+cds_multa_contestare: prefetto
+vs_incendio_auto: pirotecnic\w*|razz[oi]\b|fuochi d artificio
+proc_giudice_di_pace: declinat\w*|riassunzion\w*|regolamento
+proc_senza_avvocato: investit\w*|procedura con gli avvocati
+vj_conformita_catastale: confin[ei]
+vr_turbativa: possess\w*|manutenzione
+vb_possessorie: manutenzione|reintegrazion\w*|spoglio|spogliat\w*|spoglio
+wc_antenna_telefonia: urgen\w*|imminent\w*
+con_penale: vessatori\w*
+vx_imputabilita: decadut\w*|\btermine\b
+vt_transazione: impugn\w*|annull\w*|ingannat\w*|straordinar\w*|dipendent\w*|lavor\w*
+vb_requisiti_contratto: verbale|a voce
+vs_investimenti_banca: centrale (?:dei )?rischi|sofferenza|mediazion\w*
+wb_fido_revocato: capitalizza\w*|anatocism\w*
+imp_insinuazione_passivo: concordato
+vb_prescrizioni_presuntive: retribuzion\w*
+vy_mantenimento_figli: negoziazione
+vg_mediazione: opposizione al decreto|chi deve avviare|canon\w*|in nero|sfratt\w*|morosit\w*|lite|contratto di \w+|cliente
+ve_successione_legittima: non ci sono figli|senza figli
+vf_adozione: delibera\w*|\bspa\b|decision\w*
+vw_infedelta_amministratore: prescri\w*|azione di responsabilita
+vf_conviventi: coniuge|separars\w*
+vs_rinuncia_firmata: dove conviene|propone
+vk_persona_offesa: archivia\w*
+proc_sequestro: impignorabil\w*
+vl_dimissioni: \btfr\b
+suc_legittima: ledon\w*|leso|lesa|lede
+ve_legittima: ledon\w*|leso|lesa|lede
+lav_preavviso_dimissioni: licenziare un
+vs_antenna: urgen\w*|imminent\w*
+vz_costo_mediazione: in nero|canon[ei]
+suc_diseredare: impugn\w*
+obb_recupero_credito: riconoscimento di debito|monitori\w*|da (?:oltre |piu di |quasi )?(?:nove|dieci|undici|dodici|tredici|quindici|venti|trenta) anni|(?:9|1\d|2\d) anni fa
+wb_veterinario: a piedi|in macchina
+ese_precetto_durata: inizia\w* l esecuzione|iniziare|\b(?:pubblic[ao] amministrazion\w*|amministrazion\w* pubblic\w*|enti? pubblic\w*|comune|regione|provincia|ministero|asl|inps|prefettura|stato)\b.{0,90}\b(?:non (?:mi |ci |gli |le )?(?:\w+ )?paga\w*|precetto|pignor\w*)\b|\bpignor\w*.{0,60}\b(?:amministrazion\w* pubblic\w*|pubblic[ao] amministrazion\w*|enti? pubblic\w*|comune|regione|provincia|ministero|asl|inps)\b
+fam_separarsi: collocament\w*|cambiar\w*|modific\w*|e la convivenza
+wa_conto_defunto: rinunci\w*
+proc_perdere_appello: entro quando|termin\w*
+obb_interessi_mora: soglia|usur\w*|gratuito
+vf_addebito: separarsi e possibile|intollerabil\w*
+vl_straordinario: transazion\w*|conciliazion\w*|firmar\w*
+vn_truffa: archivia\w*|mi (?:ha|hanno) (?:denunciat|querelat|accusat)\w*|(?:sono|stat[oa]) (?:denunciat|querelat|accusat|indagat)\w*
+vi_dpo: violazion\w*|data breach
+vw_acconto_ripensamento: caparra confirmatoria|firmato una caparra
+con_comodato: mediazion\w*|comprare casa
+vz_termini_impugnazione: lavoro|lavorator\w*|penal\w*|reclusione|un anno e|anni e
+vr_guida_ebbrezza: decreto penale
+vg_atto_citazione: termini a comparire
+vy_vertenza: firmar\w*|transazion\w*
+vr_spaccio: si spacci\w+ per|spacciandosi|spacciat\w* per
+cond_moroso: coinquilin\w*|bollett\w*|cappotto|facciata
+ar_regali_fisco: mi dev\w+
+ar_avvocato_non_risponde: lettera (?:di|da|dell) (?:un )?avvocato
+ar_palestra_disdetta: (?:ha|hanno) chiuso|fallit\w*
+vw_caduta_scale: badant\w*|colf|domestic\w*|operai\w*
+vj_piscina_giardino: torto|negat\w*|respint\w*|rigettat\w*|dinieg\w*
+proc_urgenza: in banca|pratica urgente
+vq_inquilino_lavori: serratur\w*
+rc_infiltrazioni: dal campo|del campo|dal terreno
+ban_conto_svuotato: cointestat\w*|se (?:lei|lui) muore
+vw_reso_negozio: difettos\w*|difett[oi]|rott\w*|guast\w*|non funziona
+lav_mobbing: registr\w*
+rc_buca_stradale: urtat\w*|investit\w*|(?:una|la) bici\w*
+ar_dati_rubati_azienda: carta di credito|bancomat|dal conto
+ese_debitore_senza_beni: intestat\w* (?:tutto|la|i|le|il|l )
+vu_autotutela: autotutela (?:obbligatoria|facoltativa|tributaria)|agenzia delle entrate|cartella|avviso di accertamento
+vb_vendita: garanzia legale
+vs_comprato_rubato: (?:mi|ci) (?:e stat[oa]|sono stat[ie]|hanno|ha|han) rubat
+ar_acqua_condomino_moroso: proprietari|padrone di casa|affitt|inquilin|locatore
+ar_furto_dipendente: racconta\w*|in giro|sparla\w*|mi accus\w*|(?:dice|dicono) (?:a tutti )?che (?:rubo|prendo)
+ar_precario_scuola: carta (?:elettronica )?del docente|ricostruzione|anzianit\w*|pre.?ruolo|servizio (?:svolto|prestato)|danno|abuso|risarciment\w*
+con_nullo_o_annullabile: patto di prova|periodo di prova
+vu_silenzio: accesso agli atti|accesso civico|copia degli atti
+app_lavori_fatti_male: (?:si e|mi sono|e rimasto|e stato) (?:fatto male|ferit\w*|infortunat\w*)|infortuni\w*
+lav_licenziamento_gravidanza: non (?:mi |le )?(?:hanno |ha |e stato |vogliono )?rinnov\w*
+ar_ingiunzione_notificata_tardi: notifica (?:era |e |del \w+ )?null\w*|(?:quaranta|40) giorni
+ar_concordato_azioni_ferme: composizione negoziata
+ar_terzo_pignorato: iscriv\w* a ruolo|iscrizione a ruolo
+vp_competenza: \bata\b|personale|lavorat\w*|dipendent\w*|caus\w* di lavoro|gdpr|privacy|docente|insegnant\w*|licenzi\w*|inps
+vq_imu: autotutela
+prev_ricorso_amministrativo: in giudizio
+ar_dipendente_pubblico: (?:36|trentasei) mesi
+ar_lavori_vicino_danni: colpa|responsabil\w*|prova liberatoria|caso fortuito
+# Se a staccare la luce è il padrone di casa non è il gestore: sono le vie di fatto del locatore (27/12/2026).
+vz_distacco_utenze: \b(?:padron[ea] di casa|padron[ea] dell'appartamento|locator[ei]|proprietari[oa] (?:di casa|dell'appartamento|dell'alloggio))\b.{0,40}\b(?:stacc|tagli|tolt|chius|spent|toglie|chiud)
+ar_proprietario_stacca: \bpossessori\w*|\breintegrazion\w*|\bspoglio\b
+vj_coniuge_sparito: \bgiudizial\w*
+ar_pignoramento_non_iscritto: \b(?:pubblic[ao] amministrazion\w*|amministrazion\w* pubblic\w*|enti? pubblic\w*|comune|regione|provincia|ministero|asl|inps|prefettura|stato)\b.{0,90}\b(?:non (?:mi |ci |gli |le )?(?:\w+ )?paga\w*|precetto|pignor\w*)\b|\bpignor\w*.{0,60}\b(?:amministrazion\w* pubblic\w*|pubblic[ao] amministrazion\w*|enti? pubblic\w*|comune|regione|provincia|ministero|asl|inps)\b

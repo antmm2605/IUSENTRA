@@ -112,6 +112,11 @@ TERMINI_A_MANO: dict[str, list[tuple[str, str]]] = {
     "calcolare i 120 giorni liberi": [("cpc:163bis", "termini liberi non minori di centoventi giorni")],
     "domanda di rescissione entro un anno": [("cc:1449", "si prescrive in un anno dalla conclusione del contratto")],
     "azione di restituzione entro sei mesi dalla riconsegna": [("l431:13", "nel termine di sei mesi dalla riconsegna dell'immobile locato")],
+    "nei tre mesi, se il reato la richiede": [("cp:124", "decorsi tre mesi dal giorno della notizia del fatto")],
+    "Come si contano i giorni di un termine processuale": [("cpc:155", "Se il giorno di scadenza e' festivo")],
+    "pagamento entro sessanta giorni, ricorso nei termini": [("dlgs285:202", "entro sessanta giorni dalla contestazione")],
+    "(art. 617 c.p.c.) entro venti giorni": [("cpc:617", "venti giorni")],
+    "contare trenta giorni indietro": [("ccii:201", "almeno trenta giorni prima dell'udienza")],
     "entro tre mesi dalla notizia del fatto": [("cp:124", "decorsi tre mesi dal giorno della notizia del fatto")],
     "ricorso al Prefetto entro sessanta giorni (in alternativa al giudice di pace entro trenta)": [
         ("dlgs285:203", "nel termine di giorni sessanta"), ("dlgs150:7", "entro trenta giorni dalla data di contestazione")],

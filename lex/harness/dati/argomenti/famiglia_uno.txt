@@ -1,0 +1,134 @@
+# Famiglia, figli e persone, primo lotto (26/12/2026).
+@ ar_figlio_fuori_matrimonio | famiglia | marito o moglie che ha avuto un figlio con un'altra persona
++ Il figlio nato fuori dal matrimonio ha gli stessi diritti degli altri, anche nell'eredità. {cc:315 Tutti i figli hanno lo stesso stato giuridico}
++ Per portarlo a vivere in famiglia serve il consenso dell'altro coniuge, se convive, e l'autorizzazione del giudice. {cc:252 il consenso dell'altro coniuge convivente}
++ Se il tradimento ha rotto il matrimonio si può chiedere la separazione con addebito. {cc:151 dichiara, ove ne ricorrano le circostanze e ne sia richiesto, a quale dei coniugi sia addebitabile la separazione}
+> Prima di decidere raccogli le prove di quando è finita la fiducia fra voi: l'addebito dipende da quello.
+? data di nascita del bambino; se è stato riconosciuto; quando si è saputo
+~ Mio marito ha avuto un bambino con la sua amante | Ho scoperto che mia moglie aspetta un figlio da un altro | Mio marito vuole portare in casa il figlio avuto da un'altra | Il figlio della relazione di mio marito eredita come i miei? | Lui ha una seconda famiglia e un figlio di tre anni | Mio marito mantiene di nascosto un figlio | Ho saputo dopo vent'anni che ha una figlia con un'altra donna | Devo accettare in casa il bambino che ha avuto con l'altra?
+@ ar_servizi_sociali | famiglia | assistenti sociali che si interessano a una famiglia
++ I servizi sociali possono segnalare e aiutare, ma le decisioni sui figli le prende il giudice, dopo aver sentito i genitori. {cc:333 il giudice, secondo le circostanze può adottare i provvedimenti convenienti} {cc:336 I genitori e il minore sono assistiti da un difensore}
++ Se un bambino è in grave pericolo la pubblica autorità può metterlo subito al sicuro, avvisando immediatamente il pubblico ministero; il giudice controlla in pochi giorni. {cc:403 la pubblica autorità, a mezzo degli organi di protezione dell'infanzia, lo colloca in luogo sicuro} {cc:403 dà immediato avviso orale al pubblico ministero presso il tribunale per i minorenni}
+> Collabora e resta calmo: presentati agli incontri, porta certificati e referti, e fatti assistere da un avvocato fin dal primo colloquio.
+? lettera o convocazione; motivo della segnalazione; provvedimenti del tribunale
+~ Mi ha chiamato l'assistente sociale per i miei figli | La scuola ha segnalato mio figlio ai servizi | Gli assistenti sociali vogliono venire a vedere la casa | Ho paura che mi portino via i bambini | Il pediatra ha fatto una segnalazione su di noi | I servizi sociali possono entrare in casa mia? | Mi hanno fatto una relazione negativa che non è vera | Il vicino ha detto ai servizi che urliamo ai bambini | L'assistente sociale mi ha convocata
+@ ar_figlio_portato_via | famiglia | figlio allontanato dalla famiglia o messo in comunità
++ Dopo l'allontanamento urgente il pubblico ministero, entro settantadue ore, o lo revoca o chiede al tribunale di confermarlo; il tribunale decide entro altre quarantotto ore. {cc:403 entro le successive settantadue ore} {cc:403 entro le successive quarantotto ore}
++ I genitori vengono sentiti in un'udienza entro quindici giorni e possono fare reclamo in Corte d'appello. {cc:403 entro il termine di quindici giorni} {cc:403 possono proporre reclamo alla corte d'appello}
+> Serve subito un avvocato: i termini sono di pochi giorni. Chiedi di sapere dove si trova il bambino e di poterlo sentire.
+? provvedimento; data e ora dell'allontanamento; motivi scritti
+~ Mi hanno portato via mia figlia | Hanno messo i miei figli in una casa famiglia | I servizi sono venuti con la polizia a prendere il bambino | Mio figlio è in comunità, quando torna? | Il tribunale dei minori mi ha tolto i bambini | Dall'ospedale non mi fanno portare a casa la neonata | Come faccio a riavere mio figlio? | Hanno affidato i miei figli ai servizi sociali
+@ ar_perdita_potesta | famiglia | genitore che rischia di perdere la responsabilità sui figli
++ Il giudice può togliere la responsabilità genitoriale a chi trascura o viola i suoi doveri con grave danno per il figlio. {cc:330 quando il genitore viola o trascura i doveri ad essa inerenti o abusa dei relativi poteri con grave pregiudizio del figlio}
++ Se il fatto è meno grave prende altre misure, che può cambiare in ogni momento; la responsabilità si può riavere quando le ragioni sono cessate. {cc:333 può adottare i provvedimenti convenienti} {cc:332 cessate le ragioni per le quali la decadenza è stata pronunciata, è escluso ogni pericolo di pregiudizio per il figlio}
+> Anche chi perde la responsabilità deve continuare a mantenere i figli.
+? ricorso o decreto; relazioni dei servizi; fatti contestati
+~ Mi vogliono togliere la patria potestà | Il mio ex non si è mai occupato del figlio, posso fargli togliere i diritti? | Ho avuto problemi di droga e rischio di perdere i miei figli | Il padre è in carcere, può decidere ancora per la bambina? | Hanno chiesto la decadenza dalla responsabilità genitoriale | Come si riottiene la potestà sui figli? | Lei è alcolizzata e i bambini sono in pericolo | Il tribunale mi ha sospeso dai diritti di genitore
+@ ar_affido_familiare | famiglia | affidamento temporaneo di un minore a un'altra famiglia
++ Quando la famiglia per un periodo non riesce a occuparsi del bambino, può essere affidato a un'altra famiglia, a una persona sola o a una comunità. {l184:2 privo di un ambiente familiare idoneo}
++ È temporaneo: dura al massimo ventiquattro mesi, prorogabili dal tribunale se serve al bambino. {l184:4 non può superare la durata di ventiquattro mesi ed è prorogabile}
+> La famiglia affidataria va sentita dal giudice e può chiedere di mantenere il legame con il bambino.
+? provvedimento di affido; durata; rapporti con i genitori
+~ Vorremmo prendere un bambino in affido | Quanto dura l'affidamento a una famiglia? | Ho una bambina in affido da tre anni e ora la vogliono spostare | Mio nipote può stare con me finché la mamma si cura? | I genitori affidatari possono poi adottare? | Che differenza c'è fra affido e adozione? | Mia sorella non ce la fa, posso tenere io i suoi figli? | Sono single, posso avere un bambino in affido?
+@ ar_adozione_internazionale | famiglia | adozione di un bambino straniero
++ Serve prima la dichiarazione di idoneità del tribunale per i minorenni, dopo l'incontro con i servizi. {l184:29bis presentano dichiarazione di disponibilità al tribunale per i minorenni}
++ Le coppie devono essere sposate da almeno tre anni e avere fra diciotto e quarantacinque anni più del bambino. {l184:6 uniti in matrimonio da almeno tre anni} {l184:6 di almeno diciotto e di non più di quarantacinque anni}
+> Dal 2025 può chiedere l'adozione internazionale anche una persona sola (Corte costituzionale, sentenza 33 del 2025). Dopo l'idoneità ci si rivolge a un ente autorizzato entro un anno. Chiedi prima costi e tempi per ogni Paese.
+? data del matrimonio; età dei coniugi; domanda già fatta
+~ Vogliamo adottare un bambino dall'estero | Quanto tempo ci vuole per l'adozione internazionale? | Siamo sposati da due anni, possiamo adottare? | L'ente ci chiede altri soldi per l'adozione | Il tribunale ci ha negato l'idoneità all'adozione | Abbiamo cinquant'anni, siamo troppo vecchi per adottare? | Un single può adottare un bambino straniero? | Il Paese ha bloccato la nostra adozione
+@ ar_madre_segreta | famiglia | parto in anonimato e ricerca della madre
++ La donna può chiedere di non essere nominata nell'atto di nascita. {dpr396:30 rispettando l'eventuale volontà della madre di non essere nominata}
++ Chi è stato adottato può, dai venticinque anni, chiedere al tribunale per i minorenni notizie sui genitori d'origine; se la madre è rimasta anonima il giudice le chiede, in modo riservato, se vuole cambiare idea. {l184:28 raggiunta l'età di venticinque anni, può accedere a informazioni che riguardano la sua origine}
+> La domanda si presenta al tribunale per i minorenni del luogo di residenza. Della madre rimasta anonima si è occupata la Corte costituzionale con la sentenza 278 del 2013.
+? data e luogo di nascita; sentenza di adozione
+~ Sono stato adottato e vorrei sapere chi è mia madre | Posso partorire senza dare il mio nome? | Voglio trovare la mamma che mi ha lasciato in ospedale | Ho trent'anni e cerco le mie origini | Mia figlia adottiva vuole conoscere i genitori naturali | Ho dato via un bambino da ragazza, può cercarmi? | Il tribunale può dirmi chi mi ha messo al mondo? | Ho diritto di sapere le malattie della mia famiglia di origine?
+@ ar_prova_paternita | famiglia | test del DNA per sapere chi è il padre
++ La paternità si può chiedere al giudice, che la accerta con ogni mezzo, quindi anche con il test del DNA. {cc:269 La prova della paternità e della maternità può essere data con ogni mezzo}
++ Per il figlio non c'è scadenza. {cc:270 è imprescrittibile riguardo al figlio}
+> Chi rifiuta il test senza un motivo rischia molto: il giudice può tenerne conto come prova contro di lui. Il test fatto di nascosto non vale in causa.
+? data di nascita; rapporti fra i genitori; messaggi o testimoni
+~ Lui dice che il bambino non è suo | Voglio fare il test di paternità | Il padre non vuole riconoscere mia figlia | Ho quarant'anni e ho scoperto chi è il mio vero padre | Può rifiutarsi di fare il DNA? | Il presunto padre è morto, posso ancora fare la causa? | Come obbligo un uomo a riconoscere suo figlio? | Mia madre mi ha detto chi è mio padre e lui nega
+@ ar_figlio_non_mio | famiglia | marito che scopre di non essere il padre
++ Il marito può chiedere al giudice di togliere la paternità entro un anno: dalla nascita, o da quando ha scoperto il tradimento o di non poter avere figli. {cc:244 Il marito può disconoscere il figlio nel termine di un anno}
++ In ogni caso non oltre cinque anni dalla nascita. {cc:244 non può essere, comunque, proposta oltre cinque anni dal giorno della nascita}
++ Il figlio può chiederlo sempre. {cc:244 può essere proposta dal figlio che ha raggiunto la maggiore età. L'azione è imprescrittibile riguardo al figlio}
+> Segna il giorno in cui lo hai saputo e conserva la prova: i termini partono da lì. Finché il giudice non decide, il mantenimento resta dovuto.
+? data di nascita; quando si è saputo; test già fatti
+~ Ho scoperto che mio figlio non è mio | Il test dice che non sono il padre | Mia moglie mi ha confessato che la bambina è di un altro | Ho mantenuto per anni un figlio che non è mio | Quanto tempo ho per disconoscere un figlio? | Il bambino ha già sei anni, posso ancora fare qualcosa? | Dopo il divorzio ho saputo che non sono il padre | Ho riconosciuto un figlio sapendo che non era mio
+@ ar_assegno_non_adeguato | famiglia | cambiare l'importo del mantenimento
++ L'importo si può cambiare quando è successo qualcosa di nuovo e importante: lavoro perso, stipendio cresciuto, altri figli, malattia. {cpc:473bis29 Qualora sopravvengano giustificati motivi, le parti possono in ogni tempo chiedere}
++ Finché il giudice non decide si continua a pagare la cifra di prima. {cc:337quinquies I genitori hanno diritto di chiedere in ogni tempo la revisione delle disposizioni concernenti l'affidamento dei figli}
+> Porta le buste paga e le dichiarazioni degli ultimi tre anni. Se siete d'accordo si fa in poche settimane con gli avvocati, senza causa.
+? provvedimento attuale; redditi di prima e di adesso; che cosa è cambiato
+~ Ho perso il lavoro e non riesco più a pagare il mantenimento | Lui guadagna il doppio di prima ma mi dà sempre la stessa cifra | Ho avuto un altro figlio, posso abbassare l'assegno? | I soldi che mi dà per i bambini non bastano più | Sono in malattia da mesi e pago ancora seicento euro | La mia ex ora lavora, devo darle lo stesso importo? | Come si chiede l'aumento del mantenimento? | Con l'inflazione l'assegno va aggiornato?
+@ ar_istat_mantenimento | famiglia | aggiornamento annuale dell'assegno di mantenimento
++ L'assegno per i figli si aggiorna ogni anno in automatico con gli indici ISTAT, se il giudice o l'accordo non dicono altro. {cc:337ter L'assegno è automaticamente adeguato agli indici ISTAT in difetto di altro parametro indicato dalle parti o dal giudice}
++ Gli aumenti mai pagati si possono chiedere, ma solo per gli ultimi cinque anni. {cc:2948 tutto ciò che deve pagarsi periodicamente ad anno o in termini più brevi}
+> Scrivi una richiesta con il calcolo anno per anno: interrompe la prescrizione.
+? provvedimento con la data; importi ricevuti anno per anno
+~ Non mi ha mai aumentato l'assegno con l'ISTAT | Da dieci anni pago la stessa cifra per i figli, dovevo aggiornarla? | La mia ex mi chiede gli arretrati ISTAT | Come si calcola la rivalutazione del mantenimento? | L'aumento ISTAT è automatico o va chiesto? | Mi ha chiesto tremila euro di rivalutazione mai pagata | L'assegno del divorzio va rivalutato ogni anno? | Posso chiedere gli aumenti degli anni passati?
+@ ar_pagamento_diretto | famiglia | mantenimento preso direttamente dallo stipendio
++ Dopo almeno trenta giorni di ritardo si può chiedere per iscritto il pagamento e poi farsi pagare direttamente dal datore di lavoro. {cpc:473bis37 inadempiente per un periodo di almeno trenta giorni} {cpc:473bis37 può notificare il provvedimento o l'accordo di negoziazione assistita in cui è stabilita la misura dell'assegno ai terzi tenuti a corrispondere periodicamente somme di denaro}
+> Non serve una nuova causa: basta la richiesta con raccomandata o PEC, attendere i trenta giorni e notificare il provvedimento al datore o all'INPS.
+? provvedimento del giudice; mesi non pagati; nome del datore di lavoro o ente pensionistico
+~ Posso farmi pagare il mantenimento dal suo datore di lavoro? | Lui non paga ma ha uno stipendio fisso | Voglio che i soldi dei figli me li dia direttamente l'azienda | La mia ex ha scritto al mio capo per farsi dare il mantenimento | L'INPS può pagarmi l'assegno dalla sua pensione? | Mi paga sempre in ritardo, come lo risolvo una volta per tutte? | Mi trattengono dalla busta paga i soldi per i figli | Quanto possono prendermi dallo stipendio per il mantenimento?
+@ ar_vacanze_figli | famiglia | vacanze e feste con i figli dopo la separazione
++ Il calendario lo stabiliscono i genitori d'accordo; se non ci riescono decide il giudice, guardando solo all'interesse dei figli. {cc:337ter determina i tempi e le modalità della loro presenza presso ciascun genitore}
++ Per le questioni quotidiane decide chi ha i figli in quel momento; per quelle importanti serve l'accordo. {cc:337ter Limitatamente alle decisioni su questioni di ordinaria amministrazione, il giudice può stabilire che i genitori esercitino la responsabilità genitoriale separatamente}
+> Fate un calendario scritto per Natale, Pasqua ed estate, con le date e chi accompagna. Se l'altro non lo rispetta, il giudice può ammonirlo e multarlo.
+? provvedimento o accordo; date contese; messaggi scambiati
+~ Lei non vuole darmi i bambini a Natale | Con chi stanno i figli d'estate? | Il mio ex vuole portarli in vacanza quando toccava a me | Non riusciamo a metterci d'accordo sulle feste | Può portare i figli al mare senza dirmelo? | Mi ha annullato la settimana di agosto con mia figlia | Come si dividono le vacanze fra genitori separati? | Il compleanno del bambino con chi lo passa?
+@ ar_genitore_ammonito | famiglia | genitore che non rispetta gli accordi sui figli
++ Il giudice può ammonire il genitore che non rispetta le regole, farlo pagare i danni e una somma per ogni violazione o giorno di ritardo. {cpc:473bis39 ammonire il genitore inadempiente} {cpc:473bis39 per ogni violazione o inosservanza successiva ovvero per ogni giorno di ritardo}
++ Nei casi gravi può cambiare l'affidamento. {cpc:473bis39 d'ufficio modificare i provvedimenti in vigore}
+> Tieni un diario con date e messaggi: un episodio solo pesa poco, tanti episodi provati contano molto.
+? provvedimento; elenco degli episodi con le date; messaggi
+~ Porta sempre i bambini in ritardo di ore | Il mio ex cambia i giorni quando gli pare | Lei decide tutto da sola senza consultarmi | Non mi avvisa quando il bambino sta male | Ha iscritto nostra figlia in un'altra scuola senza dirmelo | Si può punire un genitore che non rispetta l'accordo? | Parla male di me davanti ai figli | Mi salta le telefonate con i bambini
+@ ar_figlio_rifiuta | famiglia | figlio che non vuole vedere un genitore
++ Il figlio che ha compiuto dodici anni, o anche più piccolo se capisce, ha diritto di essere sentito dal giudice. {cc:315bis Il figlio minore che abbia compiuto gli anni dodici, e anche di età inferiore ove capace di discernimento, ha diritto di essere ascoltato in tutte le questioni e le procedure che lo riguardano}
++ Quando un minore rifiuta di incontrare un genitore il giudice lo ascolta subito e cerca le ragioni del rifiuto. {cpc:473bis6 Quando il minore rifiuta di incontrare uno o entrambi i genitori, il giudice procede all'ascolto senza ritardo, assume sommarie informazioni sulle cause del rifiuto}
+> Non forzare il bambino e non parlargli della causa: chiedi al giudice un percorso con uno psicologo.
+? età del figlio; che cosa dice; relazioni dei servizi o della scuola
+~ Mia figlia non vuole più andare dal padre | Mio figlio piange ogni volta che deve venire da me | Il bambino rifiuta di vedere la mamma | Mio figlio di tredici anni non mi parla più | Se mia figlia non vuole andare posso non mandarla? | Credo che la madre lo stia mettendo contro di me | Devo costringere mio figlio a stare con il papà? | Il giudice ascolta i bambini?
+@ ar_nuovo_compagno | famiglia | nuovo compagno o compagna del genitore separato
++ La nuova relazione di un genitore non toglie i figli a nessuno dei due: conta solo se fa male ai bambini. {cc:337ter Il figlio minore ha il diritto di mantenere un rapporto equilibrato e continuativo con ciascuno dei genitori}
++ La casa familiare invece può essere persa da chi la ha avuta per i figli, se ci porta a vivere stabilmente un'altra persona o si risposa. {cc:337sexies conviva more uxorio o contragga nuovo matrimonio}
+> Il giudice decide sulla casa guardando prima ai figli: non è automatico.
+? provvedimento sulla casa; da quando dura la convivenza; reazione dei figli
+~ La mia ex ha portato il fidanzato a vivere nella mia casa | Il nuovo compagno di lei sgrida mio figlio | Posso vietare che i bambini conoscano la sua nuova ragazza? | Se convivo perdo la casa assegnata? | Il compagno della mamma dorme con loro nella stanza | Mi sono rifatto una vita, rischio l'affidamento? | Lui presenta ogni mese una donna diversa ai bambini | Se mi risposo devo lasciare la casa coniugale?
+@ ar_moglie_non_lavora | famiglia | mantenimento al coniuge che non ha mai lavorato
++ Nella separazione il coniuge senza redditi adeguati ha diritto al mantenimento, se la separazione non è colpa sua. {cc:156 il diritto di ricevere dall'altro coniuge quanto è necessario al suo mantenimento, qualora egli non abbia adeguati redditi propri}
++ L'importo dipende dalle circostanze e dai redditi di chi paga. {cc:156 L'entità di tale somministrazione è determinata in relazione alle circostanze e ai redditi dell'obbligato}
+> Si guarda anche alla durata del matrimonio, all'età e a quanto è facile trovare lavoro. Prepara le spese mensili e i documenti dei redditi.
+? durata del matrimonio; redditi di entrambi; lavoro lasciato per la famiglia
+~ Ho fatto la casalinga per trent'anni, cosa mi spetta? | Mia moglie non ha mai voluto lavorare, devo mantenerla? | Ho lasciato il lavoro per crescere i figli | Non ho uno stipendio e lui vuole separarsi | Mia moglie è giovane e sana, le devo l'assegno? | Come si calcola quanto deve darmi mio marito? | Se mi separo resto senza un soldo | Lei ha rifiutato un lavoro, le devo dare lo stesso i soldi?
+@ ar_mobili_casa | famiglia | mobili, auto e regali da dividere dopo la separazione
++ Quello che è stato comprato durante il matrimonio, con la comunione dei beni, si divide a metà; i mobili comprati prima o ricevuti in regalo restano di chi li ha. {cc:194 ripartendo in parti uguali l'attivo e il passivo} {cc:179 i beni di cui, prima del matrimonio, il coniuge era proprietario}
++ Se non si riesce a provare di chi è un oggetto, si considera di tutti e due. {cc:195 In mancanza di prova contraria si presume che i beni mobili facciano parte della comunione}
+> Fai un elenco con foto, scontrini e bonifici. Con la separazione dei beni conta chi ha pagato e a chi è intestato.
+? regime dei beni; elenco e scontrini; chi è rimasto in casa
+~ Chi si tiene i mobili quando ci si separa? | L'auto è intestata a me ma l'ha pagata lui | Ho pagato io la cucina e lei non me la dà | Mi ha portato via il televisore e il divano | Come si dividono i regali di nozze? | I gioielli che mi ha regalato devo restituirli? | Sono uscita di casa senza poter prendere le mie cose | Il cane e l'auto a chi vanno?
+@ ar_debiti_coniuge | famiglia | debiti fatti dal marito o dalla moglie
++ Dei debiti personali risponde chi li ha fatti; con la comunione dei beni i creditori possono però arrivare ai beni comuni, fino al valore della sua metà. {cc:189 fino al valore corrispondente alla quota del coniuge obbligato}
++ Dei debiti fatti per i bisogni della famiglia rispondono i beni comuni e, se non bastano, per metà anche i beni personali di ognuno. {cc:186 di ogni obbligazione contratta dai coniugi, anche separatamente, nell'interesse della famiglia} {cc:190 nella misura della metà del credito}
+> Controlla il regime dei beni sull'estratto dell'atto di matrimonio. Passare ora alla separazione dei beni protegge per il futuro, non per i debiti già fatti.
+? regime dei beni; tipo di debito e chi ha firmato; pignoramenti ricevuti
+~ Mio marito ha fatto debiti di nascosto | Possono pignorarmi la casa per i debiti di mia moglie? | Il mio stipendio è a rischio per i debiti di lui? | Ha chiesto un prestito senza dirmi niente | Siamo in comunione dei beni e lui deve soldi a tutti | Mia moglie gioca e ha riempito la carta di debiti | Se mi separo rispondo ancora dei suoi debiti? | L'agenzia di recupero cerca me per un debito di mio marito
+@ ar_casa_pagata_insieme | famiglia | casa intestata a uno solo ma pagata da tutti e due
++ Se i coniugi erano in comunione dei beni, la casa comprata durante il matrimonio è di tutti e due anche se intestata a uno. {cc:177 gli acquisti compiuti dai due coniugi insieme o separatamente durante il matrimonio, ad esclusione di quelli relativi ai beni personali}
++ Fuori dalla comunione chi ha messo soldi nella casa dell'altro può chiederli indietro, se non erano un regalo o un normale aiuto alla famiglia. {cc:2041 Chi, senza una giusta causa, si è arricchito a danno di un'altra persona è tenuto, nei limiti dell'arricchimento, a indennizzare quest'ultima della correlativa diminuzione patrimoniale}
+> Cerca i bonifici e le ricevute: senza prove dei pagamenti è difficile ottenere qualcosa.
+? atto di acquisto; regime dei beni; prove dei pagamenti; mutuo
+~ La casa è intestata a lui ma il mutuo l'abbiamo pagato in due | Ho ristrutturato con i miei soldi la casa del mio compagno | Ci siamo lasciati e la casa è solo a nome suo | Ho versato trentamila euro per l'appartamento della mia ex | Ho pagato metà delle rate senza essere proprietario | Posso riavere i soldi messi nella casa di mia moglie? | Abbiamo costruito sul terreno di mio suocero | Convivevamo e ho pagato io i lavori
+@ ar_soldi_dei_suoceri | famiglia | soldi o casa dati dai suoceri per la coppia
++ La casa prestata ai figli per viverci in famiglia è un comodato: di regola va restituita quando finisce l'uso per cui è stata data, o prima se il proprietario ha un bisogno urgente e imprevisto. {cc:1809 è obbligato a restituire la cosa alla scadenza del termine convenuto o, in mancanza di termine, quando se ne è servito in conformità del contratto} {cc:1809 sopravviene un urgente e impreveduto bisogno al comodante}
++ I soldi regalati di regola non tornano indietro; quelli prestati sì, se si prova il prestito. {cc:1813 l'altra si obbliga a restituire altrettante cose della stessa specie e qualità}
+> Conta molto quello che è scritto nel bonifico e nei messaggi di allora.
+? come è stata data la casa o la somma; bonifici e causali; figli minori in casa
+~ I miei suoceri rivogliono la casa in cui viviamo | Ho dato cinquantamila euro a mio figlio per la casa e ora si separa | Mio suocero dice che i soldi erano un prestito | La casa è dei miei genitori e mia moglie non vuole uscire | I miei hanno pagato l'anticipo e lui si tiene l'appartamento | Mia nuora non lascia la casa che le avevo prestato | Posso riavere i soldi dati alla coppia? | Abbiamo comprato casa con i soldi di mia madre
+@ ar_genitore_anziano_fratelli | famiglia | fratelli che non aiutano il genitore anziano
++ Se il genitore è in stato di bisogno, tutti i figli devono contribuire in proporzione a quello che possono. {cc:433 i figli, anche adottivi, e, in loro mancanza, i discendenti prossimi} {cc:441 tutte devono concorrere alla prestazione stessa, ciascuna in proporzione delle proprie condizioni economiche}
++ Gli alimenti si possono chiedere al giudice quando il genitore non riesce a mantenersi da solo. {cc:438 da chi versa in istato di bisogno e non è in grado di provvedere al proprio mantenimento}
+> Chi ha pagato tutto da solo tenga ricevute e bonifici: può chiedere agli altri la loro parte. Conviene un accordo scritto fra fratelli.
+? pensione e spese del genitore; redditi dei figli; spese già anticipate
+~ Pago solo io la badante di mia madre | I miei fratelli se ne lavano le mani di papà | Mia sorella non vuole contribuire alla casa di riposo | Mamma non ha i soldi per vivere, chi deve aiutarla? | Sono figlio unico e non posso pagare tutto | Mio fratello guadagna bene ma non dà niente per papà | Posso farmi rimborsare quello che ho speso per mia madre? | Devo mantenere mio padre che mi ha abbandonato?

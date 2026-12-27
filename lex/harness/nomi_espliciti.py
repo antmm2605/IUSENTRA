@@ -102,21 +102,39 @@ NOMI: dict[str, str] = {
     "pen_giustizia_riparativa": r"\bgiustizia riparativa\b",
     # successioni (artt. 484, 519 c.c.)
     "suc_beneficio_inventario": r"\bbeneficio d\s?inventario\b",
-    "suc_rinuncia_eredita": r"\brinunc\w*[^.?]{0,20}\beredit\w*",
+    "suc_rinuncia_eredita": r"\brinun[cz]\w*[^.?]{0,20}\beredit\w*|\bnon (?:la |lo )?vogl\w+ (?:l )?eredit\w*",
+    # divorzio senza separazione (art. 3 l. 898/1970), rottamazione, incidente di esecuzione (art. 673 c.p.p.), INPS, scuola
+    "fam_divorzio_immediato": r"\b(?:carcere|ergastolo|condannat\w*)\b[^.]{0,60}\bdivorzi\w*",
+    "trib_definizione_agevolata": r"\brottamazion\w*|\bpace fiscale\b|\bdefinizione agevolata\b",
+    "pen_esecuzione": r"\babolitio criminis\b|\bincidente di esecuzione\b|\bnon e piu reato\b[^?]{0,60}\bsentenza\b",
+    "prev_ricorso_amministrativo": r"\b(?:contest\w*|impugn\w*|ricors\w*|oppor\w*)\b[^.?]{0,40}\binps\b|"
+                                   r"\binps\b[^.?]{0,40}\b(?:contest\w*|impugn\w*|ricors\w*|oppor\w*)\b",
+    "pi_ricostruzione_carriera": r"\bricostruzione (?:di|della) carriera\b",
+    "pi_differenze_retributive": r"\bdifferenze retributiv\w*|\b(?:azienda sanitaria|asl|asp|ospedale|comune|ministero)\b[^?]{0,80}"
+                                 r"\blivello (?:inferiore|piu basso)\b",
     # contratto (artt. 1418, 1425, 1447, 1453, 2932 c.c.)
     "con_annullamento": r"\bannull\w*",
     "con_nullita": r"\bnullit\w*|\bnull[oa]\b",
+    # Strumenti nominati con parole comuni (prove a voce del 26/12/2026): la caparra, la revoca dell'amministratore.
+    # Con il rogito mancato c'è anche l'altra strada (la sentenza che trasferisce la casa): il nome da solo non decide.
+    "caparra_confirmatoria": r"^(?!.*\b(?:rogito|notaio|preliminare)\b).*\bcaparra\b(?! penitenzial)",
+    "dr_revoca_amministratore": r"\brevoc\w*[^.?]{0,25}\bamministrator\w*|\b(?:cacciare|cambiare|togliere|mandare via) "
+                                r"(?:l |un )?amministrator\w*",
+    "suc_senza_figli": r"\b(?:senza|non (?:ci sono|ha|aveva|c erano|abbiamo|ho)) (?:mai avuto )?(?:i |dei )?figli\b",
+    # «condominio» da solo è il luogo, non la lite: la lite condominiale è nominata solo se è scritta come tale.
+    "lite_condominio": r"\b(?:lit[ei]|caus[ae]|controversi[ae]) (?:\w+ ){0,2}condomin\w*",
     "con_rescissione": r"\brescission\w*|\brescind\w*",
     "con_risoluzione": r"\brisoluzion\w*|\brisolver\w*|\brisolto\b",
     "con_esecuzione_2932": r"\b2932\b|\besecuzione (?:in forma )?specifica\b",
     # opposizioni esecutive (artt. 615, 617, 619 c.p.c.)
     "opposizione_atti_esecutivi": r"\batti esecutivi\b|\b617\b",
-    "es_opposizione_esecuzione": r"\bopposizione all\s?esecuzione\b|\b615\b|\boppor\w*[^.?]{0,6}all\s?esecuzione\b",
+    "es_opposizione_esecuzione": r"\bcontest\w* [^.?]{0,15}diritto del creditore\b|\bopposizione all\s?esecuzione\b|\b615\b|\boppor\w*[^.?]{0,6}all\s?esecuzione\b",
     "es_opposizione_terzo": r"\bopposizione di terzo all\s?esecuzione\b|\b619\b|\bterzo proprietario\b",
-    "es_conversione_pignoramento": r"\bconversione del pignoramento\b|\b495\b",
+    "es_conversione_pignoramento": r"\bconversione del pignoramento\b|\b495\b|\bpagar\w* [^.?]{0,20}\bevitare (?:la vendita|l asta)\b",
     # monitorio (artt. 641, 645, 648-650 c.p.c.)
     "mon_provvisoria_esecuzione": r"\bprovvisori\w* esecu\w*",
-    "mon_opposizione_tardiva": r"\bopposizione tardiva\b|\b650\b",
+    "mon_opposizione_tardiva": r"\bopposizione tardiva\b|\b650\b|\bdecreto ingiuntivo\b[^?]{0,80}\b(?:vecchio indirizzo|"
+                               r"mai (?:ricevut\w*|arrivat\w*|notificat\w*)|non (?:l )?(?:ho|abbiamo) (?:mai )?ricevut\w*)",
     # cautelare (artt. 669-terdecies, 700 c.p.c.)
     "cau_reclamo": r"\breclam\w*[^.?]{0,40}\b(?:cautelar\w*|ordinanza|700|sequestro|provvedimento)\b|\b669 ?terdecies\b",
     "cau_700": r"\b700\b|\bprovvedimento d\s?urgenza\b",
@@ -133,9 +151,11 @@ NOMI: dict[str, str] = {
     "difesa_condominio": r"\bassist\w* (?:il|un) condominio\b|\bdifend\w* (?:il|un) condominio\b|\bper conto del condominio\b",
     "str_mediazione": r"\bmediazion\w*",
     # monitorio (artt. 633, 645 c.p.c.)
-    "decreto_ingiuntivo": r"\bricorso (?:per|monitorio)\b[^.?]{0,25}\b(?:decreto )?ingiuntiv\w*|\b(?:chiedere|ottenere|richiedere) "
+    "decreto_ingiuntivo": r"\b(?:documenti|prove|prova|serve|servono)\b[^.?]{0,30}\bper (?:un|il|chiedere il) decreto ingiuntivo\b|"
+        r"\bricorso (?:per|monitorio)\b[^.?]{0,25}\b(?:decreto )?ingiuntiv\w*|\b(?:chiedere|ottenere|richiedere) "
                           r"(?:un |il )?decreto ingiuntivo\b|\bricorso per ingiunzione\b",
-    "mon_ricorso_credito": r"\bricorso (?:per|monitorio)\b[^.?]{0,25}\b(?:decreto )?ingiuntiv\w*|\b(?:chiedere|ottenere|richiedere) "
+    "mon_ricorso_credito": r"\b(?:documenti|prove|prova|serve|servono)\b[^.?]{0,30}\bper (?:un|il|chiedere il) decreto ingiuntivo\b|"
+        r"\bricorso (?:per|monitorio)\b[^.?]{0,25}\b(?:decreto )?ingiuntiv\w*|\b(?:chiedere|ottenere|richiedere) "
                            r"(?:un |il )?decreto ingiuntivo\b|\bricorso per ingiunzione\b",
     "opposizione_decreto_ingiuntivo": r"\bopposizion\w* (?:a|al|contro (?:il|un)) decreto ingiuntivo\b|\boppor\w*[^.?]{0,10}\b"
                                       r"(?:al|a un) decreto ingiuntivo\b",
@@ -147,7 +167,10 @@ NOMI: dict[str, str] = {
     "separazione_giudiziale": r"\bseparazione giudiziale\b",
     "negoziazione_familiare": r"\bnegoziazione assistita\b",
     # locazioni (artt. 657-669 c.p.c.; art. 55 l. 392/1978)
-    "sfratto_morosita": r"\b(?:intimazione di |intimare lo )?sfratto per morosita\b",
+    # «Come faccio a mandare via un inquilino che non paga?» è lo sfratto per morosità detto con parole comuni.
+    "sfratto_morosita": r"\bsfratto per morosita\b|\b(?:sfratt(?:o|are|arlo|arla)|mandar\w* via|cacciar\w*|buttar\w* fuori|"
+                        r"liberar\w* (?:la casa|l appartamento))\b[^.?]{0,60}\b(?:non (?:mi )?paga\w*|moros\w*)|"
+                        r"\bnon (?:mi )?paga\w*\b[^.?]{0,60}\b(?:sfratt\w*|mandar\w* via|cacciar\w*|buttar\w* fuori)",
     "negoziazione_locazione_inadatta": r"\bnegoziazione\b",
     "sanatoria_morosita": r"\btermine di grazia\b|\bsanatoria della morosita\b|\bsanare la morosita\b",
     "opposizione_convalida": r"\bopposizion\w*[^.?]{0,30}\bconvalida\b|\boppormi (?:alla|allo) (?:convalida|sfratto)\b",
@@ -165,6 +188,9 @@ NOMI: dict[str, str] = {
     # tributario (d.lgs. 218/1997)
     "trib_adesione": r"\baccertamento con adesione\b",
     # immigrazione (art. 35 d.lgs. 25/2008)
+    # «Ricorso al TAR contro il diniego del permesso di soggiorno»: l'avvocato ha già scelto lo strumento. Il nome di questa
+    # scheda, che riunisce diniego (TAR) ed espulsione (giudice di pace), è scritto solo se si parla di espulsione.
+    "imm_permesso_espulsione": r"\bespulsion\w*|\bespuls[oaie]\b",
     "imm_protezione_internazionale": r"\bprotezione internazionale\b|\bcommissione territoriale\b",
 }
 
@@ -220,6 +246,17 @@ def _solo_parole_comuni(t: str) -> bool:
     """Nel penale le parole civili ammesse sono quelle della parte civile («danni», «risarcimento»)."""
     civili = {m.group(0) for m in re.finditer(_RITI["civile"], t)}
     return civili <= {"danni", "risarcimento", "risarcimenti", "pubblicata", "pubblicato"}
+
+
+_SULL_ISTITUTO = re.compile(
+    r"^(?:spiegami|spiega|illustrami|cos e|che cos e|cosa e|in cosa consiste|come funziona)\b|"
+    r"^quando (?:un|una|il|la|lo|l|i|gli|le) (?:\w+ ){1,3}(?:e|sono|diventa|si considera) \w+$")
+
+
+def domanda_sull_istituto(testo: str) -> bool:
+    """Chi chiede di spiegare un istituto scritto («spiegami la caparra», «quando un contratto è nullo?») non sceglie un
+    rimedio per un caso: si risponde con quell'istituto. Le domande che lo nominano soltanto restano alle scelte."""
+    return bool(_SULL_ISTITUTO.search(piano(testo).strip(" ?.!")))
 
 
 def scelta_dal_nome(candidati, testo: str) -> str | None:

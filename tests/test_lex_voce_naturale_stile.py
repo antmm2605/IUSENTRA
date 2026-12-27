@@ -132,6 +132,94 @@ def test_risposta_lunga_sintesi_e_offerta_di_leggere_il_resto():
         "Il dettaglio completo glielo lascio scritto qui sotto.")
 
 
+RISPOSTA_ANIMALI = """**Cosa ho capito**
+- Condòmino a cui il regolamento vieta di tenere animali domestici.
+
+**Conclusione**
+- No: il regolamento di condominio non può vietare di possedere o detenere animali domestici. (art. 1138 c.c.)
+
+**Come e perché**
+*Condizioni di procedibilità*
+- Prima della causa in materia di condominio serve il tentativo di mediazione. (art. 5 d.lgs. 28/2010)
+
+**Giurisprudenza**
+- Le pronunce dell'indice non hanno il passo che la cita.
+
+**Dubbi e dati da completare**
+- Se il divieto sta in un regolamento contrattuale, verificare la giurisprudenza sulla sua efficacia.
+- Dato da acquisire: testo della clausola o della delibera
+- Dato da acquisire: regolamento assembleare o contrattuale (richiamato negli atti di acquisto)
+- Dato da acquisire: data della delibera
+
+**Norme applicate** (testo vigente letto dall'archivio normativo di IUSENTRA)
+- art. 1138 c.c.: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1138
+"""
+
+
+def test_risposta_di_diritto_breve_si_offre_di_leggere_anche_il_perche():
+    """Richiesta dell'avvocato: il dettaglio si legge, oltre a lasciarlo scritto. Prova a voce del 26/12/2026: detta la
+    conclusione, la mediazione obbligatoria restava solo scritta e Lex non offriva di leggerla."""
+    resto: list[str] = []
+    parlato = lex_parlato(RISPOSTA_ANIMALI, OGGI, domanda="Il condominio può vietarmi di tenere il cane?", resto=resto)
+    assert parlato.startswith("No: il regolamento di condominio non può vietare") and parlato.endswith(OFFERTA_DEL_RESTO)
+    seguito, avanzo = resto_parlato(" ".join(resto), OGGI)
+    assert "serve il tentativo di mediazione" in seguito and "regolamento contrattuale" in seguito and not avanzo
+    assert "non può vietare" not in seguito, "la conclusione è già stata detta"
+    assert "tentativo di mediazione (art. 5 d.lgs. 28/2010)." in seguito
+    # Come lo direbbe una persona: un solo elenco, non «Dato da acquisire» ripetuto a ogni voce.
+    assert "Dato da acquisire" not in seguito
+    assert seguito.endswith("Per completare il quadro mi servono: testo della clausola o della delibera; regolamento "
+                            "assembleare o contrattuale (richiamato negli atti di acquisto); data della delibera.")
+    for scritto in ("http", "Le pronunce dell'indice", "Condòmino a cui", "Norme applicate", "*"):
+        assert scritto not in seguito
+
+
+def test_il_riferimento_di_legge_resta_con_la_sua_frase():
+    """Prova del 26/12/2026: il seguito cominciava con «(art. 145 d.lgs. 209/2005…)», staccato dalla frase già detta."""
+    lunga = "L'azione verso l'assicurazione è proponibile solo dopo la richiesta di risarcimento e il decorso dei termini"
+    risposta = (f"**Conclusione**\n- Il conducente risponde dei danni. (art. 2054 c.c.)\n- {lunga}. (art. 145 d.lgs. "
+                "209/2005)\n- Prima della causa serve l'invito alla negoziazione assistita. (art. 3 d.l. 132/2014)")
+    for massimo in range(60, 420, 20):
+        resto: list[str] = []
+        parlato = lex_parlato(risposta, OGGI, massimo=massimo, domanda="A chi chiede i danni?", resto=resto)
+        seguito, _ = resto_parlato(" ".join(resto), OGGI)
+        assert not seguito.startswith("(art") and ". (art" not in parlato and ". (art" not in seguito, (massimo, seguito)
+
+
+RISPOSTA_TERMINI = """**Conclusione**
+- Le retribuzioni si prescrivono in cinque anni, e in cinque anni anche il TFR. (art. 2948 c.c.)
+- Il verbale si contesta entro trenta giorni. (art. 7 d.lgs. 150/2011; art. 203 d.lgs. 285/1992 (codice della strada))
+
+**Termini**
+- I crediti che non si pagano a periodi si prescrivono in dieci anni. (art. 2946 c.c.)
+- Dal sabato 31/10/2026: impugnazione entro giovedì 29/04/2027 (180 giorni). (art. 28 d.lgs. 81/2015)
+
+**Avvertenze**
+- Giurisprudenza letta — Cass. S.U. n. 36197/2023 (dep. 28/12/2023): nel pubblico impiego matura in costanza di rapporto.
+"""
+
+
+def test_alla_domanda_sul_termine_la_regola_viene_prima_delle_eccezioni():
+    """Prova del 26/12/2026: «in quanto tempo si prescrive un credito di lavoro?» cominciava dall'eccezione dei dieci
+    anni, perché si leggeva la sezione «Termini» anche quando il termine era già nella conclusione."""
+    resto: list[str] = []
+    parlato = lex_parlato(RISPOSTA_TERMINI, OGGI, domanda="In quanto tempo si prescrive un credito di lavoro?", resto=resto)
+    assert parlato.startswith("Dal sabato 31 ottobre: impugnazione entro giovedì 29 aprile 2027"), parlato
+    assert "Le retribuzioni si prescrivono in cinque anni" in parlato, parlato
+    assert "(codice della strada))." in parlato and ". (art" not in parlato, parlato
+    seguito, _ = resto_parlato(" ".join(resto), OGGI)
+    assert "dieci anni" in seguito and "dieci anni" not in parlato
+    # Le abbreviazioni non chiudono la frase: «S.U. n.» e «dep. giovedì» restano com'è giusto pronunciarli.
+    assert "S.U. n. 36197/2023 (dep. giovedì 28 dicembre 2023)" in seguito and "Giurisprudenza letta" not in seguito, seguito
+
+
+def test_risposta_di_diritto_senza_altro_da_leggere_non_offre_nulla():
+    resto: list[str] = []
+    risposta = RISPOSTA_ANIMALI.split("**Come e perché**")[0]
+    parlato = lex_parlato(risposta, OGGI, domanda="Il condominio può vietarmi di tenere il cane?", resto=resto)
+    assert not resto and OFFERTA_DEL_RESTO not in parlato
+
+
 @pytest.mark.parametrize("frase,atteso", [
     ("sì", True), ("Sì, grazie", True), ("continua", True), ("leggimi il resto", True), ("vai avanti", True),
     ("sì leggi pure tutto", True), ("il resto", True), ("no", False), ("no grazie", False),
@@ -259,3 +347,23 @@ def test_il_riconoscimento_conosce_i_giorni_e_la_pec():
     for parola in ("lunedì", "martedì", "domani", "agenda", "PEC"):
         assert parola in motore.LESSICO
     assert "Lunedì ho tempo?" in motore.CONTESTO_DETTATO and "PEC nuove oggi" in motore.CONTESTO_DETTATO
+
+
+def test_l_articolo_del_giorno_resta_se_non_c_e_la_data():
+    from web.services.lex_voce_naturale import date_parlate
+
+    assert "per il sabato" in date_parlate("Lo stesso vale per il sabato.", OGGI)
+    assert "il mercoledì 23" not in date_parlate("L'udienza è il 23/12/2026.", OGGI)
+
+
+def test_le_abbreviazioni_non_prendono_la_maiuscola():
+    from web.services.lex_voce_naturale import _maiuscole
+
+    assert _maiuscole("Lo dice l'art. 64 disp. att. c.c. sul reclamo.") == "Lo dice l'art. 64 disp. att. c.c. sul reclamo."
+
+
+def test_l_etichetta_parte_soggetto_non_si_legge():
+    from web.services.lex_voce_naturale import colloquio_parlato
+
+    detto = colloquio_parlato("Deposito note scritte per la causa di prova Parte/soggetto: Mario Rossi, RG 10/2026.", OGGI)
+    assert "soggetto:" not in detto and "/" not in detto.replace("10/2026", "")

@@ -20,7 +20,9 @@ from .norme import NORME, contiene
 
 DECORRENZA = date(2027, 1, 1)
 # articolo del d.lgs. 546/1992 -> articolo del d.lgs. 175/2024 (dalle rubriche del testo unico)
-TAVOLA = {"18": "64", "21": "67", "22": "68", "38": "87", "47": "96", "51": "105", "52": "106", "53": "107"}
+TAVOLA = {"18": "64", "19": "65", "21": "67", "22": "68", "38": "87", "47": "96", "51": "105", "52": "106", "53": "107"}
+# Stesso contenuto con parole diverse nel testo unico: (articolo, parole di oggi) -> parole nuove.
+PAROLE_NUOVE = {("38", "si applica l'art. 327, comma 1"): "articolo 327, primo comma"}
 
 
 def _cita_546(a: Analisi) -> bool:
@@ -57,10 +59,11 @@ def applica(a: Analisi, oggi: date) -> None:
         for r in p.rif:
             numero = r.chiave.split(":", 1)[1] if r.chiave.startswith("dlgs546:") else ""
             chiave = f"dlgs175:{TAVOLA.get(numero, '')}"
-            if numero and chiave in NORME and contiene(chiave, r.ancora):
-                nuovi.append(Rif(chiave, r.ancora))
+            ancora = PAROLE_NUOVE.get((numero, r.ancora), r.ancora)
+            if numero and chiave in NORME and contiene(chiave, ancora):
+                nuovi.append(Rif(chiave, ancora))
             else:
-                if numero:
+                if numero and numero != "17bis":  # già abrogato nel 2023: si cita solo per dire che non c'è più
                     a.dubbi.append(f"{NORME[r.chiave].citazione} è abrogato dal 1° gennaio 2027 (art. 130 d.lgs. 175/2024) "
                                    "e la corrispondenza nel testo unico non è verificata: controllare l'articolo vigente.")
                 nuovi.append(r)

@@ -85,6 +85,24 @@ def analizza_mediazione(c: Comprensione, f: Fatti) -> Analisi:
     a = Analisi("mediazione_obbligatoria", "procedibilità")
     a.capito = ["Verifica della mediazione obbligatoria per la controversia descritta."]
     a.conclusione = P.mediazione_obbligatoria(materia)
+    if materia is None and len(t.split()) <= 10 and not (c.racconto or f.importi or f.eventi):
+        # Chiesta in generale («quando serve la mediazione?»): non c'è una lite di cui chiedere la materia.
+        a.capito = ["Quando la mediazione è obbligatoria prima della causa."]
+        a.conclusione = [
+            Punto("Serve prima di fare causa nelle materie elencate dalla legge: " + ", ".join(P.MATERIE_MEDIAZIONE) + ".",
+                  [Rif("dlgs28:5", "e' tenuto preliminarmente a esperire il procedimento di mediazione", "1")]),
+            Punto("Senza la mediazione la domanda non può andare avanti; la condizione è rispettata anche se il primo incontro "
+                  "si chiude senza accordo.",
+                  [Rif("dlgs28:5", "condizione di procedibilita", "2"),
+                   Rif("dlgs28:5", "si conclude senza l'accordo di conciliazione", "4")])]
+        a.inquadramento = [
+            Punto("Non serve prima di chiedere un decreto ingiuntivo o la convalida di uno sfratto, né per i provvedimenti "
+                  "urgenti: nei primi due casi può servire dopo, se la causa prosegue.",
+                  [Rif("dlgs28:5", "nei procedimenti per ingiunzione, inclusa l'opposizione, fino alla pronuncia", "6"),
+                   Rif("dlgs28:5", "nei procedimenti per convalida di licenza o sfratto, fino al mutamento del rito", "6"),
+                   Rif("dlgs28:5", "non preclude in ogni caso la concessione dei provvedimenti urgenti e cautelari", "5")])]
+        a.dati_mancanti = ["oggetto preciso della lite", "se c'è già una causa in corso"]
+        return a
     if materia is None:
         # Materia non riconosciuta: non si conclude che la mediazione non serve; si dà la regola e si chiede la materia.
         a.conclusione = [Punto(

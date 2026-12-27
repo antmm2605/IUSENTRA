@@ -260,7 +260,11 @@ def test_archivio_pubblicato_copre_tutte_le_materie_e_regole():
     assert len(elenco) == len(istituti) and {s["materia"] for s in elenco} == set(materie)
     assert materie[:5] == ["pubblico impiego", "lavoro", "previdenza", "esecuzione contro la PA", "amministrativo"]
     regole = {r for s in elenco for r in s["regole"]}
-    assert {r[0] for r in REGOLE} <= regole
+    # Le schede coprono gli strumenti completi; le voci generali hanno già la loro risposta scritta, con la norma.
+    from lex.harness.fattispecie.materie import MODULI
+
+    gia_scritte = {s.regola for m in MODULI if m.__name__.rsplit(".", 1)[-1].startswith(("materia_base", "materia_domande_")) for s in m.SCHEDE}
+    assert {r[0] for r in REGOLE} - gia_scritte <= regole
     for s in elenco:
         assert s["fonti_dirette"] == len(s["fonti"]) and s["revisione"] >= 1 and s["ultimo_controllo"]
         for sez in s["sezioni"].values():

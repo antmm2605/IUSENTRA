@@ -64,8 +64,15 @@ def analizza_dipendente_pubblico(c: Comprensione, f: Fatti) -> Analisi:
 
 
 # ------------------------------------------------------------------- esecuzione contro la pubblica amministrazione
+# L'ente è il creditore che pignora («l'Agenzia della riscossione può pignorarmi la casa?»): è il caso opposto.
+_ENTE_CREDITORE = (r"\b(?:agenzia|riscossione|equitalia|fisco|esattoria|comune|inps)\b[^.?]{0,30}\b(?:puo|vuole|sta|ha)(?: \w+)? pignor|"
+                   r"pignorar(?:mi|ci)\b|\b(?:mi|ci) (?:ha |hanno |puo |possono |vuole |vogliono )?pignor")
+
+
 def riconosci_esecuzione_pa(c: Comprensione, f: Fatti) -> int:
     t = _t(f)
+    if re.search(_ENTE_CREDITORE, t):
+        return 0
     if not re.search(_PA, t) or re.search(r"\btar\b.{0,40}(?:sentenza|giudicato)|sentenza del (?:tar|consiglio di stato)", t):
         return 0
     return 7 if re.search(r"precett|pignor|esecuzion\w* forzat|120 giorni|centoventi giorni|titolo esecutivo|"
@@ -104,7 +111,12 @@ def analizza_esecuzione_pa(c: Comprensione, f: Fatti) -> Analisi:
 
 # ------------------------------------------------------------------- opposizione all'ordinanza-ingiunzione
 def riconosci_ordinanza_ingiunzione(c: Comprensione, f: Fatti) -> int:
-    return 8 if re.search(r"ordinanza[- ]ingiunzion|ordinanza di ingiunzione", _t(f)) else 0
+    t = _t(f)
+    if re.search(r"\bgarante\b", t):
+        # Ordinanza-ingiunzione del Garante per i dati personali: non la l. 689/1981 davanti al giudice di pace, ma il ricorso
+        # al tribunale dell'art. 152 d.lgs. 196/2003 e dell'art. 10 d.lgs. 150/2011 (materia_privacy.py).
+        return 0
+    return 8 if re.search(r"ordinanza[- ]ingiunzion|ordinanza di ingiunzione", t) else 0
 
 
 def analizza_ordinanza_ingiunzione(c: Comprensione, f: Fatti) -> Analisi:

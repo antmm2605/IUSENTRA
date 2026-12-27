@@ -24,7 +24,7 @@ def test_mai_una_precisazione_con_una_sola_opzione_e_opzioni_della_stessa_area()
             assert len(scelte) >= 2
             nomi = [s.rsplit("(strumento: ", 1)[1].rstrip(")") for s in scelte]
             aree = {area(v.regola) for v in voci() if v.nome in nomi}
-            assert len(aree) == 1
+            assert len(aree) <= 1        # le voci proposte dal modello di decisione non hanno un'area del catalogo
 
 
 @pytest.mark.parametrize("domanda", ["Prepara il ricorso per cassazione ex art. 360 c.p.c. per vizio di motivazione",
@@ -37,7 +37,7 @@ def test_con_un_articolo_di_codice_niente_civile_o_penale(domanda):
     ("Mi hanno pignorato l'auto ma è intestata a me, non al debitore: sono il terzo, cosa faccio?", "es_opposizione_terzo"),
     ("Mi stanno pignorando la casa, voglio pagare per evitare la vendita all'asta", "es_conversione_pignoramento"),
     ("Ho ricevuto un precetto per un debito del 2012 ormai prescritto, come mi difendo?", "opposizione_precetto"),
-    ("Mi hanno pignorato la pensione: possono prendermela tutta?", "pignoramento_terzi"),
+    ("Mi hanno pignorato la pensione: possono prendermela tutta?", "es_pensione_pignorabile"),
     ("La sentenza di separazione è del 2024, ora voglio cambiare il collocamento dei figli", "modifica_condizioni"),
 ])
 def test_lato_e_rimedi_vicini(domanda, regola):

@@ -32,7 +32,7 @@ def test_la_scelta_rimandata_porta_allo_strumento():
 
 def test_linguaggio_comune_entra_e_propone_gli_strumenti():
     r = rispondi("il vicino ha alzato un muro sul confine e mi toglie la luce del giardino")
-    assert r is not None and r.regola in {"chiarimento_strumento"} or (r is not None and r.regola.startswith(("pos_", "dr_")))
+    assert r is not None and r.regola in {"chiarimento_strumento"} or (r is not None and r.regola.startswith(("pos_", "dr_", "prop_distanze_")))
 
 
 def test_domanda_vaga_chiede_i_fatti_o_propone():

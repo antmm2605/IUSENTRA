@@ -1,0 +1,23 @@
+# Storie inventate per gli argomenti rimasti incerti nella misura del 27/12/2026.
+obb_revocatoria: Appena ho vinto la causa ha donato i terreni ai figli | Ha venduto la villa al fratello per non pagarmi | Sta passando i beni alla compagna così non prendo niente | Il cliente moroso ha intestato l'appartamento ai genitori | Posso far annullare la donazione fatta per fregare i creditori?
+cons_prodotto_difettoso: Il negoziante dice che per le cuciture rotte devo arrangiarmi | Lo zaino si è scucito dopo due settimane e non me lo sostituiscono | Il frullatore non parte più e il venditore mi manda dal produttore | Non vogliono ripararmi le cuffie rotte comprate a ottobre
+vs_nome_ditta: Hanno aperto un bar con la stessa insegna del mio | Un'altra impresa si chiama come la mia e i clienti si confondono | Posso obbligare un'azienda a cambiare nome perché è identico al mio?
+fam_amministrazione_sostegno: Papà regala la pensione a sconosciuti e non si regola più | Mio fratello gioca tutto quello che ha e non è capace di fermarsi | La zia firma qualunque cosa e si sta rovinando
+vs_antenna: Un condomino vuole mettere la parabola sul terrazzo comune | L'amministratore mi vieta la parabola sul balcone | Posso installare l'antenna della televisione sul tetto condominiale?
+vj_colf_preavviso: La badante di mia madre se n'è andata da un giorno all'altro | La signora delle pulizie ha lasciato il lavoro senza avvisare | La tata non si presenta più e dice che si è licenziata | Quanti giorni prima deve avvertirmi la badante se vuole andarsene?
+con_diffida: Mi è arrivata la lettera di un legale con quindici giorni per pagare | L'avvocato della controparte mi intima di versare tremila euro | Un legale mi scrive che devo saldare entro dieci giorni, che faccio? | Mi ha fatto scrivere dal suo avvocato per dei soldi che non riconosco
+vq_fuga_incidente: Mi ha preso lo specchietto ed è scappato | Un motorino mi ha buttato a terra ed è andato via | Il camion mi ha toccato e non si è fermato, ho la targa
+rc_danno_del_figlio: Un bambino con lo skateboard ha rotto il fanale della mia auto | Il figlio dei vicini mi ha rigato lo sportello con il triciclo | Un quindicenne in monopattino è finito contro la mia macchina | Dei ragazzini giocando hanno sfondato la mia siepe
+vs_preventivo_superato: L'elettricista mi ha chiesto il doppio di quello che aveva detto | L'idraulico è rimasto un quarto d'ora e vuole duecentottanta euro | Il fabbro per aprire la porta mi ha preso una cifra folle
+prova_registrazione_conversazione: Se accendo il telefono mentre il direttore mi urla contro, vale come prova? | Ho l'audio del titolare che mi offende, lo posso portare al giudice? | È legale tenere il registratore in tasca durante una riunione?
+lav_mobbing: Il caporeparto mi umilia ogni giorno e non dormo più | Al lavoro mi trattano come una pezza e sto male | I superiori mi urlano addosso davanti a tutti da mesi
+vj_pedone_investito: Un monopattino mi è venuto addosso sul passaggio pedonale
+vq_conto_cointestato: Mio padre aveva il conto insieme a mia sorella e lei lo ha svuotato dopo il funerale | Il libretto era intestato a mamma e a mio fratello, metà era sua? | Il cointestatario ha ritirato tutto dopo la morte di nonna
+vg_pignoramento_immobiliare: Ai miei suoceri stanno vendendo la casa in tribunale | L'appartamento di mio padre è finito in vendita giudiziaria | Il tribunale ha fissato la vendita della casa di famiglia
+ar_figlio_fuori_matrimonio: Papà ha un bambino con un'altra e lo ha dichiarato suo
+vq_senza_assicurazione: Mi hanno sequestrato la macchina perché la polizza era scaduta | Il carro attrezzi ha preso l'auto, non avevo rinnovato l'assicurazione | Che multa c'è se giro con l'assicurazione scaduta?
+ar_cambio_gestore_truffa: Hanno fatto cambiare fornitore della luce a mia nonna con l'inganno | Mio suocero anziano si è ritrovato con un altro gestore senza volerlo | Al telefono hanno fatto dire sì a mia zia e ora ha un altro contratto del gas
+proc_appello_generale: Ho perso e nella sentenza non c'è scritto perché | Il tribunale mi ha dato torto e non sono d'accordo | La sentenza è ingiusta, si può rifare il processo?
+con_annullamento: Mio cognato ha fatto firmare la nonna e ora la casa è sua | Con un raggiro si è fatto intestare l'appartamento | Mi ha imbrogliato e mi ha fatto vendere il garage per due soldi
+vs_atto_penale: Nella busta verde c'è scritto procura della Repubblica | La notifica viene dal tribunale penale e parla di indagini
+wb_raccomandata_non_ritirata: Il postino ha lasciato l'avviso di una busta verde | Ho trovato la cartolina verde nella cassetta e non so chi scrive | Come faccio a sapere chi mi ha mandato la raccomandata prima di ritirarla?

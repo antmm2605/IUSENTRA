@@ -333,7 +333,7 @@ def test_studio_singolo_callback_satispay_invariata(tmp_path):
 
 # ------------------------------------------------------------------ errore Stripe al cliente
 
-def test_vista_classica_errore_stripe_generico(tmp_path, monkeypatch, caplog):
+def test_errore_stripe_generico_nella_pagina_del_cliente(tmp_path, monkeypatch, caplog):
     from pct.pagamenti import GestionePagamenti
 
     app, lp = _studio_singolo(tmp_path)
@@ -342,13 +342,13 @@ def test_vista_classica_errore_stripe_generico(tmp_path, monkeypatch, caplog):
         raise RuntimeError(f"Invalid API Key provided: {SK_STRIPE}")
 
     monkeypatch.setattr(GestionePagamenti, "stripe_crea_sessione", _stripe_rotto)
+    indirizzo = f"/api/v1/pubblico/pagamenti/{lp.token}"
     with app.test_client() as client:
-        risposta = client.post(f"/pagamenti/paga/{lp.token}/avvia", data={"provider": "stripe"})
-        assert risposta.status_code == 302
-        with client.session_transaction() as sessione:
-            messaggi = [testo for _categoria, testo in sessione.get("_flashes", [])]
-        pagina = client.get(risposta.headers["Location"]).get_data(as_text=True)
-    assert messaggi == ["Errore Stripe: pagamento non avviato. Riprova o scegli un altro metodo."]
-    assert SK_STRIPE not in pagina and "Invalid API Key" not in pagina
+        revisione = client.get(indirizzo).get_json().get("payment_revision")
+        risposta = client.post(f"{indirizzo}/avvia", json={"provider": "stripe", "payment_revision": revisione})
+    testo = risposta.get_data(as_text=True)
+    assert risposta.status_code == 502
+    assert "Errore Stripe: pagamento non avviato. Riprova o scegli un altro metodo." in testo
+    assert SK_STRIPE not in testo and "Invalid API Key" not in testo
     # Il dettaglio resta nel log del server.
     assert any(SK_STRIPE in (r.exc_text or "") or (r.exc_info and SK_STRIPE in str(r.exc_info[1])) for r in caplog.records)

@@ -69,7 +69,7 @@ def pulito(monkeypatch):
     for m in (classificatore, vicini, wiki):
         m.azzera()
     monkeypatch.setenv("LEX_WIKI_INDICE", "")
-    monkeypatch.delenv("LEX_RICONOSCIMENTO", raising=False)
+    monkeypatch.setenv("LEX_RICONOSCIMENTO", "S")
     yield
     for m in (classificatore, vicini, wiki):
         m.azzera()

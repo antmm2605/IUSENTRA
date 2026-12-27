@@ -228,9 +228,10 @@ def test_editor_libero_ha_route_link_e_payload_dedicato():
     assert "Documento libero" in backend
     assert "@template_atti.route(\"/editor\"" in routes
     assert "render_react_shell_response(request.path.lstrip(\"/\"))" in routes
-    assert '"/template-atti/editor", "/template-atti/editor-libero"' in (
-        ROOT / "web/blueprints/react_shell.py"
-    ).read_text(encoding="utf-8")
+    from web.blueprints.react_shell import _route_component_key
+
+    for indirizzo in ("/template-atti/editor", "/template-atti/editor-libero"):
+        assert _route_component_key(indirizzo) == "src/components/TemplateAttiPage.tsx"
     assert '"/template-atti/editor": "/app-v2/template-atti/editor"' in (
         ROOT / "web/services/app_v2_routing.py"
     ).read_text(encoding="utf-8")

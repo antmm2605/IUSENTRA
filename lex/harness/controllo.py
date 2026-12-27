@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass, field
+from functools import lru_cache
 
 from .modello import Analisi, Punto
 from .norme import NORME, contiene, contiene_nel_comma, testo_norma
@@ -24,13 +25,17 @@ _ALIAS = {"cod. strada": "dlgs285", "c.d.s.": "dlgs285", "codice della strada": 
           "st. lav.": "l300", "cod. consumo": "dlgs206"}
 
 
-def _sigle_catalogo() -> dict[str, str]:
-    out = dict(_SIGLE)
+@lru_cache(maxsize=2)
+def _sigle_catalogo(_quante: int) -> dict[str, tuple[str, ...]]:
+    """Le sigle di ogni atto: lo stesso atto può averne più d'una («dlgs23» e «dlgs23_2015» sono il d.lgs. 23/2015)."""
+    out = {atto: [sigla] for atto, sigla in _SIGLE.items()}
     for chiave, n in NORME.items():
-        atto = re.sub(r"\s*\(.*\)$", "", n.citazione.split(" ", 2)[2]).lower().replace("d.p.r.", "d.p.r.")
-        out.setdefault(atto, chiave.split(":")[0])
-    out.update(_ALIAS)
-    return out
+        atto = re.sub(r"\s*\(.*\)$", "", n.citazione.split(" ", 2)[2]).lower()
+        sigla = chiave.split(":")[0]
+        if sigla not in out.setdefault(atto, []):
+            out[atto].append(sigla)
+    out.update({nome: [sigla] for nome, sigla in _ALIAS.items()})
+    return {atto: tuple(sigle) for atto, sigle in out.items()}
 
 
 _ATTO = r"(cod\. strada|c\.d\.s\.|cod\. ass\.|st\. lav\.|c\.p\.a\.|c\.p\.c\.|c\.p\.p\.|c\.c\.|c\.p\.|d\.l\. 132/2014|d\.lgs\. 28/2010|l\. \d{2,4}/\d{4}|d\.lgs\. \d+/\d{4}|d\.p\.r\. \d+/\d{4})"
@@ -42,10 +47,11 @@ _CITAZIONE = re.compile(r"\bartt?\.\s*((?:" + _NUM + r")(?:(?:\s*,\s*|\s+e\s+|\s
 
 def chiave_da_citazione(numero: str, atto: str) -> str:
     atto = atto.lower()
-    prefisso = _sigle_catalogo().get(atto)
-    if prefisso is None:
+    sigle = _sigle_catalogo(len(NORME)).get(atto)
+    if not sigle:
         return ""
-    return f"{prefisso}:{numero.lower().replace('-', '').replace('.', '')}"
+    chiavi = [f"{sigla}:{numero.lower().replace('-', '').replace('.', '')}" for sigla in sigle]
+    return next((c for c in chiavi if c in NORME), chiavi[0])
 
 
 def citazioni(testo: str) -> list[tuple[str, str]]:

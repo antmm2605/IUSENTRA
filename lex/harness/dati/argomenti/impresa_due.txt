@@ -1,0 +1,47 @@
+# Impresa e società, secondo lotto (27/12/2026).
+@ ar_ditta_individuale_debiti | impresa | debiti della ditta individuale e casa del titolare
++ Chi ha una ditta individuale risponde dei debiti con tutto quello che ha, casa compresa. {cc:2740 Il debitore risponde dell'adempimento delle obbligazioni con tutti i suoi beni presenti e futuri}
+> La separazione dei beni fra marito e moglie protegge le cose intestate all'altro. Aprire una srl ora non cancella i debiti vecchi. Spostare la casa ai figli quando i debiti ci sono già si può annullare: meglio trattare o usare le procedure per chi ha troppi debiti.
+? elenco dei debiti; beni intestati; regime dei beni fra coniugi
+~ Ho una ditta individuale con dei debiti, mi prendono la casa? | Se chiudo la partita IVA i debiti restano? | Mia moglie risponde dei debiti della mia ditta? | Il fornitore può pignorare la mia casa per un debito della ditta? | Conviene passare da ditta individuale a srl? | Sono artigiano e la mia attività è in perdita | Ho chiuso il negozio ma i creditori mi cercano | Posso salvare la casa se la mia ditta va male?
+@ ar_morte_socio | impresa | morte di un socio
++ In una società di persone gli altri soci devono pagare la quota agli eredi, oppure sciogliere la società, oppure continuarla con loro se sono d'accordo. {cc:2284 gli altri devono liquidare la quota agli eredi, a meno che preferiscano sciogliere la società, ovvero continuarla con gli eredi stessi e questi vi acconsentano}
++ In una srl la quota passa agli eredi, se lo statuto non dice altro. {cc:2469 per atto tra vivi e per successione a causa di morte, salvo contraria disposizione dell'atto costitutivo}
++ Il pagamento della quota va fatto entro sei mesi. {cc:2289 il pagamento della quota spettante al socio deve essere fatto entro sei mesi dal giorno in cui si verifica lo scioglimento del rapporto}
+> Leggi lo statuto: spesso c'è una regola apposta. Fai stimare la quota da un esperto con i conti al giorno della morte.
+? statuto; tipo di società; data della morte; bilancio
+~ È morto il mio socio e la moglie vuole entrare in società | Mio padre era socio di una snc, che cosa ci spetta? | Eravamo in due soci e lui è morto | Gli eredi del mio socio vogliono i soldi della quota | Mio marito aveva una srl, ora la quota è mia? | I soci di mio padre non mi fanno vedere i conti | Quanto tempo hanno per pagarci la quota di papà? | Il mio socio è mancato, la società si scioglie?
+@ ar_soldi_prestati_societa | impresa | soldi dati dal socio alla propria società
++ I soldi prestati dal socio a una srl in difficoltà si riprendono solo dopo che sono stati pagati gli altri creditori. {cc:2467 Il rimborso dei finanziamenti dei soci a favore della società è postergato rispetto alla soddisfazione degli altri creditori}
+> Conta come sono stati scritti nei conti: prestito o versamento a fondo perduto. Un versamento a fondo perduto non torna indietro. Cerca il verbale, la causale del bonifico e la voce del bilancio.
+? bonifici con la causale; verbali; bilanci
+~ Ho messo ventimila euro nella mia srl e li rivoglio | Ho prestato soldi alla società e gli altri soci non me li ridanno | Esco dalla società, mi ridanno i soldi che ho versato? | La mia srl è fallita e io le avevo prestato dei soldi | Il socio dice che ha prestato soldi alla società e vuole riprenderli | Abbiamo versato dei soldi in conto capitale, si possono riavere? | Che differenza c'è fra finanziamento soci e versamento? | Ho pagato io i fornitori della società
+@ ar_socio_non_versa | impresa | socio che non versa la sua parte di capitale
++ Se un socio di srl non versa quello che ha promesso, gli amministratori gli danno trenta giorni; poi possono vendere la sua quota agli altri soci o escluderlo. {cc:2466 gli amministratori diffidano il socio moroso ad eseguirlo nel termine di trenta giorni} {cc:2466 possono vendere agli altri soci in proporzione della loro partecipazione la quota del socio moroso}
++ Intanto non può votare. {cc:2466 Il socio moroso non può partecipare alle decisioni dei soci}
+> La diffida va mandata con PEC o raccomandata. Se la società fallisce, il curatore chiede i soldi mancanti ai soci.
+? statuto; visura; quanto è stato versato
+~ Il mio socio non ha mai versato la sua parte di capitale | Ho una srl e non ho ancora versato tutto il capitale | Il curatore mi chiede di versare il capitale sociale | Che succede se un socio non mette i soldi? | Possiamo buttare fuori il socio che non paga la sua quota? | Avevamo deciso un aumento di capitale e lui non ha pagato | Nella visura risulta capitale non versato | Il socio che non ha versato può votare?
+@ ar_grande_cliente | impresa | grande cliente o fornitore che impone le sue condizioni
++ Un'impresa non può approfittare del fatto che un'altra dipende da lei. {l192_1998:9 E' vietato l'abuso da parte di una o piu' imprese dello stato di dipendenza economica nel quale si trova, nei suoi o nei loro riguardi, una impresa cliente o fornitrice}
++ È abuso, per esempio, interrompere di colpo i rapporti o imporre condizioni ingiuste; il patto è nullo e si possono chiedere i danni. {l192_1998:9 nella interruzione arbitraria delle relazioni commerciali in atto} {l192_1998:9 Il patto attraverso il quale si realizzi l'abuso di dipendenza economica e' nullo}
+> Dimostra quanto pesa quel cliente sul tuo lavoro e gli investimenti fatti per lui. Rispondi per iscritto prima di accettare le nuove condizioni.
+? contratto; fatturato con quel cliente; lettera di interruzione
+~ Lavoro quasi solo per un'azienda e mi ha tolto tutto da un giorno all'altro | Il supermercato mi impone prezzi sotto costo | Il mio unico cliente vuole pagarmi la metà | La casa madre ha interrotto il contratto senza preavviso | Ho comprato i macchinari per lui e adesso non ordina più | La piattaforma ha chiuso il mio negozio online senza motivo | Mi obbligano a comprare solo da loro | Il committente cambia le condizioni ogni mese
+@ ar_dominio_internet | impresa | nome del sito o insegna uguale al marchio di un altro
++ Non si può usare come nome della ditta, insegna o indirizzo del sito un nome uguale o simile al marchio di un altro che fa lo stesso lavoro. {dlgs30:22 È vietato adottare come ditta, denominazione o ragione sociale, insegna e nome a dominio} {dlgs30:22 un segno uguale o simile all'altrui marchio}
+> Fai una ricerca nel registro dei marchi prima di stampare insegna e biglietti. Se un altro ha preso il tuo nome con un sito .it esiste una procedura rapida, più breve della causa. Salva le pagine con la data.
+? data del marchio o della ditta; pagine del sito; che lavoro fate
+~ Un altro ha registrato il sito con il nome della mia azienda | Mi chiedono di cambiare il nome del sito | Hanno aperto un negozio con la mia stessa insegna | Uno sconosciuto ha comprato il dominio con il mio nome e vuole soldi | Posso usare un nome simile a quello di una marca famosa? | Ho ricevuto una diffida per il nome del mio ristorante | La mia pagina internet ha lo stesso nome di un'altra ditta | Come proteggo il nome della mia attività?
+@ ar_conto_vendita | impresa | merce lasciata in conto vendita
++ Chi riceve la merce in conto vendita deve pagarla oppure restituirla entro il termine deciso. {cc:1556 una parte consegna una o più cose mobili all'altra e questa si obbliga a pagare il prezzo, salvo che restituisca le cose nel termine stabilito}
++ Se la merce si rovina o viene rubata deve pagarla lo stesso. {cc:1557 Chi ha ricevuto le cose non è liberato dall'obbligo di pagarne il prezzo, se la restituzione di esse nella loro integrità è divenuta impossibile per causa a lui non imputabile}
+> Fate un foglio con elenco, prezzi e data di restituzione, firmato da tutti e due. I creditori del negozio non possono pignorare la merce finché non è pagata.
+? elenco della merce; termine; messaggi
+~ Ho lasciato i miei quadri in un negozio e non me li ridanno | Il negozio ha venduto i miei vestiti e non mi paga | Merce in conto vendita rubata, chi paga? | Ho dato i gioielli a un negoziante perché li vendesse | Il negozio che aveva la mia merce è fallito | Come funziona il conto vendita? | Il fornitore vuole il pagamento della merce che non ho venduto | Il mercatino dell'usato ha perso le mie cose
+@ ar_sito_vendita_regole | impresa | regole per vendere su internet
++ Chi vende online deve mostrare nel sito nome, indirizzo, recapiti e partita IVA. {dlgs70_2003:7 deve rendere facilmente accessibili, in modo diretto e permanente, ai destinatari del servizio e alle Autorità competenti le seguenti informazioni} {dlgs70_2003:7 il numero della partita IVA}
++ Al cliente privato vanno date prima dell'acquisto le informazioni su prezzo, consegna e ripensamento. {dlgs206:49 il professionista fornisce al consumatore le informazioni seguenti, in maniera chiara e comprensibile}
+> Se non spieghi il ripensamento il cliente ha un anno in più per restituire. Servono anche la pagina sulla privacy e sui cookie. Prima di aprire presenta la pratica al Comune.
+? sito; che cosa vendi; condizioni di vendita
+~ Voglio aprire un negozio online, che cosa devo scrivere sul sito? | Vendo su internet, serve la partita IVA? | Mi hanno multato per il sito senza dati | Devo accettare i resi se vendo online? | Che cosa deve esserci scritto nelle condizioni di vendita? | Il mio sito non ha la pagina dei cookie | Vendo prodotti fatti a mano sui social, sono in regola? | Un cliente mi rimanda indietro la merce usata comprata sul sito

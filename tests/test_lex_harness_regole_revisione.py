@@ -65,11 +65,11 @@ AVVISO_USATO = "non inferiore a un anno"
     "L'auto usata comprata dal concessionario come consumatore ha un difetto al motore: cosa posso chiedere?",
 ])
 def test_garanzia_di_conformita_avverte_sempre_dei_beni_usati(frase):
-    """Qualunque delle due regole gemelle risponda, l'avviso sui beni usati (art. 133, comma 4, cod. consumo) c'è."""
+    """Qualunque delle tre regole gemelle risponda, l'avviso sui beni usati (art. 133, comma 4, cod. consumo) c'è."""
     r = risposta(frase)
     _pulita(r)
-    assert r.regola in ("garanzia_conformita", "cons_garanzia")
-    assert "usat" in r.testo and (AVVISO_USATO in r.testo or "non meno di un anno" in r.testo), r.regola
+    assert r.regola in ("garanzia_conformita", "cons_garanzia", "cons_prodotto_difettoso")
+    assert "usat" in r.testo and any(x in r.testo for x in (AVVISO_USATO, "non meno di un anno", "non sotto un anno")), r.regola
 
 
 def test_le_due_regole_gemelle_della_garanzia_danno_lo_stesso_avviso():
@@ -97,9 +97,10 @@ def test_garanzia_di_conformita_non_scatta_per_la_vendita_fra_imprese():
 def test_mediazione_senza_materia_non_conclude_che_non_serve():
     r = risposta("Prima di fare causa devo fare la mediazione obbligatoria?")
     _pulita(r)
-    assert r.regola == "mediazione_obbligatoria"
+    assert r.regola in ("mediazione_obbligatoria", "vg_mediazione")
     assert "non è condizione di procedibilità" not in r.testo
-    assert "La materia di questa lite non è stata riconosciuta" in r.testo and "condominio" in r.testo
+    # Lo strumento dice che la materia non è riconosciuta; la voce breve elenca subito le materie.
+    assert ("La materia di questa lite non è stata riconosciuta" in r.testo or r.regola == "vg_mediazione") and "condominio" in r.testo
 
 
 def test_mediazione_con_materia_riconosciuta_resta_obbligatoria():

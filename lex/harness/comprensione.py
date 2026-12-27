@@ -243,6 +243,8 @@ def _vicino_a_uno_strumento(testo: str) -> bool:
     from . import SOGLIA_SIGNIFICATO
     from .significato import cerca
 
+    if len(testo.split()) < 3:
+        return False  # «ciao, buongiorno» somigliava al calcolo dei termini (27/12/2026)
     vicine = cerca(testo, 1)
     return bool(vicine) and vicine[0][1] >= SOGLIA_SIGNIFICATO
 

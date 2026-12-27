@@ -1,0 +1,22 @@
+# Storie per argomenti che al banco 28 non uscivano primi (27/12/2026).
+lav_tfr: Come si calcola il TFR di un impiegato dopo vent'anni? | Quanto TFR spetta a un operaio che lascia l'azienda? | Il conteggio del TFR fatto dalla ditta non mi convince | Quale retribuzione si usa per calcolare il TFR?
+trib_richiesta_autotutela: Il Comune chiede l'IMU su una casa che non è mia, come faccio annullare l'atto senza ricorso? | L'ufficio ha sbagliato persona nell'avviso: chiedo l'annullamento in autotutela? | Possiamo chiedere all'Agenzia di correggere da sola un errore evidente? | Tassa già pagata e richiesta di nuovo: si può fare annullare dall'ufficio?
+lav_stipendio_non_pagato: Decreto ingiuntivo per gli stipendi arretrati di un cameriere | Ho le buste paga ma non i soldi: si può fare l'ingiunzione? | Mensilità non pagate a un dipendente: ricorso per ingiunzione | Tre buste paga firmate e nessun bonifico
+vj_coniuge_sparito: Mio marito è sparito all'estero e voglio separarmi | Non so più dove abita mia moglie, come le mando il ricorso?
+fam_consensuale_o_giudiziale: Mio marito non vuole firmare la separazione, posso farla lo stesso? | Lei se n'è andata e io voglio la separazione dal giudice | Se uno dei due non è d'accordo come ci si separa?
+vl_mansioni: Hanno dato il mio lavoro a un ragazzo appena assunto e io resto alla scrivania senza compiti | Da mesi il capo non mi assegna più niente da fare | Mi hanno spostato in un ufficio vuoto senza incarichi | Il cliente è stato lasciato inattivo dopo l'arrivo di un collega più giovane
+rc_errore_medico: Entro quanti anni si fa causa al medico dell'ospedale pubblico? | Il chirurgo dipendente della clinica quando non risponde più? | Dopo l'intervento all'anca zoppico ancora
+ar_lavori_vicino_danni: Gli scavi della nuova linea del metrò hanno crepato casa mia | Dopo i lavori della ferrovia una parete è venuta giù | Il cantiere pubblico sotto il palazzo ha fatto cedere il solaio
+ar_morosita_sanata: Termine di grazia: quante volte lo concede il giudice? | L'inquilino ha già avuto il termine di grazia due volte in quattro anni | Il giudice ha dato novanta giorni per pagare gli affitti
+ar_prestito_personale_lavoro: Distacco del lavoratore senza un interesse dell'azienda: che rimedi ci sono? | Il lavoratore distaccato può chiedere l'assunzione dall'altra ditta? | Quando il distacco presso un'altra società non è regolare?
+vy_citazione_nulla: Nella citazione manca l'avviso che chi si costituisce tardi perde delle difese | La citazione non indica il giorno dell'udienza: è valida? | Vizi dell'atto di citazione: si possono sanare?
+vt_colpa_concorso: Se anche la vittima ha sbagliato il risarcimento scende? | Il ciclista era senza luci: quanto cala il danno?
+ar_socio_lavoratore: Se la cooperativa esclude il socio perde anche il lavoro? | Socio di cooperativa licenziato: a quale giudice va?
+rc_errore_professionista: Il fiscalista ha sbagliato la dichiarazione e pago io la multa
+vs_passaggio_chiuso: Ha messo un cancello sulla stradina che percorriamo da quarant'anni
+ar_appello_gdp_equita: Sentenza secondo equità del giudice di pace: è appellabile? | Le sentenze di equità del giudice di pace si possono appellare?
+ar_revoca_rinuncia_eredita: Chi ha rinunciato all'eredità può revocare la rinuncia? | Revoca della rinuncia all'eredità: entro quando? | La rinunzia all'eredità è revocabile?
+ar_arresto_tempi: Entro quante ore va convalidato l'arresto? | Termine per la convalida dell'arresto in flagranza | Quanto tempo ha il giudice per convalidare un arresto?
+ar_comporto_motivi: Il licenziamento per comporto va motivato? | Nel licenziamento per comporto bisogna indicare i giorni di assenza?
+vb_rappresentanza: Ha firmato per la società senza avere la procura: il contratto vale? | Contratto firmato da chi non aveva i poteri | Falso procuratore: chi risponde dei danni?
+rc_cose_in_custodia: Il custode della cosa come si libera dalla responsabilità? | Quale prova serve al custode per non pagare i danni? | Danno da cosa in custodia: il caso fortuito chi lo prova?

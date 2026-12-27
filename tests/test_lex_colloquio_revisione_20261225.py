@@ -161,10 +161,21 @@ def test_libero_come_nome_di_persona_si_cerca():
 
 
 # ------------------------------------------------------------------ telefonata h2 del 25/12/2026
-@pytest.mark.parametrize("frase", ["Grazie, ad dopo.", "grazie ad domani", "ok, ad presto"])
+@pytest.mark.parametrize("frase", ["Grazie, ad dopo.", "grazie ad domani", "ok, ad presto", "Grazie a tutti, a dopo.", "Grazie legs, a dopo.", "Grazie di tutto, ci sentiamo domani.", "Ciao Lex, alla prossima."])
 def test_congedo_sentito_con_ad_resta_un_congedo(chiamata, senza_modello, frase):
     risposta = chiamata.dico(frase)
     assert risposta["text"].startswith(("A dopo", "A domani")) and risposta.get("pause_voice") is True
+
+
+@pytest.mark.parametrize("frase", ["Buon pomeriggio.", "Buon pomeriggio Lex.", "Buongiorno Lex."])
+def test_un_saluto_di_apertura_non_chiude_la_chiamata(chiamata, senza_modello, frase):
+    risposta = chiamata.dico(frase)
+    assert not risposta["text"].startswith(("A dopo", "A domani")) and not risposta.get("pause_voice")
+
+
+def _detto(giorno):
+    """«lunedì 28», oppure «domani» quando la prova gira di domenica."""
+    return studio._giorno_parlato(giorno, datetime.now(studio.db.ROME).date())
 
 
 @pytest.fixture
@@ -180,18 +191,18 @@ def lunedi_scade(monkeypatch):
 
 def test_ho_tempo_lunedi_risponde_no_e_dice_il_giorno_una_volta(lunedi_scade):
     testo, _, _ = studio.resolve("e lunedì ho tempo?", {}, "")
-    assert testo.startswith(f"No, lunedì {lunedi_scade.day} ha 1 scadenza.")
-    assert testo.count(f"{lunedi_scade.day}") == 1, testo
+    assert testo.startswith(f"No, {_detto(lunedi_scade)} ha 1 scadenza.")
+    assert testo.count(_detto(lunedi_scade)) == 1, testo
     assert "Scade appello (termine breve), termine perentorio." in testo
 
 
 def test_sono_impegnato_lunedi_risponde_si(lunedi_scade):
-    assert studio.resolve("sono impegnato lunedì?", {}, "")[0].startswith(f"Sì, lunedì {lunedi_scade.day} ha 1 scadenza.")
+    assert studio.resolve("sono impegnato lunedì?", {}, "")[0].startswith(f"Sì, {_detto(lunedi_scade)} ha 1 scadenza.")
 
 
 def test_lunedi_libero_risponde_si(lunedi_scade, monkeypatch):
     monkeypatch.setattr(studio.db, "deadlines", lambda *_: [])
-    assert studio.resolve("lunedì sono libero?", {}, "")[0].startswith(f"Sì, lunedì {lunedi_scade.day} è libero:")
+    assert studio.resolve("lunedì sono libero?", {}, "")[0].startswith(f"Sì, {_detto(lunedi_scade)} è libero:")
 
 
 def test_avvocato_da_solo_in_apertura_si_toglie():

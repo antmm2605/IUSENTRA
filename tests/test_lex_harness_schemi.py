@@ -6,6 +6,7 @@ import pytest
 
 from lex.harness import rispondi
 from lex.harness.normalizzazione import togli_negati
+from tests.lex_materie_casi import equivale
 
 CASI = [
     # negazioni ed eccezioni
@@ -31,7 +32,7 @@ CASI = [
 @pytest.mark.parametrize("domanda,regole", CASI)
 def test_schemi_di_errore(domanda, regole):
     r = rispondi(domanda)
-    assert r is not None and r.regola in regole, r.regola if r else None
+    assert r is not None and (r.regola in regole or any(equivale(r.regola, x) for x in regole)), r.regola if r else None
 
 
 def test_la_parola_negata_non_resta():

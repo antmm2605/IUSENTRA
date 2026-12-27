@@ -17,7 +17,7 @@ _ACQUISTO = (r"acquistat|comprat|acquisto|compravendit|ordinat|negozio|rivendito
              r"sito (?:online|internet)|online|grande distribuzione|centro commerciale")
 _DIFETTO = (r"difett|non funzion|guast|rott[oaie]\b|smess\w* di funzionar|si e spent|si spegne|vizi|non conform|malfunzion|"
             r"si blocca|difform|non si accende|non carica|perde acqua|si e rott|si e guastat")
-_NON_CONSUMO = (r"appalt|installator|impresa edile|fornitura e posa|commissionat|locazion|conduttor|sinistro|tamponat|"
+_NON_CONSUMO = (r"evizion|appalt|installator|impresa edile|fornitura e posa|commissionat|locazion|conduttor|sinistro|tamponat|"
                 r"per la (?:sua |mia |nostra )?(?:azienda|attivita|impresa|societa|ditta)|partita iva|tra imprese")
 _PROFESSIONISTA_ACQUIRENTE = r"\b(?:s\.?r\.?l|s\.?p\.?a|s\.?n\.?c|s\.?a\.?s)\b[^.]{0,60}(?:ha acquistat|ha comprat|acquirente)"
 

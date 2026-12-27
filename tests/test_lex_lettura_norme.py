@@ -244,7 +244,7 @@ def test_colloquio_fonte_non_riusa_contesto_non_valido(colloquio_atti, change):
         access["fascicolo"] = False
     for question in ("Dove lo leggi?", "Continua"):
         reply = ask(question, first["context"])
-        assert reply["source"] == "" and reply["context"] == ""
+        assert reply["source"] == "" and _solo_ripartenza(reply)
         assert current.nome_portale not in reply["text"]
         assert "trenta" not in reply["text"] and "dieci" not in reply["text"]
 
@@ -965,6 +965,11 @@ def test_rinvio_riconferme_alternate_e_proposta_documenti(udienza_lex, reply):
         assert "Altro provvedimento" in ask("Il primo", docs["context"])["source"]
 
 
+def _solo_ripartenza(answer):
+    """Il nuovo contesto dice soltanto che ci si è salutati e che cosa si sta chiedendo: nessun fascicolo né documento."""
+    return set(_signed_dialogue_state(answer)) <= {"salutato", "repair"}
+
+
 def _signed_dialogue_state(answer):
     from web.services.lex_colloquio_studio import context_signer
 
@@ -1176,8 +1181,8 @@ def test_hearing_documents_contesto_non_trasferibile(udienza_lex, identity, repl
     paused = ask("Un attimo", offer["context"])
     access[identity] = "altro"
     rejected = ask(reply, paused["context"])
-    assert "contesto è scaduto" in rejected["text"]
-    assert rejected["source"] == "" and rejected["context"] == ""
+    # Dal 2.502.26 un contesto non valido riparte da capo, senza rimproveri: nulla di quanto si era letto può restare.
+    assert rejected["source"] == "" and _solo_ripartenza(rejected)
     assert "Numero 1." not in rejected["text"] and "Altro provvedimento" not in rejected["text"]
 
 
@@ -1199,8 +1204,8 @@ def test_hearing_documents_token_alterato_o_scaduto(udienza_lex, monkeypatch, in
     else:
         clock[0] += 901
     rejected = ask("Sì", token)
-    assert "contesto è scaduto" in rejected["text"]
-    assert rejected["source"] == "" and rejected["context"] == ""
+    # Dal 2.502.26 un contesto non valido riparte da capo, senza rimproveri: nulla di quanto si era letto può restare.
+    assert rejected["source"] == "" and _solo_ripartenza(rejected)
     assert "Numero 1." not in rejected["text"]
 
 

@@ -1,0 +1,140 @@
+# Problemi di tutti i giorni che non avevano ancora una risposta loro (27/12/2026).
+@ ar_ponteggi_negozio | condominio | ponteggi o cantiere davanti al proprio negozio
++ Il condominio può montare i ponteggi per riparare la facciata e chi ha il negozio deve sopportarli per il tempo necessario. {cc:843 Il proprietario deve permettere l'accesso e il passaggio nel suo fondo, sempre che ne venga riconosciuta la necessità}
++ Se i lavori ti fanno un danno, hai diritto a un'indennità adeguata. {cc:843 Se l'accesso cagiona danno, è dovuta un'adeguata indennità}
+> Chiedi subito per iscritto all'amministratore e alla ditta la durata dei lavori, un passaggio libero e un cartello che dica che il negozio è aperto. Fai foto ogni settimana e tieni gli incassi degli ultimi due anni: servono per dimostrare la perdita.
+? data di inizio dei lavori; foto dei ponteggi; incassi prima e durante i lavori
+~ I ponteggi coprono la mia vetrina da tre mesi | Con le impalcature i clienti non vedono più il bar | Ho perso metà degli incassi per il cantiere del palazzo | Chi mi risarcisce se il cantiere mi blocca l'ingresso? | Il condominio rifà la facciata e la mia bottega è al buio | Le impalcature sono ferme e la ditta non lavora | Devo tenere chiuso il salone per i lavori del condominio | Il telo del cantiere nasconde la mia insegna | I lavori dovevano durare un mese e siamo a sei
+@ ar_inquilino_serratura | locazioni | inquilino che cambia la serratura
++ Durante l'affitto la casa la usa l'inquilino, e il proprietario deve lasciargliela godere in pace: può cambiare la serratura e non è obbligato a dare una copia delle chiavi. {cc:1575 garantirne il pacifico godimento durante la locazione}
++ Alla fine del contratto deve restituire la casa come l'ha ricevuta, chiavi comprese. {cc:1590 Il conduttore deve restituire la cosa al locatore nello stato medesimo in cui l'ha ricevuta}
+> Il proprietario non può entrare da solo, nemmeno con le sue chiavi. Se deve vedere la casa per un guasto o per venderla, si accorda sul giorno; se l'inquilino rifiuta sempre, scrive una raccomandata e poi si rivolge al giudice.
+? contratto di affitto; motivo per cui serve entrare
+~ L'inquilina ha messo una serratura nuova senza dirmelo | Sono il proprietario e le mie chiavi non aprono più | Posso cambiare la serratura della casa dove sto in affitto? | Il padrone di casa vuole una copia delle chiavi nuove | Devo dare le chiavi al proprietario dopo aver cambiato il cilindro? | Chi abita in affitto può mettere una porta blindata sua? | Il proprietario entra quando non ci sono, posso cambiare serratura? | A fine affitto l'inquilino non mi ha dato le chiavi nuove
+@ ar_risulto_morto | persone | risultare morti per errore nei registri
++ Se un ufficio ti ha registrato come morto per sbaglio, chi tiene il registro corregge l'errore anche da solo o su tua richiesta. {dpr396:98 corregge gli errori materiali di scrittura}
++ Se l'ufficio rifiuta, puoi fare ricorso al tribunale. {dpr396:95 Chi intende promuovere la rettificazione di un atto dello stato civile}
+> Vai al Comune con un documento e chiedi un certificato di esistenza in vita, poi portalo all'INPS, alla banca e all'ASL. Chiedi per iscritto gli arretrati della pensione sospesa.
+? documento di identità; lettera che parla della morte; pagamenti sospesi
+~ Per l'INPS sono deceduto e non mi pagano più | All'anagrafe risulto morta | Mi hanno confuso con un omonimo morto | La banca ha bloccato tutto perché dice che sono defunto | Il medico non mi trova più, risulto deceduto | Come dimostro di essere vivo? | Hanno registrato la morte di mia madre ma lei sta bene | La pensione è ferma perché dicono che non sono più in vita
+@ ar_vicino_violento_testimone | penale | sentire o vedere violenze nella casa di altri
++ Chiunque sa di un reato che si persegue senza querela può denunciarlo, anche se non è la vittima. {cpp:333 Ogni persona che ha notizia di un reato perseguibile di ufficio può farne denuncia}
++ I maltrattamenti in famiglia sono uno di questi reati: chi maltratta un familiare o un convivente rischia da tre a sette anni. {cp:572 maltratta una persona della famiglia o comunque convivente} {cp:572 da tre a sette anni}
+> Se succede adesso chiama il 112: non serve essere sicuri e puoi chiedere di non fare il tuo nome ai vicini. Il numero 1522 è gratuito, sempre aperto. Le denunce del tutto anonime però non si possono usare nel processo.
+? che cosa hai sentito o visto; giorni e ore; se ci sono bambini
+~ Dall'appartamento accanto sento urla e colpi | Il bambino del piano di sopra piange e sento schiaffi | La mia amica ha i lividi ma non vuole denunciare | Posso denunciare io al posto della vicina? | Se chiamo i carabinieri per i vicini sanno che sono stato io? | Una collega viene picchiata dal compagno | Ho visto un padre picchiare il figlio per strada | Ho paura a segnalare il marito della mia vicina
+@ ar_identita_falsa | penale | nome falso o rifiuto di dire chi si è
++ Dire un nome falso a un poliziotto o a un altro pubblico ufficiale è un reato, punito con la reclusione da uno a sei anni. {cp:495 Chiunque dichiara o attesta falsamente al pubblico ufficiale l'identità} {cp:495 da uno a sei anni}
++ Anche rifiutarsi di dare le proprie generalità è un reato, ma meno grave. {cp:651 rifiuta di dare indicazioni sulla propria identità personale}
+> Se è già successo, non peggiorare la cosa con altre bugie: parla con un avvocato prima dell'interrogatorio. Non avere con sé il documento, da solo, non è come dare un nome falso.
+? verbale o invito ricevuto; che cosa hai dichiarato
+~ Ho dato il nome di mio fratello ai vigili | Al controllo ho detto un cognome inventato | Non ho voluto dire come mi chiamo alla polizia | Posso rifiutarmi di dare i miei dati a un agente? | Mio cugino ha detto alla polizia di essere me | Il controllore del treno può pretendere il mio nome? | Ho mentito sulla data di nascita ai carabinieri | Mi accusano di aver dato false generalità
+@ ar_registrazione_diffusa | penale | registrazione o video privato diffuso per screditare
++ Registrare una conversazione a cui partecipi si può, ma diffonderla per rovinare la reputazione di una persona è un reato, punito fino a quattro anni. {cp:617septies al fine di recare danno all'altrui reputazione o immagine, diffonde con qualsiasi mezzo riprese audio o video, compiute fraudolentemente} {cp:617septies fino a quattro anni}
++ Non è punito chi la usa solo per difendersi davanti a un giudice o in un procedimento. {cp:617septies La punibilità è esclusa se la diffusione delle riprese o delle registrazioni deriva in via diretta ed immediata dalla loro utilizzazione in un procedimento amministrativo o giudiziario}
+> Se la vittima sei tu, salva il messaggio con data e mittente prima che sparisca e chiedi un avvocato: per questo reato serve la querela.
+? file o messaggio diffuso; chi lo ha mandato e a chi; data
+~ Ha mandato in giro un audio di una nostra telefonata | Hanno girato ai colleghi una mia registrazione | La mia ex ha fatto sentire a tutti i miei vocali | Posso far girare la registrazione della riunione? | Mi ha ripreso di nascosto a cena e ha messo il video in rete | Un vocale privato è finito sulla chat del paese | Ho registrato il mio socio, posso pubblicarlo? | Rischio qualcosa se inoltro l'audio di una lite?
+@ ar_affitto_prostituzione | penale | casa affittata a chi si prostituisce
++ Prostituirsi non è un reato, ma lo è favorire o sfruttare la prostituzione di altri. {l75_1958:3 chiunque in qualsiasi modo favorisca o sfrutti la prostituzione altrui}
++ È reato anche affittare un locale perché diventi una casa di prostituzione. {l75_1958:3 li conceda in locazione a scopo di esercizio di una casa di prostituzione}
+> Se lo scopri dopo, scrivilo subito all'inquilino e parla con un avvocato: fai vedere che non lo sapevi e che il canone è quello normale. Non chiedere un affitto più alto per questo motivo.
+? contratto e canone; quando lo hai saputo; segnalazioni dei vicini
+~ La mia inquilina riceve uomini a tutte le ore | I condomini dicono che nel mio appartamento c'è una casa chiusa | Ho affittato e ho scoperto che ci lavora una prostituta | Rischio qualcosa se affitto a una escort? | Nel palazzo c'è un via vai di clienti a pagamento | La polizia mi ha chiamato per quello che fanno nel mio appartamento | Prostituirsi in casa propria è legale? | Un centro massaggi sotto casa fa altro
+@ ar_malattia_trasmessa | penale | malattia trasmessa da un'altra persona
++ Chi trasmette una malattia grave sapendo di averla e senza dirlo può rispondere di lesioni. {cp:582 Chiunque cagiona ad alcuno una lesione personale, dalla quale deriva una malattia nel corpo o nella mente}
++ Se è successo per disattenzione, senza volerlo, sono lesioni colpose. {cp:590 Chiunque cagiona ad altri per colpa una lesione personale}
++ In tutti e due i casi puoi chiedere il risarcimento. {cc:2043 obbliga colui che ha commesso il fatto a risarcire il danno}
+> Fai subito gli esami e conserva i referti con la data. Contano molto i messaggi in cui l'altra persona ammette di sapere della malattia. Quando serve la querela, ci sono tre mesi da quando lo scopri.
+? referti medici; messaggi; data in cui l'hai saputo
+~ Il mio compagno mi ha attaccato una malattia e lo sapeva | Ho scoperto di avere l'HIV, lui non me l'aveva detto | Mi ha contagiata e non mi aveva avvisata | Una ragazza dice che le ho trasmesso un'infezione | Posso denunciare chi mi ha passato una malattia venerea? | Un collega malato è venuto al lavoro e ci ha contagiati | Il mio ex era positivo e me l'ha nascosto | Che cosa rischio se non dico al partner che sono malato?
+@ ar_biglietto_autobus | trasporti | multa per essere saliti senza biglietto
++ Sui mezzi pubblici devi avere il biglietto, convalidarlo e mostrarlo al controllore. {dl50_2017:48 sono tenuti a munirsi di valido titolo di viaggio, a convalidarlo all'inizio del viaggio}
++ La sanzione la decide la Regione; se non c'è una legge regionale è sessanta volte il biglietto, al massimo duecento euro. {dl50_2017:48 la sanzione e' pari a sessanta volte il valore del biglietto ordinario e comunque non superiore a 200 euro}
++ Se avevi un abbonamento valido a tuo nome e l'avevi dimenticato, la multa si annulla mostrandolo agli uffici. {dl50_2017:48 il possesso di un titolo nominativo risultante in corso di validita' al momento dell'accertamento}
+> Porta l'abbonamento all'ufficio dell'azienda prima possibile e fatti dare una ricevuta. Se l'obliteratrice era rotta, scrivi il numero del mezzo e l'ora.
+? verbale; abbonamento o biglietto; giorno, ora e linea
+~ Il controllore mi ha fatto la multa sul tram | Avevo l'abbonamento a casa e mi hanno multato | La macchinetta del bus non funzionava e non ho timbrato | Mio figlio è salito senza biglietto | Mi hanno chiesto sessanta euro perché non avevo timbrato | Devo pagare la multa della metropolitana? | Ho timbrato tardi e il controllore non ha voluto sentire ragioni | Che succede se non pago la multa dell'autobus?
+@ ar_contrassegno_disabili | circolazione stradale | contrassegno per parcheggiare nei posti disabili
++ Il contrassegno lo rilascia il Comune a chi non cammina o cammina con molta difficoltà. {dpr495_1992:381 delle persone invalide con capacità di deambulazione impedita, o sensibilmente ridotta, il comune rilascia apposita autorizzazione}
++ Fai domanda al sindaco con il certificato del medico legale dell'ASL; vale cinque anni. {dpr495_1992:381 deve presentare la certificazione medica rilasciata dall'ufficio medico-legale dell'Azienda Sanitaria Locale} {dpr495_1992:381 L'autorizzazione ha validità 5 anni}
++ Per il rinnovo basta il certificato del medico curante. {dpr495_1992:381 Il rinnovo avviene con la presentazione del certificato del medico curante}
+> Il contrassegno è della persona, non dell'auto: si può usare su qualunque macchina, ma solo quando la persona è a bordo. Se il Comune rifiuta, chiedi il motivo per iscritto.
+? verbale di invalidità; certificato medico; risposta del Comune
+~ Come chiedo il tagliando arancione per mia madre? | Il pass invalidi di papà è scaduto | Il Comune non mi dà il contrassegno | Posso usare il tagliando di mio marito quando lui non c'è? | Ho una gamba ingessata per sei mesi, posso avere il pass? | Il contrassegno vale anche in un'altra città? | Mi hanno negato il cartellino per il parcheggio invalidi | Quanto dura il permesso per i posti riservati?
+@ ar_carta_identita_figlio | pubblica amministrazione | carta d'identità, anche dei figli
++ Il Comune è obbligato a rilasciare la carta d'identità a chi vive lì, a qualsiasi età. {tulps:3 Il sindaco è tenuto a rilasciare alle persone aventi nel comune la loro residenza o la loro dimora una carta d'identità}
++ Dura dieci anni; per i bambini sotto i tre anni dura tre anni, dai tre ai diciotto anni cinque. {tulps:3 La carta di identità ha durata di dieci anni} {tulps:3 per i minori di età compresa fra tre e diciotto anni, la validità è di cinque anni}
+> Per un figlio che deve andare all'estero serve il consenso di tutti e due i genitori. Se l'altro genitore rifiuta senza motivo, si chiede l'autorizzazione al giudice.
+? documento del genitore; foto; consenso dell'altro genitore
+~ Mia moglie non firma per la carta d'identità del bambino | Come faccio il documento al neonato? | L'anagrafe non ha posto prima di tre mesi per la carta d'identità | La mia carta d'identità è scaduta e devo partire | Quanto dura la carta d'identità di un ragazzo? | Il Comune rifiuta di farmi la carta d'identità | Senza residenza posso avere un documento? | Ho smarrito il documento e ho il volo dopodomani
+@ ar_insegna_pubblicita | impresa | insegna o cartello pubblicitario del negozio
++ Per mettere un cartello o un'insegna lungo la strada, o visibile dalla strada, serve l'autorizzazione; in città la dà il Comune. {dlgs285:23 è soggetta in ogni caso ad autorizzazione da parte dell'ente proprietario della strada} {dlgs285:23 Nell'interno dei centri abitati la competenza è dei comuni}
++ Senza autorizzazione si paga una multa e il cartello va tolto. {dlgs285:23 Chiunque viola le disposizioni del presente articolo e quelle del regolamento è soggetto alla sanzione amministrativa}
+> Chiedi allo sportello unico anche se il palazzo è vincolato: in centro storico serve spesso un altro permesso. Il condominio deve dare l'accordo se l'insegna sta sul muro comune.
+? foto e misure dell'insegna; indirizzo; eventuale verbale
+~ Mi hanno multato per l'insegna del negozio | Posso mettere un cartello con la freccia per il mio ristorante? | Il Comune vuole che tolga lo striscione | Serve un permesso per la scritta luminosa? | Vorrei mettere un totem sul marciapiede | Il cartellone nel mio terreno vicino alla statale è abusivo? | Quanto costa tenere un'insegna fuori? | Ho cambiato la scritta del locale senza chiedere
+@ ar_tassa_soggiorno | tributi | tassa di soggiorno per chi affitta ai turisti
++ La tassa la paga il turista, fino a cinque euro a notte, se il Comune l'ha prevista. {dlgs23_11:4 a carico di coloro che alloggiano nelle strutture ricettive} {dlgs23_11:4 sino a 5 euro per notte di soggiorno}
++ Ma chi gestisce la casa risponde del versamento, e poi se la fa dare dal cliente. {dlgs23_11:4 e' responsabile del pagamento dell'imposta di soggiorno} {dlgs23_11:4 con diritto di rivalsa sui soggetti passivi}
++ Ogni anno, entro il trenta giugno, si manda la dichiarazione per via telematica. {dlgs23_11:4 entro il 30 giugno dell'anno successivo}
+> Guarda il regolamento sul sito del Comune: importi, esenzioni per i bambini e scadenze cambiano da città a città. Alcuni Comuni turistici possono chiedere di più.
+? Comune; numero di notti; ricevute consegnate agli ospiti
+~ Affitto una stanza ai turisti, devo incassare la tassa del Comune? | Ho dimenticato di versare la tassa di soggiorno | L'ospite non vuole pagare la tassa di soggiorno | Il Comune mi chiede l'imposta di soggiorno del 2024 | Quanto è la tassa di soggiorno a persona? | I bambini pagano la tassa di soggiorno? | Ho una casa vacanze, che dichiarazione devo fare per la tassa di soggiorno? | L'albergo mi ha chiesto quattro euro a notte in più
+@ ar_consorzio_bonifica | tributi | bolletta del consorzio di bonifica
++ Chi ha un terreno o una casa nella zona del consorzio paga un contributo, se dai lavori riceve un vantaggio. {rd215_1933:10 i proprietari degli immobili del comprensorio che traggono beneficio dalla bonifica}
++ Il consorzio è un ente pubblico e può imporre questo contributo. {rd215_1933:59 essi hanno il potere d'imporre contributi alle proprieta' consorziate}
+> Se i canali non arrivano da te o sono abbandonati, puoi contestare che manca il vantaggio. Chiedi al consorzio il piano di classifica e fai ricorso al giudice tributario entro sessanta giorni dall'avviso.
+? avviso ricevuto; mappa o visura del terreno; foto dei canali
+~ Mi è arrivata una bolletta del consorzio di bonifica | Pago la bonifica ma i canali non li puliscono mai | Devo pagare il consorzio anche se abito in città? | Che cos'è il contributo per i fossi? | Il consorzio irriguo mi chiede cinque anni di arretrati | Ho un campo secco e pago la bonifica | Il mio terreno si allaga e pago pure il consorzio | Posso rifiutarmi di pagare il consorzio?
+@ ar_bilancio_non_depositato | impresa | bilancio della società non depositato
++ Gli amministratori devono depositare il bilancio al registro delle imprese entro trenta giorni dall'approvazione. {cc:2435 Entro trenta giorni dall'approvazione una copia del bilancio}
++ Se non lo fanno pagano una sanzione, ciascuno di persona. {cc:2630 omette di eseguire, nei termini prescritti, denunce, comunicazioni o depositi presso il registro delle imprese}
+> Meglio depositarlo in ritardo che non depositarlo: la sanzione si riduce se rimedi in fretta. Un bilancio che manca fa scappare le banche e, se la società va male, pesa sugli amministratori.
+? ultimo bilancio approvato; verbale dell'assemblea; visura della società
+~ Non abbiamo presentato il bilancio degli ultimi due anni | Il commercialista ha scordato di depositare il bilancio | Che multa c'è se la srl non deposita il bilancio? | Sono socio e l'amministratore non fa vedere il bilancio alla camera di commercio | La società è ferma, devo fare lo stesso il bilancio? | Abbiamo approvato il bilancio ma non l'abbiamo mandato | La società cliente non ha bilanci pubblicati | Rischio io se non deposito il bilancio?
+@ ar_fornitura_continuativa | contratti e obbligazioni | contratto di fornitura continuativa
++ Quando un fornitore ti porta merce con regolarità, per un prezzo, il contratto si chiama somministrazione. {cc:1559 a eseguire, a favore dell'altra, prestazioni periodiche o continuative di cose}
++ Per una piccola mancanza di chi compra, il fornitore non può fermare le consegne senza un preavviso ragionevole. {cc:1565 il somministrante non può sospendere l'esecuzione del contratto senza dare congruo preavviso}
++ Se il contratto non ha una scadenza, ognuno può chiuderlo dando un preavviso. {cc:1569 ciascuna delle parti può recedere dal contratto, dando preavviso}
+> Se le mancanze sono gravi e si ripetono, puoi chiudere il contratto e chiedere i danni: prima manda una diffida scritta con l'elenco delle consegne saltate.
+? contratto o ordini; consegne mancate; fatture non pagate
+~ Il fornitore del pane ha smesso di consegnare da un giorno all'altro | Ogni settimana mi portano meno merce del pattuito | Voglio cambiare fornitore di caffè, che preavviso devo dare? | Ho saltato una fattura e mi hanno bloccato le forniture | Il contratto con il fornitore si rinnova da solo da dieci anni | Il distributore del gas per la mia officina salta le consegne | Sono obbligato a comprare solo da loro | Il fornitore ha alzato i prezzi a metà contratto
+@ ar_patente_crediti | lavoro | patente a crediti per lavorare nei cantieri
++ Dal primo ottobre 2024 le imprese e gli autonomi che lavorano nei cantieri devono avere la patente a crediti. {dlgs81_2008:27 sono tenuti al possesso della patente di cui al presente articolo le imprese e i lavoratori autonomi che operano nei cantieri temporanei o mobili}
++ Si parte da trenta crediti e per lavorare ne servono almeno quindici. {dlgs81_2008:27 un punteggio iniziale di trenta crediti} {dlgs81_2008:27 una dotazione pari o superiore a quindici crediti}
++ Senza patente la multa è il dieci per cento dei lavori, e non meno di dodicimila euro. {dlgs81_2008:27 una sanzione amministrativa pari al 10 per cento del valore dei lavori e, comunque, non inferiore a euro 12.000}
+> La domanda si fa sul portale dell'Ispettorato del lavoro. Chi porta solo materiali o fa lavoro di progetto non ne ha bisogno. Il committente deve controllare che l'impresa ce l'abbia.
+? iscrizione alla camera di commercio; DURC; attestati sulla sicurezza
+~ Sono un artigiano edile, mi serve la patente a punti dei cantieri? | L'impresa che lavora da me non ha la patente a crediti | Ci hanno tolto crediti dopo un infortunio | Siamo scesi sotto i quindici crediti | Come si recuperano i crediti del cantiere? | Porto solo cemento, devo avere la patente per il cantiere? | Mi hanno fermato il cantiere perché manca la patente | Il mio imbianchino deve avere la patente a crediti?
+@ ar_congedo_violenza | lavoro | congedo dal lavoro per donne vittime di violenza
++ Se sei in un percorso di protezione puoi assentarti dal lavoro fino a tre mesi. {dlgs80_2015:24 ha il diritto di astenersi dal lavoro per motivi connessi al suddetto percorso di protezione per un periodo massimo di tre mesi}
++ In quei mesi prendi un'indennità pari all'ultima retribuzione. {dlgs80_2015:24 'indennita' corrispondente all'ultima retribuzione}
+> Serve il certificato dei servizi sociali, di un centro antiviolenza o di una casa rifugio. Avvisa il datore almeno sette giorni prima, se puoi. Puoi usarlo anche a giorni o a ore e chiedere il part-time. Il numero 1522 è gratuito.
+? certificato del centro antiviolenza o dei servizi; contratto di lavoro
+~ Sono scappata dal mio compagno e non riesco a lavorare | Il centro antiviolenza mi segue, posso assentarmi dal lavoro? | Ho denunciato mio marito e mi servono giorni a casa | Al lavoro sanno della violenza, ho diritto a un congedo? | Devo cambiare città per proteggermi, perdo il posto? | Sono in una casa rifugio e ho un lavoro | Il congedo per chi subisce violenza è pagato? | Mia sorella è in protezione, può stare a casa dal lavoro?
+@ ar_multa_rifiuti | sanzioni amministrative | multa per rifiuti buttati nel posto sbagliato
++ Lasciare i sacchi per strada accanto ai cassonetti costa da mille a tremila euro; se usi l'auto, la fermano per un mese. {dlgs152:255 abbandona o deposita rifiuti urbani accanto ai contenitori per la raccolta presenti lungo le strade} {dlgs152:255 da 1.000 euro a 3.000 euro} {dlgs152:255 fermo del veicolo per un mese}
++ Abbandonarli altrove, per esempio in campagna, è un reato con un'ammenda da millecinquecento a diciottomila euro. {dlgs152:255 con l'ammenda da millecinquecento a diciottomila euro}
++ Possono multarti anche solo con le immagini di una telecamera. {dlgs152:255 attraverso le immagini riprese dagli impianti di videosorveglianza}
++ Per una multa puoi scrivere le tue ragioni entro trenta giorni. {l689:18 Entro il termine di trenta giorni dalla data della contestazione o notificazione della violazione}
+> Chiedi al Comune le foto o il video: deve dimostrare che sei stato proprio tu. Un foglio con il tuo nome in un sacco, da solo, è un indizio. Chi sbaglia solo il giorno o il colore del sacco paga la multa prevista dal regolamento del Comune.
+? verbale; foto della telecamera; regolamento del Comune
+~ Mi hanno multato perché ho sbagliato la differenziata | La telecamera mi ha ripreso mentre lasciavo un sacco | Ho lasciato un materasso vicino ai cassonetti | Hanno trovato una busta con il mio nome nell'immondizia | Ho buttato i mobili vecchi in campagna | Ho messo fuori la plastica nel giorno sbagliato | Un sacchetto lasciato per strada può costarmi la patente? | Il condominio ha preso una multa per la raccolta fatta male
+@ ar_acqua_condomino_moroso | condominio | staccare l'acqua a chi non paga il condominio
++ Se un condomino non paga da più di sei mesi, l'amministratore può sospendergli i servizi comuni che si possono usare separatamente. {dispattcc:63 In caso di mora nel pagamento dei contributi che si sia protratta per un semestre, l'amministratore può sospendere il condomino moroso dalla fruizione dei servizi comuni suscettibili di godimento separato}
+> Per l'acqua e il riscaldamento molti giudici chiedono prudenza, soprattutto se in casa ci sono bambini, anziani o malati: meglio farsi autorizzare dal tribunale. Se l'acqua l'hanno staccata a te, chiedi subito un piano a rate e, se serve, un provvedimento urgente.
+? estratto delle spese non pagate; solleciti; chi vive in casa
+~ L'amministratore mi ha staccato l'acqua perché non pago | Possiamo togliere il riscaldamento a chi non paga le spese? | Un condomino non paga da un anno e usa tutto come noi | Mi hanno disattivato il telecomando del cancello per le rate | Sono indietro con le spese e minacciano di togliermi l'acqua | Il moroso può essere escluso dall'ascensore? | Si può chiudere l'acqua a chi ha bambini piccoli? | L'assemblea vuole staccare la luce delle scale al moroso
+@ ar_veranda_balcone | edilizia | veranda o chiusura di un balcone
++ Chiudere un balcone crea una stanza in più, quindi di regola serve il permesso di costruire. {dpr380:10 sono subordinati a permesso di costruire}
++ In condominio non puoi fare lavori che rovinano l'aspetto o la sicurezza del palazzo, e devi avvisare prima l'amministratore. {cc:1122 il condomino non può eseguire opere che rechino danno alle parti comuni ovvero determinino pregiudizio alla stabilità, alla sicurezza o al decoro architettonico dell'edificio} {cc:1122 In ogni caso è data preventiva notizia all'amministratore}
+> Una tenda o una vetrata panoramica che si apre tutta di solito è libera; una veranda con infissi fissi no. Chiedi a un tecnico prima di firmare il preventivo: una veranda abusiva si scopre quando vendi.
+? foto e misure; regolamento di condominio; titolo edilizio se c'è
+~ Vorrei chiudere il balcone con i vetri | Il vicino ha fatto una veranda e ha rovinato la facciata | La mia veranda è del 1990 e non ho carte | Il condominio mi ordina di togliere la veranda | Le vetrate panoramiche hanno bisogno di permesso? | Compro una casa con il terrazzo chiuso, è regolare? | Ho trasformato il balcone in cucina | Per cambiare gli infissi e chiudere la loggia cosa chiedo?
+@ ar_sospensione_attesa | lavoro | sospensione dal lavoro durante un'accusa
++ La sospensione come punizione non può durare più di dieci giorni. {l300:7 la sospensione dal servizio e dalla retribuzione per più di dieci giorni}
++ E non può partire prima di cinque giorni dalla contestazione scritta. {l300:7 non possono essere applicati prima che siano trascorsi cinque giorni dalla contestazione per iscritto}
+> Diversa è la sospensione in attesa che si chiarisca il fatto: di regola in quei giorni lo stipendio ti spetta, salvo quello che dice il tuo contratto collettivo. Rispondi alla contestazione per iscritto entro cinque giorni e chiedi di essere sentito con il sindacato.
+? lettera di contestazione; lettera di sospensione; contratto collettivo
+~ Mi hanno detto di restare a casa finché non decidono | Sono sospesa dal lavoro senza stipendio da un mese | L'azienda mi ha sospeso in attesa dell'indagine | Mi hanno tolto il badge e mandato a casa | Quanto può durare una sospensione dal lavoro? | Mi sospendono mentre aspetto il processo | La sospensione è pagata? | Mi hanno sospeso prima ancora di sentirmi

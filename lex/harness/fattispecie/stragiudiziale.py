@@ -202,7 +202,8 @@ def analizza_sinistro(c: Comprensione, f: Fatti) -> Analisi:
 def riconosci_diffida_messa_mora(c: Comprensione, f: Fatti) -> int:
     t = piano(f.testo)
     richiesta = piano(f.richiesta) or t
-    if riconosci_diffida_commerciale(c, f) or re.search(r"sfratt", t) or re.search(_DIFFIDA_GIA_FATTA + r"|diffida (?:e )?rimasta", t):
+    if riconosci_diffida_commerciale(c, f) or re.search(r"sfratt", t) or re.search(
+            _DIFFIDA_GIA_FATTA + r"|diffida (?:e )?rimasta|(?:dopo|ricevuta) (?:la |una )?(?:nostra |mia |sua )?(?:diffida|messa in mora)", t):
         return 0
     return 5 if re.search(r"diffida|messa in mora|costituzione in mora", richiesta) and re.search(
         r"prima del (?:decreto|ricorso|giudizio|la causa)|mandiamo|inviamo|scriv|prepar|serve|conviene|obbligatori|necessari|"

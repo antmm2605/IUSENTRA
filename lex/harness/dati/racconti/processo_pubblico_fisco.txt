@@ -1,0 +1,184 @@
+civ_memorie_171ter: Entro quando deposito le memorie integrative? | La seconda memoria, che ci metto?
+comparsa_risposta: Entro quando mi costituisco in giudizio come convenuto?
+decreto_ingiuntivo: Voglio fare un decreto ingiuntivo per delle fatture | Cosa serve per il ricorso monitorio?
+ese_debitore_senza_beni: Ho vinto ma lui non ha niente | Il debitore è nullatenente, che posso fare?
+ese_limiti_stipendio_pensione: Quanto mi possono prendere dello stipendio? | Mi trattengono metà della pensione, è legale?
+ese_opposizione_decreto: Mi è arrivato un decreto ingiuntivo | Il tribunale mi ordina di pagare entro quaranta giorni ma non è giusto
+ese_pignoramento_terzi: Voglio bloccare il conto di chi mi deve i soldi | Mi hanno pignorato il conto corrente | Come si pignora lo stipendio del debitore?
+ese_precetto_durata: Quanto vale un precetto? | Il precetto è scaduto?
+ese_prima_casa: Possono portarmi via l'unica casa che ho? | Il fisco può pignorarmi l'abitazione?
+ese_sentenza_vinta: Ho vinto la causa ma non mi paga | Il giudice mi ha dato ragione e l'altro non versa niente
+ese_titolo_esecutivo: Mi è arrivato un precetto | Che cos'è il titolo esecutivo?
+mon_provvisoria_esecuzione: Il decreto ingiuntivo è già esecutivo, posso bloccarlo?
+proc_accertamento_tecnico: Voglio far controllare i danni da un perito prima della causa
+proc_appello_generale: Ho perso in tribunale e voglio appellare | Come si fa appello?
+proc_arbitrato: Nel contratto c'è scritto che decide un arbitro
+proc_cassazione: Si può andare in Cassazione? | Quanto tempo ho per il ricorso in Cassazione?
+proc_computo_termini: Come si contano trenta giorni? | Se il termine cade di domenica?
+proc_contributo_unificato: Quanto si paga allo Stato per fare causa?
+proc_contumacia: La controparte non si è presentata alla causa | Il convenuto non si è costituito
+proc_ctu: Il perito del giudice ha sbagliato | Non sono d'accordo con la perizia del tribunale
+proc_durata_causa: Quanto dura una causa civile? | Sono dieci anni che aspetto la sentenza
+proc_errore_materiale: Nella sentenza hanno scritto male il mio nome
+proc_giudicato: Quando una sentenza diventa definitiva?
+proc_giudice_di_pace: Per questa cifra vado dal giudice di pace?
+proc_ingiunzione_in_causa: Durante la causa posso farmi pagare subito una parte?
+proc_notifica_pec: La notifica via PEC vale? | L'ho notificato via PEC a un indirizzo vecchio
+proc_patrocinio_stato: Non ho soldi per l'avvocato | Come si chiede il gratuito patrocinio?
+proc_perdere_appello: Se perdo anche in appello cosa rischio?
+proc_prova_messaggi: I messaggi WhatsApp valgono come prova? | Ho gli screenshot della chat, bastano?
+proc_scrittura_privata: Un foglio firmato fra noi vale?
+proc_sentenza_esecutiva: Devo pagare anche se faccio appello?
+proc_senza_avvocato: Posso difendermi da solo?
+proc_sequestro: Voglio bloccare i beni del debitore prima che li venda
+proc_sospensione_feriale: Ad agosto i termini si fermano?
+proc_testimone_assente: Il mio testimone non è venuto in udienza
+proc_urgenza: Serve un provvedimento subito, non posso aspettare la causa
+prova_registrazione_conversazione: Ho registrato di nascosto una riunione | Posso usare l'audio di una chiamata?
+rito_semplificato: Quando si usa il rito semplificato?
+ue_opposizione_ingiunzione_europea: Mi è arrivata un'ingiunzione dalla Germania
+vg_acquiescenza: Ho pagato la sentenza, posso ancora impugnarla?
+vg_appello_termini: Quanti giorni ho per l'appello?
+vg_atto_citazione: Che cosa deve contenere una citazione?
+vg_ctu: Che differenza c'è fra CTU e CTP?
+vg_curatore_speciale: Serve un curatore speciale per il minore?
+vg_decreto_trasferimento: Ho comprato casa all'asta, quando è mia?
+vg_esibizione: L'altra parte non vuole tirare fuori un documento
+vg_estinzione: La causa si è estinta, che succede? | È morta la controparte durante la causa
+vg_inibitoria: Come sospendo la sentenza in appello?
+vg_irreperibile: Non si trova la persona a cui notificare
+vg_lite_temeraria: Mi ha fatto una causa assurda, posso chiedere i danni?
+vg_mediazione: Devo fare la mediazione prima della causa?
+vg_negoziazione: Mi hanno invitato a una negoziazione assistita
+vg_notifica_nulla: La notifica è andata all'indirizzo sbagliato
+vg_penalita_mora: Ogni giorno di ritardo pagano una penale decisa dal giudice?
+vg_pignorabile: Possono pignorarmi la lavatrice? | Quali beni non si possono pignorare?
+vg_pignoramento_immobiliare: Mi hanno pignorato la casa | Come funziona il pignoramento di un immobile?
+vg_precisazione_conclusioni: Che cos'è la precisazione delle conclusioni?
+vg_prescrizione_interrotta: Una raccomandata interrompe la prescrizione?
+vg_primo_grado: Quanti gradi di giudizio ci sono?
+vg_provvisoria_esecuzione: La sentenza di primo grado si esegue subito?
+vg_ricorso_citazione: Che differenza c'è fra ricorso e citazione?
+vg_ricusazione: Il giudice è amico dell'altro avvocato
+vg_rimessione_termini: Ho perso il termine per un ricovero in ospedale
+vg_sentenza_ordinanza: Che differenza c'è fra sentenza e ordinanza?
+vg_sospensione_processo: Il giudice ha sospeso la causa
+vj_giudice_popolare: Mi hanno estratto come giudice popolare
+vj_rifare_causa: Posso rifare la causa che ho perso?
+vp_atto_pubblico: Che differenza c'è fra atto pubblico e scrittura privata?
+vp_chiamata_terzo: Voglio far entrare l'assicurazione nella causa
+vp_competenza: In quale tribunale devo fare la causa?
+vp_confessione: Se ammetto una cosa in causa vale contro di me?
+vp_connessione: Ci sono due cause collegate
+vp_contumacia: Che cos'è la contumacia?
+vp_foro_consumatore: L'azienda è a Milano, devo fare causa lì?
+vp_giudice_pace: Di che si occupa il giudice di pace?
+vp_giuramento: Posso far giurare l'altra parte?
+vp_impugna_gdp: Come si appella una sentenza del giudice di pace?
+vp_interesse_agire: Che cos'è l'interesse ad agire?
+vp_intervento: Posso entrare in una causa di altri?
+vp_legittimazione: Chi può fare questa causa?
+vp_litisconsorzio: Devo citare tutti gli eredi?
+vp_litispendenza: C'è già un'altra causa uguale
+vp_onere_prova: Chi deve provare i fatti?
+vp_presunzioni: Il giudice può decidere per indizi?
+vp_querela_falso: Il documento che hanno depositato è falso
+vp_riconvenzionale: Mi fanno causa ma sono loro a dovermi dei soldi
+vp_testimoni: Quanti testimoni posso portare?
+vp_valore_causa: Come si calcola il valore della causa?
+vq_come_si_fa_una_causa: Come funziona una causa? | Voglio fare causa a una persona, da dove si parte?
+vq_pec: Che valore ha la PEC?
+vq_ufficiale_a_casa: È venuto l'ufficiale giudiziario a casa
+vs_prove_ignorate: Il giudice non ha guardato le mie carte
+vs_sentenza_ignorata: Lui non rispetta quello che ha deciso il giudice
+vs_pignoramento_auto: Mi hanno pignorato la macchina
+vw_convenuto: Mi hanno fatto causa, che faccio? | Ho ricevuto una citazione in tribunale
+vw_mai_notificato: C'è una sentenza contro di me e non sapevo niente | Mi hanno condannato a pagare senza che io ricevessi nulla | Scopro adesso che c'è stata una causa contro di me
+vw_non_definitiva: Che cos'è una sentenza non definitiva?
+vw_udienza_persa: Ho sbagliato giorno e ho perso l'udienza
+vx_beni_indivisi: Pignorano la casa ma metà è di mia moglie
+vx_camera_consiglio: Che cos'è la volontaria giurisdizione?
+vx_intervento_creditori: Anche altri creditori possono entrare nel pignoramento?
+vx_lodo: Il lodo arbitrale si può impugnare?
+vx_opposizione_terzo: Una sentenza fra altri danneggia me
+vx_regolamento_giurisdizione: Che cos'è il regolamento di competenza?
+vx_revocazione: Dopo la sentenza ho trovato il documento decisivo
+vx_rinvio: La Cassazione ha rinviato alla corte d'appello
+vx_riunione_cause: Possono unire le due cause?
+vx_sequestri: Quanti tipi di sequestro ci sono?
+vy_assenza_udienza: Se non vado all'udienza cosa succede? | Devo venire anch'io in tribunale?
+vy_cambiare_avvocato: Voglio cambiare avvocato | Il mio avvocato non mi risponde mai
+vy_citazione_nulla: Nella citazione manca la data
+vy_contraddittorio: Il giudice ha deciso senza sentire noi
+vy_costituzione_attore: Entro quando si iscrive a ruolo la causa?
+vy_equita: Che vuol dire decidere secondo equità?
+vy_modificare_domanda: Posso chiedere altri danni a causa iniziata?
+vy_rinvio_udienza: Hanno rinviato l'udienza di un anno | Posso chiedere di spostare l'udienza?
+vy_spese_vittoria: Chi perde paga l'avvocato dell'altro? | Mi hanno condannato alle spese | Ho vinto, mi rimborsano l'avvocato? | Il giudice mi fa pagare le spese legali della controparte
+vz_asta: Come si compra casa all'asta?
+vz_costo_mediazione: Quanto costa la mediazione?
+vz_deposito_telematico: Il deposito telematico è stato rifiutato
+vz_opposizioni_esecutive: Mi pignorano per un debito che ho già saldato | Il precetto è sbagliato nella cifra | Che differenza c'è fra opposizione all'esecuzione e agli atti?
+vz_parenti_testimoni: Mia moglie può testimoniare per me?
+vz_termini_impugnazione: Entro quando si impugna una sentenza civile?
+per_residenza_domicilio: Che differenza c'è fra residenza e domicilio?
+pro_notaio_rifiuto: Il notaio non vuole fare l'atto
+ottemperanza: Il Comune non esegue la sentenza del TAR
+pa_accesso_atti: Il Comune non mi fa vedere le carte | Come chiedo copia di una pratica edilizia?
+pa_cittadinanza: Come si diventa italiani? | La mia domanda di cittadinanza è ferma da tre anni
+pa_concorso: Mi hanno escluso dal concorso | La graduatoria del concorso è sbagliata
+pa_gara_appalto: Abbiamo perso una gara e il vincitore non aveva i requisiti
+pa_silenzio: L'ufficio non mi risponde da mesi | Ho fatto domanda per il permesso e nessuno dice niente
+ricorso_straordinario: Che cos'è il ricorso al Presidente della Repubblica?
+vu_autocertificazione: Quali documenti posso autocertificare?
+vq_bocciatura: Hanno bocciato mio figlio e non è giusto
+vj_sospensione_scuola: La scuola ha punito mio figlio con la sospensione
+vs_sostegno_scuola: Mio figlio ha l'autismo e gli danno poche ore di sostegno | La scuola fa difficoltà a iscrivere un bambino con disabilità
+vq_corte_costituzionale: Che cosa fa la Corte costituzionale?
+vq_decreto_legge: Che differenza c'è fra decreto legge e legge?
+vq_referendum: Come si fa un referendum?
+vq_revisione_costituzione: Come si cambia la Costituzione?
+vq_tempi_ufficio: Entro quanto deve rispondere un ufficio?
+vq_aborto: Entro quando si può abortire?
+vs_locale_chiuso: L'ASL mi ha chiuso il ristorante | Mi hanno messo i sigilli al bar
+vu_accesso_civico: Chiunque può chiedere documenti al Comune?
+vu_autotutela: L'ufficio può annullare un suo atto?
+vu_avvio_procedimento: Il Comune mi ha mandato un avvio di procedimento
+vu_danno_erariale: Che cos'è il danno erariale?
+vu_difensore_civico: A chi mi rivolgo se il Comune non mi ascolta?
+vu_firma_digitale: La firma digitale vale come quella a penna?
+vu_preavviso_rigetto: Mi scrivono che stanno per respingere la mia domanda
+vu_ricorso_gerarchico: Posso fare ricorso al superiore dell'ufficio?
+vu_ricorso_tar: Come si fa ricorso al TAR? | Entro quanto vado al TAR?
+vu_scia_permesso: Che lavori posso fare con la SCIA?
+vu_silenzio: Se il Comune non risponde vale come sì?
+vw_demolizione: Il Comune mi ordina di abbattere la tettoia
+risc_cartella_ricevuta: Ho ricevuto una cartella dall'Agenzia delle Entrate Riscossione | È arrivata una cartella esattoriale, che faccio?
+ricorso_tributario: Voglio fare ricorso contro una tassa | Entro quando si ricorre al giudice tributario?
+trib_adesione: Posso trattare con l'Agenzia delle Entrate?
+trib_avviso_accertamento: Il fisco dice che ho guadagnato di più | Ho ricevuto un avviso di accertamento
+trib_definizione_agevolata: C'è una rottamazione delle cartelle?
+trib_fermo_auto: Mi hanno messo il fermo alla macchina per una cartella
+trib_ipoteca: Il fisco ha messo l'ipoteca sulla mia casa
+trib_prescrizione: Le cartelle vecchie si cancellano? | Mi chiedono un bollo auto di otto anni fa | Una cartella per una sanzione del 2016 vale ancora?
+trib_rateizzazione: Il contribuente vuole dilazionare il ruolo
+trib_richiesta_autotutela: L'Agenzia ha sbagliato, possono correggere senza ricorso?
+vs_rate_fisco: Non riesco a pagare le tasse tutte insieme | Vorrei pagare le cartelle un po' alla volta
+vs_lettera_fisco: L'Agenzia delle Entrate mi ha scritto | Ho ricevuto una lettera di compliance
+vs_reddito_dimenticato: Mi sono scordato di dichiarare un affitto
+vs_verifica_fiscale: La Guardia di Finanza è in azienda
+vq_omessa_dichiarazione: Non ho fatto la dichiarazione dei redditi
+vq_scontrino: Il negozio non mi ha fatto lo scontrino | Ho preso una multa per uno scontrino mancante
+vq_spese_mediche: Quali spese del medico posso scaricare?
+vu_contraddittorio: L'Agenzia deve sentirmi prima di emettere l'atto?
+vu_interpello: Posso chiedere un parere all'Agenzia delle Entrate?
+vu_ravvedimento: Ho pagato in ritardo le tasse, come rimedio?
+imm_permesso_espulsione: Mi hanno rifiutato il permesso di soggiorno | Ho ricevuto un decreto di espulsione
+vs_permesso_scaduto: Il mio permesso è scaduto da due mesi
+vs_visto_turistico: Sono venuta come turista e voglio restare
+vs_nato_in_italia: Sono nata qui da genitori stranieri e ho diciotto anni
+vs_carta_soggiorno: Vivo in Italia da sette anni, posso avere la carta di lungo periodo?
+vu_asilo: Scappo dalla guerra, posso chiedere protezione? | Mi hanno negato l'asilo
+vu_ricongiungimento: Voglio far venire i miei figli in Italia
+vy_permesso_lavoro: Ho perso il posto, che succede al mio permesso di soggiorno? | Voglio assumere una persona extracomunitaria
+vj_treno_ritardo: Il treno era in ritardo di due ore, mi rimborsano?

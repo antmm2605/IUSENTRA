@@ -213,6 +213,8 @@ def test_proposta_di_lex_ai_diventa_domanda_di_conferma():
     ("compenso per un decreto ingiuntivo da cinquantamila euro", "civile_monitorio", 50000),
     ("quanto chiedo per un ricorso al TAR di 20 mila euro", "amministrativo_tar", 20000),
     ("parcella per un licenziamento di 15.000 euro", "lavoro_licenziamento", 15000),
+    ("quanto posso chiedere per un precetto da ottomila euro?", "esecuzione_precetto", 8000),
+    ("onorari per una causa da centoventicinquemila euro", "civile_cognizione_primo_grado", 125000),
 ])
 def test_compenso_parlato_diventa_comando_del_calcolatore(domanda, procedimento, valore):
     from web.services.lex_colloquio_operazioni import comando_compensi
@@ -220,6 +222,27 @@ def test_compenso_parlato_diventa_comando_del_calcolatore(domanda, procedimento,
     comando, chiarimento = comando_compensi(domanda)
     assert not chiarimento
     assert f"procedimento={procedimento}" in comando and comando.endswith(f"valore={valore}")
+
+
+@pytest.mark.parametrize("domanda, dello_studio", [
+    ("Compenso per un decreto ingiuntivo da cinquantamila euro", True),
+    ("Quanto chiedo per un ricorso al TAR di 20 mila euro?", True),
+    ("Parcella per un licenziamento di 15.000 euro", True),
+    ("Quanto posso chiedere per un precetto da ottomila euro?", True),
+    ("Quanto posso chiedere per il danno alla macchina?", False),
+    ("Quanto posso chiedere per un licenziamento ingiusto?", False),
+    ("Quanto posso chiedere per il divorzio?", False),
+    ("Il cliente non paga la parcella: posso chiedere un decreto ingiuntivo?", False),
+    ("L'agente ha diritto al compenso dopo la fine del contratto?", False),
+])
+def test_la_parcella_dell_avvocato_non_e_una_questione_di_legge(domanda, dello_studio):
+    """L'importo della propria parcella lo dà il calcolatore dei compensi, non la voce sul decreto o sul ricorso."""
+    from lex.ambito_domande import chiede_il_proprio_compenso
+    from lex.harness import voci_vicine
+
+    assert chiede_il_proprio_compenso(domanda) is dello_studio
+    if dello_studio:
+        assert not voci_vicine.questione_di_legge(domanda)
 
 
 def test_compenso_senza_valore_chiede_il_valore():
@@ -238,7 +261,7 @@ def test_risultato_dei_compensi_detto_in_breve():
         {"label": "Imponibile complessivo", "value": "€ 8.758,40"}, {"label": "Totale fattura teorica", "value": "€ 11.112,66"}]}])
     assert "Imponibile complessivo: € 8.758,40" in scritto
     assert parlato.startswith("Secondo i parametri forensi, per cognizione ordinaria di primo grado davanti al Tribunale")
-    assert "il compenso è di € 8.758,40; con CPA e IVA il totale è € 11.112,66. Sono i valori medi" in parlato
+    assert "il compenso è di € 8.758,40, spese generali comprese; con CPA e IVA il totale è € 11.112,66. Sono i valori medi" in parlato
 
 
 def test_scelta_della_pec_per_mittente_o_posizione():

@@ -1,0 +1,221 @@
+# Altre storie, scritte con voci diverse: famiglia, eredità, casa, contratti, lavoro, reati, fisco (26/12/2026)
+fam_amministrazione_sostegno: Mamma non riesce più a gestire i soldi e firma qualsiasi cosa | Mio zio è in coma e nessuno può pagare le sue bollette | Papà ha perso la testa e ho paura che qualcuno se ne approfitti | Serve qualcuno che decida per mia nonna in ospedale | Mio fratello ha problemi mentali e spende tutto appena prende la pensione | La banca non mi fa operare sul conto di mia madre malata | Vorrei occuparmi io delle cose di mia zia che non ragiona più | L'amministratore di sostegno di papà non ci dà notizie
+fam_figlio_adulto: Mio figlio ha ventotto anni, lavora ogni tanto e pretende ancora soldi | Fino a quando devo versare qualcosa per mia figlia che studia? | Ha lasciato l'università e io continuo a pagare | Il ragazzo ha trovato lavoro, posso smettere di versare? | Mia figlia maggiorenne vuole l'assegno direttamente a lei | Ho un figlio di trent'anni che non fa niente tutto il giorno
+fam_spese_straordinarie: Il dentista della bambina lo pago sempre solo io | L'apparecchio ai denti costa tremila euro e lui dice che non è d'accordo | Lei mi manda gli scontrini della palestra e vuole la metà | Chi paga la gita scolastica se siamo separati? | Mi ha iscritto il figlio alla scuola privata e pretende i soldi | Non mi rimborsa le visite mediche del piccolo
+fam_figli_estero: La mamma vuole trasferirsi in Germania con i bambini | Ho trovato lavoro a Milano, posso portare mia figlia con me? | Lui si oppone al mio trasferimento con il bambino | La mia ex ha cambiato città da un giorno all'altro con i figli | Vorrei tornare al mio Paese con mio figlio
+fam_riconoscimento_figlio: Sono incinta e lui dice che il figlio non è suo | Come faccio a obbligarlo a fare il test del DNA? | Mio padre non mi ha mai riconosciuto e adesso ho trent'anni | Ho avuto un bambino da un uomo sposato che nega tutto | Voglio che mio figlio abbia il cognome di suo padre | Ho scoperto di avere un figlio di dieci anni
+suc_diseredare: Non voglio lasciare niente a mio figlio che non mi parla da anni | Posso escludere mia figlia dal testamento? | Mio padre ha detto che mi toglie tutto | Voglio che la mia ex nuora non prenda niente e nemmeno mio figlio | Come si fa a togliere l'eredità a un figlio ingrato?
+suc_legittima: Papà ha lasciato quasi tutto alla badante, a me che cosa tocca? | Mio padre in vita ha dato tutto a mia sorella | Quanta parte dell'eredità mi spetta per forza? | Ho ricevuto meno di mio fratello, posso protestare? | La nonna ha dato la casa a un nipote e agli altri niente
+suc_donazione_contestata: Mia zia mi ha regalato l'appartamento e ora i cugini protestano | Papà aveva intestato la casa a mio fratello prima di morire | La nonna ha donato i terreni e noi non ne sapevamo niente | I miei fratelli dicono che devo restituire la casa che mi ha donato papà
+suc_casa_occupata_coerede: Mia sorella vive nella casa di mamma e non ci fa entrare | Mio fratello affitta la casa ereditata e si tiene i soldi | Abbiamo ereditato in tre ma la usa solo lui | Ho le stesse quote di mio cugino ma lui ha cambiato la serratura della casa dei nonni | Può pagarci un affitto chi abita nella casa di tutti?
+suc_divisione_casa: Siamo quattro fratelli e uno non vuole vendere la casa dei genitori | Voglio la mia parte della casa di famiglia | Nessuno vuole comprare la quota dell'altro | Mio fratello blocca la vendita del terreno ereditato | Come si divide un appartamento fra due sorelle che non vanno d'accordo? | Ho un terzo di una casa e non so che farmene
+suc_testamento_olografo: Ho trovato un foglio scritto da mio nonno con le sue volontà | Il testamento di papà non ha la data | La firma sul testamento non sembra la sua | Posso scrivere da solo il mio testamento a casa? | Zia ha scritto due testamenti diversi | Il testamento era battuto al computer e firmato
+suc_dichiarazione: Entro quando devo fare la successione di mio padre? | Non abbiamo mai fatto la successione del nonno morto dieci anni fa | Quanto costa fare la successione? | Mia madre aveva solo un conto e una casa, devo dichiarare qualcosa? | Mi serve la dichiarazione di successione per vendere la casa
+fam_casa_coniugale: Il giudice ha dato la casa a lei ma il mutuo lo pago io | La casa è dei miei genitori e la mia ex non se ne va | Dopo la separazione chi resta nella casa? | Ho perso la casa anche se è intestata a me | La mia ex ci vive con il nuovo compagno nella casa assegnata | I figli sono grandi, posso riavere casa mia?
+fam_assegno_divorzio: Prende l'assegno da quindici anni e adesso convive | Ho lasciato il lavoro per la famiglia e ora lui vuole darmi niente | Il mio stipendio è diminuito, devo versarle sempre la stessa cifra? | Dopo il divorzio ho diritto a qualcosa per me? | La mia ex guadagna più di me e pretende l'assegno
+fam_convivente_casa: Il mio compagno è morto e i suoi figli mi vogliono fuori di casa | Vivevamo insieme da vent'anni senza sposarci e la casa era sua | Posso restare nella casa dopo che lei è mancata? | La figlia del mio convivente mi ha dato un mese per andarmene
+fam_comunione_beni: L'auto è intestata a lui ma l'abbiamo pagata insieme | Quando ci separiamo i risparmi si dividono? | La casa l'ho comprata prima del matrimonio, ne spetta metà a lei? | Mia moglie ha svuotato il conto che avevamo insieme | Siamo in comunione e lui ha fatto debiti | Ho ereditato dei soldi, sono anche di mio marito?
+fam_andare_via_di_casa: Non ce la faccio più, posso prendere le mie cose e uscire di casa? | Mia moglie se n'è andata ieri sera senza dire niente | Se dormo dai miei genitori perdo qualcosa? | Lui mi dice che se me ne vado è abbandono del tetto | Devo aspettare il giudice prima di lasciare la casa?
+fam_violenza_in_casa: Ha alzato le mani anche ieri e i bambini hanno visto tutto | Ho paura di mio marito quando beve | Mio padre picchia mia madre da sempre | Mi controlla il telefono, mi insulta e mi spinge | Il mio compagno mi ha chiuso in camera | Sono scappata di casa con i figli perché lui mi minaccia | Mia nuora maltratta mio figlio
+fam_consensuale_o_giudiziale: Siamo d'accordo su tutto tranne che sulla casa | Lui non vuole firmare la separazione | Conviene mettersi d'accordo o andare dal giudice? | Io voglio separarmi e mia moglie no | Vorremmo fare una cosa veloce senza litigare
+prop_rumori_vicino: Il cane dei vicini abbaia tutta la notte | Sopra di me spostano i mobili alle due di notte | Il bar sotto casa tiene la musica altissima | Il figlio del vicino suona la batteria tutti i pomeriggi | Non dormo più per colpa della palestra al piano terra | Hanno messo una pompa di calore che fa un rumore continuo | I vicini urlano e litigano ogni sera
+cond_moroso: Un vicino non paga il condominio da due anni e paghiamo noi | Non riesco a pagare le rate condominiali | L'amministratore mi ha mandato un avvocato per le spese arretrate | Il condomino del terzo piano deve ottomila euro | Mi hanno tolto l'acqua calda perché sono indietro con le spese
+loc_durata: Per quanti anni posso restare in questa casa in affitto? | Il contratto è di quattro anni, poi che succede? | Ho firmato un tre più due, quando finisce? | Il contratto scade a marzo e nessuno mi ha detto niente
+loc_proprietario_entra: Il padrone di casa entra quando non ci sono | Ho trovato il proprietario in cucina | Il locatore ha un mazzo di chiavi e controlla le mie cose | Vuole far vedere la casa agli acquirenti tutti i giorni
+prop_abuso_del_vicino: Il vicino sta costruendo una stanza sul terrazzo | Di fronte stanno alzando un piano senza cartello dei lavori | Ha chiuso il portico e mi ha tolto la luce | Il vicino ha costruito un garage troppo vicino a me | Ha fatto una tettoia enorme senza permesso
+edil_sanatoria: Ho scoperto che la veranda della casa non è in regola | Vorrei mettere a posto un bagno fatto senza permesso | Devo vendere ma il geometra dice che ci sono difformità | Si può condonare una mansarda? | Mio nonno aveva costruito senza licenza
+espr_indennita: Il Comune mi prende il terreno per fare una strada | Mi offrono pochissimo per il campo che vogliono espropriare | Le ferrovie passano sulla mia proprietà | Hanno occupato il mio terreno e non mi hanno pagato
+prop_servitu: Il vicino pretende di passare nel mio cortile | Per arrivare a casa mia devo attraversare il suo campo | Da sempre passiamo di lì e adesso ha messo una catena | Il mio terreno è chiuso da tutti i lati
+cond_lastrico: Il terrazzo del mio vicino perde e vogliono far pagare tutti | Chi paga il rifacimento del tetto piano? | Abito all'ultimo piano e il terrazzo è mio, devo pagare tutto io?
+cond_bnb: Il vicino affitta ai turisti e c'è un viavai continuo | Vorrei fare affitti brevi ma il condominio me lo vieta | Ogni settimana gente diversa con le valigie nel mio palazzo
+rc_infiltrazioni: Ho una macchia enorme sul soffitto del bagno | Piove in salotto dal terrazzo di sopra | Quello di sopra ha la doccia rotta e mi rovina l'intonaco | Si è allagata la cantina per colpa del tubo del condominio | L'inquilino di sopra dice che la perdita non è sua | Mi si è staccato il controsoffitto per l'acqua
+rc_buca_stradale: Sono inciampata su un marciapiede rotto e mi sono rotta il polso | Ho spaccato una gomma in una buca | Mia madre è caduta su un tombino sporgente | Sono scivolato sul ghiaccio davanti al Comune | Con lo scooter ho preso un avvallamento e sono finito a terra
+priv_telecamera_casa: Il vicino ha una telecamera puntata sul mio portone | Posso mettere una videocamera sul pianerottolo? | Mi riprendono mentre sono in giardino | Vorrei installare le telecamere perché mi rigano la macchina
+con_nullo_o_annullabile: Quel contratto secondo me non vale niente | Un contratto firmato da chi non era il proprietario è valido? | Il contratto era solo a voce, vale? | Che differenza c'è fra un contratto nullo e uno annullabile?
+con_firma_estorta: Mi hanno costretto a firmare minacciandomi | Ho firmato perché mi hanno detto che altrimenti mi licenziavano | Mio cognato mi ha fatto firmare con la forza | Ho firmato sotto ricatto
+con_ipoteca_nascosta: Ho comprato casa e ho scoperto che c'era un'ipoteca | Il venditore non mi aveva detto del debito sulla casa | Sulla casa che ho preso c'è un'ipoteca della banca di prima | Dopo il rogito è spuntata un'ipoteca
+con_recesso_preliminare: Ho firmato il compromesso e ho cambiato idea | Non mi danno il mutuo e ho già firmato per la casa | Il venditore si è tirato indietro dopo il compromesso | Posso rinunciare all'acquisto della casa? | Ho dato la caparra e non voglio più comprare
+cons_clausola_vessatoria: C'era una riga scritta piccolissima nel contratto | Il contratto della palestra non mi fa disdire mai | Mi vogliono far pagare una clausola che non avevo visto | Il corso di inglese dice che devo pagare tutto anche se smetto
+con_penale: Mi chiedono una penale enorme perché sono in ritardo | Il contratto prevede cento euro al giorno di ritardo | Ho disdetto e vogliono la penale | La penale del contratto è troppo alta, si può abbassare?
+con_comodato: Ho prestato una casa a mia cugina e non se ne va | Mio suocero ci ha dato l'appartamento gratis e ora lo rivuole | Ho prestato l'auto a un amico e non me la ridà | Abito gratis in una casa di parenti e mi cacciano
+rc_errore_professionista: L'avvocato ha dimenticato di fare l'appello | Il commercialista ha sbagliato la dichiarazione e ho preso la multa | Il notaio non si è accorto dell'ipoteca | Il mio vecchio legale non si è presentato in udienza | Il geometra ha sbagliato le misure e ho dovuto rifare tutto
+cons_prodotto_difettoso: La lavatrice nuova si è rotta dopo due mesi | Ho preso un'auto dal concessionario e dopo una settimana è ferma | Il negozio non mi cambia il telefono che si spegne | Il materasso che ho comprato è già sfondato | Il frigorifero è difettoso e mi dicono di chiamare la casa madre | Il tecnico viene, ripara e si rompe di nuovo
+cons_bolletta: Mi è arrivata una bolletta di mille euro | Pago la luce di una casa vuota come se ci vivessi | Il contatore è rotto e mi addebitano consumi assurdi | Mi chiedono un conguaglio di cinque anni fa | La bolletta dell'acqua è triplicata senza motivo
+cons_volo: Il mio volo è partito con sette ore di ritardo | Hanno cancellato l'aereo e siamo rimasti in aeroporto tutta la notte | Non mi hanno fatto salire perché l'aereo era pieno | La compagnia mi offre un buono invece dei soldi | Ho perso la coincidenza per il ritardo del primo aereo
+app_lavori_fatti_male: L'impresa mi ha rifatto il bagno e le piastrelle si staccano | Il muratore ha preso i soldi e ha lasciato tutto a metà | Hanno rifatto il tetto e piove dentro | L'idraulico ha montato male la caldaia | L'imbianchino ha rovinato il pavimento | I lavori sono finiti ma pieno di difetti e non voglio pagare il saldo
+obb_prescrizione_debito: Mi chiedono un debito di quindici anni fa | Dopo quanto tempo non devo più pagare? | Avevo un prestito mai finito di pagare tanti anni fa | Una società di recupero vuole soldi di un vecchio abbonamento | Quanto tempo ho per farmi restituire dei soldi?
+obb_recupero_credito: Un cliente non mi paga una fattura da sei mesi | Ho prestato cinquemila euro a un amico e fa finta di niente | Ho fatto un lavoro e non mi hanno mai pagato | Come recupero i soldi da una ditta che non risponde? | Mia cognata mi deve dei soldi e non me li ridà | Ho fornito la merce e l'azienda non salda
+ese_opposizione_decreto: Il tribunale mi ordina di pagare entro quaranta giorni | Mi è arrivato un decreto ingiuntivo per soldi che non devo | Ho ricevuto un'ingiunzione dalla banca | Una ditta mi ha fatto un decreto ma il lavoro era fatto male | Quanto tempo ho per oppormi all'ingiunzione?
+ese_pignoramento_terzi: Mi hanno bloccato lo stipendio dal datore di lavoro | La banca mi dice che il conto è pignorato | Il mio creditore ha scritto all'INPS per la pensione | Posso far pignorare l'affitto che riceve il mio debitore?
+ese_debitore_senza_beni: Ho vinto ma lui non ha niente intestato | Il debitore risulta nullatenente | Come scopro se ha un conto o una casa?
+obb_revocatoria: Il mio debitore ha regalato la casa al figlio per non pagarmi | Ha venduto tutto alla sorella appena gli ho fatto causa | Ho debiti e ho donato la casa ai miei figli, possono riprendersela? | Ha messo i beni in un fondo per non farsi pignorare
+ese_prima_casa: Mi possono portare via la casa dove vivo? | Ho solo quella casa e ho paura che me la vendano | Il Fisco può prendersi la mia unica casa? | Ho debiti con la banca, perdo la casa?
+ese_precetto_durata: Ho notificato il precetto quattro mesi fa, vale ancora? | Mi è arrivato un precetto e poi più niente | Quanto dura un atto di precetto?
+obb_interessi_mora: Mi pagano le fatture sempre in ritardo, posso chiedere gli interessi? | Quanto di interessi devo pagare per il ritardo? | Il debito è raddoppiato con gli interessi
+ban_fideiussione: Ho firmato in banca per la ditta di mio marito e ora la chiudono | La banca vuole la mia casa per il debito dell'azienda di famiglia | Posso liberarmi dalla firma che ho messo in banca per mio cognato? | Ero socio e avevo garantito, adesso sono uscito
+ban_conto_svuotato: Mi hanno rubato i soldi dal conto con un messaggio finto | Ho dato il codice al telefono a uno che si spacciava per la banca | Sul conto ci sono prelievi che non ho fatto | Mi hanno clonato la carta | La banca non mi rimborsa i bonifici fatti dai truffatori | Ho cliccato su un link e mi sono spariti i risparmi
+ban_interessi_su_interessi: La banca mi calcola interessi sugli interessi | Il debito del conto cresce da solo ogni trimestre | Ho trovato interessi composti negli estratti conto
+ban_interessi_usurari: Il finanziamento ha un tasso altissimo | Pago più interessi che capitale | La carta a rate non finisce mai | Vorrei far controllare se il mutuo ha tassi fuori legge
+pen_dopo_la_denuncia: Ho fatto denuncia sei mesi fa e non so più niente | Che succede adesso che ho denunciato? | Come faccio a sapere a che punto è la mia denuncia? | I carabinieri hanno preso la mia denuncia e poi silenzio
+pen_rinvio_a_giudizio: Mi hanno mandato a processo | Il giudice ha deciso che ci sarà il dibattimento | Mio fratello è stato rinviato a giudizio, è già condannato?
+pen_avviso_conclusione_indagini: Mi è arrivato un foglio della Procura che dice che le indagini sono finite | Ho venti giorni per fare qualcosa dopo la chiusura delle indagini | Mi hanno notificato la fine delle indagini
+pen_droga: Hanno trovato mio figlio con dell'hashish | Mi hanno fermato con un po' di erba in tasca | Avevo della cocaina per uso personale | Mio nipote coltivava due piante sul balcone | Lo accusano di spaccio per pochi grammi
+pen_messa_alla_prova_generale: Posso fare lavori utili invece del processo? | L'avvocato mi ha parlato di messa alla prova | Se faccio volontariato mi cancellano il reato? | Come evito la condanna con i lavori socialmente utili?
+pen_ritirare_querela: Ci siamo chiariti, posso togliere la denuncia? | Ho denunciato mio marito e ora ci ho ripensato | Mi hanno chiesto di ritirare la querela in cambio di soldi | Se ritiro tutto il processo finisce?
+pen_sospensione_condizionale: Mi hanno dato un anno con la condizionale | Se faccio un altro reato perdo la condizionale? | La pena è sospesa, devo fare qualcosa?
+pen_stalking: Il mio ex mi aspetta sotto casa tutti i giorni | Mi manda centinaia di messaggi e si presenta al lavoro | Una donna mi perseguita da mesi | Ho cambiato strada e numero per paura di lui | Mi segue ovunque vado
+pen_truffa_online: Ho pagato un telefono su internet e non è mai arrivato | Ho versato la caparra per una casa vacanze che non esiste | Il venditore del sito è sparito dopo il bonifico | Mi hanno convinto a investire su una piattaforma e ho perso tutto | Ho conosciuto uno in chat che mi ha chiesto soldi
+pen_diffamazione_internet: Hanno scritto cose false su di me sui social | Una cliente mi ha fatto una recensione piena di bugie | Mi hanno dato del ladro in un gruppo del paese | Mi accusano pubblicamente su internet di cose mai fatte | Un giornale online ha scritto il falso su mio padre
+pen_assenza_udienza: Se non vado al processo mi arrestano? | Ho saltato l'udienza perché stavo male | Devo per forza presentarmi in tribunale come imputato? | Vivo all'estero e ho un processo in Italia
+pen_riabilitazione: Voglio pulire la fedina penale | Ho una vecchia condanna e non trovo lavoro | Dopo quanti anni si cancella una condanna? | Devo fare un concorso e ho un precedente
+cds_patente_ritirata: Mi hanno tolto la patente e mi serve per lavorare | Sono risultato positivo all'alcoltest | Mi hanno sospeso la patente per sei mesi | Posso avere un permesso per guidare solo per andare al lavoro? | Ho perso tutti i punti
+cds_verbale_tardivo: Mi arriva adesso una multa di un anno fa | La multa è arrivata dopo cinque mesi | Entro quanto tempo devono mandarmi la multa? | Ho ricevuto un verbale vecchissimo
+lav_preavviso_dimissioni: Ho trovato un altro lavoro, quanto devo aspettare? | Voglio andarmene subito dal lavoro | Se me ne vado senza preavviso che mi tolgono? | Ho già dato le dimissioni ma il capo vuole che resti
+lav_stipendio_non_pagato: Non prendo la paga da tre mesi | Il titolare mi dà acconti ogni tanto | La ditta dice che pagherà appena può | Mi pagano sempre in ritardo e mai tutto | Mi mancano due buste paga e la tredicesima
+lav_in_nero: Lavoro in un ristorante senza contratto | Il capo mi paga in contanti e non mi ha mai fatto firmare niente | Ho lavorato due anni in nero e mi hanno mandato via | Metà stipendio me lo danno fuori busta | Ho avuto un operaio senza contratto e ora mi denuncia
+lav_mobbing: Da quando è cambiato il capo mi trattano come una nullità | Mi hanno messo in una stanza da solo senza niente da fare | Il responsabile mi umilia davanti a tutti | Vado al lavoro con l'ansia e il medico mi ha dato le gocce | Mi fanno sparire le cose e poi danno la colpa a me
+lav_giusta_causa: Mi hanno licenziato in tronco per un litigio | Dicono che ho rubato e mi hanno mandato via subito | Posso licenziare un dipendente che non rispetta gli orari? | Per quale motivo si può licenziare?
+lav_tfr: L'azienda non mi ha pagato la liquidazione | Sono andato via da otto mesi e aspetto ancora il TFR | Posso chiedere un anticipo per comprare casa? | La ditta ha chiuso, chi mi dà la liquidazione?
+lav_infortunio: Mi sono tagliato una mano con il macchinario | Sono caduto dall'impalcatura | Il datore mi ha detto di dire che è successo a casa | Mi sono fatto male alla schiena sollevando i pacchi | Ho avuto un incidente andando al lavoro
+lav_mansioni_trasferimento: Mi hanno messo a fare le pulizie e sono impiegata | Mi spostano in una sede a cento chilometri | Mi hanno tolto le responsabilità che avevo | Facevo il capo reparto e adesso sto in magazzino
+lav_sanzione_disciplinare: Mi è arrivata una lettera di richiamo | L'azienda mi contesta un ritardo | Ho cinque giorni per rispondere a una contestazione | Mi hanno sospeso tre giorni senza paga
+lav_licenziamento_gravidanza: Ho detto che sono incinta e mi hanno mandato via | Non mi rinnovano perché aspetto un bambino | Sono in maternità e vogliono licenziarmi | Appena rientrata dalla maternità mi hanno dato la lettera
+trib_avviso_accertamento: Il Fisco dice che ho guadagnato più di quanto ho dichiarato | Mi contestano le spese troppo alte rispetto al reddito | Mi è arrivato un accertamento di trentamila euro | L'Agenzia vuole le tasse di cinque anni fa
+trib_richiesta_autotutela: Il Fisco ha sbagliato persona | Mi chiedono una tassa che ho già pagato, come faccio a farla annullare? | L'ufficio ha fatto un errore evidente nel calcolo | Ho mandato le ricevute ma continuano a chiedermi i soldi
+trib_prescrizione: Ho una cartella di dodici anni fa | Le tasse dopo quanto non si pagano più? | Mi arrivano ancora i debiti di mio padre con il Fisco | Hanno il diritto di chiedermi l'IMU del 2015?
+trib_fermo_auto: Non posso usare la macchina per un fermo | Mi hanno messo il blocco sull'auto per vecchie multe | Volevo vendere l'auto e c'è un fermo | L'Agenzia mi ha bloccato il furgone con cui lavoro
+trib_ipoteca: Il Fisco ha messo un'ipoteca su casa mia | L'Agenzia della riscossione mi ha scritto che iscriverà ipoteca | Devo vendere casa ma c'è l'ipoteca per le cartelle
+pa_accesso_atti: Il Comune non mi fa vedere i documenti | Voglio sapere chi ha fatto la segnalazione | Come ottengo la copia di una pratica dell'ufficio tecnico? | La scuola non mi dà le verifiche di mio figlio
+edil_diniego_permesso: Il Comune mi ha bocciato il progetto | Mi hanno rifiutato il permesso per ampliare casa | La Soprintendenza ha detto di no ai lavori
+pa_gara_appalto: La mia impresa è arrivata seconda in una gara | Hanno escluso la nostra offerta per un documento | Secondo noi chi ha vinto l'appalto non aveva i requisiti
+pa_concorso: Mi hanno escluso dal concorso per un cavillo | Le domande del concorso erano sbagliate | Ero idoneo e hanno chiamato un altro | Non mi hanno valutato un titolo in graduatoria
+pa_cittadinanza: Vivo in Italia da dodici anni, posso diventare italiano? | Il mio bisnonno era italiano | Ho fatto domanda di cittadinanza e non rispondono | Mia figlia è nata qui, è italiana?
+soc_chiudere_srl: Voglio chiudere la mia società | La srl non lavora più da anni e continua a costare | Il mio socio non vuole chiudere la ditta | Quanto ci vuole a chiudere una società?
+soc_debiti_srl: La srl ha dei debiti, rispondo anche io con la casa? | La società è fallita e vogliono i soldi dai soci
+priv_dati_cancellazione: Hanno i miei dati e non li cancellano | Il mio numero gira su siti che non conosco | Voglio sparire da un motore di ricerca | Un'azienda ha perso i miei dati personali
+proc_durata_causa: La mia causa va avanti da nove anni | Quanto ci vuole per avere una sentenza? | Continuano a rinviare l'udienza | Posso avere un risarcimento perché il processo è troppo lungo?
+proc_giudice_di_pace: Per una piccola somma devo andare dal giudice di pace? | Una lite da duemila euro da chi si porta? | Il giudice di pace si occupa anche di vicini?
+proc_urgenza: Non posso aspettare anni, mi serve una decisione subito | Se non li ferma qualcuno demoliscono tutto domani | Esiste una procedura veloce per bloccarli?
+proc_sequestro: Ho paura che venda tutto prima della sentenza | Posso bloccare i suoi beni mentre facciamo causa?
+proc_scrittura_privata: Ci siamo accordati con un foglio firmato fra noi | Una carta scritta a mano fra due persone vale? | Nega che la firma sul foglio sia la sua
+proc_prova_messaggi: Ho i messaggi dove ammette tutto, valgono? | Posso usare una registrazione fatta di nascosto? | Le foto della chat bastano davanti al giudice?
+proc_testimone_assente: Il mio testimone non vuole venire in tribunale | Sono stato chiamato a testimoniare e non posso andare | Che succede se non mi presento come testimone?
+proc_contumacia: L'altro non si è mai presentato alla causa | Mi hanno fatto causa e non mi sono presentato | Se non rispondo alla citazione che succede?
+proc_sentenza_esecutiva: Ho vinto, posso farmi pagare anche se lui fa appello? | Devo pagare subito dopo la sentenza?
+proc_contributo_unificato: Quanto si paga di tassa per fare causa? | Il tribunale mi chiede un versamento per il ricorso
+proc_perdere_appello: Se faccio appello e perdo, quanto rischio? | Conviene fare appello o rischio di pagare ancora?
+proc_accertamento_tecnico: Vorrei far vedere i danni a un perito prima della causa | I lavori devono ripartire ma mi serve la prova di come stanno le cose
+proc_notifica_pec: Mi hanno mandato la citazione per posta certificata | Non ho letto la PEC, vale lo stesso? | L'atto è arrivato in una casella che non uso
+proc_errore_materiale: Nella sentenza hanno sbagliato il mio nome | Il giudice ha scritto una cifra diversa dal calcolo
+proc_cassazione: Ho perso anche in appello, posso andare avanti? | Vorrei fare ricorso a Roma dopo la seconda sentenza | Quanto tempo ho per la Cassazione?
+suc_primi_passi: È morto mio padre ieri, da dove comincio? | Mia moglie è mancata e non so quali carte servono | Dopo il funerale quali sono le cose da fare? | È morta la zia, a chi mi rivolgo?
+suc_debiti_defunto: Mio padre è morto pieno di debiti | Mi scrivono i creditori di mio marito defunto | Se accetto la casa mi prendo anche i debiti? | Il nonno doveva soldi alla banca, li paghiamo noi?
+suc_quote_senza_testamento: Papà non ha lasciato testamento e siamo mamma e tre figli | Quanto spetta alla moglie e quanto ai figli?
+suc_lasciato_fuori: Mio padre nel testamento non mi ha nominato | Ha lasciato tutto alla seconda moglie | Sono l'unico figlio e non mi ha lasciato niente
+fam_separarsi: Voglio lasciare mio marito ma non so da dove cominciare | Il matrimonio è finito, che cosa devo fare? | Mia moglie mi ha tradito e voglio separarmi | Non andiamo più d'accordo e abbiamo due bambini
+fam_costo_separazione: Non ho soldi per separarmi | Quanto mi costa divorziare? | Si può divorziare in Comune spendendo poco?
+fam_divorzio_quando: Siamo separati da otto mesi, posso divorziare? | Quanto devo aspettare per risposarmi? | Viviamo divisi da anni ma non abbiamo mai fatto le carte
+fam_figli_non_visti: Ogni volta che tocca a me il bambino è malato | Sono tre settimane che non vedo mia figlia | Mi ha chiuso la porta in faccia con i bambini dentro | La mamma non rispetta i giorni decisi dal giudice | Non mi fa tenere i figli a Natale
+fam_affidamento: Voglio che i bambini stiano con me | Lui lavora sempre e vuole l'affidamento | A chi vanno i figli se ci separiamo? | Mio marito beve, posso avere i figli solo io? | Vorrei tenere i bambini metà tempo ciascuno
+con_preliminare: Domani firmo il compromesso per la casa | Che cosa devo controllare prima del compromesso? | L'agenzia mi ha fatto firmare una proposta d'acquisto | Il venditore non viene dal notaio
+prop_usucapione_spiegata: Coltivo quel campo da trent'anni e nessuno ha detto niente | Mio padre ha sempre usato quel garage che non era suo | Uno sconosciuto dice che il mio terreno è suo perché lo usa da vent'anni | Dopo quanti anni una cosa diventa mia?
+prop_usufrutto: Mamma ha l'usufrutto e io la nuda proprietà | Posso vendere la casa se mio padre ha l'usufrutto? | Vorrei dare la casa a mio figlio ma continuare a viverci | Chi paga le spese, l'usufruttuario o il proprietario?
+obb_solidale: Avevamo un debito in due e lo chiedono solo a me | Siamo separati e la banca vuole tutto da me | La multa di gruppo la fanno pagare a uno solo | In tre abbiamo firmato il contratto e solo io ho i soldi
+con_procura: Non posso andare dal notaio, può andare mia sorella? | Vorrei delegare mio figlio a vendere la casa | Voglio togliere la delega che avevo dato a mio nipote
+con_diffida: Vorrei scrivergli una lettera per dirgli di pagare | Come si fa una lettera ufficiale prima della causa? | Mi è arrivata una lettera di un avvocato che mi intima di pagare
+con_donazione: Vorrei regalare la casa a mia figlia | Per regalare soldi a un figlio serve il notaio? | Mio padre mi ha dato ventimila euro, è un problema? | Conviene donare o lasciare in eredità?
+con_caparre: Ho dato cinquemila euro di caparra e il venditore ci ha ripensato | Mi ridanno l'acconto se non compro più? | Ho versato una caparra per la sala del matrimonio
+obb_prescrizione_decadenza: Sono ancora in tempo per fare causa? | Dopo quanti anni perdo il diritto? | Mi dicono che è passato troppo tempo
+rc_danno_biologico: Dopo l'incidente zoppico, quanto mi spetta? | Mi hanno riconosciuto il dieci per cento di danno | Come si calcolano i soldi per una ferita permanente?
+proc_ctu: Il perito del giudice ha scritto cose sbagliate | Il giudice ha nominato un consulente, che cosa fa? | Non sono d'accordo con la perizia del tribunale
+obb_cessione_credito: Una società che non conosco dice di aver comprato il mio debito | Mi chiede i soldi un'altra finanziaria | Ho venduto un mio credito a un altro
+loc_moroso: L'inquilino non mi paga da quattro mesi | Come mando via uno che non paga l'affitto? | Sono indietro con due mesi di affitto e ho paura dello sfratto | Il mio inquilino dice che pagherà ma non lo fa mai | Ho perso il lavoro e non riesco a pagare l'affitto
+loc_transitorio: Vorrei affittare casa solo per sei mesi | Affitto a studenti, che contratto faccio? | Mi serve una casa per pochi mesi per lavoro
+edil_abuso_mio: Ho chiuso il balcone senza chiedere niente | Sono venuti i vigili per la mia tettoia | Il Comune mi ordina di demolire | Ho spostato un muro in casa senza permesso | Mi hanno fermato i lavori
+cond_delibera_contraria: L'assemblea ha deciso dei lavori che non voglio | Hanno votato una spesa enorme mentre ero via | Non sono d'accordo con quello che ha deciso il condominio | Mi hanno approvato lavori sul mio balcone senza chiedermelo
+ese_limiti_stipendio_pensione: Quanto possono togliermi dallo stipendio? | Prendo mille euro al mese, me ne prendono metà? | Hanno pignorato la pensione di mia madre | Ho già una trattenuta e ne arriva un'altra
+ban_mutuo_non_pagato: Non riesco più a pagare il mutuo | Ho saltato cinque rate del mutuo | Ho perso il lavoro e la rata della casa è altissima | La banca minaccia di prendersi la casa per le rate
+rc_errore_medico: Mi hanno operato e adesso sto peggio di prima | Il dentista mi ha rovinato un nervo | Non si sono accorti della frattura | Mio padre è entrato con le sue gambe ed è morto in ospedale | Mi hanno dimenticato una garza dentro | Durante il parto hanno sbagliato e il bambino ha problemi
+rc_auto_non_assicurata: Mi è venuto addosso uno senza assicurazione | Chi mi ha tamponato è scappato | Ho preso il numero di targa ma l'auto non è assicurata
+rc_danno_del_figlio: Mio figlio ha rotto una vetrina con il pallone | Il mio bambino ha fatto male a un compagno | Mia figlia ha rigato l'auto del vicino con la bici
+pa_silenzio: Ho fatto domanda al Comune cinque mesi fa e nessuno risponde | L'ufficio non mi dice né sì né no | La Questura non risponde alla mia richiesta da un anno
+priv_telefonate_pubblicita: Mi chiamano venti volte al giorno per il contratto della luce | Non ne posso più dei call center | Sono iscritto al registro ma continuano a telefonarmi
+proc_appello_generale: Ho perso la causa e non mi sembra giusto | La sentenza è sbagliata, che cosa posso fare? | Il tribunale ha dato ragione all'altro | Voglio un secondo giudizio
+ese_sentenza_vinta: Ho vinto la causa due anni fa e non ho visto un euro | Il giudice mi ha dato ragione ma lui non paga | Ho la sentenza in mano, e adesso?
+proc_senza_avvocato: Posso difendermi da solo in tribunale? | Devo per forza prendere un avvocato? | Per una cosa piccola posso andarci da me?
+cds_multa_contestare: Mi hanno fatto una multa ingiusta | Quel giorno la mia macchina era in garage | L'autovelox era nascosto | Ho preso una multa ma il cartello non c'era | Conviene pagare o fare ricorso per la multa?
+pen_avviso_garanzia: Mi è arrivata una carta dalla Procura | Ho ricevuto un avviso e devo nominare un avvocato | I carabinieri mi hanno consegnato un foglio dove risulto indagato
+pen_sono_denunciato: Il mio vicino mi ha denunciato | Ho saputo che c'è una denuncia contro di me | Mi hanno chiamato in caserma e non so perché | Una mia ex mi accusa di cose false
+pen_durata_processo: Sono sotto processo da otto anni | Dopo quanto tempo il reato si prescrive? | Il mio processo penale non finisce mai
+pen_furto_subito: Mi hanno svaligiato la casa | Mi hanno rubato il motorino sotto casa | Sono entrati i ladri mentre dormivamo | Mi hanno sfilato il portafoglio in metro
+pen_condanna_carcere: Mi hanno dato due anni, vado in prigione? | Mio figlio è stato condannato, lo portano dentro? | Con tre anni di condanna si va in carcere?
+pen_perquisizione: Sono venuti i carabinieri a rovistare in casa | La polizia mi ha portato via il computer | Possono entrare in casa senza un foglio?
+pen_patteggiamento_spiegato: Mi conviene patteggiare? | L'avvocato mi consiglia un accordo con il pubblico ministero | Se patteggio resta sulla fedina?
+pen_legittima_difesa: Mi hanno aggredito e l'altro si è fatto male | Ho sparato a un ladro in casa | Si è scagliato contro di me e l'ho colpito
+pen_arresti_domiciliari: Mio marito è agli arresti in casa, può lavorare? | Come si chiedono i domiciliari? | Hanno arrestato mio figlio e lo tengono dentro | Può uscire per andare a messa se è agli arresti?
+vg_notifica_nulla: Hanno lasciato l'atto al portiere sbagliato | L'atto è arrivato a un indirizzo dove non abito più | La notifica l'ha presa una persona che non conosco
+vg_irreperibile: Non si sa dove abita la persona a cui devo fare causa | L'ufficiale giudiziario non lo trova mai | È sparito e non riesco a notificargli niente
+vg_primo_grado: Dopo il tribunale dove si va? | Quanti processi si possono fare per la stessa causa?
+vg_appello_termini: Entro quando posso fare appello? | La sentenza è di quattro mesi fa, sono in tempo? | Mi hanno notificato la sentenza, quanti giorni ho?
+vg_inibitoria: Voglio bloccare la sentenza mentre faccio appello | Se pago adesso e poi vinco chi mi ridà i soldi?
+vg_lite_temeraria: Mi fa causa solo per darmi fastidio | L'altro mente e sa di avere torto | È la quinta causa inutile che mi fa
+vg_rimessione_termini: Ho saltato la scadenza perché ero in ospedale | Il sistema era bloccato e non ho potuto depositare in tempo
+vg_estinzione: Nessuno ha più portato avanti la causa | L'altra parte è morta durante il processo
+vg_ricusazione: Il giudice è amico della controparte | Il giudice mi sembra di parte, si può cambiare?
+vg_curatore_speciale: Il bambino ha bisogno di qualcuno che lo rappresenti contro i genitori | I genitori sono in conflitto con il figlio nella causa
+vg_mediazione: Mi hanno convocato per una mediazione | Devo andare per forza dal mediatore? | Se non vado alla mediazione che cosa rischio?
+vg_negoziazione: L'avvocato dell'altro mi invita a trattare | Mi è arrivato un invito a negoziare
+vg_pignorabile: Possono prendermi i mobili di casa? | L'ufficiale giudiziario può portare via la televisione? | Mi pignorano gli attrezzi con cui lavoro?
+vg_pignoramento_immobiliare: Mi hanno pignorato la casa | La banca ha iniziato la procedura per vendermi l'appartamento | Mi è arrivato l'atto di pignoramento della casa, posso ancora fermarlo?
+vg_prescrizione_interrotta: Ho mandato una raccomandata, il tempo riparte da capo? | Basta una lettera per non far scadere il mio credito?
+vg_decreto_trasferimento: Vorrei comprare una casa all'asta | Mi hanno venduto la casa all'asta e devo uscire | Ho vinto un'asta ma dentro c'è gente
+va_registrazione: Il proprietario non ha registrato il contratto | Pago l'affitto in contanti senza ricevuta | Il mio contratto dichiara meno di quello che pago
+va_aumento: Il padrone di casa vuole duecento euro in più al mese | Mi ha aumentato l'affitto da un mese all'altro | Può alzarmi l'affitto a metà contratto?
+va_spese_inquilino: L'amministratore vuole da me spese che toccano al proprietario | Chi paga la pulizia delle scale, io o il padrone? | Mi chiedono le spese per rifare la facciata e sono in affitto
+va_cauzione: Ho lasciato la casa e non mi ridà i tre mesi | Il proprietario si tiene la caparra per dei graffi | Quando mi restituiscono il deposito?
+va_subaffitto: Posso affittare una stanza della casa dove sono in affitto? | Ho scoperto che il mio inquilino subaffitta ai turisti
+vc_maggioranze: Quanti voti servono per rifare la facciata? | Bastiamo in cinque per approvare la spesa?
+vc_riscaldamento: Voglio staccarmi dal riscaldamento centrale | Ho i termosifoni chiusi e pago lo stesso
+vc_convocazione: Non mi hanno avvisato della riunione di condominio | L'avviso dell'assemblea mi è arrivato il giorno dopo
+vd_possesso: Uso una cosa da anni ma non è mia, che diritti ho? | Che differenza c'è fra avere e possedere?
+vd_comunione: Io e mio cugino abbiamo un magazzino a metà e lui lo usa solo per sé | Voglio uscire dalla comproprietà
+vd_confini: Il vicino ha spostato la recinzione di un metro | Non si capisce dove finisce il mio terreno | Ha costruito il muro sulla mia parte
+vd_albero_caduto: Un ramo è caduto sulla mia macchina parcheggiata | Il vento ha buttato giù l'albero del vicino sul mio tetto | Mi è cascata una tegola in testa
+vf_fondo_patrimoniale: Vorrei proteggere la casa per la famiglia dai creditori | La casa in fondo patrimoniale la possono pignorare?
+vf_unione_civile: Io e la mia compagna vogliamo unirci in Comune | Siamo due uomini e vogliamo gli stessi diritti degli sposati | L'unione civile si scioglie come un matrimonio?
+vf_conviventi: Viviamo insieme senza essere sposati, che diritti abbiamo? | Come si registra una coppia di fatto? | Se mi ammalo il mio convivente può decidere per me?
+vf_fine_assegno: Si è risposata, devo ancora pagarle l'assegno? | Il figlio lavora, come smetto di versare? | La mia ex vive con un altro, l'assegno finisce?
+vf_nonni: Mio figlio è separato e non vediamo più i nipotini | La nuora non ci fa vedere la bambina | Siamo nonni e ci hanno tagliato fuori
+vf_responsabilita_genitoriale: Il padre è in galera, può decidere per il figlio? | Gli hanno tolto la patria potestà? | Vorrei far togliere al padre ogni diritto sul bambino
+vf_adozione: Vorremmo adottare un bambino | Io e mia moglie non possiamo avere figli e pensiamo all'adozione | Quanto ci vuole per adottare? | Siamo una famiglia affidataria e vorremmo tenere il bambino
+vf_paternita: Ho scoperto che mia figlia non è mia | Il bambino porta il mio cognome ma il padre è un altro | Un uomo vuole riconoscere mio figlio e io non voglio
+vf_addebito: Mi ha tradito, può pagare lui per la separazione? | Mio marito ha un'altra, perde i diritti? | Lei dice che la colpa della separazione è mia
+vf_cognome: Voglio cambiare il cognome ridicolo che ho | Vorrei togliere il cognome di mio padre
+vf_tutore: Che differenza c'è fra tutore e curatore? | Mio nipote è rimasto orfano, chi lo rappresenta? | Mi hanno nominato tutore e non so che fare
+vf_alimenti: Mio fratello è in miseria, devo aiutarlo per legge? | I genitori poveri possono chiedere aiuto ai figli?
+vf_cittadinanza_matrimonio: Ho sposato un italiano, quando divento cittadina? | Mia moglie è straniera, può avere la cittadinanza?
+ve_accettazione: Ho usato la macchina di mio padre morto, ho accettato l'eredità? | Quanto tempo ho per decidere se prendere l'eredità? | Non ho mai firmato niente per l'eredità di mio padre
+ve_legato: Mi hanno lasciato solo un quadro nel testamento | Zia mi ha lasciato una somma ma non sono erede
+ve_collazione: Mia sorella ha avuto soldi per la casa quando papà era vivo, contano? | Le donazioni fatte prima si calcolano nell'eredità?
+ve_rappresentazione: Mio padre è morto prima del nonno, prendo io la sua parte? | I nipoti ereditano al posto del figlio morto?
+ve_testamento_pubblico: Voglio fare testamento dal notaio | È meglio il testamento a mano o quello dal notaio?
+vb_rivendica: Uno sconosciuto usa il mio terreno e dice che è suo | Un'altra persona tiene una cosa mia e non me la restituisce
+vb_possessorie: Mi hanno cambiato la serratura di casa mentre ero fuori | Il vicino mi ha chiuso l'accesso che usavo da sempre
+vb_luci_vedute: Il vicino ha aperto una finestra che guarda nel mio cortile | Vorrei aprire una finestra sul lato del vicino | Dal suo nuovo balcone mi vede in casa
+vb_beneficio_inventario: Voglio accettare l'eredità ma senza rischiare i miei soldi | Mio figlio è minorenne ed eredita dei debiti
+vb_revoca_donazione: Ho donato la casa a mio nipote e ora mi tratta male | Posso riprendermi un regalo fatto a mio figlio?
+vb_scomparsa: Mio zio è sparito da cinque anni | Mio marito è uscito di casa tre anni fa e non se ne sa più niente
+vb_nullita_matrimonio: Mi ha sposato solo per i documenti | Si può annullare il matrimonio in chiesa? | L'ho sposato senza sapere che era malato
+vb_promessa_matrimonio: Mi ha lasciata un mese prima delle nozze dopo che avevo pagato tutto | Voglio indietro l'anello di fidanzamento
+vb_adozione_maggiorenne: Vorrei adottare il figlio di mia moglie che ha trent'anni
+vb_vizi_consenso: Ho firmato senza capire perché mi hanno ingannato | Mi hanno fatto credere una cosa falsa per farmi comprare
+vb_rescissione: Ero disperato e ho venduto la casa per una miseria | Se ne è approfittato perché avevo bisogno di soldi
+vb_ricognizione_debito: Mi ha firmato un foglio dove ammette di dovermi dei soldi | Ho scritto un biglietto in cui prometto di pagare, è valido?
+vb_rendita_vita: L'assicurazione sulla vita di papà a chi va? | La polizza vita entra nell'eredità? | Vorrei vendere la casa in cambio di un assegno mensile
+vb_titoli_credito: Ho firmato delle cambiali e non riesco a pagarle
+vb_credito_consumo: Ho preso un prestito per l'auto e voglio chiuderlo prima | Ho cambiato idea sul finanziamento firmato ieri
+vb_multiproprieta: Ho una settimana in multiproprietà e non riesco a liberarmene | Pago le spese di una casa vacanze che non uso
+vb_concorrenza_sleale: Un mio ex dipendente mi ruba i clienti | Un negozio ha copiato il mio marchio e la mia insegna | Un concorrente parla male di me ai clienti
+vb_azienda: Voglio vendere il mio bar | Ho comprato un negozio e sono saltati fuori debiti vecchi | Vorrei dare in gestione il ristorante
+vb_soci_assemblea: I soci hanno approvato un bilancio falso | Hanno deciso senza chiamarmi alla riunione della società
+vb_compenso_professionista: Il commercialista mi ha mandato un conto esagerato | Il geometra vuole essere pagato ma non ha finito | Il notaio mi ha chiesto più del preventivo

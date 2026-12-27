@@ -75,7 +75,8 @@ def test_battito_segnala_il_presidio_fermo_da_troppo_tempo():
 
 
 def test_battito_distingue_il_job_fallito_dal_job_mai_eseguito():
-    now = datetime.now(timezone.utc)
+    # Di notte: di giorno i presidi solo notturni sono fermi per scelta e non contano come degrado.
+    now = datetime(2026, 12, 27, 1, 0, tzinfo=timezone.utc)
     runs = _runs_tutti_ok(now)
     runs["legal_notification_relata_presidio"] = {
         "status": "failed",

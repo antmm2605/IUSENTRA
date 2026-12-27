@@ -236,6 +236,8 @@ mi ci si vi ne non anche piu molto dopo prima ancora oggi ogni tutti tutte sua s
 cerca cercami trova trovami dammi dimmi mostrami elenca indica spiega serve servono vorrei voglio devo posso
 cliente clienti assistito assistita fatto fatti risponde rispondere possiamo nostro nostra mio mia suoi sue
 dell nell sull dall all tramite recente recenti
+senti senta sentite scusa scusi scusate aspetta aspetti allora ecco ciao buongiorno buonasera grazie favore hanno abbiamo
+avete aveva avevano erano sara avere fare faccio fanno stava stanno quindi pero invece
 """.split())
 
 

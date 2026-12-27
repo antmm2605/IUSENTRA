@@ -106,7 +106,7 @@ def test_lo_stato_di_lex_dichiara_l_indice_mancante(installa, sorgenti, monkeypa
     from lex.harness.stato_indici import stato_riconoscimento
 
     _vicini, _schede, dati = sorgenti
-    monkeypatch.delenv("LEX_RICONOSCIMENTO", raising=False)
+    monkeypatch.setenv("LEX_RICONOSCIMENTO", "S")
     monkeypatch.setenv("LEX_VICINI_INDICE", "")
     monkeypatch.setenv("LEX_WIKI_INDICE", "")
     senza = stato_riconoscimento()
@@ -118,6 +118,20 @@ def test_lo_stato_di_lex_dichiara_l_indice_mancante(installa, sorgenti, monkeypa
     con = stato_riconoscimento()
     assert con["pronto"] is True and con["modalita_effettiva"] == "S"
     assert con["indice_vicini"]["presente"] and con["indice_vicini"]["vettori"] == 3 and con["indice_vicini"]["impronta"]
+
+
+def test_lo_stato_di_lex_dichiara_il_modello_di_decisione(monkeypatch, tmp_path):
+    from lex.harness import decisione
+    from lex.harness.stato_indici import stato_riconoscimento
+
+    monkeypatch.delenv("LEX_RICONOSCIMENTO", raising=False)
+    monkeypatch.setenv("LEX_VICINI_INDICE", "")
+    con = stato_riconoscimento()
+    assert con["pronto"] is True and con["modalita_effettiva"] == "R" and con["modello_decisione"] is True
+    assert "modello di decisione" in con["messaggio"]
+    monkeypatch.setattr(decisione, "PESI", tmp_path / "assente.npz")
+    senza = stato_riconoscimento()
+    assert senza["pronto"] is False and "Modello di decisione non installato" in senza["messaggio"]
 
 
 def test_senza_git_l_installazione_prosegue_e_dichiara_il_commit(installa, sorgenti, monkeypatch):

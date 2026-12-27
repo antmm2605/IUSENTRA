@@ -66,7 +66,11 @@ PIGNORAMENTO_IMMOBILIARE = Scheda(
     segnali=(r"pignoramento immobiliare|pignor\w*[^.?]{0,50}(?:\bcasa\b|immobil|appartamento|terreno|villa|fabbricat)|"
              r"(?:\bcasa\b|immobil|appartamento|terreno|villa)[^.?]{0,60}pignor|"
              r"documentazione ipocatastale|certificato notarile|ventennale|nota di trascrizione",),
-    esclusi=(r"opposizion|conversion|a rate|\bmobili\b|merce|impignorabil|presso terzi|stipendi|\bpension|usucap", *_NON_ESEC), punteggio=7,
+    # Il Fisco segue regole sue (art. 76 d.P.R. 602/1973) e chi teme per la prima casa è il debitore: risponde la voce dedicata.
+    esclusi=(r"opposizion|conversion|a rate|\bmobili\b|merce|impignorabil|presso terzi|stipendi|\bpension|usucap",
+             r"\bfisco\b|equitalia|esattor|riscossion|agenzia delle entrate|cartell\w* (?:esattorial|di pagament)|pignorar(?:mi|ci)\b|"
+             r"\b(?:mi|ci) (?:puo |possono |vogliono |vuole )?pignor",
+             r"^(?!.*(?:debitor|\bposso\b|possiamo|creditor|client)).*(?:prima|unica) casa", *_NON_ESEC), punteggio=7,
     capito="Creditore che vuole pignorare un immobile del debitore.",
     rimedio="atto di pignoramento immobiliare notificato e trascritto, iscrizione a ruolo, istanza di vendita con la documentazione",
     conclusione=[

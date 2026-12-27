@@ -9,6 +9,7 @@ from flask import Flask
 
 from core.config import load_hardening_config
 from core.security.rate_limit import register_rate_limiter
+from web.services.config_per_studio import AppIusentra
 from web.services.observability_runtime import register_observability_runtime
 from web.services.security_runtime import apply_security_defaults
 from web.services.structured_logging import configure_structured_logging
@@ -22,7 +23,7 @@ def create_flask_app(config: dict[str, Any] | None = None) -> tuple[Flask, dict[
     cfg = dict(config or {})
     if not cfg.get("TESTING"):
         load_local_env_file()
-    app = Flask("web", template_folder="templates", static_folder="static")
+    app = AppIusentra("web", template_folder="templates", static_folder="static")
     app.config["TESTING"] = bool(cfg.get("TESTING", False))
     app.config["PCT_SCHEDULER_WORKER"] = bool(cfg.get("SCHEDULER_ONLY"))
     hardening = load_hardening_config({**cfg, "TESTING": app.config["TESTING"]})

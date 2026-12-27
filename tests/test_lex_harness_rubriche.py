@@ -41,7 +41,10 @@ def test_numeri_e_note_di_normattiva():
     assert disposizione("Art. 1. Testo ((12)). --------------- AGGIORNAMENTO (12) nota") == "Art. 1. Testo."
 
 
-def test_payload_harness_risponde_senza_modello():
+def test_payload_harness_risponde_senza_modello(monkeypatch):
+    from lex.harness import decisione
+
+    monkeypatch.setattr(decisione, "decidi", lambda domanda: None)
     payload = payload_harness(DOMANDA, risposta_certa=lambda _d: "")
     assert payload is not None
     assert payload["lex_harness"]["rule"] == "norma_per_rubrica"

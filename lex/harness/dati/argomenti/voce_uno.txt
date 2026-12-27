@@ -1,0 +1,20 @@
+# Argomenti mancanti emersi dalla telefonata di prova del 27/12/2026.
+@ ar_socio_concorrente | impresa e società | socio che apre un'attività in concorrenza con la società
++ In una società di persone, come la s.n.c., il socio non può fare concorrenza alla società senza il consenso degli altri soci. {cc:2301 senza il consenso degli altri soci, esercitare per conto proprio o altrui un'attività concorrente con quella della società}
++ La società può chiedergli i danni. {cc:2301 la società ha diritto al risarcimento del danno}
++ Se la violazione è grave, può anche essere escluso dalla società. {cc:2286 per gravi inadempienze delle obbligazioni che derivano dalla legge o dal contratto sociale}
++ Se quell'attività esisteva già quando è nata la società e gli altri lo sapevano, il consenso si presume. {cc:2301 Il consenso si presume}
++ Nella società per azioni il divieto riguarda gli amministratori: chi lo viola può essere revocato e paga i danni. {cc:2390 né esercitare un'attività concorrente per conto proprio o di terzi} {cc:2390 può essere revocato dall'ufficio e risponde dei danni}
+> Se è una s.r.l., leggi lo statuto e i patti fra soci: il divieto può essere scritto lì.
+? tipo di società; statuto e patti fra soci; visura della nuova attività; clienti persi
+~ il mio socio ha aperto un negozio uguale al nostro per conto suo | siamo in società e lui lavora di nascosto per un concorrente | il socio porta i nostri clienti nella ditta che ha intestato alla moglie | può un socio della snc mettersi in proprio con la stessa attività? | ho scoperto che il mio socio è entrato in un'altra società che fa il nostro stesso lavoro | divieto di concorrenza del socio di società di persone | l'amministratore della spa ha una sua azienda concorrente | il mio socio al bar ne apre un altro di fronte | posso cacciare il socio che ci fa concorrenza? | io e mio cognato abbiamo un'officina insieme e lui ne ha aperta un'altra | danni chiesti al socio che ha fondato un'impresa rivale | il socio dell'impresa di pulizie si è messo a prendere gli appalti a nome suo
+
+@ ar_incidente_ho_torto | circolazione stradale | danni di chi ha causato l'incidente
++ Se la colpa è tua, la tua assicurazione paga i danni agli altri, fino al massimale di polizza. {dlgs209:144 entro i limiti delle somme per le quali è stata stipulata l'assicurazione}
++ I danni tuoi e della tua auto restano a tuo carico, salvo una polizza a parte come la kasko: la copertura obbligatoria non vale per il conducente responsabile. {dlgs209:129 il solo conducente del veicolo responsabile del sinistro}
++ I passeggeri della tua auto vengono risarciti comunque. {dlgs209:141 a prescindere dall'accertamento della responsabilità dei conducenti dei veicoli coinvolti nel sinistro}
++ La compagnia può chiederti indietro i soldi nei casi in cui la polizza le permetteva di non pagare, per esempio se guidavi ubriaco e la clausola è scritta. {dlgs209:144 ha tuttavia diritto di rivalsa verso l'assicurato}
++ Non è detto che la colpa sia tutta tua: fra due veicoli si presume uguale finché non si prova il contrario. {cc:2054 si presume, fino a prova contraria, che ciascuno dei conducenti abbia concorso ugualmente a produrre il danno}
+> Avvisa subito la tua compagnia e non firmare ammissioni di colpa prima di aver ricostruito i fatti.
+? modulo di constatazione amichevole; polizza; verbale; foto dei veicoli
+~ ho causato io l'incidente, la mia macchina chi la ripara? | se sono io in torto l'assicurazione mi dà qualcosa? | la colpa dello scontro è mia, devo pagare l'altro di tasca mia? | ho bruciato lo stop e ho preso una macchina, che succede adesso? | ho torto marcio nell'incidente e mi sono fatto male, vengo risarcito? | ho tamponato un'auto, i miei danni li copre la polizza? | mi rimborsano la macchina se l'incidente l'ho fatto io? | sono finito da solo contro un muro, paga l'assicurazione? | ho distratto lo sguardo e ho urtato una moto, quanto rischio di pagare? | l'assicurazione ha pagato l'altro e ora vuole i soldi da me | chi è responsabile del sinistro ha diritto a un risarcimento? | mio figlio guidava e ha sbagliato lui, i passeggeri sono coperti?

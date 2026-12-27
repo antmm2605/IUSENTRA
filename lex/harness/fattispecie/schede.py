@@ -24,6 +24,16 @@ from ..termini import data_breve, termine_anni, termine_giorni, termine_mesi
 _IMPORTO = re.compile(r"(?:\b(?:euro|eur)\s*|€\s*)\d[\d.,]{0,20}|(?<![\d.,])\b\d[\d.,]{0,20}\s*(?:euro|eur\b|€|mila\b)")
 
 
+@lru_cache(maxsize=None)
+def _segnale(segnale: str, da_inizio_parola: bool) -> re.Pattern[str]:
+    """Il segnale già compilato: le schede sono centinaia e la memoria di ``re`` (512 voci) le ricompilava a ogni domanda.
+
+    Nelle domande generali il segnale comincia sempre all'inizio di una parola: «vas» (i vasi sulle scale) scattava dentro
+    «evasione fiscale», «oppo» dentro «troppo», «ente» dentro «patente» (26/12/2026).
+    """
+    return re.compile(rf"\b(?:{segnale})" if da_inizio_parola else segnale)
+
+
 @lru_cache(maxsize=32)
 def segnali_del_testo(testo: str) -> str:
     """Testo su cui si cercano i segnali delle schede: calcolato una volta per richiesta, non per ogni scheda."""
@@ -89,6 +99,12 @@ class Scheda:
     lato: str | None = None                       # «attivo», «passivo»; None se vale per entrambi
     sinonimi: tuple[str, ...] = ()
     situazioni: tuple[str, ...] = ()
+    # Domande in generale (domanda_generale.py): si scelgono solo con materia_base.scheda_di_base, prima delle altre regole, e
+    # non entrano fra i candidati del riconoscimento; oltre queste parole è un caso raccontato. Zero: scheda di un caso.
+    parole_massime: int = 0
+    # Schede nate per domande brevi (``materia_domande_*``): in un caso scritto per esteso bastano due parole sparse a farle
+    # scattare («prescrizione» e «paga» in 180 parole), perciò oltre queste parole tacciono. Zero: nessun limite.
+    parole_domanda: int = 0
 
     def __post_init__(self) -> None:
         # Un solo segnale scritto senza virgola finale è una stringa, non una tupla: lo si normalizza.
@@ -99,16 +115,21 @@ class Scheda:
 
     # ------------------------------------------------------------------ riconoscimento
     def riconosci(self, c: Comprensione, f: Fatti) -> int:
-        if c.tipo not in self.tipi:
+        if c.tipo not in self.tipi or self.parole_massime:
             return 0
-        t = segnali_del_testo(f.testo)
-        if not all(re.search(s, t) for s in self.segnali):
+        testo = segnali_del_testo(f.testo)
+        if self.parole_domanda and len(testo.split()) > self.parole_domanda:
             return 0
-        if self.alcuni and not any(re.search(s, t) for s in self.alcuni):
-            return 0
-        if any(re.search(s, t) for s in self.esclusi):
-            return 0
-        return self.punteggio
+        return self.punteggio if self.corrisponde(testo) else 0
+
+    def corrisponde(self, t: str, *, senza: frozenset[str] = frozenset()) -> bool:
+        """I segnali della scheda nel testo già preparato da ``segnali_del_testo`` (``senza``: segnali da non pretendere)."""
+        intere = bool(self.parole_massime)
+        if not all(_segnale(s, intere).search(t) for s in self.segnali if s not in senza):
+            return False
+        if self.alcuni and not any(_segnale(s, intere).search(t) for s in self.alcuni):
+            return False
+        return not any(_segnale(s, intere).search(t) for s in self.esclusi)
 
     # ------------------------------------------------------------------ analisi
     def analizza(self, c: Comprensione, f: Fatti) -> Analisi:

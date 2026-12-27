@@ -26,14 +26,15 @@ LLAMA_ROUTES = {("GET", "/v1/models"), ("POST", "/v1/chat/completions"), ("GET",
 # Voce e Lex AI del server sulla scheda grafica del PC (24/12/2026): solo lettura dello stato, chat e generazione,
 # mai scaricare, creare, copiare o cancellare modelli.
 OLLAMA_ROUTES = {("GET", "/api/version"), ("GET", "/api/ps"), ("POST", "/api/chat"), ("POST", "/api/generate")}
-OLLAMA_MODELS = "gemma3:4b"
+OLLAMA_MODELS = "gemma3:4b,iusentra-lex:9b"
 # Il corpo verso Ollama si ricostruisce solo da questi campi: chiavi doppie o scritte diversamente («Model»)
 # non possono far leggere a Ollama un modello diverso da quello controllato.
-OLLAMA_FIELDS = {"model", "messages", "prompt", "system", "stream", "keep_alive", "options", "format", "think"}
+OLLAMA_FIELDS = {"model", "messages", "prompt", "system", "stream", "keep_alive", "options", "format", "think",
+                 "logprobs", "top_logprobs"}
 # Opzioni di generazione ammesse, con i loro limiti: niente generazioni infinite, contesti enormi o modello tolto
 # dalla scheda grafica; il modello resta in memoria al più un'ora.
 OLLAMA_OPTIONS = {"temperature": (0, 2), "top_p": (0, 1), "top_k": (0, 200), "repeat_penalty": (0, 3),
-                  "num_predict": (1, 1024), "seed": (0, 2**31 - 1)}
+                  "num_predict": (1, 1024), "seed": (0, 2**31 - 1), "num_ctx": (1024, 8192)}
 KEEP_ALIVE_MAX = 3600
 
 
@@ -80,6 +81,10 @@ def ollama_body(raw, allowed_models):
     if "keep_alive" in payload and not keep_alive_ok(payload["keep_alive"]):
         return None
     if "think" in payload and not isinstance(payload["think"], bool):
+        return None
+    if "logprobs" in payload and not isinstance(payload["logprobs"], bool):
+        return None
+    if "top_logprobs" in payload and (type(payload["top_logprobs"]) is not int or not 0 <= payload["top_logprobs"] <= 20):
         return None
     if payload["model"] not in allowed_models:
         return False

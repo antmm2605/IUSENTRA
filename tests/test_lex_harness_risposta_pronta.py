@@ -28,6 +28,15 @@ def _scelta(*regole: str, fonte: str = "vicini: gemelli", motivo: str = GEMELLI,
     return Scelta(None, tuple(regole), fonte, 0.4, motivo=motivo, **altro)
 
 
+@pytest.fixture(autouse=True)
+def _modalita_s_da_sola(monkeypatch):
+    """La struttura sicura della modalità S si prova senza la seconda lettura del modello di decisione."""
+    from lex.harness import decisione
+
+    monkeypatch.setenv("LEX_RICONOSCIMENTO", "S")
+    monkeypatch.setattr(decisione, "decidi", lambda domanda: None)
+
+
 @pytest.fixture
 def incerta(monkeypatch):
     """incerta(scelta): la modalità S restituisce quella scelta per ogni domanda senza strumento indicato."""

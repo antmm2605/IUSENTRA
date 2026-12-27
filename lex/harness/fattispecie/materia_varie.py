@@ -39,7 +39,8 @@ AFFIDAMENTO = Scheda(
 
 RECESSO_CONDUTTORE = Scheda(
     regola="loc_recesso_conduttore", materia="locazioni", nome="recesso del conduttore",
-    segnali=(r"recess|recedere|lasciare (?:la casa|l immobile|il locale)|andar(?:e|sene) via prima|se ne va|senza preavviso|disdett\w* (?:del|dell) inquilin",),
+    segnali=(r"recess|recedere|lasciare (?:la casa|l immobile|il locale)|andar(?:e|sene) via prima|se ne va|senza preavviso|disdett\w* (?:del|dell) inquilin|"
+             r"disdi\w*[^.]{0,45}prima (?:della|del)",),
     alcuni=(r"conduttor|inquilin|locazion|affitto|locatore|contratto 4\+4|4 ?\+ ?4|gravi motivi|contratto commerciale|deposito",),
     esclusi=(r"socio|societa|consumator|caparra|sfratt|morosit|in nero|non registrat|indebit|extra canone",), punteggio=6,
     capito="Conduttore che vuole lasciare l'immobile prima della scadenza.",

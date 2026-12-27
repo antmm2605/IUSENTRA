@@ -11,6 +11,8 @@ from functools import lru_cache
 from pathlib import Path
 from typing import Any, Dict, Iterable, List, Mapping, Optional
 
+from pct.tariffario_scaglioni import colonne_particolari
+
 
 _SNAPSHOT_PATH = Path(__file__).resolve().parent / "data" / "tariffario_dm147_2022.json"
 
@@ -3670,7 +3672,7 @@ def tariffario_scaglioni_rows() -> List[Dict[str, Any]]:
         raw_table = snapshot.get(table_code) or {}
         if not raw_table:
             continue
-        labels = _snapshot_scaglione_sources(raw_table)
+        labels = colonne_particolari(table_code) or _snapshot_scaglione_sources(raw_table)
         for sc_index, (source_index, valore_da, valore_a, label) in enumerate(labels, start=1):
             for raw_phase, values in raw_table.items():
                 if source_index >= len(values):

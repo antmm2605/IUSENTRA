@@ -58,7 +58,14 @@ class EsitoVicini:
 
 
 def url() -> str:
-    return (os.environ.get("LEX_VICINI_URL") or os.environ.get("LEX_EMBED_URL") or "http://127.0.0.1:11434").rstrip("/")
+    """L'indirizzo del servizio di significato: quello indicato, altrimenti l'Ollama dell'installazione.
+
+    In produzione ``LEX_EMBED_URL`` è vuota e il servizio è l'Ollama dello stesso stack (``PCT_LOCAL_AI_BASE_URL``): prima
+    si cercava su 127.0.0.1 dentro il contenitore e il riconoscimento per significato non rispondeva mai (26/12/2026)."""
+    for nome in ("LEX_VICINI_URL", "LEX_EMBED_URL", "PCT_LOCAL_AI_BASE_URL", "OLLAMA_BASE_URL", "OLLAMA_URL"):
+        if valore := os.environ.get(nome, "").strip():
+            return valore.rstrip("/").split("/api", 1)[0]
+    return "http://127.0.0.1:11434"
 
 
 def limite_chat() -> float:
@@ -69,19 +76,22 @@ def limite_chat() -> float:
         return LIMITE_CHAT
 
 
-def embed(testi: list[str], timeout: float = 30.0, *, priorita: str = ""):
+def embed(testi: list[str], timeout: float = 30.0, *, priorita: str = "", consegne: tuple[str, ...] = (PREFISSO,)):
     """Vettori normalizzati dei testi. ``timeout`` vale per tutta la chiamata; se il servizio risponde «occupato» (503)
-    si ritenta entro lo stesso tempo. ``priorita="chat"`` chiede al gateway di passare davanti ai lotti in sfondo."""
+    si ritenta entro lo stesso tempo. ``priorita="chat"`` chiede al gateway di passare davanti ai lotti in sfondo.
+    ``consegne``: come il modello deve leggere le frasi; con più consegne escono prima tutte le frasi con la prima, poi
+    tutte con la seconda e così via, in una sola chiamata."""
     import numpy as np
 
+    da_leggere = [consegna + t.strip() for consegna in consegne for t in testi]
     vettori = []
     fine = time.monotonic() + timeout
     intestazioni = {"Content-Type": "application/json"}
     if priorita:
         intestazioni["X-Iusentra-Priorita"] = priorita
-    for i in range(0, len(testi), 32):
+    for i in range(0, len(da_leggere), 32):
         corpo = {"model": os.environ.get("LEX_VICINI_MODELLO", "embeddinggemma:300m"),
-                 "input": [PREFISSO + t.strip() for t in testi[i:i + 32]]}
+                 "input": da_leggere[i:i + 32]}
         dati = json.dumps(corpo).encode("utf-8")
         while True:
             resto = fine - time.monotonic()

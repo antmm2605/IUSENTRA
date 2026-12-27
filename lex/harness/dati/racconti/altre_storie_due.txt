@@ -1,0 +1,314 @@
+# Altre storie, scritte con voci diverse: processo, reati, lavoro, contratti, uffici, stranieri, impresa (26/12/2026)
+ass_non_paga: L'assicurazione dice che il mio danno non è coperto | Ho la polizza sulla casa e per l'incendio non mi danno niente | Sono sei mesi che aspetto i soldi dall'assicurazione | La polizza infortuni si rifiuta di pagare | Mi chiedono sempre nuovi documenti per non liquidare il danno
+imp_crisi: La mia ditta non ce la fa più a pagare i fornitori | Ho troppi debiti con l'azienda e le banche mi stringono | Abbiamo dieci dipendenti e non so come pagare gli stipendi | L'impresa di famiglia sta affondando
+imp_insinuazione_passivo: L'azienda che mi doveva i soldi è fallita | Come faccio a recuperare la fattura da una ditta fallita? | Il curatore mi ha scritto che devo presentare la domanda
+ind_marchio_copiato: Vendono borse con il mio logo | Un sito usa il nome del mio prodotto | Hanno imitato la mia etichetta
+gar_ipoteca: La banca vuole un'ipoteca per farmi il prestito | Che succede se ho un'ipoteca sulla casa? | Posso vendere una casa ipotecata?
+per_residenza_domicilio: Vivo in un posto ma la residenza è da un'altra parte | Mi conviene cambiare residenza? | Mio marito tiene la residenza dai suoi
+pro_notaio_rifiuto: Il notaio non vuole fare l'atto | Il notaio dice che manca un documento e si rifiuta
+vp_testimoni: Posso portare dei testimoni? | Ho due persone che hanno visto tutto | Quanti testimoni servono in una causa?
+vp_onere_prova: Devo dimostrare io che mi deve i soldi? | Tocca a me o a lui provare come è andata?
+vp_confessione: In udienza ha ammesso di avermi venduto la cosa rotta | Ha riconosciuto il debito davanti al giudice
+vp_querela_falso: La firma su quell'atto del notaio è falsa | Il vigile ha scritto il falso nel verbale
+vp_riconvenzionale: Mi fa causa ma è lui che mi deve dei soldi | Posso chiedere i danni nella stessa causa che mi ha fatto?
+vp_chiamata_terzo: Mi fanno causa ma la colpa è di un'altra ditta | Vorrei far entrare in causa la mia assicurazione
+vp_competenza: In quale tribunale devo fare la causa? | Lui vive a Torino e io a Reggio Calabria, dove si fa la causa?
+vp_foro_consumatore: Il contratto dice che devo fare causa a Milano, ma io abito qui | La compagnia telefonica vuole il tribunale della sua città
+vp_valore_causa: Come si stabilisce quanto vale la mia causa?
+vn_truffa: Un finto tecnico del gas mi ha fatto pagare trecento euro | Mi hanno venduto un orologio falso | Una signora si è fatta dare i risparmi da mia nonna con una scusa | Mi ha raggirato con una storia inventata per avere dei soldi | Un tizio vendeva posti di lavoro che non esistono | Ho pagato un falso agente immobiliare
+vn_appropriazione: Ho prestato la bici e l'ha venduta | L'amministratore del condominio si è tenuto i nostri soldi | Gli avevo affidato dei gioielli e dice che non li ha | Ha tenuto l'auto a noleggio e non la riporta
+vn_ricettazione: Ho comprato un motorino e la polizia dice che è rubato, rischio qualcosa? | Mi accusano di aver venduto merce rubata
+vn_estorsione: Vengono in negozio a chiedere soldi ogni mese | O paghi o ti bruciamo il locale, mi hanno detto | Mi obbliga a dargli soldi con la minaccia di farmi male
+vn_calunnia_diffamazione: In paese dicono che sono un ladro | Mi ha offeso davanti a tutti al bar | Una vicina mi ha accusato di un reato sapendo che non è vero | Un collega sparla di me con il capo
+vn_falsa_testimonianza: Un testimone ha mentito al processo | Mi hanno chiesto di dire una cosa falsa in tribunale
+vn_simulazione_reato: Ho denunciato un furto che non c'è mai stato | Un amico ha finto una rapina per l'assicurazione
+vn_peculato_corruzione: Un impiegato vuole una mazzetta per la pratica | Il direttore dell'ufficio si porta a casa i soldi pubblici
+vn_tentativo: Volevano rubare ma non ci sono riusciti | Se il furto non è riuscito è reato lo stesso?
+vn_concorso: Io guidavo soltanto, il furto l'hanno fatto loro | Ero lì ma non ho fatto niente, sono colpevole anch'io?
+vn_omissione_soccorso: Ho visto uno a terra e non mi sono fermato | Nessuno ha chiamato l'ambulanza e lui è morto
+vn_confisca: Mi hanno tolto per sempre la casa dopo il processo | Lo Stato si tiene la mia macchina?
+vn_oblazione: Posso pagare una somma e chiudere il reato?
+vn_stato_necessita: Ho rubato del cibo perché avevamo fame | Ho sfondato la porta per salvare una persona
+vk_archiviazione_assoluzione: La mia denuncia è stata archiviata | Mi hanno archiviato, sono pulito? | Vogliono chiudere il caso e io non sono d'accordo
+vk_riesame: Mio figlio è stato arrestato, si può chiedere di farlo uscire? | Si può contestare il carcere prima del processo?
+vk_misure_cautelari: Il giudice gli ha vietato di avvicinarsi a me | Mi hanno messo l'obbligo di restare nel mio Comune
+vk_difensore_ufficio: Mi hanno dato un avvocato che non ho scelto io | L'avvocato d'ufficio lo devo pagare?
+vk_persona_offesa: Sono la vittima, posso partecipare al processo? | Come chiedo i danni nel processo penale? | Mi ha picchiato e ora c'è il processo, che ruolo ho io?
+vk_flagranza: L'hanno preso mentre rubava e l'hanno portato via | Possono arrestarmi subito senza un giudice?
+vk_obbligo_firma: Devo andare ogni giorno in caserma a firmare | Ho dimenticato di andare a firmare dai carabinieri
+vk_affidamento_prova: Mio marito può scontare la pena lavorando invece che in cella? | Come si chiede di scontare la pena fuori?
+vk_misure_alternative: Gli restano otto mesi, può uscire prima? | È malato e sta in carcere, si può fare qualcosa?
+vk_intercettazioni: Mi hanno registrato le telefonate | Come faccio a sapere se ho il telefono sotto controllo?
+vl_impugna_licenziamento: Ho ricevuto la lettera di licenziamento venti giorni fa | Mi hanno licenziato a settembre, sono ancora in tempo? | Mi hanno detto che da domani non devo più venire, come mi muovo? | Voglio contestare il licenziamento
+vl_comporto: Sono malato da sette mesi, possono licenziarmi? | Quanti giorni di malattia posso fare? | Ho un tumore e l'azienda conta le mie assenze
+vl_straordinario: Lavoro dieci ore e me ne pagano otto | Faccio gli straordinari e in busta non ci sono | Mi obbligano a restare oltre l'orario | Le ore in più me le segnano come permessi
+vl_controlli: Ci hanno messo un'applicazione sul telefono aziendale per controllarci | Il titolare ci guarda dalle telecamere tutto il giorno | Possono leggere le mie chat sul computer dell'ufficio?
+vl_contratto_termine: Mi rinnovano il contratto ogni tre mesi da anni | Il contratto scade e non mi dicono niente | Quante volte possono rinnovarmi il contratto?
+vl_non_concorrenza: Ho lasciato l'azienda e mi vietano di lavorare per un concorrente | Nel contratto c'è scritto che non posso fare lo stesso lavoro per due anni
+vl_naspi: Ho perso il lavoro, mi danno la disoccupazione? | Quanto dura la disoccupazione? | Mi sono dimesso, prendo la NASpI? | Mi hanno rifiutato la disoccupazione
+vl_verbale_inps: L'INPS mi chiede contributi per una dipendente | Mi è arrivato un verbale con ventimila euro di contributi
+vl_prova: Mi hanno mandato via durante la prova | Quanto può durare il periodo di prova?
+vl_dimissioni: Voglio lasciare il lavoro, come si fa? | Il capo mi ha fatto firmare le dimissioni | Mi sono licenziato con una lettera ma dicono che non vale
+vl_trasferimento: Mi vogliono mandare in un'altra regione | Ho un genitore malato e mi trasferiscono lontano
+vl_ferie: Non mi fanno mai prendere le ferie | Ho sessanta giorni di ferie arretrate | Mi mettono in ferie quando vogliono loro
+vl_licenziamento_collettivo: L'azienda chiude lo stabilimento e manda via tutti | Licenziano trenta persone, come scelgono chi?
+vl_part_time: Vorrei passare a mezza giornata | Mi hanno ridotto le ore senza chiedermelo | Ho un contratto da venti ore e ne faccio quaranta
+vl_lavoro_agile: Mi fanno tornare in ufficio e io lavoravo da casa | Ho diritto a lavorare da casa con un figlio piccolo?
+vl_permessi_104: Mia madre è invalida, ho diritto ai permessi? | Il capo mi rifiuta i tre giorni al mese per mio padre | Mi hanno seguito mentre ero in permesso per mia nonna
+vl_maternita: Sono incinta, quando posso smettere di lavorare? | Quanti mesi posso stare a casa con il bambino? | Il datore mi nega il congedo per il piccolo
+vl_subordinato_autonomo: Ho la partita IVA ma lavoro sempre per la stessa ditta con orari fissi | Faccio il rider, sono un dipendente?
+vl_appalto_solidale: Lavoravo per una cooperativa in appalto che non mi ha pagato | La ditta in subappalto è sparita, posso chiedere al committente?
+vl_trasferimento_azienda: Hanno venduto l'azienda, che fine fa il mio posto? | Il nuovo titolare vuole abbassarmi lo stipendio
+vt_risoluzione: Non rispetta i patti e voglio chiudere il contratto | Il fornitore non consegna mai, posso sciogliere l'accordo?
+vt_recesso: Posso disdire un contratto prima della fine? | Mi vogliono tenere legato per altri tre anni
+vt_acquisto_online: Ho comprato su internet e ho cambiato idea | Il vestito preso online non mi sta, posso renderlo? | Il sito non accetta il reso
+vt_impossibilita: Dovevo fare un viaggio di lavoro ma l'alluvione ha bloccato tutto | La sala è crollata e non possono più fare la festa
+vt_eccessiva_onerosita: I prezzi dei materiali sono raddoppiati e non posso fare i lavori a quella cifra
+vt_buona_fede: Abbiamo trattato per mesi e all'ultimo si sono tirati indietro | Mi avevano assicurato il lavoro e mi sono trasferito per niente
+vt_prelazione: Hanno venduto il terreno accanto senza dirmelo e io lo coltivo | L'inquilino ha diritto di comprare per primo?
+vt_compensazione: Lui mi deve dei soldi e io ne devo a lui, si annullano?
+vt_indebito: Ho fatto un bonifico alla persona sbagliata | Ho pagato due volte la stessa fattura | Mi hanno accreditato soldi per errore e li rivogliono
+vt_mediatore: L'agenzia vuole la provvigione anche se non ho comprato | Devo pagare due agenzie per la stessa casa | L'agente non mi aveva detto dei problemi della casa
+vt_mutuo_estinzione: Voglio chiudere il mutuo in anticipo | La banca mi chiede una penale se pago prima
+vt_transazione: Mi offrono una cifra per chiudere la lite | Ho firmato un accordo e adesso me ne pento
+vt_colpa_concorso: Dicono che l'incidente è anche colpa mia | Attraversavo fuori dalle strisce, mi pagano lo stesso?
+vt_risarcimento_diretto: Mi hanno tamponato, a quale assicurazione chiedo? | Devo rivolgermi alla mia assicurazione o a quella dell'altro?
+vt_danno_morale: Ho sofferto tantissimo, si può chiedere un risarcimento per il dolore? | È morta mia figlia in un incidente, che cosa ci spetta?
+vt_danno_emergente: Per colpa sua ho perso un mese di lavoro | Il camion è fermo e perdo soldi tutti i giorni
+vt_simulazione: Ha finto di vendere la casa al fratello | Abbiamo scritto un prezzo diverso da quello vero
+vt_assegno: Mi hanno rubato un assegno | L'assegno è tornato indietro perché non c'erano soldi | Ho emesso un assegno senza copertura
+vi_societa_persone: Siamo due soci di una snc, rispondo dei debiti dell'altro?
+vi_amministratore: Sono amministratore di una srl, che responsabilità ho? | L'amministratore ha portato la società alla rovina
+vi_liquidazione_giudiziale: Un creditore ha chiesto il fallimento della mia ditta | Il tribunale mi ha dichiarato fallito
+vi_sovraindebitamento: Ho debiti con tutti e uno stipendio solo | Non riesco più a pagare le rate di cinque prestiti | Esiste una legge per azzerare i debiti? | Sono pieno di debiti e ho una famiglia da mantenere | Devo soldi a banche e Fisco e non vedo via d'uscita
+vi_marchio: Vorrei proteggere il nome della mia azienda | Come si registra un logo?
+vi_diritto_autore: Hanno copiato il mio libro | Usano la mia canzone in uno spot | Un sito ha preso le mie foto e i miei testi | Posso usare una foto trovata su internet?
+vu_ricorso_tar: Il Comune ha preso una decisione ingiusta contro di me | Voglio fare ricorso contro un provvedimento della Regione
+vu_scia_permesso: Vorrei allargare una finestra, che permesso serve? | Per rifare il bagno devo chiedere al Comune? | Voglio dividere una stanza con un muro | Devo costruire un soppalco | Posso aprire una porta in un muro portante?
+vu_autocertificazione: Posso dichiararlo io invece di portare il certificato? | L'ufficio pretende un certificato che potrebbe avere da solo
+vu_firma_digitale: Mi chiedono un documento firmato digitalmente
+vu_ravvedimento: Ho pagato in ritardo le tasse, quanto è la multa? | Mi sono accorto di non aver versato l'IVA | Vorrei mettermi in regola prima che mi scoprano
+vu_punti_patente: Quanti punti ho sulla patente? | Come recupero i punti persi?
+vu_ricongiungimento: Vorrei far venire mia moglie dal Marocco | I miei figli sono rimasti al Paese e voglio portarli qui | Posso portare i miei genitori in Italia?
+vu_asilo: Sono scappato dalla guerra | Mi hanno rifiutato la domanda di asilo | Nel mio Paese mi ammazzano se torno | Ho paura a tornare a casa per motivi politici
+vr_omicidio: Mio cugino ha ucciso un uomo | Hanno ammazzato mio zio | Lo accusano di omicidio ma è stato un incidente
+vr_lesioni: Mi hanno dato un pugno fuori da un locale | Un vicino mi ha spinto dalle scale | Ho il naso rotto dopo una lite | Mi ha colpito con una bottiglia | Un automobilista è sceso e mi ha picchiato
+vr_rissa: Ero in mezzo a una rissa e mi hanno denunciato | Hanno litigato in dieci davanti al bar
+vr_sequestro_persona: Mi ha chiuso in casa a chiave per due giorni | Non mi facevano uscire dall'ufficio
+vr_violenza_sessuale: Un uomo mi ha toccata sull'autobus | Mi ha costretta anche se ho detto di no | Mia nipote è stata molestata dallo zio | Mi ha messo qualcosa nel bicchiere e poi non ricordo
+vr_maltrattamenti: Mia madre viene trattata come una serva da suo marito | Mio fratello maltratta i nostri genitori anziani | Mio figlio drogato ci minaccia e ci picchia per avere soldi
+vr_minaccia: Ha detto che mi ammazza | Mi ha mostrato un coltello e se n'è andato | Mi scrive che me la farà pagare
+vr_violenza_privata: Mi ha bloccato la strada con l'auto per non farmi andare via | Mi hanno costretto a cancellare un video
+vr_immagini_intime: Il mio ex ha mandato le mie foto nuda agli amici | Girano dei miei video privati | Ha minacciato di pubblicare le nostre foto intime
+vr_abbandono: Ha lasciato i bambini da soli tutta la notte | La badante ha lasciato mia nonna sola per due giorni | Hanno lasciato un neonato in macchina
+vr_sottrazione_minore: Il padre ha portato via il bambino e non dice dove | Non mi ha riportato la bambina domenica
+vr_violazione_domicilio: Il mio ex è entrato in casa con le vecchie chiavi | Ho trovato un estraneo nel mio giardino | Mia suocera entra in casa quando vuole
+vr_danneggiamento: Mi hanno tagliato le gomme | Qualcuno mi ha rigato tutta la macchina | Mi hanno rotto il vetro del negozio | Hanno imbrattato il muro di casa | Il vicino mi ha avvelenato le piante
+vr_circonvenzione: La badante si è fatta intestare la casa da mio zio | Mia nonna ha dato tutti i soldi a un vicino che la aiuta | Un prete si è fatto lasciare tutto da mia zia malata
+vr_falso: Ho falsificato una firma di mia moglie | Hanno presentato un certificato medico falso
+vr_oltraggio_resistenza: Ho insultato un vigile e mi ha denunciato | Mi sono divincolato mentre mi arrestavano | Ho perso la pazienza con un carabiniere
+vr_ragion_fattasi: Non mi pagava e mi sono ripreso la merce da solo | Ho staccato la luce all'inquilino che non paga
+vr_abusivo_professione: Il mio dentista non era laureato | Uno si faceva passare per avvocato
+vr_molestie: Ricevo telefonate mute tutte le notti | Una persona mi suona al citofono in continuazione
+vr_atti_osceni: Un uomo si è spogliato davanti alle ragazze | Mi hanno multato perché facevo pipì per strada
+vr_accesso_abusivo: Mio marito mi ha letto tutte le email | Mi hanno rubato il profilo e scrivono ai miei amici
+vr_porto_armi: Mi hanno trovato un coltellino in tasca | Avevo una mazza da baseball in macchina
+vr_guida_ebbrezza: Avevo bevuto due bicchieri e mi hanno fermato | Ho fatto un incidente e avevo bevuto | Mi hanno fatto soffiare e avevo 1,2 | Non ho voluto fare il palloncino
+vr_reati_tributari: Il mio commercialista ha fatto fatture false | Non ho versato l'IVA perché non avevo soldi, è reato?
+vx_rilascio: L'inquilino ha lo sfratto ma non esce | L'ufficiale giudiziario viene lunedì a mandarmi via
+vx_beni_indivisi: Pignorano la casa che ho a metà con mio fratello | Il debito è di mia moglie ma la casa è di tutti e due
+vx_denuncia_querela: Che differenza c'è fra denuncia e querela? | Voglio denunciare una persona, dove vado? | Devo fare un esposto contro un vicino | Quanto tempo ho per denunciare?
+vx_ingiusta_detenzione: Sono stato in carcere da innocente | Mi hanno assolto dopo un anno di prigione
+vx_revisione: Mio padre è stato condannato ma adesso c'è una prova nuova
+vx_appello_penale: Mi hanno condannato in primo grado, posso fare appello?
+vx_imputabilita: Chi ha fatto del male ha problemi psichiatrici, viene punito?
+vx_liberazione: Quando può uscire mio fratello per buona condotta?
+vy_segreto_avvocato: L'avvocato può raccontare quello che gli dico?
+vy_cambiare_avvocato: Non mi trovo bene con il mio avvocato | L'avvocato non mi risponde mai al telefono | Posso cambiare legale a metà causa? | Il vecchio avvocato non mi dà il fascicolo
+vy_assenza_udienza: Devo venire anch'io in udienza? | Domani c'è l'udienza e non posso esserci
+vy_rinvio_udienza: Si può spostare l'udienza? | L'udienza è stata rinviata di un anno
+vy_minorenne_reato: Mio figlio ha sedici anni e l'hanno arrestato | Un ragazzino può finire in carcere?
+vy_casellario: Mi serve la fedina penale per il lavoro | Risulta ancora una vecchia condanna sul certificato?
+vy_daspo: Non posso più andare allo stadio | Mi hanno vietato di entrare in centro la sera
+vy_ammonimento: Vorrei solo che la polizia gli desse un avvertimento | Il questore mi ha ammonito per la mia ex
+vy_senza_patente: Ho guidato senza patente | Mio figlio ha preso la macchina e non ha la patente
+vy_ztl: Sono entrato in centro storico e mi arrivano dieci multe | Non sapevo che era zona a traffico limitato
+vy_offerta_assicurazione: L'assicurazione mi offre poco per l'incidente | Mi danno duemila euro e ne ho spesi cinquemila | Se accetto i soldi dell'assicurazione posso chiederne altri?
+vy_confini_muri: Voglio mettere una rete fra me e il vicino | Il muro di confine è di tutti e due? | Quanto può essere alta la siepe?
+vy_comprare_casa: Sto per comprare casa, a che cosa devo stare attento? | Come so se la casa ha debiti?
+vy_cedolare: Mi conviene la cedolare secca? | Quante tasse pago sull'affitto che prendo?
+vy_affitto_senza_contratto: Sono in casa senza contratto e il padrone mi vuole cacciare | Affitto una stanza in nero | Vivo in affitto ma non ho mai firmato niente
+vy_senza_eredi: È morta una vicina senza parenti, a chi va la casa?
+vy_cambiare_testamento: Ho cambiato idea sul mio testamento | Mia madre ha fatto un nuovo testamento, vale l'ultimo?
+vy_vertenza: Voglio fare vertenza al mio vecchio datore | Quanto tempo ho per chiedere gli arretrati del lavoro?
+vy_class_action: Siamo in cento con lo stesso problema, possiamo fare causa insieme?
+vy_non_pago: Se non pago la finanziaria che mi succede? | Ho smesso di pagare le rate del prestito | Non posso pagare un debito, mi portano via qualcosa?
+vy_marchio_altrui: Mi hanno diffidato perché uso un logo simile al loro | Posso vendere magliette con un marchio famoso?
+vy_permesso_lavoro: Ho trovato lavoro ma sono senza documenti | Voglio assumere un ragazzo indiano | Mi hanno licenziato, perdo il permesso?
+vy_mantenimento_figli: Quanto devo dare per due figli? | Lui è disoccupato, deve pagare lo stesso per i bambini? | L'assegno per i figli non basta più
+vy_casa_difettosa: Ho comprato casa e l'impianto elettrico è fuori norma | Dopo un mese dal rogito è uscita la muffa ovunque | Il venditore sapeva dell'umidità e non ha detto niente
+vy_durata_sfratto: Quanto ci vuole per sfrattare un inquilino? | Quando mi mandano via se ho lo sfratto?
+vz_parenti_testimoni: Mia moglie può testimoniare per me? | Mio fratello ha visto tutto, può fare il testimone?
+vz_asta: Come partecipo a un'asta per una casa? | La casa di mio padre va all'asta domani
+vz_bagaglio: Mi hanno perso la valigia in aeroporto | La valigia è arrivata rotta
+vz_vacanza_rovinata: Il villaggio era sporco e senza piscina | Le vacanze sono state un disastro per colpa dell'agenzia
+vz_distacco_utenze: Mi hanno staccato la luce | Mi tagliano il gas perché non ho pagato una bolletta | Siamo senza acqua da tre giorni
+vz_modulo_blu: Ho sbagliato a compilare il modulo dell'incidente | L'altro non ha voluto firmare la constatazione
+vz_infortunio_scuola: Mio figlio si è rotto un braccio nell'ora di ginnastica | È caduta dalle scale della scuola
+vz_revisione_patente: Devo rifare gli esami della patente | Mi hanno convocato alla commissione medica per la patente
+vz_multa_penale: Mi hanno condannato a una multa penale e non ho soldi
+vz_opposizioni_esecutive: Mi pignorano per un debito che non è mio | Il pignoramento è arrivato ma io ho le ricevute di tutto
+vz_via_con_figli: Se me ne vado di casa posso portarmi i bambini? | Voglio andare dai miei con i figli
+vz_patto_prematrimoniale: Vorrei un accordo prima di sposarmi per proteggere i miei beni
+vz_trovare_testamento: Come faccio a sapere se la zia ha lasciato un testamento?
+vz_cassa_integrazione: Siamo in cassa integrazione da mesi | L'azienda ci ha messi a zero ore
+vz_datore_fallito: La mia ditta è fallita e ho tre mesi di arretrati | L'azienda ha chiuso senza pagarci
+vz_invalidita_civile: Mi hanno dato una percentuale troppo bassa di invalidità | Mio padre non cammina più, ha diritto all'accompagnamento?
+vz_indebito_inps: L'INPS dice che mi ha dato soldi in più | Devo restituire seimila euro di pensione
+vz_ordinanza_sindaco: Il sindaco ha ordinato di chiudere la mia strada | Ho ricevuto un'ordinanza che mi obbliga a tagliare gli alberi
+vw_cartella_clinica: L'ospedale non mi dà le carte del ricovero | Vorrei i documenti dell'operazione di mia madre
+vw_consenso_informato: Mi hanno operato senza spiegarmi i rischi | Ho firmato un foglio in ospedale senza sapere che cosa fosse
+vw_mutuo_rifiutato: La banca mi ha detto di no per il mutuo | Mi hanno rifiutato un prestito senza dirmi il perché
+vw_pacco_perso: Il corriere ha lasciato il pacco a uno sconosciuto | Il pacco è arrivato tutto rotto | Risulta consegnato ma io non ho ricevuto niente
+vw_reso_negozio: Ho comprato delle scarpe e il negozio non me le cambia | Posso riportare un regalo in negozio?
+vw_abbonamento: Ho disdetto la palestra e mi prendono ancora i soldi | Continuano a scalarmi un abbonamento che non uso
+vw_acconto_ripensamento: Avevo dato un acconto per una moto e il venditore l'ha data a un altro | Ho lasciato una caparra per le ferie e ora non posso andare
+vw_eredita_usata: Ho venduto la macchina di papà e adesso escono i debiti | Ho svuotato la casa di mia madre, posso ancora rinunciare?
+vw_pensione_anticipata: Quando posso andare in pensione? | Ho quarantun anni di contributi | Mi mancano due anni alla pensione
+vw_mai_notificato: Ho scoperto adesso che mi hanno condannato a pagare | C'è una sentenza contro di me e io non sapevo della causa
+vw_demolizione: Mi è arrivato l'ordine di buttare giù la casa | Il Comune vuole che demolisca la tettoia
+vw_caduta_scale: Sono caduto nell'androne perché il pavimento era bagnato | Mia zia è scivolata al supermercato | La ringhiera ha ceduto e sono caduto
+vw_pianerottolo: Il vicino lascia le scarpe e la bici davanti alla mia porta | Hanno messo un armadio nel corridoio comune
+vw_acqua_dal_vicino: Quella di sopra scuote la tovaglia sul mio balcone | I vicini mi buttano mozziconi in terrazza
+vw_assegno_inclusione: Mi hanno tolto il sussidio | Non lavoro e ho due figli, posso avere l'assegno di inclusione?
+vw_cattivi_pagatori: Risulto cattivo pagatore ma ho pagato tutto | Non mi fanno il prestito perché sono segnalato
+vw_figli_portati_estero: Mio marito ha portato mio figlio in Tunisia e non torna | La madre è tornata in Romania con la bambina
+vw_scelte_figli: Lui vuole la scuola privata e io no | Non siamo d'accordo sulla cresima di nostro figlio | L'altro genitore non vuole che il bambino faccia sport
+vw_sfratto_famiglia: Mi sfrattano e ho tre bambini piccoli | Ho lo sfratto e mia madre è invalida
+vj_posto_auto: Un vicino parcheggia sempre al mio posto | In cortile non c'è mai posto per la mia macchina
+vj_quota_ereditata: Voglio vendere la mia parte della casa ereditata | Mia cugina ha venduto la sua quota a un estraneo
+vj_coniuge_sparito: Mio marito è sparito dieci anni fa e voglio divorziare | Non so dove vive mia moglie
+vj_treno_ritardo: Il treno era in ritardo e ho perso il colloquio | Hanno soppresso il treno
+vj_accusato_furto: Mi accusano di aver rubato in un negozio | La guardia mi ha fermato alla cassa ma avevo dimenticato di pagare
+vj_casa_occupata: Sono tornato dalle ferie e in casa c'erano degli sconosciuti | Una famiglia è entrata nella casa di mia nonna e non se ne va
+vj_piscina_giardino: Vorrei fare una piscina in giardino | Posso mettere una casetta di legno in cortile?
+vj_auto_sequestrata: Mi hanno sequestrato la macchina a un posto di blocco | Il motorino di mio figlio è sotto sequestro
+vj_tasse_vendita_casa: Vendo casa dopo tre anni, pago le tasse? | Quanto pago se vendo la casa ereditata?
+vj_sospensione_scuola: Mio figlio è stato sospeso per quindici giorni | Hanno sospeso mia figlia per una cosa che non ha fatto
+vj_pedone_investito: Mi hanno investito mentre attraversavo | Ho messo sotto un signore sulle strisce | Mia nonna è stata investita da una bici
+vj_colf_preavviso: Voglio mandare via la badante di mia madre | La colf se n'è andata senza avvisare | Quanti giorni devo dare alla signora delle pulizie?
+vj_cognome_figlio: Il bambino può avere tutti e due i cognomi? | Vorrei dare a mio figlio anche il mio cognome
+vq_reversibilita: È morto mio marito, prendo la sua pensione? | Mio padre è mancato e mamma non ha reddito | Ero separata, mi spetta la pensione del mio ex morto?
+vq_congedo_padre: È nato mio figlio, quanti giorni posso stare a casa? | Il titolare non mi dà i giorni per la nascita
+vq_assegno_unico: Non mi arriva più l'assegno per i figli | Come si chiede l'assegno unico? | L'assegno unico lo prende tutto la mia ex
+vq_malattia_professionale: Ho lavorato con l'amianto e ora ho un tumore | Dopo vent'anni in fabbrica non ci sento più | Mi si sono rovinate le mani con le vibrazioni
+vq_controllo_malattia: Il medico fiscale è venuto e non c'ero | Ero in malattia e il capo mi ha fatto seguire
+vq_figlio_malato: Il bimbo ha la febbre e il capo non mi lascia andare a casa
+vq_sposarsi_straniero: Voglio sposare una ragazza russa | Il mio fidanzato è senza permesso, possiamo sposarci?
+vq_figlio_cambia_casa: Mia figlia di tredici anni vuole vivere con me | Mio figlio non vuole più andare dal padre
+vq_impugna_testamento: Secondo me quel testamento l'ha scritto un altro | Papà aveva la demenza quando ha fatto testamento
+vq_passo_carrabile: C'è sempre un'auto davanti al mio cancello | Non riesco a uscire dal garage perché parcheggiano davanti
+vq_manutenzione_affitto: Lo scaldabagno è rotto e il proprietario non viene | Le finestre non si chiudono e sono in affitto | Il frigo della casa in affitto è morto, chi lo paga? | Il proprietario non vuole riparare il tetto
+vq_affitto_turisti: Voglio affittare la casa al mare ai turisti | Che cosa mi serve per fare un B&B?
+vq_consegna_mancata: Ho pagato una cucina e non è mai arrivata | Il mobiliere rimanda la consegna da sei mesi | Ho ordinato gli infissi e l'azienda non risponde
+vq_animale_malato: Il cucciolo che ho comprato è morto dopo una settimana | L'allevatore mi ha venduto un cane malato
+vq_trasloco: I traslocatori mi hanno rotto uno specchio antico | Mi manca uno scatolone dopo il trasloco
+vq_debito_a_voce: Ho prestato soldi a mano senza scrivere niente | Mio cugino nega che gli abbia dato dei soldi
+vq_multa_altrui: La multa l'ha presa mio figlio ma l'auto è mia | Devo dire chi guidava la macchina?
+vq_identita_rubata: Qualcuno ha aperto un conto con i miei documenti | Hanno usato la mia carta d'identità per un contratto
+vq_fuga_incidente: Ho toccato un'auto parcheggiata e sono andato via | Ho avuto paura e sono scappato dopo l'incidente
+vq_minacciato: Un signore mi ha detto che mi brucia la casa | Ricevo lettere anonime con minacce | Il fratello del mio ex mi minaccia
+vq_omessa_dichiarazione: Non ho fatto la dichiarazione dei redditi | Mi sono dimenticato il 730
+vq_partita_iva: Vorrei mettermi in proprio | Faccio dei lavoretti, devo aprire la partita IVA?
+vq_revoca_invalidita: Alla visita di revisione mi hanno tolto l'invalidità | A mia madre hanno tolto l'accompagnamento
+vq_conto_cointestato: Il conto è mio e di mia madre e mio fratello protesta | Il mio ex ha prelevato tutto dal conto in comune
+vq_convivenza_finita: Ci lasciamo dopo dieci anni insieme senza matrimonio | Ho pagato i mobili della casa della mia compagna e ora ci lasciamo
+vq_ufficiale_a_casa: È passato l'ufficiale giudiziario e non c'ero | Domani viene l'ufficiale giudiziario a casa mia
+vq_convocazione_polizia: Mi hanno chiamato dalla questura per domani | I carabinieri vogliono parlarmi e non so di che cosa
+vq_bocciatura: Mio figlio è stato bocciato ingiustamente | Vorrei fare ricorso contro la bocciatura
+vq_socio_escluso: I miei soci decidono tutto senza di me | Non mi fanno vedere i conti della società
+vq_come_si_fa_una_causa: Non ho mai fatto una causa, come funziona? | Quali sono i passaggi di un processo?
+vs_spese_famiglia: Mio marito non mi dà un euro per la spesa | Tutto lo stipendio lui se lo tiene e la casa la pago io
+vs_genitore_sparito: Il padre non si è mai interessato al bambino | La madre se n'è andata quando avevano due anni
+vs_ospite_in_casa: Mio cognato doveva restare una settimana ed è qui da un anno | Ho ospitato un'amica e non vuole più uscire | Mio figlio quarantenne non se ne va di casa
+vs_casa_riposo: La casa di riposo vuole i soldi da noi figli | La retta di mia madre è troppo alta | In casa di riposo trattano male mio nonno
+vs_beni_presi: Mio fratello ha svuotato la casa di mamma prima di noi | Sono spariti i gioielli della nonna | Mia cognata si è presa i mobili di papà
+vs_casa_venduta_eredi: Hanno venduto la casa dei nonni e io non ho firmato
+vs_casa_con_abuso: Ho comprato casa e ho scoperto che la mansarda è abusiva
+vs_passaggio_chiuso: Il vicino ha messo un cancello sulla strada che usiamo tutti | Hanno chiuso la stradina per arrivare al mio terreno
+vs_rifiuti_terreno: Mi scaricano immondizia nel campo | Hanno buttato dei frigoriferi sul mio terreno
+vs_incidente_con_feriti: Ho avuto un incidente e l'altro è all'ospedale | Mi hanno tamponato e ho il colpo di frusta | Mio figlio è finito in ospedale dopo uno scontro in moto
+vs_non_letto: Ho firmato senza leggere e adesso mi chiedono soldi | Mi hanno messo fretta e ho firmato tutto
+vs_artigiano_danni: L'idraulico mi ha allagato la casa | L'elettricista ha bruciato il televisore | L'operaio mi ha rotto il lavandino
+vs_cosa_affidata: Ho lasciato l'auto in officina e l'ho ritrovata ammaccata | Il gioielliere mi ha perso l'anello | Il parcheggio custodito mi ha rovinato la macchina
+vs_contratto_mai_chiesto: Mi è arrivata una bolletta di un gestore che non conosco | Mi hanno cambiato gestore della luce senza dirmelo
+vs_disdetta_telefono: Voglio lasciare la compagnia telefonica | Mi chiedono di restituire il modem o pagare
+vs_porta_a_porta: È venuto un signore a casa e mi ha fatto firmare | Mia nonna ha firmato per un materasso da tremila euro
+vs_conto_bloccato: Non riesco più a usare il mio conto | La banca mi ha congelato i soldi
+vs_molestie_lavoro: Il titolare allunga le mani | Un superiore mi manda messaggi spinti
+vs_licenziato_malato: Ero a casa con la polmonite e mi hanno licenziato
+vs_licenziato_messaggio: Mi hanno mandato via con un messaggio | Il capo mi ha detto a voce di non tornare
+vs_lavoro_domenica: Mi fanno lavorare tutte le domeniche | Posso rifiutare di lavorare a Natale?
+vs_clienti_portati_via: Il mio socio se n'è andato e ha portato via i clienti
+vs_aprire_locale: Voglio aprire una pizzeria | Che licenze servono per un bar?
+vs_locale_chiuso: Mi hanno chiuso il bar per dieci giorni | I vigili mi hanno messo i sigilli al negozio
+vs_tari: Pago la tassa sui rifiuti per una casa vuota | La spazzatura non la ritirano e pago lo stesso
+vs_lettera_fisco: Ho ricevuto una lettera dall'Agenzia delle Entrate | Il Fisco mi scrive di un'anomalia
+vs_rate_fisco: Posso pagare a rate i debiti con il Fisco? | Ho saltato una rata della cartella
+vs_reddito_dimenticato: Ho dimenticato di dichiarare un affitto | Non ho messo nel 730 dei lavoretti
+vs_condannato_che_fare: Mi hanno condannato, che cosa posso fare adesso? | La condanna è ingiusta e voglio reagire
+vs_permesso_detenuto: Mio figlio è in carcere e il nonno sta morendo, può venire? | Può uscire dal carcere per il battesimo?
+vs_animale_ucciso: Mi hanno avvelenato il cane | Il vicino prende a calci il mio gatto | Tiene il cane legato sotto il sole
+vs_firma_incapace: Mio padre malato ha firmato un contratto senza capire | Hanno fatto firmare mia nonna che ha l'Alzheimer
+vs_danni_inquilino: L'inquilino mi ha lasciato la casa distrutta | Hanno rotto porte e sanitari e se ne sono andati
+vs_proprietario_prima: Il proprietario rivuole la casa prima della scadenza | Mi dice che la casa serve a suo figlio
+vs_muffa_affitto: La camera dei bambini è piena di muffa e siamo in affitto | Nella casa che affitto ci sono gli scarafaggi
+vs_multe_auto_venduta: Mi arrivano multe di una macchina che non ho più
+vs_eccesso_velocita: Andavo a novanta dove c'era il limite di cinquanta | Ho preso una multa dall'autovelox
+vs_km_truccati: L'auto usata aveva il doppio dei chilometri
+vs_ricatto_video: Una ragazza mi ha registrato in chat e vuole soldi | Mi ricattano con un video
+vs_socio_ruba: Il mio socio prende i soldi dalla cassa | L'amministratore ha fatto sparire i soldi della società
+vs_permesso_scaduto: Il permesso è scaduto da un mese | Ho dimenticato di rinnovare il permesso di soggiorno
+vs_delega_banca: Mia sorella preleva dal conto di papà con la delega | Mio nipote usa il bancomat della nonna
+vs_eredita_estero: Mio zio è morto in Argentina e aveva una casa | Mio padre viveva in Germania e ha lasciato un conto lì
+vs_mantenimento_nero: Dichiara di essere disoccupato ma lavora in nero | Ha la macchina nuova e dice che non può pagare per i figli
+vs_negozio_in_affitto: Il proprietario del negozio non mi rinnova il contratto | Il mio inquilino del capannone non paga
+vs_meccanico_trattiene: Il meccanico non mi ridà l'auto se non pago | Il tappezziere si tiene il mio divano
+vs_preventivo_superato: Mi aveva detto mille euro e ora ne vuole tremila | Il conto del meccanico è il doppio del preventivo
+vs_servizio_sbagliato: La parrucchiera mi ha bruciato i capelli | La lavanderia mi ha rovinato il vestito da sposa | L'estetista mi ha ustionato con il laser
+vs_corso_ingannevole: Ho pagato un corso che doveva darmi un lavoro | Il master che ho fatto non è riconosciuto
+vs_viaggio_annullato: L'agenzia ha annullato la crociera | Hanno cancellato il viaggio di nozze
+vs_prestito_mai_chiesto: Mi chiedono rate di un prestito che non ho fatto | Risulta un finanziamento a mio nome mai chiesto
+vs_investimenti_banca: In banca mi hanno fatto comprare azioni che non valgono più niente | Ho perso i risparmi con un fondo consigliato dalla banca
+vs_chiamate_recupero: Mi chiamano in ufficio per un debito vecchio | Una società di recupero crediti mi tormenta | Minacciano di venire a casa per un debito
+vs_prodotto_pericoloso: Il frullatore è esploso e mi ha ferito | La batteria del telefono ha preso fuoco | Una crema mi ha ustionato il viso
+vs_caduta_autobus: L'autobus ha frenato e sono caduta | Le porte del treno mi hanno schiacciato la mano
+vs_incendio_auto: Mi hanno bruciato la macchina di notte
+vs_dimissioni_ripensate: Mi sono dimesso d'impulso e vorrei tornare indietro
+vs_morte_lavoro: Mio marito è morto in cantiere | Mio figlio è caduto dal tetto mentre lavorava ed è morto
+vs_comprato_rubato: La bici che ho comprato era rubata e me l'hanno tolta
+vs_figlio_ruba: Mio figlio ha rubato in un negozio | Mia figlia minorenne è stata portata in caserma
+vs_accusa_falsa: Mi accusano di una cosa che non ho mai fatto | La mia ex ha inventato tutto contro di me
+vs_auto_rimossa: Mi hanno portato via l'auto con il carro attrezzi
+vs_guida_droga: Mi hanno trovato positivo alla cannabis mentre guidavo
+vs_targa_clonata: Mi arrivano multe da una città dove non sono mai stata
+vs_sostegno_scuola: Mio figlio autistico ha solo quattro ore di sostegno | La scuola non ha l'insegnante per mia figlia disabile
+vs_pensione_sbagliata: La pensione che prendo è più bassa del previsto | Nell'estratto conto mancano degli anni di lavoro
+vs_pignoramento_auto: Mi hanno pignorato la macchina | Possono portarmi via l'auto per un debito?
+vs_nato_in_italia: Sono nato in Italia ma i miei genitori sono albanesi | Compio diciotto anni e vorrei la cittadinanza
+vs_visto_turistico: Sono venuta con il visto per turismo e vorrei restare | La mia fidanzata è qui come turista e il visto finisce
+vs_carta_soggiorno: Sono in Italia da otto anni, posso avere il permesso senza scadenza?
+vs_sequestro_subito: La polizia mi ha preso il telefono e non me lo ridà | Mi hanno portato via i computer dell'ufficio
+imm_permesso_espulsione: Mi è arrivato un foglio che dice di lasciare l'Italia | Mio cugino è in un centro e lo vogliono rimandare a casa | Non ho documenti e ho paura che mi mandino via | Hanno respinto il mio amico in aeroporto
+impugnazione_licenziamento: Mi hanno licenziato senza motivo dopo dodici anni | L'azienda mi ha dato la lettera e dice che c'è crisi, ma ha assunto un altro
+fam_mantenimento_non_pagato: Sono cinque mesi che non versa niente per i bambini | Il padre dei miei figli non paga da un anno | Mi dà cento euro ogni tanto invece dell'assegno
+risc_cartella_ricevuta: Mi è arrivata una cartella esattoriale | L'Agenzia della riscossione mi chiede novemila euro
+rc_sinistro: Mi hanno tamponato al semaforo | Un'auto è uscita dal parcheggio e mi ha preso | L'altro dice che la colpa è mia ma io avevo la precedenza
+rc_danni_animali: Il cane del vicino mi ha morso | Un cane senza guinzaglio ha aggredito il mio | Mio figlio è stato morso al parco | Il mio cane ha graffiato una bambina
+rc_responsabilita_sanitaria: Mia madre ha preso un'infezione in ospedale | Mio marito è morto dopo un'operazione semplice | Hanno sbagliato la diagnosi e la malattia è andata avanti
+con_annullamento: Mi hanno fatto firmare con l'inganno | Ho firmato credendo che fosse un'altra cosa
+soc_recesso_socio: Voglio uscire dalla società e avere la mia parte | Il mio socio non mi liquida la quota
+dr_revoca_amministratore: L'amministratore di condominio non rende conto a nessuno | Vogliamo cambiare amministratore ma non convoca l'assemblea
+proc_patrocinio_stato: Non ho soldi per l'avvocato | Guadagno poco, posso avere l'avvocato gratis? | Chi mi paga l'avvocato se sono disoccupato?
+loc_disdetta: Voglio lasciare la casa in affitto, quanto prima devo dirlo? | Devo mandare una lettera per finire l'affitto?
+modifica_condizioni: Voglio cambiare gli accordi del divorzio | Ho perso il lavoro e non posso più versare quella somma

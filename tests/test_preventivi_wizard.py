@@ -342,9 +342,9 @@ def test_wizard_calcola_compenso_unico_e_fasi_rispettano_complessita(tmp_path):
     _crea_admin(app)
 
     expected_unico = {
-        "bassa": ("minimo", 685.0),
-        "media": ("base", 1370.0),
-        "alta": ("massimo", 2055.0),
+        "bassa": ("minimo", 283.5),
+        "media": ("base", 567.0),
+        "alta": ("massimo", 850.5),
     }
     expected_fasi = {
         "bassa": ("minimo", 1698.5),

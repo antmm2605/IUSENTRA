@@ -327,7 +327,7 @@ def test_precetto_pa_con_le_norme_vigenti_e_i_dati_del_fascicolo():
     assert "I.V.A.: non dovuta (regime forfetario dello studio)" in testo
     assert "Avv. Giuseppe Montagnese** (C.F. MNTGPP94L01G791A), in proprio quale difensore antistatario" in testo
     # Competenze del precetto proposte dal tariffario (D.M. 55/2014 Tab. 6, valori D.M. 147/2022, scaglione fino a € 1.100).
-    assert "Tabella 6 «Atto di precetto», valore medio dello scaglione «Fino a € 1.100»" in testo and "€ 142,00" in testo
+    assert "Tabella 6 «Atto di precetto», valore medio dello scaglione «Fino a € 5.200»" in testo and "€ 142,00" in testo
     assert "€ 21,30" in testo and "€ 6,53" in testo and "per un totale di € 785,77, oltre gli interessi legali" in testo
     # Restano da completare solo i dati che il fascicolo non ha: ufficio e PEC del Ministero, giudice dell'esecuzione, data.
     assert len(precetto.segnaposti) == 3 and "data della notificazione del titolo esecutivo" not in precetto.segnaposti

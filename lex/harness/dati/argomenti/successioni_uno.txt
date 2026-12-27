@@ -1,0 +1,96 @@
+# Eredità, primo lotto (26/12/2026).
+@ ar_convivente_eredita | successioni | convivente non sposato e eredità
++ Chi convive senza essere sposato o unito civilmente non eredita per legge: serve un testamento. {cc:565 Nella successione legittima l'eredità si devolve al coniuge, ai} {cc:565 ai collaterali, agli altri parenti e allo Stato}
++ Può però restare nella casa del compagno morto per due anni, o per il tempo della convivenza se è più lungo, fino a cinque anni. {l76:1 ha diritto di continuare ad abitare nella stessa per due anni o per un periodo pari alla convivenza se superiore a due anni e comunque non oltre i cinque anni}
+> Con un testamento si può lasciare al convivente la parte che non spetta a figli e genitori. In alternativa si può pensare a una polizza vita.
+? anni di convivenza; casa intestata a chi; figli
+~ Il mio compagno è morto e non eravamo sposati | I figli di lui vogliono mandarmi via di casa | Convivo da vent'anni, se muoio lei prende qualcosa? | Non siamo sposati, come le lascio la casa? | La mia compagna è morta e i suoi genitori vogliono tutto | Ho diritto alla pensione del mio convivente morto? | Abbiamo una casa a metà ma non siamo sposati | Quanto posso restare nella casa del mio compagno defunto?
+@ ar_coniuge_casa | successioni | casa familiare al marito o alla moglie che resta
++ Il coniuge che resta può abitare per tutta la vita nella casa familiare e usare i mobili, se erano del morto o di tutti e due. {cc:540 Al coniuge, anche quando concorra con altri chiamati, sono riservati i diritti di abitazione sulla casa adibita a residenza} {cc:540 e di uso sui mobili che la corredano, se di proprietà del defunto o comuni}
+> I figli non possono chiedergli un affitto né venderla libera. Il diritto resta anche se si risposa.
+? proprietà della casa; residenza della coppia; altri eredi
+~ È morto mio marito e i figli vogliono vendere la casa dove abito | Mia madre può restare nella casa di papà? | I figli del primo matrimonio mi chiedono l'affitto | La moglie di mio padre non esce dalla casa ereditata | Posso restare in casa anche se eredito solo un terzo? | Se mi risposo perdo il diritto sulla casa di mio marito? | Mio suocero vuole la casa dove vivevo con suo figlio | La casa era di mio marito e di suo fratello, ci posso restare?
+@ ar_separato_eredita | successioni | eredità fra marito e moglie separati o divorziati
++ Il coniuge separato eredita come gli altri, se la separazione non gli è stata addebitata. {cc:585 Il coniuge cui non è stata addebitata la separazione con sentenza passata in giudicato ha gli stessi diritti successori del coniuge non separato}
++ Con il divorzio non si eredita più; chi riceveva l'assegno e ha bisogno può chiedere un assegno a carico dell'eredità. {l898:9bis può attribuire un assegno periodico a carico dell'eredità tenendo conto dell'importo di quelle somme, della entità del bisogno}
+> Per la pensione di reversibilità le regole sono altre: chi è divorziato e ha l'assegno può averne una parte.
+? sentenza di separazione o divorzio; addebito; assegno
+~ Siamo separati ma non divorziati, eredito da lui? | L'ex moglie di mio padre pretende l'eredità | Mio marito è morto mentre ci stavamo separando | Dopo il divorzio ho diritto a qualcosa se muore? | Mi sono separato, la mia ex può prendere la casa se muoio? | Ricevevo l'assegno di divorzio e lui è morto | La separazione è stata per colpa mia, perdo l'eredità? | Voglio che la mia ex non prenda niente
+@ ar_minore_erede | successioni | bambino che eredita
++ Per un minore si può accettare l'eredità solo con l'inventario, così non rischia i debiti. {cc:471 Non si possono accettare le eredità devolute ai minori e agli interdetti, se non col beneficio d'inventario}
++ Serve il permesso del giudice tutelare per accettare, rinunciare o vendere. {cc:320 accettare o rinunziare ad eredità o legati}
+> Se c'è un interesse diverso fra il bambino e il genitore, il giudice nomina un curatore. I soldi vanno su un conto a suo nome.
+? età; beni e debiti; genitore che resta
+~ È morto mio marito e mio figlio di sei anni eredita | Come accetto l'eredità per i miei bambini? | Mio nipote minorenne ha ereditato una casa | Devo rinunciare all'eredità anche per i figli piccoli? | Serve il giudice per vendere la casa del bambino? | Mia figlia ha ereditato i debiti del padre | I soldi dell'eredità del minore chi li gestisce? | Il nonno ha lasciato tutto al nipotino
+@ ar_badante_testamento | successioni | testamento a favore della badante o di un estraneo
++ Il testamento si può annullare se chi l'ha fatto non era capace di intendere quando lo ha scritto. {cc:591 si provi essere stati, per qualsiasi causa, anche transitoria, incapaci di intendere e di volere nel momento in cui fecero testamento}
++ Si può annullare anche se è frutto di inganno o violenza: ci sono cinque anni. {cc:624 può essere impugnata da chiunque vi abbia interesse quando è l'effetto di errore, di violenza o di dolo}
++ Figli e coniuge possono comunque chiedere la loro parte minima. {cc:536 Le persone a favore delle quali la legge riserva una quota di eredità o altri diritti nella successione sono: il coniuge}
+> Recupera subito la cartella clinica e i nomi dei medici: la capacità si prova con le carte di quei giorni.
+? testamento; cartelle cliniche; data; chi viveva con il defunto
+~ Mia zia ha lasciato tutto alla badante | La badante ha fatto firmare il testamento a papà malato | Mio nonno aveva la demenza e ha cambiato testamento | Un vicino ha ereditato la casa di mia madre | Il testamento è stato fatto un mese prima di morire in ospedale | Mio padre non capiva più niente quando ha firmato | L'infermiera è nel testamento di mia nonna | Come si dimostra che non era lucido?
+@ ar_testamento_falso | successioni | testamento che sembra falso
++ Il testamento a mano deve essere scritto tutto, datato e firmato da chi lo fa; se manca la mano o la firma è nullo. {cc:602 Il testamento olografo deve essere scritto per intero, datato e sottoscritto di mano del testatore} {cc:606 Il testamento è nullo quando manca l'autografia o la sottoscrizione}
++ Falsificarlo è reato. {cp:491 testamento olografo}
+> Raccogli lettere e firme certe del defunto per il confronto: decide un perito calligrafo nominato dal giudice.
+? copia del testamento; scritti certi; chi lo ha trovato
+~ La firma sul testamento non è di mio padre | Il testamento è scritto al computer | Mia sorella ha tirato fuori un testamento dopo due anni | Secondo me l'ha scritto mio cugino | Il testamento non ha la data | La calligrafia non sembra quella della nonna | Come si fa la perizia su un testamento? | Il testamento è una fotocopia, vale?
+@ ar_erede_introvabile | successioni | erede che non si trova o non decide
++ Chi ha interesse può chiedere al giudice di fissare un termine all'erede che non decide: se non risponde perde il diritto di accettare. {cc:481 può chiedere che l'autorità giudiziaria fissi un termine entro il quale il chiamato} {cc:481 se accetta o rinunzia all'eredità} {cc:481 Trascorso questo termine senza che abbia fatto la dichiarazione, il chiamato perde il diritto di accettare}
++ Se nessuno accetta e nessuno ha i beni, il tribunale nomina un curatore. {cc:528 nomina un curatore dell'eredità}
+> Il diritto di accettare dura dieci anni: senza questa richiesta si può restare fermi a lungo.
+? nomi degli eredi; ultimo indirizzo; beni bloccati
+~ Mio fratello vive in Argentina e non risponde | Un erede è sparito da anni | Mia cugina non dice se accetta o rinuncia | Non riusciamo a vendere perché manca la firma di un erede | Come si cerca un erede che nessuno trova? | Il condominio ha un appartamento di un morto senza eredi | Chi paga le spese se nessuno accetta l'eredità? | Aspettiamo da cinque anni che lui decida
+@ ar_erede_ha_pagato | successioni | un erede ha pagato spese o debiti anche per gli altri
++ I debiti si dividono fra gli eredi secondo le quote. {cc:752 I coeredi contribuiscono tra loro al pagamento dei debiti e pesi ereditari in proporzione delle loro quote ereditarie}
++ Chi ha pagato di più può chiedere agli altri la loro parte. {cc:754 può ripetere dagli altri coeredi soltanto la parte per cui essi devono contribuire}
+> Tieni le ricevute intestate e avvisa gli altri per iscritto prima delle spese grosse.
+? ricevute; quote; accordi fra eredi
+~ Ho pagato io le tasse di successione per tutti | I miei fratelli non mi ridanno i soldi del funerale | Pago da solo l'IMU della casa ereditata | Ho saldato il debito di papà e gli altri non partecipano | La banca ha chiesto tutto a me | Ho rifatto il tetto della casa ereditata a mie spese | Devo pagare anche la parte di mia sorella? | Il condominio chiede solo a me gli arretrati della casa della mamma
+@ ar_genitore_assistito | successioni | figlio che ha assistito il genitore e vuole di più
++ La legge non dà una quota più grande a chi ha assistito il genitore: i figli ereditano in parti uguali. {cc:566 Al padre ed alla madre succedono i figli, in parti uguali}
++ Il genitore può però lasciare di più con il testamento, dentro la parte di cui può disporre, o fare un contratto di mantenimento finché è in vita. {cc:556 si forma una massa di tutti i beni che appartenevano al defunto}
+> Per il lavoro fatto si può chiedere un compenso solo se c'era un accordo o una perdita provata. Meglio mettere tutto per iscritto prima.
+? testamento; spese sostenute; accordi scritti
+~ Ho curato mia madre per dieci anni e i miei fratelli niente | Mi sono licenziata per assistere papà, mi spetta di più? | I miei fratelli vogliono la stessa parte ma ho fatto tutto io | Posso chiedere un compenso agli altri eredi per l'assistenza? | Mio padre vuole lasciarmi la casa perché lo aiuto | Mia sorella non è mai venuta e ora vuole metà | Come faccio a farmi riconoscere le spese per mia mamma? | Mamma mi aveva promesso la casa in cambio delle cure
+@ ar_donazione_casa_vendere | successioni | comprare o vendere una casa ricevuta in donazione
++ Una donazione può essere ridotta se toglie ai figli o al coniuge la loro parte minima. {cc:555 Le donazioni, il cui valore eccede la quota della quale il defunto poteva disporre, sono soggette a riduzione fino alla quota medesima}
++ Dal dicembre 2025, però, chi ha comprato la casa da chi l'aveva avuta in dono è protetto: gli eredi possono chiedere solo soldi a chi l'aveva ricevuta. {cc:563 non pregiudica i terzi ai quali il donatario ha alienato gli immobili donati}
+> Per le donazioni più vecchie ci sono regole di passaggio: fai controllare al notaio la data e se qualcuno si è opposto. Se la banca rifiuta il mutuo, mostra allo sportello la nuova regola.
+? atto di donazione e data; donante vivo o morto; altri figli
+~ La casa che voglio comprare viene da una donazione | La banca non dà il mutuo perché la casa è donata | Ho ricevuto la casa da mio padre e non riesco a venderla | È rischioso comprare un immobile donato? | Mio fratello può riprendersi la casa che mi hanno donato? | I miei mi hanno donato la casa, posso venderla? | Il notaio dice che c'è una provenienza donativa | Quanti anni devono passare da una donazione?
+@ ar_polizza_vita_eredi | successioni | polizza vita e chi prende i soldi
++ I soldi della polizza vanno alla persona indicata e non entrano nell'eredità. {cc:1920 Per effetto della designazione il terzo acquista un diritto proprio ai vantaggi dell'assicurazione}
++ Gli altri eredi possono contestare solo i premi pagati, se hanno toccato la loro parte minima. {cc:1923 Sono salve, rispetto ai premi pagati, le disposizioni relative alla revocazione degli atti compiuti in pregiudizio dei creditori e quelle relative alla collazione, all'imputazione e alla riduzione delle donazioni}
+> Il diritto si prescrive in dieci anni. Se non sai se c'era una polizza, chiedi gratis la ricerca all'associazione delle assicurazioni.
+? polizza; beneficiario; premi pagati; data della morte
+~ Mio padre aveva una polizza vita intestata alla compagna | L'assicurazione non paga la polizza di mia madre morta | Chi prende i soldi se nella polizza c'è scritto eredi legittimi? | Come scopro se mio nonno aveva un'assicurazione sulla vita? | Ho rinunciato all'eredità, posso prendere la polizza? | La polizza va divisa con i fratelli? | Sono passati anni e non abbiamo chiesto la polizza | Dicono che mio marito aveva nascosto una malattia e non pagano
+@ ar_successione_ritardo | successioni | dichiarazione di successione presentata in ritardo
++ La dichiarazione va presentata entro dodici mesi dalla morte. {dlgs346:31 entro dodici mesi dalla data di apertura della successione}
++ Chi è in ritardo può mettersi in regola pagando una sanzione ridotta. {dlgs472:13 La sanzione è ridotta}
+> Senza dichiarazione la banca non sblocca il conto e la casa non si può vendere. Per i conti piccoli e senza immobili, coniuge e figli a volte non devono farla.
+? data della morte; beni; parentela
+~ Non abbiamo mai fatto la successione di mio nonno | Sono passati tre anni dalla morte di mamma e non abbiamo dichiarato niente | La casa è ancora intestata a mio bisnonno | Quanto costa fare la successione in ritardo? | La banca vuole la successione per sbloccare il conto | Ho dimenticato un terreno nella dichiarazione di successione | Serve la successione se c'è solo un conto corrente? | Mio padre è morto due anni fa e l'IMU arriva a suo nome
+@ ar_animali_testamento | successioni | lasciare qualcosa con una condizione o un obbligo
++ Nel testamento si può mettere un obbligo per chi eredita, per esempio curare un animale o una persona, e il giudice può farlo rispettare. {cc:647 Tanto all'istituzione di erede quanto al legato può essere apposto un onere} {cc:648 Per l'adempimento dell'onere può agire qualsiasi interessato}
++ Non valgono invece le condizioni impossibili o contro la legge, come vietare di sposarsi. {cc:634 si considerano non apposte le condizioni impossibili e quelle contrarie a norme imperative, all'ordine pubblico o al buon costume} {cc:636 È illecita la condizione che impedisce le prime nozze o le ulteriori}
+> Non si può lasciare un'eredità direttamente a un animale: si lascia a una persona o a un ente con l'obbligo di occuparsene.
+? desideri; persona di fiducia; beni
+~ Voglio lasciare i soldi per chi curerà il mio cane | Posso lasciare la casa a mio nipote solo se si laurea? | Mio padre ha scritto che eredito se non mi sposo | Vorrei obbligare i figli a non vendere la casa | Il testamento dice che devo occuparmi di mia zia | Posso lasciare tutto al mio gatto? | Chi controlla che gli eredi rispettino le mie volontà? | Mi hanno lasciato un'eredità con un obbligo che non posso rispettare
+@ ar_azienda_ai_figli | successioni | passare l'azienda a un figlio
++ Con il patto di famiglia si può dare l'azienda a un figlio subito, con l'accordo di tutti. {cc:768bis l'imprenditore trasferisce, in tutto o in parte, l'azienda} {cc:768quater Al contratto devono partecipare anche il coniuge e tutti coloro che sarebbero legittimari}
++ Gli altri figli vanno pagati con una somma pari alla loro parte, a meno che rinuncino. {cc:768quater devono liquidare gli altri partecipanti al contratto, ove questi non vi rinunzino in tutto o in parte, con il pagamento di una somma corrispondente al valore delle quote}
+> Serve l'atto del notaio. Fatto bene, evita che dopo la morte qualcuno rimetta in discussione l'azienda.
+? valore dell'azienda; figli e coniuge; chi ci lavora
+~ Voglio lasciare la ditta al figlio che lavora con me | Come passo il negozio a mia figlia senza litigi? | Ho tre figli ma solo uno segue l'azienda | Mio padre vuole dare le quote della società a mio fratello | Cos'è un patto di famiglia? | Se dono l'azienda a un figlio gli altri possono protestare? | Vado in pensione e lascio l'officina a mio nipote | Quanto devo dare agli altri figli se l'azienda va a uno solo?
+@ ar_tomba_famiglia | successioni | tomba di famiglia e posto al cimitero
++ Il diritto sulla tomba dipende da chi l'ha fondata e dalla concessione del Comune: può essere di famiglia o passare agli eredi. {cc:824 cimiteri}
+> Chiedi al Comune copia della concessione e guarda la durata: molte scadono e vanno rinnovate. Per spostare una salma serve l'accordo dei parenti più stretti.
+? concessione; chi l'ha pagata; parentela
+~ Mio cugino non vuole che mio padre sia sepolto nella tomba di famiglia | Chi ha diritto a un posto nella cappella? | Il Comune dice che la concessione del loculo è scaduta | Vogliono spostare i resti di mia madre senza chiedermelo | Chi paga la manutenzione della tomba? | La seconda moglie vuole seppellire papà altrove | Posso vendere un loculo? | Mio fratello ha cambiato la lapide senza dirmelo
+@ ar_erede_password | successioni | telefono, foto e account di una persona morta
++ I parenti possono chiedere di accedere ai dati del defunto se hanno ragioni familiari o un interesse proprio. {privacy:2terdecies possono essere esercitati da chi ha un interesse proprio, o agisce a tutela dell'interessato, in qualità di suo mandatario, o per ragioni familiari meritevoli di protezione}
++ Non si può se il defunto lo aveva vietato per iscritto. {privacy:2terdecies l'interessato lo ha espressamente vietato con dichiarazione scritta}
+> Scrivi al fornitore con certificato di morte e prova della parentela; se rifiuta, i tribunali hanno più volte ordinato di dare foto e messaggi ai genitori.
+? account e fornitore; certificato di morte; motivo
+~ Mio figlio è morto e vorrei le foto del suo telefono | Come chiudo il profilo Facebook di mio padre morto? | Non conosco il codice del cellulare di mio marito defunto | Apple non mi dà l'accesso all'account di mia moglie | Mia madre aveva dei bitcoin e non sappiamo la password | Posso leggere le mail di mio fratello morto? | Continuano ad arrivare abbonamenti a nome del defunto | A chi vanno i soldi del conto PayPal di chi è morto?

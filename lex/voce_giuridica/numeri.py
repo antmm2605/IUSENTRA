@@ -6,6 +6,7 @@ del parlato («articolo duemila cinquantuno» → «art. 2051»). Nessuna dipend
 """
 from __future__ import annotations
 
+import re
 import unicodedata
 
 _UNITA = ("zero uno due tre quattro cinque sei sette otto nove dieci undici dodici tredici quattordici quindici "
@@ -69,8 +70,30 @@ def cifre(testo: str) -> str:
 
 
 def ordinale(n: int, femminile: bool = False) -> str:
-    parola = ORDINALI.get(n) or in_lettere(n)
-    return parola[:-1] + "a" if femminile and n in ORDINALI else parola
+    """«terzo», «ventitreesimo», «quarantunesima»; oltre mille resta il numero semplice."""
+    parola = ORDINALI.get(n)
+    if parola is None:
+        if not 0 < n <= 1000:
+            return in_lettere(n)
+        base = _accento_tolto(in_lettere(n))
+        parola = (base if base.endswith(("tre", "sei")) else base[:-1]) + "esimo"
+    return parola[:-1] + "a" if femminile else parola
+
+
+def _accento_tolto(parola: str) -> str:
+    return parola.replace("é", "e")
+
+
+_VALORI_ROMANI = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100}
+_SCRITTURA_ROMANA = re.compile(r"C{0,3}(?:XC|XL|L?X{0,3})(?:IX|IV|V?I{0,3})")
+
+
+def da_romano(romano: str) -> int | None:
+    """Valore di un numero romano scritto correttamente, da I a CCCXCIX; None per ogni altro gruppo di lettere."""
+    if not romano or not _SCRITTURA_ROMANA.fullmatch(romano):
+        return None
+    valori = [_VALORI_ROMANI[c] for c in romano]
+    return sum(-v if i + 1 < len(valori) and v < valori[i + 1] else v for i, v in enumerate(valori))
 
 
 def _piano(parola: str) -> str:

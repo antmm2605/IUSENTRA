@@ -25,6 +25,7 @@ def _stato_pulito(monkeypatch, tmp_path):
     monkeypatch.setattr(motori, "_lento", {})
     monkeypatch.setattr(motori, "_scheda_vista", {})
     monkeypatch.setattr(motori, "_preparato_alle", {})
+    monkeypatch.setattr(motori, "prepara_significati", lambda: None)  # si prova in test_lex_harness_in_chiamata
     monkeypatch.setattr(motori, "_in_corso", set())
     monkeypatch.setenv("PCT_LEX_PC_PRIVATO", "0")
     monkeypatch.delenv("PCT_LEX_VOCE_SOLO_PC", raising=False)

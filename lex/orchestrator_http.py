@@ -104,6 +104,10 @@ def _harness_http_payload(question: str, *, attachments, data: dict[str, Any], p
 
     if attachments or _manual_free_web_enabled(data) or not clean_spaces(question):
         return None
+    from .harness.http import payload_del_dizionario
+
+    if certa := payload_del_dizionario(question):
+        return certa
     from .consultazione_pratica import scheda_http_payload
 
     if scheda := scheda_http_payload(question, data):
@@ -1596,6 +1600,13 @@ def _harness_http_payload(question: str, *, attachments, data: dict[str, Any], p
     return payload
 
 
+def _non_capita_in_chiamata(question: str, data: dict[str, Any], attachments) -> dict[str, Any] | None:
+    """Al telefono una frase sentita male si chiede di ripeterla, invece di cercare per un minuto (27/12/2026)."""
+    from .harness.in_chiamata import payload_non_capita
+
+    return None if attachments else payload_non_capita(question, fascicolo=clean_spaces(data.get("fascicolo_id")))
+
+
 def _richiesta_di_redazione(question: str) -> bool:
     """La domanda chiede di preparare un atto (anche quando l'harness chiede prima di scegliere lo strumento)."""
     try:
@@ -1864,6 +1875,8 @@ def build_context_response(
                                               question=current_user_message, attachments=attachments)
     if structured is not None:
         return structured, 200
+    if franca := _non_capita_in_chiamata(current_user_message, data, attachments):
+        return franca, 200
 
     routing = orchestrator.dependencies.resolve_social_and_operational_intent(
         current_user_message,
@@ -2323,6 +2336,8 @@ def chat_response(
                                               question=current_user_message, attachments=attachments)
     if structured is not None:
         return _structured_query_stream(structured)
+    if franca := _non_capita_in_chiamata(current_user_message, data, attachments):
+        return _structured_query_stream(franca)
     routing = orchestrator.dependencies.resolve_social_and_operational_intent(
         current_user_message,
         previous_user_text=previous_user_text,

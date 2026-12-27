@@ -10,17 +10,17 @@ import re
 
 from lex.voce_giuridica import dizionario
 
-_CONTRO_BARRA = re.compile(r"(?<=[\wÀ-ÿ.)])\s*\b[cC]\s?/\s?(?=[A-ZÀ-Ý])")
+_CONTRO_BARRA = re.compile(r"(?<=[\wÀ-ÿ.)])\s{0,4}\b[cC]\s?/\s?(?=[A-ZÀ-Ý])")
 _INIZIALE_CONTRO = re.compile(r"(?<=\b[A-ZÀ-Ý]\.) (?:c\.|vs\.?) (?=[A-ZÀ-Ý])")
 _C_SENZA_PUNTO = re.compile(r"(\b[A-ZÀ-Ý][\wÀ-ÿ'’]+) c (?=[A-ZÀ-Ý][a-zà-ÿ])")
 _NOME = r"[A-ZÀ-Ý][\wÀ-ÿ'’.]*(?: [A-ZÀ-Ý][\wÀ-ÿ'’.]*){0,4}"
 _CAUSA_CON_BARRA = re.compile(
-    r"\b((?i:caus[ae]|giudizi[oi]|procediment[oi]|procedura|lite|vertenza|controversia|separazione|divorzio|pratica|fascicolo)\s+"
+    r"\b((?i:caus[ae]|giudizi[oi]|procediment[oi]|procedura|lite|vertenza|controversia|separazione|divorzio|pratica|fascicolo)\s{1,4}"
     + _NOME + r")\s?/\s?(?=[A-ZÀ-Ý])")
 # Titoli dei registri di cancelleria: «ROSSI MARIO+ 1 / MINISTERO…+ 2» è attore e altri contro convenuto e altri.
-_REGISTRO = re.compile(r"(\+\s?\d{1,3})\s*(?:/\s*)+(?=[A-ZÀ-Ý])")
-_SOLO_CONVENUTO = re.compile(r"^\s*(?:/\s*)+(?=[A-ZÀ-Ý])")
-_ALTRE_PARTI = re.compile(r"(?<=[\wÀ-ÿ.])\s*\+\s?(\d{1,3})(?=\s*(?:$|[/),;–-]|contro\b|c\.|[cC]/|vs\b))")
+_REGISTRO = re.compile(r"(\+\s?\d{1,3})\s{0,4}(?:/\s{0,4}){1,4}(?=[A-ZÀ-Ý])")
+_SOLO_CONVENUTO = re.compile(r"^\s{0,4}(?:/\s{0,4}){1,4}(?=[A-ZÀ-Ý])")
+_ALTRE_PARTI = re.compile(r"(?<=[\wÀ-ÿ.])\s{0,4}\+\s?(\d{1,3})(?=\s{0,4}(?:$|[/),;–-]|contro\b|c\.|[cC]/|vs\b))")
 _IN_PERSONA = re.compile(r"(?<=[A-Z]\.) IN (?=P\.|PERS)")
 _BARRA_FRA_NOMI = re.compile(r"(?<=[A-Za-zÀ-ÿ]) / (?=[A-ZÀ-Ý])|(?<=[a-zà-ÿ])/(?=[A-ZÀ-Ý][a-zà-ÿ])")
 _PER_CONOSCENZA = re.compile(r"(?<![\w.])[pP]\.\s?c\.(?=\s*:?\s+(?:all?[’']?\b|agli\b|alla\b|Avv|Dott|Spett|Ill|Egr|Gent|Sig))")

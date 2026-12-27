@@ -106,6 +106,7 @@ def prepara() -> None:
     """All'inizio del turno: carica in sottofondo il modello della voce se serve (vedi ``lex_voce_motore``)."""
     if attivo():
         motori.prepara()
+        motori.prepara_significati()
 
 
 def _attesa() -> float:

@@ -233,6 +233,31 @@ def _prepara_pc(dati) -> None:
         _prepara_motore(motore)
 
 
+def _legge_una_parola() -> None:
+    from lex.harness import vicini
+
+    try:
+        vicini.embed(["pronto"], timeout=20.0)
+    except Exception as exc:  # senza, decidono le regole
+        _log.info("Riconoscimento del significato non pronto (%s)", type(exc).__name__)
+
+
+def prepara_significati() -> None:
+    """Il modello che riconosce l'argomento, piccolo, pronto prima della domanda: da scarico costa oltre un secondo."""
+    if _tocca("significati"):
+        _in_sottofondo(_legge_una_parola, "significati")
+
+
+def _tocca(chiave: str) -> bool:
+    """True al più ogni 30 s per la stessa preparazione."""
+    with _blocco:
+        adesso = time.monotonic()
+        if adesso - _preparato_alle.get(chiave, -1e9) < 30:
+            return False
+        _preparato_alle[chiave] = adesso
+        return True
+
+
 def prepara() -> None:
     """All'inizio di ogni turno, senza far aspettare l'avvocato: se il motore con scheda grafica ha il modello della voce
     scarico, lo carica in sottofondo (al più ogni 30 s per motore). Le verifiche di rete girano tutte nel thread."""
@@ -242,11 +267,8 @@ def prepara() -> None:
     if dati is None and (_acceso("PCT_LEX_VOCE_SOLO_PC") or _scheda_dichiarata() is False):
         return
     base = dati[0] if dati is not None else _indirizzo()
-    with _blocco:
-        adesso = time.monotonic()
-        if adesso - _preparato_alle.get(base, -1e9) < 30:
-            return
-        _preparato_alle[base] = adesso
+    if not _tocca(base):
+        return
     if dati is not None:
         _in_sottofondo(_prepara_pc, base, dati)
     else:

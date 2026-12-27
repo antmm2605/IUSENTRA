@@ -8,6 +8,12 @@ import pytest
 from web.services import lex_colloquio_studio as studio
 
 
+@pytest.fixture(autouse=True)
+def _senza_fascicoli(monkeypatch):
+    """Qui si provano orari e raggruppamenti: chi è il cliente si prova in test_lex_colloquio_udienza_cliente."""
+    monkeypatch.setattr(studio.db, "allowed", lambda permesso: permesso != "fascicoli.leggi")
+
+
 @pytest.mark.parametrize("hour,minute", [(9, 30), (0, 0)])
 @pytest.mark.parametrize("question", [
     "quali sono i termini per note sostitutive",

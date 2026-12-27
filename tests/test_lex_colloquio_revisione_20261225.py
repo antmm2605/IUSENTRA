@@ -167,6 +167,12 @@ def test_congedo_sentito_con_ad_resta_un_congedo(chiamata, senza_modello, frase)
     assert risposta["text"].startswith(("A dopo", "A domani")) and risposta.get("pause_voice") is True
 
 
+@pytest.mark.parametrize("frase", ["Grazie, lei.", "Grazie, Lexa.", "Grazie mille, Alexa."])
+def test_grazie_col_nome_sentito_male_resta_un_ringraziamento(chiamata, senza_modello, frase):
+    """Telefonata del 27/12/2026: «Grazie Lex» detto sopra la voce, sentito «Grazie, lei.», riapriva l'agenda."""
+    assert chiamata.dico(frase)["text"].startswith("È un piacere")
+
+
 @pytest.mark.parametrize("frase", ["Buon pomeriggio.", "Buon pomeriggio Lex.", "Buongiorno Lex."])
 def test_un_saluto_di_apertura_non_chiude_la_chiamata(chiamata, senza_modello, frase):
     risposta = chiamata.dico(frase)

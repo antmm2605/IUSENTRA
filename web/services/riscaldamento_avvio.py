@@ -104,6 +104,13 @@ def _importa_moduli() -> None:
         time.sleep(0)
 
 
+def _parlato() -> None:
+    """Vocabolario, argomenti e pesi con cui Lex capisce una domanda detta a voce."""
+    from lex.harness.preparazione import prepara
+
+    prepara()
+
+
 def _intelligenza_legale() -> None:
     from web.helpers import get_legal_intelligence
 
@@ -167,6 +174,7 @@ def riscalda(app: Any = None, *, passi_studio: Iterable[tuple[str, Callable[[], 
     _STATO.update(stato="in_corso", tempi=tempi)
     completo = passo("moduli", _importa_moduli)
     if completo and app is not None and hasattr(app, "test_request_context"):
+        completo = passo("parlato", _parlato)
         try:
             studi = _studi(app)
         except Exception:

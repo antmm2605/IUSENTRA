@@ -30,7 +30,8 @@ def agenda(monkeypatch):
                                id_fascicolo="", luogo="Studio")
     scadenza = SimpleNamespace(titolo="Deposito memoria — notifica ricevuta: sentenza", perentorio=True,
                                id_fascicolo="F1")
-    monkeypatch.setattr(studio.db, "case_by_id", lambda cid: SimpleNamespace(id=cid, titolo="Rossi contro Bianchi"))
+    monkeypatch.setattr(studio.db, "case_by_id", lambda cid: SimpleNamespace(
+        id=cid, titolo="Rossi contro Bianchi", nome_cliente="Mario Rossi", controparte="Bianchi S.r.l."))
     monkeypatch.setattr(studio.db, "allowed", lambda *_: True)
     monkeypatch.setattr(studio.db, "appointments", lambda start, end, udienze: [udienza] if udienze else [incontro])
     monkeypatch.setattr(studio.db, "deadlines", lambda *_: [((lunedi + timedelta(days=3)).date(), scadenza)])
@@ -47,7 +48,8 @@ def test_impegni_della_prossima_settimana_uniscono_udienze_appuntamenti_e_scaden
     testo, fonte, stato = studio.resolve(domanda, {}, "")
     assert testo.startswith("La prossima settimana ha 1 udienza, 1 appuntamento e 1 scadenza.")
     domenica = datetime.now(studio.db.ROME).weekday() == 6  # il lunedì dopo, detto di domenica, è «domani»
-    assert ("Domani " if domenica else "Lunedì ") in testo and "alle 09:30, udienza RG 101/2026, Tribunale di Prova" in testo
+    assert ("Domani " if domenica else "Lunedì ") in testo and \
+        "alle 09:30, udienza per Mario Rossi contro Bianchi S.r.l., RG 101/2026, Tribunale di Prova" in testo
     assert "alle 16:00, Incontro con il cliente in Studio" in testo
     assert "scade deposito memoria per la pratica Rossi contro Bianchi, termine perentorio." in testo
     assert "notifica ricevuta" not in testo

@@ -45,6 +45,22 @@ def _etichetta(valore: float) -> str:
     return "alta" if valore >= 0.8 else "media" if valore >= 0.55 else "bassa"
 
 
+def payload_del_dizionario(domanda: str) -> dict[str, Any] | None:
+    """Latino giuridico e struttura dei codici: risposte certe, lette dai cataloghi senza chiamare alcun modello.
+
+    Vengono prima di ogni altro controllo (27/12/2026): «che cosa vuol dire solve et repete?» aspettava otto secondi i
+    modelli che servono a capire le domande aperte."""
+    from . import glossario_latino, partizioni
+
+    if latino := glossario_latino.rispondi(domanda):
+        return _payload(domanda, latino.testo, latino.affidabilita, "Glossario del latino giuridico di IUSENTRA, con la norma vigente.",
+                        latino.fonti, latino.regola)
+    if struttura := partizioni.rispondi(domanda):
+        return _payload(domanda, struttura.testo, struttura.affidabilita, "Struttura ufficiale del codice su Normattiva.",
+                        struttura.fonti, struttura.regola)
+    return None
+
+
 def payload_harness(domanda: str, *, risposta_certa: Callable[[str], str] | None = None, fascicolo_id: str = "",
                     causa: Callable[[str], Any] | None = None) -> dict[str, Any] | None:
     from .strumenti_documentali import strumento_richiesto
@@ -62,14 +78,8 @@ def payload_harness(domanda: str, *, risposta_certa: Callable[[str], str] | None
             }]},
         )
         return payload
-    from . import glossario_latino, partizioni
-
-    if latino := glossario_latino.rispondi(domanda):
-        return _payload(domanda, latino.testo, latino.affidabilita, "Glossario del latino giuridico di IUSENTRA, con la norma vigente.",
-                        latino.fonti, latino.regola)
-    if struttura := partizioni.rispondi(domanda):
-        return _payload(domanda, struttura.testo, struttura.affidabilita, "Struttura ufficiale del codice su Normattiva.",
-                        struttura.fonti, struttura.regola)
+    if certa := payload_del_dizionario(domanda):
+        return certa
     # Chi dichiara di assistere la parte che subisce passa dal controllo del lato dell'harness: i calcolatori di chi
     # agisce non rispondono prima (collaudo in chat del 06/12/2026: al datore di lavoro arrivava il termine del lavoratore).
     from .lato import difesa_dichiarata

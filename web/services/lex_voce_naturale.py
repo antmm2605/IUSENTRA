@@ -611,6 +611,14 @@ def _riferimenti_nella_frase(testo: str) -> str:
     return re.sub(r"\.[^\S\n]*(\(artt?\.(?:[^()]|\([^()]*\))*\))\.?", r" \1.", testo)
 
 
+def _senza_voci_con_indirizzo(testo: str) -> str:
+    """Le voci di elenco con un indirizzo internet restano scritte: a voce non si leggono."""
+    def di_troppo(riga: str) -> bool:
+        return riga.lstrip().startswith(("-", "•")) and ("http://" in riga or "https://" in riga)
+
+    return "\n".join("" if di_troppo(riga) else riga for riga in testo.split("\n"))
+
+
 def _righe_come_frasi(testo: str) -> str:
     """Le righe si uniscono in un solo discorso: una riga senza segno finale seguita da una che comincia con la
     maiuscola è un titolo o una frase a sé, e prende il punto («Termine per l'appello. Il termine breve…»)."""
@@ -646,7 +654,7 @@ def lex_parlato(risposta: str, rif: date | None = None, massimo: int = 420, doma
     testo = re.sub(r"(?m)^[^\S\n]*(?:-[^\S\n]*)?Domanda sul fascicolo aperto:[^\n]*?\.[^\S\n]*$", "", testo)
     # Riferimenti scritti e titoli condizionali: restano nella risposta scritta, a voce non hanno senso («…codice
     # della strada Questi riferimenti sono pertinenti all'ipotesi. Normattiva — art. 201…:», prova del 25/12/2026).
-    testo = re.sub(r"(?m)^[^\S\n]*[-•][^\n]*https?://[^\n]*$", "", testo)
+    testo = _senza_voci_con_indirizzo(testo)
     testo = re.sub(r"(?m)^[^\S\n]*\*\*Se il caso riguarda [^\n]*\*\*[^\S\n]*$", "", testo)
     testo = testo.replace("Questi riferimenti sono pertinenti all'ipotesi. ", "")
     testo = re.sub(r"(?<![*\w])[*_]([^*_\n]{2,60})[*_](?![*\w])", r"\1:", testo)

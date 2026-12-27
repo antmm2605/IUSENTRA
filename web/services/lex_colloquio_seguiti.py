@@ -97,6 +97,8 @@ def _seguito_udienza(question: str, q: str, state: dict):
         return f"Il giudice{rif} è {articolo}{giudice}.", "Fascicolo", state
     if _CLIENTE.search(q):
         case = _pratica(udienza)
+        if case and case.nome_cliente and not (case.id_cliente and db.allowed("clienti.leggi")):
+            return f"Il cliente è {case.nome_cliente}. Recapiti non consultabili da qui.", "Fascicolo", state
         if not case or not case.id_cliente or not db.allowed("clienti.leggi"):
             return "Per questa udienza non trovo un cliente collegato.", "Anagrafica", state
         client = helpers.get_clienti().get(case.id_cliente)

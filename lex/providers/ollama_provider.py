@@ -197,7 +197,10 @@ def _think_not_supported(exc: Exception) -> bool:
 
 
 def _call_ollama(payload: dict[str, Any], api_base_url: str, timeout: int | None = None) -> str:
-    effective_timeout = int(timeout or lex_generation_settings().timeout_s)
+    from lex.harness.in_chiamata import secondi_rimasti
+
+    # A voce il modello si ferma alla scadenza del turno: chiudere il collegamento interrompe anche il calcolo.
+    effective_timeout = max(1, int(secondi_rimasti(float(timeout or lex_generation_settings().timeout_s))))
     client = OllamaHttpClient(api_base_url, timeout=effective_timeout)
     kwargs: dict[str, Any] = {
         "messages": list(payload.get("messages") or []),

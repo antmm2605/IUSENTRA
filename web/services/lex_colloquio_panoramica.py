@@ -19,6 +19,7 @@ from flask import g
 
 from web import helpers
 from web.services import lex_colloquio_fonti as db
+from web.services.lex_colloquio_udienza import con_chi
 
 _CHIUSI = {"DEFINITO", "ARCHIVIATO"}
 _NUMERI = {1: "un", 2: "due", 3: "tre", 4: "quattro", 5: "cinque", 6: "sei", 7: "sette", 8: "otto", 9: "nove", 10: "dieci"}
@@ -294,7 +295,9 @@ def _voce_evento(evento, con_giorno):
     luogo = short(getattr(evento, "luogo", "") or getattr(evento, "tribunale", ""), 60)
     titolo = short(evento.titolo, 80)
     titolo = titolo[:1].lower() + titolo[1:] if titolo[:1].isupper() and not titolo[:2].isupper() else titolo
-    return f"{quando} {titolo}" + (f", {luogo}" if luogo and luogo.lower() not in titolo.lower() else "")
+    testo = titolo + (f", {luogo}" if luogo and luogo.lower() not in titolo.lower() else "")
+    # Anche qui per chi è: «alle 09:30 udienza, Tribunale di Bari, per Mario Rossi» (richiesta del 27/12/2026).
+    return f"{quando} {con_chi(testo, evento)}"
 
 
 def _perentorie(q, state):

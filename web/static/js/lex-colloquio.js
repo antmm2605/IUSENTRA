@@ -175,13 +175,18 @@ function recognized(q,signal) {
 }
 
 let echoVerified = false
+// Domande di fila arrivate con l'audio del dispositivo a scatti (telefonata del 27/12/2026: di ogni frase restava una parola).
+let scatti = 0
 let interruptedQuestion = ''
 async function capture(signal, overlap) {
   let stream, source, tap, finished = false
   const frames = []
   let listening = !overlap, waiting = 0, recent = [], consecutive = 0, sawPlayback = false
   let interrupted = false
-  let voiced = 0, quiet = 0, sopra = 0, muti = 0
+  let voiced = 0, quiet = 0, sopra = 0, muti = 0, ultimi = []
+  let blocchi = 0, inizio = 0
+  // Ogni blocco dura 40 ms: se ne arrivano molti meno del tempo trascorso, il computer sta perdendo l'audio.
+  const aScatti = ()=>Date.now()-inizio > 2000 && blocchi*40 < (Date.now()-inizio)*0.7
   function ready() {
     if (!listening && !interrupted && sopra >= 3) {
       // Chi risponde sulle ultime parole di Lex sta già parlando: l'inizio della frase non si perde.
@@ -191,10 +196,12 @@ async function capture(signal, overlap) {
     }
     recent = []
     listening = true
+    inizio = Date.now()
     if (!finished && !signal.aborted) {
       send.hidden = false
       send.onclick = submit
-      status.textContent = 'In ascolto. Parla, poi fai una pausa o premi “Invia ora”.'
+      status.textContent = scatti ? 'L’audio va a scatti: non ho sentito bene. Ripeta la domanda.'
+        : 'In ascolto. Parla, poi fai una pausa o premi “Invia ora”.'
     }
   }
   function release() {
@@ -214,6 +221,11 @@ async function capture(signal, overlap) {
   async function submit() {
     if (finished || signal.aborted || !listening) return
     release()
+    if (aScatti()) {
+      if (++scatti >= 3) { scatti = 0; return stop('L’audio di questo dispositivo va a scatti. Chiuda i programmi pesanti e riprovi, oppure scriva la domanda.') }
+      return listen()
+    }
+    scatti = 0
     if (frames.length < 5) return stop('Domanda troppo breve. Riprova.')
     status.textContent = 'Trascrivo la domanda…'
     try {
@@ -247,6 +259,7 @@ async function capture(signal, overlap) {
       // fissa il rumore di fondo sembrava parlato e Lex aspettava molti secondi prima di rispondere.
       // Il fondo segue subito i minimi e sale piano: il parlato ha pause tra le sillabe, il rumore no.
       if (listening) {
+        blocchi++
         if (taratura < 8) { fondo = taratura++ ? Math.min(fondo, energy) : energy }
         else fondo = energy < fondo ? energy : fondo*0.99 + energy*0.01
       }
@@ -264,9 +277,13 @@ async function capture(signal, overlap) {
         if (consecutive) { sopra++; muti = 0 }
         else if (++muti >= 10) sopra = 0
         while (recent.length > (sopra >= 3 ? 75 : 10)) recent.shift()
+        // Le frasi brevi hanno sillabe staccate («Grazie Lex, a dopo»: cinque blocchi, una pausa, cinque blocchi):
+        // vale come voce anche un tratto di quattro decimi di secondo quasi tutto pieno.
+        ultimi = [...ultimi, consecutive > 0].slice(-10)
+        const fitto = ultimi.filter(Boolean).length >= 7
         overlap.pending?.(consecutive)
         // La soglia è prudenziale, non una garanzia contro l'eco acustica.
-        if (playing && consecutive >= 6) {
+        if (playing && (consecutive >= 6 || fitto)) {
           frames.push(...recent)
           recent = []
           voiced = Math.max(consecutive, sopra)

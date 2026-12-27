@@ -86,11 +86,14 @@ def test_tetto_di_tempo_ferma_i_passi_che_restano():
 
 
 def test_passi_dello_studio_in_un_contesto_per_studio(monkeypatch):
-    from contextlib import contextmanager
+    from contextlib import contextmanager, nullcontext
 
     visti = []
 
     class Flask(App):
+        def app_context(self):
+            return nullcontext()
+
         @contextmanager
         def test_request_context(self, percorso):
             visti.append(("apre", percorso))

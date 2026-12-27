@@ -123,7 +123,7 @@ def del_lei(testo: str) -> str:
     # Le parole altrui fra virgolette (un oggetto di posta, una clausola) si leggono come sono scritte.
     intero = str(testo or "")
     rivolto = bool(_PARLA_A_CHI_ASCOLTA.search(intero))
-    return "".join(pezzo if pezzo.startswith("«") else _al_lei(pezzo, rivolto) for pezzo in re.split(r"(«[^»]*»)", intero))
+    return "".join(pezzo if pezzo.startswith("«") else _al_lei(pezzo, rivolto) for pezzo in re.split(r"(«[^«»]*»)", intero))
 
 
 def _al_lei(t: str, rivolto: bool) -> str:

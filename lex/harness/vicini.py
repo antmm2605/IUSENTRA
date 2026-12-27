@@ -70,10 +70,12 @@ def url() -> str:
 
 def limite_chat() -> float:
     """Secondi per l'embedding di una domanda in chat: LEX_VICINI_TIMEOUT, altrimenti LIMITE_CHAT."""
+    from .in_chiamata import significati
+
     try:
-        return float(os.environ.get("LEX_VICINI_TIMEOUT", "") or LIMITE_CHAT)
+        return significati(float(os.environ.get("LEX_VICINI_TIMEOUT", "") or LIMITE_CHAT))
     except ValueError:
-        return LIMITE_CHAT
+        return significati(LIMITE_CHAT)
 
 
 def embed(testi: list[str], timeout: float = 30.0, *, priorita: str = "", consegne: tuple[str, ...] = (PREFISSO,)):
@@ -137,6 +139,11 @@ def cartella_indice() -> str:
 
 def attivo() -> bool:
     return bool(cartella_indice())
+
+
+def apri() -> None:
+    """Porta in memoria l'indice degli esempi prima della prima domanda (``preparazione.py``)."""
+    _indice(cartella_indice())
 
 
 @lru_cache(maxsize=2)

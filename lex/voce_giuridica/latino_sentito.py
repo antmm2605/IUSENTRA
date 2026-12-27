@@ -24,6 +24,10 @@ _DOMANDA = re.compile(
     r"^(?P<testa>.*?\b(?:(?:vuol(?:e)?\s+dire|significa(?:to\s+di)?|si\s+intende\s+(?:per|con)|intendi(?:amo)?\s+(?:per|con)|traduci(?:mi)?"
     r"|il\s+latino)\b)[\s,:?«\"]*(?:(?:la\s+)?(?:locuzione|espressione|formula|frase)\s+(?:latina\s+)?)?)(?P<detto>[^.;!?]{3,60}?)(?P<coda>[»\"\s.;!?]*)$",
     re.IGNORECASE | re.DOTALL)
+# La locuzione detta per prima: «E periculum in mora che cosa significa?».
+_DOMANDA_IN_CODA = re.compile(
+    r"^\s{0,3}(?:(?:e|è|ed|ma|allora|invece)\s)?(?P<detto>[^.;:!?]{3,60}?),?\s(?:che\s)?(?:che|cosa)\s(?P<verbo>vuol(?:e)?\sdire|significa)[\s?.!]{0,3}$",
+    re.IGNORECASE)
 # Parole straniere entrate nel linguaggio giuridico: il vocabolario italiano non le ha tutte.
 _STRANIERE = frozenset("""mobbing stalking leasing factoring franchising trust compliance privacy smart working revenge porn cloud
     phishing spoofing chargeback voucher rating bail default budget business plan joint venture merger dumping straining bossing
@@ -111,6 +115,8 @@ def significato_chiesto(testo: str) -> str:
     """«Che cosa vuol dire coupon e leggendo?» → «Che cosa vuol dire culpa in eligendo?»."""
     m = _DOMANDA.match(testo)
     if not m:
-        return testo
+        in_coda = _DOMANDA_IN_CODA.match(testo)
+        vicina = locuzione_vicina(in_coda["detto"]) if in_coda else None
+        return f"Che cosa {in_coda['verbo'].lower()} {vicina}?" if vicina else testo
     vicina = locuzione_vicina(m["detto"])
     return f"{m['testa'].rstrip(' ,?')} {vicina}{m['coda'].strip() or ''}" if vicina else testo

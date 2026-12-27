@@ -44,7 +44,7 @@ test('La voce prepara il seguito durante la lettura e si ferma dopo una interruz
   assert.ok(players[0].stopped)
 })
 
-async function microphone(overlap) {
+async function microphone(overlap, orologio=Date, listen=()=>{}) {
   const sent = [], stopped = [], port = {close(){}}
   const controller = new AbortController(), signal = controller.signal
   const capture = runInNewContext(code.slice(code.indexOf('let echoVerified'),code.indexOf('function voceGiuridica'))+'\ncapture',{
@@ -53,7 +53,7 @@ async function microphone(overlap) {
     navigator:{mediaDevices:{getUserMedia:async()=>({getTracks:()=>[{getSettings:()=>({echoCancellation:true}),stop(){}}]})}},
     AudioWorkletNode:class {constructor(){this.port=port}connect(){}disconnect(){}},
     wav:frames=>frames.map(x=>x[0]),audioRequest:async data=>{sent.push(data);return {json:async()=>({text:'sì'})}},
-    recognized(){},stop:msg=>{stopped.push(msg);controller.abort()}
+    recognized(){},stop:msg=>{stopped.push(msg);controller.abort()},Date:orologio,listen
   })
   const mic = await capture(signal,overlap)
   return {sent,stopped,ready:()=>mic.ready(),feed(n,level=0){for(let i=0;i<n;i++)port.onmessage?.({data:[level]})}}
@@ -93,13 +93,45 @@ test('Chi comincia a parlare sulle ultime parole di Lex non perde l’inizio del
   let suona=true
   const {feed,sent,ready}=await microphone({playing:()=>suona,interrupt:()=>assert.fail('nessuna interruzione')})
   feed(30)
-  for(let i=0;i<5;i++){feed(4,.05);feed(2)}  // sillabe brevi: mai sei blocchi di fila sopra la soglia
+  for(let i=0;i<5;i++){feed(3,.05);feed(4)}  // sillabe brevi e rade: non bastano per fermare la lettura
   suona=false
   ready()
   feed(20,.06);feed(30)
   assert.equal(sent.length,1)
-  assert.equal(sent[0].filter(x=>x===.05).length,20)
+  assert.equal(sent[0].filter(x=>x===.05).length,15)
   assert.equal(sent[0].filter(x=>x===.06).length,20)
+})
+
+test('Una frase breve a sillabe staccate ferma la lettura: «Grazie Lex, a dopo»',async()=>{
+  // Telefonata del 27/12/2026: cinque blocchi, una pausa di 40 ms, cinque blocchi. Lex continuava a leggere.
+  let count=0
+  const {feed,sent}=await microphone({playing:()=>true,interrupt:()=>count++})
+  feed(30)
+  feed(5,.05);feed(1);feed(5,.05);feed(3);feed(4,.05);feed(40)
+  assert.equal(count,1)
+  assert.equal(sent.length,1)
+  assert.equal(sent[0].filter(x=>x===.05).length,14)
+})
+
+test('Audio del dispositivo a scatti: la frase spezzata non si manda, si chiede di ripetere e poi si avvisa',async()=>{
+  // Telefonata del 27/12/2026: l'audio del computer andava quattro volte più lento e di ogni domanda restava «Grazie.».
+  let ora=0, riascolti=0
+  const orologio={now:()=>ora}
+  const a=await microphone(undefined,orologio,()=>riascolti++)
+  for(const [n,livello] of [[20,0],[8,.05],[30,0]]) for(let i=0;i<n;i++){ora+=160;a.feed(1,livello)}
+  assert.equal(a.sent.length,0)
+  assert.equal(riascolti,1)
+  assert.deepEqual(a.stopped,[])
+  const b=await microphone(undefined,orologio)
+  for(const [n,livello] of [[20,0],[8,.05],[30,0]]) for(let i=0;i<n;i++){ora+=41;b.feed(1,livello)}
+  assert.equal(b.sent.length,1)
+})
+
+test('Colpi isolati e resti dell’eco durante la lettura non fermano Lex',async()=>{
+  const {feed,sent}=await microphone({playing:()=>true,interrupt:()=>assert.fail('nessuna interruzione')})
+  for(let i=0;i<20;i++){feed(2,.05);feed(2)}
+  feed(12);feed(5,.05);feed(12)
+  assert.equal(sent.length,0)
 })
 
 test('La voce cominciata nella pausa fra due porzioni di lettura arriva intera all’interruzione',async()=>{

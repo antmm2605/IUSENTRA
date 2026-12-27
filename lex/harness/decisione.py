@@ -171,6 +171,17 @@ def _storie_unitarie():
     return _unitari(_storie()[0])
 
 
+def apri() -> None:
+    """Porta in memoria pesi, storie e casi prima della prima domanda (``preparazione.py``)."""
+    import numpy as np
+
+    pesi = _modello()[0]
+    probabilita(np.ones((pesi.shape[0], pesi.shape[2]), dtype=np.float32))
+    _testi()
+    casi()
+    gemelli()
+
+
 def probabilita(letture) -> list[tuple[str, float]]:
     """Gli argomenti dal più probabile, con la percentuale della prima lettura; ``letture``: la frase letta con ciascuna
     delle ``CONSEGNE``. Conta anche quanto la frase somiglia alla storia più vicina di ciascun argomento: su 539 frasi mai

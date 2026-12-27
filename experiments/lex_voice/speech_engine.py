@@ -1,5 +1,6 @@
 """Local speech engines only. No HTTP service or case repositories."""
 import io
+import logging
 import os
 import pathlib
 import wave
@@ -111,13 +112,39 @@ def _modello_per_scheda(cartella_piccola):
     return str(pathlib.Path(scelta).resolve()) if scelta and pathlib.Path(scelta).is_dir() else cartella_piccola
 
 
-def _thread_sul_processore(richiesti):
-    """Sul processore il riconoscimento lascia due processori alla sintesi (Piper), che ha la precedenza."""
+def _processori():
+    """Quanti processori può usare davvero questo contenitore, non quanti ne ha la macchina."""
     try:
         quota, periodo = pathlib.Path("/sys/fs/cgroup/cpu.max").read_text().split()
-        disponibili = max(1, int(int(quota) / int(periodo))) if quota != "max" else (os.cpu_count() or 2)
+        return max(1, int(int(quota) / int(periodo))) if quota != "max" else (os.cpu_count() or 2)
     except (OSError, ValueError):
-        disponibili = os.cpu_count() or 2
+        return os.cpu_count() or 2
+
+
+# Oltre sei processori la sintesi non guadagna più nulla (misura del 27/12/2026).
+THREAD_SINTESI = 6
+
+
+def _sessione_della_voce(voce, modello):
+    """La voce lavora sui processori del contenitore, senza attese attive.
+
+    Piper apre un lavoro per ogni processore della macchina: 24 lavori in un contenitore da 8 processori venivano
+    fermati di continuo dal sistema. La stessa frase richiedeva da 1,3 a 2,4 secondi; così ne richiede 0,35."""
+    try:
+        import onnxruntime
+
+        opzioni = onnxruntime.SessionOptions()
+        opzioni.intra_op_num_threads = min(THREAD_SINTESI, _processori())
+        opzioni.add_session_config_entry("session.intra_op.allow_spinning", "0")
+        voce.session = onnxruntime.InferenceSession(str(modello), sess_options=opzioni, providers=["CPUExecutionProvider"])
+    except Exception:  # la voce resta quella di prima, solo più lenta
+        logging.getLogger(__name__).warning("Sintesi con le impostazioni predefinite", exc_info=True)
+    return voce
+
+
+def _thread_sul_processore(richiesti):
+    """Sul processore il riconoscimento lascia due processori alla sintesi (Piper), che ha la precedenza."""
+    disponibili = _processori()
     return max(1, min(int(richiesti), disponibili - 2 if disponibili > 3 else disponibili))
 
 
@@ -128,7 +155,7 @@ class Synthesis:
         tts = pathlib.Path(voice_path or os.environ["LEX_VOICE_TTS_ONNX"])
         if not tts.is_file():
             raise RuntimeError("Provision the local voice before startup.")
-        self.tts = PiperVoice.load(tts.resolve())
+        self.tts = _sessione_della_voce(PiperVoice.load(tts.resolve()), tts.resolve())
         self.fixed = SynthesisConfig(noise_scale=0, noise_w_scale=0)
         # Ritmo: 19/12/2026 voce un poco più lenta del modello (1,10, scelta all'ascolto); 24/12/2026 passo di una
         # persona calma al telefono (LENGTH_SCALE 1,25) e 0,6 s di pausa fra una frase e la successiva.

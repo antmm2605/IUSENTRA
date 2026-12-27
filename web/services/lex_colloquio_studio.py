@@ -15,6 +15,7 @@ from web.services import lex_colloquio_fonti as db
 from web.services.lex_colloquio_ponte import aggiorna_storia, attivo as ponte_attivo
 from web.services.lex_voce_naturale import colloquio_parlato
 from web.services.lex_colloquio_seguiti import seguito
+from web.services.lex_colloquio_udienza import con_chi, con_cliente, fascicolo as _fascicolo_udienza, ruolo_e_cliente, ufficio as _ufficio
 from web.services.lex_giudice_voci import collega as _collega_giudice
 from web.services.lex_colloquio_panoramica import panoramica
 
@@ -507,12 +508,16 @@ _CONGEDO_FINALE = re.compile(r".*\b(?:a dopo|a domani|a presto|ciao|arrivederci|
 _GRAZIE_E_SALUTO = re.compile(r"grazie(?: [a-z]+){0,2} (?:a dopo|a domani|a presto|arrivederci|buona serata|buona giornata|buon lavoro)")
 
 
+# Il nome di Lex dopo un ringraziamento, com'è stato sentito nelle telefonate vere («Grazie, lei.», «Grazie, Lexa»).
+_NOME_SENTITO = re.compile(r"\b(grazie(?: mille| tante)?) (?:lei|legs|lexa|alexa|alex|less|lecs|leks|rex)\b")
+
+
 def _cortesia(question):
     """Ringraziamenti e saluti finali: una risposta da persona, mai una ricerca."""
     if not ponte_attivo():
         return None
     # «Grazie, ad dopo»: il riconoscimento a volte aggiunge la «d» (prova a voce del 25/12/2026).
-    q = re.sub(r"\bad (dopo|domani|presto)\b", r"a \1", norm(question))
+    q = _NOME_SENTITO.sub(r"\1 lex", re.sub(r"\bad (dopo|domani|presto)\b", r"a \1", norm(question)))
     if not (_CORTESIA.fullmatch(q) or _GRAZIE_E_SALUTO.fullmatch(q)) or q in {"lex", "ok", "allora", "ancora", "davvero"}:
         return None
     if _CONGEDO_FINALE.fullmatch(q):
@@ -1460,7 +1465,7 @@ def events(kind, q, question, state, now, offset, case, client, periodo=None):
             if past and end >= now.date() and (start != end or "prossim" in q):
                 # Impegni del periodo chiesto già trascorsi: non si elencano come futuri, ma non si tacciono.
                 if start != end and dt.date() >= start and (not case or event.id_fascicolo == case.id):
-                    gone.append((dt, written, short(event.procedimento) or short(event.titolo, 90), short(event.tribunale, 75)))
+                    gone.append((dt, written, short(event.procedimento) or short(event.titolo, 90), _ufficio(event, 75), event))
                 continue
             extra = ""
             if case and event.id_fascicolo != case.id:
@@ -1473,35 +1478,33 @@ def events(kind, q, question, state, now, offset, case, client, periodo=None):
             if kind == "udienze":
                 if written:
                     if not written_only:
-                        notes.append((dt.date(), ref))
+                        notes.append((dt.date(), ref, event))
                         continue
                 elif written_only:
                     continue
                 fields = [short(event.procedimento) or short(event.titolo, 90),
-                          short(event.tribunale, 75), extra]
+                          _ufficio(event, 75), extra]
             else:
                 fields = [short(event.titolo), short(event.luogo), short(event.procedimento), extra]
             detail = ", ".join(dict.fromkeys(filter(None, fields)))
             if written_only:
-                items.append(
-                    f"{dt:%d/%m/%Y} (data in Agenda), {detail}. "
-                    "Orario di deposito non verificato: consulta il provvedimento"
-                )
+                items.append((f"{dt:%d/%m/%Y} (data in Agenda)", detail, event,
+                              ". Orario di deposito non verificato: consulta il provvedimento"))
                 continue
             slots.append((dt.replace(second=0, microsecond=0), detail, ref, event))
-            items.append(f"{dt:%d/%m/%Y alle %H:%M}, {detail}")
+            items.append((f"{dt:%d/%m/%Y alle %H:%M}", detail, event, ""))
         if notes and not offset:
             earlier = [n for n in notes if not slots or n[0] <= slots[0][0].date()]
             if earlier:
                 moment = earlier[0][0]
                 group = [n for n in earlier if n[0] == moment]
-                refs = ", ".join(dict.fromkeys("RG " + n[1] for n in group[:3] if n[1]))
+                refs = ", ".join(dict.fromkeys(ruolo_e_cliente("RG " + n[1], n[2], case, client) for n in group[:3] if n[1]))
                 prefix += (f"Il {moment:%d/%m/%Y} risultano in Agenda trattazioni scritte "
                            f"in sostituzione dell’udienza{': ' + refs if refs else ''}. Orario di deposito non verificato. "
                            "Verifica i provvedimenti prima di organizzare la comparizione. ")
         if slots and kind == "udienze" and not written_only and re.search(r"\b(prossima|prima)\b", q) \
                 and not re.search(r"\b(?:prossima settimana|settimana prossima)\b", q):
-            return hearing_slot(slots, offset, prefix, state, question)
+            return hearing_slot(slots, offset, prefix, state, question, case, client)
         if slots and kind == "udienze":
             state["hearing_refs"] = [row[2] for row in slots[offset:offset+3]]
     elif kind == "scadenze":
@@ -1546,13 +1549,17 @@ def events(kind, q, question, state, now, offset, case, client, periodo=None):
     if not items and kind == "udienze" and notes:
         return prefix + f"Non trovo altre udienze {interval}.", source, state
     if not items and kind in {"udienze", "appuntamenti"} and gone:
-        return prefix + already_held(kind, gone, end), source, state
+        held = [(dt, written, ruolo_e_cliente(detail, event, case, client) if kind == "udienze" else detail, office)
+                for dt, written, detail, office, event in gone]
+        return prefix + already_held(kind, held, end), source, state
     if not items:
         return prefix + nessun_riscontro(title) + warning, source, state
     size = 1 if re.search(r"\b(prossima|prossimo|ultima|ultimo|prima|primo)\b", q) else 3
     if re.search(r"\b(ultima|ultimo)\b", q) and kind in {"udienze", "appuntamenti", "scadenze"}:
         items.reverse()
-    page = items[offset:offset+size]
+    # Il cliente si cerca solo per le voci dette ora: un anno di agenda non costa un anno di fascicoli.
+    page = [item if isinstance(item, str) else f"{item[0]}, {con_cliente(item[1], item[2], case, client)}{item[3]}"
+            for item in items[offset:offset+size]]
     more = offset + size < len(items)
     # Contesto minimo per i seguiti («cosa dice quella del tribunale?», «a che ora è?»): lex_colloquio_seguiti.
     if kind == "pec":
@@ -1625,11 +1632,12 @@ def impegni(q, question, state, now, case, client, offset=0):
             if client and e.id_cliente != client.id:
                 continue
             if udienze:
-                liberi = (short(e.procedimento), short(e.tribunale, 60))
-                cosa = "udienza " + ", ".join(filter(None, liberi))
+                liberi = (short(e.procedimento), _ufficio(e, 60))
+                cosa = "udienza " + con_cliente(", ".join(filter(None, liberi)), e, case, client)
             else:
                 liberi = (short(e.titolo), short(getattr(e, "luogo", "") or ""))
                 cosa = liberi[0] + (f" in {liberi[1]}" if liberi[1] else "")
+                cosa = cosa if case or client else con_chi(cosa, e)
             voci.append((e.data_ora_dt.date(), e.data_ora_dt.strftime("%H:%M"), cosa.strip(", "),
                          tuple(t.strip(", ") for t in liberi if t.strip(", "))))
     if db.allowed("scadenziario.leggi"):
@@ -1692,8 +1700,8 @@ def impegni(q, question, state, now, case, client, offset=0):
 def udienza_in_focus(event):
     """Dati essenziali dell'udienza appena citata, firmati nel contesto del colloquio."""
     return {"quando": event.data_ora_dt.strftime("%d/%m/%Y alle %H:%M"), "luogo": short(getattr(event, "luogo", ""), 90),
-            "ufficio": short(getattr(event, "tribunale", ""), 75), "rg": rg(getattr(event, "procedimento", "")) or "",
-            "case": str(getattr(event, "id_fascicolo", "") or "")}
+            "ufficio": _ufficio(event), "rg": rg(getattr(event, "procedimento", "")) or "",
+            "case": str(getattr(event, "id_fascicolo", "") or getattr(_fascicolo_udienza(event), "id", "") or "")}
 
 
 def _hearing_key(event):
@@ -1805,7 +1813,7 @@ def hearing_detail(state, *, source=False):
     return text + past, "Agenda", after
 
 
-def hearing_slot(slots, offset, prefix, state, question):
+def hearing_slot(slots, offset, prefix, state, question, case=None, client=None):
     """Mantiene insieme le udienze simultanee quando si chiede la prossima."""
     if offset >= len(slots):
         return "Non risultano altre udienze nel periodo richiesto.", "Agenda", state
@@ -1814,7 +1822,8 @@ def hearing_slot(slots, offset, prefix, state, question):
     while end < len(slots) and slots[end][0] == when:
         end += 1
     count = end - offset
-    page = slots[offset:min(end, offset + 3)]
+    page = [(dt, con_cliente(detail, event, case, client), ref, event)
+            for dt, detail, ref, event in slots[offset:min(end, offset + 3)]]
     date_time = f"il {when:%d/%m/%Y} alle {when:%H:%M}"
     if count == 1:
         if not state.get("client"):
@@ -1823,7 +1832,7 @@ def hearing_slot(slots, offset, prefix, state, question):
             text = (f"In agenda risulta {date_time}. {page[0][1]}. "
                     "Per confermare la presenza in aula serve il provvedimento.")
         else:
-            text = f"La prossima udienza in agenda, escluse le trattazioni scritte, è {date_time}. {page[0][1]}."
+            text = f"La prossima udienza in agenda, escluse le trattazioni scritte, è {date_time}{', ' if page[0][1][:1].islower() else '. '}{page[0][1]}."
     else:
         text = f"Ci sono {count} udienze in contemporanea {date_time}. "
         text += " ".join(f"{i}. {item[1]}." for i, item in enumerate(page, 1))

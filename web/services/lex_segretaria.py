@@ -151,8 +151,10 @@ def frase_di_apertura(quando: datetime | None = None, utente=None) -> str:
 
 def apertura(quando: datetime | None = None) -> dict:
     """Risposta del primo turno della chiamata, nello stesso formato di ``dialogue``."""
+    from web.services import lex_colloquio_naturale as naturale
     from web.services.lex_colloquio_studio import context_signer
 
+    naturale.prepara()  # mentre Lex saluta si caricano i modelli della prima domanda
     testo = frase_di_apertura(quando)
     # Il saluto è detto: al «Buonasera» dell'avvocato Lex non ripete il cognome (prova a voce h11 del 25/12/2026).
     stato = {"salutato": True}

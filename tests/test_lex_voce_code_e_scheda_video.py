@@ -383,3 +383,33 @@ def test_voce_non_disponibile_lascia_la_causa_nel_registro_senza_il_testo(sintes
     assert ("sintesi" if sintesi else "riconoscimento") in righe[0]
     assert "AudioWorkerError" in righe[0] and "TimeoutError" in righe[0]
     assert "Rossi" not in righe[0] and "venerdì" not in righe[0]
+
+
+def test_la_sintesi_usa_i_processori_del_contenitore(motore, monkeypatch):
+    """Con un lavoro per ogni processore della macchina il contenitore veniva fermato di continuo: 2,4 s invece di 0,35."""
+    speech_engine, _ = motore
+    create = []
+
+    class Opzioni:
+        intra_op_num_threads = 0
+
+        def __init__(self):
+            self.voci = {}
+
+        def add_session_config_entry(self, chiave, valore):
+            self.voci[chiave] = valore
+
+    monkeypatch.setitem(sys.modules, "onnxruntime", types.SimpleNamespace(
+        SessionOptions=Opzioni, InferenceSession=lambda modello, sess_options, providers: create.append(sess_options) or "sessione"))
+    for processori, attesi in ((2, 2), (8, speech_engine.THREAD_SINTESI)):
+        monkeypatch.setattr(speech_engine, "_processori", lambda n=processori: n)
+        voce = speech_engine._sessione_della_voce(types.SimpleNamespace(session="di Piper"), "voce.onnx")
+        assert voce.session == "sessione" and create[-1].intra_op_num_threads == attesi
+        assert create[-1].voci == {"session.intra_op.allow_spinning": "0"}
+
+
+def test_senza_impostazioni_la_voce_resta_quella_di_piper(motore, monkeypatch):
+    speech_engine, _ = motore
+    monkeypatch.setitem(sys.modules, "onnxruntime", None)
+    voce = types.SimpleNamespace(session="di Piper")
+    assert speech_engine._sessione_della_voce(voce, "voce.onnx").session == "di Piper"

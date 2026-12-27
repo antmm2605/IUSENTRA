@@ -993,7 +993,7 @@ class PostgresCompatConnection:
         return CompatResult(rows)
 
     def _handle_pragma(self, statement: str) -> CompatResult:
-        match = re.match(r"PRAGMA\s+table_info\((?P<table>[^)]+)\)", statement, re.I)
+        match = re.match(r"PRAGMA\s{1,8}table_info\((?P<table>[^()]{1,200})\)", statement, re.I)
         if match:
             table = str(match.group("table") or "").strip().strip("'\"")
             rows = []

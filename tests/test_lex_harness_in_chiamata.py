@@ -125,3 +125,17 @@ def test_il_modello_dei_significati_si_prepara_al_saluto(monkeypatch):
 
     monkeypatch.setattr(vicini, "embed", spento)
     lavori[0]()  # senza il servizio decidono le regole: nessun errore al telefono
+
+
+def test_una_battuta_non_riconosciuta_e_una_frase_sentita_male(voce, monkeypatch):
+    """«Quali udienze ho a gennaio?» sentito «Quali cosa immagina io?»: ventiquattro secondi di ricerca (27/12/2026)."""
+    _letta(monkeypatch, "_conversazione", 0.67)
+    assert in_chiamata.payload_non_capita("Quali cosa immagina io?")["answer"] == in_chiamata.NON_CAPITA
+
+
+def test_a_voce_il_modello_lento_non_legge_dati_a_caso(voce):
+    from lex.providers import ollama_provider as p
+
+    richiesta = SimpleNamespace(query="Grazie, la sera dopo.", metadata={}, history=[])
+    bozza = p._deterministic_runtime_fallback(richiesta, {}, [], "chat", {"model_error_kind": "timeout", "timeout_s": 300})
+    assert bozza.text == in_chiamata.TROPPO_TEMPO and "300" not in bozza.text

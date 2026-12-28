@@ -1,0 +1,116 @@
+# Vita comune, casa, imprese: situazioni scoperte trovate con 210 domande di prova (27/12/2026).
+@ ar_urto_barche | mare | scontro fra barche
++ Paga i danni la barca che ha avuto la colpa. {codnav:483 il risarcimento dei danni è a carico della nave in colpa}
++ Se la colpa è di tutte e due, ognuna paga per la sua parte. {codnav:484 ciascuna di esse risponde in proporzione della gravità della propria colpa}
++ Il diritto si perde dopo due anni. {codnav:487 si prescrive col decorso di due anni dal giorno in cui il danno si è prodotto}
+> Avvisa la Capitaneria di porto, fotografa i danni e prendi i dati di barca, proprietario e assicurazione.
+? luogo e ora; nomi delle barche; assicurazione; feriti
+~ un motoscafo mi ha speronato al largo | il gommone ci ha urtato mentre eravamo all'ancora | nel porto la barca accanto ha rovinato la mia fiancata | uno skipper distratto ci è venuto addosso | la moto d'acqua ha colpito il pedalò | chi paga se due vele si toccano in regata? | il traghetto ha fatto onda e mi ha sfondato lo scafo | incidente in mare con feriti, a chi lo denuncio? | la barca ormeggiata è stata danneggiata di notte | quanto tempo ho per chiedere i danni dello scontro fra barche?
+@ ar_deepfake | penale | foto, video o voce falsi creati con l'intelligenza artificiale
++ Chi diffonde immagini, video o voci falsi fatti con l'intelligenza artificiale e fa un danno rischia da uno a cinque anni. {cp:612quater immagini, video o voci falsificati o alterati mediante l'impiego di sistemi di intelligenza artificiale} {cp:612quater è punito con la reclusione da uno a cinque anni}
++ Serve la querela, salvo alcuni casi. {cp:612quater Il delitto è punibile a querela della persona offesa}
+> Salva subito pagina, indirizzo e data, segnala al sito e fai querela alla polizia postale entro tre mesi.
+? dove è stato pubblicato; chi lo ha fatto; danno subito; date
+~ circola un video finto in cui sembro io | hanno messo il mio viso su un corpo nudo | hanno copiato la mia voce per fare uno scherzo telefonico | i compagni hanno creato foto false di mia figlia con un'app | una pubblicità usa un mio filmato mai girato | il mio volto è in un video di investimenti che non ho fatto | l'intelligenza artificiale ha generato una mia foto falsa | un politico finto dice cose con la voce mia | come faccio rimuovere un deepfake? | è reato creare immagini false di una persona vera?
+@ ar_telecamere_lavoro | privacy | telecamere in un negozio, ufficio o azienda
++ Se le telecamere possono riprendere chi lavora, serve prima l'accordo con il sindacato o l'autorizzazione dell'Ispettorato. {l300:4 possono essere impiegati esclusivamente per esigenze organizzative e produttive, per la sicurezza del lavoro e per la tutela del patrimonio aziendale} {l300:4 possono essere installati previo accordo collettivo}
++ Clienti e dipendenti devono sapere che ci sono e chi conserva le immagini. {gdpr:13 l'identità e i dati di contatto del titolare del trattamento}
+> Metti il cartello prima dell'area ripresa e cancella le immagini dopo pochi giorni.
+? dove sono le telecamere; dipendenti; accordo o autorizzazione; cartelli
+~ voglio mettere la videosorveglianza nella mia bottega | il capo ha installato una telecamera sopra la cassa | servono permessi per le telecamere in ufficio? | il bar riprende i clienti senza cartello | mi hanno multato per le telecamere senza autorizzazione | posso usare i filmati contro un dipendente che ruba? | quanto tempo si conservano le registrazioni del negozio? | la farmacia mi filma mentre compro le medicine | hanno messo telecamere anche in magazzino e spogliatoio | l'Ispettorato deve autorizzare l'impianto video?
+@ ar_obiezione_medico | salute | medico obiettore di coscienza
++ Il medico può rifiutare di partecipare all'aborto se lo ha dichiarato prima. {l194:9 quando sollevi obiezione di coscienza, con preventiva dichiarazione}
++ L'ospedale però deve garantire il servizio, e l'obiezione non vale se la donna è in pericolo di vita. {l194:9 tenuti in ogni caso ad assicurare l'espletamento delle procedure} {l194:9 è indispensabile per salvare la vita della donna in imminente pericolo}
+> Chiedi per iscritto alla direzione dell'ospedale chi può seguirti, e rivolgiti subito a un consultorio.
+? ospedale; settimana di gravidanza; che cosa è stato rifiutato
+~ in questo ospedale sono tutti obiettori | il ginecologo non vuole farmi il certificato | il farmacista rifiuta di vendermi la pillola del giorno dopo | un'infermiera può rifiutarsi di assistere all'intervento? | sono un medico e voglio dichiararmi obiettore | mi hanno mandata via perché il dottore è contrario | l'anestesista obiettore ha bloccato l'intervento | l'obiezione vale anche per le cure dopo l'aborto? | a chi mi rivolgo se nessuno pratica l'interruzione di gravidanza? | il medico si è rifiutato anche se stavo male
+@ ar_due_mamme | famiglia | figlio di due mamme nato con la fecondazione assistita
++ Chi nasce con la fecondazione assistita è figlio della coppia che l'ha voluta. {l40:8 hanno lo stato di figli nati nel matrimonio o di figli riconosciuti della coppia che ha espresso la volonta' di ricorrere alle tecniche medesime}
++ La Corte costituzionale, con la sentenza numero sessantotto del duemilaventicinque, ha esteso la regola al bambino nato in Italia da due donne che hanno fatto il percorso all'estero. {l40:8 della coppia che ha espresso la volonta' di ricorrere alle tecniche medesime}
+> Porta all'ufficio di stato civile il consenso firmato da tutte e due e i documenti della clinica. Se rifiutano, si va in tribunale.
+? luogo di nascita; consenso firmato; clinica; atto di nascita
+~ io e la mia compagna abbiamo avuto un bimbo con la fecondazione in Spagna | il Comune ha scritto una sola mamma nell'atto di nascita | la mamma non biologica ha diritti sul bambino? | possiamo essere registrate tutte e due come madri? | ci siamo lasciate e lei non mi fa vedere il figlio avuto insieme | hanno cancellato il mio nome dall'atto di nascita di nostra figlia | serve ancora l'adozione per la seconda madre? | mia figlia ha due madri, come la iscrivo? | nostro figlio è nato in Italia dopo la PMA all'estero | due donne possono riconoscere lo stesso bambino?
+@ ar_nota_credito | fisco | nota di credito per correggere una fattura
++ Se l'affare salta o il prezzo scende dopo la fattura, si può emettere una nota di credito e recuperare l'IVA. {dpr633:26 viene meno in tutto o in parte, o se ne riduce l'ammontare imponibile} {dpr633:26 ha diritto di portare in detrazione}
++ Se è solo un nuovo accordo fra le parti, c'è un anno di tempo. {dpr633:26 dopo il decorso di un anno dall'effettuazione dell'operazione imponibile}
+> Scrivi nella nota il numero e la data della fattura corretta e il motivo.
+? fattura e data; motivo; pagamento ricevuto o no
+~ ho sbagliato l'importo in una fattura già inviata | il cliente ha restituito la merce e ho già fatturato | come annullo una fattura elettronica? | il fornitore non mi fa la nota di credito | voglio fare uno sconto dopo aver emesso la fattura | la fattura è doppia, come la storno? | il cliente è in liquidazione giudiziale, come recupero l'IVA della fattura? | posso emettere una nota di credito dopo due anni? | nota di variazione in diminuzione | la mia fattura aveva la partita IVA sbagliata
+@ ar_crediti_imposta_falsi | fisco | crediti d'imposta usati senza averne diritto
++ Usare in compensazione crediti che non spettano per oltre cinquantamila euro in un anno è reato; la pena è più alta se il credito non esiste. {dlgs74:10quater crediti non spettanti, per un importo annuo superiore a cinquantamila euro} {dlgs74:10quater crediti inesistenti per un importo annuo superiore ai cinquantamila euro}
+> Ferma subito le compensazioni e fai controllare i documenti: chi si mette in regola prima ha pene più basse.
+? tipo di credito; importo e anno; consulente; atto ricevuto
+~ ho compensato con F24 un credito che forse non avevo | un consulente mi ha venduto crediti fiscali per pagare meno tasse | l'Agenzia recupera il credito ricerca e sviluppo | ho usato i crediti del bonus edilizio e ora li contestano | compensazione indebita, è reato? | mi hanno proposto di pagare le cartelle con crediti di altri | differenza fra credito inesistente e non spettante | l'azienda ha compensato i contributi con crediti falsi | atto di recupero del credito d'imposta | il commercialista ha messo nel modello un credito inventato
+@ ar_ritenute_non_versate | fisco | ritenute dei dipendenti non versate al Fisco
++ Trattenere le tasse dalle buste paga e non versarle è reato solo oltre centocinquantamila euro per anno, e se il debito non è a rate. {dlgs74:10bis per un ammontare superiore a centocinquantamila euro per ciascun periodo d'imposta} {dlgs74:10bis se il debito tributario non è in corso di estinzione mediante rateazione}
+> Per il lavoratore di solito non cambia nulla: basta conservare buste paga e certificazione unica.
+? anno e importo; rate in corso; certificazioni consegnate
+~ la ditta non ha pagato all'Erario le trattenute degli operai | sono un imprenditore e non ho versato le ritenute per pagare gli stipendi | il datore mi toglie le tasse ma non le versa | omesso versamento di ritenute certificate | l'Agenzia mi chiede l'IRPEF che il capo non ha pagato | rischio il processo per le ritenute dell'anno scorso? | se chiedo la rateazione evito il reato? | il sostituto d'imposta non versa, chi paga? | l'amministratore risponde delle trattenute non versate? | nella certificazione unica ci sono tasse mai pagate dall'azienda
+@ ar_scia_bloccata | uffici pubblici | SCIA respinta o attività bloccata dal Comune
++ Con la SCIA si può iniziare subito, dal giorno in cui la presenti. {l241:19 può essere iniziata, anche nei casi di cui all'articolo 19-bis, comma 2, dalla data della presentazione della segnalazione}
++ Il Comune ha sessanta giorni per vietare l'attività se manca qualcosa; se si può rimediare deve dare un termine di almeno trenta giorni. {l241:19 nel termine di sessanta giorni dal ricevimento della segnalazione} {l241:19 con la fissazione di un termine non inferiore a trenta giorni}
++ Per i lavori edili i giorni per controllare sono trenta. {l241:19 Nei casi di Scia in materia edilizia, il termine di sessanta giorni di cui al primo periodo del comma 3 è ridotto a trenta giorni}
+> Leggi il motivo del blocco: spesso manca un documento e basta integrarlo.
+? data della SCIA; lettera del Comune e data; tipo di attività
+~ il Comune mi ha vietato di continuare dopo la segnalazione certificata | ho aperto il bar con la SCIA e dopo due mesi mi fermano | la segnalazione di inizio attività è stata dichiarata irricevibile | quanti giorni ha il Comune per controllare la SCIA? | lo sportello unico mi chiede altri documenti e intanto ho iniziato i lavori | posso lavorare mentre controllano la SCIA? | mi annullano la SCIA dopo un anno | il vicino può contestare la mia SCIA? | la pratica per aprire la palestra è stata bloccata | ho ricevuto l'ordine di fermare l'attività segnalata
+@ ar_musica_festa | diritto d'autore | musica a una festa privata o in un locale
++ In famiglia, a scuola o fra pochi amici la musica senza guadagno non è un'esecuzione pubblica. {l633:15 Non è considerata pubblica la esecuzione, rappresentazione o recitazione dell'opera entro la cerchia ordinaria della famiglia, del convitto, della scuola o dell'istituto di ricovero, purché non effettuata a scopo di lucro}
++ In un locale, o con gli invitati di un matrimonio in sala, di solito serve il permesso di chi gestisce i diritti. {l633:15 Il diritto esclusivo di eseguire, rappresentare o recitare in pubblico}
+> Chiedi alla sala o al musicista chi paga la SIAE e fattelo scrivere nel contratto.
+? luogo; numero di invitati; musica dal vivo o registrata; chi organizza
+~ devo pagare la SIAE per la festa di compleanno? | al matrimonio mi hanno chiesto il permesso per la musica | metto la radio nel mio negozio, serve una licenza? | un ispettore della SIAE è entrato nel mio bar | festa in casa con il dj, che permessi servono? | l'associazione fa un ballo con ingresso gratis | posso usare una canzone famosa nel video dell'azienda? | la parrocchia ha messo musica alla sagra | mi è arrivata una richiesta di diritti per la musica del ristorante | suoniamo cover in un pub, chi paga i diritti?
+@ ar_allaccio_negato | utenze | allaccio di luce, gas o acqua rifiutato
++ Chi gestisce un servizio in monopolio deve contrattare con chiunque lo chieda, alle stesse condizioni. {cc:2597 ha l'obbligo di contrattare con chiunque richieda le prestazioni che formano oggetto dell'impresa, osservando la parità di trattamento}
+> Chiedi il motivo del rifiuto per iscritto. I motivi validi di solito sono tecnici, o riguardano una casa abusiva o debiti tuoi, non quelli di chi c'era prima.
+? servizio e gestore; motivo scritto; documenti della casa
+~ l'acquedotto non mi collega la casa nuova | il distributore del gas dice che non può allacciarmi | aspetto da sei mesi il contatore della luce | non mi danno la corrente perché chi c'era prima aveva debiti | il gestore dell'acqua rifiuta il contratto | mi chiedono seimila euro per portare il gas | posso obbligare la società a fare l'allaccio? | la casa in campagna non ha l'acqua e nessuno vuole collegarla | hanno respinto la domanda di nuova utenza | nel mio terreno non vogliono mettere la linea elettrica
+@ ar_caduta_cavallo | danni | caduta da cavallo o incidente al maneggio
++ Il maneggio risponde per gli allievi che non sanno cavalcare, se non prova di avere fatto tutto per evitare il danno. {cc:2050 se non prova di avere adottato tutte le misure idonee a evitare il danno}
++ Con un cavaliere esperto si guarda a chi aveva l'uso dell'animale. {cc:2052 chi se ne serve per il tempo in cui lo ha in uso}
+> Conserva la tessera, il modulo firmato e i nomi dei testimoni: la firma di uno scarico non cancella la colpa per le ferite.
+? esperienza; istruttore presente; casco e attrezzatura; referto
+~ mia figlia è caduta durante la lezione di equitazione | il cavallo si è spaventato e mi ha buttato a terra | il maneggio dice che ho firmato la liberatoria | un pony ha morso mio figlio | mi sono rotto il polso in una passeggiata a cavallo | l'istruttore ci ha dato un animale troppo nervoso | chi paga se cado al centro ippico? | un calcio di cavallo mi ha spezzato la gamba | il cavallo preso a noleggio era zoppo e sono caduta | l'agriturismo organizza gite a cavallo senza casco
+@ ar_cane_affidato | animali | animale ferito, perso o morto mentre era affidato ad altri
++ Chi prende in custodia un animale deve averne cura e restituirlo sano. {cc:1768 Il depositario deve usare nella custodia la diligenza del buon padre di famiglia}
++ Se non lo fa paga i danni, salvo che provi una causa non sua. {cc:1218 se non prova che l'inadempimento o il ritardo è stato determinato da impossibilità della prestazione derivante da causa a lui non imputabile}
+> Porta subito l'animale dal veterinario e fatti dare una relazione scritta.
+? chi lo aveva e perché; compenso; relazione del veterinario
+~ il dog sitter ha fatto scappare il mio cane | la pensione per animali mi ha ridato il gatto malato | il toelettatore ha tagliato l'orecchio al barboncino | ho lasciato il cane a un'amica ed è finito sotto un'auto | nella pensione il cane è stato morso da un altro | l'asilo per cani non risponde della fuga | il cane è morto durante il bagno in negozio | la dogsitter non mi ridà il cane | il trasportatore ha perso il gatto in viaggio | quanto valgono i danni se muore un cane affidato?
+@ ar_inquilino_sparito | affitto | inquilino sparito senza ridare le chiavi
++ L'inquilino deve pagare finché non restituisce davvero la casa. {cc:1591 è tenuto a dare al locatore il corrispettivo convenuto fino alla riconsegna}
++ Il proprietario non può entrare e cambiare la serratura da solo: finché non c'è la riconsegna serve il giudice. {cp:392 Chiunque, al fine di esercitare un preteso diritto, potendo ricorrere al giudice, si fa arbitrariamente ragione da sé medesimo}
+> Manda una raccomandata all'ultimo indirizzo e fai partire lo sfratto: con la convalida riavrai la casa senza rischi.
+? ultima volta che è stato visto; canoni non pagati; cose rimaste; contratto
+~ l'inquilino è andato via di notte e non risponde | la casa affittata sembra vuota ma non ho le chiavi | chi abitava da me è tornato al suo paese lasciando tutto lì | posso entrare nell'appartamento se l'affittuario è scomparso? | l'affittuario non si trova più e deve quattro mesi | i vicini dicono che l'inquilino è partito da settimane | l'inquilino ha lasciato le chiavi nella cassetta senza dire niente | come sfratto uno che non si sa dove sia? | il conduttore irreperibile non paga e la casa è chiusa | cambio la serratura se l'inquilino è sparito?
+@ ar_inquilino_molesto | affitto | inquilino che disturba o usa la casa per cose illegali
++ L'inquilino deve usare la casa con cura e per lo scopo scritto nel contratto. {cc:1587 osservare la diligenza del buon padre di famiglia nel servirsene per l'uso determinato nel contratto}
++ Se viola in modo grave questi obblighi il proprietario può chiedere la fine del contratto e i danni. {cc:1453 può a sua scelta chiedere l'adempimento o la risoluzione del contratto, salvo, in ogni caso, il risarcimento del danno}
+> Scrivi subito all'inquilino e conserva le proteste dei vicini: chi sa di un reato in casa sua e lascia fare può avere problemi.
+? fatti e date; lettere dei vicini; contratto; intervento della polizia
+~ i miei inquilini fanno festa ogni notte e il palazzo se la prende con me | l'affittuario coltiva marijuana nell'appartamento | nella casa che affitto c'è un giro di prostituzione | l'inquilino ha trasformato la casa in magazzino | i condomini minacciano causa per il rumore di chi abita da me | posso mandare via chi litiga con tutto il palazzo? | la polizia ha perquisito il mio appartamento affittato | l'inquilino tiene dieci persone in un bilocale | rispondo io se il mio affittuario spaccia? | l'inquilino butta rifiuti nel cortile
+@ ar_affitto_stanza | affitto | affittare una sola stanza di casa propria
++ Si può affittare anche una sola stanza, con un contratto scritto come per la casa intera. {cc:1571 si obbliga a far godere all'altra una cosa mobile o immobile per un dato tempo, verso un determinato corrispettivo} {l431:1 è richiesta la forma scritta}
++ Per periodi brevi serve una vera esigenza temporanea; per gli studenti c'è un contratto apposito. {l431:5 per soddisfare particolari esigenze delle parti} {l431:5 per soddisfare le esigenze abitative di studenti universitari}
+> Registra il contratto entro trenta giorni e comunica l'ospite alla questura se è straniero.
+? durata; chi abita nella casa; uso di cucina e bagno; canone e spese
+~ vorrei affittare la cameretta di mio figlio che è andato via | prendo in casa una studentessa, che contratto faccio? | posso affittare due camere a persone diverse? | la persona in affitto nella stanza non vuole andarsene | vivo da sola e cerco un inquilino per una camera | devo dichiarare i soldi della stanza affittata? | ho una casa grande e affitto le stanze a lavoratori | l'affittacamere deve avere una licenza? | contratto per una stanza con uso cucina | chi affitta la stanza può portare la residenza da me?
+@ ar_casa_a_prestanome | casa | casa o terreno intestato a un prestanome
++ Se tutti erano d'accordo che era solo una finzione, il contratto non vale fra loro. {cc:1414 Il contratto simulato non produce effetto tra le parti}
++ Il difficile è provarlo: fra le parti serve di regola un documento scritto, mentre creditori e terzi possono usare i testimoni. {cc:1417 è ammissibile senza limiti, se la domanda è proposta da creditori o da terzi}
+> Se non hai una scrittura firmata, cerca bonifici e messaggi. Intestare beni ad altri per nasconderli può essere un reato.
+? chi ha pagato; scrittura privata; atto e data; motivo dell'intestazione
+~ ho comprato la casa ma l'ho messa a nome di un amico | mio cugino ha il mio terreno intestato e non me lo ridà | ho intestato l'appartamento a mia sorella per non farlo pignorare | l'intestatario finto vuole vendere la casa | una scrittura dice che la casa è mia anche se è a nome suo | intestazione fiduciaria di un immobile | il debitore ha messo la villa a nome del suocero | sono proprietario solo sulla carta e mi arrivano le tasse | il mio ex socio è l'intestatario fittizio del capannone | come provo che la casa intestata a lui è mia?
+@ ar_mutuo_ex | famiglia | mutuo cointestato con l'ex
++ La banca può chiedere tutta la rata a ciascuno dei due, anche dopo la separazione. {cc:1292 ciascuno può essere costretto all'adempimento per la totalità}
++ Chi paga più della sua parte può chiederla all'altro. {cc:1299 può ripetere dai condebitori soltanto la parte di ciascuno di essi} {cc:1298 Le parti di ciascuno si presumono uguali, se non risulta diversamente}
++ Per uscire dal mutuo serve il sì della banca. {cc:1273 se il creditore dichiara espressamente di liberarlo}
+> Metti per iscritto nell'accordo di separazione chi paga, ma ricorda che per la banca restate obbligati tutti e due.
+? chi abita la casa; rate pagate; accordo o sentenza; proprietà
+~ ci siamo separati e lui non paga più la sua parte di mutuo | la casa è assegnata a lei ma il mutuo lo pago io | voglio togliere il mio nome dal mutuo fatto con la mia ex | la banca mi chiede le rate che doveva pagare il mio ex marito | ho pagato da solo dieci anni di mutuo, posso riavere metà? | la mia ex vuole tenersi la casa e accollarsi il mutuo | siamo cointestatari ma non più insieme, che fine fa il prestito? | l'ex convivente non versa la rata e mi segnalano | come si esce da un mutuo intestato in due? | se vendiamo la casa il mutuo si divide?
+@ ar_auto_cointestata | auto | auto intestata a due persone
++ Ognuno dei due può usarla senza impedire all'altro di fare lo stesso. {cc:1102 purché non ne alteri la destinazione e non impedisca agli altri partecipanti di farne parimenti uso}
++ Si può vendere la propria quota, ma per vendere tutta l'auto servono le firme di tutti. {cc:1103 Ciascun partecipante può disporre del suo diritto e cedere ad altri il godimento della cosa nei limiti della sua quota}
++ Chi vuole uscire può chiedere al giudice di sciogliere la comproprietà. {cc:1111 Ciascuno dei partecipanti può sempre domandare lo scioglimento della comunione}
+> Prima accordatevi su chi la tiene e quanto dà all'altro, poi fate il passaggio al PRA.
+? intestatari; chi la usa e chi paga; valore; bollo e multe
+~ la macchina è intestata a me e al mio ex | mio fratello vuole vendere l'auto che abbiamo insieme | il comproprietario non mi lascia usare la macchina | posso vendere la mia metà dell'auto? | le multe dell'auto cointestata chi le paga? | l'altro intestatario è morto, come vendo la macchina? | l'ex fidanzato tiene l'auto comprata a metà | voglio togliere il mio nome dal libretto | il bollo di una macchina in due va diviso? | pignorano l'auto cointestata per i debiti di mio marito

@@ -59,6 +59,8 @@ def _url(urn: str, numero: str) -> str:
         return "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32006R1896"
     if urn.startswith("unione"):
         return ""
+    if urn.startswith("ministero."):   # i decreti dei ministri su Normattiva non hanno «stato» nell'estremo
+        return f"https://www.normattiva.it/uri-res/N2Ls?urn:nir:{urn}~art{numero}"
     return f"https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:{urn}~art{numero}"
 
 

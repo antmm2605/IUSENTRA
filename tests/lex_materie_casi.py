@@ -37,11 +37,14 @@ EQUIVALENTI = {
     "pen_querela": {"pen_querela_o_denuncia"}, "priv_reclamo_garante": {"priv_telefonate_pubblicita"},
     "fam_ordini_protezione": {"fam_violenza_in_casa"},
     # «Serve la mediazione?»: la scheda elenca le materie in cui è obbligatoria (art. 5 d.lgs. 28/2010).
-    "dr_usucapione": {"vg_mediazione", "ar_usucapione_mediazione"}, "suc_divisione": {"vg_mediazione", "vd_comunione"}, "rc_diffamazione": {"vg_mediazione"},
+    "suc_divisione": {"vg_mediazione", "vd_comunione"}, "rc_diffamazione": {"vg_mediazione"},
     # Argomenti nati per quel solo punto, letti il 27/12/2026: rispondono alla domanda e lo strumento intero resta a un clic.
     "civ_appello": {"ar_motivi_appello"}, "es_pignoramento_mobiliare": {"ar_pignoramento_non_iscritto"},
     "crisi_concordato_preventivo": {"ar_concordato_azioni_ferme"}, "con_nullita": {"con_nullo_o_annullabile"},
     "pen_appello": {"ar_mandato_impugnare"},
+    "civ_cassazione": {"ar_cassazione_motivi", "ar_cassazione_deposito"}, "dr_usucapione": {"vg_mediazione", "ar_usucapione_mediazione", "ar_usucapione_dieci_anni"},
+    "pen_remissione_querela": {"ar_querelante_assente"}, "pen_riesame": {"ar_sequestro_preventivo"},
+    "suc_beneficio_inventario": {"ar_vivere_casa_defunto"},  # chi abita nella casa del defunto: tre mesi, art. 485 c.c.
     "lav_crediti": {"ar_buca_paga_sbagliata"}, "cons_clausole_vessatorie": {"ar_palestra_disdetta"},
 }
 

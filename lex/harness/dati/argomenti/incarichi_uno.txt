@@ -1,0 +1,159 @@
+# Incarichi, custodia, prestito d'uso e prestito di denaro: articoli del codice civile ancora senza una risposta propria (27/12/2026)
+@ ar_comprato_per_me_a_nome_suo | incarichi | incaricato che compra per me ma intesta tutto a sé
++ Se chi comprava per te si è intestato una casa o un'auto, deve passartela; se non lo fa può ordinarlo il giudice. {cc:1706 il mandatario è obbligato a ritrasferirle al mandante} {cc:2932 può ottenere una sentenza che produca gli effetti del contratto non concluso}
++ Le altre cose mobili puoi chiederle direttamente come tue. {cc:1706 Il mandante può rivendicare le cose mobili acquistate per suo conto dal mandatario che ha agito in nome proprio}
+> Serve la prova dell'incarico e dei soldi dati: per una casa deve essere scritta.
+? incarico scritto; bonifici; atto d'acquisto
+~ Avevo dato i soldi a mio cugino per comprarmi un terreno e se l'è intestato lui | Ho incaricato mio zio di comprare all'asta e adesso si tiene la casa | Doveva comprare il quadro per conto mio e dice che è suo | Ero all'estero e mio fratello ha comprato a nome suo con i miei soldi | Come mi faccio intestare un immobile preso da un incaricato? | Il collezionista che comprava per me non mi consegna le monete | Mandato senza rappresentanza e acquisto di un appartamento | La mia ex ha comprato con i miei risparmi come mia incaricata
+
+@ ar_silenzio_dopo_incarico | incarichi | silenzio dopo che l'incaricato ha raccontato che cosa ha fatto
++ Chi ha finito l'incarico deve avvisarti subito. Se non rispondi per troppo tempo è come se approvassi, anche se ha fatto di testa sua. {cc:1712 deve senza ritardo comunicare al mandante l'esecuzione del mandato} {cc:1712 importa approvazione, anche se il mandatario si è discostato dalle istruzioni o ha ecceduto i limiti del mandato}
+> Se non sei d'accordo rispondi subito per iscritto.
+? comunicazione ricevuta; data; che cosa non va
+~ Mi ha scritto che aveva venduto a meno e io non ho risposto per due mesi | Il mio incaricato non mi ha mai detto di avere concluso | Se sto zitto vuol dire che accetto quello che ha fatto? | L'agente mi ha mandato il resoconto e io l'ho ignorato | Ho scoperto dopo un anno che l'affare era stato fatto | Mi ha comunicato l'acquisto per mail e non l'ho letta | Posso contestare dopo tre mesi quello che ha fatto il mio delegato? | Chi agiva per me ha firmato ad aprile e me lo dice a settembre | Non ho protestato subito, è troppo tardi? | Il procuratore dice che il mio silenzio era un sì
+
+@ ar_due_incaricati | incarichi | incarico dato a due persone insieme
++ Se devono agire insieme, l'incarico vale solo quando accettano tutti. {cc:1716 il mandato conferito a più persone designate a operare congiuntamente non ha effetto, se non è accettato da tutte}
++ Se non lo hai scritto, ognuno può concludere da solo. {cc:1716 Se nel mandato non è dichiarato che i mandatari devono agire congiuntamente, ciascuno di essi può concludere l'affare}
++ Se dovevano agire insieme e uno viene meno, di regola l'incarico finisce per tutti. {cc:1730 si estingue anche se la causa di estinzione concerne uno solo dei mandatari}
+> Scrivi «con firma congiunta» oppure «con firma disgiunta».
+? testo dell'incarico; chi ha accettato; chi ha firmato
+~ Ho dato la procura ai miei due figli e uno ha venduto senza l'altro | Due agenti hanno venduto la stessa casa a due persone | Uno dei miei incaricati non ha accettato | Posso nominare due persone che firmano sempre insieme? | Uno dei due procuratori è morto, l'altro può continuare? | Ho incaricato due amici e hanno fatto cose diverse | Firma congiunta e firma disgiunta, che differenza c'è? | Mio fratello e io abbiamo la delega per mamma ma non andiamo d'accordo | Il commercialista e l'avvocato dovevano trattare insieme | Un solo delegato ha chiuso l'accordo per entrambi
+
+@ ar_incaricato_manda_un_altro | incarichi | incaricato che manda un'altra persona al suo posto
++ Chi si fa sostituire senza il tuo permesso risponde di quello che fa l'altro. {cc:1717 senza esservi autorizzato o senza che ciò sia necessario per la natura dell'incarico, risponde dell'operato della persona sostituita}
++ Puoi agire anche contro il sostituto. {cc:1717 Il mandante può agire direttamente contro la persona sostituita dal mandatario}
+> Se vuoi solo quella persona scrivi «senza possibilità di sostituzione».
+? incarico; chi è venuto; danno
+~ Avevo affidato la vendita a una persona e se ne è occupato un altro | Il mio incaricato ha mandato il nipote e ha fatto un disastro | Il geometra ha passato la mia pratica a un collega che non conosco | Posso prendermela con chi ha sostituito il mio delegato? | Chi agiva per me ha dato la procura a un terzo | L'amministratore dei miei beni ha delegato tutto alla segretaria | Avevo detto che poteva farsi aiutare ma ha scelto un incapace | Il delegato alla riunione non era quello che avevo nominato | Ha subappaltato il mio incarico senza dirmelo | Il sostituto ha perso i miei documenti
+
+@ ar_incarico_dopo_la_morte | incarichi | incarico quando muore chi l'ha dato o chi l'ha ricevuto
++ Con la morte l'incarico finisce, ma chi aveva già cominciato deve continuare se aspettare è pericoloso. {cc:1728 il mandatario che ha iniziato l'esecuzione deve continuarla, se vi è pericolo nel ritardo}
++ Se muore l'incaricato, i suoi eredi devono avvisarti e fare le cose urgenti. {cc:1728 devono avvertire prontamente il mandante e prendere intanto nell'interesse di questo i provvedimenti richiesti dalle circostanze}
+> Dopo la morte non usare più deleghe e procure in banca: può essere un reato.
+? data della morte; incarico; che cosa è rimasto da fare
+~ Avevo la procura di mia zia e lei è morta ieri | Il mio incaricato è deceduto e non so a che punto era | Posso firmare il rogito con la procura di una persona morta? | Papà mi aveva delegato a vendere l'auto ed è mancato | Gli eredi del mio agente non mi dicono niente | La procura vale ancora dopo il funerale? | Stavo vendendo per conto di un amico che è morto, che faccio? | Mia madre è diventata incapace e avevo la sua delega | Il ragioniere è morto con le mie carte in studio | Sono erede di uno che gestiva affari di altri
+
+@ ar_revoca_di_incarico_comune | incarichi | togliere un incarico dato da più persone
++ Se l'incarico è stato dato insieme per un affare comune, lo devono togliere tutti, a meno che ci sia un buon motivo. {cc:1726 la revoca non ha effetto qualora non sia fatta da tutti i mandanti, salvo che ricorra una giusta causa}
++ Nominare un'altra persona per lo stesso affare vale come revoca. {cc:1724 La nomina di un nuovo mandatario per lo stesso affare o il compimento di questo da parte del mandante importano revoca del mandato}
+> Comunica la revoca con PEC o raccomandata: vale da quando arriva.
+? atto di incarico; chi l'ha firmato; motivo
+~ Con i miei fratelli abbiamo dato la procura a uno zio e io voglio toglierla | Solo io non mi fido più dell'agente che vende la casa di tutti | Posso revocare da solo l'incarico firmato da quattro eredi? | Ho nominato un nuovo consulente, il vecchio è automaticamente fuori? | Mia sorella ha revocato la procura e noi altri no | L'amministratore dei beni comuni ruba e gli altri non lo vogliono togliere | Ho venduto da me la barca che avevo dato a un incaricato | Incarico collettivo e revoca di uno solo | Due soci vogliono cambiare il mandatario e il terzo no | Il vecchio incaricato continua ad agire dopo che ne ho nominato un altro
+
+@ ar_due_agenzie_provvigione | incarichi | due agenzie che chiedono la provvigione per la stessa casa
++ Se l'affare è nato dal lavoro di più mediatori, ognuno ha diritto solo a una parte della provvigione. {cc:1758 ciascuno di essi ha diritto a una quota della provvigione}
+> Non pagare due volte l'intero: chiedi alle agenzie di mettersi d'accordo per iscritto.
+? agenzie; visite fatte; moduli firmati
+~ La casa l'ho vista con un'agenzia e l'ho comprata con un'altra | Due agenti vogliono tutti e due la commissione intera | La prima agenzia dice che mi ha fatto visitare lei l'appartamento | Devo pagare doppia provvigione? | Hanno collaborato in due e mi arrivano due fatture | L'agente è andato via e lo segue il suo ex capo | Come si divide la commissione fra i mediatori? | Ho firmato il foglio visita con tre agenzie diverse | Il venditore paga un'agenzia e io un'altra per lo stesso affare | Un procacciatore vuole una parte della provvigione
+
+@ ar_mediatore_nasconde_nome | incarichi | mediatore che non dice chi è l'altro contraente
++ Il mediatore che non ti dice il nome dell'altro risponde lui se il contratto non viene rispettato. {cc:1762 Il mediatore che non manifesta a un contraente il nome dell'altro risponde dell'esecuzione del contratto}
+> Chiedi il nome per iscritto prima di versare soldi.
+? contratto; che cosa ti ha detto il mediatore; somme versate
+~ L'agente non mi vuole dire chi compra | Ho firmato e non so con chi sto trattando | Il mediatore tiene segreto il venditore | Il compratore misterioso non paga, chi risponde? | L'intermediario ha detto che il nome lo saprò al rogito | Mi ha venduto una partita di vino per conto di uno sconosciuto | Posso chiedere i danni all'agente se l'altro sparisce? | Trattativa anonima tramite mediatore | Il broker non rivela la controparte | Ho versato la caparra a un'agenzia senza sapere per chi
+
+@ ar_usare_cosa_in_custodia | custodia | chi custodisce una mia cosa la usa o la dà ad altri
++ Chi tiene una cosa in custodia non può usarla né affidarla ad altri senza il tuo consenso. {cc:1770 non può servirsi della cosa depositata né darla in deposito ad altri, senza il consenso del depositante}
+> Fotografa la cosa e i chilometri quando la lasci e quando la riprendi.
+? accordo; uso fatto; danni
+~ Il garage usa la mia auto quando non ci sono | Ho lasciato la moto da un amico e lui la presta al figlio | Il deposito mobili ha dato le mie cose a un'altra ditta | La custode della villa si mette i miei vestiti | Il maneggio fa montare il mio cavallo ad altri | Ho trovato cento chilometri in più dopo il parcheggio custodito | Avevo lasciato gli sci e li ha usati tutto l'inverno | Il meccanico ha passato la mia auto a un collega | Può usare la cosa che gli ho affidato?
+
+@ ar_riprendi_le_tue_cose | custodia | custodire cose di un altro che non viene a riprenderle
++ Puoi chiedere in ogni momento che si riprenda le sue cose, se non avevate fissato una data a suo favore. {cc:1771 Il depositario può richiedere in qualunque tempo che il depositante riprenda la cosa, salvo che sia convenuto un termine nell'interesse del depositante}
++ Hai diritto alle spese fatte per conservarle. {cc:1781 è obbligato a rimborsare il depositario delle spese fatte per conservare la cosa}
+> Manda una raccomandata con una data precisa. Non buttare niente senza averlo avvisato o senza il giudice.
+? cose; da quando le tieni; avvisi mandati
+~ Tengo da tre anni i mobili di un amico in cantina e non li ritira | La mia ex ha lasciato qui le sue scatole | Un cliente ha lasciato la bici in officina due anni fa | Posso buttare le cose che mi ha lasciato mio cugino? | Mi occupa il garage con la sua roba e non viene mai | Gli ho custodito la barca, mi spettano le spese? | Il vecchio coinquilino non viene a prendere il pianoforte | Quanto devo aspettare prima di liberarmi delle cose di un altro? | Mio nipote ha lasciato qui la moto rotta | Il cliente non ritira il vestito dalla lavanderia
+
+@ ar_custodia_piu_proprietari | custodia | cosa affidata da più persone o da qualcuno che è morto
++ Se chi ha affidato la cosa sono più persone, o più eredi, e non sono d'accordo, decide il giudice come restituirla. {cc:1772 questa deve farsi secondo le modalità stabilite dall'autorità giudiziaria}
+> Non darla a uno solo: chiedi la firma di tutti.
+? chi l'ha affidata; eredi; accordi
+~ Custodisco i gioielli di due sorelle che litigano | È morta la signora che mi aveva lasciato i quadri e gli eredi li vogliono tutti | Due soci mi hanno affidato un macchinario e adesso si fanno la guerra | A chi ridò la pelliccia se la proprietaria è deceduta? | Uno degli eredi pretende che gli consegni tutto | Il deposito di papà lo vogliono in tre | Ho in casa una cassa di due amici che non si parlano più | Un figlio del defunto è venuto a prendere l'argenteria, posso dargliela? | Tengo una collezione di francobolli di una coppia separata | Gli eredi non si mettono d'accordo sul ritiro
+
+@ ar_cosa_rubata_in_custodia | custodia | scoprire che la cosa affidata è rubata
++ Se scopri che la cosa viene da un reato e sai a chi è stata presa, devi avvisare quella persona. {cc:1778 deve denunziarle il deposito fatto presso di sé}
++ Dopo dieci giorni senza opposizione puoi renderla a chi te l'aveva data. {cc:1778 decorsi dieci giorni dalla denunzia senza che gli sia stata notificata opposizione}
+> Meglio andare subito dai carabinieri: tenerla sapendolo può essere ricettazione.
+? cosa; come l'hai scoperto; chi te l'ha data
+~ Il vicino mi ha dato da tenere una borsa piena di gioielli rubati | Nel mio magazzino c'è merce rubata da un cliente | Ho in casa un quadro affidatomi che risulta trafugato | L'amico mi ha chiesto di custodire un motorino senza targa | Rischio qualcosa se tengo per un altro una cosa rubata? | Devo dirlo al vero proprietario o ridarla a chi me l'ha lasciata? | Ho visto in tv il violino che tengo in deposito | Mi hanno affidato un computer con l'adesivo di un'altra azienda
+
+@ ar_depositario_rapinato | custodia | cosa affidata che è stata portata via a chi la teneva
++ Chi custodiva non risponde se gliel'hanno tolta senza sua colpa, ma deve avvisarti subito. {cc:1780 egli è liberato dall'obbligazione di restituire la cosa, ma deve, sotto pena di risarcimento del danno, denunziare immediatamente al depositante il fatto}
++ Se ha avuto soldi per quella perdita, per esempio dall'assicurazione, li deve a te. {cc:1780 Il depositante ha diritto di ricevere ciò che, in conseguenza del fatto stesso, il depositario abbia conseguito}
+> Chiedi la denuncia e la polizza di chi custodiva.
+? denuncia; data in cui ti ha avvisato; assicurazione
+~ I ladri hanno svuotato il deposito dove tenevo i mobili | Il gioielliere è stato rapinato e c'era il mio anello | La pellicceria è stata svaligiata con la mia pelliccia dentro | L'assicurazione ha pagato il garagista e a me non dà niente | La mia auto è sparita dall'officina | Il custode dice che non è colpa sua se gli hanno rubato tutto | L'alluvione ha portato via la roulotte lasciata al rimessaggio | Il furto in lavanderia comprendeva i miei tappeti
+
+@ ar_cose_in_ospedale_o_bagno | custodia | cose sparite in ospedale privato, stabilimento balneare o ristorante
++ Le regole sugli alberghi valgono anche per case di cura, stabilimenti balneari, teatri, pensioni e trattorie. {cc:1786 si applicano anche agli imprenditori di case di cura, stabilimenti di pubblici spettacoli, stabilimenti balneari, pensioni, trattorie, carrozze letto e simili}
++ Se le cose erano state consegnate in custodia la responsabilità è più pesante. {cc:1784 quando le cose gli sono state consegnate in custodia}
+> Denuncia il furto subito e chiedi le immagini delle telecamere.
+? dove è successo; che cosa mancava; consegna in custodia
+~ In clinica è sparita la fede di mia madre | Mi hanno rubato la borsa sotto l'ombrellone dello stabilimento | Il cappotto lasciato al guardaroba del teatro non c'è più | Hanno preso il telefono dallo spogliatoio della piscina | Al ristorante hanno rubato la giacca appesa all'ingresso | Le protesi di papà sono sparite nella casa di cura | Furto nella cabina della spiaggia | Il cartello dice che non rispondono dei furti | Mi hanno portato via lo zaino nella pensione
+
+@ ar_magazzino_vende_merce | custodia | magazzino che vende la merce non ritirata
++ I magazzini generali possono vendere la merce non ritirata dopo averti avvisato; il ricavato, tolte le spese, resta tuo. {cc:1789 previo avviso al depositante, possono procedere alla vendita delle merci} {cc:1789 deve essere tenuto a disposizione degli aventi diritto}
++ Se la merce si perde o si rovina rispondono, salvo prova del caso fortuito o di un difetto suo. {cc:1787 sono responsabili della conservazione delle merci depositate, a meno che si provi che la perdita, il calo o l'avaria è derivata da caso fortuito}
+> Puoi sempre andare a controllare la tua merce.
+? contratto di deposito; avvisi; valore
+~ Il magazzino ha venduto i miei bancali senza dirmelo | Il deposito dice che dopo un anno può vendere tutto | La merce depositata è ammuffita | Dove finiscono i soldi della vendita fatta dal magazzino? | Non mi fanno entrare a vedere la mia merce | Il self storage ha messo all'asta il mio box | Non pago il deposito da mesi, possono vendere le mie cose? | Il magazzino generale ha perso venti cartoni | Hanno buttato la mia roba perché ero in ritardo | Mi hanno avvisato della vendita con una mail finita nello spam
+
+@ ar_cosa_contesa_a_un_terzo | custodia | affidare a un'altra persona una cosa contesa
++ Se litigate per una cosa potete affidarla a una persona di fiducia, che la darà a chi vince. {cc:1798 affidano a un terzo una cosa o una pluralità di cose, rispetto alla quale sia nata tra esse controversia, perché la custodisca}
++ Quella persona non può lasciare l'incarico prima, senza accordo o giusti motivi. {cc:1801 non può essere liberato che per accordo delle parti o per giusti motivi}
+> Scrivete chi paga le spese e quando deve restituirla. Se non vi accordate c'è il sequestro del giudice.
+? cosa contesa; persona scelta; accordo scritto
+~ Io e mio fratello litighiamo per un quadro, chi lo tiene intanto? | Possiamo lasciare i soldi a un notaio finché non si decide? | Il cavallo conteso lo teniamo da un amico comune | Chi custodisce la cosa durante la causa vuole smettere | Il custode scelto da noi ha dato l'auto a uno solo | Vogliamo mettere l'anello in mano a una terza persona | Il sequestro convenzionale che cos'è? | Il depositario della cosa contesa la può vendere se si rovina? | Le chiavi della casa contesa le tiene il parroco | Accordo fra soci per affidare i registri a un estraneo
+
+@ ar_prestata_e_distrutta | prestiti | cosa prestata andata distrutta senza colpa
++ Chi la usava in modo diverso o più a lungo del permesso la paga anche se non ha colpa. {cc:1805 Il comodatario che impiega la cosa per un uso diverso o per un tempo più lungo di quello a lui consentito, è responsabile della perdita avvenuta per causa a lui non imputabile}
++ La paga anche se ha salvato la sua invece della tua, o se ne avevate scritto il valore. {cc:1805 potendo salvare una delle due cose, ha preferito la propria} {cc:1806 il suo perimento è a carico del comodatario}
+> Quando presti una cosa di valore scrivi per che cosa, fino a quando e quanto vale.
+? accordo; uso fatto; come si è distrutta
+~ Gli ho prestato la tenda per il mare e lui l'ha portata in montagna, dove si è bruciata | Ho prestato il furgone per un giorno e dopo tre gli è bruciato | Ha salvato la sua barca e non la mia nella mareggiata | La cinepresa prestata è caduta in mare | Il camper in prestito è stato distrutto da una frana | Avevamo scritto che la collana valeva duemila euro e l'ha persa | L'amico dice che non è colpa sua se il drone è precipitato | Prestito gratuito e incendio della cosa | Mia cugina ha usato la mia auto per una gara | La roulotte prestata è stata schiacciata da un albero
+
+@ ar_prestata_e_consumata | prestiti | cosa prestata e restituita usata o con delle spese
++ L'usura normale non si paga. {cc:1807 questi non risponde del deterioramento}
++ Le spese per usarla restano a chi l'ha usata; quelle straordinarie, necessarie e urgenti, vanno rimborsate. {cc:1808 non ha diritto al rimborso delle spese sostenute per servirsi della cosa} {cc:1808 ha diritto di essere rimborsato delle spese straordinarie sostenute per la conservazione della cosa, se queste erano necessarie e urgenti}
+> Prima di una spesa grossa avvisa il proprietario, se c'è tempo.
+? cosa prestata; spese; accordi
+~ Mi ha ridato l'auto con le gomme lisce | Ho usato la sua moto e si è rotto il motore, chi paga? | Vuole che gli paghi il divano consumato dopo anni di prestito | La casa al mare prestata aveva il tetto da riparare e ho pagato io | Posso chiedere i soldi della benzina a chi mi ha prestato la macchina? | Il tosaerba in prestito si è consumato con l'uso | Ho cambiato la batteria della macchina che mi ha prestato zia | Il violino prestato ha le corde rotte | Ho speso ottocento euro per la caldaia della casa avuta in prestito | Mi rinfaccia i graffi sul tavolo che mi aveva prestato
+
+@ ar_prestito_e_morte | prestiti | morte di chi aveva una cosa in prestito
++ Se muore chi usava la cosa, puoi chiederla subito agli eredi anche se era prevista una data più lontana. {cc:1811 può esigere dagli eredi l'immediata restituzione della cosa}
+> Scrivi agli eredi con una prova del prestito. Per una casa familiare il giudice può valutare in modo diverso.
+? prova del prestito; eredi; data prevista
+~ La mia chitarra era da un amico che è mancato | Gli eredi dicono che il trattore era del padre ma era mio | Ho prestato un quadro a una signora deceduta | Posso riavere subito l'appartamento se il comodatario è morto? | La nuora vuole restare nella casa che avevo prestato a mio figlio defunto | Il telescopio prestato al professore che non c'è più | Comodato fino al 2030 e morte di chi abitava | Come provo agli eredi che il gioiello era solo in prestito?
+
+@ ar_prestato_senza_avvisare_difetto | prestiti | cosa difettosa prestata che ha fatto male a qualcuno
++ Chi presta una cosa sapendo che ha un difetto pericoloso e non lo dice deve risarcire. {cc:1812 il comodante è tenuto al risarcimento qualora, conoscendo i vizi della cosa, non ne abbia avvertito il comodatario}
+> Cerca messaggi o testimoni che mostrino che lui sapeva del difetto.
+? difetto; che cosa sapeva; referto medico
+~ Mi ha prestato la scala rotta e sono caduto | Aveva la bici senza freni e non me l'ha detto | Ho avuto un incidente con l'auto prestata che aveva le gomme andate | Il trapano prestato mi ha dato la scossa | Ho prestato una motosega vecchia e si è ferito, rischio? | Il gommone in prestito perdeva aria | Lo zio sapeva che il cavallo scalciava e non ha avvisato | Mia nuora si è bruciata con la stufa che le avevo dato in prestito | La casa prestata aveva una perdita di gas | Il seggiolino che mi ha prestato era già rotto
+
+@ ar_restituisci_quando_puoi | prestiti | prestito da ridare «quando puoi»
++ Se avete detto «quando potrai», la data la decide il giudice. {cc:1817 Se è stato convenuto che il mutuatario paghi solo quando potrà, il termine per il pagamento è pure fissato dal giudice}
+> Prima chiedi per iscritto di concordare una data o delle rate.
+? messaggi; somma; data del prestito
+~ Gli ho detto ridammeli con calma e sono passati sei anni | Mi aveva detto che poteva aspettare e ora vuole tutto subito | Abbiamo scritto pagherò appena posso | Lui dice che ancora non può restituire | Quando scade un prestito fatto senza fretta? | Ho prestato i soldi a un'amica con la promessa di averli quando avrebbe trovato lavoro | Chi decide la data se nel foglio c'è scritto quando avrò i soldi? | Mio genero ripete che me li dà quando può | Posso rivolgermi al giudice per avere una scadenza? | Il debitore ha comprato l'auto nuova e dice che non può pagarmi
+
+@ ar_interessi_non_pagati | prestiti | interessi del prestito non pagati
++ Se non paga gli interessi puoi chiedere di chiudere il prestito e riavere tutto. {cc:1820 il mutuante può chiedere la risoluzione del contratto}
+> Serve l'accordo sugli interessi: sopra il tasso di legge deve essere scritto.
+? contratto; interessi concordati; pagamenti
+~ Mi restituisce il capitale ma non gli interessi | Avevamo scritto il tre per cento e non l'ha mai pagato | Posso chiedere tutto indietro se salta gli interessi? | Il prestito al mio socio prevede interessi annuali che non versa | Da due anni non vedo gli interessi pattuiti | L'amico dice che gli interessi non li deve | Ho smesso di pagare gli interessi al privato che mi ha prestato i soldi | Prestito fruttifero fra parenti e interessi saltati | Il debitore paga in ritardo gli interessi ogni anno | Chiudere un prestito perché non arrivano gli interessi
+
+@ ar_promesso_un_prestito | prestiti | promessa di un prestito poi rifiutato
++ Chi ha promesso un prestito può tirarsi indietro se la tua situazione è peggiorata tanto da rendere difficile la restituzione e non offri garanzie. {cc:1822 può rifiutare l'adempimento della sua obbligazione, se le condizioni patrimoniali dell'altro contraente sono divenute tali da rendere notevolmente difficile la restituzione, e non gli sono offerte idonee garanzie}
++ Se la tua situazione è uguale a prima, la promessa va mantenuta o ci sono i danni. {cc:1218 è tenuto al risarcimento del danno}
+> Offri una garanzia scritta: gli toglie il motivo per rifiutare.
+? promessa scritta; che cosa è cambiato; garanzie
+~ Mio zio aveva promesso di prestarmi i soldi e all'ultimo ha detto no | La finanziaria ha approvato il prestito e poi si è tirata indietro | Ho firmato il contratto contando su un prestito che non è arrivato | Avevo promesso un prestito a un amico che nel frattempo ha perso il lavoro | Posso rifiutarmi di prestare i soldi che avevo promesso per iscritto? | Il socio doveva finanziarmi e ha cambiato idea | La banca ha revocato il finanziamento già deliberato | Promessa scritta di mutuo non mantenuta | Mi hanno negato i soldi dopo avermi fatto spendere per la perizia
+
+@ ar_prestata_farina_o_grano | prestiti | prestito di merce da restituire uguale
++ Chi riceve in prestito cose come grano, legna o mattoni ne restituisce altre uguali; se non si può più, paga il valore del posto e del giorno in cui doveva restituire. {cc:1813 si obbliga a restituire altrettante cose della stessa specie e qualità} {cc:1818 questi è tenuto a pagarne il valore, avuto riguardo al tempo e al luogo in cui la restituzione si doveva eseguire}
+> Segna quantità, qualità e data: con prezzi che cambiano fa differenza.
+? merce; quantità; data della restituzione
+~ Ho prestato venti quintali di fieno e adesso costa il doppio | Mi deve cento bancali che non si trovano più in commercio | Gli avevo dato della legna e vuole ridarmi i soldi di tre anni fa | Prestito di mattoni fra imprese | Mi ha restituito un vino peggiore di quello prestato | Le uova prestate al collega pasticcere | Ho avuto in prestito del gasolio, quanto devo ridare? | Il vicino mi deve sacchi di concime mai restituiti | Le monete d'oro prestate vanno rese uguali? | La semente prestata non è più in vendita

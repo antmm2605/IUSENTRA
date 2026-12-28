@@ -1,0 +1,155 @@
+# Società di persone, professionisti e artigiani (cod. civ. 2188-2320)
+@ ar_commesso_sconto | consumatori | sconto o promessa fatta dal commesso
++ Il commesso può fare gli atti normali della vendita, ma non può dare sconti insoliti se non è autorizzato. {cc:2210 né concedere dilazioni o sconti che non sono d'uso, salvo che siano a ciò espressamente autorizzati}
++ I reclami sull'acquisto fatto con lui si possono presentare anche a lui. {cc:2212 i reclami relativi alle inadempienze contrattuali}
+> Fatti scrivere la promessa sullo scontrino o sul preventivo: a voce è difficile da provare.
+? scontrino; preventivo; nome del commesso
+~ il commesso mi aveva promesso il venti per cento in meno e alla cassa non risulta | la venditrice ha detto che potevo pagare in tre volte e il negozio nega | il titolare non riconosce lo sconto del dipendente | valgono le promesse di chi sta al banco? | mi hanno garantito la consegna gratuita a voce | il venditore ha sbagliato a farmi il prezzo e ora il capo vuole la differenza | posso fare il reclamo direttamente al commesso? | il ragazzo del negozio mi ha assicurato che potevo cambiarlo | prezzo scontato a voce e poi smentito dal responsabile | poteri dei commessi
+
+@ ar_direttore_negozio | impresa | direttore del negozio che firma per il titolare
++ Chi è messo a capo del negozio o di una sede può firmare tutti gli atti di quell'attività, ma non vendere o ipotecare gli immobili del titolare. {cc:2204 può compiere tutti gli atti pertinenti all'esercizio dell'impresa a cui è preposto} {cc:2204 non può alienare o ipotecare i beni immobili del preponente}
++ Se i limiti non sono iscritti nel registro delle imprese, di regola non valgono per i clienti e i fornitori. {cc:2206 la rappresentanza si reputa generale e le limitazioni di essa non sono opponibili ai terzi}
+> Se vuoi limitare i poteri del direttore fai una procura firmata davanti al notaio e iscrivila.
+? procura; visura; contratto firmato
+~ il direttore della filiale ha ordinato merce che non volevo | il responsabile del punto vendita ha firmato un contratto senza di me | che poteri ha chi gestisce il mio ristorante? | il gestore ha preso impegni con i fornitori a nome mio | institore | ho dato la procura al direttore e voglio limitarla | devo pagare gli ordini fatti dal responsabile del negozio? | il capo della sede secondaria può fare causa per l'azienda? | il direttore non mi ha detto che trattava per un altro | il responsabile può vendere il capannone dell'azienda?
+
+@ ar_conservare_fatture | impresa | quanti anni conservare fatture e registri
++ Registri, fatture e lettere dell'attività si conservano dieci anni dall'ultima registrazione. {cc:2220 devono essere conservate per dieci anni dalla data dell'ultima registrazione}
++ Si possono tenere anche in formato digitale, se restano fedeli e leggibili. {cc:2220 sempre che le registrazioni corrispondano ai documenti}
+> Se c'è una causa o un controllo in corso conserva tutto fino alla fine, anche oltre i dieci anni.
+? tipo di documenti; anno; controlli in corso
+~ ho chiuso il negozio, posso buttare le vecchie fatture? | per quanto tempo devo tenere la contabilità? | i registri dell'azienda di mio padre occupano una stanza | posso conservare le fatture solo sul computer? | ho perso i registri contabili di cinque anni fa | dopo quanti anni si butta il libro giornale? | il commercialista vuole restituirmi tutti i faldoni | conservazione delle scritture contabili | un allagamento ha distrutto la contabilità | posso eliminare la corrispondenza con i fornitori?
+
+@ ar_prezzo_non_concordato | contratti | prezzo dell'artigiano mai concordato prima
++ Se non avete deciso il prezzo e non ci sono tariffe o usi, lo stabilisce il giudice guardando il risultato e il lavoro che serviva. {cc:2225 è stabilito dal giudice in relazione al risultato ottenuto e al lavoro normalmente necessario per ottenerlo}
+> Offri per iscritto la cifra che ritieni giusta, con due preventivi di altri artigiani per confronto, e paga subito la parte che non discuti.
+? messaggi scambiati; lavoro fatto; preventivi di confronto
+~ l'idraulico mi ha chiesto trecento euro per dieci minuti | il fabbro non mi aveva detto il prezzo e ora esagera | elettricista senza preventivo, conto altissimo | non avevamo parlato di soldi e adesso vuole il doppio | il tappezziere ha fatto il lavoro e poi ha sparato una cifra | devo pagare quello che chiede se non c'era un accordo? | il conto del giardiniere mi sembra una follia | come si decide il prezzo se non c'è niente di scritto? | pronto intervento per la serratura, mi hanno spennato | sono un imbianchino e il cliente dice che il prezzo è troppo alto
+
+@ ar_professionista_non_iscritto | professionisti | professionista senza iscrizione all'albo
++ Chi fa un lavoro per cui serve l'albo e non è iscritto non può pretendere di essere pagato. {cc:2231 la prestazione eseguita da chi non è iscritto non gli dà azione per il pagamento della retribuzione}
++ Se viene cancellato dall'albo mentre lavora per te, il contratto finisce e gli spetta solo il giusto per l'utile già fatto. {cc:2231 a un compenso adeguato all'utilità del lavoro compiuto}
+> Controlla il nome sul sito dell'ordine. Esercitare senza titolo può essere anche reato: valuta una denuncia.
+? nome e ordine professionale; contratto; ricevute
+~ ho scoperto che il mio dentista non è laureato | il geometra che ha fatto il progetto non risulta iscritto | devo pagare uno psicologo senza abilitazione? | l'avvocato che mi seguiva era sospeso | il finto commercialista vuole la parcella | dove vedo se un ingegnere risulta nell'albo? | mi ha curato uno che non era fisioterapista | l'ingegnere è stato cancellato dall'ordine a metà lavoro | posso riavere i soldi dati a un falso medico? | esercizio abusivo della professione
+
+@ ar_professionista_sostituto | professionisti | incarico svolto da un collaboratore del professionista
++ Il professionista deve seguire l'incarico di persona. Può farsi aiutare o sostituire solo se l'accordo o l'uso lo permettono, e risponde lui di quello che fanno gli altri. {cc:2232 deve eseguire personalmente l'incarico assunto} {cc:2232 valersi, sotto la propria direzione e responsabilità, di sostituti e ausiliari}
+> Guarda che cosa dice l'incarico firmato e chiedi per iscritto chi segue davvero la tua pratica.
+? incarico scritto; chi ha svolto il lavoro; eventuali errori
+~ avevo scelto un chirurgo e mi ha operato un altro | il mio avvocato manda sempre il praticante in udienza | l'architetto ha fatto fare tutto a uno stagista | ho pagato lo specialista e mi ha visitato l'assistente | il commercialista ha passato la mia pratica a un collega senza dirmelo | l'errore l'ha fatto il collaboratore, chi mi risarcisce? | il notaio non c'era e ha seguito tutto la segretaria | il professionista può farsi sostituire? | mi avevano promesso il titolare dello studio | l'ingegnere non è mai venuto in cantiere, solo il suo aiutante
+
+@ ar_professionista_acconto | professionisti | anticipo e spese chiesti dal professionista
++ Il cliente deve anticipare le spese che servono per il lavoro e, secondo gli usi, versare degli acconti, se non avete deciso diversamente. {cc:2234 deve anticipare al prestatore d'opera le spese occorrenti al compimento dell'opera e corrispondere, secondo gli usi, gli acconti sul compenso}
+> Chiedi sempre fattura per ogni acconto e il conto di come sono state usate le somme.
+? accordo scritto; fatture; somme versate
+~ l'avvocato mi chiede mille euro prima di iniziare | è normale pagare un anticipo al geometra? | il commercialista vuole un acconto senza fattura | ho dato un fondo spese e non so come è stato usato | il notaio vuole i soldi prima dell'atto | posso rifiutarmi di pagare in anticipo l'architetto? | mi chiedono le spese vive prima della causa | ho versato l'acconto e non ha fatto niente | anticipo al consulente e poi ho cambiato idea | quanto può chiedere come fondo spese un avvocato?
+
+@ ar_cambiare_professionista | professionisti | cambiare avvocato, tecnico o commercialista
++ Il cliente può lasciare il professionista quando vuole, pagando le spese e il lavoro già fatto. {cc:2237 Il cliente può recedere dal contratto, rimborsando al prestatore d'opera le spese sostenute e pagando il compenso per l'opera svolta}
+> Mandagli una lettera o una PEC, chiedi il conto finale e la consegna dei documenti, e nomina subito chi lo sostituisce se ci sono scadenze.
+? incarico firmato; lavoro già svolto; scadenze in corso
+~ non mi trovo più bene con il mio avvocato | voglio revocare il mandato al legale | come lascio il commercialista a metà anno? | posso cambiare architetto a lavori iniziati? | il mio legale non risponde mai, voglio un altro | se cambio avvocato devo pagare quello vecchio? | revocare l'incarico al geometra | devo dare una penale per lasciare il consulente? | il nuovo avvocato può prendere la causa già iniziata? | non ho più fiducia nel professionista che mi segue
+
+@ ar_professionista_rinuncia | professionisti | professionista che lascia l'incarico a metà
++ Il professionista può lasciare solo per una ragione seria e senza creare danni al cliente. {cc:2237 Il prestatore d'opera può recedere dal contratto per giusta causa} {cc:2237 in modo da evitare pregiudizio al cliente}
++ Va pagato per l'utile che il cliente ha davvero avuto. {cc:2237 da determinarsi con riguardo al risultato utile che ne sia derivato al cliente}
+> Chiedi subito documenti e scadenze: se ti ha lasciato a ridosso di un termine, tieni le prove del danno.
+? lettera di rinuncia; scadenze; lavoro già pagato
+~ il mio avvocato ha rinunciato al mandato prima dell'udienza | il geometra non vuole più finire la pratica | il commercialista mi ha mollato a giugno | l'architetto se n'è andato a metà ristrutturazione | sono un consulente e il cliente non collabora, posso lasciare? | mi ha scritto che non mi segue più e la causa è tra una settimana | il perito ha abbandonato il lavoro dopo l'acconto | può un professionista piantare in asso il cliente? | rinuncia al mandato | il tecnico rinuncia all'incarico e vuole essere pagato tutto
+
+@ ar_utili_non_divisi | società | guadagni della società non distribuiti ai soci
++ Nelle società di persone ogni socio può avere la sua parte di utili dopo l'approvazione del rendiconto. {cc:2262 ciascun socio ha diritto di percepire la sua parte di utili dopo l'approvazione del rendiconto}
++ Le parti si presumono in proporzione a quanto ognuno ha messo; se non si sa, si presumono uguali. {cc:2263 si presumono proporzionali ai conferimenti} {cc:2263 esse si presumono eguali}
+> Nelle srl e nelle spa invece decidono i soci con il bilancio: guarda il verbale dell'assemblea.
+? tipo di società; rendiconto o bilancio; quote
+~ mio cugino tiene tutto l'incasso del bar che abbiamo insieme | siamo soci da tre anni e non ho mai visto un euro di utile | come si dividono i guadagni fra i soci? | l'altro socio dice che non c'è niente da spartire | la srl fa utili ma non li distribuisce | ho messo più soldi, mi spetta di più? | il socio di maggioranza decide di tenere i soldi in cassa | non abbiamo scritto le percentuali, come si dividono i guadagni? | rendiconto annuale mai presentato e niente dividendi | il mio socio si prende gli incassi e dice che siamo in perdita
+
+@ ar_socio_usa_beni | società | socio che usa per sé i beni della società
++ Un socio non può usare per sé le cose della società senza il consenso degli altri. {cc:2256 non può servirsi, senza il consenso degli altri soci, delle cose appartenenti al patrimonio sociale per fini estranei a quelli della società}
++ Se è un fatto grave può essere escluso. {cc:2286 gravi inadempienze delle obbligazioni che derivano dalla legge o dal contratto sociale}
+> Scrivigli di smettere e di pagare l'uso; raccogli ricevute, chilometri, foto.
+? che cosa usa; prove; patti sociali
+~ il mio socio usa il furgone della ditta per i traslochi suoi | l'altro socio va in vacanza con l'auto aziendale | il socio abita gratis nell'appartamento della società | usa gli operai della società per la sua casa | il socio paga le spese personali con la carta della ditta | posso impedirgli di usare il magazzino per le sue cose? | si è portato a casa il computer e gli attrezzi della società | mio fratello usa il capannone sociale per un'altra attività | il socio presta i macchinari della ditta agli amici | uso personale dei beni sociali
+
+@ ar_patto_leonino | società | accordo in cui un socio non rischia o non guadagna mai
++ È nullo l'accordo che toglie del tutto a un socio i guadagni oppure le perdite. {cc:2265 È nullo il patto con il quale uno o più soci sono esclusi da ogni partecipazione agli utili o alle perdite}
+> Si possono invece prevedere parti diverse, anche molto diverse. Fai rileggere la clausola prima di firmare.
+? patti sociali; accordi a parte; quote
+~ il socio vuole solo guadagnare e mai rimettere | ho firmato che le perdite sono tutte mie | un investitore mi chiede di riavere sempre i soldi anche se va male | è valido un accordo in cui io non prendo utili? | patto leonino | nel contratto della società c'è scritto che lui non risponde delle perdite | possiamo dividere novanta a me e dieci a lui? | mi vogliono come socio ma senza guadagni | il finanziatore entra in società senza rischiare niente | clausola che garantisce al socio il capitale comunque vada
+
+@ ar_socio_paga_debiti | società | soci di snc che pagano i debiti con i propri beni
++ Nella snc i soci rispondono dei debiti anche con i beni personali, ma il creditore deve prima provare a prendere i beni della società. {cc:2291 tutti i soci rispondono solidalmente e illimitatamente per le obbligazioni sociali} {cc:2304 non possono pretendere il pagamento dai singoli soci, se non dopo l'escussione del patrimonio sociale}
++ Un patto diverso fra i soci non vale verso i creditori. {cc:2291 Il patto contrario non ha effetto nei confronti dei terzi}
+> Se paghi tu, puoi chiedere agli altri soci la loro parte. Se il creditore ti chiede tutto subito, fai notare i beni della società.
+? visura della società; richiesta del creditore; beni della società
+~ la banca vuole la mia casa per i debiti della snc | siamo in due nella snc e il fornitore chiede tutto a me | possono pignorarmi lo stipendio per i debiti della società con mio fratello? | il creditore deve prendere prima i beni della ditta? | ho pagato io i debiti sociali, il mio socio mi deve la metà? | avevamo scritto che dei debiti rispondeva solo lui | cartella della società notificata al socio | sono socia di una società in nome collettivo e ho paura per la casa | responsabilità illimitata dei soci | il precetto per la snc è arrivato a me
+
+@ ar_nuovo_socio_debiti | società | entrare in una società che ha già dei debiti
++ Chi entra in una società di persone risponde anche dei debiti nati prima. {cc:2269 risponde con gli altri soci per le obbligazioni sociali anteriori all'acquisto della qualità di socio}
+> Prima di firmare chiedi bilanci, cartelle, banche e cause in corso, e fatti garantire per iscritto da chi vende.
+? visura; bilanci; situazione dei debiti
+~ mi propongono di entrare nella snc di un amico | sono diventato socio e ho scoperto debiti vecchi | rispondo di debiti fatti prima che arrivassi? | ho comprato la quota di una società piena di cartelle | che cosa controllo prima di diventare socio? | mi hanno nascosto i debiti quando sono entrata in società | voglio rilevare la parte di un socio che va in pensione | il fisco mi chiede tasse di quando non ero ancora socio | entrare come socio in un'attività già avviata | mio figlio entra nella mia società in nome collettivo
+
+@ ar_uscire_da_societa | società | uscire da una società ed essere liquidati
++ Si può uscire da una società di persone senza durata fissa con tre mesi di preavviso, oppure subito per una ragione seria. {cc:2285 contratta a tempo indeterminato o per tutta la vita di uno dei soci} {cc:2285 preavviso di almeno tre mesi} {cc:2285 quando sussiste una giusta causa}
++ Spetta il valore della quota in denaro, entro sei mesi. {cc:2289 hanno diritto soltanto ad una somma di danaro che rappresenti il valore della quota} {cc:2289 deve essere fatto entro sei mesi}
+> Manda la comunicazione con PEC o raccomandata e fai iscrivere l'uscita nel registro delle imprese: fino ad allora i creditori possono ancora cercarti.
+? patti sociali; durata della società; situazione dei conti
+~ non voglio più stare in società con mio cognato | come esco da una snc? | mi sono ritirato e non mi pagano la quota | quanto vale la mia parte se me ne vado? | voglio lasciare la società ma gli altri non mi rispondono | recesso del socio | quanto preavviso devo dare per uscire dalla società? | litigo con i soci e voglio andarmene subito | sono uscito da un anno e aspetto ancora i soldi | posso riprendermi quello che ho messo nella ditta?
+
+@ ar_socio_uscito_debiti | società | debiti chiesti a chi è uscito dalla società
++ Chi esce risponde ancora dei debiti nati fino al giorno dell'uscita, non di quelli dopo. {cc:2290 sono responsabili verso i terzi per le obbligazioni sociali fino al giorno in cui si verifica lo scioglimento}
++ L'uscita va resa pubblica: altrimenti non vale verso chi non lo sapeva. {cc:2290 in mancanza non è opponibile ai terzi che lo hanno senza colpa ignorato}
+> Prendi la visura storica: la data dell'iscrizione decide quali debiti ti riguardano.
+? visura storica; data di uscita; data del debito
+~ ho ceduto la quota cinque anni fa e mi chiedono i debiti | non sono più socio ma la banca mi scrive ancora | mi arriva una cartella di una società da cui sono uscito | ho venduto la mia parte e il fornitore mi fa causa | fino a quando rispondo dei debiti dopo essere uscito? | nessuno ha registrato la mia uscita dalla snc | mio padre era stato socio, ora chiedono i soldi a noi eredi | ho lasciato la società prima del debito | ex socio citato in giudizio | la mia uscita non risulta alla camera di commercio
+
+@ ar_creditore_del_socio | società | debito personale di un socio e quota della società
++ Finché la snc dura, chi ha un credito verso un socio non può far liquidare la quota. {cc:2305 non può chiedere la liquidazione della quota del socio debitore}
++ Può però prendere gli utili che spettano al socio. {cc:2270 può far valere i suoi diritti sugli utili spettanti al debitore}
++ Chi deve soldi alla società non può scalarli da quelli che gli deve un socio. {cc:2271 Non è ammessa compensazione fra il debito che un terzo ha verso la società e il credito che egli ha verso un socio}
+> Per una srl vale una regola diversa: la quota si può pignorare.
+? tipo di società; titolo del credito; utili
+~ il mio socio ha debiti personali, rischia anche la società? | il mio debitore è socio di una snc, posso prendere la quota? | l'ex moglie del mio socio vuole la sua parte della ditta | posso prendermi i guadagni che il debitore ha dalla società? | devo mille euro alla ditta ma il socio ne deve duemila a me | la finanziaria del mio socio minaccia la nostra attività | creditore particolare del socio | pignorare gli utili di un socio | il debito di gioco del socio tocca il negozio? | i creditori di mio fratello possono far chiudere la società?
+
+@ ar_ultimo_socio | società | società rimasta con un solo socio
++ Una società di persone può restare con un solo socio per sei mesi: poi si scioglie se non ne entra un altro. {cc:2272 quando viene a mancare la pluralità dei soci, se nel termine di sei mesi questa non è ricostituita}
+> Entro i sei mesi puoi far entrare un nuovo socio, oppure trasformare l'attività in ditta individuale o in srl: senti il commercialista per le tasse.
+? data di uscita dell'altro socio; tipo di società; contratti in corso
+~ mio fratello è uscito e sono rimasto solo nella snc | l'altro socio è morto, posso continuare da sola? | eravamo in due e adesso la società è solo mia | quanto tempo ho per trovare un nuovo socio? | posso tenere la sas senza accomandante? | la società con un socio solo si chiude? | mia moglie esce dalla snc e resto io | ho comprato la quota del mio unico socio | mancanza della pluralità dei soci | da snc a ditta individuale dopo l'uscita del socio
+
+@ ar_liquidare_snc | società | chiudere una snc o una sas e dividere quello che resta
++ Se i soci non sono d'accordo su chi chiude i conti, il liquidatore lo nomina il presidente del tribunale. {cc:2275 in caso di disaccordo, dal presidente del tribunale}
++ Prima si pagano i creditori, poi si dividono i beni fra i soci. {cc:2280 non possono ripartire tra i soci, neppure parzialmente, i beni sociali, finchè non siano pagati i creditori della società}
++ Quello che avanza serve prima a ridare quanto ognuno aveva messo. {cc:2282 l'attivo residuo è destinato al rimborso dei conferimenti}
+> Fate un elenco di debiti, crediti e beni prima di firmare lo scioglimento.
+? patti sociali; debiti; beni e crediti
+~ vogliamo chiudere la snc ma non siamo d'accordo su niente | chi nomina il liquidatore se litighiamo? | il socio liquidatore si è preso i soldi prima di pagare i fornitori | come si dividono i macchinari quando si chiude? | sciogliere una società fra fratelli | avevo prestato il locale alla società, lo riprendo? | la sas chiude e restano debiti | possiamo cancellare la società con i debiti ancora aperti? | il liquidatore non fa niente da due anni, si può togliere? | dopo la chiusura che cosa mi spetta di quello che ho versato?
+
+@ ar_cambiare_patti_sociali | società | cambiare le regole scritte della società
++ Nelle società di persone per cambiare il contratto serve il sì di tutti i soci, se non avete scritto altro. {cc:2252 può essere modificato soltanto con il consenso di tutti i soci, se non è convenuto diversamente}
+> Controlla se i patti prevedono la maggioranza. La modifica va fatta dal notaio e iscritta nel registro delle imprese.
+? patti sociali; modifica voluta; quote
+~ vogliono cambiare le percentuali senza il mio sì | un socio blocca il trasferimento della sede | possiamo cambiare l'oggetto della snc a maggioranza? | i miei soci hanno deciso di far entrare un altro senza chiedermi | modificare il contratto sociale | serve il notaio per cambiare i patti fra soci? | mia sorella non firma la modifica della società | far entrare mio figlio e gli altri non vogliono | si può cambiare la durata della società? | un solo socio contrario può fermare tutto?
+
+@ ar_societa_non_registrata | società | attività in due senza aver fatto una società
++ Se lavorate insieme come soci la società può esistere anche senza registrazione, e tutti rispondono dei debiti. {cc:2297 ferma restando la responsabilità illimitata e solidale di tutti i soci}
++ Verso i clienti si presume che ognuno possa firmare per tutti. {cc:2297 si presume che ciascun socio che agisce per la società abbia la rappresentanza sociale}
+> Per provarla contano conti in comune, soldi messi insieme, ordini fatti da entrambi. Mettete subito tutto per iscritto.
+? soldi versati; messaggi; conti e ordini
+~ ho aperto un locale con un amico ma è tutto intestato a lui | lavoriamo insieme da anni senza contratto e ora mi manda via | ho messo i soldi nel negozio del mio compagno senza carte | siamo soci sulla parola | società di fatto | come dimostro che eravamo soci? | il fisco dice che io e mio fratello siamo una società | gestivamo il banco al mercato in due e i debiti li chiedono a me | mi aveva promesso metà dell'attività | abbiamo iniziato senza notaio, valgono gli accordi?
+
+@ ar_socio_accomandante | società | socio di una sas che mette solo i soldi
++ Il socio accomandante rischia solo quello che ha messo. {cc:2313 i soci accomandanti rispondono limitatamente alla quota conferita}
++ Ma se si mette a gestire gli affari risponde di tutti i debiti e può essere escluso. {cc:2320 assume responsabilità illimitata e solidale verso i terzi per tutte le obbligazioni sociali e può essere escluso}
+> Può firmare solo con una procura per un singolo affare e controllare i conti una volta all'anno.
+? patti sociali; atti firmati; procure
+~ sono accomandante e mi chiedono i debiti della sas | mia moglie è accomandante ma sta in cassa tutto il giorno | posso firmare un ordine se sono socio accomandante? | differenza fra accomandante e accomandatario | che cosa rischia chi mette solo i soldi nella sas? | l'accomandante si comporta da capo | il fisco vuole soldi da me che ero solo accomandante | come socio di capitale posso vedere i conti? | l'accomandatario è morto, posso gestire io? | ho lavorato nella sas di cui sono accomandante
+
+@ ar_togliere_amministratore_socio | società | togliere l'amministrazione a un socio
++ Se il socio è stato nominato amministratore nel contratto, si può togliere solo per una ragione seria. {cc:2259 La revoca dell'amministratore nominato con il contratto sociale non ha effetto se non ricorre una giusta causa}
++ In quel caso ogni socio può chiederlo al giudice. {cc:2259 può in ogni caso essere chiesta giudizialmente da ciascun socio}
+> Raccogli prove di spese ingiustificate, conti nascosti, scadenze saltate: servono per dimostrare la ragione seria.
+? patti sociali; atto di nomina; fatti contestati
+~ l'amministratore della snc sta rovinando la ditta | vogliamo levare la firma a mio fratello | come si revoca il socio amministratore? | il socio che gestisce non paga le tasse | l'amministratore della sas non ci fa vedere i conti e vogliamo toglierlo | posso chiedere al tribunale di togliere l'amministratore? | è scritto nell'atto che amministra lui, si può cambiare? | revoca dell'amministratore per giusta causa | mio padre non è più in grado di gestire la società | il socio amministratore è sparito

@@ -180,16 +180,15 @@ def sezione(esito: EsitoGiurisprudenza) -> str:
     if not esito.pronunce:
         if esito.tema and esito.stato.startswith("nessuna pronuncia pertinente"):
             righe = ["**Giurisprudenza negli archivi di IUSENTRA**",
-                     f"- Fra le pronunce che citano la norma nessuna riguarda il tema «{esito.tema}»: non ne cito di "
-                     "estranee." if "non valutabile" not in esito.stato else
-                     "- Le pronunce dell'indice per questa norma non hanno il passo che la cita: non posso dire quali "
-                     f"riguardano il tema «{esito.tema}», quindi non le cito."]
+                     "- Fra le pronunce che citano la norma nessuna riguarda il caso raccontato: non ne cito di estranee."
+                     if "non valutabile" not in esito.stato else
+                     "- Per questa norma non ho sentenze già verificate su un caso come questo: non ne cito."]
             if esito.ricerca:
                 righe.append(f"- [Ricerca completa nell'archivio delle sentenze]({esito.ricerca})")
             return "\n".join(righe)
         return ""
-    titolo = ("**Giurisprudenza negli archivi di IUSENTRA** (pertinenti al tema «" + esito.tema + "»; leggere la "
-              "pronuncia prima di citarla)") if esito.tema else (
+    titolo = ("**Giurisprudenza negli archivi di IUSENTRA** (pertinenti al caso raccontato; leggere la pronuncia prima di "
+              "citarla)") if esito.tema else (
         "**Giurisprudenza negli archivi di IUSENTRA** (estremi trovati; leggere la pronuncia prima di citarla)")
     righe = [titolo]
     for p in esito.pronunce:

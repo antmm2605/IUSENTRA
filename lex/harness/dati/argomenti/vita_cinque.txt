@@ -1,0 +1,37 @@
+# Vita quotidiana: punti ancora senza risposta (27/12/2026)
+@ ar_parcheggiatore_abusivo | multe e strada | parcheggiatore abusivo che chiede soldi
++ Chi fa il parcheggiatore senza permesso prende una multa, e se ci ricasca rischia l'arresto. {dlgs285:7 senza autorizzazione l'attività di parcheggiatore o guardiamacchine sono puniti con la sanzione amministrativa} {dlgs285:7 si applica la pena dell'arresto da otto mesi a un anno e sei mesi}
+> Non sei obbligato a pagare. Se minaccia o ti danneggia l'auto chiama il 112: può essere estorsione.
+? luogo; richiesta; minacce o danni
+~ Un tizio vuole due euro per farmi parcheggiare | Davanti all'ospedale c'è uno che chiede soldi per il posto | Devo dare la mancia a chi mi fa segno di parcheggiare? | Allo stadio mi hanno chiesto dieci euro per lasciare l'auto in strada | Il guardiamacchine mi ha minacciato | Ho trovato la gomma bucata dopo aver detto no al parcheggiatore | Come denuncio un posteggiatore senza autorizzazione? | Ogni sera un uomo pretende soldi nella piazza | Pago il parchimetro e lui vuole altri soldi
+
+@ ar_mozzicone_scontrino | multe e strada | mozziconi, scontrini e gomme buttati a terra
++ È vietato buttare per terra mozziconi, scontrini, fazzoletti e gomme da masticare. {dlgs152:232bis È vietato l'abbandono di mozziconi dei prodotti da fumo sul suolo, nelle acque e negli scarichi} {dlgs152:232ter quali anche scontrini, fazzoletti di carta e gomme da masticare, è vietato l'abbandono di tali rifiuti sul suolo}
+> Se ti hanno fatto un verbale guarda importo, data e termine per il ricorso.
+? verbale; luogo; importo
+~ Mi hanno multato per aver gettato una sigaretta | Ho buttato lo scontrino per terra e c'era il vigile | È vero che si prende la multa per una gomma da masticare? | La cicca buttata dal finestrino | I clienti del bar lasciano le cicche davanti al mio portone | Quanto si paga per una sigaretta gettata sulla spiaggia? | Mi hanno ripreso mentre lasciavo un fazzoletto nel parco | Il Comune deve mettere i posacenere in strada? | Verbale per un pacchetto vuoto lasciato sul muretto
+
+@ ar_sabbia_conchiglie | multe e strada | portare via sabbia, conchiglie o sassi dalla spiaggia
++ Prendere sabbia, ghiaia, alghe o altri materiali dalla spiaggia senza permesso è vietato e punito. {codnav:1162 Chiunque estrae arena, alghe, ghiaia o altri materiali nell'ambito del demanio marittimo}
+> Se ti hanno fermato all'aeroporto o al porto conserva il verbale: gli importi cambiano secondo la regione.
+? che cosa; quantità; verbale
+~ Mi hanno fermato all'aeroporto con una bottiglia di sabbia | Posso portare a casa le conchiglie? | I bambini hanno preso dei sassi dalla spiaggia | Multa in Sardegna per la sabbia nello zaino | Ho raccolto ciottoli bianchi per il giardino | Si possono prendere le alghe per l'orto? | Hanno trovato conchiglie nella mia valigia | Un uomo carica sabbia con il furgone di notte | Volevo un ricordo del mare e mi hanno fatto un verbale | Che cosa rischio per un secchiello di sabbia?
+
+@ ar_gatto_graffia_auto | risarcimento danni | danni fatti da un gatto o da un animale del vicino
++ Chi tiene un animale paga i danni che fa, anche se è scappato, a meno che provi un caso imprevedibile. {cc:2052 Il proprietario di un animale o chi se ne serve per il tempo in cui lo ha in uso, è responsabile dei danni cagionati dall'animale, sia che fosse sotto la sua custodia, sia che fosse smarrito o fuggito, salvo che provi il caso fortuito}
+> Fai foto e cerca un testimone: devi dimostrare che è stato proprio quell'animale.
+? animale e padrone; danno; prove
+~ Il gatto del vicino mi ha graffiato la carrozzeria | Il cane di fianco ha scavato nel mio orto | Le galline di mio cugino hanno mangiato l'insalata del vicino | Un cavallo scappato mi ha sfondato la recinzione | Il gatto entra in casa e rompe i vasi | Il cane dell'amico mi ha distrutto il divano | Il pappagallo del vicino mi ha rovinato la zanzariera | Le capre del pastore hanno brucato le mie viti | Il mio gatto ha rovinato la moto di un altro, devo pagare? | Chi paga i danni del cane se il padrone era in vacanza?
+
+@ ar_posta_sbagliata | privacy | lettera di un altro arrivata nella mia cassetta
++ Non puoi aprire, tenere o buttare una lettera chiusa indirizzata a un altro: è un reato, se l'altro fa querela. {cp:616 Chiunque prende cognizione del contenuto di una corrispondenza chiusa, a lui non diretta} {cp:616 Il delitto è punibile a querela della persona offesa}
+> Rimettila nella cassetta giusta o ridalla al postino scrivendo «sconosciuto» o «indirizzo sbagliato».
+? lettera; destinatario; aperta o chiusa
+~ Nella mia cassetta c'è la posta del vecchio inquilino | Ho aperto per sbaglio una busta che non era mia | Il vicino mi apre la posta | Posso buttare le lettere di chi abitava qui prima? | Mio marito legge la mia corrispondenza | Il postino mette sempre le lettere nella buca sbagliata | Il portiere tiene le mie buste | Hanno strappato una lettera della banca indirizzata a me | Mia madre apre le lettere che mi arrivano
+
+@ ar_merce_diversa_reato | consumatori | negoziante che dà una cosa per un'altra
++ Consegnare in negozio una cosa diversa per origine, qualità o quantità da quella promessa è un reato. {cp:515 consegna all'acquirente una cosa mobile per un'altra, ovvero una cosa mobile, per origine, provenienza, qualità o quantità, diversa da quella dichiarata o pattuita}
+> Tieni scontrino, etichetta e la merce: puoi denunciare e chiedere indietro i soldi.
+? che cosa; etichetta o annuncio; scontrino
+~ Mi hanno venduto pesce scongelato come fresco | La borsa firmata del negozio era falsa | L'olio extravergine non era extravergine | Il macellaio mi ha dato un taglio diverso da quello pagato | Il maglione di cashmere è di acrilico | Al distributore è uscita meno benzina di quella pagata | L'orologio del negozio non è quello della vetrina | Il pane senza glutine conteneva glutine | Il gioielliere mi ha venduto oro di carati più bassi | Il mobile in legno massello è di truciolato
+

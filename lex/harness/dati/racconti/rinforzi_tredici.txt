@@ -1,0 +1,16 @@
+# Argomenti confusi fra loro dopo i lotti del 27/12/2026 sera: storie nuove, diverse da quelle di prova.
+ar_locatore_morto: la padrona di casa è mancata e i nipoti vogliono l'appartamento | gli eredi del locatore possono mandarmi via? | è morto chi mi affittava il negozio
+wa_inquilino_morto: è mancato il conduttore, chi mi restituisce le chiavi?
+ar_badante_testamento: la persona che mi cura da anni può ereditare? | vorrei ricompensare nel testamento chi mi accudisce
+pen_avviso_garanzia: ho avuto la notifica di un'informazione di garanzia | la Procura mi comunica che ci sono indagini su di me | risulto persona sottoposta alle indagini
+rc_errore_medico: al pronto soccorso mi hanno mandato via e avevo un infarto | dimessa troppo presto, sono stata ricoverata di nuovo d'urgenza | i medici non si sono accorti di un'emorragia
+ar_figlio_scappato: mia figlia minorenne vive dal suo ragazzo e non rientra a casa | il ragazzo di sedici anni se n'è andato di casa dopo una lite | mia figlia non vuole tornare e dorme da un'amica
+cons_prodotto_difettoso: la suola si è staccata dopo poche settimane | gli stivali comprati un mese fa si sono rotti | il commerciante dice che la garanzia non vale per le scarpe
+app_lavori_fatti_male: i pensili della cucina su misura sono montati storti | l'armadio fatto dal mobiliere non entra nella parete | il falegname ha sbagliato le porte
+ar_auto_nuova_ritardo: il falegname rimanda sempre la consegna dell'armadio | la cucina ordinata a marzo non è ancora arrivata
+fam_violenza_in_casa: mio marito mi ha puntato un coltello in cucina | la mia compagna mi lancia oggetti e mi minaccia | in casa ho paura di lui
+ar_prestanome: mi chiedono di intestarmi tre macchine in cambio di soldi
+rc_infiltrazioni: la macchia di umidità sul soffitto si allarga
+wb_intossicazione: ho mangiato frutti di mare e sono stata ricoverata | dopo il pranzo di nozze siamo stati male in dieci
+vc_convocazione: non ho ricevuto l'avviso dell'assemblea di condominio | hanno votato senza chiamarmi alla riunione del palazzo | la convocazione è arrivata il giorno dopo la riunione
+ar_prova_paternita: posso fare il test sul corpo di chi credo sia mio padre? | voglio essere dichiarato figlio di un uomo già morto

@@ -1,0 +1,195 @@
+# Processo civile, punti precisi chiesti dagli avvocati (27/12/2026). Norme rilette parola per parola.
+@ ar_foro_eredita | processo civile | tribunale competente per le cause di eredità
++ Decide il giudice del luogo in cui si è aperta la successione, cioè dell'ultimo domicilio del defunto. {cpc:22 È competente il giudice del luogo dell'aperta successione} {cc:456 nel luogo dell'ultimo domicilio del defunto}
++ Vale per la divisione, per le liti fra eredi fino alla divisione e per i crediti verso il defunto chiesti entro due anni dalla morte. {cpc:22 relative a petizione o divisione di eredità e per qualunque altra tra coeredi fino alla divisione} {cpc:22 entro un biennio dall'apertura della successione}
+> Controlla il certificato di residenza storico: se il defunto viveva da poco altrove, il foro può cambiare.
+? ultimo domicilio del defunto; data della morte; tipo di domanda
+~ mio padre viveva a Bari e noi figli a Milano: dove si fa la causa di divisione? | foro competente per la divisione ereditaria | a quale tribunale mi rivolgo per l'eredità di mia zia? | il foro delle cause fra coeredi è derogabile? | il defunto aveva la casa al mare e la residenza in città: quale giudice? | dove cito l'esecutore testamentario? | causa contro gli eredi per un debito del defunto: quale tribunale? | competenza territoriale per la petizione di eredità | mio fratello ha fatto causa per l'eredità nella sua città, è giusto? | dove si apre la successione ai fini della competenza?
+
+@ ar_foro_condominio | processo civile | tribunale competente per le cause di condominio e fra soci
++ Per le cause fra condomini, o fra un condomino e il condominio, decide il giudice del luogo dove si trova il palazzo. {cpc:23 il giudice del luogo dove si trovano i beni comuni o la maggior parte di essi}
++ Per le cause fra soci decide il giudice del luogo dove la società ha la sede. {cpc:23 Per le cause tra soci è competente il giudice del luogo dove ha sede la società}
+> Se lasci il condominio, la regola vale ancora per due anni dopo la divisione.
+? indirizzo del palazzo; sede della società; oggetto della lite
+~ abito a Roma ma il condominio è a Rimini: dove si fa causa? | foro per l'impugnazione della delibera condominiale | il condominio mi chiede le spese della casa al mare, quale giudice decide? | competenza per territorio nelle liti tra soci | dove si fa causa al proprio socio? | giudice competente per le liti tra condomini | la srl ha sede a Torino e io abito a Lecce: dove impugno? | il condominio può farmi causa dove abito? | foro del condominio ex articolo 23 | due soci litigano, uno sta in Sicilia: quale tribunale?
+
+@ ar_foro_pignoramento | esecuzione | tribunale competente per il pignoramento
++ Per case e mobili decide il giudice del luogo in cui si trovano. {cpc:26 è competente il giudice del luogo in cui le cose si trovano}
++ Per auto e moto conta invece la residenza, il domicilio o la sede del debitore. {cpc:26 Per l'esecuzione forzata su autoveicoli, motoveicoli e rimorchi è competente il giudice del luogo in cui il debitore ha la residenza}
++ Per obbligare a fare o disfare un lavoro conta il luogo dove va fatto. {cpc:26 è competente il giudice del luogo dove l'obbligo deve essere adempiuto}
+> Prima di notificare controlla la residenza attuale del debitore: se è sbagliata, si perde tempo e contributo.
+? tipo di bene; dove si trova; residenza del debitore
+~ in quale tribunale pignoro la casa al mare del debitore? | il pignoramento dell'auto si fa dove abita il proprietario? | foro dell'esecuzione mobiliare | il debitore ha un magazzino in un'altra città: dove pignoro la merce? | giudice competente per l'esecuzione degli obblighi di fare | la controparte ha pignorato nel tribunale sbagliato | dove si chiede di demolire un muro ordinato dalla sentenza? | terreno a cavallo di due circondari: quale tribunale per il pignoramento? | competenza territoriale nell'espropriazione immobiliare | quale tribunale per eseguire una sentenza sul furgone del debitore?
+
+@ ar_foro_scelto_contratto | processo civile | tribunale scelto nel contratto
++ Le parti possono scegliere nel contratto il tribunale competente per territorio. {cpc:28 La competenza per territorio può essere derogata per accordo delle parti}
++ Non si può per alcune cause: per esempio pignoramenti, provvedimenti urgenti e possessorie. {cpc:28 per i casi di esecuzione forzata, di opposizione alla stessa, di procedimenti cautelari e possessori}
++ L'accordo deve essere scritto e riguardare affari precisi; il foro scelto è l'unico solo se è detto in modo chiaro. {cpc:29 deve riferirsi ad uno o più affari determinati e risultare da atto scritto} {cpc:29 L'accordo non attribuisce al giudice designato competenza esclusiva quando ciò non è espressamente stabilito}
+> Se sei un consumatore, la clausola che ti manda lontano da casa di regola non vale.
+? contratto; clausola sul foro; chi sono le parti
+~ nel contratto c'è scritto che il foro competente è Milano: devo andare lì? | la clausola sul foro esclusivo va firmata due volte? | possiamo decidere noi il tribunale nel contratto? | deroga convenzionale alla competenza territoriale | il fornitore vuole fare causa nella sua città perché lo dice il contratto | foro esclusivo o alternativo: come si capisce? | clausola che fissa il tribunale per un'impresa | si può scegliere il tribunale per un sequestro? | la controparte ignora il foro scritto nel contratto | quando la scelta del giudice nel contratto non vale?
+
+@ ar_riassunzione_incompetenza | processo civile | riprendere la causa davanti al giudice giusto
++ La causa si riprende davanti al giudice competente nel termine dato dall'ordinanza; se non è indicato, entro tre mesi dalla comunicazione. {cpc:50 nel termine fissato nella} {cpc:50 il processo continua davanti al nuovo giudice}
++ Se il termine passa, il processo si estingue. {cpc:50 Se la riassunzione non avviene nei termini su indicati, il processo si estingue}
+> Riprendendo in tempo si salvano gli effetti della prima domanda, compresa la prescrizione interrotta.
+? ordinanza di incompetenza; data della comunicazione
+~ il giudice si è dichiarato incompetente: che cosa faccio adesso? | entro quando si riassume la causa dopo l'ordinanza di incompetenza? | ho sbagliato tribunale, devo ricominciare da zero? | translatio iudicii davanti al giudice competente | il tribunale dice che deve decidere il giudice di pace | è passato il termine per riassumere, che succede? | riassunzione dopo il regolamento di competenza | dopo l'incompetenza restano validi gli atti già fatti? | hanno mandato la causa a un altro tribunale | la causa si estingue se non la riprendo?
+
+@ ar_cambiare_avvocato_in_causa | professione forense | cambiare avvocato durante la causa
++ Il cliente può togliere l'incarico quando vuole, e anche l'avvocato può rinunciare. {cpc:85 La procura può essere sempre revocata e il difensore può sempre rinunciarvi}
++ Finché non arriva un nuovo avvocato, però, per l'altra parte vale ancora quello di prima. {cpc:85 non hanno effetto nei confronti dell'altra parte finchè non sia avvenuta la sostituzione del difensore}
+> Nomina subito il nuovo difensore e fagli avere il fascicolo: i termini della causa non si fermano.
+? procura firmata; prossima udienza; compenso già pagato
+~ voglio cambiare avvocato a metà causa | il mio difensore ha rinunciato al mandato una settimana prima dell'udienza | che effetto ha la revoca della procura verso la controparte? | le notifiche dopo la rinuncia al mandato a chi si fanno? | non mi fido più del mio legale: come lo sostituisco? | rinuncia al mandato e udienza fissata: il giudice rinvia? | posso revocare l'avvocato senza dare spiegazioni? | l'avvocato mi ha mollato, la causa va avanti lo stesso? | dopo la revoca chi riceve gli atti della causa? | sostituzione del difensore nel corso del giudizio
+
+@ ar_offese_negli_atti | processo civile | offese scritte negli atti della causa
++ Negli atti e in udienza non si possono usare espressioni offensive: il giudice può farle cancellare. {cpc:89 non debbono usare espressioni sconvenienti od offensive} {cpc:89 può disporre con ordinanza che si cancellino}
++ Se le offese non c'entrano con la causa, può dare alla persona offesa anche una somma. {cpc:89 può inoltre assegnare alla persona offesa una somma a titolo di risarcimento del danno anche non patrimoniale sofferto} {cpc:89 quando le espressioni offensive non riguardano l'oggetto della causa}
++ Per le offese che riguardano la causa di regola non si viene puniti per diffamazione. {cp:598 Non sono punibili le offese contenute negli scritti presentati}
+> Indica la pagina e la frase precisa e chiedi la cancellazione nel primo atto utile.
+? atto con le offese; pagina; legame con la causa
+~ nella comparsa l'avvocato avversario mi dà del bugiardo e del ladro | cancellazione delle espressioni offensive: come si chiede? | mia moglie ha scritto cose orribili su di me nel ricorso | posso querelare chi mi insulta negli atti del processo? | frasi sconvenienti negli scritti difensivi | l'altra parte in udienza mi ha offeso davanti al giudice | risarcimento per offese contenute negli atti | il collega ha usato toni insultanti nella memoria | nella causa mi accusano di cose che non c'entrano niente | quando le offese in giudizio non sono punibili?
+
+@ ar_compensazione_spese | processo civile | spese di causa divise fra le parti
++ Il giudice può dividere le spese solo in certi casi: se tutte e due le parti perdono su qualcosa, o se la questione è del tutto nuova o le sentenze sono cambiate. {cpc:92 Se vi è soccombenza reciproca} {cpc:92 assoluta novità della questione trattata o mutamento della}
++ Lo può fare anche per altre ragioni altrettanto gravi ed eccezionali, che deve spiegare. {cpc:92 Corte cost. n. 77/2018}
+> Se hai vinto e le spese sono state divise senza una vera spiegazione, puoi impugnare solo quel punto.
+? sentenza; motivi sulle spese; valore della causa
+~ ho vinto la causa ma il giudice ha compensato le spese | quando il giudice può compensare le spese di lite? | ho ragione io e mi devo pagare lo stesso l'avvocato | compensazione per gravi ed eccezionali ragioni | spese compensate senza motivazione: si può appellare? | soccombenza reciproca: come si dividono le spese? | la causa è finita in pareggio, chi paga gli avvocati? | impugnare solo il capo sulle spese | il giudice ha diviso a metà le spese della perizia e della causa | perché chi vince a volte non viene rimborsato?
+
+@ ar_credito_ceduto_in_causa | processo civile | diritto venduto mentre la causa è in corso
++ La causa va avanti fra le stesse parti anche se il credito o il bene viene venduto a un altro. {cpc:111 il processo prosegue tra le parti originarie}
++ Chi ha comprato può entrare nella causa, e la sentenza vale anche per lui. {cpc:111 il successore a titolo particolare può intervenire o essere chiamato nel processo} {cpc:111 spiega sempre i suoi effetti anche contro il successore a titolo particolare}
+> Se entra una società che dice di aver comprato il credito, chiedi che provi la cessione.
+? atto di cessione; data; causa in corso
+~ la banca ha ceduto il mio credito mentre facevamo causa | il venditore ha venduto la casa durante il processo | successione a titolo particolare nel diritto controverso | la società cessionaria interviene in giudizio: che prova deve dare? | la sentenza vale anche contro chi ha comprato l'immobile durante la causa? | hanno venduto il terreno su cui c'è la causa di confine | chi compra una casa con una causa in corso che rischia? | il cedente può essere estromesso? | l'acquirente può impugnare la sentenza contro il venditore? | è arrivata una nuova società al posto della banca nel processo
+
+@ ar_note_scritte_udienza | processo civile | note scritte al posto dell'udienza
++ Il giudice può sostituire l'udienza con note scritte, se non serve la presenza di altre persone oltre a parti e difensori. {cpc:127ter può essere sostituita dal deposito di note scritte, contenenti le sole istanze e conclusioni}
++ Dà almeno quindici giorni per depositarle. {cpc:127ter un termine perentorio non inferiore a quindici giorni per il deposito delle note}
++ Ci si può opporre entro cinque giorni. Se nessuno deposita le note, si dà un nuovo termine o si fissa un'udienza; se ancora nessuno si muove, la causa si estingue. {cpc:127ter entro cinque giorni dalla comunicazione} {cpc:127ter Se nessuna delle parti deposita le note nel termine assegnato} {cpc:127ter dichiara l'estinzione del processo}
+> Metti in agenda la scadenza delle note come un'udienza: vale come presenza.
+? provvedimento del giudice; data di comunicazione; termine per le note
+~ il giudice ha sostituito l'udienza con le note scritte | che succede se dimentico di depositare le note di trattazione scritta? | termine per opporsi alla trattazione scritta | udienza cartolare: che cosa si scrive nelle note? | nessuna delle parti ha depositato le note, la causa si estingue? | posso chiedere l'udienza in presenza invece delle note? | le note sostitutive dell'udienza si possono usare per nuove difese? | entro quanti giorni si depositano le note al posto dell'udienza? | mi è scaduto il termine delle note scritte ieri | quando l'udienza non può essere sostituita con le note?
+
+@ ar_udienza_video | processo civile | udienza in videoconferenza
++ Il giudice può fare l'udienza a distanza se bastano parti, difensori e ausiliari. {cpc:127bis mediante collegamenti audiovisivi a distanza può essere disposto dal giudice}
++ Lo comunica almeno quindici giorni prima; entro cinque giorni si può chiedere di farla in presenza. {cpc:127bis almeno quindici giorni prima dell'udienza} {cpc:127bis entro cinque giorni dalla comunicazione, può chiedere che l'udienza si svolga in presenza}
+> Prova il collegamento il giorno prima e tieni pronto il telefono del cancelliere.
+? provvedimento con il link; data dell'udienza
+~ mi hanno fissato l'udienza su Teams | posso chiedere che l'udienza da remoto si faccia in tribunale? | udienza da remoto: quanto prima va comunicata? | il cliente vive all'estero, può collegarsi in video? | collegamento audiovisivo caduto durante l'udienza | l'udienza civile si può fare in videochiamata? | mi oppongo all'udienza a distanza: termine | i testimoni si possono sentire in videoconferenza nella causa civile? | il giudice ha disposto il collegamento da remoto | non ho il computer per l'udienza online
+
+@ ar_notifica_140 | notifiche | atto lasciato in Comune perché non ero in casa
++ Se in casa non c'è nessuno che possa prendere l'atto, l'ufficiale giudiziario lo lascia in Comune, mette un avviso sulla porta e manda una raccomandata. {cpc:140 deposita la copia nella casa del comune dove la notificazione deve eseguirsi} {cpc:140 gliene dà notizia per raccomandata con avviso di ricevimento}
++ Per chi riceve la notifica vale dal ricevimento della raccomandata o, se non la ritira, dopo dieci giorni dalla spedizione. {cpc:140 Corte cost. n. 3/2010}
+> Vai subito in Comune con l'avviso: i termini per difendersi corrono anche se l'atto non lo ritiri.
+? avviso sulla porta; raccomandata; data di spedizione
+~ ho trovato un avviso sulla porta dell'ufficiale giudiziario | devo ritirare un atto in Comune, da quando contano i giorni? | notifica ai sensi dell'articolo 140: quando si perfeziona? | non ho ritirato la raccomandata informativa, la notifica vale? | compiuta giacenza e notifica dell'atto giudiziario | ero in ferie e mi hanno notificato un atto in Comune | manca la prova della raccomandata: la notifica è nulla? | l'avviso di ricevimento della raccomandata informativa va prodotto? | mi sono rifiutato di prendere l'atto dall'ufficiale giudiziario | l'atto depositato alla casa comunale quanto ci resta?
+
+@ ar_notifica_irreperibile | notifiche | notifica a chi ha residenza sconosciuta
++ Se non si sa dove vive il destinatario, l'atto si lascia in Comune: quello dell'ultima residenza o, se non si conosce, quello di nascita. {cpc:143 mediante deposito di copia dell'atto nella casa comunale dell'ultima residenza o, se questa è ignota, in quella del luogo di nascita del destinatario}
++ La notifica vale dal ventesimo giorno dopo. {cpc:143 nel ventesimo giorno successivo}
+> Prima servono ricerche vere, scritte nella relata: anagrafe, vicini, luogo di lavoro. Senza, la notifica è nulla.
+? certificato di residenza; ricerche fatte; relata
+~ il debitore è sparito e all'anagrafe risulta irreperibile | come notifico un atto a chi non ha più una residenza? | notifica ex articolo 143: quali ricerche servono? | quando si perfeziona la notifica all'irreperibile? | l'ufficiale giudiziario ha scritto «trasferito, sconosciuto» | mi hanno notificato per irreperibilità ma io avevo cambiato casa regolarmente | la controparte è stata cancellata dall'anagrafe | notificare la citazione a uno di cui non si sa niente | basta il certificato anagrafico per la notifica agli irreperibili? | mio marito se n'è andato e non so dove notificargli il ricorso
+
+@ ar_notifica_societa | notifiche | notifica a una società
++ L'atto si consegna nella sede al legale rappresentante, a chi è incaricato di riceverlo, a un altro addetto o al portiere. {cpc:145 mediante consegna di copia dell'atto al rappresentante o alla persona incaricata di ricevere le notificazioni o, in mancanza, ad altra persona addetta alla sede stessa}
++ In alternativa si può notificare alla persona che la rappresenta, se nell'atto ci sono la sua qualità e la sua residenza. {cpc:145 alla persona fisica che rappresenta l'ente qualora nell'atto da notificare ne sia indicata la qualità}
+> Le imprese hanno la PEC nei registri pubblici: l'avvocato di solito notifica lì, ed è la strada più sicura.
+? visura camerale; PEC della società; sede e rappresentante
+~ la società ha chiuso la sede, a chi notifico? | posso notificare la citazione all'amministratore della srl a casa sua? | l'atto è stato consegnato a un impiegato: vale? | come si notifica un atto a una spa? | la PEC della società è piena, che faccio? | sede legale vuota e notifica alla società | notifica a un'associazione non riconosciuta | la portinaia ha preso l'atto per la nostra ditta | notifica al legale rappresentante: che cosa va scritto nell'atto? | la società debitrice risulta trasferita e non trovo nessuno
+
+@ ar_orari_notifiche | notifiche | orari in cui si può notificare un atto
++ L'ufficiale giudiziario può notificare solo dalle sette alle ventuno. {cpc:147 Le notificazioni non possono farsi prima delle ore 7 e dopo le ore 21}
++ Via PEC si può sempre: per chi spedisce conta la ricevuta di accettazione. {cpc:147 possono essere eseguite senza limiti orari} {cpc:147 per il notificante, nel momento in cui è generata la ricevuta di accettazione}
++ Per chi riceve, una PEC arrivata fra le ventuno e le sette vale dalle sette. {cpc:147 la notificazione si intende perfezionata per il destinatario alle ore 7}
+> Se scade oggi, la PEC mandata entro mezzanotte è in tempo per chi notifica.
+? ricevuta di accettazione; ricevuta di consegna; giorno di scadenza
+~ ho mandato la PEC alle undici di sera dell'ultimo giorno: è in tempo? | l'ufficiale giudiziario può venire alle dieci di sera? | notifica via PEC dopo le ventuno | mi è arrivata una PEC a mezzanotte, da quando conto i giorni? | si può notificare un atto di domenica? | scissione degli effetti nella notifica telematica | la ricevuta di consegna è delle 23.50: la notifica è valida? | a che ora si può ricevere una notifica a casa? | termine che scade oggi e notifica PEC serale | la notifica fatta alle sei del mattino è nulla?
+
+@ ar_pubblici_proclami | notifiche | notifica a moltissime persone
++ Se i destinatari sono troppi o non si riesce a trovarli tutti, il capo del tribunale può autorizzare la notifica per pubblici proclami. {cpc:150 per il rilevante numero dei destinatari o per la difficoltà di identificarli tutti} {cpc:150 può autorizzare, su istanza della parte interessata e sentito il pubblico ministero, la notificazione per pubblici proclami}
++ Copia dell'atto resta in Comune e un estratto viene pubblicato. {cpc:150 copia dell'atto è depositata nella casa comunale}
+> Prepara l'elenco delle persone già trovate: il giudice può chiedere di notificare a loro nel modo normale.
+? elenco dei destinatari; visure; ricerche già fatte
+~ devo fare causa a duecento eredi di un terreno | il terreno da usucapire è intestato a decine di persone morte da anni | notifica per pubblici proclami: chi la autorizza? | come si notifica quando i comproprietari sono centinaia? | graduatoria con migliaia di candidati: come notifico a tutti? | non riesco a trovare tutti gli intestatari catastali | istanza per i pubblici proclami | l'usucapione contro proprietari sconosciuti come si notifica? | la notifica tramite pubblicazione in Gazzetta quando si può usare? | gli eredi sono sparsi in Argentina e non li conosco tutti
+
+@ ar_procura_difettosa | processo civile | procura dell'avvocato mancante o sbagliata
++ Si può rimediare: il giudice dà un termine per rilasciare la procura o rifarla. {cpc:182 il giudice assegna alle parti un termine perentorio} {cpc:182 per il rilascio della procura alle liti o per la rinnovazione della stessa}
++ Se si rispetta il termine, il difetto sparisce e gli effetti valgono dall'inizio. {cpc:182 L'osservanza del termine sana i vizi}
+> Se te ne accorgi da solo, deposita subito una nuova procura: non aspettare che lo dica l'altra parte.
+? procura; visura della società; data della prima notifica
+~ la procura non è firmata: la causa è persa? | l'avversario dice che la mia procura è nulla | la procura l'ha firmata uno che non era più amministratore | sanatoria del difetto di procura | manca l'autorizzazione dell'assemblea per stare in giudizio | il giudice mi ha dato un termine per regolarizzare la procura | procura alle liti rilasciata dopo la citazione | l'amministratore di condominio non aveva la delibera per fare causa | difetto di rappresentanza e termine perentorio | la procura è generica e la controparte la contesta
+
+@ ar_ordinanza_183ter | processo civile | vincere subito con un'ordinanza anticipata
++ In tribunale il giudice può dare ragione subito a chi ha fatto causa, se i fatti sono provati e le difese dell'altro sono chiaramente infondate. {cpc:183ter può pronunciare ordinanza di accoglimento della domanda quando i fatti costitutivi sono provati e le difese della controparte appaiono manifestamente infondate}
++ L'ordinanza si può eseguire subito e si può contestare con un reclamo. {cpc:183ter è provvisoriamente esecutiva, è reclamabile ai sensi dell'articolo 669-terdecies}
++ Al contrario, se la domanda è chiaramente infondata, il giudice la può respingere subito. {cpc:183quater può pronunciare ordinanza di rigetto della domanda quando questa è manifestamente infondata}
+> Vale solo per diritti di cui si può disporre e va chiesta: il giudice non lo fa da solo.
+? documenti che provano i fatti; difese dell'altra parte
+~ ho tutte le prove, posso avere una decisione rapida in tribunale? | ordinanza di accoglimento della domanda in corso di causa | l'altro non ha difese serie: si può chiudere prima? | ordinanza di manifesta infondatezza della domanda | come si impugna l'ordinanza definitoria? | il giudice può respingere subito una causa assurda contro di me? | presupposti dell'ordinanza ex art. 183-ter | decisione anticipata nel processo civile | l'ordinanza di accoglimento diventa giudicato? | mi fanno una causa senza senso, devo aspettare anni?
+
+@ ar_somme_non_contestate | processo civile | farsi pagare subito la parte non contestata
++ Se l'altra parte ammette una parte del debito, il giudice può ordinarne subito il pagamento. {cpc:186bis può disporre, fino al momento della precisazione delle conclusioni, il pagamento delle somme non contestate dalle parti costituite}
++ L'ordinanza vale come titolo per il pignoramento, anche se poi la causa si estingue. {cpc:186bis L'ordinanza costituisce titolo esecutivo e conserva la sua efficacia in caso di estinzione del processo}
+> Serve che l'altra parte sia costituita: con chi è contumace non si può.
+? comparsa dell'altra parte; importo ammesso
+~ l'altro dice che mi deve cinquemila euro invece di diecimila: posso avere subito i cinquemila? | ordinanza ex 186-bis: quando si chiede? | la controparte contesta solo gli interessi | pagamento delle somme non contestate in corso di causa | il debitore ha ammesso metà del debito nella comparsa | si può ottenere un acconto durante la causa civile? | l'ordinanza di pagamento delle somme non contestate è titolo esecutivo? | il convenuto contumace e le somme non contestate | hanno riconosciuto una parte delle fatture | posso pignorare con un'ordinanza presa durante la causa?
+
+@ ar_proposta_giudice | processo civile | proposta di accordo fatta dal giudice
++ Il giudice può proporre un accordo fino a quando manda la causa in decisione. {cpc:185bis formula alle parti ove possibile} {cpc:185bis una proposta transattiva o conciliativa}
++ Chi la rifiuta senza un buon motivo e poi non ottiene di più può dover pagare le spese venute dopo. {cpc:91 Se accoglie la domanda in misura non superiore all'eventuale proposta conciliativa} {cpc:91 condanna la parte che ha rifiutato senza giustificato motivo la proposta}
+> Fai due conti con l'avvocato: quanto chiedi, quanto offrono, quanto costano altri anni di causa.
+? proposta scritta; somma chiesta; spese già fatte
+~ il giudice ci ha proposto di chiudere a ottomila euro | che succede se rifiuto la proposta conciliativa del giudice? | conviene accettare la proposta del tribunale? | proposta ex art. 185-bis: conseguenze sulle spese | il giudice ha già fatto capire come la pensa con la proposta | rifiuto della conciliazione e condanna alle spese | il giudice che propone un accordo si può ricusare? | mi offrono meno di quello che chiedo, il giudice spinge per accettare | la proposta transattiva del giudice è obbligatoria? | ho detto no all'accordo e ho vinto la stessa cifra: chi paga?
+
+@ ar_rifare_perizia | processo civile | rifare la perizia o cambiare il perito
++ Il giudice può sempre far rifare la perizia e, per motivi gravi, cambiare il perito. {cpc:196 Il giudice ha sempre la facoltà di disporre la rinnovazione delle indagini e, per gravi motivi, la sostituzione del consulente tecnico}
++ Se il perito non è imparziale si può ricusare, almeno tre giorni prima dell'udienza in cui deve comparire. {cpc:192 almeno tre giorni prima dell'udienza di comparizione}
+> La richiesta passa solo se indichi errori precisi, meglio con una relazione del tuo tecnico di parte.
+? relazione del perito; osservazioni del consulente di parte; errori trovati
+~ la perizia del tribunale è piena di errori, si può rifare? | rinnovazione della CTU: quando la concede il giudice? | il perito è amico dell'altra parte | come si ricusa il consulente tecnico? | voglio un altro perito, questo non ha nemmeno visto la casa | chiedere la sostituzione del CTU | il CTU non risponde alle osservazioni del nostro tecnico | termine per la ricusazione del consulente d'ufficio | il giudice può ignorare la perizia? | la CTU va rinnovata se è nulla?
+
+@ ar_verificazione_firma | prove | dimostrare che la firma contestata è vera
++ Chi vuole usare un documento con la firma negata deve chiedere la verifica e portare altre firme per il confronto. {cpc:216 La parte che intende valersi della scrittura disconosciuta deve chiederne la verificazione} {cpc:216 producendo o indicando le scritture che possono servire di comparazione}
++ Se non la chiede, quel documento non può essere usato contro chi ha negato la firma. {cpc:216 deve chiederne la verificazione}
+> Porta firme sicure dello stesso periodo, come atti dal notaio, carte d'identità e contratti di banca.
+? originale del documento; firme di confronto
+~ l'altro nega di aver firmato il contratto, che cosa devo fare? | istanza di verificazione della scrittura privata | mi dice che la firma sulla scrittura non è sua | perizia calligrafica per una firma contestata in causa | la firma sulla fideiussione è stata disconosciuta | quali scritture di comparazione si usano? | dopo il disconoscimento chi deve provare la firma? | posso chiedere al giudice di controllare la firma del debitore morto? | serve l'originale per la verificazione della firma? | gli eredi non riconoscono la firma del padre sul prestito
+
+@ ar_esibizione_ordine | prove | ottenere un documento che ha l'altra parte
++ Si può chiedere al giudice di ordinare all'altra parte, o a un terzo, di mostrare un documento necessario. {cpc:210 può ordinare all'altra parte o a un terzo di esibire in giudizio un documento o altra cosa di cui ritenga necessaria l'acquisizione al processo}
++ Chi non obbedisce senza motivo paga una pena in denaro, e il giudice può tenerne conto nel decidere. {cpc:210 Se la parte non adempie senza giustificato motivo all'ordine di esibizione, il giudice la condanna a una pena pecuniaria}
+> Indica il documento in modo preciso: una richiesta generica, solo per cercare prove, viene respinta.
+? quale documento; chi lo ha; perché serve
+~ la banca ha i contabili ma non li deposita in causa | come faccio ad avere il registro presenze dal datore durante la causa? | istanza di esibizione ex articolo 210 | il giudice può obbligare un terzo a dare un documento? | l'altra parte nasconde le fatture | che rischia chi non rispetta l'ordine di esibizione? | esibizione dei libri contabili nel processo civile | richiesta esplorativa di documenti | mi servono i redditi della controparte per la causa | il giudice ha ordinato di mostrare il contratto e loro non lo fanno
+
+@ ar_informazioni_pa_causa | prove | documenti che ha un ufficio pubblico
++ Il giudice può chiedere da solo a un ufficio pubblico le informazioni e i documenti che servono alla causa. {cpc:213 il giudice può richiedere d'ufficio alla pubblica amministrazione le informazioni scritte}
++ L'ufficio ha sessanta giorni per rispondere o spiegare perché non può. {cpc:213 L'amministrazione entro sessanta giorni dalla comunicazione}
+> Prima prova con l'accesso agli atti: il giudice non fa ricerche al posto di chi poteva farle da solo.
+? ufficio che ha i documenti; richiesta già fatta; risposta
+~ il giudice può chiedere all'INPS i contributi della controparte? | il Comune non mi dà un documento che serve in causa | richiesta di informazioni alla pubblica amministrazione nel processo | il verbale dei vigili non l'ho mai avuto: lo può chiedere il giudice? | articolo 213 del codice di procedura civile | l'Agenzia delle Entrate può dare al giudice i redditi del mio ex? | l'ufficio non risponde alla richiesta del tribunale | acquisire una pratica edilizia in causa | il giudice civile può farsi dare gli atti dal catasto? | chi chiede i dati alla motorizzazione durante la causa?
+
+@ ar_ispezione_giudice | prove | ispezione ordinata dal giudice
++ Il giudice può ordinare di far vedere una cosa o un luogo, se è indispensabile e non crea un grave danno. {cpc:118 le ispezioni che appaiano indispensabili per conoscere i fatti della causa} {cpc:118 senza grave danno per la parte o per il terzo}
++ Chi rifiuta senza motivo paga da cinquecento a tremila euro, e il rifiuto pesa nella decisione. {cpc:118 il giudice la condanna a una pena pecuniaria da euro 500 a euro 3.000} {cpc:118 può da questo rifiuto desumere argomenti di prova}
+> Se temi per la tua riservatezza, chiedi al giudice modi e orari precisi.
+? provvedimento del giudice; luogo o cosa da vedere
+~ il vicino non fa entrare il perito nel suo appartamento | il giudice può venire a vedere la casa? | rifiuto l'ispezione nella mia abitazione: che cosa rischio? | ispezione giudiziale di un immobile | l'altra parte non fa vedere il macchinario rotto | l'ispezione si può ordinare anche a chi non è in causa? | mi hanno chiesto di far controllare il mio corpo per la causa | sanzione per chi non consente l'ispezione | la controparte nega l'accesso al cantiere | sopralluogo del giudice nella causa di confine
+
+@ ar_parte_non_porta_testimoni | prove | perdere i testimoni perché nessuno li ha chiamati
++ Chi non cita i testimoni, o non si presenta quando vanno sentiti, perde il diritto di sentirli, salvo che l'altra parte li voglia. {cpc:208 il giudice istruttore la dichiara decaduta dal diritto di farla assumere} {cpc:208 salvo che l'altra parte presente non ne chieda l'assunzione} {dispattcpc:104 Se la parte senza giusto motivo non fa chiamare i testimoni davanti al giudice, questi la dichiara, anche d'ufficio, decaduta dalla prova}
++ Nell'udienza dopo si può chiedere di tornare indietro, se l'assenza non dipendeva da lei. {cpc:208 può chiedere nell'udienza successiva al giudice la revoca dell'ordinanza}
+> Cita i testimoni almeno sette giorni prima e tieni le ricevute: sono la prova che hai fatto tutto.
+? lettere ai testimoni; verbale dell'udienza; motivo dell'assenza
+~ mi sono dimenticato di citare i testimoni per l'udienza | decadenza dalla prova testimoniale | il giudice ha detto che ho perso i testimoni | la controparte non ha intimato i testi: che cosa chiedo? | l'avvocato era malato e i testimoni non sono stati sentiti | revoca dell'ordinanza di decadenza dalla prova | si può rimediare se il teste non è stato chiamato? | il testimone non citato si può sentire un'altra volta? | termine per citare i testimoni in udienza | l'altro avvocato ha rinunciato ai suoi testimoni, posso sentirli io?
+
+@ ar_interrogatorio_formale | prove | rispondere all'interrogatorio in causa
++ Con l'interrogatorio formale si chiede all'altra parte di ammettere fatti contrari a lei. Deve rispondere di persona. {cpc:231 La parte interrogata deve rispondere personalmente}
++ Se non si presenta o non risponde senza un buon motivo, il giudice può considerare veri quei fatti, guardando anche le altre prove. {cpc:232 può ritenere come ammessi i fatti dedotti nell'interrogatorio}
+> Se non puoi andare, manda subito un certificato: il giudice può fissare un altro giorno.
+? provvedimento con le domande; data; motivo dell'assenza
+~ sono stato chiamato a rispondere all'interrogatorio in una causa civile | non mi sono presentato all'interrogatorio formale, che succede? | la controparte non si è presentata a rispondere | interpello della controparte: a che serve? | posso leggere le risposte all'interrogatorio? | mancata risposta all'interrogatorio formale | al posto mio può andare mia moglie all'interrogatorio? | conviene chiedere l'interrogatorio formale dell'avversario? | che differenza c'è fra interrogatorio libero e formale? | il legale rappresentante deve andare di persona a rispondere?

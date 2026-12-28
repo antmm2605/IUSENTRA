@@ -1,0 +1,26 @@
+# Storie in più per gli argomenti confusi con i lotti nuovi (27/12/2026, prova con 2.326 argomenti)
+ar_passeggero_ferito: Il terzo trasportato contro quale compagnia fa causa? | Viaggiavo come passeggera, chi devo chiamare in giudizio? | Ero a bordo ma non guidavo, a chi mando la richiesta di risarcimento? | Azione diretta del trasportato
+vs_molestie_lavoro: Un impiegato mi ha palpata e l'ufficio del personale non ha mosso un dito | Ho segnalato le avances di un collega e nessuno è intervenuto | La ditta sapeva dei commenti sessuali e li ha ignorati | Mi hanno detto di lasciar perdere quando ho raccontato delle molestie
+vf_adozione: Vivo da sola e vorrei diventare madre adottiva
+ar_maternita_autonoma: Ho una bottega mia e sono al sesto mese, che soldi mi danno? | Gestisco da sola un bar e nasce mio figlio in estate, c'è un aiuto? | Lavoro in proprio e aspetto due gemelli | Commerciante incinta: chi mi versa l'indennità?
+rc_cose_in_custodia: Una signora è caduta nel mio locale perché avevamo appena lavato per terra | Sono il titolare di un ristorante e un avventore è inciampato nel tappeto | Nel mio negozio una cliente si è fatta male su uno scalino, devo pagare io?
+vs_permesso_scaduto: Mancano pochi giorni alla fine del mio permesso e non ho ancora chiesto il rinnovo | Il soggiorno mi finisce la settimana prossima, che cosa rischio?
+vy_permesso_lavoro: Con il permesso che ho posso passare a un altro datore? | Ho un'offerta migliore ma il mio permesso è per lavoro stagionale | Se cambio ditta devo rifare il permesso?
+ar_prestanome: Mi conviene far mettere a mio nome la macchina di un altro? | Mio cugino mi prega di risultare proprietario del suo furgone
+ar_firma_falsa: Nel contratto compaio io ma non l'ho firmato di mio pugno | Disconoscere una firma che non è mia
+pen_stalking: Il mio compagno mi pedina e vuole sapere sempre dove sono | Mio marito mi aspetta fuori dall'ufficio e mi legge i messaggi di nascosto | Mi sorveglia giorno e notte e mi fa paura
+vx_prescrizione_reato: Mi contestano un fatto di otto anni fa, vale ancora? | Dopo tanti anni possono ancora processarmi? | È una storia vecchissima e adesso mi arriva la querela
+vs_mantenimento_nero: Mi sto separando e lui sposta i risparmi su conti in Svizzera | Prima della causa mio marito ha fatto sparire il denaro
+ar_siepe: Senza avvisarmi ha potato fino al tronco le mie piante sul confine | Chi mi ripaga la siepe che il confinante ha rovinato?
+prop_rumori_vicino: Nel palazzo c'è chi tiene tanti animali e il baccano è continuo
+ar_segreto_indagini: Fino a quando restano segrete le indagini? | Un atto dell'indagine quando si può pubblicare? | Quando cade il segreto sulle indagini?
+ar_conversione_pignoramento: Posso versare a rate per fermare la vendita all'asta della casa? | Pagare a rate il debito e salvare l'immobile pignorato | Ho una parte dei soldi, la vendita si può bloccare?
+wd_debito_gia_pagato: Avevo saldato tutto e mi vendono lo stesso l'appartamento | Il creditore va avanti con l'asta anche se ho già pagato | Come fermo l'esecuzione per un debito che non esiste più?
+prev_ricorso_giudiziale: Il comitato dell'INPS mi ha dato torto, adesso posso andare dal giudice? | Hanno respinto il ricorso amministrativo sulla pensione | Dopo il no del ricorso interno all'ente quanto tempo ho per la causa?
+cds_multa_non_pagata: Che succede se lascio passare i termini e non pago il verbale? | Ho dimenticato una contravvenzione di qualche mese fa
+amm_sospensiva: Domattina mi buttano giù la casa e ho già fatto ricorso | Come blocco subito la demolizione in attesa del TAR? | Il ricorso è depositato ma l'ordine lo eseguono la settimana prossima
+ar_spiaggia_libera: Lo stabilimento mi caccia dalla riva dove voglio stendere l'asciugamano | Posso mettere l'ombrellone sulla battigia? | Il titolare del lido dice che davanti al suo tratto non ci si può fermare
+ar_animali_esotici: Nel palazzo c'è chi tiene vipere in una teca | Ho paura del pitone di quello del secondo piano
+lav_mobbing: Il responsabile mi umilia davanti a tutti ogni giorno | Il titolare mi chiama incapace davanti alla clientela | Il direttore mi insulta in negozio
+ar_dipendente_pubblico: Lavoro in Regione e mi spostano di sede, a quale giudice mi rivolgo? | Sono impiegato comunale e contesto un ordine di servizio, giudice del lavoro o TAR?
+priv_opposizione_garante: Ho preso una sanzione dal Garante della privacy per le mail pubblicitarie | Come contesto la multa dell'autorità sulla privacy?

@@ -294,7 +294,7 @@ RICORSO_414 = Scheda(
 )
 
 APPELLO_LAVORO = Scheda(
-    regola="lav_appello", materia="lavoro", nome="appello nel rito del lavoro",
+    regola="lav_appello", materia="lavoro", nome="appello contro la sentenza del giudice del lavoro",
     segnali=(r"appell", r"\blavoro\b|lavorator|licenzia|retribu"), esclusi=(r"penal|imputat|tributar",), punteggio=4,
     tipi=frozenset({"parere", "redazione", "calcolo"}),
     capito="Appello contro la sentenza del giudice del lavoro.",

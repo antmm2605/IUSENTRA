@@ -1,0 +1,204 @@
+# Come si svolge una causa civile, l'esecuzione e il processo di famiglia: punti ancora senza risposta (27/12/2026)
+@ ar_non_parlo_italiano_causa | processo civile | in causa senza sapere l'italiano
++ In causa si usa l'italiano, ma per sentire chi non lo conosce il giudice può nominare un interprete. {cpc:122 In tutto il processo è prescritto l'uso della lingua italiana} {cpc:122 Quando deve essere sentito chi non conosce la lingua italiana, il giudice può nominare un interprete}
+> Avvisa subito il tuo avvocato, così lo chiede prima dell'udienza. Porta già tradotti i documenti stranieri.
+? lingua; udienza; documenti
+~ Il mio testimone parla solo rumeno | Sono straniera e devo parlare con il giudice della separazione | Posso portare un'amica che traduce in tribunale? | I documenti della causa sono in arabo | Chi paga l'interprete nella causa civile? | Non capisco che cosa dice il giudice | Mia suocera cinese deve testimoniare | Il contratto è in inglese, il giudice lo legge? | Devo giurare in una lingua che non conosco | Ho firmato un verbale in italiano senza capirlo
+
+@ ar_sordo_in_tribunale | processo civile | persona sorda o muta davanti al giudice
++ Chi è sordo o muto può ricevere le domande e rispondere per iscritto, e se serve il giudice nomina un interprete. {cpc:124 le interrogazioni e le risposte possono essere fatte per iscritto. Quando occorre, il giudice nomina un interprete}
+> Avvisa la cancelleria prima dell'udienza e chiedi l'interprete della lingua dei segni.
+? udienza; tipo di aiuto; avvocato
+~ Mio padre è sordo e deve testimoniare | Come parlo con il giudice se sono muta? | Serve l'interprete dei segni in udienza | Mia moglie non sente e l'hanno chiamata in causa | Posso rispondere al giudice scrivendo? | Il testimone ha perso la voce dopo un'operazione | In tribunale non mettono i sottotitoli | Il giudice parlava e non sentivo niente | Mio fratello usa la lingua dei segni
+
+@ ar_come_comportarsi_udienza | processo civile | come ci si comporta in udienza
++ Si sta in silenzio, senza armi o bastoni e senza segni di approvazione o disapprovazione. {cpc:129 Chi interviene o assiste all'udienza non può portare armi o bastoni e deve stare a capo scoperto e in silenzio} {cpc:129 È vietato fare segni di approvazione o di disapprovazione}
++ Il giudice può sentire le parti di persona, e tu puoi farti assistere dall'avvocato. {cpc:117 ha facoltà di ordinare la comparizione personale delle parti in contraddittorio tra loro per interrogarle liberamente sui fatti della causa. Le parti possono farsi assistere dai difensori}
+> Porta un documento, spegni il telefono e parla solo quando il giudice te lo chiede.
+? data e aula; se devi essere sentito; avvocato
+~ È la mia prima udienza, che cosa devo fare? | Come ci si veste in tribunale? | Devo parlare io o parla l'avvocato? | Posso portare mia madre in aula? | Posso registrare l'udienza con il telefono? | Il giudice mi farà delle domande? | Posso interrompere l'altro se dice una bugia? | Sono agitata per l'udienza di domani mattina, come mi comporto? | Devo alzarmi quando entra il giudice? | Posso entrare a vedere la causa di un amico?
+
+@ ar_notifica_modo_diverso | processo civile | notifica fatta in un modo scelto dal giudice
++ Il giudice può ordinare di notificare un atto in un modo diverso dal solito, anche per proteggere la riservatezza o la dignità di una persona. {cpc:151 Il giudice può prescrivere, anche d'ufficio, con decreto steso in calce all'atto, che la notificazione sia eseguita in modo diverso da quello stabilito dalla legge} {cpc:151 di riservatezza o di tutela della dignità}
+> Va chiesto prima di notificare, spiegando perché il modo normale non va bene.
+? atto; motivo; tentativi già fatti
+~ Posso notificare un atto con WhatsApp? | Il debitore si nasconde e non ritira niente | Vorrei che l'atto non arrivasse al lavoro davanti a tutti | Si può notificare con la mail normale? | Mio marito vive su una barca, come gli mando gli atti? | Non voglio che i miei figli vedano la busta del tribunale | Il messo torna sempre con l'atto non consegnato | C'è urgenza e la posta è troppo lenta | Il giudice ha autorizzato una notifica particolare | Notifica tramite i social
+
+@ ar_presenza_perito | processo civile | essere presenti quando il perito fa i controlli
++ Puoi esserci di persona, con l'avvocato e con un tuo tecnico, e puoi fare osservazioni al perito. {cpc:194 le parti possono intervenire alle operazioni in persona e a mezzo dei propri consulenti tecnici e dei difensori, e possono presentare al consulente, per iscritto o a voce, osservazioni e istanze}
+> Se il perito non ti ha avvisato della data, fallo dire subito dall'avvocato.
+? data del sopralluogo; perito; consulente di parte
+~ Il perito del giudice viene a casa, devo esserci? | Il CTU ha fatto il sopralluogo senza dirmelo | Posso parlare con il consulente del tribunale? | Devo far entrare il perito e l'altra parte in casa mia? | Mi conviene pagare un mio tecnico? | Il consulente ha sentito solo la controparte | Alla visita del medico del tribunale può venire il mio dottore? | Non posso esserci il giorno del sopralluogo | Il vicino vuole entrare insieme al perito | Che cosa posso dire al consulente durante le misure?
+
+@ ar_accordo_dal_perito | processo civile | accordo fatto davanti al perito
++ Se vi mettete d'accordo davanti al perito si scrive un verbale firmato, e il giudice può renderlo valido come una sentenza da eseguire. {cpc:199 Se le parti si conciliano, si redige processo verbale della conciliazione} {cpc:199 attribuisce con decreto efficacia di titolo esecutivo al processo verbale}
+> Fai scrivere importi, date e chi paga il perito e gli avvocati.
+? accordo; somme; date
+~ Il perito ci ha proposto di metterci d'accordo | Abbiamo firmato un accordo davanti al consulente del giudice | L'accordo dal CTU vale come una sentenza? | L'altro non rispetta quello che ha firmato dal perito | Il consulente insiste per chiudere, devo accettare? | Chi paga il perito se ci accordiamo? | Posso ripensarci dopo l'accordo con il tecnico del tribunale? | Il medico legale del giudice ha trovato una cifra che va bene a tutti | Conciliazione durante la perizia | Ci siamo accordati prima della fine della perizia
+
+@ ar_giudice_vuole_miei_documenti | processo civile | documenti chiesti a chi non è parte della causa
++ Il giudice può ordinare anche a un estraneo di mostrare un documento, ma deve tenere conto dei suoi diritti. {cpc:211 Quando l'esibizione è ordinata ad un terzo, il giudice istruttore deve cercare di conciliare nel miglior modo possibile l'interesse della giustizia col riguardo dovuto ai diritti del terzo}
++ Puoi opporti entrando nella causa prima della scadenza. {cpc:211 Il terzo può sempre fare opposizione contro l'ordinanza di esibizione, intervenendo nel giudizio prima della scadenza del termine assegnatogli}
+> Non ignorare l'ordine: guarda la data e chiedi a un avvocato se ci sono segreti o dati di altri.
+? ordine ricevuto; documento; scadenza
+~ Il tribunale mi ordina di dare i documenti di un mio cliente | Non c'entro con la causa e mi chiedono le fatture | La mia azienda deve mostrare le buste paga di un ex dipendente | Posso rifiutarmi di consegnare un contratto al giudice? | Mi chiedono le registrazioni delle telecamere per la causa di altri | La banca deve dare i miei estratti conto al giudice? | Sono il commercialista e vogliono le carte della società | Il giudice vuole vedere la mia cartella clinica in una causa di altri | Ho ricevuto un ordine di esibizione e non sono parte | Quanto tempo ho per oppormi alla richiesta di documenti?
+
+@ ar_ammesso_in_causa | processo civile | aver ammesso un fatto davanti al giudice
++ Quello che ammetti contro di te in una causa è una prova piena, se riguarda diritti di cui puoi disporre. {cc:2733 Essa forma piena prova contro colui che l'ha fatta, purché non verta su fatti relativi a diritti non disponibili}
++ Vale anche se è scritto in un atto firmato da te. {cpc:229 La confessione spontanea può essere contenuta in qualsiasi atto processuale firmato dalla parte personalmente}
+> Prima di essere sentito ripassa i fatti con l'avvocato: di' la verità ma rispondi solo alla domanda.
+? che cosa hai detto; verbale; atto firmato
+~ Ho detto al giudice che i soldi li avevo presi | Mi sono fatto scappare una cosa contro di me in udienza | L'altro ha ammesso il debito davanti al giudice | Posso rimangiarmi quello che ho riconosciuto davanti al giudice? | Ho firmato un atto dove riconosco l'errore | La mia ammissione vale come prova? | Il convenuto ha detto la verità senza volerlo | Che differenza c'è fra confessione in causa e fuori? | Ho ammesso di aver rotto il muro | L'avvocato ha ammesso un fatto senza chiedermelo
+
+@ ar_giuramento_decide_causa | processo civile | giuramento che decide la causa
++ Una parte può sfidare l'altra a giurare su un fatto: se chi deve giurare non si presenta o rifiuta, perde su quel punto. {cpc:233 Il giuramento decisorio può essere deferito in qualunque stato della causa davanti al giudice istruttore} {cpc:239 se non si presenta senza giustificato motivo all'udienza all'uopo fissata, o, comparendo, rifiuta di prestarlo o non lo riferisce all'avversario, soccombe}
++ Quando l'altro si è detto pronto a giurare non si può più tornare indietro. {cpc:235 non può più revocarlo quando l'avversario ha dichiarato di essere pronto a prestarlo}
+> È l'ultima carta: se l'altro giura il falso perdi lo stesso. Usalo solo se non hai altre prove.
+? fatto da provare; altre prove; udienza
+~ Non ho prove, posso farlo giurare davanti al giudice? | In che cosa consiste il giuramento che chiude la causa? | Mi hanno chiesto di giurare che ho pagato | Se non vado a giurare perdo la causa? | Voglio che mia sorella giuri di non aver preso i soldi | Posso chiedere all'altro di giurare per primo? | Ho cambiato idea sul giuramento chiesto alla controparte | L'avversario si è rifiutato di giurare | Il giudice ha letto la formula e dovevo giurare | Conviene far giurare chi mente sempre?
+
+@ ar_bambino_testimone_civile | processo civile | bambino chiamato a testimoniare in una causa
++ Sotto i quattordici anni si viene sentiti solo se è davvero necessario, e senza giuramento. {cpc:248 I minori degli anni quattordici possono essere sentiti solo quando la loro audizione è resa necessaria da particolari circostanze. Essi non prestano giuramento}
+> Nelle separazioni è diverso: lì il giudice ascolta il figlio per capire che cosa vuole, non come testimone.
+? età; che cosa ha visto; altri testimoni
+~ Mia figlia di dieci anni ha visto l'incidente, può testimoniare? | Vogliono chiamare mio figlio come testimone | Un ragazzino di tredici anni vale come testimone? | L'unico che ha visto è un bambino | Mio nipote deve andare dal giudice a dire che cosa ha visto | Il compagno di scuola di mio figlio può testimoniare? | Non voglio che la bambina entri in tribunale | Il minore deve giurare? | Il figlio del vicino era presente quando mi ha minacciato | A che età si può fare il testimone?
+
+@ ar_chiamare_testimoni | processo civile | come si convocano i testimoni
++ I testimoni ammessi si convocano con l'ufficiale giudiziario oppure con una raccomandata o una PEC mandata dall'avvocato. {cpc:250 intima ai testimoni ammessi dal giudice istruttore di comparire nel luogo, nel giorno e nell'ora fissati} {cpc:250 può essere effettuata dal difensore attraverso l'invio di copia dell'atto mediante lettera raccomandata con avviso di ricevimento o a mezzo posta elettronica certificata}
+> Avvisali anche a voce e dai loro la lettera per il datore di lavoro.
+? nomi e indirizzi; udienza; lettera inviata
+~ Basta che telefoni io al testimone? | Il mio testimone non ha ricevuto la lettera | Chi deve avvisare i testimoni dell'udienza? | Il testimone vuole un foglio per il lavoro | Quanto prima va mandata la convocazione al teste? | Ho cambiato testimone, posso? | Il testimone abita all'estero | La raccomandata al testimone è tornata indietro | Il testimone chiede il rimborso del treno | Posso portare un testimone senza averlo detto prima?
+
+@ ar_visita_corporale_causa | processo civile | visita medica ordinata dal giudice in una causa
++ Il giudice può far fare la visita dal solo medico nominato, con ogni cautela per il rispetto della persona. {cpc:260 disporre che vi proceda il solo consulente tecnico} {cpc:260 deve procedersi con ogni cautela diretta a garantire il rispetto della persona}
+> Puoi farti accompagnare dal tuo medico. Rifiutare senza motivo può pesare contro di te.
+? visita; medico nominato; documenti sanitari
+~ Il giudice vuole che mi visiti un medico | Posso rifiutare la visita del medico del tribunale? | Mi hanno chiesto di spogliarmi alla visita legale | Alla visita per l'incidente può esserci il mio medico? | La controparte può assistere alla mia visita? | Devo fare un esame del sangue per la causa? | Il medico del giudice mi ha trattata male | Mi vergogno di farmi visitare per la causa | Che cosa succede se non vado dal medico nominato? | Visita psichiatrica ordinata nella causa
+
+@ ar_causa_dimenticata | processo civile | causa lasciata ferma e chiusa dal giudice
++ Se la causa viene cancellata e nessuno la riprende entro tre mesi si estingue. {cpc:307 deve essere riassunto davanti allo stesso giudice nel termine perentorio di} {cpc:307 altrimenti il processo si estingue}
++ Il diritto resta e puoi fare un'altra causa, ma ognuno si paga le spese già fatte. {cpc:310 L'estinzione del processo non estingue l'azione} {cpc:310 Le spese del processo estinto stanno a carico delle parti che le hanno anticipate}
+> Controlla subito la prescrizione prima di ricominciare. Se l'ha dimenticata l'avvocato puoi chiedergli i danni.
+? data dell'ultima udienza; provvedimento; termini
+~ La mia causa è stata cancellata dal ruolo | L'avvocato si è dimenticato della causa e l'hanno chiusa | Causa estinta, posso ricominciare? | Nessuno ha ripreso il processo dopo la morte di papà | Il giudice ha dichiarato l'estinzione | Chi paga se la causa finisce così? | Sono passati anni e della causa non so più niente | Ho perso il termine per riassumere | Il processo si è estinto ma il debito c'è ancora | Posso usare le prove della vecchia causa in quella nuova?
+
+@ ar_accordo_giudice_pace | processo civile | mettersi d'accordo dal giudice di pace senza fare causa
++ Puoi chiedere al giudice di pace, anche a voce, di provare a farvi mettere d'accordo prima di fare causa. {cpc:322 L'istanza per la conciliazione in sede non contenziosa è proposta anche verbalmente al giudice di pace competente per territorio}
++ Se l'accordo riguarda una causa che spetta a lui, il verbale si può eseguire come una sentenza. {cpc:322 costituisce titolo esecutivo a norma dell'articolo 185, ultimo comma, se la controversia rientra nella competenza del giudice di pace}
+> È una strada che costa poco, utile fra vicini o per piccole somme. Se l'altro non viene resta la causa.
+? problema; altra parte; somma
+~ Vorrei fare pace con il vicino davanti a un giudice senza fare causa | Esiste un modo economico per accordarsi in tribunale? | Il giudice di pace può convocarci per parlare? | Non voglio spendere per l'avvocato, ma solo un accordo ufficiale | Come si chiede una conciliazione al giudice di pace? | L'accordo dal giudice di pace vale? | Mi devono trecento euro e vorrei chiuderla bene | L'altro non rispetta il verbale fatto dal giudice di pace | Si può andare dal giudice solo per mettersi d'accordo? | Conciliazione prima della causa per una lite di cortile
+
+@ ar_ritirare_cassazione | processo civile | rinunciare al ricorso in Cassazione
++ Si può rinunciare fino a quando non è cominciata la relazione in udienza o fino al giorno dell'adunanza. {cpc:390 La parte può rinunciare al ricorso principale o incidentale finchè non sia cominciata la relazione alla udienza, o sino alla data dell'adunanza camerale}
++ La rinuncia è firmata da te e dall'avvocato. {cpc:390 con atto sottoscritto dalla parte e dal suo avvocato}
+> Prima mettiti d'accordo con l'altra parte sulle spese: di regola chi rinuncia può doverle pagare.
+? data dell'udienza; accordo; spese
+~ Ho fatto ricorso in Cassazione ma ci siamo accordati | Voglio lasciar perdere la Cassazione | Fino a quando posso ritirare il ricorso? | Se rinuncio alla Cassazione pago le spese? | L'altra parte vuole che ritiri il ricorso | L'avvocato può rinunciare senza la mia firma? | Mi hanno detto che perdo in Cassazione, mi conviene rinunciare? | Rinuncia al ricorso dopo la transazione | Ho già pagato la Cassazione, posso fermarla? | Che cosa succede alla sentenza se rinuncio?
+
+@ ar_lavoratore_soldi_in_causa | lavoro | avere una parte dei soldi prima della fine della causa di lavoro
++ Nella causa di lavoro il giudice può far pagare subito le somme che il datore non contesta. {cpc:423 dispone con ordinanza il pagamento delle somme non contestate}
++ Se il diritto è già accertato può far pagare anche un anticipo al lavoratore. {cpc:423 disporre con ordinanza il pagamento di una somma a titolo provvisorio quando ritenga il diritto accertato e nei limiti della quantità per cui ritiene già raggiunta la prova}
+> L'ordinanza si esegue subito, ma l'anticipo si restituisce se alla fine perdi.
+? somme chieste; somme ammesse dal datore; stato della causa
+~ La causa con il mio ex capo dura troppo e non ho soldi | Il datore dice che mi deve solo una parte, intanto me la può dare? | Posso avere un anticipo dal giudice del lavoro? | Aspetto gli stipendi arretrati da due anni di causa | Il giudice può ordinare di pagare prima della sentenza di lavoro? | L'azienda ha ammesso di dovermi il TFR ma non paga | Vivo senza stipendio mentre c'è la causa | Ordinanza di pagamento al lavoratore | Mi hanno dato un acconto durante la causa, devo ridarlo se perdo? | Ho prove sicure degli straordinari, devo aspettare la fine?
+
+@ ar_pagare_ufficiale_giudiziario | esecuzione | pagare l'ufficiale giudiziario per evitare il pignoramento
++ Puoi evitare il pignoramento dando all'ufficiale giudiziario la somma dovuta e le spese. {cpc:494 Il debitore può evitare il pignoramento versando nelle mani dell'ufficiale giudiziario la somma per cui si procede e l'importo delle spese}
++ Mentre paghi puoi riservarti di chiedere indietro i soldi. {cpc:494 All'atto del versamento si può fare riserva di ripetere la somma versata}
+> Fatti dare la ricevuta e fai scrivere la riserva nel verbale.
+? somma del precetto; spese; verbale
+~ L'ufficiale giudiziario è alla porta, posso pagarlo? | Se do i soldi adesso se ne va? | Ho paura che mi portino via i mobili, posso pagare subito? | Ho pagato l'ufficiale giudiziario ma il debito non era mio | Posso dargli solo una parte? | Mi ha rilasciato una ricevuta, basta? | Preferisco pagare che farmi pignorare la televisione | Posso pagare e poi fare causa per riavere i soldi? | Accetta anche il bancomat? | È venuto quando non c'ero, posso ancora pagare?
+
+@ ar_orario_ufficiale_giudiziario | esecuzione | quando può venire l'ufficiale giudiziario a pignorare
++ Non può pignorare nei giorni di festa né fuori orario, salvo permesso del giudice. {cpc:519 Il pignoramento non può essere eseguito nei giorni festivi, né fuori delle ore indicate nell'articolo 147, salvo che ne sia data autorizzazione}
++ Le ore vanno dalle sette alle ventuno, e se ha cominciato in tempo può finire. {cpc:147 prima delle ore 7 e dopo le ore 21} {cpc:519 Il pignoramento iniziato nelle ore prescritte può essere proseguito fino al suo compimento}
+> Se è venuto fuori orario annota l'ora, chiedi copia del verbale e senti subito l'avvocato.
+? giorno e ora; verbale; presenti
+~ L'ufficiale giudiziario può venire la domenica? | Sono arrivati a pignorare alle sei di mattina | Possono venire a Natale a prendermi i mobili? | Era quasi notte quando hanno cominciato | Può entrare se non ci sono? | Mi avvisa prima di venire? | A che ora passa di solito l'ufficiale giudiziario? | È venuto il giorno della festa del patrono | Ha iniziato alle otto di sera e ha finito tardissimo | Può forzare la porta di sabato?
+
+@ ar_custode_mobili_pignorati | esecuzione | chi tiene i mobili pignorati e chi lo paga
++ Se il creditore lo chiede i mobili vengono portati in un deposito o dati a un custode diverso dal debitore. {cpc:520 trasportandole presso un luogo di pubblico deposito oppure affidandole a un custode diverso dal debitore}
++ Il custode è pagato solo se l'ha chiesto e gli è stato riconosciuto quando l'hanno nominato. {cpc:522 Il custode non ha diritto a compenso se non l'ha chiesto e se non gli è stato riconosciuto dall'ufficiale giudiziario all'atto della nomina}
+> Non vendere, non nascondere e non rovinare le cose pignorate: è un reato.
+? verbale; custode; cose pignorate
+~ Posso usare il divano pignorato? | Mi hanno nominato custode e voglio essere pagato | Il creditore vuole portare via subito le mie cose | Dove finiscono i mobili pignorati? | Chi paga il magazzino delle cose pignorate? | Il custode ha perso il mio televisore | Posso regalare un mobile pignorato? | Sono cugino del debitore e mi hanno fatto custode | Hanno preso i gioielli, chi li tiene?
+
+@ ar_auto_pignorata_consegnare | esecuzione | dover consegnare l'auto pignorata
++ Dopo il pignoramento hai dieci giorni per consegnare l'auto con i documenti all'istituto vendite giudiziarie. {cpc:521bis l'intimazione a consegnare entro dieci giorni i beni pignorati, nonché i titoli e i documenti relativi alla proprietà e all'uso dei medesimi, all'istituto vendite giudiziarie}
++ Dopo quel termine, se la polizia ti ferma ritira la carta di circolazione. {cpc:521bis gli organi di polizia che accertano la circolazione dei beni pignorati o comunque li rinvengono procedono al ritiro della carta di circolazione}
+> Se l'auto ti serve per lavorare dillo subito all'avvocato: ci sono limiti da far valere.
+? data dell'atto; auto; uso per lavoro
+~ Mi hanno pignorato la macchina, posso ancora guidarla? | Devo portare la mia auto all'istituto vendite | Che cosa rischio se non consegno la macchina pignorata? | La polizia mi ha tolto il libretto perché l'auto è pignorata | La moto pignorata è in garage da un mese | Quanto tempo ho per consegnare il veicolo? | Dove si porta l'auto pignorata? | Quanti giorni ho per portare il camion pignorato al deposito? | Se giro con il motorino pignorato mi fermano? | Devo dare anche le chiavi e il libretto dell'auto presa dai creditori?
+
+@ ar_comprare_mobili_asta | esecuzione | comprare oggetti alle vendite del tribunale
++ Hai diritto di vedere le cose almeno tre giorni prima, anche online, e le ricevi solo dopo aver pagato tutto. {cpc:533 assicura agli interessati la possibilità di esaminare, anche con modalità telematiche, le cose poste in vendita almeno tre giorni prima della data fissata} {cpc:533 non può consegnare la cosa all'acquirente prima del pagamento integrale del prezzo}
+> Controlla bene lo stato: nelle vendite del tribunale di regola non c'è garanzia per i difetti.
+? annuncio; oggetto; prezzo e scadenza
+~ Vorrei comprare un orologio a un'asta giudiziaria | Posso provare l'auto prima dell'asta del tribunale? | Ho vinto un'asta di mobili e non me li danno | Come funziona l'istituto vendite giudiziarie? | L'oggetto comprato all'asta è rotto | Posso pagare a rate un bene all'asta? | Voglio vedere le macchine sequestrate in vendita | Dove trovo gli annunci delle aste di oggetti? | Mi hanno dato una fattura per l'asta del tribunale | Conviene comprare gioielli alle aste giudiziarie?
+
+@ ar_oggetti_invenduti | esecuzione | cose pignorate che nessuno compra
++ Se le cose non si vendono dopo il secondo tentativo, un creditore può farne pignorare altre; se non ce ne sono, la procedura si chiude. {cpc:540bis Quando le cose pignorate risultano invendute a seguito del secondo o successivo esperimento} {cpc:540bis dichiara l'estinzione del procedimento}
+> Il debito però resta: il creditore può cercare lo stipendio, il conto o altri beni.
+? tentativi di vendita; creditori; altri beni
+~ I miei mobili pignorati non li ha comprati nessuno | Asta deserta per la seconda volta | Se nessuno compra mi ridanno le cose? | Il creditore può tornare a pignorare altro? | Il pignoramento dei mobili è finito in niente | La macchina all'asta è rimasta invenduta | Il debito si cancella se l'asta va deserta? | Sono creditore e la vendita non ha dato soldi | Quante volte possono riprovare a vendere? | Hanno chiuso la procedura perché non c'era più niente
+
+@ ar_tenersi_bene_debitore | esecuzione | creditore che vuole tenersi la cosa pignorata
++ Il creditore può chiedere che la cosa pignorata sia data a lui invece di venderla. {cpc:505 Il creditore pignorante può chiedere l'assegnazione dei beni pignorati, nei limiti e secondo le regole contenute nei capi seguenti}
++ Se ci sono altri creditori serve l'accordo di tutti. {cpc:505 l'assegnazione può essere chiesta a vantaggio di uno solo o di più, d'accordo fra tutti}
+> Se la cosa vale più del credito dovrai pagare la differenza.
+? bene; valore; altri creditori
+~ Posso prendermi la macchina del debitore invece dei soldi? | Il creditore vuole tenersi il mio furgone | L'asta è andata deserta, posso chiedere io il bene? | Se il bene vale più del debito che cosa succede? | Assegnazione del bene pignorato | Siamo in tre creditori e uno vuole la casa | Mi conviene prendere i macchinari invece di venderli? | Il giudice può dare la casa alla banca? | Posso avere il quadro che gli hanno pignorato?
+
+@ ar_banca_con_ipoteca_avvisata | esecuzione | avvisare la banca che ha l'ipoteca sulla casa pignorata
++ Chi pignora deve avvisare entro cinque giorni i creditori che hanno un'ipoteca; senza avviso il giudice non può far vendere. {cpc:498 a cura del creditore pignorante ed entro cinque giorni dal pignoramento, un avviso} {cpc:498 In mancanza della prova di tale notificazione, il giudice non può provvedere sull'istanza di assegnazione o di vendita}
+> Prima di pignorare fai una visura: se la banca ha un'ipoteca alta potresti non prendere niente.
+? visura; ipoteche; data del pignoramento
+~ Chi avvisa la banca del pignoramento? | Il mio debitore ha una casa con l'ipoteca | Se la banca ha l'ipoteca io prendo qualcosa? | Il giudice ha fermato la vendita perché manca un avviso | Ho un'ipoteca e nessuno mi ha detto dell'asta | La casa pignorata ha tre ipoteche | Passa prima la banca o il condominio? | Avviso ai creditori iscritti | Quanto tempo ho per avvisare chi ha l'ipoteca?
+
+@ ar_mentire_sui_redditi_separazione | famiglia | coniuge che nasconde i redditi nella separazione
++ Chi dà informazioni o documenti falsi o incompleti sui soldi può essere punito dal giudice nella decisione e nelle spese. {cpc:473bis18 Il comportamento della parte che in ordine alle proprie condizioni economiche rende informazioni o effettua produzioni documentali inesatte o incomplete è valutabile}
+> Raccogli foto, viaggi, auto e pagamenti: il giudice può ordinare indagini della polizia tributaria.
+? documenti depositati; indizi; stile di vita
+~ Mio marito dichiara poco ma ha la barca | Lei lavora in nero e dice che è disoccupata | Il mio ex ha nascosto un conto nella separazione | Ha presentato la dichiarazione dei redditi a metà | Guadagna molto ma al giudice dice di no | Come dimostro che mente sullo stipendio? | Ha intestato tutto alla madre prima della separazione | Non ha portato gli estratti conto al giudice | Dice di non avere soldi per il mantenimento e va in vacanza | Che cosa rischia chi mente sui redditi al giudice?
+
+@ ar_relazione_assistenti_sociali | famiglia | relazione dei servizi sociali nella causa sui figli
++ Il giudice deve dire che cosa devono fare i servizi e entro quando; tu puoi leggere e copiare le relazioni. {cpc:473bis27 il giudice indica in modo specifico l'attività ad essi demandata e fissa i termini} {cpc:473bis27 Le parti possono prendere visione ed estrarre copia delle relazioni}
++ La relazione deve distinguere i fatti accertati da quello che hanno detto le persone e dalle opinioni. {cpc:473bis27 sono tenuti distinti i fatti accertati, le dichiarazioni rese dalle parti e dai terzi e le eventuali valutazioni formulate dagli operatori}
+> Se contiene errori rispondi con una memoria entro la data fissata, con documenti e testimoni.
+? relazione; errori; scadenza per la memoria
+~ L'assistente sociale ha scritto cose false su di me | Posso leggere la relazione dei servizi sociali? | I servizi sociali vengono a casa per ordine del giudice | La relazione dice che sono una madre inadeguata | L'assistente sociale ha creduto solo a lui | Come contesto quello che hanno scritto i servizi? | Devo far entrare l'assistente sociale? | Non mi danno copia della relazione sui bambini | I servizi non hanno ancora mandato niente al giudice | La psicologa del consultorio ha dato un giudizio su di me
+
+@ ar_ex_non_rispetta_giudice | famiglia | far rispettare la decisione del giudice sui figli
++ Se l'altro genitore non rispetta la decisione ci si rivolge al giudice della causa in corso o, se è finita, a quello che ha deciso. {cpc:473bis38 è competente il giudice del procedimento in corso} {cpc:473bis38 il giudice che ha emesso il provvedimento da attuare}
+> Annota ogni volta con data, messaggi e testimoni: serve anche per chiedere una multa o il risarcimento.
+? provvedimento; episodi; messaggi
+~ Lei non mi fa vedere i bambini anche se il giudice ha deciso | Il padre riporta i figli quando vuole | A chi mi rivolgo se la mia ex non rispetta i turni? | Doveva ridarmi il bambino domenica e non l'ha fatto | Cambia sempre i giorni decisi dal tribunale | Il giudice ha già deciso ma lei fa di testa sua | Non mi passa mai la bambina al telefono come stabilito | Posso andare con i carabinieri a prendere mio figlio? | Le vacanze decise dal giudice non le rispetta | L'altro genitore non mi dà i documenti del bambino
+
+@ ar_mediazione_familiare_violenza | famiglia | mediazione familiare quando c'è stata violenza
++ Se ci sono state violenze la mediazione familiare non si può nemmeno cominciare. {cpc:473bis43 È fatto divieto di iniziare il percorso di mediazione familiare} {cpc:473bis43 nonché quando tali condotte sono allegate o comunque emergono in corso di causa}
++ Se vengono fuori dopo, il mediatore deve fermarsi subito. {cpc:473bis43 Il mediatore interrompe immediatamente il percorso di mediazione familiare intrapreso, se nel corso di esso emerge notizia di abusi o violenze}
+> Dillo all'avvocato e al mediatore al primo incontro. In pericolo chiama il 112 o il 1522.
+? episodi; denunce; incontri fissati
+~ Il giudice ci manda dal mediatore ma lui mi picchiava | Devo sedermi allo stesso tavolo con chi mi ha fatto del male? | Ho paura di incontrarlo in mediazione | La mediatrice insiste anche se ho detto delle botte | Posso rifiutare la mediazione familiare? | L'ho denunciato e mi propongono la mediazione | Durante gli incontri mi minaccia | È obbligatoria la mediazione nella separazione? | Che cos'è la mediazione familiare? | Il mediatore non vuole fermarsi
+
+@ ar_violenza_da_un_parente | famiglia | allontanare da casa un figlio o un parente violento
++ L'ordine di protezione si può chiedere anche contro un figlio, un fratello o un altro familiare violento. {cpc:473bis72 anche nel caso in cui la condotta pregiudizievole sia stata tenuta da altro componente del nucleo familiare diverso dal coniuge}
++ Lo chiede la persona che subisce. {cpc:473bis72 l'istanza è proposta dal componente del nucleo familiare in danno del quale è tenuta la condotta pregiudizievole}
+> Se c'è pericolo adesso chiama il 112. Conserva referti, messaggi e nomi dei testimoni.
+? chi è violento; episodi; referti
+~ Mio figlio maggiorenne mi picchia e vive con me | Mio fratello minaccia nostra madre in casa | Posso far uscire di casa un figlio violento? | Il nipote tossicodipendente ruba e alza le mani alla nonna | Mia sorella mi aggredisce e abitiamo insieme | Il suocero mi maltratta e viviamo con lui | Come allontano un parente pericoloso? | Mia madre anziana ha i lividi e non vuole parlare
+
+@ ar_come_ascoltano_bambino | famiglia | come il giudice ascolta un bambino
++ È il giudice che ascolta il bambino, anche con un esperto, in un orario che non fa perdere la scuola. {cpc:473bis5 L'ascolto del minore è condotto dal giudice, il quale può farsi assistere da esperti e altri ausiliari} {cpc:473bis5 L'udienza è fissata in orari compatibili con gli impegni scolastici del minore}
++ Prima dice ai genitori e agli avvocati di che cosa parlerà. {cpc:473bis5 il giudice indica i temi oggetto dell'adempimento ai genitori}
+> Non preparare le risposte: se ne accorgono e fa male a tutti. Digli solo che può dire quello che pensa.
+? età; udienza; curatore
+~ Mia figlia deve parlare con il giudice, come funziona? | Posso stare nella stanza mentre ascoltano mio figlio? | Il bambino ha paura di andare in tribunale | Che cosa gli chiederà il giudice? | I fratelli vengono sentiti insieme? | Il giudice ascolta mia figlia durante l'orario di scuola | L'altro genitore gli ha detto che cosa rispondere | C'è uno psicologo quando parlano i bambini? | Mio figlio di quindici anni vuole un suo avvocato | Posso sapere che cosa ha detto la bambina?
+
+@ ar_figlio_disabile_maggiorenne_regole | famiglia | separazione con un figlio adulto disabile
++ Per un figlio maggiorenne con disabilità grave valgono le stesse protezioni dei figli minori. {cpc:473bis9 Ai figli maggiorenni portatori di handicap grave si applicano le disposizioni in favore dei figli minori}
+> Porta il verbale della legge 104: serve per il mantenimento, la casa e i turni di assistenza.
+? verbale di invalidità; con chi vive; spese
+~ Ci separiamo e abbiamo un figlio di trent'anni con la sindrome di Down | Il mantenimento del figlio disabile finisce a diciotto anni? | Chi tiene la casa se nostra figlia adulta è disabile grave? | Mio marito dice che il ragazzo è grande e non paga più | Mio figlio autistico è maggiorenne, chi decide con chi sta? | Turni di assistenza per una figlia adulta in carrozzina dopo il divorzio | Il padre non aiuta con il figlio disabile di quarant'anni | Serve l'amministratore di sostegno per il mantenimento del figlio invalido? | Figlio con 104 grave e divorzio
+

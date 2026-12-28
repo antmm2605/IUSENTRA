@@ -1,0 +1,291 @@
+# Obbligazioni, contratto in generale e vendita: articoli del codice civile ancora senza una risposta propria (27/12/2026)
+@ ar_pagare_prima | obbligazioni | pagare prima della scadenza
++ Di regola la scadenza è a favore di chi deve pagare: puoi pagare prima, e nessuno può chiederti i soldi in anticipo. {cc:1184 questo si presume a favore del debitore, qualora non risulti stabilito a favore del creditore o di entrambi} {cc:1185 Il creditore non può esigere la prestazione prima della scadenza}
+> Per mutui e prestiti con banche leggi il contratto: ci sono regole proprie su costi e interessi.
+? contratto; data di scadenza; interessi previsti
+~ Vorrei saldare subito quello che devo a un conoscente invece di aspettare giugno | Chi mi ha prestato i soldi rifiuta che li ridia in anticipo | Mi chiede il saldo oggi ma la data scritta è fra due mesi | Posso chiudere le rate del privato tutte insieme? | Se restituisco prima devo pagare gli interessi fino alla fine? | Il venditore pretende l'ultima rata prima del tempo | Ho i contanti adesso, sono obbligato ad aspettare la scadenza? | Il termine per pagare è a favore di chi? | Mio cognato vuole indietro il prestito sei mesi prima di quanto deciso
+
+@ ar_pagato_a_minorenne | obbligazioni | soldi dati a un minorenne o a chi non era capace
++ Se paghi direttamente a un minorenne o a una persona incapace resti debitore, a meno che dimostri che quei soldi sono serviti davvero a lei. {cc:1190 non libera il debitore, se questi non prova che ciò che fu pagato è stato rivolto a vantaggio dell'incapace}
+> Paga sempre a chi rappresenta la persona, come genitore o tutore, e fatti dare la ricevuta.
+? a chi hai pagato; ricevuta; come sono stati usati i soldi
+~ Ho dato il risarcimento in mano a un ragazzo di sedici anni | Ho pagato l'affitto alla signora con la demenza e il tutore lo richiede | Il figlio dodicenne del fornitore ha preso i soldi e li ha spesi | Pagavo le rate a un uomo che era già interdetto | Il tutore dice che devo pagare una seconda volta | Ho consegnato la somma a una ragazzina che era la creditrice | Il denaro dato all'incapace è servito per le sue medicine | Devo dei soldi a un minorenne, a chi li verso? | Lo stipendio lo ha ritirato il ragazzo e la mamma non lo sapeva | Ho saldato un'anziana sotto tutela senza saperlo
+
+@ ar_pagato_con_cosa_altrui | obbligazioni | debito pagato con soldi o cose di un altro
++ Chi ha pagato con cose non sue non può chiederle indietro a chi le ha ricevute, salvo che offra di pagare con cose proprie. {cc:1192 non può impugnare il pagamento eseguito con cose di cui non poteva disporre, salvo che offra di eseguire la prestazione dovuta con cose di cui può disporre}
++ Chi le ha ricevute in buona fede può rifiutare quel pagamento e chiedere i danni. {cc:1192 Il creditore che ha ricevuto il pagamento in buona fede può impugnarlo, salvo il diritto al risarcimento del danno}
+> Se la cosa era rubata avvisa subito i carabinieri: tenerla sapendolo è un altro problema.
+? che cosa è stato dato; di chi era; che cosa sapevi
+~ Mi ha saldato il conto con un orologio che era di suo padre | Ho pagato il debito con dei gioielli non miei e li rivoglio | Per saldarmi mi ha dato una moto intestata a un altro | Il cliente ha pagato con merce che non era ancora sua | Mi hanno pagato con un quadro in prestito | Ho usato gli attrezzi del mio capo per saldare un debito | La persona vera vuole indietro quello che ho ricevuto come pagamento | Mi ha dato in pagamento un televisore a noleggio | Posso rifiutare un pagamento fatto con roba non sua? | Ho dato al creditore il computer di mia sorella
+
+@ ar_spese_del_pagamento | obbligazioni | spese per fare un pagamento
++ Le spese del pagamento sono di chi deve pagare, come il costo del bonifico o della spedizione dei soldi, se non avete deciso altro. {cc:1196 Le spese del pagamento sono a carico del debitore}
+> Se dal bonifico arriva una somma più bassa per le commissioni, manca ancora la differenza.
+? come si paga; commissioni; accordo scritto
+~ Chi paga le commissioni del bonifico? | Mi è arrivato meno del dovuto per le spese bancarie | Il creditore mi addebita due euro per ogni bollettino | Devo pagare io il costo del vaglia? | Il cliente estero ha tolto le spese dal totale | La marca da bollo sulla ricevuta a chi tocca? | Mi chiede di aggiungere il costo del corriere che porta l'assegno | Le spese per farmi avere i soldi le ha scaricate su di me | Il padrone di casa vuole un euro per la ricevuta | Costo della transazione con carta, chi lo mette?
+
+@ ar_merce_deperibile | obbligazioni | merce che si rovina e il cliente non ritira
++ Se la merce si rovina o custodirla costa troppo, prima offrila nelle forme di legge o intima di ritirarla; poi puoi chiedere al giudice di pace di venderla e depositare il ricavato. {cc:1211 dopo l'offerta reale o l'intimazione di ritirarle, può farsi autorizzare dal} {cc:1211 a venderle nei modi stabiliti per le cose pignorate e a depositarne il prezzo}
+> Muoviti in fretta e documenta con foto e date lo stato della merce.
+? merce; costo del magazzino; avvisi mandati
+~ Ho un camion di arance e il compratore non viene a prenderle | Il formaggio ordinato scade e il cliente non risponde | Tengo in cella frigo la carne di un ristorante che non la ritira | Il magazzino mi costa ogni giorno per roba non mia che nessuno prende | Le piante ordinate stanno morendo nel mio vivaio | Posso vendere a un altro il pesce non ritirato? | Ho del cemento che si indurisce e l'impresa non passa | La torta nuziale ordinata è ancora qui | Il deposito dei mobili del cliente mi costa più dei mobili
+
+@ ar_casa_da_consegnare | immobili | consegnare una casa a chi non la vuole ricevere
++ Se devi consegnare una casa e l'altro non si presenta, gli si intima con atto dell'ufficiale giudiziario di prenderne possesso. {cc:1216 l'offerta consiste nell'intimazione al creditore di prenderne possesso} {cc:1209 mediante atto a lui notificato nelle forme prescritte per gli atti di citazione}
++ Poi puoi chiedere al giudice un custode, e consegnando a lui sei a posto. {cc:1216 può ottenere dal giudice la nomina di un sequestratario} {cc:1216 egli è liberato dal momento in cui ha consegnato al sequestratario la cosa dovuta}
+> Vale anche per l'inquilino che vuole ridare la casa: lasciare le chiavi nella cassetta della posta di solito non basta.
+? atto o contratto; data prevista; inviti già mandati
+~ Il proprietario non vuole riprendersi le chiavi dell'appartamento | Ho finito l'affitto ma lui non viene al verbale di riconsegna | Il compratore non si presenta a prendere possesso della villa | Vuole che continui a pagare perché non ha ritirato le chiavi | Come restituisco un negozio se il locatore si nega? | Ho spedito le chiavi per raccomandata e le ha rimandate | L'appartamento è vuoto ma il padrone dice che non l'ho riconsegnato | Il capannone è pronto e l'acquirente rinvia sempre | Il locatore pretende lavori prima di riprendersi la casa | Devo dare la casa al Comune e nessuno la prende in carico
+
+@ ar_rovinato_mentre_ero_in_ritardo | obbligazioni | cosa persa o rovinata mentre dovevo già restituirla
++ Se eri in ritardo con la restituzione rispondi anche del caso sfortunato, a meno che provi che la cosa si sarebbe rovinata lo stesso dall'altro. {cc:1221 se non prova che l'oggetto della prestazione sarebbe ugualmente perito presso il creditore}
++ Chi ha rubato una cosa deve sempre pagarne il valore. {cc:1221 non libera chi l'ha sottratta dall'obbligo di restituirne il valore}
+> Conta la data in cui dovevi restituire o in cui ti è arrivata la richiesta scritta.
+? data prevista; richiesta scritta; che cosa è successo
+~ L'attrezzo noleggiato si è rotto due giorni dopo la scadenza | Non mi aveva ancora ridato il computer ed è bruciato in casa sua | Il libro antico è andato perso mentre ero in ritardo | Ha tenuto la mia barca oltre il tempo e la tempesta l'ha affondata | Il ladro dice che la collana l'ha persa | L'allagamento ha distrutto i mobili che doveva consegnarmi a marzo | Se la cosa si rovina per sfortuna devo pagarla lo stesso? | Il vestito a noleggio è finito nell'incendio dopo la data di riconsegna
+
+@ ar_promesso_di_non_fare | obbligazioni | promessa scritta di non fare qualcosa
++ Chi si è impegnato a non fare una cosa e la fa è subito in torto: non serve una lettera di sollecito. {cc:1222 ogni fatto compiuto in violazione di queste costituisce di per sé inadempimento}
++ Puoi chiedere i danni e, dal giudice, che sia tolto quello che è stato fatto. {cc:1218 è tenuto al risarcimento del danno} {cc:2933 può ottenere che sia distrutto, a spese dell'obbligato, ciò che è stato fatto in violazione dell'obbligo}
+> Raccogli prove con date: foto, annunci, testimoni.
+? accordo scritto; che cosa è stato fatto; danni
+~ Aveva firmato che non costruiva davanti alla mia finestra e invece lo fa | L'ex socio aveva promesso di non aprire un negozio uguale | Si era impegnato a non rivelare la ricetta | Nel contratto c'era scritto di non rivendere i biglietti | Il vicino aveva promesso per iscritto di non tagliare la siepe | L'accordo vietava di usare il mio nome e lo sta usando | Aveva firmato di non contattare i miei clienti | Devo mandargli una diffida prima di chiedere i danni se ha violato il divieto? | Il fornitore esclusivo vende anche al mio concorrente
+
+@ ar_possibile_solo_in_parte | contratti | contratto che si può rispettare solo in parte
++ Se una parte è diventata impossibile senza colpa, chi deve eseguire fa quello che resta possibile. {cc:1258 si libera dall'obbligazione eseguendo la prestazione per la parte che è rimasta possibile}
++ L'altro può pagare di meno, o uscire dal contratto se quello che resta non gli serve. {cc:1464 l'altra parte ha diritto a una corrispondente riduzione della prestazione da essa dovuta} {cc:1464 può anche recedere dal contratto qualora non abbia un interesse apprezzabile all'adempimento parziale}
+> Fai due conti sulla parte ricevuta e proponi la riduzione per iscritto.
+? che cosa manca; motivo; prezzo pagato
+~ Del corso di dieci lezioni ne hanno fatte solo sei per l'alluvione | L'albergo aveva mezza struttura chiusa per il terremoto | Metà della merce è bruciata nel magazzino del fornitore | Hanno suonato solo un'ora perché è saltata la corrente | Il raccolto promesso è venuto solo in parte per la siccità | Il palco è crollato e lo spettacolo è finito a metà | Il teatro ha annullato tre serate su otto dell'abbonamento | Posso pagare meno se consegnano solo una parte per forza maggiore? | L'affitto della sala è saltato per il pomeriggio per ordine del sindaco | Quello che resta del servizio a me non serve più
+
+@ ar_avvocato_compra_credito | avvocati | avvocato che compra il credito o la causa del cliente
++ Avvocati, magistrati, cancellieri e notai non possono farsi cedere diritti in discussione davanti ai giudici del luogo dove lavorano, nemmeno con un prestanome: l'atto è nullo e ci sono i danni. {cc:1261 non possono, neppure per interposta persona, rendersi cessionari di diritti sui quali è sorta contestazione} {cc:1261 sotto pena di nullità e dei danni}
++ Fanno eccezione, per esempio, le cessioni in pagamento di un debito. {cc:1261 né a quelle fatte in pagamento di debiti}
+> Se è già successo porta l'atto a un altro avvocato.
+? atto di cessione; chi compra; causa in corso
+~ L'avvocato mi propone di comprarsi lui la mia causa | Il legale vuole che gli ceda il credito che stiamo discutendo in tribunale | La moglie dell'avvocato ha comprato il terreno della causa | Un cancelliere può comprare un credito in causa nel suo tribunale? | Ho ceduto al mio difensore la metà della casa contesa | Posso pagare l'avvocato cedendogli il credito? | Il notaio ha rilevato i diritti di una lite della sua zona | Mi offre diecimila euro subito e la causa diventa sua | È valido il contratto con cui l'avvocato prende la mia quota di eredità contestata? | Il giudice ha comprato un bene oggetto di un processo del suo ufficio
+
+@ ar_carte_del_credito_ceduto | obbligazioni | documenti e garanzie quando si vende un credito
++ Chi vende il credito deve consegnare i documenti che lo provano; se ne vende solo una parte, una copia autentica. {cc:1262 deve consegnare al cessionario i documenti probatori del credito che sono in suo possesso} {cc:1262 è tenuto a dare al cessionario una copia autentica dei documenti}
++ Con il credito passano anche le garanzie, come ipoteca e fideiussione. {cc:1263 il credito è trasferito al cessionario con i privilegi, con le garanzie personali e reali e con gli altri accessori}
+> Se ti chiede i soldi una società che ha comprato il credito, falle esibire contratto e prova della cessione.
+? contratto di cessione; documenti ricevuti; garanzie
+~ Ho comprato un credito e non mi danno il contratto originale | La società che ha rilevato il mio prestito non ha le carte | Il fideiussore resta obbligato se il credito passa a un'altra banca? | L'ipoteca vale ancora dopo la vendita del credito? | Mi hanno ceduto le fatture ma senza gli ordini firmati | Ho venduto metà del credito, devo consegnare gli originali? | Chi ha comprato il debito mi deve far vedere i documenti? | Gli interessi già scaduti passano a chi compra il credito? | L'azienda che mi ha ceduto il credito nasconde la corrispondenza | Il pegno passa a chi ha acquistato il credito?
+
+@ ar_paga_lui_al_posto_mio | obbligazioni | un altro che promette di pagare al posto del debitore
++ Se un'altra persona si impegna a pagare, il primo debitore resta obbligato finché il creditore non lo libera in modo chiaro. {cc:1268 il debitore originario non è liberato dalla sua obbligazione, salva che il creditore dichiari espressamente di liberarlo} {cc:1272 è obbligato in solido col debitore originario, se il creditore non dichiara espressamente di liberare quest'ultimo}
+> Se vuoi essere fuori dal debito fatti firmare dal creditore che ti libera.
+? chi promette; che cosa ha firmato il creditore; somma
+~ Mio padre ha scritto al creditore che paga lui, io sono libero? | Il mio socio si è preso il debito ma chiamano sempre me | L'amico ha promesso al negozio di pagare per me e non lo fa | Chi compra la mia ditta dice che pensa lui ai fornitori | Il debitore mi ha mandato un altro che dovrebbe pagarmi | Posso ancora chiedere i soldi al primo se un altro ha promesso? | Mio fratello ha firmato un foglio: pago io per lui | Ho accettato che pagasse la società al posto del titolare | Il creditore deve firmare qualcosa perché io esca dal debito?
+
+@ ar_nuovo_debitore_insolvente | obbligazioni | primo debitore liberato e secondo che non paga
++ Se hai liberato il primo debitore, di regola non puoi più tornare da lui quando il nuovo non paga, salvo che te lo sia riservato. {cc:1274 non ha azione contro di lui se il delegato diviene insolvente, salvo che ne abbia fatto espressa riserva}
++ Se però il nuovo non poteva pagare già allora, il primo resta obbligato. {cc:1274 se il delegato era insolvente al tempo in cui assunse il debito in confronto del creditore, il debitore originario non è liberato}
+> Cerca protesti, pignoramenti e bilanci di quella data: provano che era già insolvente.
+? data della liberazione; che cosa hai firmato; situazione del nuovo debitore
+~ Ho accettato che pagasse un altro e adesso quello è fallito | Avevo liberato il vecchio cliente e il nuovo non ha un euro | Posso tornare dal primo debitore se il secondo è nullatenente? | Quello che ha preso il debito era già pieno di protesti | Ho firmato che il titolare non mi doveva più niente perché pagava la srl | Il sostituto ha smesso di pagare dopo due rate | Mi ha rifilato come debitore un cugino senza beni | Ho lasciato andare chi mi doveva i soldi e me ne pento | La società che si è presa il debito ha chiuso un mese dopo | Avevo scritto che mi riservavo di chiedere anche a lui
+
+@ ar_debito_in_vecchia_moneta | obbligazioni | debito vecchio scritto in lire
++ Si paga con la moneta che vale oggi: se il debito era in una moneta che non esiste più si converte. {cc:1277 questo deve farsi in moneta legale ragguagliata per valore alla prima}
++ Conta la cifra scritta, non quanto è salito il costo della vita. {cc:1277 per il suo valore nominale}
+> Controlla prima se il debito è prescritto: di solito dopo dieci anni.
+? documento; data; richieste ricevute negli anni
+~ Ho trovato una cambiale in lire di mio nonno | Nel 1998 mi doveva dieci milioni di lire, quanto vale ora? | Il prestito era in lire e adesso vuole il doppio per l'inflazione | Un libretto con cifre in lire si può ancora incassare? | Ho una scrittura privata con importi in milioni di lire | Come si converte in euro un vecchio debito? | La caparra data in lire quarant'anni fa | Mi chiede la rivalutazione di una somma prestata anni fa | Il contratto indica un prezzo in moneta fuori corso | Buoni del 1985 espressi in lire
+
+@ ar_due_creditori | obbligazioni | debito verso due persone insieme
++ Se i creditori sono in solido puoi pagare a uno solo, quello che scegli, finché uno di loro non ti ha fatto causa. {cc:1296 ha la scelta di pagare all'uno o all'altro dei creditori in solido, quando non è stato prevenuto da uno di essi con domanda giudiziale}
++ Se non lo sono, ognuno può chiedere solo la sua parte. {cc:1314 ciascuno dei creditori non può domandare il soddisfacimento del credito che per la sua parte}
+> Prima di pagare tutto a uno chiedi una conferma scritta anche all'altro.
+? contratto; chi sono i creditori; richieste ricevute
+~ Devo dei soldi a marito e moglie, a chi li do? | Due fratelli mi hanno prestato la somma e ora litigano | Ho pagato tutto a uno dei due soci e l'altro protesta | I creditori sono due e ognuno vuole l'intera cifra | Devo il prezzo a due venditori, faccio un bonifico o due? | Uno dei proprietari vuole l'affitto intero sul suo conto | Mi ha fatto causa uno solo dei due creditori | Gli eredi mi chiedono tutti la stessa somma | Posso scegliere a quale dei due pagare? | La coppia si è separata e io dovevo restituire il prestito a entrambi
+
+@ ar_perdonato_uno_dei_debitori | obbligazioni | debito cancellato a uno solo dei debitori
++ Se il creditore perdona uno dei debitori in solido, di regola libera anche gli altri. {cc:1301 La remissione a favore di uno dei debitori in solido libera anche gli altri debitori}
++ Se si è riservato di chiedere agli altri, deve togliere la parte di chi ha perdonato. {cc:1301 non può esigere il credito da questi, se non detratta la parte del debitore a favore del quale ha consentito la remissione}
+> Il creditore che vuole liberarne uno solo deve scrivere bene la riserva.
+? testo del perdono; quanti debitori; somma
+~ La banca ha liberato mio fratello e vuole tutto da me | Il proprietario ha condonato la metà al mio coinquilino | Ho cancellato il debito a uno dei due, posso chiedere all'altro? | Eravamo in tre a dover pagare e uno è stato perdonato | L'altro garante è uscito gratis, io quanto devo? | Il creditore ha scritto che il mio socio non deve più niente | Se rinuncio verso la moglie, il marito deve ancora pagare? | Mi chiedono l'intera cifra ma hanno già liberato mia cugina | Voglio lasciare in pace solo uno dei debitori | Condono a un solo coobbligato, che effetti ha?
+
+@ ar_accordo_con_un_debitore | obbligazioni | accordo a saldo fatto con uno solo dei debitori
++ L'accordo fatto con uno dei debitori vale per gli altri solo se dichiarano di volerne approfittare. {cc:1304 non produce effetto nei confronti degli altri, se questi non dichiarano di volerne profittare}
+> Se vuoi usare l'accordo scrivi subito al creditore che intendi approfittarne.
+? testo dell'accordo; debitori; somma pagata
+~ Il mio condebitore ha chiuso a saldo e stralcio, vale anche per me? | Posso approfittare dello sconto dato all'altro debitore? | Ha pagato la metà e chiuso, e io devo ancora tutto? | Gli altri coobbligati vogliono usare la mia transazione | Un creditore ha fatto pace con il debitore senza di me | L'impresa ha trovato un accordo con uno dei due committenti | Ho firmato una transazione, libera anche mia moglie? | L'assicurazione ha chiuso con uno dei responsabili
+
+@ ar_lettera_a_uno_dei_debitori | obbligazioni | prescrizione quando i debitori sono più di uno
++ La lettera mandata a uno dei debitori in solido ferma la prescrizione anche per gli altri. {cc:1310 interrompe la prescrizione contro uno dei debitori in solido} {cc:1310 hanno effetto riguardo agli altri debitori o agli altri creditori}
++ Se uno ammette il debito, però, l'ammissione non vale per gli altri. {cc:1309 Il riconoscimento del debito fatto da uno dei debitori in solido non ha effetto riguardo agli altri}
+> Chiedi copia di ogni lettera e delle ricevute, anche di quelle mandate all'altro.
+? lettere e date; chi le ha ricevute; tipo di debito
+~ A me non hanno mai scritto ma al mio socio sì | Il debito è prescritto per me se la raccomandata è arrivata solo a mio marito? | La lettera al garante interrompe i termini anche per il debitore? | Mio fratello ha ammesso il debito, vale anche contro di me? | Siamo in due obbligati e hanno sollecitato solo l'altro | Hanno notificato a un solo coobbligato dopo nove anni | Il condebitore ha rinunciato alla prescrizione e ora chiedono a me | Sono passati undici anni ma avevano scritto alla mia ex moglie | Uno dei due debitori ha firmato un riconoscimento | Basta una sola messa in mora per tutti i debitori?
+
+@ ar_ognuno_la_sua_parte | obbligazioni | debito diviso: ognuno paga solo la sua parte
++ Se il debito si può dividere e non è solidale, ciascuno paga solo la sua parte. {cc:1314 ciascuno dei debitori non è tenuto a pagare il debito che per la sua parte}
++ Attenzione: quando i debitori sono più di uno la regola generale è la solidarietà. {cc:1294 sono tenuti in solido, se dalla legge o dal titolo non risulta diversamente}
+> Per evitare sorprese scrivi nel contratto «ciascuno per la propria quota».
+? contratto; quote; chi ha pagato
+~ Siamo quattro amici che hanno preso una casa in montagna, pago solo il mio quarto? | Il ristoratore vuole che paghi anche per chi se n'è andato | Nel contratto è scritto che ognuno risponde della sua quota | Abbiamo comprato insieme un trattore e uno non paga | Devo coprire io la parte di chi è sparito? | Gita di gruppo: l'agenzia chiede tutto a me | Come faccio a rispondere solo per la mia parte? | Tre committenti e un solo artigiano, chi paga? | L'insegnante chiede a me la quota degli altri allievi | Vorrei firmare solo per il mio terzo
+
+@ ar_lavoro_iniziato_subito | contratti | lavoro iniziato senza risposta scritta
++ Quando per l'accordo o per gli usi si può cominciare subito, il contratto è concluso nel momento in cui inizia l'esecuzione. {cc:1327 il contratto è concluso nel tempo e nel luogo in cui ha avuto inizio l'esecuzione}
++ Chi comincia deve avvisare subito l'altro, altrimenti paga i danni. {cc:1327 deve dare prontamente avviso all'altra parte dell'iniziata esecuzione e, in mancanza, è tenuto al risarcimento del danno}
+> Un messaggio con la data di inizio basta a evitare discussioni.
+? richiesta ricevuta; data di inizio; avviso dato
+~ Ho cominciato i lavori appena mi ha chiamato e ora dice che non c'era contratto | Ha spedito la merce senza rispondere al mio ordine | Il cliente aveva scritto di iniziare subito e poi ha disdetto | Mi hanno mandato l'ordine urgente e ho prodotto senza confermare | L'idraulico è venuto senza accettare il preventivo per iscritto | Non ho risposto alla mail ma ho cominciato il servizio | Il fornitore non mi ha avvisato che aveva già iniziato | Nessuno ha firmato ma il trasporto è partito | Vale il contratto se ho solo iniziato a lavorare? | Ho annullato l'ordine ma loro avevano già cominciato
+
+@ ar_impegno_di_uno_solo | contratti | impegno scritto a favore di un altro senza risposta
++ Se la proposta obbliga solo chi la fa, vale appena l'altro la conosce e non si può più ritirare. {cc:1333 è irrevocabile appena giunge a conoscenza della parte alla quale è destinata}
++ Se l'altro non la rifiuta in tempo, il contratto è concluso. {cc:1333 In mancanza di tale rifiuto il contratto è concluso}
+> È il caso tipico della garanzia mandata alla banca con una lettera.
+? testo; quando è stato ricevuto; eventuale rifiuto
+~ Ho mandato una lettera di garanzia e adesso vorrei ritirarla | Mi sono impegnato per iscritto a tenere la casa a disposizione di un amico gratis | La banca non mi ha mai risposto, la fideiussione vale? | Ha scritto che paga lui e io non ho detto né sì né no | Posso ritirare un impegno che obbliga solo me? | Il mio silenzio conta come accettazione se l'accordo è solo a mio favore? | Ho promesso per lettera di garantire il debito di mio cugino | La società madre ha mandato una lettera di impegno | Ho ricevuto un'offerta che non mi costa niente e non ho risposto | L'impegno firmato vale anche senza la firma dell'altro?
+
+@ ar_contratto_in_attesa | contratti | contratto che dipende da un fatto non ancora successo
++ Finché la condizione è in sospeso chi deve acquistare può proteggere il suo diritto, per esempio con un sequestro. {cc:1356 In pendenza della condizione sospensiva l'acquirente di un diritto può compiere atti conservativi}
++ Intanto tutti devono comportarsi correttamente per non rovinare l'affare. {cc:1358 comportarsi secondo buona fede per conservare integre le ragioni dell'altra parte}
+> Metti sempre una data limite entro cui il fatto deve succedere.
+? condizione scritta; data limite; comportamento dell'altro
+~ Compro la casa se il Comune dà il permesso, e intanto lui la lascia andare in rovina | Aspettiamo il mutuo e il venditore cerca altri compratori | Il contratto vale solo se vendo la mia casa | Nell'attesa dell'autorizzazione sta svuotando il negozio che devo prendere | La vendita dipende da un permesso che non arriva | Posso proteggermi mentre aspettiamo che si avveri la condizione? | Dobbiamo aspettare la sanatoria, chi cura l'immobile? | L'affare è legato al cambio di destinazione e lui fa di tutto per farlo saltare | Fino al sì della banca il contratto è bloccato? | Il terreno passa a me solo quando diventa edificabile
+
+@ ar_non_scritto_ma_dovuto | contratti | cosa non scritta nel contratto ma dovuta lo stesso
++ Il contratto obbliga anche a quello che prevedono la legge, gli usi e l'equità, non solo a quello che c'è scritto. {cc:1374 anche a tutte le conseguenze che ne derivano secondo la legge, o, in mancanza, secondo gli usi e l'equità}
++ Le clausole d'uso valgono da sole, salvo che le abbiate escluse. {cc:1340 s'intendono inserite nel contratto, se non risulta che non sono state volute dalle parti}
+> Prima di litigare cerca la regola di legge che completa quel tipo di contratto.
+? contratto; che cosa manca; usi del settore
+~ Nel contratto non c'è scritto chi pulisce il cantiere | L'installatore dice che lo smaltimento non era previsto | Mi risponde che siccome non è scritto non lo deve fare | Il contratto non parla dei tempi di assistenza | Dobbiamo applicare gli usi del settore anche se non sono scritti? | Non c'era scritto che doveva avvisarmi dei rischi | La palestra dice che la sicurezza non è nel contratto | Vale un obbligo che non compare nel testo firmato? | L'allevatore sostiene che le vaccinazioni non erano nell'accordo | Ha montato la cucina senza collegarla perché non c'era scritto
+
+@ ar_mostrare_la_procura | contratti | chi firma per un altro deve dimostrarlo
++ Se tratti con chi firma per un altro puoi sempre chiedere la prova dei suoi poteri, con una copia firmata della procura. {cc:1393 può sempre esigere che questi giustifichi i suoi poteri e, se la rappresentanza risulta da un atto scritto, che gliene dia una copia da lui firmata}
++ Se non aveva i poteri, il contratto non obbliga la persona rappresentata e lui risponde dei danni. {cc:1398 è responsabile del danno che il terzo contraente ha sofferto}
+> Senza procura non firmare e non dare soldi. Per le case la procura deve essere scritta.
+? procura; chi hai davanti; affare
+~ Il figlio vende la casa della madre, come so che può farlo? | Un agente dice di firmare per la società | Il cugino del proprietario vuole incassare la caparra | Mi hanno chiesto la procura prima di farmi firmare per mio padre | L'impiegato può impegnare la ditta? | Tratto con uno che dice di rappresentare il venditore | Non vuole farmi vedere la delega | Ho diritto a una copia della procura? | Ho versato l'acconto a uno che non aveva poteri | Al rogito si presenta un altro al posto del proprietario
+
+@ ar_finto_proprietario | contratti | comprato da chi era proprietario solo sulla carta
++ Se hai comprato in buona fede da chi risultava proprietario, la finta vendita precedente non può essere usata contro di te, salvo che una causa fosse già trascritta. {cc:1415 ai terzi che in buona fede hanno acquistato diritti dal titolare apparente, salvi gli effetti della trascrizione della domanda di simulazione}
++ I creditori di chi ha venduto per finta possono farla scoprire. {cc:1416 I creditori del simulato alienante possono far valere la simulazione che pregiudica i loro diritti}
+> Fai controllare nei registri immobiliari se c'erano domande trascritte prima del tuo acquisto.
+? atto d'acquisto; che cosa sapevi; trascrizioni
+~ Ho comprato da uno che era solo un prestanome | Il vecchio padrone dice che la vendita prima della mia era finta | Il debitore ha intestato la casa al cognato per finta e il cognato l'ha venduta | Vogliono annullare il mio acquisto per un accordo segreto fra altri | Il mio debitore ha venduto per finta la villa al figlio | Non sapevo che il venditore era un intestatario fittizio | Ho pignorato un bene e dicono che l'intestazione era simulata | Il nonno aveva intestato per finta il terreno a uno zio che l'ha ceduto a me | Posso dimostrare che la vendita fra loro era tutta una finta? | Sono creditore e la casa risulta di un amico del debitore
+
+@ ar_errore_poi_corretto | contratti | errore del contratto che l'altro si offre di correggere
++ Se l'altra parte offre di eseguire il contratto come tu lo avevi capito, non puoi più chiedere di annullarlo per errore. {cc:1432 l'altra offre di eseguirlo in modo conforme al contenuto e alle modalità del contratto che quella intendeva concludere}
+> L'offerta deve arrivare prima che tu abbia un danno. Rispondi per iscritto.
+? errore; offerta ricevuta; danni già avuti
+~ Avevo ordinato il modello sbagliato e ora me lo cambiano, posso annullare lo stesso? | Il venditore accetta di darmi quello che credevo di comprare | Ho sbagliato lotto e lui offre quello giusto | Mi offrono di correggere il contratto invece di annullarlo | Pensavo fosse compreso il box e adesso me lo danno | Vogliono sistemare l'equivoco ma io ho cambiato idea | L'azienda propone di rettificare il contratto con la metratura giusta | Avevo capito un altro prezzo e lui accetta il mio | Devo per forza accettare la correzione? | Hanno rimediato all'errore dopo che ho già perso l'affare
+
+@ ar_scritto_male_il_prezzo | contratti | prezzo o quantità scritti male in un messaggio
++ Le regole sull'errore valgono anche se hai scritto male o se chi doveva portare il messaggio lo ha riferito male. {cc:1433 l'errore cade sulla dichiarazione, o in cui la dichiarazione è stata inesattamente trasmessa}
++ Il contratto si può annullare se l'errore era importante e l'altro poteva accorgersene. {cc:1428 quando è essenziale ed è riconoscibile dall'altro contraente}
+> Appena te ne accorgi scrivi all'altro e correggi: più aspetti, più è difficile.
+? messaggio; prezzo vero; quando l'hai corretto
+~ Ho scritto 100 euro invece di 1000 nell'annuncio e l'hanno comprato | Il sito vendeva un televisore a nove euro per sbaglio | Ho ordinato cento scatole invece di dieci | La segretaria ha comunicato una cifra sbagliata al cliente | Un errore di battitura nel preventivo mi obbliga? | Mi ha confermato il prezzo e poi dice che mancava uno zero | Il traduttore ha capito male e abbiamo firmato una cosa diversa | Volo venduto a due euro e poi annullato dalla compagnia | Nella mail ho invertito i numeri del prezzo | L'agenzia ha riferito al venditore un'offerta più alta della mia
+
+@ ar_soldi_dati_a_incapace | contratti | contratto annullato con un incapace: soldi da restituire
++ Se il contratto è annullato perché uno era incapace, lui restituisce solo quello che gli è servito davvero. {cc:1443 non è tenuto a restituire all'altro la prestazione ricevuta se non nei limiti in cui è stata rivolta a suo vantaggio}
+> Chi vuole i soldi indietro deve provare come sono stati usati.
+? contratto annullato; somma; uso fatto dei soldi
+~ Il ragazzo ha già speso i soldi che gli avevo dato per il motorino | Contratto annullato con una signora interdetta, mi ridà la caparra? | Mio figlio minorenne ha venduto il computer e il compratore rivuole i soldi | La persona incapace ha usato il denaro per pagarsi le cure | Devo restituire tutto quello che aveva ricevuto mia zia sotto tutela? | Il quindicenne ha giocato i soldi della vendita | Hanno annullato il prestito fatto a mio padre malato | Che cosa deve ridare chi non era capace? | L'azienda chiede a mio fratello inabilitato l'intera somma | Ho perso i soldi dati a un minorenne?
+
+@ ar_annullato_dopo_rivendita | contratti | cosa già rivenduta quando il contratto viene annullato
++ L'annullamento non tocca chi ha poi comprato in buona fede pagando, salvo il caso di incapacità legale o di una causa già trascritta. {cc:1445 non pregiudica i diritti acquistati a titolo oneroso dai terzi di buona fede, salvi gli effetti della trascrizione della domanda di annullamento}
+> Per una casa trascrivi subito la domanda di annullamento: ti protegge dalle vendite successive.
+? bene; data della rivendita; causa trascritta
+~ Mi hanno fatto firmare con l'inganno e la casa è già di un altro | Il truffatore ha rivenduto la mia auto a uno che non sapeva niente | Ho comprato e adesso il primo proprietario vuole annullare la sua vendita | Se vinco la causa di annullamento riprendo il quadro da chi l'ha comprato dopo? | L'appartamento è passato di mano due volte dopo la mia firma sotto minaccia | Il terzo acquirente è in buona fede, che cosa posso avere? | Rischio di perdere la casa se annullano il contratto prima del mio? | La nonna interdetta aveva venduto e l'acquirente ha rivenduto | L'ha regalata al fratello dopo avermela presa con il raggiro | Ho avviato la causa ma lui ha già ceduto il terreno
+
+@ ar_prima_paga_poi_discuti | contratti | clausola «prima paghi e poi contesti»
++ Una clausola può dirti di pagare prima di contestare, ma non vale se dici che il contratto è nullo, annullabile o ingiusto. {cc:1462 non ha effetto per le eccezioni di nullità, di annullabilità e di rescissione del contratto}
++ Se ci sono motivi gravi il giudice può sospendere la condanna. {cc:1462 se riconosce che concorrono gravi motivi, può tuttavia sospendere la condanna}
+> Se sei un consumatore la clausola può essere abusiva: falla controllare.
+? clausola; motivo della contestazione; consumatore o impresa
+~ Il contratto dice che devo pagare anche se contesto i lavori | Mi obbligano a versare il canone prima di fare causa | Nel leasing c'è scritto che non posso sospendere le rate per nessun motivo | Solve et repete, che cosa vuol dire? | Il macchinario non funziona ma pretendono le rate per una clausola | Posso non pagare se nel contratto ho rinunciato a fare eccezioni? | La clausola mi vieta di trattenere i soldi | Devo saldare la fattura e poi discutere dei difetti? | È valida la rinuncia a contestare prima di avere pagato? | Il franchisor mi impone di pagare senza opporre niente
+
+@ ar_chi_non_puo_comprare | contratti | persone che non possono comprare certi beni
++ Chi amministra o vende beni di altri non può comprarli per sé, nemmeno all'asta o con un prestanome. {cc:1471 Non possono essere compratori nemmeno all'asta pubblica, né direttamente né per interposta persona} {cc:1471 i mandatari, rispetto ai beni che sono stati incaricati di vendere}
++ Per beni pubblici e pubblici ufficiali l'acquisto è nullo, negli altri casi si può annullare. {cc:1471 Nei primi due casi l'acquisto è nullo; negli altri è annullabile}
+> L'incaricato può comprare solo se lo hai autorizzato in modo preciso.
+? chi ha comprato; che incarico aveva; prezzo
+~ L'agente che doveva vendere la mia casa se l'è comprata lui | L'assessore ha comprato un terreno del Comune che gestiva | Il curatore ha preso per sé un macchinario dell'eredità | L'amministratore di condominio può comprare la casa del portiere che deve vendere? | Il cancelliere ha partecipato all'asta del suo ufficio | Mio cugino aveva la procura per vendere e ha venduto a se stesso | Ha fatto comprare alla moglie il bene che amministrava | L'ufficiale giudiziario può comprare quello che vende? | Il tutore vuole la macchina della persona che assiste | Chi vendeva per me ha usato un prestanome
+
+@ ar_prezzo_deciso_da_altri | contratti | prezzo deciso da un perito
++ Potete lasciare che il prezzo lo decida un'altra persona, scelta nel contratto o dopo. {cc:1473 Le parti possono affidare la determinazione del prezzo a un terzo, eletto nel contratto o da eleggere posteriormente}
++ Se rifiuta o non vi accordate sul nome, lo sceglie il presidente del tribunale. {cc:1473 è fatta dal presidente del tribunale del luogo in cui è stato concluso il contratto}
+> Scrivete i criteri che il perito deve seguire: si litiga molto meno.
+? contratto; nome del perito; criteri
+~ Il valore della quota lo decide un perito ma non siamo d'accordo su chi | Abbiamo scritto che il prezzo lo fissa un geometra e quello ha rinunciato | Posso contestare il prezzo stabilito dall'esperto? | Nel contratto il corrispettivo lo stabilisce un arbitro | Chi nomina il perito se l'altro non risponde? | Vendo la barca al prezzo che dirà un tecnico | Il commercialista doveva stimare il negozio e non lo fa | L'accordo rimanda a una stima che nessuno ha chiesto | Il perito scelto è amico del venditore | Affidare a un estraneo la decisione sul prezzo è valido?
+
+@ ar_prezzo_mai_detto | contratti | comprato senza parlare del prezzo
++ Se compri da chi vende di solito quella merce e non avete detto il prezzo, vale quello che pratica normalmente. {cc:1474 si presume che le parti abbiano voluto riferirsi al prezzo normalmente praticato dal venditore}
++ Se c'è un prezzo di borsa o di mercato si guardano i listini. {cc:1474 il prezzo si desume dai listini o dalle mercuriali}
+> Chiedi scontrini e listini di quei giorni: servono per il confronto.
+? merce; listino; che cosa vi siete detti
+~ Ho preso la merce e solo dopo mi ha detto la cifra | Il fioraio mi ha fatto un conto enorme senza avvisarmi | Non avevamo parlato di soldi e adesso chiede troppo | Il ricambio l'ho ordinato per telefono senza chiedere quanto costava | Il pescivendolo mi ha consegnato a casa e il prezzo è il doppio del banco | Quanto devo pagare se il prezzo non era stato detto? | Ho comprato il gasolio senza prezzo scritto | L'ordine non indicava il costo e la fattura è assurda | Il contratto di vendita non ha il prezzo, vale? | Il vino ordinato senza sapere il costo a bottiglia
+
+@ ar_spese_di_chi_compra | contratti | spese della vendita: chi le paga
++ Se non avete deciso altro, le spese della vendita sono di chi compra, notaio compreso. {cc:1475 sono a carico del compratore, se non è stato pattuito diversamente}
++ Anche il trasporto è di chi compra. {cc:1510 le spese del trasporto sono a carico del compratore}
+> Se compri come consumatore il prezzo ti deve essere detto completo di spese prima dell'acquisto.
+? che cosa compri; accordi; preventivi
+~ Il notaio lo paga chi vende o chi compra? | Il venditore vuole dividere le spese dell'atto | Mi chiedono centocinquanta euro di trasporto non detti prima | Il passaggio di proprietà dell'auto a chi tocca? | Chi paga la visura e le imposte sulla vendita? | Per la casa le spese del rogito sono tutte mie? | L'imballaggio e la spedizione li paga il compratore? | Ha venduto e pretende che paghi io anche il suo tecnico | Avevamo detto metà per uno delle spese ma non è scritto | Vendo un quadro, la spedizione la metto io?
+
+@ ar_in_parte_di_un_altro | contratti | comprata una cosa che era in parte di un altro
++ Se una parte non era del venditore puoi avere uno sconto e i danni. {cc:1480 può solo ottenere una riduzione del prezzo, oltre al risarcimento del danno}
++ Se senza quella parte non avresti comprato, puoi sciogliere il contratto. {cc:1480 può chiedere la risoluzione del contratto e il risarcimento del danno}
+> Vale se credevi che fosse tutta sua. Fai una visura prima di scrivere.
+? atto; quota mancante; che cosa sapevi
+~ Ho comprato la casa ma un quarto è della sorella del venditore | Il giardino venduto con la villa è in parte del vicino | Dopo l'atto ho scoperto un comproprietario | Una stanza dell'appartamento risulta di un altro | Il terreno che ho preso era per metà di un cugino | Mi ha venduto tutta la barca ma ne aveva solo il sessanta per cento | Non sapevo che la cantina fosse di un'altra persona | Il cavallo era di due proprietari e ha firmato uno solo | Posso avere uno sconto se una parte non era sua? | La quota del fratello non è mai stata ceduta
+
+@ ar_paura_che_sia_di_altri | contratti | pagamento sospeso finché non è chiaro di chi è la cosa
++ Se hai un motivo serio di temere che un altro reclami la cosa puoi sospendere il pagamento, a meno che il venditore ti dia una garanzia. {cc:1481 Il compratore può sospendere il pagamento del prezzo, quando ha ragione di temere che la cosa o una parte di essa possa essere rivendicata da terzi, salvo che il venditore presti idonea garanzia}
++ Non puoi farlo se conoscevi già il rischio quando hai comprato. {cc:1481 Il pagamento non può essere sospeso se il pericolo era noto al compratore al tempo della vendita}
+> Spiega per iscritto il motivo e chiedi una garanzia, come una fideiussione.
+? motivo del timore; rate da pagare; che cosa sapevi
+~ Un parente del venditore dice che la casa è sua e io devo ancora saldare | Ho saputo di una causa sulla proprietà prima dell'ultima rata | Posso bloccare il saldo se il terreno è conteso? | Mi è arrivata la lettera di uno che reclama il furgone comprato a rate | Il venditore vuole il resto ma non mi fido dei documenti | È uscito un erede che contesta la vendita, continuo a pagare? | Smetto di pagare finché non chiariscono di chi è | Chiedo una garanzia perché il quadro potrebbe non essere suo | Il vicino sostiene che metà del lotto è suo e io ho altre rate | Ho trattenuto il prezzo per paura di perdere la casa
+
+@ ar_ridare_e_riavere | contratti | restituire la cosa difettosa e riavere i soldi
++ Se il contratto si scioglie per i difetti, il venditore rende il prezzo e rimborsa le spese fatte per l'acquisto. {cc:1493 deve restituire il prezzo e rimborsare al compratore le spese e i pagamenti legittimamente fatti per la vendita}
++ Tu devi ridare la cosa, tranne quando si è distrutta proprio per il difetto. {cc:1493 Il compratore deve restituire la cosa, se questa non è perita in conseguenza dei vizi}
+> Tieni scontrino, fatture di trasporto e di montaggio: rientrano nel rimborso.
+? prova d'acquisto; spese sostenute; stato della cosa
+~ Mi ridà i soldi della cucina ma non quelli del montaggio | L'asciugatrice difettosa è bruciata, devo restituirla lo stesso? | Voglio indietro anche i soldi del trasporto | Il venditore accetta il reso ma trattiene una parte | Il cavallo malato è morto, posso avere il prezzo? | Chi paga la riconsegna del mobile rotto? | Contratto sciolto per i vizi, che cosa mi spetta? | Ho pagato anche il passaggio di proprietà della macchina difettosa | Mi offre un buono invece del rimborso | Ho già buttato l'oggetto guasto, perdo il rimborso?
+
+@ ar_quando_si_paga | contratti | quando e dove si paga quello che si compra
++ Se non avete deciso niente, si paga alla consegna e nel posto della consegna. {cc:1498 il pagamento deve avvenire al momento della consegna e nel luogo dove questa si esegue}
++ Se avete previsto di pagare dopo, si paga a casa del venditore. {cc:1498 il pagamento si fa al domicilio del venditore}
+> Pagare tutto prima è rischioso: meglio un acconto e il saldo alla consegna.
+? accordi; data di consegna; acconti
+~ Il venditore vuole tutti i soldi prima di consegnare | Devo pagare il divano quando lo ordino o quando arriva? | Non avevamo detto quando pagare | Il corriere pretende il saldo sulla porta | Mi chiede di andare io a portargli i soldi | Posso rifiutare di pagare in anticipo? | L'azienda consegna solo dopo il bonifico completo | Se non c'è scritto un termine quando va pagata la merce? | Ha consegnato e vuole i soldi la sera stessa | Dove si paga se il contratto non lo dice?
+
+@ ar_dove_si_ritira | contratti | dove deve essere consegnata la merce comprata
++ Se non avete detto altro, la cosa si consegna dove si trovava al momento della vendita, o dal venditore. {cc:1510 la consegna della cosa deve avvenire nel luogo dove questa si trovava al tempo della vendita, se le parti ne erano a conoscenza}
++ Se va spedita, fra imprese o fra privati il venditore è a posto quando la dà al corriere. {cc:1510 il venditore si libera dall'obbligo della consegna rimettendo la cosa al vettore o allo spedizioniere}
+> Se compri da un negozio come consumatore il rischio del viaggio resta suo finché non ricevi il pacco.
+? accordo; chi vende; come è stata spedita
+~ Devo andare io a prendere il mobile o me lo porta lui? | Ho venduto una bici a distanza e il pacco si è perso | Il macchinario è a trecento chilometri, chi lo porta? | Il venditore dice che la consegna era nel suo magazzino | L'acquirente pretende che gli porti a casa l'armadio | Compravendita fra privati e spedizione persa, chi ci rimette? | Nel contratto non c'è il luogo di consegna | Il corriere ha rotto il vaso che ho venduto | Ho dato la merce allo spedizioniere, sono ancora responsabile? | Doveva essere franco cantiere e l'hanno lasciata al deposito
+
+@ ar_garanzia_di_funzionamento | contratti | garanzia di funzionamento promessa dal venditore
++ Se il venditore ha garantito che la cosa funziona per un certo tempo, devi segnalare il guasto entro trenta giorni da quando lo scopri. {cc:1512 deve denunziare al venditore il difetto di funzionamento entro trenta giorni dalla scoperta, sotto pena di decadenza}
++ L'azione si prescrive in sei mesi. {cc:1512 L'azione si prescrive in sei mesi dalla scoperta}
+> Se hai comprato da un negozio come consumatore hai in più la garanzia di legge di due anni.
+? garanzia scritta; data del guasto; segnalazione
+~ Mi aveva garantito il motore per un anno e si è fermato dopo tre mesi | La macchina usata aveva sei mesi di garanzia del venditore | La ditta garantiva il funzionamento per cinque anni | Quanto tempo ho per segnalare il guasto coperto da garanzia scritta? | Il macchinario dell'officina si è bloccato ed è ancora in garanzia | Ho aspettato due mesi a dire che la caldaia garantita non va | La garanzia del privato sulla moto vale? | Il venditore garantiva l'impianto e adesso non risponde | Fra aziende quanto dura la garanzia di buon funzionamento? | Il giudice può obbligarlo a riparare quello che ha garantito?
+
+@ ar_litigio_sui_difetti | contratti | lite su chi ha ragione sui difetti della merce
++ Se non siete d'accordo sullo stato della merce puoi chiedere al giudice un esperto che la controlli subito. {cc:1513 il venditore o il compratore possono chiederne la verifica nei modi stabiliti} {cpc:696 può chiedere, a norma degli articoli 692 e seguenti, che sia disposto un accertamento tecnico}
++ Se non lo fai, dopo devi provare tutto con molta precisione. {cc:1513 deve, in caso di contestazione, provarne rigorosamente l'identità e lo stato}
+> Non riparare e non buttare niente prima del controllo.
+? merce; difetto contestato; foto e video
+~ Il venditore dice che il legno era perfetto quando è partito | Come faccio a dimostrare che le piastrelle erano già rovinate? | Lui sostiene che l'ho rotta io | Il fornitore nega che la stoffa sia macchiata | Serve una perizia per provare il difetto? | Voglio far vedere il macchinario a un tecnico del tribunale | Se riparo il motore perdo la prova? | L'altra ditta contesta la qualità dell'olio che le ho venduto | Ho scartato la merce difettosa e lui non ci crede | Chi decide se la partita di vino è buona?
+
+@ ar_riprendersi_la_merce | contratti | riprendersi la merce venduta e non pagata
++ Se il prezzo andava pagato subito e non è stato pagato, puoi riprenderti la merce entro quindici giorni dalla consegna, se è ancora dal compratore e nello stesso stato. {cc:1519 può riprendere il possesso delle cose vendute, finchè queste si trovano presso il compratore, purché la domanda sia proposta entro quindici giorni dalla consegna}
+> Non andare a prenderla da solo con la forza: è reato. Serve una richiesta formale, e se non basta il giudice.
+? data di consegna; accordo sul pagamento; dove si trova la merce
+~ Ho consegnato i mobili e il cliente non ha pagato, me li posso riportare via? | L'assegno del compratore era scoperto e ha già la merce | Voglio indietro il computer venduto perché non arriva il bonifico | Quanto tempo ho per riprendermi la roba non pagata? | Il negozio si è tenuto la fornitura senza saldare | Il ristorante non paga il vino consegnato ieri | Ho dato la bici subito e i soldi non sono mai arrivati | La merce non pagata è ancora imballata nel suo magazzino | Posso entrare a riprendermi i macchinari? | Consegnato lunedì, mai pagato, vuole rivenderlo
+
+@ ar_diverso_dal_campione | contratti | merce diversa dal campione
++ Se hai comprato in base a un campione, qualsiasi differenza ti permette di sciogliere il contratto. {cc:1522 qualsiasi difformità attribuisce al compratore il diritto alla risoluzioni del contratto}
++ Se il campione serviva solo a dare un'idea, la differenza deve essere notevole. {cc:1522 si può domandare la risoluzione soltanto se la difformità dal campione sia notevole}
+> Conserva il campione e scrivi al venditore: per i difetti ci sono solo otto giorni dalla scoperta, se non avete deciso altro.
+? campione; differenza; data in cui l'hai scoperta
+~ Il parquet posato non è come il pezzo che mi avevano mostrato | La stoffa consegnata ha un colore diverso dal ritaglio | Le piastrelle non corrispondono alla mattonella di prova | Mi avevano fatto assaggiare un olio e ne hanno mandato un altro | Il marmo ha venature diverse dal campione firmato | La vernice sul muro non è quella della cartella colori | Ho ordinato guardando un modello esposto e il mio è diverso | Il fornitore ha cambiato filato rispetto alla prova | Se il campione era solo indicativo posso rifiutare? | I bicchieri arrivati sono più sottili di quello che avevo visto

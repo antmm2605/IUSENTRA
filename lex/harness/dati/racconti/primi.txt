@@ -296,7 +296,7 @@ vq_senza_assicurazione: Mi hanno fermato e l'assicurazione era scaduta
 vj_auto_sequestrata: Mi hanno sequestrato la macchina
 trib_avviso_accertamento: Il Fisco dice che ho guadagnato di più | L'Agenzia delle Entrate vuole ventimila euro
 trib_richiesta_autotutela: Mi chiedono una tassa che ho già versato | Ho la ricevuta ma la cartella mi è arrivata lo stesso | Il Fisco ha sbagliato persona
-trib_prescrizione: Mi chiedono un bollo del duemilatredici | È arrivata una cartella vecchissima
+trib_prescrizione: È arrivata una cartella vecchissima
 trib_fermo_auto: Non posso usare la macchina per colpa delle tasse
 vs_rate_fisco: Devo tanti soldi allo Stato e non riesco a pagarli insieme | Posso pagare le cartelle un po' alla volta?
 vs_lettera_fisco: Mi ha scritto l'Agenzia delle Entrate

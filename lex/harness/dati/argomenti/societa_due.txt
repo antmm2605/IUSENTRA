@@ -1,0 +1,166 @@
+# Società di persone e srl: situazioni raccontate dai soci e dagli amministratori (27/12/2026)
+@ ar_srl_un_euro | società | srl semplificata con un euro
++ La srl semplificata nasce con un capitale da un euro in su, meno di diecimila, versato in soldi e subito. {cc:2463bis pari almeno ad 1 euro e inferiore all'importo di 10.000 euro} {cc:2463bis Il conferimento deve farsi in denaro}
++ I soci possono essere solo persone e l'atto segue un modello fisso. {cc:2463bis può essere costituita con contratto o atto unilaterale da persone fisiche}
+> Un capitale così basso convince poco banche e fornitori: spesso chiedono una garanzia personale.
+? soci; attività; soldi disponibili
+~ Posso aprire una srl con un euro? | Voglio fare una società e ho pochi soldi | La srls conviene a due ragazzi che iniziano? | Quanto costa dal notaio la srl semplificata? | Il mio socio è una ditta, possiamo fare la srl semplificata? | Capitale minimo per una società a responsabilità limitata | Nella srls si possono cambiare le regole dello statuto? | Invece dei soldi posso mettere il furgone nella srl semplificata? | Che differenza c'è fra srl e srls? | Sono da solo, posso aprire una srl semplificata?
+
+@ ar_mettere_beni_in_societa | società | mettere un bene al posto dei soldi nella srl
++ Per mettere un bene o un credito nella srl serve la relazione giurata di un revisore sul valore. {cc:2465 Chi conferisce beni in natura o crediti deve presentare la relazione giurata di un}
++ Se non è scritto altro si versano soldi, almeno il venticinque per cento subito. {cc:2464 il conferimento deve farsi in danaro} {cc:2464 almeno il venticinque per cento dei conferimenti in danaro}
+> Fai fare la perizia prima del notaio: va allegata all'atto.
+? bene; valore; quota voluta
+~ Voglio dare il mio capannone alla srl al posto dei soldi | Il socio mette un macchinario vecchio e dice che vale trentamila euro | Posso entrare in società portando la mia auto? | Serve una perizia per mettere un terreno nella società? | Quanto devo versare subito quando apro una srl? | Il mio socio porta la clientela come capitale | Ho un credito verso un cliente, posso usarlo come quota? | Il bene messo nella società valeva la metà | Conferire un marchio in una srl | Il venticinque per cento del capitale quando si versa?
+
+@ ar_quota_rilevata_registro | società | quota di srl comprata e registrazione dal notaio
++ La vendita della quota vale verso la società da quando è depositata al registro delle imprese; il notaio ha trenta giorni. {cc:2470 deve essere depositato entro trenta giorni, a cura del notaio autenticante}
++ Se la stessa quota è venduta a due persone vince chi in buona fede la iscrive per primo. {cc:2470 quella tra esse che per prima ha effettuato in buona fede l'iscrizione nel registro delle imprese è preferita alle altre}
+> L'atto può farlo il notaio o un commercialista abilitato. Prima di pagare chiedi una visura della società: mostra soci, pegni e pignoramenti.
+? atto; data del deposito; visura
+~ Ho comprato il trenta per cento di una srl e non risulto ancora socio | Il socio ha venduto le sue quote a me e a un altro | Da quando posso votare dopo aver comprato la quota? | Il passaggio di quote si può fare con una scrittura fra noi? | Il notaio non ha ancora depositato la cessione | Ho pagato la quota e nella visura c'è ancora il vecchio socio | Serve il notaio per vendere le quote? | Chi diventa socio se la quota è stata venduta due volte? | Ho ricevuto le quote in regalo da papà, che cosa devo registrare? | Cessione di quote mai comunicata alla società
+
+@ ar_quota_ereditata | società | quota di srl ricevuta in eredità
++ Di regola la quota passa agli eredi. {cc:2469 Le partecipazioni sono liberamente} {cc:2469 per successione a causa di morte, salvo contraria disposizione dell'atto costitutivo}
++ Se lo statuto lo impedisce, gli eredi possono uscire e farsi pagare la quota. {cc:2469 il socio o i suoi eredi possono esercitare il diritto di recesso}
++ Se siete più eredi dovete nominare un rappresentante unico. {cc:2468 i diritti dei comproprietari devono essere esercitati da un rappresentante comune}
+> Leggi subito lo statuto e chiedi il valore della quota.
+? statuto; eredi; valore della quota
+~ Mio padre aveva il cinquanta per cento di una srl ed è morto | Il socio superstite non ci vuole nella società di papà | Siamo tre fratelli eredi della stessa quota, chi vota? | Lo statuto dice che gli eredi non entrano | Posso vendere la quota che ho ereditato? | Come si calcola il valore della quota del defunto? | La vedova del mio socio adesso è mia socia | Erediti le quote e anche i debiti della società? | Entro quando registro al registro imprese la quota ereditata? | Mia madre ha ereditato le azioni dell'azienda di famiglia
+
+@ ar_debiti_quota_venduta | società | soldi ancora da versare su una quota venduta
++ Se vendi una quota non ancora pagata del tutto, per tre anni puoi doverla pagare tu, ma solo se il nuovo socio non lo fa. {cc:2472 l'alienante è obbligato solidalmente con l'acquirente, per il periodo di tre anni} {cc:2472 Il pagamento non può essere domandato all'alienante se non quando la richiesta al socio moroso è rimasta infruttuosa}
+> Nell'atto fai scrivere quanto resta da versare e una garanzia del compratore.
+? atto di vendita; capitale versato; data dell'iscrizione
+~ Ho ceduto le quote e mi chiedono ancora il capitale non versato | Il nuovo socio non paga e la società viene da me | Avevo versato solo il venticinque per cento e poi ho venduto | Per quanto tempo rispondo dopo aver venduto la mia parte? | Comprando la quota devo versare quello che mancava? | Ex socio di srl e decimi non versati | Il curatore mi chiede il capitale della quota che avevo venduto | Sono uscito dalla srl nel 2024 e mi arriva una richiesta di soldi | Chi paga il capitale mancante, chi vende o chi compra? | Tre anni di responsabilità per la quota ceduta
+
+@ ar_uscire_da_srl | società | uscire da una srl
++ Se la società non ha una scadenza puoi uscire sempre, con almeno centottanta giorni di preavviso. {cc:2473 compete al socio in ogni momento e può essere esercitato con un preavviso di almeno centottanta giorni}
++ Puoi uscire anche se non hai votato cambi importanti, come attività, tipo di società o fusione. {cc:2473 il diritto di recesso compete ai soci che non hanno consentito al cambiamento dell'oggetto o del tipo di società}
+> Guarda nello statuto la durata: se c'è una data vicina, uscire «sempre» non si può.
+? statuto; durata; decisione contestata
+~ Non vado più d'accordo con gli altri soci della srl, posso andarmene? | Voglio indietro il valore della mia quota | Hanno cambiato attività alla società e io ero contrario | Con quanto preavviso esco da una srl? | La srl dura fino al 2060, posso recedere? | Nessuno vuole comprare la mia quota, come esco? | Come si calcola quanto mi devono se lascio la srl? | Hanno deciso la fusione e non mi va | La società non mi paga dopo il recesso | Socio di minoranza che vuole uscire
+
+@ ar_srl_caccia_socio | società | cacciare un socio dalla srl
++ Un socio di srl si può escludere solo nei casi scritti nello statuto e per un motivo serio. {cc:2473bis L'atto costitutivo può prevedere specifiche ipotesi di esclusione per giusta causa del socio}
++ Se invece non versa la sua parte, dopo la diffida di trenta giorni la quota può essere venduta o il socio escluso. {cc:2466 gli amministratori diffidano il socio moroso ad eseguirlo nel termine di trenta giorni} {cc:2466 gli amministratori escludono il socio, trattenendo le somme riscosse}
+> Controlla lo statuto prima di ogni votazione. L'escluso ha comunque diritto al valore della sua quota, salvo il caso di chi non ha versato.
+? statuto; comportamento del socio; versamenti
+~ Vogliamo mandare via il socio che ci fa concorrenza | Mi hanno escluso dalla srl con una votazione | Il socio della srl non fa niente e prende gli utili | Lo statuto non parla di esclusione, possiamo cacciarlo lo stesso? | L'altro socio ha rubato dalla cassa della srl, lo escludiamo? | Mi vogliono fuori dalla società ma non mi pagano | Socio di srl condannato, si può mandare via? | Quali motivi servono per escludere un socio? | Esclusione dalla srl senza giusta causa | I miei due soci si sono messi d'accordo contro di me
+
+@ ar_amministratore_ha_rovinato | società | amministratore di srl che ha danneggiato la società
++ Ogni socio può fare causa all'amministratore per i danni alla società e, se le irregolarità sono gravi, chiedere al giudice di toglierlo subito. {cc:2476 L'azione di responsabilità contro gli amministratori è promossa da ciascun socio} {cc:2476 in caso di gravi irregolarità nella gestione della società, che sia adottato provvedimento cautelare di revoca degli amministratori}
++ Risponde solo chi ha colpa: è salvo chi non ne ha e ha fatto mettere a verbale il suo no. {cc:2476 abbiano fatto constare del proprio dissenso}
+> Raccogli bilanci, estratti conto e verbali prima di muoverti.
+? fatti; documenti; ruolo dell'amministratore
+~ L'amministratore della srl ha venduto il capannone a sua moglie per poco | Ha usato i soldi della società per la sua barca | Ho una quota piccola, posso fare causa all'amministratore? | Come lo facciamo togliere dal giudice? | Io ero contrario ma sono nel consiglio, rispondo anch'io? | Gli affari buoni li passa a un'altra ditta sua | L'amministratore non ha pagato le tasse della società | Per anni non ha presentato i bilanci | Azione di responsabilità del socio di srl | Il consiglio ha comprato merce inutile da un parente
+
+@ ar_convocare_assemblea_srl | società | convocazione e maggioranze dell'assemblea di srl
++ Se lo statuto non dice altro, serve una raccomandata almeno otto giorni prima. {cc:2479bis la convocazione è effettuata mediante lettera raccomandata spedita ai soci almeno otto giorni prima dell'adunanza}
++ Serve la presenza di almeno metà del capitale e decide la maggioranza; per cambiare lo statuto serve almeno metà del capitale a favore. {cc:2479bis la presenza di tanti soci che rappresentano almeno la metà del capitale sociale e delibera a maggioranza assoluta} {cc:2479bis con il voto favorevole dei soci che rappresentano almeno la metà del capitale sociale}
++ Chi ha almeno un terzo può portare un argomento ai soci. {cc:2479 tanti soci che rappresentano almeno un terzo del capitale sociale sottopongono alla loro approvazione}
+> Puoi mandare un'altra persona con delega scritta, se lo statuto non lo vieta.
+? statuto; quote; argomento
+~ Come si convoca l'assemblea di una srl? | Vale l'avviso mandato con WhatsApp ai soci? | Ho il quaranta per cento, posso far riunire i soci? | Quanti voti servono per cambiare lo statuto? | Posso mandare mio figlio all'assemblea della società? | L'assemblea si è fatta in due su cinque, è valida? | L'amministratore non convoca mai i soci | Quanti giorni prima va avvisato il socio? | Per aumentare il capitale basta la maggioranza? | Riunione dei soci in videochiamata
+
+@ ar_srl_in_perdita | società | srl che ha perso più di un terzo del capitale
++ Se le perdite mangiano più di un terzo del capitale, gli amministratori devono chiamare subito i soci. {cc:2482bis Quando risulta che il capitale è diminuito di oltre un terzo in conseguenza di perdite, gli amministratori devono senza indugio convocare l'assemblea}
++ Se il capitale scende sotto il minimo va ridotto e rimesso a posto, o la società va trasformata o chiusa. {cc:2482ter deliberare la riduzione del capitale ed il contemporaneo aumento del medesimo ad una cifra non inferiore al detto minimo} {cc:2484 per la riduzione del capitale al disotto del minimo legale}
+> Andare avanti come se niente fosse espone gli amministratori con i loro beni.
+? bilancio; capitale; perdite
+~ La società ha perso quasi tutto il capitale | Il commercialista dice che dobbiamo ricapitalizzare | I soci non vogliono mettere altri soldi nella srl | Che cosa rischio come amministratore se la srl è in perdita? | Il bilancio è in rosso da due anni | Capitale sceso sotto i diecimila euro | Dobbiamo per forza chiudere se abbiamo perdite? | Il patrimonio della società è negativo | Come si coprono le perdite di una srl? | L'altro socio non vuole ripianare le perdite
+
+@ ar_amministratore_continua | società | amministratore che va avanti quando la società andava chiusa
++ Quando c'è un motivo per chiudere, l'amministratore può solo conservare quello che c'è; se continua gli affari paga i danni con i suoi beni. {cc:2486 ai soli fini della conservazione dell'integrità e del valore del patrimonio sociale} {cc:2486 sono personalmente e solidalmente responsabili dei danni arrecati alla società, ai soci, ai creditori sociali ed ai terzi}
++ Risponde anche chi tarda a dichiarare il motivo di chiusura. {cc:2485 in caso di ritardo od omissione, sono personalmente e solidalmente responsabili}
+> Se vedi la crisi muoviti presto: la composizione negoziata protegge più del silenzio.
+? data della crisi; bilanci; atti compiuti dopo
+~ La società era già fallita e lui ha continuato a ordinare merce | Sono amministratore di una srl senza più capitale | Il curatore mi chiede duecentomila euro come ex amministratore | L'amministratore ha preso anticipi quando l'azienda era finita | Ho consegnato materiale a una ditta che andava chiusa un anno prima | Devo mettere in liquidazione la società subito? | Posso essere chiamato a pagare i debiti nati dopo le perdite? | Come calcolano il danno che chiedono all'amministratore? | Ha nascosto ai fornitori che non poteva pagare | Amministratore che non dichiara lo scioglimento
+
+@ ar_liquidatore_societa | società | liquidatore che divide i soldi e lascia i creditori
++ Il liquidatore non può dare acconti ai soci se non restano i soldi per i creditori, altrimenti paga lui. {cc:2491 I liquidatori non possono ripartire tra i soci acconti sul risultato della liquidazione, salvo che} {cc:2491 I liquidatori sono personalmente e solidalmente responsabili per i danni cagionati ai creditori sociali}
++ Il socio ha novanta giorni per contestare il bilancio finale. {cc:2492 Nei novanta giorni successivi all'iscrizione dell'avvenuto deposito, ogni socio può proporre reclamo davanti al tribunale}
+> Se incassi l'ultima quota senza riserve hai approvato i conti: scrivi «con riserva».
+? bilancio finale; crediti; somme divise
+~ Il liquidatore ha dato i soldi ai soci e a me fornitore niente | Non sono d'accordo con il bilancio finale di liquidazione | Sono stato nominato liquidatore, che cosa rischio? | La società in liquidazione ha venduto tutto al fratello del liquidatore | La liquidazione dura da dieci anni | Mi hanno dato la mia parte e poi ho scoperto altri soldi | Il liquidatore può vendere tutto in blocco? | Chi decide il nome del liquidatore se i soci litigano?
+
+@ ar_libri_societa_chiusa | società | documenti di una società chiusa
++ Nelle srl i libri vanno depositati al registro delle imprese e tenuti dieci anni; chiunque può vederli pagando le spese. {cc:2496 devono essere depositati e conservati per dieci anni presso l'ufficio del registro delle imprese; chiunque può esaminarli, anticipando le spese}
++ Nelle snc e nelle sas li tiene la persona scelta dai soci, sempre per dieci anni. {cc:2312 Le scritture contabili e i documenti devono essere conservati per dieci anni a decorrere dalla cancellazione}
+> Per un vecchio lavoro o per la pensione chiedi anche l'estratto contributivo all'INPS.
+? società; data di chiusura; che cosa cerchi
+~ La ditta dove lavoravo è chiusa e mi servono i documenti | Dove finiscono i registri di una srl cancellata? | Per quanti anni devo tenere le carte della società chiusa? | Posso vedere i libri di una società sciolta? | L'ex liquidatore ha buttato tutto | Sono un creditore e voglio leggere i verbali della srl chiusa | Il commercialista tiene ancora le scritture della vecchia snc | Cerco il bilancio di un'azienda che non esiste più | Chi custodisce i documenti dopo la cancellazione? | Mi chiedono fatture di una società chiusa sei anni fa
+
+@ ar_srl_sindaco_obbligatorio | società | quando la srl deve avere il sindaco o il revisore
++ È obbligatorio se per due anni di fila la srl supera uno di questi limiti: quattro milioni di attivo, quattro milioni di ricavi, venti dipendenti. {cc:2477 ha superato per due esercizi consecutivi almeno uno dei seguenti limiti: 1) totale dell'attivo dello stato patrimoniale: 4 milioni di euro; 2) ricavi delle vendite e delle prestazioni: 4 milioni di euro; 3) dipendenti occupati in media durante l'esercizio: 20 unità}
+> Se i soci non lo nominano può farlo il tribunale.
+? bilanci; dipendenti; statuto
+~ La mia srl ha ventidue dipendenti, serve il revisore? | Quando è obbligatorio il collegio sindacale? | Il commercialista dice che dobbiamo nominare il sindaco unico | Abbiamo fatturato cinque milioni quest'anno | Possiamo togliere il revisore se il fatturato è sceso? | Che cosa succede se non nominiamo l'organo di controllo? | Srl piccola e revisore dei conti | Il revisore può essere mio cugino commercialista? | Costa troppo il sindaco della società, è obbligatorio? | Limiti per la nomina del revisore
+
+@ ar_firma_amministratore_vale | società | contratto firmato dall'amministratore oltre i suoi poteri
++ Il contratto vale: i limiti scritti nello statuto non si possono opporre a chi ha firmato con la società, se non voleva danneggiarla apposta. {cc:2475bis Le limitazioni ai poteri degli amministratori che risultano dall'atto costitutivo o dall'atto di nomina, anche se pubblicate, non sono opponibili ai terzi, salvo che si provi che questi abbiano intenzionalmente agito a danno della società}
+> La società può chiedere i danni all'amministratore.
+? contratto; statuto; chi ha firmato
+~ L'amministratore ha firmato un acquisto senza il permesso dei soci | La srl dice che il suo amministratore non poteva firmare | Serviva la doppia firma e ha firmato uno solo | Ho fatto un contratto con una società e ora dicono che non vale | L'amministratore ha preso un prestito da solo | Come so se chi firma può impegnare l'azienda? | Il consiglio non aveva autorizzato la vendita | L'ex amministratore ha firmato dopo le dimissioni | Limiti di firma dell'amministratore unico | La società rifiuta di pagare perché ha firmato solo un consigliere
+
+@ ar_firma_congiunta_soci | società | soci di snc che devono firmare insieme
++ Se avete scelto la firma congiunta serve il sì di tutti; da soli si può agire solo per un'urgenza. {cc:2258 è necessario il consenso di tutti i soci amministratori per il compimento delle operazioni sociali} {cc:2258 salvo che vi sia urgenza di evitare un danno alla società}
++ Verso gli altri i limiti valgono se sono iscritti nel registro o se li conoscevano. {cc:2298 le limitazioni non sono opponibili ai terzi, se non sono iscritte nel registro delle imprese o se non si prova che i terzi ne hanno avuto conoscenza}
+> Se uno blocca tutto valuta la maggioranza nei patti o la revoca.
+? patti sociali; operazione; urgenza
+~ Mio fratello non firma più niente e la snc è bloccata | Il socio ha comprato un camion senza la mia firma | Nella nostra società servono due firme e uno è all'estero | Posso pagare gli stipendi se l'altro socio non firma? | Firma congiunta o disgiunta nella snc? | L'altro socio ha preso un fido da solo | Uno solo può vendere il magazzino della società? | Dobbiamo decidere tutti insieme anche le piccole spese? | Il socio in coma e la doppia firma | La banca vuole la firma di tutti e due i soci
+
+@ ar_socio_nome_insegna | società | nome di un ex socio nella società
++ Il nome dell'ex socio o del socio morto può restare solo se lui o gli eredi sono d'accordo. {cc:2292 La società può conservare nella ragione sociale il nome del socio receduto o defunto, se il socio receduto o gli eredi del socio defunto vi consentono}
++ Nella sas, chi mette solo i soldi ma lascia usare il suo nome risponde di tutti i debiti. {cc:2314 L'accomandante, il quale consente che il suo nome sia compreso nella ragione sociale, risponde di fronte ai terzi illimitatamente e solidalmente}
+> Chi esce faccia togliere il nome per iscritto: evita equivoci con i creditori.
+? nome della società; uscita dalla società; consenso
+~ Sono uscito dalla snc ma si chiama ancora con il mio cognome | La società usa il nome di mio padre morto | Gli eredi vogliono che togliamo il cognome dall'insegna | Posso tenere il nome del vecchio socio famoso? | Accomandante con il cognome nella società, rischio qualcosa? | Mia zia ha venduto la parte e sull'insegna c'è ancora lei | Come deve chiamarsi una snc? | Il mio ex socio continua a presentarsi con il mio nome | Ragione sociale con il nome del fondatore | Dopo il divorzio la ditta porta ancora il mio cognome
+
+@ ar_socio_minorenne | società | minorenne che eredita un'azienda o entra in società
++ Per entrare in una snc serve l'autorizzazione del giudice prevista per i minori. {cc:2294 La partecipazione di un incapace alla società in nome collettivo è subordinata in ogni caso all'osservanza delle disposizioni degli articoli 320} {cc:320 L'esercizio di una impresa commerciale non può essere continuato se non con l'autorizzazione}
+> Il ricorso si fa al giudice tutelare o al tribunale, prima dell'atto: chiedi l'autorizzazione provvisoria se c'è fretta.
+? età; azienda; eredi
+~ Mio figlio di dodici anni ha ereditato la quota della snc | Mio nipote minorenne può diventare socio? | È morto mio marito e il bar è anche dei bambini | Vogliamo intestare la società a nostra figlia di sedici anni | Il minore erede può continuare il negozio del padre? | Che permesso serve per tenere aperta la ditta ereditata dai figli piccoli? | Quote regalate a un ragazzino | Il socio morto lascia una bambina | Il giudice deve autorizzare l'azienda dei minori? | Ragazzo di diciassette anni che vuole aprire un'impresa
+
+@ ar_chi_paga_prima_societa | società | creditore che va dal socio senza provare con la società
++ Nella snc il creditore deve prima provare con i beni della società. {cc:2304 non possono pretendere il pagamento dai singoli soci, se non dopo l'escussione del patrimonio sociale}
++ Nella società semplice tocca al socio indicare i beni della società da colpire prima. {cc:2268 la preventiva escussione del patrimonio sociale, indicando i beni sui quali il creditore possa agevolmente soddisfarsi}
+> Se ti arriva un decreto o un pignoramento opponiti subito, con l'elenco dei beni della società.
+? tipo di società; atto ricevuto; beni della società
+~ La società ha un capannone ma il fornitore viene da me | Il creditore può scegliere di farsi pagare da me socio? | Come dimostro che la società può pagare? | Beneficio di escussione, che cosa vuol dire? | Decreto ingiuntivo contro di me e contro la snc | Società semplice agricola e debito chiesto a me | La banca ha saltato la società ed è venuta dai soci | Sono socio, prima devono prendere i beni dell'azienda?
+
+@ ar_bene_in_uso_alla_societa | società | riprendersi un bene prestato alla società
++ Se avevi dato il bene solo in uso, alla fine lo riprendi com'è; se gli amministratori l'hanno rovinato ti spettano i danni. {cc:2281 I soci che hanno conferito beni in godimento hanno diritto di riprenderli nello stato in cui si trovano} {cc:2281 i soci hanno diritto al risarcimento del danno a carico del patrimonio sociale}
++ Se invece l'avevi dato in proprietà è della società, e torna solo il valore. {cc:2282 l'attivo residuo è destinato al rimborso dei conferimenti}
+> Guarda nell'atto se c'è scritto «in uso» o «in proprietà».
+? atto; bene; stato del bene
+~ La snc chiude e rivoglio il mio furgone | Avevo messo il mio locale a disposizione della società | Il macchinario prestato alla società è distrutto | Ho dato il terreno alla società semplice, torna mio? | Il socio dice che il bancone è suo e non della società | Avevo conferito l'attrezzatura e adesso la vendono | Alla chiusura che cosa mi restituiscono? | Il computer dell'ufficio l'avevo portato io | La barca della società in origine era mia | Beni dati in godimento alla società
+
+@ ar_attivita_non_iscritta | impresa | attività non iscritta o non aggiornata al registro delle imprese
++ L'iscrizione va chiesta entro trenta giorni dall'inizio, e lo stesso vale per modifiche e chiusura. {cc:2196 Entro trenta giorni dall'inizio dell'impresa l'imprenditore che esercita un'attività commerciale deve chiedere l'iscrizione} {cc:2196 entro trenta giorni da quello in cui le modificazioni o la cessazione si verificano}
++ Quello che non hai iscritto non lo puoi far valere contro gli altri, salvo provare che lo sapevano. {cc:2193 non possono essere opposti ai terzi da chi è obbligato a richiederne l'iscrizione, a meno che questi provi che i terzi ne abbiano avuto conoscenza}
+> Si fa online con la Comunicazione Unica, insieme a INPS e Agenzia delle entrate.
+? data di inizio; visura; modifiche
+~ Ho aperto il negozio a marzo e non sono iscritto alla camera di commercio | Ho chiuso la ditta ma risulta ancora attiva | Mi multano perché non ho comunicato il cambio di sede | Il vecchio direttore firma ancora perché non abbiamo aggiornato il registro | Quanto tempo ho per iscrivere la mia attività? | La visura è sbagliata, conta lo stesso? | Non abbiamo registrato l'uscita del socio | Ho iniziato a vendere e la pratica non è partita | Un fornitore dice che per il registro sono ancora io il titolare | Cambio di indirizzo della ditta mai comunicato
+
+@ ar_iscrizione_registro_sbagliata | impresa | iscrizione sbagliata nel registro delle imprese
++ Se l'iscrizione è stata fatta senza che ci fossero le condizioni, il giudice del registro la cancella dopo averti sentito. {cc:2191 Se un'iscrizione è avvenuta senza che esistano le condizioni richieste dalla legge, il giudice del registro, sentito l'interessato, ne ordina con decreto la cancellazione}
++ Contro il decreto hai quindici giorni per il ricorso al tribunale. {cc:2192 entro quindici giorni dalla comunicazione}
+> Se qualcuno ha usato la tua firma fai anche denuncia: serve al giudice del registro.
+? visura; che cosa è sbagliato; documenti
+~ Risulto amministratore di una società che non conosco | Alla camera di commercio hanno iscritto una delibera falsa | La mia firma digitale è stata usata per iscrivermi come socio | Come cancello un dato sbagliato dalla visura? | Hanno registrato dimissioni che non ho mai dato | Il conservatore rifiuta di togliere l'iscrizione | Nel registro imprese c'è un liquidatore mai nominato | Chi decide sulla cancellazione dal registro? | La mia ditta è stata cancellata d'ufficio per errore | Iscrizione fatta senza verbale
+
+@ ar_commesso_reclamo | impresa | reclamo fatto al commesso o al venditore
++ Il commesso che ti ha venduto può ricevere i tuoi reclami per conto del titolare. {cc:2212 sono autorizzati a ricevere per conto di questo le dichiarazioni che riguardano l'esecuzione del contratto e i reclami relativi alle inadempienze contrattuali}
++ Non può però cambiare le clausole stampate senza un'autorizzazione scritta. {cc:2211 non hanno il potere di derogare alle condizioni generali di contratto o alle clausole stampate sui moduli dell'impresa, se non sono muniti di una speciale autorizzazione scritta}
+> Fatti rilasciare una ricevuta del reclamo con data e nome.
+? negozio; con chi hai parlato; data
+~ Ho detto al commesso che il frullatore era rotto e lui se n'è dimenticato | Il negozio dice che il reclamo andava fatto al titolare | Il venditore mi aveva tolto una clausola a voce | Il titolare dice che la commessa non poteva promettere il cambio | Ho avvisato il rappresentante del difetto, vale? | L'agente ha cancellato a penna una condizione del modulo | Reclamo fatto in cassa e mai registrato | La ragazza del negozio mi aveva garantito il reso | A chi devo denunciare il difetto, al commesso o alla ditta? | Il venditore ha promesso l'installazione gratis
+
+@ ar_pagato_al_venditore | impresa | soldi dati al venditore che non li ha versati alla ditta
++ In negozio puoi pagare chi ti vende, se non c'è una cassa apposta. {cc:2213 possono esigere il prezzo delle merci da essi vendute, salvo che alla riscossione sia palesemente destinata una cassa speciale}
++ Fuori dal negozio può incassare solo se è autorizzato o se ti dà la ricevuta firmata dal titolare. {cc:2213 non possono esigere il prezzo, se non sono autorizzati o se non consegnano quietanza firmata dall'imprenditore}
+> Paga con bonifico intestato alla ditta: elimina il problema.
+? ricevuta; luogo del pagamento; persona
+~ Ho pagato il rappresentante a casa e la ditta dice che non ha ricevuto niente | Il commesso ha intascato i miei soldi | La ditta vuole essere pagata due volte | Ho dato contanti all'addetto alla consegna | Il venditore porta a porta è sparito con l'acconto | In negozio ho pagato fuori dalla cassa | Come so se l'agente può incassare? | Mi ha fatto una ricevuta su un foglietto | Il fattorino ha preso i soldi ma la fattura risulta aperta | L'azienda dice che quel venditore non lavorava più per loro

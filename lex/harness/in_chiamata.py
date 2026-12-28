@@ -15,6 +15,8 @@ import time
 SECONDI = 25.0        # oltre, a voce, è una telefonata caduta
 SECONDI_SIGNIFICATO = 3.0
 NON_CAPITA = "Scusi, non ho capito bene. Può ripetermelo con altre parole?"
+# Il modello non ha finito in tempo: a voce non si leggono dati presi a caso né «entro 300 secondi» (prova del 27/12/2026).
+TROPPO_TEMPO = "Per rispondere a questo mi serve più tempo di una telefonata. Me lo dica in modo più semplice, oppure me lo scriva nella chat."
 # Lavori veri per Lex AI anche quando nessun argomento risponde da solo: ricerche, sintesi, strategie, documenti.
 _LAVORO = re.compile(r"\b(?:riassum|spieg|illustr|approfond|confront|differenz|aiut|prepar|scriv|redig|cerca|trova|sentenz|"
                      r"giurisprudenz|orientament|riform|novita|strateg|difes|debol|parer|analizz|elenc|document|procedur|"
@@ -67,7 +69,9 @@ def non_capita(domanda: str, *, fascicolo: str = "") -> bool:
     presa = decisione.decidi(domanda)
     if presa is None:
         return False
-    return presa.certezza < decisione.CHIEDE and presa.regola != "_studio"
+    # Una battuta di conversazione che nessuna risposta pronta ha riconosciuto («Quali cosa immagina io?») è una frase
+    # sentita male: cercarla fra norme e dati dello studio porta solo un'attesa.
+    return presa.regola == "_conversazione" or presa.certezza < decisione.CHIEDE and presa.regola != "_studio"
 
 
 def payload_non_capita(domanda: str, *, fascicolo: str = "") -> dict | None:
@@ -79,4 +83,4 @@ def payload_non_capita(domanda: str, *, fascicolo: str = "") -> dict | None:
     return _payload(domanda, NON_CAPITA, 0.0, "La frase sentita non ha un argomento riconoscibile.", [], "non_capita")
 
 
-__all__ = ["NON_CAPITA", "payload_non_capita", "in_corso", "limite", "non_capita", "scade", "secondi_rimasti", "significati"]
+__all__ = ["NON_CAPITA", "TROPPO_TEMPO", "payload_non_capita", "in_corso", "limite", "non_capita", "scade", "secondi_rimasti", "significati"]

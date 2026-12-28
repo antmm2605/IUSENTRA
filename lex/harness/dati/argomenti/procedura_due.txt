@@ -1,0 +1,247 @@
+# Impugnazioni, esecuzione e provvedimenti urgenti: punti precisi chiesti dagli avvocati (27/12/2026). Norme rilette parola per parola.
+@ ar_chi_non_puo_testimoniare | prove | chi non può fare il testimone in una causa civile
++ Non può testimoniare chi ha nella causa un interesse tale da poterne essere parte. {cpc:246 Non possono essere assunte come testimoni le persone aventi nella causa un interesse che potrebbe legittimare la loro partecipazione al giudizio}
++ Parenti, amici e dipendenti possono invece testimoniare: sta al giudice decidere quanto sono credibili. {cpc:116 Il giudice deve valutare le prove secondo il suo prudente apprezzamento}
+> L'incapacità va contestata subito, prima che il testimone parli e di nuovo dopo: se si tace, resta valida.
+? nome del testimone; suo rapporto con la causa
+~ il socio della ditta può testimoniare nella causa della ditta? | l'incapacità a testimoniare quando va eccepita? | mia moglie in comunione dei beni può fare da testimone? | il trasportato ferito può testimoniare sull'incidente? | l'altra parte porta come teste uno che ci guadagna | un condomino può testimoniare nella causa del condominio? | il dipendente può testimoniare per il suo datore? | incapace a deporre per interesse nella causa | il fideiussore può essere sentito come testimone? | come si contesta un testimone interessato?
+
+@ ar_testimonianza_scritta | prove | testimonianza scritta
++ Se le parti sono d'accordo, il giudice può far rispondere il testimone per iscritto, su un modello. {cpc:257bis Il giudice, su accordo delle parti} {cpc:257bis di fornire, per iscritto e nel termine fissato, le risposte ai quesiti sui quali deve essere interrogato}
++ Il modello lo prepara chi ha chiesto quel testimone e glielo notifica. {cpc:257bis la parte che ha richiesto l'assunzione predisponga il modello di testimonianza}
+> Una dichiarazione firmata dal testimone e allegata da soli non è una testimonianza: vale poco.
+? nome del testimone; domande ammesse; accordo dell'altra parte
+~ il testimone abita in Australia, può rispondere per lettera? | posso far scrivere una dichiarazione al testimone e depositarla? | testimonianza per iscritto nel processo civile: presupposti | il teste è malato e non può venire in tribunale | serve l'accordo della controparte per la testimonianza scritta? | il mio vicino mi firma un foglio con quello che ha visto: vale? | modello di testimonianza scritta: chi lo compila? | dichiarazioni di terzi prodotte in causa | che succede se il testimone non rimanda il modulo? | la firma del testimone sul modulo va autenticata?
+
+@ ar_testimoni_contrari | prove | testimoni che dicono cose diverse
++ Se due testimoni si contraddicono, il giudice può metterli a confronto, anche se nessuno lo chiede. {cpc:254 può disporre che essi siano messi a confronto}
++ Poi decide lui a chi credere, guardando anche le altre prove. {cpc:116 Il giudice deve valutare le prove secondo il suo prudente apprezzamento}
+> Chiedi il confronto subito, a verbale, e indica le frasi che non tornano.
+? verbali delle deposizioni; punti in contrasto
+~ un testimone dice una cosa e l'altro il contrario | confronto fra testimoni nella causa civile | i testi della controparte si contraddicono, che chiedo? | a chi crede il giudice se i testimoni non sono d'accordo? | il testimone ha cambiato versione rispetto all'altro | deposizioni contrastanti: come le valuta il giudice? | posso far mettere faccia a faccia i due testimoni? | il giudice può non credere a un testimone? | attendibilità dei testimoni | due testimoni per me e due per lui: chi vince?
+
+@ ar_rito_semplificato | processo civile | causa più veloce con il rito semplificato
++ Si usa quando i fatti non sono contestati, o bastano i documenti, o la causa è semplice. {cpc:281decies Quando i fatti di causa non sono controversi, oppure quando la domanda è fondata su prova documentale, o è di pronta soluzione o richiede un'istruzione non complessa}
++ Davanti al giudice unico del tribunale si può scegliere anche negli altri casi. {cpc:281decies il giudizio può essere introdotto nelle forme del procedimento semplificato anche se non ricorrono i presupposti di cui al primo comma}
+> Prepara subito tutti i documenti e le prove: qui i tempi per aggiungerne sono stretti.
+? documenti; tipo di causa; valore
+~ posso fare una causa più corta se ho tutto per iscritto? | quando si usa il procedimento semplificato di cognizione? | rito semplificato o rito ordinario: che cosa conviene? | la causa si introduce con ricorso o citazione se è semplice? | ambito di applicazione dell'art. 281-decies | il giudice può passare al rito ordinario? | una causa per una fattura non pagata con prove scritte: quale rito? | la scelta del rito semplificato è sempre libera? | il vecchio 702-bis esiste ancora? | processo semplificato davanti al tribunale monocratico
+
+@ ar_sentenza_in_udienza | processo civile | sentenza letta subito in udienza
++ Il giudice può far discutere la causa a voce e leggere la sentenza alla fine dell'udienza. {cpc:281sexies può ordinare la discussione orale della causa nella stessa udienza} {cpc:281sexies pronunciare sentenza al termine della discussione}
++ La sentenza vale come pubblicata quel giorno: da lì partono i sei mesi per impugnare. {cpc:281sexies la sentenza si intende pubblicata con la sottoscrizione da parte del giudice del verbale che la contiene} {cpc:327 decorsi sei mesi}
+> Puoi chiedere un'altra udienza per prepararti: fallo subito, a verbale.
+? verbale dell'udienza; data
+~ il giudice vuole decidere la causa oggi stesso | discussione orale e lettura della sentenza | posso chiedere un rinvio per la discussione orale? | da quando decorre il termine per l'appello se la sentenza è letta in udienza? | sentenza ex 281-sexies | il giudice ha letto la decisione in aula | il giudice può depositare la sentenza dopo la discussione orale? | la causa si chiude senza memorie finali? | precisazione delle conclusioni e discussione nella stessa udienza | sentenza contestuale: quanto tempo ho per impugnare?
+
+@ ar_notificare_sentenza | processo civile | notificare la sentenza per accorciare i termini
++ Chi ha vinto può notificare la sentenza all'avvocato dell'altra parte: da quel giorno l'altro ha trenta giorni per l'appello, sessanta per la Cassazione. {cpc:285 La notificazione della sentenza, al fine della decorrenza del termine per l'impugnazione, si fa, su istanza di parte} {cpc:325 e' di trenta giorni} {cpc:325 e' di giorni sessanta}
++ Se nessuno la notifica, il termine è di sei mesi dalla pubblicazione. {cpc:327 decorsi sei mesi}
+> Il termine breve corre anche per chi notifica: valuta prima se vuoi impugnare anche tu.
+? sentenza; data di pubblicazione; relata di notifica
+~ mi conviene notificare la sentenza che ho vinto? | come faccio a far passare in giudicato prima la sentenza? | notifica della sentenza alla parte o al difensore? | hanno notificato la sentenza al mio avvocato: quanto tempo ho? | il termine breve decorre anche per chi notifica? | la comunicazione della cancelleria fa partire i trenta giorni? | notificazione della sentenza ai fini del termine breve | la sentenza notificata insieme al precetto fa decorrere il termine? | a chi si notifica la sentenza se la parte è contumace? | sentenza notificata via PEC il primo agosto
+
+@ ar_causa_ferma_per_altra | processo civile | causa sospesa in attesa di un'altra
++ Il giudice ferma la causa se la decisione dipende da un'altra causa ancora aperta. {cpc:295 dalla cui definizione dipende la decisione della causa}
++ Quando l'altra finisce, bisogna chiedere di riprendere entro tre mesi. {cpc:297 le parti debbono chiederne la fissazione entro il termine perentorio di}
++ L'ordinanza di sospensione si può contestare con il regolamento di competenza. {cpc:42 dichiarano la sospensione del processo ai sensi dell'articolo 295}
+> Segna in agenda la fine dell'altra causa: se passano tre mesi senza far nulla, questa si estingue.
+? ordinanza di sospensione; numero dell'altra causa; sua sentenza
+~ il giudice ha sospeso la mia causa perché ce n'è un'altra | sospensione necessaria per pregiudizialità | come si riprende una causa sospesa? | posso oppormi alla sospensione del processo? | la causa è ferma da due anni in attesa del penale | riassunzione dopo la sospensione: termine | l'altra causa è finita, che cosa devo fare? | impugnare l'ordinanza di sospensione | la causa civile si ferma se c'è un processo penale? | regolamento di competenza contro la sospensione
+
+@ ar_morte_avvocato | processo civile | morte o malattia dell'avvocato durante la causa
++ Se l'avvocato muore o viene sospeso o radiato, la causa si interrompe da quel giorno. {cpc:301 il processo è interrotto dal giorno della morte, radiazione o sospensione}
++ Va ripresa entro tre mesi, altrimenti si estingue. {cpc:305 Il processo deve essere proseguito o riassunto entro il termine perentorio di}
++ Se invece il cliente cambia avvocato o l'avvocato rinuncia, la causa non si ferma. {cpc:301 Non sono cause d'interruzione la revoca della procura o la rinuncia ad essa}
+> Nomina subito un nuovo avvocato e fai controllare tutte le scadenze dei mesi precedenti.
+? data del fatto; numero della causa; ultima udienza
+~ è morto il mio avvocato e ho una causa in corso | l'avvocato è stato radiato: la causa si ferma? | interruzione del processo per morte del difensore | il mio legale è stato sospeso dall'albo | da quando decorre il termine per riassumere dopo la morte del procuratore? | la controparte ha perso l'avvocato, che succede? | l'avvocato è in coma e c'è un'udienza domani | la rinuncia al mandato interrompe la causa? | non sapevo che il mio avvocato era morto e i termini sono passati | cancellazione volontaria dall'albo e interruzione
+
+@ ar_appello_piu_parti | impugnazioni | appello senza coinvolgere tutte le parti
++ Se la causa è unica per tutti e l'appello non è stato notificato a qualcuno, il giudice dà un termine per farlo. {cpc:331 il giudice ordina l'integrazione del contradittorio fissando il termine nel quale la notificazione deve essere fatta}
++ Se nessuno lo fa in tempo, l'appello è inammissibile. {cpc:331 L'impugnazione è dichiarata inammissibile se nessuna delle parti provvede all'integrazione nel termine fissato}
+> Prima di notificare l'appello rileggi l'intestazione della sentenza: tutte le parti devono riceverlo.
+? sentenza con le parti; notifiche fatte
+~ ho dimenticato di notificare l'appello a uno dei convenuti | integrazione del contraddittorio in appello | l'appello va notificato anche a chi era contumace in primo grado? | cause inscindibili: a chi si notifica l'impugnazione? | il giudice d'appello ci ha ordinato di chiamare anche l'altro erede | termine per integrare il contraddittorio scaduto | l'assicurazione non ha ricevuto l'atto di appello | si può appellare contro una sola delle controparti? | l'appello è nullo se manca una parte? | cause scindibili e notifica dell'impugnazione
+
+@ ar_appello_abbandonato | impugnazioni | appello in cui chi l'ha fatto non si presenta
++ Se chi ha fatto appello non si costituisce in tempo, l'appello è improcedibile. {cpc:348 L'appello è dichiarato improcedibile, anche d'ufficio, se l'appellante non si costituisce in termini}
++ Se non si presenta alla prima udienza il giudice rinvia una volta; se manca ancora, l'appello finisce. {cpc:348 rinvia la causa ad una prossima udienza} {cpc:348 Se anche alla nuova udienza l'appellante non compare, l'appello è dichiarato improcedibile}
+> Dopo l'improcedibilità quell'appello non si può rifare, nemmeno se il termine non è scaduto.
+? data di notifica dell'appello; costituzione; verbale dell'udienza
+~ l'altro ha fatto appello ma non si è costituito | l'appellante non è venuto all'udienza | improcedibilità dell'appello per tardiva iscrizione a ruolo | mi hanno notificato l'appello ma in Corte non risulta niente | ho iscritto a ruolo l'appello in ritardo | si può riproporre un appello improcedibile? | appellante assente alla prima udienza: conseguenze | entro quando si iscrive a ruolo l'appello? | hanno appellato e poi sono spariti, la sentenza è definitiva? | l'avvocato non si è presentato in appello due volte
+
+@ ar_appello_torna_primo_grado | impugnazioni | appello che rimanda la causa al primo giudice
++ Succede in pochi casi: notifica dell'atto iniziale nulla, una parte necessaria mai chiamata, una parte esclusa per errore, sentenza non firmata dal giudice. {cpc:354 dichiara la nullità della notificazione dell'atto introduttivo} {cpc:354 doveva essere integrato il contraddittorio}
++ La causa va ripresa davanti al primo giudice entro tre mesi dalla notifica della sentenza. {cpc:354 nel termine perentorio di tre mesi dalla notificazione della sentenza}
++ In tutti gli altri casi il giudice d'appello decide lui. {cpc:354 pronuncia sentenza con cui rimette la causa al primo giudice}
+> Se non hai mai saputo della causa di primo grado, è il primo motivo da mettere nell'appello.
+? sentenza d'appello; relata della prima notifica
+~ la corte d'appello ha rimandato la causa al tribunale | rimessione al primo giudice: in quali casi? | non mi avevano mai notificato la citazione di primo grado | entro quando si riassume dopo la rimessione in primo grado? | mancava un comproprietario nella causa, che fa la corte? | la causa ricomincia da capo dopo l'appello? | nullità della notifica e giudizio d'appello | litisconsorte pretermesso scoperto in appello | il giudice d'appello può rimandare tutto indietro se il primo ha sbagliato? | sentenza di primo grado senza firma del giudice
+
+@ ar_cassazione_motivi | impugnazioni | motivi per andare in Cassazione
++ I motivi sono cinque: giurisdizione, competenza, legge applicata male, sentenza o processo nulli, e un fatto decisivo che il giudice non ha esaminato. {cpc:360 per motivi attinenti alla giurisdizione} {cpc:360 per violazione o falsa applicazione di norme di diritto} {cpc:360 per nullità della sentenza o del procedimento} {cpc:360 per omesso esame circa un fatto decisivo per il giudizio che è stato oggetto di discussione tra le parti}
++ La Cassazione non risente i testimoni e non rilegge le prove. {cpc:360 possono essere impugnate con ricorso per cassazione}
+> Prima di decidere fai leggere la sentenza a un avvocato cassazionista: molti ricorsi vengono respinti in poco tempo, con altre spese.
+? sentenza d'appello; data di notifica o pubblicazione
+~ la corte d'appello ha creduto ai testimoni sbagliati: vado in Cassazione? | quali sono i motivi del ricorso per cassazione civile? | omesso esame di un fatto decisivo | la motivazione della sentenza è incomprensibile: si può ricorrere? | doppia conforme e vizio di motivazione | in Cassazione posso portare nuovi documenti? | vale la pena fare ricorso in Cassazione se il giudice ha valutato male la perizia? | violazione di legge o travisamento della prova | la Cassazione può cambiare la somma del risarcimento? | si può andare in Cassazione saltando l'appello?
+
+@ ar_cassazione_deposito | impugnazioni | termini per depositare il ricorso in Cassazione
++ Il ricorso va depositato entro venti giorni dall'ultima notifica, altrimenti è improcedibile. {cpc:369 a pena d'improcedibilità, nel termine di giorni venti dall'ultima notificazione alle parti contro le quali è proposto}
++ Insieme vanno depositate la copia autentica della sentenza, con la prova della notifica se c'è stata, e la procura speciale. {cpc:369 copia autentica della sentenza o della decisione impugnata con la relazione di notificazione, se questa è avvenuta} {cpc:369 la procura specia}
++ Chi riceve il ricorso risponde con un controricorso entro quaranta giorni dalla notifica. {cpc:370 entro quaranta giorni dalla notificazione del ricorso}
+> Se la sentenza ti è stata notificata, non dimenticare la relata: è l'errore che costa più ricorsi.
+? data delle notifiche; relata della sentenza; procura
+~ ho notificato il ricorso in Cassazione, entro quando lo deposito? | deposito del ricorso per cassazione: quali documenti servono? | controricorso: quanti giorni ci sono? | ho dimenticato di depositare la relata di notifica della sentenza | improcedibilità del ricorso per cassazione | il ricorso è stato notificato a tre parti in giorni diversi: da quando conto? | mi hanno notificato un ricorso per cassazione, come mi difendo? | la procura per la Cassazione deve essere speciale? | si può depositare il ricorso dopo il ventesimo giorno? | termine per il controricorso con ricorso incidentale
+
+@ ar_cassazione_proposta | impugnazioni | proposta della Cassazione di chiudere il ricorso
++ Se il ricorso sembra inammissibile o chiaramente infondato, la Cassazione può proporre di chiuderlo subito. {cpc:380bis può formulare una sintetica proposta di definizione del giudizio}
++ Chi ha fatto ricorso ha quaranta giorni per chiedere lo stesso una decisione; se tace, il ricorso si considera rinunciato. {cpc:380bis Entro quaranta giorni dalla comunicazione la parte ricorrente} {cpc:380bis In mancanza, il ricorso si intende rinunciato}
++ Se poi la decisione è uguale alla proposta, si rischia una condanna in più. {cpc:380bis applica il terzo e il quarto comma dell'articolo 96}
+> Rispondi solo se hai argomenti seri contro la proposta: insistere per abitudine costa caro.
+? proposta comunicata; data; motivi del ricorso
+~ mi è arrivata una proposta di definizione dalla Cassazione | decisione accelerata dei ricorsi: che cosa succede se non rispondo? | proposta ex art. 380-bis: termine per chiedere la decisione | la Cassazione dice che il mio ricorso è inammissibile prima dell'udienza | conviene accettare la proposta di definizione? | che rischio se insisto e la Cassazione conferma? | il ricorso si estingue se non chiedo la decisione? | istanza di decisione dopo la proposta: serve la procura? | dopo la proposta devo pagare ancora il contributo unificato? | quaranta giorni dalla comunicazione della proposta
+
+@ ar_rinvio_riassumere | impugnazioni | riprendere la causa dopo la Cassazione
++ Dopo che la Cassazione annulla con rinvio, la causa va ripresa entro tre mesi dalla pubblicazione. {cpc:392 non oltre} {cpc:392 dalla pubblicazione della sentenza della corte di cassazione}
++ Se nessuno la riprende, tutto il processo si estingue, anche la sentenza di primo grado. {cpc:393 l'intero processo si estingue}
++ Il nuovo giudice deve seguire il principio fissato dalla Cassazione. {cpc:384 il quale deve uniformarsi al principio di diritto}
+> Chi aveva vinto in primo grado ha più da perdere: se nessuno riassume, sparisce anche quella vittoria.
+? sentenza della Cassazione; data di pubblicazione
+~ la Cassazione ha annullato la sentenza con rinvio, adesso che faccio? | termine per la riassunzione davanti al giudice di rinvio | nessuno ha riassunto dopo la Cassazione | se non riassumo resta valida la sentenza di primo grado? | il giudice di rinvio può decidere diversamente dalla Cassazione? | cassazione con rinvio: chi deve riprendere la causa? | estinzione del giudizio di rinvio: effetti | in sede di rinvio posso portare nuove prove? | la riassunzione dopo la cassazione si notifica alla parte o all'avvocato? | sono passati quattro mesi dalla sentenza della Cassazione
+
+@ ar_rito_locazioni | locazioni | come si fa una causa sull'affitto
++ Le cause su affitti e comodati di case e negozi seguono il rito del lavoro: si comincia con un ricorso. {cpc:447bis Le controversie in materia di locazione e di comodato di immobili urbani e quelle di affitto di aziende sono disciplinate dagli articoli 414}
++ Decide il giudice del luogo dove si trova l'immobile, e il contratto non può cambiarlo. {cpc:21 è competente il giudice del luogo dove è posto l'immobile} {cpc:447bis Sono nulle le clausole di deroga alla competenza}
+> Tutte le prove vanno nel primo atto. Prima serve la mediazione, tranne che per lo sfratto.
+? contratto; indirizzo dell'immobile; richiesta
+~ per riavere la cauzione dell'affitto faccio un ricorso o una citazione? | rito delle locazioni: quali regole si applicano? | dove si fa la causa per l'affitto se il proprietario abita altrove? | causa sul comodato di una casa: quale rito? | la clausola del contratto di affitto sceglie il foro di un'altra città | controversia sull'affitto d'azienda: che procedura? | dopo l'opposizione allo sfratto la causa come continua? | prove e preclusioni nel rito locatizio | il conduttore vuole fare causa per i lavori non fatti | mutamento di rito dopo lo sfratto
+
+@ ar_titolo_formula | esecuzione | formula esecutiva e copia per il pignoramento
++ La formula esecutiva non c'è più: basta una copia della sentenza attestata conforme all'originale. {cpc:475 per valere come titolo per l'esecuzione forzata} {cpc:475 devono essere rilasciati in copia attestata conforme all'originale}
++ Prima del pignoramento si notificano la sentenza e il precetto. {cpc:479 l'esecuzione forzata deve essere preceduta dalla notificazione} {cpc:479 e del precetto}
+> L'avvocato può attestare da solo la conformità della copia presa dal fascicolo telematico.
+? sentenza o decreto; attestazione di conformità; notifica
+~ come ottengo la copia esecutiva dopo la riforma? | attestazione di conformità del titolo esecutivo | posso notificare la sentenza e il precetto insieme? | la copia della sentenza senza formula vale per pignorare? | la cancelleria non mette più la formula | titolo esecutivo notificato al difensore o alla parte? | il decreto ingiuntivo va notificato di nuovo con il precetto? | hanno iniziato il pignoramento senza notificarmi la sentenza | copia conforme estratta dal fascicolo informatico
+
+@ ar_cercare_beni_online | esecuzione | cercare conti e beni del debitore nelle banche dati
++ Con titolo e precetto si può chiedere all'ufficiale giudiziario di cercare i beni del debitore nelle banche dati pubbliche, compresa quella dei conti correnti. {cpc:492bis procede alla ricerca con modalità telematiche dei beni da pignorare} {cpc:492bis l'archivio dei rapporti finanziari}
++ Prima che il precetto sia scaduto serve il permesso del presidente del tribunale, se c'è urgenza. {cpc:492bis il presidente del tribunale}
+> È il modo più rapido per sapere in quale banca ha il conto, senza pignorare a caso.
+? titolo esecutivo; precetto notificato; codice fiscale del debitore
+~ come scopro in quale banca ha il conto chi mi deve i soldi? | ricerca telematica dei beni da pignorare | l'ufficiale giudiziario può vedere i conti del debitore? | istanza ex art. 492-bis | il debitore dice di non avere nulla ma gira con un'auto nuova | si possono cercare i beni prima di notificare il precetto? | anagrafe dei rapporti finanziari e recupero crediti | come trovo il datore di lavoro del debitore? | vorrei sapere se il debitore ha case intestate | quanto costa la ricerca dei beni con modalità telematiche?
+
+@ ar_pignoramento_scade | esecuzione | pignoramento che perde efficacia
++ Il pignoramento perde efficacia se entro quarantacinque giorni nessuno chiede la vendita o l'assegnazione. {cpc:497 Il pignoramento perde efficacia quando dal suo compimento sono trascorsi} {cpc:497 senza che sia stata richiesta l'assegnazione o la vendita}
++ Prima di chiedere la vendita bisogna però aspettare almeno dieci giorni. {cpc:501 non può essere proposta se non decorsi dieci giorni dal pignoramento}
+> Se la trascrizione resta nei registri, chiedi al giudice di ordinarne la cancellazione.
+? data del pignoramento; istanza di vendita; visura
+~ hanno pignorato la mia casa un anno fa e non è successo niente | dopo quanti giorni scade il pignoramento? | termine per l'istanza di vendita dopo il pignoramento | il creditore non ha chiesto la vendita in tempo | come si cancella un pignoramento ormai inefficace? | pignoramento immobiliare vecchio ancora trascritto | l'inefficacia del pignoramento va eccepita dal debitore? | quarantacinque giorni per la vendita: da quando? | il creditore può rifare il pignoramento scaduto? | trascrizione del pignoramento da togliere
+
+@ ar_cose_non_pignorabili_casa | esecuzione | cose di casa che non si possono pignorare
++ Non si toccano fede nuziale, vestiti, letti, tavolo e sedie, frigorifero, fornelli e lavatrice, né cibo e combustibile per un mese. {cpc:514 l'anello nuziale, i vestiti, la biancheria, i letti} {cpc:514 il frigorifero, le stufe ed i fornelli di cucina} {cpc:514 per un mese}
++ Non si pignorano nemmeno gli animali da compagnia. {cpc:514 gli animali di affezione o da compagnia}
++ Fanno eccezione i mobili di valore artistico o antichi. {cpc:514 di rilevante valore economico, anche per accertato pregio artistico o di antiquariato}
+> Fatti trovare con le fatture delle cose che non sono tue: l'ufficiale giudiziario ne prende nota.
+? verbale dell'ufficiale giudiziario; fatture; proprietario delle cose
+~ possono portarmi via la televisione e il frigorifero? | l'ufficiale giudiziario può prendere il mio cane? | beni assolutamente impignorabili | mi pignorano i mobili della cucina? | la lavatrice è pignorabile? | possono prendere la fede e i gioielli di mia nonna? | il computer con cui lavoro si può pignorare? | viene l'ufficiale giudiziario, che cosa rischio in casa? | mobili antichi e pignoramento | possono pignorare i giocattoli e la culla del bambino?
+
+@ ar_abitare_casa_pignorata | esecuzione | restare nella casa pignorata
++ Il debitore e la sua famiglia possono restare in casa fino al decreto che la passa a chi l'ha comprata all'asta. {cpc:560 non perdono il possesso dell'immobile e delle sue pertinenze sino alla pronuncia del decreto di trasferimento}
++ Devono però tenerla bene, permettere le visite e non affittarla senza permesso del giudice. {cpc:560 fatto divieto di dare in locazione l'immobile pignorato se non autorizzati dal giudice dell'esecuzione} {cpc:560 ostacolato il diritto di visita di potenziali acquirenti}
+> Se blocchi le visite o la rovini, il giudice può farti uscire prima.
+? atto di pignoramento; chi vive in casa; stato della casa
+~ la mia casa è pignorata: devo andarmene subito? | il custode vuole far vedere la casa a chi la vuole comprare | posso affittare un immobile pignorato? | ordine di liberazione prima della vendita: quando? | quanto posso restare in casa dopo il pignoramento? | la famiglia del debitore durante l'esecuzione immobiliare | il custode giudiziario mi chiede le chiavi | posso rifiutare le visite alla casa all'asta? | l'inquilino della casa pignorata a chi paga l'affitto? | casa pignorata e bambini piccoli: ci mandano via?
+
+@ ar_debitore_compra_asta | esecuzione | chi può comprare la casa all'asta
++ Può comprare chiunque tranne il debitore. {cpc:571 Ognuno, tranne il debitore, è ammesso a offrire per l'acquisto dell'immobile pignorato}
++ Parenti e coniuge possono fare offerte con i propri soldi. {cpc:571 Ognuno, tranne il debitore}
++ Un avvocato può comprare per una persona e dirne il nome entro tre giorni. {cpc:583 deve dichiarare in cancelleria nei tre giorni dall'incanto il nome della persona per la quale ha fatto l'offerta}
+> Se compra un parente, i soldi devono essere davvero suoi: altrimenti i creditori possono attaccare l'acquisto.
+? avviso di vendita; offerta; chi offre
+~ posso ricomprare la mia casa all'asta? | mio figlio può comprare all'asta la casa che mi hanno pignorato? | il debitore può partecipare alla vendita giudiziaria? | mia moglie può fare un'offerta per la nostra casa all'asta? | offerta all'asta per persona da nominare | chi è escluso dall'acquisto all'asta? | il garante può comprare l'immobile pignorato al debitore? | compro all'asta per conto di un amico | un socio può comprare l'immobile della società all'asta? | l'avvocato può offrire senza dire per chi?
+
+@ ar_quota_pignorata | esecuzione | pignorata la quota di una casa in comune
++ Il giudice prima vede se la quota si può separare; se no, di solito fa dividere il bene. {cpc:600 provvede, quando è possibile, alla separazione della quota in natura spettante al debitore} {cpc:600 il giudice dispone che si proceda alla divisione a norma del codice civile}
++ Gli altri proprietari devono essere avvisati e possono dire la loro. {cpc:599 è notificato avviso, a cura del creditore pignorante, anche agli altri comproprietari} {cpc:600 sentiti tutti gli interessati}
+> Se sei un comproprietario, valuta di comprare tu la quota: costa meno che perdere la casa in una vendita unica.
+? visura; quota del debitore; avviso ricevuto
+~ hanno pignorato la quota di mio fratello nella casa dei nostri genitori | sono comproprietaria e mi è arrivato un avviso di pignoramento | espropriazione di beni indivisi | la casa è metà mia e metà del mio ex che ha debiti: la vendono tutta? | giudizio di divisione nell'esecuzione immobiliare | possono vendere all'asta solo metà appartamento? | come salvo la mia parte se il creditore pignora la quota di mio marito? | il creditore ha pignorato un quarto di terreno | avviso ai comproprietari non notificato | posso comprare io la quota pignorata di mia sorella?
+
+@ ar_rilascio_avviso | esecuzione | avviso dell'ufficiale giudiziario per liberare la casa
++ L'ufficiale giudiziario avvisa almeno dieci giorni prima del giorno e dell'ora in cui verrà. {cpc:608 almeno dieci giorni prima alla parte, che è tenuta a rilasciare l'immobile, il giorno e l'ora in cui procederà}
++ Quel giorno può entrare con la forza pubblica e consegnare la casa al proprietario. {cpc:608 si reca sul luogo dell'esecuzione} {cpc:513 richiedendo, quando occorre, l'assistenza della forza pubblica}
++ Le cose lasciate dentro non sono del proprietario: c'è un procedimento per toglierle. {cpc:609 Quando nell'immobile si trovano beni mobili che non debbono essere consegnati}
+> Spesso il primo accesso viene rinviato: chi deve uscire può chiedere tempo, ma non contarci.
+? sentenza o convalida; precetto; avviso
+~ mi è arrivato il preavviso di sloggio | l'ufficiale giudiziario viene il venti: può buttarmi fuori subito? | preavviso di rilascio: quanti giorni prima? | primo accesso per lo sfratto: che cosa succede? | l'inquilino non apre la porta all'ufficiale giudiziario | serve la polizia per liberare la casa? | quanto passa fra la convalida dello sfratto e l'uscita? | i mobili dell'inquilino rimasti in casa dopo lo sfratto | esecuzione per rilascio di immobile: come si svolge? | rinvio dello sfratto per malattia dell'inquilino
+
+@ ar_obbligo_fare_sentenza | esecuzione | far eseguire una sentenza che ordina dei lavori
++ Dopo il precetto si chiede al giudice dell'esecuzione come e da chi devono essere fatti i lavori. {cpc:612 deve chiedere con ricorso al giudice dell'esecuzione che siano determinate le modalità dell'esecuzione}
++ Le spese le anticipa chi ha vinto, poi se le fa rimborsare. {cpc:614 la nota delle spese anticipate vistata dall'ufficiale giudiziario, con domanda di decreto d'ingiunzione}
++ Per spingere l'altro a obbedire si può chiedere una somma per ogni giorno di ritardo. {cpc:614bis per ogni violazione o inosservanza successiva}
+> Chiedi già nella causa la somma per il ritardo: spesso basta quella a far partire i lavori.
+? sentenza; precetto; preventivo dei lavori
+~ la sentenza ordina al vicino di abbattere il muro e lui non lo fa | come faccio eseguire una sentenza che obbliga a riparare il tetto? | esecuzione forzata degli obblighi di fare | il condominio non fa i lavori ordinati dal giudice | posso far fare io i lavori e poi chiedere i soldi? | ricorso ex articolo 612 | chi paga la demolizione se il condannato non la fa? | condanna a togliere una tubatura non rispettata | il giudice dell'esecuzione può nominare un'impresa? | una penale al giorno per chi non rispetta la sentenza
+
+@ ar_sospendere_esecuzione | esecuzione | fermare un pignoramento già iniziato
++ Chi si oppone può chiedere al giudice di sospendere, se ci sono gravi motivi. {cpc:624 concorrendo gravi motivi, sospende, su istanza di parte, il processo con cauzione o senza}
++ Contro la risposta del giudice si può fare reclamo. {cpc:624 è ammesso reclamo ai sensi dell'articolo 669-terdecies}
++ Se il pignoramento non è ancora iniziato, si chiede al giudice dell'opposizione al precetto di bloccare il titolo. {cpc:615 sospende su istanza di parte l'efficacia esecutiva del titolo}
+> Porta subito le prove, per esempio le ricevute di pagamento: il giudice decide in fretta.
+? precetto o pignoramento; prove; opposizione
+~ mi hanno pignorato il conto ma il debito l'ho già pagato: come blocco tutto? | istanza di sospensione dell'esecuzione | il giudice non ha sospeso il pignoramento, posso fare qualcosa? | sospensione del precetto con l'opposizione | reclamo contro l'ordinanza sulla sospensione dell'esecuzione | l'asta è fra un mese, come la fermo? | gravi motivi per sospendere l'esecuzione | posso bloccare l'esecuzione mentre faccio appello? | l'esecuzione è stata sospesa: quanto dura? | si può sospendere un pignoramento senza fare opposizione?
+
+@ ar_decreto_subito_esecutivo | recupero crediti | decreto ingiuntivo che si può eseguire subito
++ È subito esecutivo se il credito si basa su cambiale, assegno o atto del notaio. {cpc:642 Se il credito è fondato su cambiale, assegno bancario, assegno circolare} {cpc:642 atto ricevuto da notaio}
++ Il giudice può concederlo anche se c'è un grave pericolo nel ritardo o un documento firmato dal debitore. {cpc:642 se vi è pericolo di grave pregiudizio nel ritardo} {cpc:642 documentazione sottoscritta dal debitore}
++ In questo caso non serve aspettare i dieci giorni del precetto. {cpc:642 autorizzare l'esecuzione senza l'osservanza del termine di cui all'articolo 482}
+> Allega ogni foglio firmato dal debitore: un piano di rientro o una mail con firma possono bastare.
+? documento del credito; firma del debitore; prove del pericolo
+~ ho una cambiale non pagata: il decreto è esecutivo subito? | decreto ingiuntivo provvisoriamente esecutivo: quando? | il debitore sta vendendo tutto, posso avere un decreto immediato? | ho un piano di rientro firmato e non rispettato | assegno scoperto e ingiunzione immediata | clausola di provvisoria esecuzione nel ricorso monitorio | mi è arrivato un decreto ingiuntivo immediatamente esecutivo | il riconoscimento di debito basta per l'esecuzione provvisoria? | si può pignorare prima dei quaranta giorni? | dispensa dal termine di dieci giorni del precetto
+
+@ ar_esecuzione_durante_opposizione | recupero crediti | pagare durante l'opposizione al decreto ingiuntivo
++ Alla prima udienza il giudice può rendere esecutivo il decreto se l'opposizione non ha prove scritte o non si risolve in fretta. {cpc:648 se l'opposizione non è fondata su prova scritta o di pronta soluzione}
++ Deve concederlo per la parte di debito non contestata. {cpc:648 limitatamente alle somme non contestate}
++ Se era già esecutivo, il debitore può chiedere di sospenderlo per gravi motivi. {cpc:649 quando ricorrono gravi motivi, può, con ordinanza non impugnabile, sospendere l'esecuzione provvisoria}
+> Chi si oppone deve mettere subito nell'atto le prove scritte: è lì che si decide se dovrà pagare intanto.
+? decreto; atto di opposizione; prove scritte
+~ ho fatto opposizione ma mi chiedono di pagare lo stesso | esecuzione provvisoria in pendenza di opposizione | il debitore si oppone solo per perdere tempo: posso incassare? | istanza ex art. 648 alla prima udienza | sospendere il decreto ingiuntivo già esecutivo | opposizione fondata su prova scritta: che cosa significa? | il giudice ha concesso la provvisoria esecuzione | si può impugnare l'ordinanza sulla provvisoria esecutorietà? | contesto solo metà della somma del decreto ingiuntivo | gravi motivi per la sospensione del decreto ingiuntivo
+
+@ ar_sfratto_opposizione_rilascio | locazioni | sfratto ordinato anche se l'inquilino si oppone
++ Se l'inquilino si oppone senza prove scritte, il giudice può ordinargli lo stesso di uscire. {cpc:665 Se l'intimato comparisce e oppone eccezioni non fondate su prova scritta} {cpc:665 pronuncia ordinanza non impugnabile di rilascio, con riserva delle eccezioni del convenuto}
++ L'ordinanza vale subito, ma il giudice può chiedere una cauzione al proprietario. {cpc:665 può essere subordinata alla prestazione di una cauzione}
++ La causa poi continua con il rito delle locazioni. {cpc:667 il giudizio prosegue nelle forme del rito speciale}
+> L'inquilino porti in udienza ricevute, bonifici e messaggi stampati: le sole parole non bastano.
+? intimazione di sfratto; prove dei pagamenti; data dell'udienza
+~ l'inquilino si è opposto allo sfratto, devo aspettare la fine della causa? | ordinanza provvisoria di rilascio | mi oppongo allo sfratto perché la casa ha la muffa | l'ordinanza di rilascio si può impugnare? | opposizione alla convalida senza prove scritte | il giudice mi ha detto di uscire ma la causa continua | cauzione per il rilascio nel procedimento di sfratto | l'inquilino dice di aver pagato in contanti ma non ha ricevute | ho perso all'udienza di sfratto anche se mi sono opposto | dopo l'opposizione lo sfratto si blocca?
+
+@ ar_urgenza_in_causa | provvedimenti urgenti | chiedere un provvedimento urgente a causa iniziata
++ Se la causa è già aperta, la domanda urgente si fa allo stesso giudice. {cpc:669quater Quando vi è causa pendente per il merito la domanda deve essere proposta al giudice della stessa}
++ Se la causa non è ancora iniziata, si fa al giudice che sarebbe competente. {cpc:669ter Prima dell'inizio della causa di merito la domanda si propone al giudice competente a conoscere del merito}
+> Spiega due cose con le prove: perché hai ragione e perché non puoi aspettare la sentenza.
+? numero della causa; prove dell'urgenza
+~ la causa è in corso e l'altro sta svuotando il conto | ricorso cautelare in corso di causa: a quale giudice? | il giudice istruttore può dare un provvedimento urgente? | sequestro chiesto durante il processo | la causa è sospesa e mi serve una misura urgente | istanza cautelare prima o dopo la citazione? | c'è l'appello in corso, a chi chiedo il sequestro? | il debitore vende la casa mentre facciamo causa | competenza per il cautelare a giudizio pendente | posso chiedere un'inibitoria nel mezzo della causa?
+
+@ ar_cautelare_perde_effetto | provvedimenti urgenti | provvedimento urgente che perde effetto
++ Dopo un sequestro la causa vera va iniziata entro il termine dato dal giudice, al massimo sessanta giorni. {cpc:669octies deve fissare un termine perentorio non superiore a sessanta giorni per l'inizio del giudizio di merito}
++ Se la causa non parte, o si estingue, il provvedimento non vale più. {cpc:669novies il provvedimento cautelare perde la sua efficacia}
++ Per i provvedimenti d'urgenza che già danno quello che si voleva, la causa si può anche non fare. {cpc:669octies non si applicano ai provvedimenti di urgenza emessi ai sensi dell'articolo 700}
+> Segna la scadenza il giorno stesso in cui ricevi l'ordinanza.
+? ordinanza; data di comunicazione; inizio della causa
+~ ho ottenuto il sequestro, entro quando devo iniziare la causa? | l'altro non ha fatto la causa dopo il provvedimento urgente | inefficacia del provvedimento cautelare | dopo un 700 devo per forza fare la causa di merito? | termine per il giudizio di merito dopo il cautelare | la causa si è estinta: il sequestro resta? | come faccio togliere un sequestro diventato inefficace? | strumentalità attenuata dei provvedimenti d'urgenza | il giudice non ha fissato il termine per il merito | sono passati settanta giorni dal sequestro
+
+@ ar_reclamo_cautelare | provvedimenti urgenti | reclamo contro un provvedimento urgente
++ Il reclamo si fa entro quindici giorni dalla lettura in udienza o dalla comunicazione, o dalla notifica se arriva prima. {cpc:669terdecies è ammesso reclamo nel termine perentorio di quindici giorni}
++ Decide un collegio di tre giudici, senza quello che ha firmato il provvedimento. {cpc:669terdecies che ha emanato il provvedimento reclamato}
++ Il reclamo non blocca il provvedimento, salvo che il presidente lo sospenda per un danno grave. {cpc:669terdecies Il reclamo non sospende l'esecuzione del provvedimento}
+> Si possono portare fatti e documenti nuovi: preparali subito, i giorni sono pochi.
+? ordinanza; data di comunicazione; documenti nuovi
+~ il giudice ha respinto il mio ricorso d'urgenza, posso contestarlo? | reclamo cautelare: quanti giorni? | mi hanno sequestrato i conti, come faccio ricorso? | chi decide sul reclamo contro l'ordinanza cautelare? | il reclamo sospende l'esecuzione del provvedimento? | documenti nuovi nel reclamo al collegio | l'ordinanza possessoria si può reclamare? | da quando partono i quindici giorni del reclamo? | reclamo contro il rigetto del 700 | ordinanza del collegio sul reclamo: si può andare in Cassazione?
+
+@ ar_possesso_e_proprieta | proprietà | difendersi in una causa di possesso dicendo «è mio»
++ Chi è accusato di aver tolto il possesso non può difendersi dicendo di essere il proprietario: prima finisce questa causa e va rispettata la decisione. {cpc:705 non può proporre giudizio petitorio, finchè il primo giudizio non sia definito e la decisione non sia stata eseguita}
++ Fa eccezione il caso in cui obbedire gli creerebbe un danno che non si può riparare. {cpc:705 Corte cost. n. 25/1992}
+> Non farti giustizia da solo, nemmeno se il terreno è tuo: chi cambia la serratura perde la causa di possesso.
+? chi usava il bene; da quando; titoli di proprietà
+~ il terreno è mio, posso oppormi alla causa di reintegra? | divieto di cumulo fra giudizio possessorio e petitorio | mi hanno fatto causa per spoglio ma la casa è mia | nel possessorio si può provare la proprietà? | ho recintato un pezzo di terra mio e il vicino mi ha fatto ricorso | eccezione di proprietà nella causa di possesso | posso fare la causa di rivendica mentre c'è quella possessoria? | ho il rogito ma il giudice mi ordina di ridare il passaggio | il convenuto nel possessorio come si difende? | chi vince fra chi possiede e chi è proprietario?

@@ -41,7 +41,8 @@ SCHEDE = (
          norma("Si va da un Organismo di composizione della crisi, che aiuta a preparare la domanda per il Tribunale. Si può proporre un piano per pagare solo una parte, oppure mettere a disposizione i beni.",
                "ccii:68", "La domanda deve essere presentata al giudice tramite un OCC", "ccii:67", "un piano di ristrutturazione dei debiti", "ccii:268", "l'apertura di una procedura di liquidazione controllata dei suoi beni"),
          norma("Chi non ha nulla da offrire, ed è meritevole, può essere liberato dai debiti una sola volta.",
-               "ccii:283", "può accedere all'esdebitazione solo per una volta"), chiede=CHIEDE + r"|troppi debiti|debiti"),
+               "ccii:283", "può accedere all'esdebitazione solo per una volta"), chiede=CHIEDE + r"|troppi debiti|debiti",
+         esclusi=r"\beredit\w*"),  # l'eredità piena di debiti si rinuncia, non si ristruttura
     voce("vi_concordato", _K, "concordato preventivo e composizione negoziata", r"concordat\w+ (?:preventiv|minor|in continuita)|\bcos e (?:il|un) concordato|composizione negoziata",
          norma("Con il concordato l'imprenditore in crisi propone ai creditori un piano, per continuare l'attività o vendere i beni, che dia almeno quanto avrebbero con la liquidazione giudiziale.",
                "ccii:84", "il soddisfacimento dei creditori in misura non inferiore a quella realizzabile in caso di liquidazione giudiziale"),

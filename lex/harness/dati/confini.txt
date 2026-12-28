@@ -148,3 +148,11 @@ vz_distacco_utenze: \b(?:padron[ea] di casa|padron[ea] dell'appartamento|locator
 ar_proprietario_stacca: \bpossessori\w*|\breintegrazion\w*|\bspoglio\b
 vj_coniuge_sparito: \bgiudizial\w*
 ar_pignoramento_non_iscritto: \b(?:pubblic[ao] amministrazion\w*|amministrazion\w* pubblic\w*|enti? pubblic\w*|comune|regione|provincia|ministero|asl|inps|prefettura|stato)\b.{0,90}\b(?:non (?:mi |ci |gli |le )?(?:\w+ )?paga\w*|precetto|pignor\w*)\b|\bpignor\w*.{0,60}\b(?:amministrazion\w* pubblic\w*|pubblic[ao] amministrazion\w*|enti? pubblic\w*|comune|regione|provincia|ministero|asl|inps)\b
+ar_riconoscere_figlio_morto: \b(?:mio padre|mio papa|papa)\b.{0,30}\b(?:non (?:ha|mi ha|aveva|mi aveva)|senza)\b.{0,12}\briconosc
+con_annullamento: \b(?:porta a porta|alla porta|a domicilio|in salotto|sull uscio)\b
+ar_sordo_in_tribunale: \b(?:datore|lavoro|azienda|capo|collegh\w*|ufficio|scuola|insegnante|ospedale|universita)\b
+ar_legge_cambiata_dopo: \brevoc\w*.{0,40}\bsentenz\w*|\babolitio\b|\bincidente di esecuzione\b
+trib_prescrizione: \bbollo\b
+gar_ipoteca: \b(?:vend\w+|rogito|comprator\w+|acquirent\w+)\b
+# «Non vogliamo l'eredità, come si fa?» chiede come si rinuncia, anche se racconta i debiti del padre.
+suc_debiti_defunto: \bnon (?:la )?(?:vogli\w+|vuole|vogliono)(?: accettare)?(?: la| l| questa| la sua| di)? ?eredita\b|\brinunci\w+

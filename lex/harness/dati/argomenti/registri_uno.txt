@@ -1,0 +1,195 @@
+# Registri immobiliari, prove, garanzie e prescrizioni (cod. civ. 2643-2968)
+@ ar_casa_venduta_due_volte | compravendita immobiliare | stessa casa venduta a due persone
++ Vince chi ha registrato per primo il suo acquisto nei registri immobiliari, anche se l'altro aveva comprato prima. {cc:2644 non hanno effetto riguardo ai terzi che a qualunque titolo hanno acquistato diritti sugli immobili in base a un atto trascritto o iscritto anteriormente} {cc:2644 quantunque l'acquisto risalga a data anteriore}
+> Chi resta senza casa può chiedere soldi e danni al venditore, e valutare la denuncia per truffa. Controlla subito le date di trascrizione.
+? due atti di vendita; date di trascrizione; somme pagate
+~ il venditore ha dato la stessa casa a me e a un altro | ho firmato dal notaio e ho scoperto un altro proprietario | hanno venduto due volte il mio appartamento | un altro ha comprato dopo di me ma ha registrato prima | chi vince fra due acquirenti dello stesso immobile? | il terreno risulta venduto anche a un altro | doppia alienazione immobiliare | avevo comprato con una scrittura privata e poi l'ha rivenduto | mio zio ha venduto a me e poi a suo figlio | il costruttore ha ceduto il mio box a due famiglie
+
+@ ar_preliminare_registri_scadenza | compravendita immobiliare | quanto dura la protezione del compromesso trascritto
++ Il compromesso trascritto protegge da vendite, ipoteche e pignoramenti successivi. {cc:2645bis prevale sulle trascrizioni ed iscrizioni eseguite contro il promittente alienante dopo la trascrizione del contratto preliminare}
++ La protezione finisce se il rogito non viene trascritto entro un anno dalla data stabilita, e comunque entro tre anni. {cc:2645bis se entro un anno dalla data convenuta tra le parti per la conclusione del contratto definitivo, e in ogni caso entro tre anni dalla trascrizione predetta}
+> Se il rogito slitta, non lasciare scadere il termine: si può fare causa e trascrivere la domanda.
+? compromesso; data prevista per il rogito; data di trascrizione
+~ abbiamo rimandato il rogito di due anni, sono ancora protetto? | il preliminare trascritto scade? | il venditore ha preso un'ipoteca dopo il nostro compromesso | per quanto tempo vale il compromesso fatto dal notaio? | aspetto il rogito da tre anni | la casa è in costruzione e i tempi si allungano, che cosa perdo? | il preliminare l'abbiamo trascritto ma poi non siamo andati al rogito | hanno pignorato la casa dopo il compromesso trascritto | validità della trascrizione del preliminare | il costruttore è in ritardo e temo che i creditori prendano la casa
+
+@ ar_notaio_non_trascrive | compravendita immobiliare | acquisto non ancora registrato dal notaio
++ Il notaio deve registrare l'acquisto nel più breve tempo possibile e paga i danni se ritarda. {cc:2671 ha l'obbligo di curare che questa venga eseguita nel più breve tempo possibile, ed è tenuto al risarcimento dei danni in caso di ritardo}
+> Chiedi al notaio la nota di trascrizione e controlla con una visura che la casa risulti tua.
+? atto di acquisto; visura; danno subito
+~ ho comprato casa da due mesi e risulta ancora del venditore | il notaio non ha trascritto il mio atto | alla visura la casa non è intestata a me | per il ritardo del notaio è arrivata un'ipoteca | quanto tempo ha il notaio per registrare la compravendita? | l'atto è firmato ma ai registri non c'è niente | il notaio si è dimenticato di registrare la donazione | dopo il rogito quando divento proprietario nei registri? | hanno pignorato la casa perché l'atto non era ancora trascritto | che documento prova che il notaio ha registrato?
+
+@ ar_catena_acquisti_rotta | compravendita immobiliare | manca un passaggio nei registri della casa
++ Se manca la registrazione di un acquisto precedente, le registrazioni successive non hanno effetto finché non si rimedia. {cc:2650 non producono effetto, se non è stato trascritto l'atto anteriore di acquisto}
++ Va registrata anche l'accettazione dell'eredità che ha portato la casa a chi vende. {cc:2648 Si devono trascrivere l'accettazione dell'eredità}
+> È un controllo che fa il notaio prima del rogito: chiedi la relazione degli ultimi venti anni.
+? relazione del notaio; atti di provenienza; successioni
+~ il notaio dice che manca la trascrizione dell'eredità | la banca non dà il mutuo perché c'è un buco nella provenienza | la casa era del nonno e nessuno ha mai registrato niente | manca un atto fra il vecchio proprietario e chi mi vende | continuità delle trascrizioni | accettazione tacita da trascrivere prima di vendere | non riesco a vendere la casa ereditata perché manca un passaggio | il venditore non risulta nei registri | la successione è stata fatta ma il notaio vuole un altro atto | provenienza dell'immobile incompleta
+
+@ ar_causa_scritta_sulla_casa | processo civile | causa in corso annotata sulla casa
++ La domanda registrata avvisa tutti: chi compra dopo subisce la sentenza. {cc:2653 ha effetto anche contro coloro che hanno acquistato diritti dal medesimo in base a un atto trascritto dopo la trascrizione della domanda}
++ Si cancella con l'accordo delle parti o con una sentenza definitiva; se la domanda viene respinta la cancellazione la ordina il giudice. {cc:2668 quando è debitamente consentita dalle parti interessate ovvero è ordinata giudizialmente con sentenza passata in giudicato}
+> Se la causa era senza fondamento e ti ha bloccato la vendita, si possono chiedere i danni.
+? visura; atto di citazione; stato della causa
+~ non riesco a vendere perché sulla casa c'è una causa trascritta | voglio comprare ma il notaio ha trovato una domanda giudiziale | ho vinto la causa e la trascrizione è ancora lì | come si cancella una citazione dai registri immobiliari? | mio fratello ha fatto trascrivere la causa sull'eredità | posso trascrivere la mia causa contro il venditore? | che cosa rischio se compro una casa in causa? | cancellazione della domanda giudiziale | la causa si è estinta ma risulta ancora in visura | l'ex ha registrato la causa sull'appartamento per dispetto
+
+@ ar_visura_registri | compravendita immobiliare | sapere di chi è una casa e che pesi ha
++ Chiunque può chiedere copia delle registrazioni su una casa, o il certificato che non ce ne sono. {cc:2673 deve rilasciare a chiunque ne fa richiesta copia delle trascrizioni, delle iscrizioni e delle annotazioni, o il certificato che non ve ne è alcuna}
+> La visura catastale non basta: dice le tasse, non prova di chi è la casa. Serve l'ispezione ipotecaria, anche per nome.
+? comune, foglio e particella; nome del proprietario
+~ come faccio a sapere chi è il proprietario di un rudere? | voglio vedere che case ha il mio debitore | posso controllare gli immobili di un'altra persona? | differenza fra visura catastale e ipotecaria | di chi è il terreno accanto al mio? | dove si chiede l'ispezione ipotecaria? | prima di comprare voglio essere sicura che non ci siano pesi | il catasto dice una cosa e i registri un'altra | conservatoria dei registri immobiliari | come trovo le proprietà di mio padre defunto?
+
+@ ar_data_certa | prove | dimostrare quando è stato firmato un documento
++ Verso gli altri la data di una scrittura privata è sicura solo da quando è registrata, o da un altro fatto che la prova con certezza. {cc:2704 non è certa e computabile riguardo ai terzi, se non dal giorno in cui la scrittura è stata registrata}
+> Modi pratici: registrazione all'Agenzia delle Entrate, firma dal notaio, marca temporale digitale, invio del documento con PEC.
+? documento; data; come è stato conservato
+~ come provo che il contratto l'abbiamo firmato prima del pignoramento? | il curatore dice che la data del contratto non è sicura | scrittura privata con data vecchia, mi credono? | hanno retrodatato un documento | mandarsi il contratto per PEC serve a provare la data? | che cosa vuol dire data certa? | l'affitto è di prima dell'asta ma non è registrato | come do una data sicura a un accordo fra noi? | marca temporale su un file | il creditore contesta la data della mia ricevuta
+
+@ ar_appunti_conto | prove | quaderno, appunti o registro come prova di un debito
++ Gli appunti valgono contro chi li ha scritti, se dicono che un pagamento è arrivato. {cc:2707 fanno prova contro chi li ha scritti}
++ Vale anche la nota «pagato» scritta dal creditore sul documento, pure senza firma. {cc:2708 fa prova, benchè non sottoscritta da lui, se tende ad accertare la liberazione del debitore}
+> Non valgono da soli a favore di chi li ha scritti: cerca anche bonifici, messaggi e testimoni.
+? quaderno o foglio; altre prove; somme
+~ il negoziante segna i debiti su un quaderno | ho un foglio dove lui scriveva gli acconti ricevuti | mia zia annotava i prestiti sull'agenda | sulla cambiale c'è scritto pagato a penna | il quaderno dei conti vale in tribunale? | mi chiede soldi in base ai suoi appunti | dietro alla ricevuta ha scritto saldato ma non ha firmato | registro di casa con le spese di mio padre | l'agendina del badante come prova | il creditore ha annotato i pagamenti e ora li nega
+
+@ ar_libri_contabili_prova | prove | registri di un'azienda come prova in causa
++ I registri dell'azienda valgono contro l'azienda che li tiene; chi li usa deve prenderli per intero, non solo la parte che gli conviene. {cc:2709 fanno prova contro l'imprenditore} {cc:2709 non può scinderne il contenuto}
++ Fra imprenditori, se tenuti bene, possono valere anche a favore. {cc:2710 possono fare prova tra imprenditori per i rapporti inerenti all'esercizio dell'impresa}
+> Contro un privato le fatture da sole non bastano: servono ordine, consegna o altre prove.
+? registri o fatture; contratto; chi è la controparte
+~ la fattura basta per dimostrare che mi devono i soldi? | posso usare i libri del fornitore contro di lui? | l'azienda dice che nei suoi registri risulto debitore | il giudice può guardare la contabilità della ditta? | l'estratto del registro delle fatture come prova | sono un'azienda e il cliente nega la merce | nei registri del datore risulta il mio lavoro | la contabilità della società smentisce quello che dice | partitario clienti come prova del credito | mi vogliono provare un debito con le loro scritture contabili
+
+@ ar_accordo_solo_a_voce | prove | provare un accordo fatto solo a voce
++ I contratti di un certo valore di regola non si provano con i soli testimoni, ma il giudice può ammetterli guardando chi siete e di che contratto si tratta. {cc:2721 può consentire la prova oltre il limite anzidetto, tenuto conto della qualità delle parti, della natura del contratto e di ogni altra circostanza}
++ Sono sempre ammessi se c'è uno scritto dell'altro che rende credibile il fatto, o se non potevi farti dare una prova scritta. {cc:2724 quando vi è un principio di prova per iscritto} {cc:2724 nell'impossibilità morale o materiale di procurarsi una prova scritta}
+> Messaggi, bonifici e mail dell'altro sono spesso quello che serve: salvali subito.
+? messaggi; pagamenti; testimoni
+~ ci siamo stretti la mano e adesso nega tutto | avevamo un patto a parole, posso fare causa? | mi aveva promesso la provvigione a voce | non ho niente di scritto ma c'erano due amici presenti | un accordo verbale vale? | come provo un prestito dato in contanti? | gli ho venduto la moto a voce e non paga | era mio cugino e non gli ho chiesto un foglio | bastano i testimoni per provare un contratto? | contratto verbale di lavoro con un cliente
+
+@ ar_patto_diverso_dallo_scritto | prove | accordo a voce diverso dal contratto firmato
++ Non si può provare con testimoni che, prima o durante la firma, avevate deciso una cosa diversa da quella scritta. {cc:2722 La prova per testimoni non è ammessa se ha per oggetto patti aggiunti o contrari al contenuto di un documento}
++ Per un cambiamento fatto dopo, il giudice può sentirli se la cosa sembra credibile. {cc:2723 può consentire la prova per testimoni soltanto se}
+> Cerca un messaggio o una mail che confermi il patto a voce: cambia molto.
+? contratto; messaggi prima e dopo la firma; testimoni
+~ sul contratto c'è scritto mille ma a voce avevamo detto ottocento | il venditore mi aveva assicurato una cosa che nel foglio non c'è | dopo la firma ci siamo accordati per un rinvio a parole | nel contratto manca la promessa fatta davanti a mia moglie | abbiamo cambiato l'affitto a voce e ora rivuole la cifra vecchia | ho firmato senza leggere e c'è scritto altro | l'agente mi aveva detto che potevo recedere, ma non è scritto | posso portare testimoni contro un contratto scritto? | patti aggiunti al contratto | avevamo deciso una proroga a voce e ora mi chiede i danni
+
+@ ar_ammissione_del_debito | prove | l'altro ha ammesso il debito o il torto
++ Se lo ha ammesso con te, vale come prova piena; se lo ha detto a un'altra persona decide il giudice quanto conta. {cc:2735 fatta alla parte o a chi la rappresenta ha la stessa efficacia probatoria di quella giudiziale} {cc:2735 Se è fatta a un terzo o se è contenuta in un testamento, è liberamente apprezzata dal giudice}
++ Non si può rimangiare, salvo che provi un errore sui fatti o una violenza. {cc:2732 non può essere revocata se non si prova che è stata determinata da errore di fatto o da violenza}
+> Conserva la chat o la mail intera, con data e numero, non solo la foto dello schermo.
+? messaggio o registrazione; a chi l'ha detto; data
+~ mi ha scritto che mi deve i soldi e ora nega | nella chat ammette di avermi tamponato | ha detto a mia sorella che la colpa era sua | ho ammesso il debito per sbaglio, posso ritirare? | nella mail riconosce di non aver finito i lavori | ha chiesto scusa e ha detto che pagava lui | in un messaggio vocale confessa di aver preso i soldi | nel testamento papà ammette un debito verso di me | si può ritrattare una confessione in una causa civile? | mi hanno fatto dire una cosa sotto minaccia
+
+@ ar_albergo_trattiene | turismo | albergo che trattiene i bagagli
++ L'albergo ha un diritto di precedenza sulle cose portate in camera per il conto non pagato. {cc:2760 hanno privilegio sulle cose da queste portate nell'albergo}
+> Non può però perquisirti o impedirti di uscire. Paga la parte non discussa e fatti dare una ricevuta con la contestazione.
+? conto; prenotazione; che cosa hanno trattenuto
+~ l'hotel non mi fa portare via le valigie | mi hanno tenuto la borsa perché non volevo pagare il minibar | il bed and breakfast trattiene il mio computer | l'albergatore vuole altri soldi e ha chiuso i bagagli | non ho pagato la camera e mi hanno preso il passaporto | può l'albergo tenere le mie cose? | un ospite è andato via senza pagare e ha lasciato la valigia | conto dell'albergo contestato e bagagli bloccati | mi hanno impedito di uscire dal villaggio | gestisco una pensione e il cliente non paga
+
+@ ar_corriere_trattiene | trasporto | trasportatore che trattiene la merce
++ Il trasportatore ha un diritto di precedenza sulla merce per il trasporto non pagato, finché resta da lui. {cc:2761 hanno privilegio sulle cose trasportate o spedite finchè queste rimangono presso di lui}
+> Se hai fretta paga scrivendo «con riserva di chiedere indietro» e poi contesta.
+? contratto di trasporto; fattura; merce trattenuta
+~ il corriere non consegna finché non pago il doppio | la ditta di traslochi tiene i miei mobili | lo spedizioniere blocca il container | mi chiedono il deposito per avere il pacco | il traslocatore ha alzato il prezzo a camion carico | la merce è ferma dal trasportatore per una vecchia fattura | posso riavere i mobili senza pagare il supplemento? | sono autotrasportatore e il cliente non mi paga | il corriere trattiene la spedizione per la dogana | trasloco pagato ma le scatole non arrivano
+
+@ ar_pegno_oggetto | crediti | oggetto dato in garanzia di un prestito
++ Chi riceve la cosa in pegno deve custodirla e risponde se la perde o la rovina. {cc:2790 è tenuto a custodire la cosa ricevuta in pegno e risponde, secondo le regole generali, della perdita e del deterioramento di essa}
++ Si riprende pagando tutto: capitale, interessi e spese. {cc:2794 non può esigerne la restituzione, se non sono stati interamente pagati il capitale e gli interessi}
++ Se non paghi non può tenersela: deve farla vendere. {cc:2744 È nullo il patto col quale si conviene che, in mancanza del pagamento del credito nel termine fissato, la proprietà della cosa ipotecata o data in pegno passi al creditore}
+> Fatti sempre dare una ricevuta con la descrizione dell'oggetto e la foto.
+? ricevuta; valore dell'oggetto; somma prestata
+~ ho lasciato l'anello della nonna in cambio di un prestito | il banco dei pegni ha perso la mia collana | mi ha dato soldi e si è tenuto l'orologio | non ho pagato in tempo e dice che la moto ormai è sua | come riprendo gli ori dati in pegno? | ha venduto il quadro che gli avevo lasciato in garanzia | polizza di pegno scaduta | ho prestato soldi e ho in mano i suoi gioielli, posso tenerli? | pegno | mi ha restituito la chitarra rotta dopo che ho pagato il debito
+
+@ ar_ipoteca_durata | banca | quanto dura un'ipoteca
++ L'ipoteca vale venti anni; se non viene rinnovata prima, perde effetto. {cc:2847 conserva il suo effetto per venti anni dalla sua data} {cc:2847 non è rinnovata prima che scada detto termine}
++ Si estingue anche quando il debito è pagato. {cc:2878 con l'estinguersi dell'obbligazione}
+> Controlla in visura la data di iscrizione e se c'è una rinnovazione. Un'ipoteca scaduta non cancella il debito.
+? visura ipotecaria; data di iscrizione; debito pagato o no
+~ c'è un'ipoteca del 1999 sulla casa di mio padre | dopo quanti anni cade un'ipoteca? | il debito è finito da anni ma l'ipoteca risulta ancora | l'ipoteca si rinnova da sola? | posso vendere se l'ipoteca ha più di vent'anni? | la banca si è dimenticata di rinnovare l'ipoteca | ipoteca vecchia trovata dal notaio | devo pagare per togliere un'ipoteca scaduta? | sono creditore e la mia ipoteca sta per scadere | rinnovazione dell'ipoteca
+
+@ ar_ridurre_ipoteca | banca | ipoteca troppo alta o su troppi beni
++ Si può chiedere di ridurre la somma o di liberare una parte degli immobili. {cc:2872 riducendo la somma per la quale è stata presa l'iscrizione o restringendo l'iscrizione a una parte soltanto dei beni}
++ Se hai già pagato almeno un quinto del debito puoi chiedere una riduzione in proporzione. {cc:2873 così da estinguere almeno il quinto del debito originario, si può chiedere una riduzione proporzionale}
+> Scrivi prima alla banca o al creditore: con il suo consenso basta un atto dal notaio, altrimenti decide il giudice.
+? visura; importo del debito rimasto; valore degli immobili
+~ per un debito di diecimila euro hanno ipotecato tre case | ho pagato metà mutuo, posso abbassare l'ipoteca? | l'ipoteca vale il triplo del debito | voglio vendere il garage ma è compreso nell'ipoteca | il creditore ha messo ipoteca su tutto quello che ho | liberare un appartamento dall'ipoteca della banca | riduzione dell'ipoteca | la banca non vuole togliere il box dalla garanzia | ho costruito un piano in più, è ipotecato anche quello? | restrizione dell'ipoteca su un solo immobile
+
+@ ar_ipoteca_per_un_altro | banca | casa messa a garanzia del debito di un altro
++ Chi ha dato la casa in garanzia per un altro la può perdere, anche se il debitore non è stato cercato prima, salvo un accordo diverso. {cc:2868 non può invocare il beneficio della preventiva escussione del debitore, se il beneficio non è stato convenuto}
++ Rischia solo quella casa, non gli altri beni. {cc:2910 anche i beni di un terzo quando sono vincolati a garanzia del credito}
+> Se paghi tu, puoi chiedere tutto indietro al debitore. Controlla se hai firmato anche una fideiussione.
+? atto di mutuo; eventuale fideiussione; rate scadute
+~ ho ipotecato la mia casa per aiutare mio figlio | mio marito non paga il mutuo della ditta e la garanzia è casa mia | ho messo a garanzia il terreno per l'azienda di mio genero | possono prendermi la casa per un debito non mio? | terzo datore di ipoteca | la banca vuole vendere la casa di mia madre per il prestito di mio fratello | come tolgo la mia casa dalla garanzia di un amico? | ho pagato io il debito garantito dalla mia casa | possono pignorarmi anche la pensione se ho dato solo l'ipoteca? | la banca non ha chiesto niente al debitore e viene da me
+
+@ ar_asta_difetti | esecuzioni | difetti della casa comprata all'asta
++ Chi compra all'asta non può lamentarsi dei difetti della casa. {cc:2922 Nella vendita forzata non ha luogo la garanzia per i vizi della cosa}
++ Se invece un altro dimostra che la casa era sua, si può riavere il prezzo. {cc:2921 se ne subisce l'evizione, può ripetere il prezzo non ancora distribuito}
+> Leggi bene la perizia e visita la casa prima dell'offerta. Se ti hanno consegnato una cosa del tutto diversa da quella descritta, parlane subito con l'avvocato.
+? perizia; avviso di vendita; difetti trovati
+~ la casa presa all'asta ha il tetto che perde | nella perizia non c'era scritto dell'abuso | ho vinto l'asta e dentro ho trovato l'umidità | l'auto comprata all'asta giudiziaria non parte | posso chiedere uno sconto per i difetti dopo l'asta? | il terreno all'asta è più piccolo di quello scritto | un signore dice che la casa che ho preso all'asta è sua | impianti fuori norma nella casa del tribunale | il perito dell'asta ha sbagliato i metri | macchinario comprato a una vendita giudiziaria e guasto
+
+@ ar_inquilino_casa_all_asta | locazioni | casa in affitto che viene venduta all'asta
++ Il contratto di affitto resta valido se ha una data sicura precedente al pignoramento. {cc:2923 sono opponibili all'acquirente se hanno data certa anteriore al pignoramento}
++ Chi compra non è obbligato a rispettarlo se l'affitto è più basso di un terzo rispetto al giusto. {cc:2923 qualora il prezzo convenuto sia inferiore di un terzo al giusto prezzo}
+> Da quando c'è il custode paga l'affitto a lui, non al vecchio proprietario, e conserva le ricevute.
+? contratto registrato; data del pignoramento; ricevute
+~ sono in affitto e la casa va all'asta | il proprietario è pieno di debiti e mi hanno pignorato la casa dove abito | a chi pago l'affitto se c'è il custode? | chi ha comprato all'asta mi vuole mandare via subito | il mio contratto vale dopo l'asta? | ho anticipato un anno di affitto e la casa è stata venduta | il nuovo proprietario dice che il canone è troppo basso | posso comprare io la casa in cui vivo in affitto se va all'asta? | affitto non registrato e casa pignorata | che fine fa la mia caparra se la casa è venduta dal tribunale?
+
+@ ar_donazione_per_scappare | crediti | debitore che regala la casa ai parenti
++ Se la casa è stata donata dopo il debito, il creditore che ha già un titolo può pignorarla lo stesso, se si muove entro un anno. {cc:2929bis può procedere, munito di titolo esecutivo, a esecuzione forzata, ancorché non abbia preventivamente ottenuto sentenza dichiarativa di inefficacia, se trascrive il pignoramento nel termine di un anno}
+> Passato l'anno resta la causa per rendere inefficace la donazione, che si può fare entro cinque anni. Vale anche per il fondo patrimoniale.
+? sentenza o decreto; data della donazione; data del debito
+~ il mio debitore ha donato la casa alla figlia | ha messo tutto in un fondo patrimoniale per non pagarmi | dopo la causa ha intestato l'appartamento alla moglie | posso pignorare una casa già regalata? | ho donato la casa a mio figlio e ho un vecchio debito | ha fatto un trust per nascondere i beni | quanto tempo ho per attaccare la donazione del debitore? | appena ha ricevuto il decreto ha regalato tutto ai nipoti | la banca vuole pignorare la casa che mi ha donato papà | debitore che si spoglia dei beni
+
+@ ar_prescrizione_marito_moglie | obbligazioni | debiti fra marito e moglie e tempo che passa
++ Fra marito e moglie il tempo della prescrizione è fermo finché dura il matrimonio. {cc:2941 La prescrizione rimane sospesa: 1) tra i coniugi}
+> La Corte costituzionale nel 2026 ha esteso la regola ai conviventi di fatto. Dopo la separazione però il tempo può correre: non aspettare.
+? data del prestito; matrimonio o convivenza; separazione
+~ ho prestato soldi a mio marito vent'anni fa, posso ancora chiederli? | la mia ex moglie mi chiede un debito del 2005 | fra coniugi i debiti si prescrivono? | siamo conviventi da dieci anni e gli avevo dato dei risparmi | dopo il divorzio posso chiedere i soldi della casa? | ho pagato io la ristrutturazione della casa di mia moglie | la prescrizione corre durante il matrimonio? | sospensione della prescrizione tra coniugi | il mio compagno mi deve soldi da tanto tempo | separati da sei anni, posso ancora chiedergli il prestito?
+
+@ ar_pagato_debito_prescritto | obbligazioni | debito vecchio pagato senza saperlo
++ Se hai pagato di tua volontà un debito ormai prescritto non puoi riavere i soldi. {cc:2940 Non è ammessa la ripetizione di ciò che è stato spontaneamente pagato in adempimento di un debito prescritto}
++ La prescrizione va detta da chi si difende: il giudice non la vede da solo. {cc:2938 Il giudice non può rilevare d'ufficio la prescrizione non opposta}
+> Prima di pagare o di firmare un piano di rate controlla sempre la data dell'ultima richiesta.
+? data del debito; ultime lettere ricevute; pagamento fatto
+~ ho pagato una bolletta di dieci anni fa, me la ridanno? | ho saldato e poi ho scoperto che era prescritto | la società di recupero mi ha fatto pagare un debito vecchissimo | posso riavere i soldi di un debito prescritto? | ho firmato le rate per un prestito del 2008 | il giudice si accorge da solo che il debito è prescritto? | mia madre anziana ha pagato un vecchio debito per paura | se pago un acconto riparte tutto? | non ho detto in causa che era prescritto | mi ero dimenticata di far valere la prescrizione
+
+@ ar_prescrizione_affitti | locazioni | affitti e spese vecchi: dopo quanto non si pagano più
++ Gli affitti si prescrivono in cinque anni. {cc:2948 le pigioni delle case, i fitti dei beni rustici e ogni altro corrispettivo di locazioni}
++ Vale lo stesso tempo per quello che si paga ogni anno o più spesso. {cc:2948 tutto ciò che deve pagarsi periodicamente ad anno o in termini più brevi}
+> Ogni lettera con richiesta di pagamento fa ripartire i cinque anni da capo.
+? mesi non pagati; lettere ricevute; contratto
+~ il padrone di casa mi chiede affitti del 2017 | dopo quanti anni non devo più pagare l'affitto arretrato? | l'ex inquilino mi deve otto anni fa sei mesi di canone | mi chiedono spese condominiali di sette anni fa | il proprietario vuole gli aumenti istat di dieci anni | prescrizione dei canoni di locazione | ho mandato una raccomandata tre anni fa, vale ancora? | conguagli vecchi delle spese di casa | affitto del negozio mai pagato nel 2018 | gli eredi del proprietario mi chiedono vecchi affitti
+
+@ ar_prescrizione_dopo_sentenza | obbligazioni | quanto dura una sentenza che condanna a pagare
++ Dopo una condanna definitiva il credito dura dieci anni, anche se prima il termine era più breve. {cc:2953 quando riguardo ad essi è intervenuta sentenza di condanna passata in giudicato, si prescrivono con il decorso di dieci anni}
+> Prima che scadano basta una lettera di richiesta, un precetto o un pignoramento per far ripartire i dieci anni.
+? sentenza; data in cui è definitiva; richieste successive
+~ ho una sentenza di otto anni fa e non mi ha mai pagato | dopo quanto scade un decreto ingiuntivo? | mi pignorano per una sentenza di dodici anni fa | ho vinto la causa nel 2015, posso ancora prendere i soldi? | la sentenza ha una scadenza? | il giudice aveva condannato mio cognato e abbiamo aspettato | posso rifare il precetto dopo tanti anni? | condanna vecchia mai eseguita | mi arriva un atto per una causa persa da mio padre nel 2010 | decreto ingiuntivo definitivo e prescrizione
+
+@ ar_prescrizione_danni | risarcimento del danno | quanto tempo c'è per chiedere i danni
++ Per i danni di un fatto illecito ci sono cinque anni; due se è un incidente con veicoli. {cc:2947 si prescrive in cinque anni dal giorno in cui il fatto si è verificato} {cc:2947 circolazione dei veicoli di ogni specie il diritto si prescrive in due anni}
++ Se il fatto è anche reato e il reato dura di più, vale il tempo più lungo. {cc:2947 se il fatto è considerato dalla legge come reato e per il reato è stabilita una prescrizione più lunga, questa si applica anche all'azione civile}
+> Una raccomandata o una PEC con la richiesta dei danni fa ripartire il tempo. Se i danni vengono da un contratto non rispettato, di regola gli anni sono dieci.
+? data del fatto; richieste già fatte; querela o processo
+~ sono caduto quattro anni fa, posso ancora chiedere i danni? | l'incidente è di due anni e mezzo fa | entro quando devo chiedere il risarcimento? | il vicino mi ha rovinato il muro sei anni fa | l'aggressione è del 2020, è tardi per i danni? | l'assicurazione dice che è passato troppo tempo | un cane mi ha morso tre anni fa e non ho fatto niente | ho scoperto adesso un danno vecchio | la prescrizione del risarcimento quando comincia? | mi chiedono danni per una cosa di sette anni fa
+
+@ ar_prescrizione_assicurazione | assicurazioni | quanto tempo c'è per chiedere i soldi all'assicurazione
++ Contro la propria assicurazione ci sono due anni dal fatto; dieci per la polizza vita. {cc:2952 si prescrivono in due anni dal giorno in cui si è verificato il fatto su cui il diritto si fonda, ad esclusione del contratto di assicurazione sulla vita i cui diritti si prescrivono in dieci anni}
++ La compagnia può chiedere il premio non pagato per un anno. {cc:2952 Il diritto al pagamento delle rate di premio si prescrive in un anno}
+> Fai la denuncia nei giorni scritti nella polizza e manda una PEC prima dei due anni.
+? polizza; data del fatto; denuncia fatta
+~ mi hanno rubato la moto tre anni fa e non ho chiesto niente alla polizza | la polizza infortuni si può ancora usare dopo un anno e mezzo? | ho trovato una polizza vita di mio padre morto da sei anni | l'assicurazione dice che il diritto è prescritto | la grandinata è di due anni fa | mi chiedono un premio vecchio della polizza casa | quanto tempo ho per denunciare un furto alla mia assicurazione? | l'assicurazione non risponde e i due anni stanno finendo | polizza sulla vita mai riscossa | prescrizione dei diritti di assicurazione
+
+@ ar_prescrizione_professionista | professionisti | parcella vecchia di un professionista
++ Si presume pagata dopo tre anni la parcella di avvocati, notai, medici e altri professionisti. {cc:2956 dei professionisti, per il compenso dell'opera prestata e per il rimborso delle spese correlative}
++ Chi in causa ammette di non aver pagato perde questa difesa. {cc:2959 ha comunque ammesso in giudizio che l'obbligazione non è stata estinta}
+> Attento a come rispondi: dire «è troppo cara» vuol dire ammettere che non l'hai pagata. Per l'avvocato i tre anni partono dalla fine della causa.
+? parcella; fine dell'incarico; pagamenti fatti
+~ il commercialista mi chiede una fattura di cinque anni fa | l'avvocato vuole i soldi di una causa finita nel 2019 | il dentista mi chiede un conto di quattro anni fa | dopo quanto si prescrive la parcella? | il notaio dice che non l'ho pagato nel 2020 | il geometra si fa vivo dopo sei anni | sono un professionista e il cliente non mi paga da tre anni | se dico che il prezzo è alto perdo la prescrizione? | il veterinario pretende una visita vecchia | la prescrizione dell'onorario dell'avvocato quando parte?
+
+@ ar_termine_festivo | processo civile | scadenza che cade di domenica o in un giorno festivo
++ Se il termine di prescrizione scade in un giorno festivo si sposta al primo giorno non festivo. {cc:2963 Se il termine scade in giorno festivo, è prorogato di diritto al giorno seguente non festivo}
++ Il giorno da cui si parte non si conta. {cc:2963 Non si computa il giorno nel corso del quale cade il momento iniziale del termine}
+> Nelle cause civili si sposta anche la scadenza che cade di sabato. Non ridurti all'ultimo giorno.
+? data di partenza; tipo di termine; ultimo giorno
+~ il termine scade domenica, posso fare lunedì? | la scadenza è il primo maggio | come si contano i trenta giorni dalla notifica? | il primo giorno si conta o no? | scade di sabato, vale lunedì? | il termine cade a Natale | contare i giorni per il ricorso | la multa scade in un giorno festivo | ho ricevuto l'atto il tre, da quando conto? | il termine a mesi quando finisce?

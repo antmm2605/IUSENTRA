@@ -1,0 +1,260 @@
+# Proprietà, usufrutto, servitù, comunione, condominio e possesso: punti precisi (27/12/2026). Norme rilette parola per parola.
+@ ar_muro_vicino_appoggio | proprietà | usare il muro del vicino sul confine
++ Se il muro del vicino è sul confine, si può farlo diventare comune anche senza il suo consenso. {cc:874 può chiederne la comunione per tutta l'altezza o per parte di essa}
++ Si paga metà del valore del muro e metà del terreno su cui sta. {cc:874 deve pagare la metà del valore del muro} {cc:874 la metà del valore del suolo su cui il muro è costruito}
+> Prima fai stimare il muro a un tecnico: il prezzo si offre per iscritto.
+? misure del muro; posizione del confine; stima
+~ voglio appoggiare la tettoia al muro del vicino | comunione forzosa del muro sul confine | posso costruire attaccato al muro della casa accanto? | il vicino non vuole che usi il suo muro | quanto si paga per rendere comune il muro? | il mio garage si può appoggiare al suo muro di cinta? | acquisto della comproprietà del muro altrui | serve il permesso del vicino per usare il muro di confine? | il muro è tutto suo ma sta sul confine | rendere comune solo una parte del muro
+
+@ ar_muro_di_chi | proprietà | a chi appartiene il muro fra due proprietà
++ Il muro che divide due case, cortili o giardini si presume di tutti e due. {cc:880 si presume comune fino alla sua sommità} {cc:880 Si presume parimenti comune il muro che serve di divisione tra cortili, giardini e orti}
++ Si presume di uno solo se la pendenza in cima, le mensole o i cornicioni stanno solo dalla sua parte. {cc:881 appartenga al proprietario del fondo verso il quale esiste il piovente} {cc:881 come cornicioni, mensole e simili}
+> Guarda prima gli atti di acquisto: se dicono di chi è, la presunzione non conta.
+? atto di acquisto; foto del muro; pianta catastale
+~ di chi è il muro tra il mio giardino e il suo? | il vicino dice che il muro è suo, come si capisce? | muro divisorio: si presume comune? | presunzione di proprietà esclusiva del muro | il muretto fra i due cortili è di entrambi? | come si prova che il muro di confine è mio? | nel rogito non si parla del muro divisorio | lo spiovente del muro pende verso di me: che vuol dire? | il muro tra le due villette a schiera a chi appartiene? | vuole buttare giù il muro dicendo che è suo
+
+@ ar_alzare_muro_comune | proprietà | alzare il muro in comune con il vicino
++ Ogni proprietario può alzare il muro comune, pagando tutte le spese della parte nuova. {cc:885 Ogni comproprietario può alzare il muro comune, ma sono a suo carico tutte le spese}
++ Se il muro non regge, deve rinforzarlo o rifarlo a sue spese. {cc:885 colui che l'esegue è tenuto a ricostruirlo o a rinforzarlo a sue spese}
+> Controlla prima in Comune se serve un permesso e quale altezza è ammessa.
+? altezza del muro; titolo edilizio; relazione del tecnico
+~ voglio alzare il muro che ho in comune con il vicino | il vicino ha alzato il muro di un metro senza dirmelo | sopraelevazione del muro comune: chi paga? | posso mettere altre file di mattoni sul muro divisorio? | innalzare il muro di confine senza il consenso dell'altro | il muro rialzato mi toglie luce | se alzo il muro comune e poi cede? | rialzo del muro divisorio e spese di manutenzione | anche io posso usare la parte alzata dal vicino? | vuole mettere una rete sopra il muro comune
+
+@ ar_chiudere_terreno | proprietà | recintare il proprio terreno
++ Chi è proprietario può chiudere il terreno quando vuole. {cc:841 Il proprietario può chiudere in qualunque tempo il fondo}
++ Se però un altro ha diritto di passare, la chiusura non deve rendergli il passaggio più scomodo: di solito basta dargli le chiavi. {cc:1067 non può compiere alcuna cosa che tenda a diminuire l'esercizio della servitù o a renderlo più incomodo}
+> Prima di mettere la recinzione fai segnare il confine da un geometra e chiedi al Comune se serve una pratica.
+? pianta catastale; servitù negli atti; titolo edilizio
+~ posso recintare il mio campo? | voglio mettere un cancello sulla stradina dove passa il vicino | ho una servitù e mi hanno messo una sbarra | il vicino ha chiuso la strada con un lucchetto | recinzione del fondo e diritto di passaggio altrui | devo dare le chiavi del cancello a chi passa? | hanno messo un cancello automatico sulla strada comune e io non ho il telecomando | per recintare il giardino serve il permesso del vicino? | la gente attraversa il mio terreno, come lo chiudo? | chiusura del fondo servente con cancello
+
+@ ar_rami_radici | proprietà | rami e radici del vicino che entrano da me
++ Si può pretendere in ogni momento che il vicino tagli i rami; le radici si possono tagliare da soli. {cc:896 può in qualunque tempo costringerlo a tagliarli, e può egli stesso tagliare le radici che si addentrano nel suo fondo}
++ I frutti caduti da soli sul proprio terreno sono di chi è proprietario del terreno. {cc:896 i frutti naturalmente caduti dai rami protesi sul fondo del vicino appartengono}
+> Non tagliare i rami da solo: scrivi al vicino e, se non risponde, chiedi al giudice di pace.
+? foto; lettera al vicino; regolamento del Comune
+~ i rami del vicino arrivano sul mio balcone | posso tagliare io i rami che sporgono da me? | le radici del pino mi hanno alzato il vialetto | il vicino non vuole potare l'albero | le mele cadute nel mio giardino sono mie? | rami protesi sul fondo altrui | da chi vado per far tagliare i rami del vicino? | le foglie del suo albero mi intasano la grondaia | recisione delle radici: serve il permesso? | il fico del confinante invade il mio orto
+
+@ ar_ripiantare_albero | proprietà | ripiantare un albero tagliato vicino al confine
++ Chi aveva il diritto di tenere un albero troppo vicino lo perde se l'albero muore o viene tagliato: il nuovo va alla distanza giusta. {cc:895 il vicino non può sostituirlo, se non osservando la distanza legale}
++ Fa eccezione l'albero che fa parte di un filare lungo il confine. {cc:895 quando gli alberi fanno parte di un filare situato lungo il confine}
++ Gli alberi piantati troppo vicino si possono far togliere. {cc:894 Il vicino può esigere che si estirpino gli alberi e le siepi}
+> Dopo vent'anni l'albero di solito può restare: controlla quando è stato piantato.
+? data in cui è stato piantato; distanza dal confine; foto
+~ il vicino ha tagliato il pino e ne pianta un altro nello stesso punto | posso ripiantare l'albero dove era quello vecchio? | l'albero sul confine è morto, posso sostituirlo? | albero a distanza non legale abbattuto e ripiantato | da quarant'anni c'è un cipresso a un metro dal confine | posso far estirpare un albero troppo vicino? | ho comprato casa e il vicino ha alberi attaccati al confine | usucapione del diritto di tenere alberi vicino al confine | filare di cipressi sul confine: si può reintegrare? | ha piantato una siepe a dieci centimetri dal mio muro
+
+@ ar_albero_sulla_linea | proprietà | albero proprio sulla linea di confine
++ L'albero che nasce sulla linea di confine si presume di tutti e due. {cc:899 Gli alberi sorgenti sulla linea di confine si presumono comuni}
++ Se serve a segnare il confine non si può tagliare da soli: serve l'accordo o il giudice. {cc:899 non possono essere tagliati, se non di comune consenso o dopo che l'autorità giudiziaria abbia riconosciuto la necessità o la convenienza del taglio}
+> Se è pericoloso, fatelo vedere insieme a un agronomo e dividete la spesa.
+? foto; pianta del confine; parere di un agronomo
+~ l'olmo sta proprio a metà fra i due terreni | di chi è l'albero sul confine? | il vicino vuole tagliare la quercia che segna il confine | alberi comuni: chi paga la potatura? | taglio dell'albero sulla linea di confine senza consenso | il vicino ha abbattuto un albero che era anche mio | l'albero di confine è malato e lui non vuole toglierlo | comunione di alberi e siepi | chi raccoglie le noci dell'albero di mezzo? | posso far togliere un albero in comune?
+
+@ ar_finestra_irregolare | proprietà | finestra del vicino fuori regola
++ Se la finestra non permette di affacciarsi vale come semplice luce: si può pretendere che sia messa in regola, con grata, rete e altezza giusta. {cc:902 è considerata come luce} {cc:902 Il vicino ha sempre il diritto di esigere che essa sia resa conforme}
++ Una luce non impedisce di costruire in aderenza. {cc:904 non impedisce al vicino di acquistare la comunione del muro medesimo né di costruire in aderenza}
+> Il diritto a farla mettere in regola non scade: ma se ci si affaccia davvero, dopo vent'anni può diventare una veduta.
+? foto della finestra; altezza dal pavimento; da quando esiste
+~ il vicino ha aperto una finestrella nel muro sul mio cortile | la finestra del bagno del vicino guarda da me, non ha la grata | luci irregolari: come si fanno regolarizzare? | posso costruire davanti a una finestrella del vicino? | chiudere una luce costruendo in aderenza | il vetrocemento del vicino sul mio terreno è una finestra? | hanno trasformato una luce in finestra | apertura senza inferriata sul fondo altrui | da trent'anni c'è un'apertura sul mio lato: la posso far chiudere? | il vicino ha fatto un buco nel muro per la luce
+
+@ ar_finestra_distanza | proprietà | distanza per aprire una finestra o un balcone
++ Per una finestra o un balcone che guarda dritto dal vicino serve almeno un metro e mezzo. {cc:905 se non vi è la distanza di un metro e mezzo}
++ Per la vista di lato bastano settantacinque centimetri. {cc:906 se non si osserva la distanza di settantacinque centimetri}
++ Se la finestra è in regola da tempo, il vicino non può costruire a meno di tre metri. {cc:907 non può fabbricare a distanza minore di tre metri}
+> Sono distanze del codice: il Comune può chiederne di più grandi.
+? misure; pianta; regolamento edilizio
+~ a che distanza dal confine posso aprire una finestra? | il vicino ha fatto un balcone che dà sul mio giardino | veduta laterale: quanti centimetri? | il terrazzo nuovo del vicino guarda dentro casa mia | vuole costruire un muro davanti alla mia finestra | distanza delle costruzioni dalle vedute | posso aprire una finestra sul lato del cortile del vicino? | la scala esterna del vicino affaccia da me | hanno costruito a due metri dalla mia finestra | apertura di vedute dirette e balconi
+
+@ ar_provare_proprieta | proprietà | provare di essere proprietario in causa
++ Chi vuole indietro una cosa sua può chiederla a chiunque la tiene. {cc:948 Il proprietario può rivendicare la cosa da chiunque la possiede o detiene}
++ L'azione non scade, salvo che l'altro l'abbia usucapita. {cc:948 salvi gli effetti dell'acquisto della proprietà da parte di altri per usucapione}
++ La prova è a carico di chi chiede: il solo atto di acquisto spesso non basta, servono i passaggi precedenti fino a vent'anni. {cc:1158 possesso continuato per venti anni} {cc:2697 deve provare i fatti che ne costituiscono il fondamento}
+> Se avevi dato tu la casa in prestito o in affitto è più semplice: chiedi la restituzione in base a quel contratto.
+? atti di acquisto degli ultimi vent'anni; visure; chi occupa
+~ uno occupa il mio terreno e dice che è suo | azione di rivendicazione: che cosa devo provare? | ho il rogito, basta per riavere il terreno? | come dimostro di essere il proprietario della casa? | rivendica e probatio diabolica | l'azione di rivendica si prescrive? | mio cugino vive nella casa di famiglia e dice che è sua | differenza fra rivendica e azione di restituzione | il catasto è intestato a me, vale come prova? | hanno venduto a un altro una cosa mia
+
+@ ar_superficie_scade | proprietà | casa costruita su terreno con diritto a termine
++ Quando scade il diritto di costruire a termine, la casa passa al proprietario del terreno. {cc:953 il diritto di superficie si estingue e il proprietario del suolo diventa proprietario della costruzione}
++ Gli affitti della casa durano solo per l'anno in corso. {cc:954 non durano se non per l'anno in corso alla scadenza}
+> Molte case popolari sono così: chiedi al Comune se si può comprare il terreno, il prezzo sale poco prima della scadenza.
+? convenzione con il Comune; data di scadenza; atto di acquisto
+~ la mia casa è su terreno del Comune per novantanove anni | che succede quando scade il diritto di superficie? | casa in edilizia convenzionata: il terreno non è mio | trasformare il diritto di superficie in proprietà | compro un appartamento in diritto di superficie, che rischio? | estinzione del diritto di superficie e ipoteca | fra dieci anni scade la concessione del suolo | l'inquilino resta se scade il diritto di superficie? | il box è in diritto di superficie: lo perdo? | riscatto del suolo delle case popolari
+
+@ ar_usufrutto_finisce | proprietà | quando finisce l'usufrutto
++ Finisce con la morte dell'usufruttuario; se è di una società o di un ente dura al massimo trent'anni. {cc:979 La durata dell'usufrutto non può eccedere la vita dell'usufruttuario} {cc:979 non può durare più di trent'anni}
++ Finisce anche se non si usa per venti anni, se la stessa persona diventa proprietaria di tutto o se la cosa va distrutta. {cc:1014 per effetto del non uso durato per venti anni} {cc:1014 per la riunione dell'usufrutto e della proprietà nella stessa persona}
+> Alla morte presenta la voltura al catasto: il proprietario diventa pieno senza pagare imposta di successione sull'usufrutto.
+? atto con l'usufrutto; certificato di morte; visura
+~ è morta mia madre che aveva l'usufrutto della casa: che cosa devo fare? | l'usufrutto passa agli eredi? | quanto dura l'usufrutto di una società? | consolidamento dell'usufrutto con la nuda proprietà | mio padre ha l'usufrutto ma non usa la casa da vent'anni | estinzione dell'usufrutto e voltura catastale | l'usufrutto a termine come funziona? | usufrutto di due coniugi: quando muore uno solo? | la casa in usufrutto è crollata | l'usufruttuario può rinunciare all'usufrutto?
+
+@ ar_usufrutto_vendere | proprietà | vendere o cedere l'usufrutto
++ L'usufruttuario può cedere il suo diritto, se l'atto non lo vieta. {cc:980 L'usufruttuario può cedere il proprio diritto per un certo tempo o per tutta la sua durata, se ciò non è vietato dal titolo costitutivo}
++ Deve comunicarlo al proprietario: fino a quel momento resta responsabile insieme a chi l'ha comprato. {cc:980 La cessione dev'essere notificata al proprietario}
+> Il diritto dura comunque quanto la vita di chi lo aveva all'inizio: chi compra corre questo rischio.
+? atto con l'usufrutto; età dell'usufruttuario; proposta di acquisto
+~ mia madre può vendere il suo usufrutto? | si può regalare l'usufrutto a un figlio? | cessione dell'usufrutto a un terzo | chi compra l'usufrutto quanto lo tiene? | l'usufruttuario ha ceduto il diritto senza dirmelo | si può pignorare l'usufrutto? | usufruttuario e nudo proprietario vogliono vendere insieme la casa | comprare l'usufrutto di un anziano conviene? | posso vietare la vendita dell'usufrutto nell'atto? | ipoteca sull'usufrutto
+
+@ ar_usufrutto_migliorie | proprietà | migliorie fatte da chi ha l'usufrutto
++ Alla fine l'usufruttuario ha diritto a un rimborso per le migliorie che restano: la somma più bassa fra quanto ha speso e quanto vale di più la casa. {cc:985 L'usufruttuario ha diritto a un'indennità per i miglioramenti} {cc:985 nella minor somma tra l'importo della spesa e l'aumento di valore}
++ Le aggiunte le può portare via, se non rovina la cosa, salvo che il proprietario le tenga pagandole. {cc:986 Egli ha diritto di toglierle alla fine dell'usufrutto}
+> Tieni fatture e foto prima e dopo i lavori: gli eredi dell'usufruttuario dovranno provarli.
+? fatture; foto; data della fine dell'usufrutto
+~ mio padre usufruttuario ha rifatto il bagno, chi ci rimborsa? | miglioramenti dell'usufruttuario: indennità | gli eredi dell'usufruttuario chiedono i soldi dei lavori | posso portare via il condizionatore alla fine dell'usufrutto? | addizioni eseguite dall'usufruttuario | ho l'usufrutto e vorrei fare la piscina | il nudo proprietario deve pagare la veranda fatta dall'usufruttuario? | quanto spetta per i lavori fatti in usufrutto? | l'usufruttuario ha aumentato il valore della casa | rimborso delle migliorie alla morte dell'usufruttuario
+
+@ ar_usufrutto_inventario | proprietà | inventario e garanzia di chi ha l'usufrutto
++ L'usufruttuario deve fare l'inventario a sue spese e avvisare il proprietario. {cc:1002 Egli è tenuto a fare a sue spese l'inventario dei beni, previo avviso al proprietario}
++ Deve anche dare una garanzia, tranne per esempio i genitori sui beni dei figli. {cc:1002 deve inoltre dare idonea garanzia} {cc:1002 Dalla prestazione della garanzia sono dispensati i genitori}
+> Se ci sono mobili di valore, fotografali: a fine usufrutto evita ogni lite.
+? atto con l'usufrutto; elenco dei beni; foto
+~ l'usufruttuario deve fare l'inventario della casa? | mia zia ha l'usufrutto dei mobili e dei quadri: come mi tutelo? | garanzia dell'usufruttuario | chi paga l'inventario nell'usufrutto? | la vedova usufruttuaria non vuole fare l'elenco dei beni | usufrutto di soldi in banca: che garanzie ho? | dispensa dall'inventario nell'atto | che succede se l'usufruttuario non dà la cauzione? | alla fine dell'usufrutto mancano dei mobili | consegna dei beni all'usufruttuario
+
+@ ar_abitazione_non_affittare | proprietà | affittare la casa quando si ha solo il diritto di abitazione
++ Chi ha solo il diritto di abitazione può viverci con la famiglia, ma non può affittare né cedere. {cc:1022 può abitarla limitatamente ai bisogni suoi e della sua famiglia} {cc:1024 I diritti di uso e di abitazione non si possono cedere o dare in locazione}
++ L'usufrutto invece permette di affittare. {cc:981 L'usufruttuario ha diritto di godere della cosa}
+> Se la casa non ti serve più, accordati con il proprietario: potete affittarla insieme o venderla.
+? atto o testamento; chi è proprietario; chi vive in casa
+~ ho il diritto di abitazione sulla casa di mio marito: posso affittarla? | la vedova ha dato in affitto la casa dove aveva l'abitazione | posso affittare una stanza se ho il diritto di abitazione? | differenza fra usufrutto e diritto di abitazione | la suocera con diritto di abitazione è andata in casa di riposo | cedere il diritto di abitazione | chi può vivere con chi ha il diritto di abitazione? | l'abitazione è pignorabile dai miei creditori? | la badante può vivere in casa con il titolare del diritto di abitazione?
+
+@ ar_passaggio_quanto_pagare | proprietà | quanto si paga per il passaggio obbligato
++ Chi ha il terreno chiuso ottiene il passaggio, pagando un'indennità proporzionata al danno. {cc:1051 ha diritto di ottenere il passaggio sul fondo vicino} {cc:1053 è dovuta un'indennità proporzionata al danno cagionato dal passaggio}
++ Non paga niente chi ha comprato o diviso un terreno rimasto chiuso proprio per quell'atto: il passaggio glielo dà chi ha venduto. {cc:1054 ha diritto di ottenere dall'altro contraente il passaggio senza alcuna indennità}
+> Il passaggio si fa dove è più breve e dà meno danno: porta una pianta con le strade possibili.
+? pianta; atto di acquisto; strade vicine
+~ il mio terreno non ha uscita sulla strada, quanto devo pagare per passare? | ho comprato un campo chiuso da tutti i lati | indennità per la servitù di passaggio coattivo | dopo la divisione fra fratelli il mio pezzo è rimasto senza strada | chi mi ha venduto il terreno deve farmi passare gratis? | fondo intercluso e indennità | il vicino mi chiede diecimila euro per farmi passare | passaggio con il trattore su terreno altrui: si paga? | come si calcola l'indennità di passaggio? | il passaggio forzato da che parte si fa?
+
+@ ar_passaggio_usucapito | proprietà | passaggio usato da più di vent'anni
++ Il diritto di passare si può usucapire in vent'anni, ma solo se ci sono opere visibili fatte per il passaggio, come una strada o un cancello. {cc:1061 Le servitù non apparenti non possono acquistarsi per usucapione} {cc:1061 quando non si hanno opere visibili e permanenti destinate al loro esercizio} {cc:1158 possesso continuato per venti anni}
++ Se si passava solo per cortesia del proprietario, non si acquista niente. {cc:1144 Gli atti compiuti con l'altrui tolleranza non possono servire di fondamento all'acquisto del possesso}
+> Cerca vecchie foto aeree: mostrano la strada e l'anno.
+? foto vecchie; testimoni; opere sul terreno
+~ passiamo su quella stradina da trent'anni, ora il proprietario l'ha chiusa | usucapione della servitù di passaggio | passo sul prato del vicino da sempre, è diventato un diritto? | servitù non apparente e usucapione | i miei nonni passavano già di lì | il vicino dice che mi faceva passare per gentilezza | serve una strada visibile per usucapire il passaggio? | come provo che usavo il passaggio da vent'anni? | il sentiero battuto basta come opera visibile? | mi hanno chiuso l'accesso che uso dal 1990
+
+@ ar_servitu_stesso_padrone | proprietà | servitù nata quando i terreni erano dello stesso padrone
++ Se due terreni erano dello stesso proprietario e lui ha lasciato segni visibili di un passaggio o di un tubo, dopo la divisione la servitù resta anche se l'atto non ne parla. {cc:1062 che due fondi, attualmente divisi, sono stati posseduti dallo stesso proprietario} {cc:1062 ha posto o lasciato le cose nello stato dal quale risulta la servitù}
++ Si può provare con ogni mezzo, anche con testimoni. {cc:1062 mediante qualunque genere di prova}
+> Leggi bene l'atto di vendita o divisione: se esclude la servitù, questa regola non vale.
+? atto di divisione o vendita; foto; testimoni
+~ mio nonno passava da lì prima di dividere il terreno fra i figli | destinazione del padre di famiglia | le due case erano dello stesso proprietario e il tubo passa da me | nell'atto non c'è la servitù ma la strada c'è sempre stata | ho comprato una casa con lo scarico che passa sotto il vicino | servitù dopo la vendita di una parte del fondo | come si prova la destinazione del padre di famiglia? | il vicino vuole togliere le finestre che c'erano prima della divisione | la fossa biologica è rimasta sul terreno di mio fratello | prima era un'unica proprietà, adesso mi negano il passaggio
+
+@ ar_servitu_persa | proprietà | servitù non usata da molti anni
++ La servitù si perde se non si usa per venti anni. {cc:1073 La servitù si estingue per prescrizione quando non se ne usa per venti anni}
++ Non si perde solo perché ora non serve, se i venti anni non sono passati. {cc:1074 non fanno estinguere la servitù, se non è decorso il termine}
++ Usarla meno di quanto permesso la conserva tutta. {cc:1075 si conserva per intero}
+> Chi vuole liberarsi del peso deve provare che nessuno è passato: foto, testimoni, vegetazione.
+? titolo della servitù; ultimo uso; testimoni
+~ nessuno passa da lì da trent'anni, la servitù c'è ancora? | estinzione della servitù per non uso | il vicino ora ha un'altra strada, può ancora passare da me? | come cancello una servitù vecchia? | la servitù di acquedotto mai usata | prescrizione della servitù di passaggio | passo di lì una volta all'anno: perdo il diritto? | nel rogito c'è una servitù ma non è mai stata usata | servitù inutile: si può togliere? | da quando partono i vent'anni di non uso?
+
+@ ar_servitu_spese | proprietà | chi paga la strada su cui si passa
++ I lavori per mantenere il passaggio li paga chi passa, salvo che l'atto dica altro. {cc:1069 Egli deve fare le opere a sue spese, salvo che sia diversamente stabilito dal titolo o dalla legge}
++ Se la strada serve anche al proprietario, la spesa si divide secondo il vantaggio. {cc:1069 Se però le opere giovano anche al fondo servente, le spese sono sostenute in proporzione dei}
+> Prima di asfaltare mettetevi d'accordo per iscritto sulle quote.
+? titolo della servitù; preventivo; chi usa la strada
+~ la stradina dove passo è piena di buche, chi la sistema? | spese di manutenzione della servitù di passaggio | il vicino passa e non paga la ghiaia | siamo in tre a usare la strada privata: come si divide la spesa? | chi paga il cancello e l'illuminazione sulla strada con servitù? | asfaltare una strada gravata da servitù | il proprietario del terreno deve riparare la strada dove passano gli altri? | opere necessarie per conservare la servitù | posso fare lavori sul terreno del vicino per passare? | il fondo servente deve contribuire alle spese?
+
+@ ar_uso_cosa_comune | comunione | usare da solo una parte in comune
++ Ognuno può usare la cosa comune, ma senza cambiarne l'uso e senza impedire agli altri di fare lo stesso. {cc:1102 Ciascun partecipante può servirsi della cosa comune, purché non ne alteri la destinazione e non impedisca agli altri partecipanti di farne parimenti uso}
++ Può fare a sue spese piccole modifiche per usarla meglio. {cc:1102 può apportare a proprie spese le modificazioni necessarie per il miglior godimento della cosa}
+> Un uso anche solo più intenso è ammesso: vietato è togliere lo spazio agli altri.
+? che cosa è comune; uso degli altri; foto
+~ mia sorella usa da sola la casa che abbiamo in comune | un condomino ha messo il gazebo nel cortile comune | posso mettere il condizionatore sulla facciata del palazzo? | uso più intenso della cosa comune | il comproprietario ha chiuso con una catena il posto auto di tutti | parti comuni: posso aprire una porta sul pianerottolo? | pari uso della cosa comune: che cosa significa? | mio fratello non mi fa entrare nella casa al mare di tutti e due | indennità per l'uso esclusivo del bene comune | un condomino usa il sottotetto comune come ripostiglio
+
+@ ar_vendere_quota_casa | comunione | vendere la propria parte di una casa in comune
++ Ognuno può vendere la sua quota senza il permesso degli altri. {cc:1103 Ciascun partecipante può disporre del suo diritto e cedere ad altri il godimento della cosa nei limiti della sua quota}
++ Se la casa viene da un'eredità non ancora divisa, gli altri eredi hanno la precedenza e due mesi per decidere. {cc:732 deve notificare la proposta di alienazione, indicandone il prezzo, agli altri coeredi} {cc:732 nel termine di due mesi}
+> La sola quota vale poco sul mercato: spesso conviene proporre agli altri di comprarla o di vendere tutto insieme.
+? atto di proprietà; quote; origine del bene
+~ ho metà casa, posso vendere solo la mia metà? | il mio ex vuole vendere la sua quota a un estraneo | vendita della quota indivisa: serve il consenso? | la mia parte di terreno la posso regalare? | gli altri comproprietari hanno la prelazione? | comprare metà di un appartamento conviene? | ho un terzo della casa e voglio uscirne | il comproprietario ha venduto la quota senza dirmelo | posso ipotecare solo la mia parte? | vendere la quota della casa coniugale dopo la separazione
+
+@ ar_comunione_decidere | comunione | come decidono i comproprietari
++ Per la gestione normale decide la maggioranza calcolata sul valore delle quote, e tutti devono essere avvisati prima. {cc:1105 le deliberazioni della maggioranza dei partecipanti, calcolata secondo il valore delle loro quote, sono obbligatorie per la minoranza dissenziente} {cc:1105 tutti i partecipanti siano stati preventivamente inf}
++ Per le novità servono i due terzi del valore; per vendere serve il sì di tutti. {cc:1108 almeno due terzi del valore complessivo della cosa comune} {cc:1108 È necessario il consenso di tutti i partecipanti per gli atti di alienazione}
++ Se non si decide niente, ognuno può rivolgersi al giudice. {cc:1105 ciascun partecipante può ricorrere all'autorità}
+> Convoca gli altri per iscritto e metti a verbale la decisione, anche se siete solo in due.
+? quote; proposta; comunicazioni agli altri
+~ siamo quattro fratelli proprietari e uno non è d'accordo sull'affitto | per affittare la casa in comune serve il sì di tutti? | maggioranze nella comunione ordinaria | un comproprietario ha affittato senza chiedermi niente | siamo al cinquanta per cento e non decidiamo nulla | ricorso al giudice per l'amministrazione della cosa comune | per vendere la casa in comune basta la maggioranza? | come impugno la decisione degli altri comproprietari? | nominare un amministratore della cosa comune | rifare il tetto della casa di famiglia: chi decide?
+
+@ ar_spese_anticipate_comune | comunione | rimborso delle spese pagate per la casa in comune
++ Chi paga spese necessarie per conservare il bene, quando gli altri non se ne occupano, ha diritto al rimborso. {cc:1110 in caso di trascuranza degli altri partecipanti o dell'amministratore, ha sostenuto spese necessarie per la conservazione della cosa comune, ha diritto al rimborso}
++ Non valgono i lavori solo utili o di abbellimento. {cc:1110 spese necessarie per la conservazione della cosa comune}
+> Prima di spendere avvisa gli altri per iscritto e dà loro qualche giorno: la prova della trascuratezza è tua.
+? avvisi agli altri; fatture; quote
+~ ho pagato io tutto il tetto della casa che ho con mio fratello | gli altri proprietari non mi ridanno la loro parte di spese | rimborso delle spese per la cosa comune | ho rifatto la caldaia della casa in comune, mi rimborsano? | spese necessarie anticipate da un comproprietario | la casa ereditata cadeva a pezzi e ho pagato solo io | mia cognata non paga l'IMU e i lavori della casa comune | posso chiedere la metà dei lavori fatti senza avvisare? | trascuratezza degli altri comunisti: che cosa si prova? | ho imbiancato la casa comune, mi devono qualcosa?
+
+@ ar_casa_non_divisibile | comunione | casa in comune che non si può dividere
++ Ognuno può sempre chiedere di uscire dalla comunione. {cc:1111 Ciascuno dei partecipanti può sempre domandare lo scioglimento della comunione}
++ Se la casa non si divide in modo comodo, va intera a chi la chiede e ha la quota più grande, che paga gli altri. {cc:720 essi devono preferibilmente essere compresi per intero, con addebito dell'eccedenza, nella porzione di uno dei coeredi aventi diritto alla quota maggiore} {cc:1116 si applicano le norme sulla divisione dell'eredità}
++ Se nessuno la vuole, si vende all'asta. {cc:720 si fa luogo alla vendita all'incanto}
+> L'asta fa perdere valore: prima provate la mediazione, che qui è obbligatoria.
+? quote; valore della casa; chi la vuole
+~ la casa è di tre fratelli e nessuno compra la parte degli altri | immobile non comodamente divisibile: che succede? | voglio uscire dalla comproprietà dell'appartamento | chiedo l'assegnazione della casa pagando il conguaglio | il giudice può mandare all'asta la casa di famiglia? | giudizio di divisione di un appartamento | il mio ex non vuole vendere la casa cointestata | due comproprietari vogliono tutti e due la casa | si può rinviare la divisione se danneggia gli altri? | patto di non dividere per dieci anni
+
+@ ar_rinuncia_parti_comuni | condominio | non pagare rinunciando a una parte comune
++ Un condomino non può rinunciare alle parti comuni né evitare così le spese per conservarle. {cc:1118 Il condomino non può rinunziare al suo diritto sulle parti comuni} {cc:1118 non può sottrarsi all'obbligo di contribuire alle spese per la conservazione delle parti comuni}
++ Diverso è per le opere nuove molto costose o di lusso usabili a parte: chi non le vuole non paga. {cc:1121 i condomini che non intendono trarne vantaggio sono esonerati da qualsiasi contributo nella spesa}
+> Le parti comuni non si possono nemmeno dividere senza il sì di tutti.
+? verbale; tipo di spesa; millesimi
+~ non uso il giardino condominiale, devo pagarlo lo stesso? | posso rinunciare all'ascensore e non pagare? | abito al piano terra e non voglio pagare le scale | la piscina del condominio non mi interessa, devo pagare? | rinuncia alle parti comuni del condominio | innovazione voluttuaria: chi non vuole partecipare | hanno deciso di fare la palestra condominiale, io non la voglio | non uso il parcheggio comune: spese | chi non usa un impianto comune paga? | esonero dalle spese per opere di lusso
+
+@ ar_solaio_fra_piani | condominio | spese del soffitto fra due appartamenti
++ Il solaio fra due piani si paga a metà fra i due proprietari. {cc:1125 sono sostenute in parti eguali dai proprietari dei due piani l'uno all'altro sovrastanti}
++ Il pavimento lo paga chi sta sopra; intonaco e tinta del soffitto chi sta sotto. {cc:1125 restando a carico del proprietario del piano superiore la copertura del pavimento e a carico del proprietario del piano inferiore l'intonaco, la tinta e la decorazione del soffi}
+> Se il danno viene da una perdita, paga chi l'ha causata: è un'altra cosa.
+? causa del danno; preventivo; relazione del tecnico
+~ il soffitto del mio salotto cade: chi paga? | spese di rifacimento del solaio interpiano | il vicino di sopra non vuole pagare metà del solaio | le travi fra il mio piano e quello sotto sono marce | intonaco del soffitto crollato: tocca a me? | ripartizione delle spese dei soffitti e delle volte | il condominio deve pagare il solaio fra due appartamenti? | devo rinforzare il pavimento, il vicino di sotto partecipa? | volta della cantina sotto il mio appartamento: spese | sfondellamento del soffitto e spese fra i piani
+
+@ ar_amministratore_in_causa | condominio | causa fatta o ricevuta dall'amministratore
++ L'amministratore rappresenta il condominio in causa, contro condomini ed estranei. {cc:1131 può agire in giudizio sia contro i condomini sia contro i terzi} {cc:1131 Può essere convenuto in giudizio per qualunque azione concernente le parti comuni}
++ Se la causa va oltre i suoi compiti deve avvisare subito l'assemblea; se non lo fa può essere revocato e deve i danni. {cc:1131 è tenuto a darne senza indugio notizia all'assemblea} {cc:1131 può essere revocato ed è tenuto al risarcimento dei danni}
+> Per riscuotere le spese non gli serve una delibera; per molte altre cause sì: chiedi il verbale.
+? atto ricevuto; delibera; oggetto della causa
+~ l'amministratore ha fatto causa senza chiedere all'assemblea | a chi si notifica un atto contro il condominio? | l'amministratore può nominare l'avvocato da solo? | legittimazione dell'amministratore di condominio in giudizio | è arrivata una citazione al condominio e nessuno ce l'ha detto | serve la delibera per fare opposizione a un decreto ingiuntivo? | ratifica dell'assemblea per la causa | l'amministratore può fare appello senza autorizzazione? | il condominio è stato citato per danni: chi decide? | l'amministratore ci ha fatto perdere la causa per silenzio
+
+@ ar_decisione_amministratore | condominio | contestare una decisione dell'amministratore
++ Le decisioni prese nei suoi poteri valgono per tutti. {cc:1133 sono obbligatori per i condomini}
++ Si può ricorrere all'assemblea, oppure al giudice. {cc:1133 è ammesso ricorso all'assemblea, senza pregiudizio del ricorso all'autorità giudiziaria}
+> Scrivi all'amministratore chiedendo di mettere il punto all'ordine del giorno: è la via più rapida.
+? decisione scritta; regolamento; tuoi motivi
+~ l'amministratore ha vietato di parcheggiare le bici: può farlo? | l'amministratore ha scelto la ditta senza chiedere a nessuno | come contesto un provvedimento dell'amministratore? | l'amministratore mi ha dato una multa di condominio | ricorso all'assemblea contro l'amministratore | l'amministratore ha fatto togliere le mie piante dal pianerottolo | può spegnere il riscaldamento prima della data? | ordine dell'amministratore che ritengo illegittimo | l'amministratore non risponde e decide da solo | entro quando contesto una decisione dell'amministratore?
+
+@ ar_usucapione_cortesia | possesso | usucapione quando il proprietario lasciava fare
++ Se il proprietario permetteva l'uso per cortesia o parentela, non c'è usucapione. {cc:1144 Gli atti compiuti con l'altrui tolleranza non possono servire di fondamento all'acquisto del possesso}
++ Chi ha avuto le chiavi in prestito o in affitto deve prima opporsi apertamente al proprietario; da lì partono i vent'anni. {cc:1141 non può acquistare il possesso finchè il titolo non venga a essere mutato} {cc:1158 possesso continuato per venti anni}
+> Se fai usare la casa a un parente, scrivi due righe firmate: evitano una causa fra vent'anni.
+? come è iniziato l'uso; accordi; tasse pagate
+~ mio cognato vive nella mia casa da venticinque anni gratis: può usucapirla? | l'inquilino può usucapire l'appartamento? | tolleranza del proprietario e usucapione | ho lasciato il campo a un amico, adesso dice che è suo | comodato e usucapione | il figlio che vive nella casa dei genitori la può usucapire? | interversione del possesso: che cosa significa? | ho prestato il garage e non me lo ridà più | il custode può diventare proprietario per usucapione? | facevo coltivare la terra a un parente
+
+@ ar_usucapione_erede | possesso | sommare gli anni del padre per l'usucapione
++ Gli anni di chi è morto si sommano da soli a quelli dell'erede. {cc:1146 Il possesso continua nell'erede con effetto dall'apertura della successione}
++ Chi ha comprato o ricevuto in dono può sommare gli anni di chi c'era prima. {cc:1146 Il successore a titolo particolare può unire al proprio possesso quello del suo autore}
+> Serve un atto valido che passi il possesso da uno all'altro: le parole non bastano.
+? anni di ciascuno; atto; testimoni
+~ mio padre coltivava quel campo da quindici anni, io da altri otto | si sommano gli anni di possesso? | accessione nel possesso | ho comprato da uno che non aveva il titolo ma ci stava da dieci anni | successione nel possesso dell'erede | il nonno e poi mio padre usavano quel magazzino | posso unire il mio possesso a quello del venditore? | l'erede continua l'usucapione? | da quando conto i vent'anni se ho ereditato? | il terreno lo teneva mia zia e poi l'ha dato a me a voce
+
+@ ar_usucapione_dieci_anni | possesso | usucapione in dieci anni
++ Bastano dieci anni se si è comprato in buona fede da chi non era il proprietario, con un atto valido e trascritto. {cc:1159 Colui che acquista in buona fede da chi non è proprietario un immobile} {cc:1159 col decorso di dieci anni dalla data della trascrizione}
++ Per i terreni con casa nei comuni di montagna ne servono quindici, o cinque con un atto così. {cc:1159bis in virtù del possesso continuato per quindici anni} {cc:1159bis col decorso di cinque anni dalla data di trascrizione}
+> I dieci anni partono dalla trascrizione, non dal rogito.
+? atto trascritto; data; buona fede
+~ ho comprato una casa da uno che non era il vero proprietario | usucapione abbreviata: requisiti | dopo dodici anni è spuntato un altro proprietario | usucapione decennale con titolo trascritto | quanto tempo serve per usucapire un terreno in montagna? | ho il rogito trascritto ma il venditore non poteva vendere | piccola proprietà rurale e usucapione | usucapione speciale di quindici anni | da quando decorrono i dieci anni? | il notaio ha sbagliato particella e sono passati undici anni
+
+@ ar_usucapione_cose | possesso | usucapione di auto, quadri e altre cose
++ Le cose mobili si usucapiscono in dieci anni se si era in buona fede, in venti se no. {cc:1161 possesso continuato per dieci anni, qualora il possesso sia stato acquistato in buona fede} {cc:1161 Se il possessore è di mala fede, l'usucapione si compie con il decorso di venti anni}
++ Per auto e barche registrate bastano tre anni con buona fede e atto trascritto, altrimenti dieci. {cc:1162 col decorso di tre anni dalla data della trascrizione} {cc:1162 dieci anni}
+> Se hai comprato la cosa in buona fede con un atto adatto, spesso sei già proprietario dal primo giorno.
+? come hai avuto la cosa; da quando; documenti
+~ ho in casa un quadro lasciato da un amico quindici anni fa: è mio? | usucapione di beni mobili | l'auto è intestata a un altro ma la uso da dodici anni | moto storica in garage da vent'anni senza documenti | dopo quanti anni una cosa prestata diventa mia? | usucapione di beni mobili registrati | ho una barca senza passaggio di proprietà | gli eredi chiedono indietro i gioielli che tengo da trent'anni | la vecchia Vespa trovata in cantina la posso intestare? | si può usucapire un'opera d'arte rubata?
+
+@ ar_usucapione_fermare | possesso | come fermare un'usucapione
++ Per fermarla serve una causa o la perdita vera del possesso per oltre un anno. {cc:1167 quando il possessore è stato privato del possesso per oltre un anno} {cc:1165 cause di sospensione e d'interruzione}
++ Anche il riconoscimento del tuo diritto da parte di chi occupa la interrompe. {cc:2944 è interrotta dal riconoscimento del diritto}
++ Una lettera di diffida non basta. {cc:1165 in quanto applicabili, rispetto all'usucapione}
+> Non aspettare: fai riconoscere per iscritto che la casa è tua, oppure inizia la causa prima dei vent'anni.
+? da quando occupa; lettere mandate; riconoscimenti scritti
+~ uno occupa il mio terreno da diciotto anni, come lo fermo? | la raccomandata interrompe l'usucapione? | interruzione dell'usucapione | ho mandato una diffida a chi usa la mia terra: basta? | mancano due anni ai venti, che faccio? | come evito che mi usucapiscano la casa? | l'atto di citazione interrompe l'usucapione? | chi occupa ha firmato che la casa è mia | pagare l'IMU impedisce l'usucapione? | ho ripreso il campo per qualche mese e poi è tornato
+
+@ ar_restituire_affitti_presi | possesso | affitti e frutti presi da chi non era proprietario
++ Chi era in buona fede tiene i frutti e gli affitti fino al giorno della causa. {cc:1148 Il possessore di buona fede fa suoi i frutti naturali separati fino al giorno della domanda giudiziale}
++ Da quel giorno deve restituire quelli presi e quelli che avrebbe potuto prendere. {cc:1148 risponde verso il rivendicante dei frutti percepiti dopo la domanda giudiziale}
++ La buona fede si presume. {cc:1147 La buona fede è presunta}
+> Per far partire la restituzione conta la causa: ogni mese di attesa è un affitto perso.
+? contratti di affitto; data della causa; prove della mala fede
+~ ha incassato per anni l'affitto della mia casa | restituzione dei frutti civili dal possessore | mio zio ha affittato un terreno che era mio | deve ridarmi i canoni presi prima della causa? | possessore di buona fede e frutti percepiti | ho raccolto le olive su un terreno che pensavo mio | frutti dopo la domanda giudiziale | l'erede apparente ha preso gli affitti | da quando devo restituire i soldi dell'affitto? | come si prova che era in mala fede?

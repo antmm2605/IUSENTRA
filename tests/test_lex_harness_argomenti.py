@@ -56,7 +56,7 @@ def test_ogni_argomento_si_apre_scelto_o_chiesto_per_nome():
 @pytest.mark.parametrize(("domanda", "regola"), [
     ("Che cos'è palestra, scuola o negozio chiuso con l'abbonamento già pagato?", "ar_palestra_chiusa"),
     ("Mi serve (strumento: sigilli rotti o tolti)", "ar_violazione_sigilli"),
-    ("Parlami di divorzio o matrimonio fatto all'estero", "ar_divorzio_estero"),
+    ("Parlami di divorzio fatto all'estero", "ar_divorzio_estero"),
 ])
 def test_la_risposta_e_quella_dell_argomento_con_le_norme(domanda, regola):
     risposta = rispondi(domanda)

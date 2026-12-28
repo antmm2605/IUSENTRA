@@ -1,0 +1,277 @@
+# Penale: punti precisi (27/12/2026). Norme rilette parola per parola. Le multe scritte ancora in lire non si citano.
+@ ar_legge_cambiata_dopo | penale | legge penale cambiata dopo il fatto
++ Nessuno è punito per un fatto che non era reato quando l'ha commesso, o che oggi non lo è più. {cp:2 Nessuno può essere punito per un fatto che, secondo la legge del tempo in cui fu commesso, non costituiva reato} {cp:2 Nessuno può essere punito per un fatto che, secondo una legge posteriore, non costituisce reato}
++ Se la legge è solo cambiata si usa quella più favorevole, finché non c'è una sentenza definitiva. {cp:2 si applica quella le cui disposizioni sono più favorevoli al reo}
+> Se il reato è stato cancellato dopo la condanna, si può chiedere di cancellarne anche gli effetti.
+? data del fatto; stato del processo
+~ hanno aumentato la pena dopo che ho commesso il fatto | il reato per cui sono stato condannato non esiste più | si applica la legge vecchia o quella nuova? | legge penale più favorevole | sono imputato per un reato abolito | la nuova legge mi punisce per cose di due anni fa? | abolizione del reato e condanna definitiva | è uscita una legge che dimezza la pena: vale per me? | ingiuria: ero stato condannato prima che la togliessero | retroattività della legge penale
+
+@ ar_non_sapevo_fosse_reato | penale | non sapere che una cosa è reato
++ Non sapere che un fatto è vietato di regola non è una scusa. {cp:5 Nessuno può invocare a propria scusa l'ignoranza della legge penale}
++ Fa eccezione chi non poteva proprio saperlo, come ha detto la Corte costituzionale. {cp:5 con sentenza 23-24 marzo 1988, n. 364}
++ È diverso se ti sei sbagliato sui fatti: quello esclude il reato, salvo che ci sia una colpa. {cp:47 L'errore sul fatto che costituisce il reato esclude la punibilità dell'agente}
+> Conserva le risposte scritte degli uffici: provano che eri in buona fede.
+? fatto; informazioni ricevute
+~ non sapevo che fosse vietato e mi hanno denunciato | sono straniero e nel mio paese è permesso | ignoranza della legge penale | il comune mi aveva detto che si poteva fare | ho portato via una borsa credendo fosse la mia | errore sul fatto e punibilità | mi hanno dato un pacco da portare e dentro c'era droga | posso difendermi dicendo che non lo sapevo? | il commercialista mi aveva assicurato che era legale | ho preso l'ombrello di un altro per sbaglio
+
+@ ar_interdetto_uffici | penale | interdizione dai pubblici uffici
++ Chi è interdetto non può votare, essere eletto o avere un impiego pubblico. {cp:28 del diritto di elettorato o di eleggibilità in qualsiasi comizio elettorale} {cp:28 di ogni pubblico u}
++ È per sempre dopo una condanna ad almeno cinque anni, per cinque anni dopo una condanna ad almeno tre. {cp:29 per un tempo non inferiore a cinque anni} {cp:29 per un tempo non inferiore a tre anni}
+> La riabilitazione la fa finire.
+? sentenza; durata della pena
+~ sono stato condannato: posso ancora votare? | perdo il lavoro in comune dopo la condanna? | interdizione dai pubblici uffici | condanna a quattro anni e concorso pubblico | l'interdizione perpetua si può togliere? | un condannato può candidarsi a sindaco? | quanto dura l'interdizione dai pubblici uffici? | pene accessorie dopo la condanna | mi hanno tolto la tessera elettorale | il patteggiamento porta l'interdizione?
+
+@ ar_reato_di_malato | penale | reato commesso da una persona malata di mente
++ Chi in quel momento non era capace di capire per una malattia non è punito. {cp:88 Non è imputabile chi, nel momento in cui ha commesso il fatto, era, per infermità, in tale stato di mente da escludere la capacità d'intendere o di volere}
++ Se la capacità era solo molto ridotta, la pena è più bassa. {cp:89 ma la pena è diminuita}
++ Se è pericoloso può essere curato in una struttura per decisione del giudice. {cp:202 soltanto alle persone socialmente pericolose}
+> Serve una perizia: porta subito tutte le cartelle cliniche.
+? cartelle cliniche; terapie; atto ricevuto
+~ mio figlio schizofrenico ha aggredito un passante | vizio di mente e processo penale | mio marito era in crisi psichiatrica quando ha dato fuoco alla casa | che succede a un malato di mente che commette un reato? | seminfermità mentale | la depressione può ridurre la pena? | perizia psichiatrica nel processo penale | mio fratello bipolare è stato arrestato | misura di sicurezza in una REMS | chi lo ha ucciso è stato dichiarato incapace
+
+@ ar_reato_da_ubriaco | penale | reato commesso da ubriaco o drogato
++ Essere ubriachi non è una scusa e non fa diminuire la pena. {cp:92 non esclude né diminuisce la imputabilità}
++ Se uno beve apposta per commettere il reato, la pena aumenta. {cp:92 Se l'ubriachezza era preordinata al fine di commettere il reato, o di prepararsi una scusa, la pena è aumentata}
++ Vale diverso solo per chi è malato per un abuso cronico. {cp:95 cronica intossicazione prodotta da alcool ovvero da sostanze stupefacenti}
+> Un percorso di cura cominciato subito aiuta sulla pena.
+? fatto; certificati del SerD
+~ avevo bevuto e ho picchiato una persona | ero ubriaco e non ricordo niente, mi puniscono lo stesso? | ubriachezza e imputabilità | sotto effetto di cocaina ha rapinato un negozio | chi beve ha la pena più bassa? | mio marito dice che era ubriaco quando mi ha minacciata | reato commesso sotto l'effetto di droghe | alcolismo cronico e processo | qualcuno mi ha messo qualcosa nel bicchiere e ho fatto danni | ha rotto tutto al bar da ubriaco
+
+@ ar_ho_fatto_poco | penale | aver avuto una piccola parte in un reato
++ Chi aiuta risponde dello stesso reato, ma se il suo contributo è stato minimo il giudice può abbassare la pena. {cp:114 abbia avuto minima importanza nella preparazione o nell'esecuzione del reato, può diminuire la pena}
++ Si risponde anche del reato diverso fatto dagli altri, se era prevedibile, con pena più bassa se è più grave di quello voluto. {cp:116 anche questi ne risponde, se l'evento è conseguenza della sua azione od omissione} {cp:116 la pena è diminuita riguardo a chi volle il reato meno grave}
+> Essere soltanto presenti, senza aiutare né incoraggiare, non è reato.
+? che cosa hai fatto; che cosa sapevi
+~ ho solo guidato la macchina mentre loro rubavano | facevo il palo e uno di loro ha sparato | ero con gli amici che hanno picchiato un ragazzo ma non l'ho toccato | contributo minimo nel reato | gli ho prestato la macchina e ci ha fatto una rapina | ero presente ma non ho fatto niente: rischio? | concorso anomalo | doveva essere un furto ed è diventata una rapina | mi accusano insieme a mio cugino e io non c'entro quasi nulla | attenuante per chi ha avuto una parte piccola
+
+@ ar_querela_di_uno | penale | querela fatta da uno solo o contro uno solo
++ Se le vittime sono tante basta la querela di una. {cp:122 è punibile anche se la querela è proposta da una soltanto di esse}
++ Se i colpevoli sono tanti, la querela contro uno vale per tutti. {cp:123 La querela si estende di diritto a tutti coloro che hanno commesso il reato}
++ Per chiudere il processo devono ritirarla tutti quelli che l'hanno fatta. {cp:154 il reato non si estingue se non interviene la remissione di tutti i querelanti}
+> Non puoi scegliere di querelare solo uno del gruppo.
+? querela; nomi; chi vuole ritirarla
+~ siamo stati truffati in dieci: dobbiamo querelare tutti? | voglio denunciare solo uno dei due che mi hanno picchiato | mio fratello ha ritirato la querela e io no | querela di una sola delle persone offese | la querela contro uno vale anche per i complici? | uno dei condomini può querelare per tutti? | estensione della querela | se io ritiro ma l'altra vittima no che succede? | posso perdonare solo mio cugino e non gli altri? | hanno offeso tutta la famiglia: chi fa la querela?
+
+@ ar_imputato_morto | penale | morte dell'imputato o di chi aveva querelato
++ Se l'imputato muore prima della condanna definitiva, il processo penale finisce. {cp:150 La morte del reo, avvenuta prima della condanna, estingue il reato}
++ Se muore chi aveva già querelato, il processo continua. {cp:126 Se la querela è stata già proposta, la morte della persona offesa non estingue il reato}
++ I danni si possono chiedere agli eredi, in sede civile. {cp:185 obbliga al risarcimento il colpevole e le persone che, a norma delle leggi civili, debbono rispondere per il fatto di lui}
+> Verifica se gli eredi hanno accettato: con la rinuncia non pagano.
+? certificato di morte; stato del processo; eredi
+~ l'uomo che mi ha investito è morto prima del processo | mio padre è morto mentre era sotto processo | chi mi ha truffato è morto: a chi chiedo i soldi? | mia madre aveva fatto querela ed è morta | morte del reo ed estinzione del reato | la vittima è morta per altre cause: il processo va avanti? | gli eredi del colpevole devono risarcire? | possiamo far riconoscere innocente nostro padre morto? | se muore l'imputato la multa la pagano i figli? | morte della persona offesa prima della querela
+
+@ ar_carcere_rinviato | penale | rimandare il carcere per malattia o per un figlio piccolo
++ Il giudice può rimandare la pena per una malattia fisica grave, o per una donna incinta o con un figlio piccolo. {cp:147 contro chi si trova in condizioni di grave infermità fisica} {cp:147 nei confronti di donna incinta o di madre di prole di età inferiore a un anno}
++ Deve rimandarla per chi ha l'AIDS conclamato o una malattia che non risponde più alle cure. {cp:146 affetta da AIDS conclamata o da grave deficienza immunitaria}
+> In alternativa si può chiedere la detenzione domiciliare al tribunale di sorveglianza.
+? cartella clinica; ordine di carcerazione; età del figlio
+~ mio padre deve andare in carcere ma ha un tumore | sono incinta e ho una condanna definitiva | rinvio dell'esecuzione della pena | mia sorella ha un neonato e deve scontare un anno | si può evitare il carcere per motivi di salute? | mio marito in carcere sta male e non lo curano | differimento della pena per grave infermità | un malato terminale resta in prigione? | come si chiede di rimandare l'ingresso in carcere? | madre detenuta con un bambino di sei mesi
+
+@ ar_querelante_assente | penale | chi ha querelato non si presenta in udienza
++ Se chi ha querelato è chiamato come testimone e non viene senza un buon motivo, la querela si considera ritirata. {cp:152 quando il querelante, senza giustificato motivo, non compare all'udienza alla quale è stato citato in qualità di testimone}
++ Il processo allora finisce, se il reato è a querela e l'imputato non si oppone. {cp:152 la remissione estingue il reato} {cp:155 La remissione non produce effetto, se il querelato l'ha espressamente o tacitamente ricusata}
+> Se non puoi andare, avvisa il giudice prima, con un certificato.
+? citazione; motivo dell'assenza; certificato
+~ ho fatto querela ma non sono andato all'udienza | la querelante non si è presentata: vinco io? | remissione tacita della querela | mi sono dimenticata l'udienza del processo contro chi mi ha picchiata | se non vado a testimoniare si chiude il processo? | ero malato il giorno dell'udienza e avevo fatto la querela | il querelato può rifiutare il ritiro della querela? | chi mi ha denunciato non viene mai in tribunale | la mia querela è decaduta perché ero all'estero | assenza ingiustificata del querelante
+
+@ ar_condizionale_persa | penale | perdere la sospensione condizionale
++ Si perde se entro cinque anni, o due per i reati minori, si commette un altro delitto o una contravvenzione dello stesso tipo, puniti con il carcere, o non si rispettano gli obblighi. {cp:163 rimanga sospesa per il termine di cinque anni se la condanna è per delitto e di due anni se la condanna è per contravvenzione} {cp:168 commetta un delitto ovvero una contravvenzione della stessa indole, per cui venga inflitta una pena detentiva, o non adempia agli obblighi impostigli}
++ Può dipendere dal pagamento del risarcimento alla vittima. {cp:165 può essere subordinata all'adempimento dell'obbligo delle restituzioni, al pagamento della somma liquidata a titolo di risarcimento del danno}
++ Se tutto va bene il reato si estingue. {cp:167 il reato è estinto}
+> Se non riesci a pagare, chiedi prima della scadenza una proroga con i documenti dei tuoi redditi.
+? sentenza; obblighi; date
+~ ho la condizionale e mi hanno fermato di nuovo | se non pago il risarcimento perdo la condizionale? | revoca della sospensione condizionale | sono passati cinque anni dalla condanna sospesa: che succede? | pena sospesa e nuovo reato | con la pena sospesa posso andare in carcere? | non riesco a fare i lavori di pubblica utilità ordinati dal giudice | la condanna sospesa si cancella? | obblighi della sospensione condizionale | ho avuto una multa penale durante la condizionale
+
+@ ar_condizionale_quante_volte | penale | quante volte si può avere la pena sospesa
++ Di regola una sola volta; una seconda è possibile se le due pene sommate non superano due anni. {cp:164 La sospensione condizionale della pena non può essere concedu} {cp:163 per un tempo non superiore a due anni}
++ Il giudice deve credere che non farai altri reati. {cp:164 il giudice presume che il colpevole si asterrà dal commettere ulteriori reati}
+> A volte conviene non chiederla per una pena piccola, così resta per il futuro.
+? condanne precedenti; durata delle pene
+~ ho già avuto la condizionale, posso averla di nuovo? | sospensione condizionale per la seconda volta | sono incensurato: vado in carcere per un anno e mezzo? | quanti anni di pena si possono sospendere? | la pena sospesa si può avere due volte? | condanna a due anni e un mese: si sospende? | mi conviene chiedere la condizionale per una multa? | limiti della sospensione condizionale della pena | con un precedente posso avere la pena sospesa? | il giudice può negare la condizionale?
+
+@ ar_condanna_nascosta | penale | condanna che non compare sul certificato penale
++ Alla prima condanna fino a due anni il giudice può ordinare che non si veda sul certificato chiesto dal privato. {cp:175 può ordinare in sentenza che non sia fatta menzione della} {cp:175 una pena detentiva non superiore a due anni}
++ Nemmeno il patteggiamento fino a due anni e il decreto penale si vedono. {dpr313_2002:24 quando la pena irrogata non superi i due anni di pena detentiva soli o congiunti a pena pecuniaria, e ai decreti penali}
++ Non si vede neanche quando è scritto nella sentenza che non se ne faccia menzione. {dpr313_2002:24 alle condanne delle quali è stato ordinato che non si faccia menzione nel certificato a norma dell'articolo 175 del codice penale}
+> Se fai un altro reato il beneficio si perde.
+? sentenza; certificato penale
+~ la mia condanna si vede quando cerco lavoro? | beneficio della non menzione | il datore vede il patteggiamento sul certificato? | il certificato penale è pulito ma ho una condanna | come faccio a non far comparire la condanna? | differenza tra certificato per l'interessato e per il giudice | concorso pubblico e condanna con non menzione | devo dichiarare una condanna che non risulta? | la non menzione dura per sempre? | l'azienda mi chiede il casellario giudiziale
+
+@ ar_liberta_dopo_meta | penale | uscire prima per buona condotta: liberazione condizionale
++ Chi ha scontato almeno trenta mesi e metà della pena, con al massimo cinque anni ancora da fare, può uscire se è davvero cambiato. {cp:176 se ha scontato almeno trenta mesi e comunque almeno metà della pena inflittagli, qualora il rimanente della pena non superi i cinque anni}
++ Deve aver pagato i danni, salvo che provi di non poterlo fare. {cp:176 adempimento delle obbligazioni civili derivanti dal reato}
+> È diversa dalla liberazione anticipata, che toglie quarantacinque giorni ogni sei mesi.
+? pena; pena già scontata; risarcimento
+~ mio fratello ha scontato metà della pena: può uscire? | liberazione condizionale: requisiti | quanto si deve restare in carcere prima di uscire? | buona condotta in carcere e uscita anticipata | dopo quanti anni può uscire un ergastolano? | deve aver risarcito la vittima per uscire? | ravvedimento del condannato | differenza tra liberazione anticipata e condizionale | un recidivo può avere la liberazione condizionale? | chi decide la liberazione condizionale?
+
+@ ar_conto_del_carcere | penale | spese di mantenimento in carcere
++ Il condannato deve rimborsare allo Stato una parte delle spese per il suo mantenimento in carcere. {cp:188 Il condannato è obbligato a rimborsare all'erario dello Stato le spese per il suo mantenimento negli stabilimenti di pena}
++ Il debito non passa agli eredi. {cp:188 non si trasmette agli eredi}
+> Chi ha pochi mezzi e si è comportato bene può chiedere la remissione del debito al magistrato di sorveglianza.
+? cartella; redditi; periodo in carcere
+~ mi è arrivata una cartella per i giorni passati in carcere | devo pagare il vitto e l'alloggio in prigione? | spese di mantenimento in carcere | mio padre è morto e chiedono a noi le spese del carcere | remissione del debito del detenuto | sono uscito dal carcere e devo pagare migliaia di euro | come faccio a non pagare le spese di giustizia? | quanto costa un giorno di carcere al detenuto? | sono stato assolto: devo pagare il carcere? | cartella esattoriale per spese di giustizia penale
+
+@ ar_colpevole_nasconde_beni | penale | colpevole che regala o vende i beni per non risarcire
++ Le donazioni fatte dopo il reato non valgono verso la vittima che deve essere risarcita. {cp:192 Gli atti a titolo gratuito, compiuti dal colpevole dopo il reato, non hanno efficacia rispetto ai crediti indicati nell'articolo 189}
++ Anche le vendite sospette fatte dopo il reato si presumono in frode. {cp:193 si presumono fatti in frode}
+> Chiedi subito il sequestro conservativo: blocca case e conti fino alla sentenza.
+? data del reato; visure; atti di vendita
+~ chi mi ha investito ha regalato la casa alla moglie | l'imputato sta vendendo tutto per non risarcirmi | donazione fatta dopo il reato | il truffatore ha intestato i beni al figlio | come blocco i beni di chi mi ha fatto del male? | il condannato risulta nullatenente ma vive in villa | vendita dei beni dopo l'arresto | atti in frode alla vittima del reato | mi deve centomila euro e ha svuotato il conto | posso far annullare la donazione del colpevole?
+
+@ ar_impiegato_non_risponde | penale | ufficio pubblico che rifiuta o non risponde
++ È reato rifiutare un atto urgente per giustizia, sicurezza, igiene o sanità. {cp:328 che indebitamente rifiuta un atto del suo uffico}
++ Negli altri casi serve una richiesta scritta: è reato se entro trenta giorni non fanno l'atto e non spiegano perché. {cp:328 entro trenta giorni dalla richiesta di chi vi abbia interesse non compie l'atto del suo ufficio e non risponde per esporre le ragioni del ritardo}
+> Scrivi con PEC citando l'art. 328: spesso basta a sbloccare la pratica.
+? richiesta scritta; data; risposta
+~ il comune non mi risponde da mesi | l'impiegato si rifiuta di ricevere la mia domanda | rifiuto di atti d'ufficio | la guardia medica non è voluta venire | i vigili non vengono a controllare l'abuso | omissione di atti d'ufficio dopo la diffida | posso denunciare un funzionario che non fa il suo lavoro? | il medico di turno non ha voluto visitarmi | trenta giorni per rispondere alla diffida | l'ufficio tiene ferma la mia pratica senza motivo
+
+@ ar_devo_denunciare | penale | essere obbligati a denunciare un reato
++ Un cittadino di regola non è obbligato: lo è solo per i delitti più gravi contro lo Stato e pochi altri casi. {cp:364 Il cittadino, che, avendo avuto notizia di un delitto contro la personalità dello Stato}
++ I pubblici ufficiali, come gli insegnanti della scuola pubblica, devono farlo. {cp:361 Il pubblico ufficiale, il quale omette o ritarda di denunciare all'Autorità giudiziaria}
++ I medici devono fare il referto, salvo che esponga il paziente a un processo. {cp:365 omette o ritarda di riferirne all'Autorità indicata nell'articolo 361} {cp:365 Questa disposizione non si applica quando il referto esporrebbe la per}
+> Se hai trovato armi o esplosivi devi avvisare subito.
+? che cosa hai saputo; il tuo ruolo
+~ ho visto il mio vicino picchiare la moglie: devo denunciare? | sono un'insegnante e un alunno mi ha raccontato di botte a casa | se so di un furto e sto zitto è reato? | obbligo di denuncia del cittadino | il medico è obbligato a segnalare le ferite? | un collega ruba e io lo so | omessa denuncia di reato | sono un dipendente comunale e ho scoperto un imbroglio | l'infermiera deve avvisare la polizia? | ho saputo di uno spaccio nel palazzo
+
+@ ar_nascondere_ricercato | penale | aiutare un parente o un amico ricercato
++ Aiutare qualcuno a sfuggire alle indagini o alla polizia è reato. {cp:378 aiuta taluno a eludere le investigazioni dell'Autorità}
++ Non è punito chi lo fa per salvare un parente stretto da un danno grave alla libertà o all'onore. {cp:384 per esservi stato costret}
++ Aiutarlo a conservare i soldi del reato è un altro reato. {cp:379 aiuta taluno ad assicurare il prodotto o il profitto o il prezzo di un reato}
+> Un amico non è un parente: la protezione non vale.
+? rapporto con la persona; che cosa hai fatto
+~ mio figlio è ricercato e dorme da me | ho mentito ai carabinieri per coprire un amico | favoreggiamento personale | ho nascosto i soldi rubati da mio cognato | posso essere punita se aiuto mio marito latitante? | gli ho dato il telefono per chiamare e adesso sono indagato | dire il falso per proteggere mio fratello | ho cancellato i messaggi di un amico prima della perquisizione | la convivente che copre il compagno è punibile? | ho ospitato una persona che era evasa
+
+@ ar_testimone_ci_ripensa | penale | ritirare una testimonianza falsa
++ Chi dice il vero prima della fine del processo di primo grado non è punito. {cp:376 il colpevole non è punibile se, nel procedimento penale} {cp:376 ritratta il falso e manifesta il vero}
++ Nel civile vale se lo fa prima della sentenza definitiva. {cp:376 prima che sulla domanda giudiziale sia pronunciata sentenza definitiva, anche se non irrevocabile}
+> Fallo con un avvocato, con una dichiarazione completa.
+? verbale; stato del processo
+~ ho detto una bugia al giudice e voglio rimediare | ritrattazione della falsa testimonianza | ho testimoniato il falso per fare un favore | se dico la verità adesso mi puniscono? | mi hanno convinto a mentire in tribunale | il testimone ha cambiato versione | come si ritratta una dichiarazione falsa? | fino a quando posso correggere la mia testimonianza? | ho dichiarato il falso ai carabinieri e me ne pento | testimone pentito nella causa civile
+
+@ ar_non_rispetta_sentenza | penale | chi non rispetta apposta una decisione del giudice
++ È reato fare finte vendite o imbrogli per non rispettare un ordine del giudice, oppure violare un ordine sui figli o sul possesso. {cp:388 compie, sui propri o sugli altrui beni, atti simulati o fraudolenti} {cp:388 affidamento di minori}
++ Serve la querela. {cp:388 a querela della persona offesa}
+> Non pagare e basta di regola non è reato: per quello c'è il pignoramento.
+? provvedimento del giudice; fatti; prove
+~ la mia ex non rispetta l'ordine del giudice sulle visite | ha venduto tutto per non pagarmi dopo la sentenza | mancata esecuzione dolosa di un provvedimento del giudice | il vicino non demolisce il muro nonostante la sentenza | il giudice gli ha ordinato di ridarmi le chiavi e non lo fa | è reato non pagare quello che dice la sentenza? | elusione di un provvedimento sui figli | l'azienda non mi riassume anche se il giudice l'ha ordinato | il debitore ha nascosto i mobili pignorati | posso querelare chi non esegue la sentenza?
+
+@ ar_giustizia_da_solo | penale | farsi giustizia da soli
++ Chi si riprende un diritto con la forza, potendo andare dal giudice, commette un reato, se l'altro fa querela. {cp:392 al fine di esercitare un preteso diritto, potendo ricorrere al giudice, si fa arbitrariamente ragione da sé medesimo, mediante violenza sulle cose}
++ Se usa violenza o minaccia contro le persone la pena è la reclusione fino a un anno. {cp:393 usando violenza o minaccia alle persone} {cp:393 con la reclusione fino a un anno}
+> Cambiare la serratura a un inquilino moroso rientra qui: si passa dallo sfratto.
+? fatto; diritto che si voleva far valere
+~ ho cambiato la serratura all'inquilino che non paga | mi sono ripreso la moto che non mi pagava | esercizio arbitrario delle proprie ragioni | ho tagliato la catena che il vicino aveva messo sulla mia strada | ho buttato fuori le sue cose dal mio garage | posso entrare a riprendermi i miei attrezzi? | sono andato a farmi ridare i soldi e abbiamo litigato | ha abbattuto da solo il mio muro dicendo che era suo | il proprietario ha tolto le tubature per mandarmi via | farsi ragione da sé è reato?
+
+@ ar_documenti_falsi | penale | avere o usare documenti falsi
++ Avere un documento falso buono per andare all'estero è punito con la reclusione da due a cinque anni. {cp:497bis Chiunque è trovato in possesso di un documento falso valido per l'espatrio} {cp:497bis è punito con la reclusione da due a cinque anni}
++ Chi usa un atto falso fatto da un altro è punito con una pena più bassa. {cp:489 fa uso di un atto falso soggiace alle pene stabilite negli articoli precedenti, ridotte di un terzo}
+> Se il documento era solo scaduto o rovinato non è falso.
+? documento; come l'hai avuto
+~ mi hanno trovato con una carta d'identità falsa | ho comprato una patente falsa su internet | uso di atto falso | un amico ha usato un certificato medico falso | ho presentato un diploma falso per lavorare | passaporto contraffatto alla frontiera | ho usato il pass disabili fotocopiato | che pena c'è per i documenti falsi? | non sapevo che il permesso di soggiorno fosse falso | ho ritoccato la data su un certificato
+
+@ ar_autocertificazione_falsa | penale | dichiarazione falsa in un'autocertificazione
++ Chi dichiara il falso in un'autocertificazione è punito come per una falsità in atto pubblico: fino a due anni di reclusione, con un aumento da un terzo alla metà. {dpr445_2000:76 è punito ai sensi del codice penale} {dpr445_2000:76 è aumentata da un terzo alla metà} {cp:483 Chiunque attesta falsamente al pubblico ufficiale, in un atto pubblico, fatti dei quali l'atto è destinato a provare la verità, è punito con la reclusione fino a due anni}
++ Si perde anche quello che si era ottenuto. {dpr445_2000:75 decade dai benefici}
+> Se è un errore, scrivi subito all'ufficio e correggilo prima del controllo.
+? dichiarazione; errore; data
+~ ho scritto una cosa sbagliata nell'autocertificazione | ho dichiarato una residenza dove non abito | falso in autocertificazione | nell'ISEE non ho messo un conto | ho mentito sul titolo di studio in un concorso | dichiarazione sostitutiva falsa: cosa rischio? | ho firmato che non avevo condanne e invece sì | falsa dichiarazione per l'esenzione dal ticket | l'ufficio ha controllato la mia autocertificazione | mio figlio ha dichiarato un reddito più basso all'università
+
+@ ar_atti_osceni_luogo | penale | atti osceni o nudità in un luogo pubblico
++ Di regola è una sanzione in denaro, da cinquemila a trentamila euro. {cp:527 è soggetto alla sanzione amministrativa pecuniaria da euro 5.000 a euro 30.000}
++ Fare i bisogni per strada è un altro illecito, contro la pubblica decenza, con una sanzione in denaro. {cp:726 compie atti contrari alla pubblica decenza}
++ Diventa reato vicino a posti frequentati da minorenni, se c'è il pericolo che assistano. {cp:527 nelle immediate vicinanze di luoghi abitualmente frequentati da minori}
+> Contro la sanzione si può ricorrere: chiedi subito copia del verbale.
+? verbale; luogo; presenza di minori
+~ ci hanno sorpresi in macchina a fare l'amore | multa per atti osceni in luogo pubblico | ho fatto pipì per strada e mi hanno multato | un uomo si è spogliato davanti a me al parco | atti osceni vicino a una scuola | atti contrari alla pubblica decenza | nudismo in spiaggia: è vietato? | mi hanno denunciato perché ero nudo sul balcone | quanto si paga per atti osceni in auto? | un esibizionista molesta le ragazze alla fermata
+
+@ ar_nozze_forzate | penale | matrimonio imposto con minacce
++ Costringere qualcuno a sposarsi con violenza o minaccia è reato, da uno a cinque anni. {cp:558bis con violenza o minaccia, costringe una persona a contrarre matrimonio o unione civile è punito con la reclusione da uno a cinque anni}
++ Vale anche se il fatto avviene all'estero, quando c'è di mezzo un cittadino italiano o chi vive in Italia. {cp:558bis anche quando il fatto è commesso all'estero}
++ Il matrimonio si può annullare. {cc:122 il cui consenso è stato estorto con violenza}
+> Chiama il 1522: aiuta anche a trovare un posto sicuro.
+? minacce; documenti; luogo
+~ la mia famiglia vuole obbligarmi a sposare un cugino | matrimonio forzato | mia figlia è stata portata al paese per sposarsi | una compagna di classe dice che la vogliono far sposare | mio padre mi minaccia se non sposo quell'uomo | costrizione al matrimonio | sono stata sposata a diciassette anni contro la mia volontà | mi hanno tolto il passaporto perché rifiuto le nozze | posso annullare un matrimonio fatto per paura? | matrimonio combinato: è reato?
+
+@ ar_costretto_a_fare | penale | essere costretti con la forza o le minacce a fare qualcosa
++ Costringere qualcuno a fare, sopportare o non fare una cosa è reato, fino a quattro anni. {cp:610 con violenza o minaccia, costringe altri a fare, tollerare od omettere qualche cosa è punito con la reclusione fino a quattro anni}
++ Serve la querela, salvo casi come le vittime incapaci. {cp:610 è punibile a querela della persona offesa}
+> Anche bloccare apposta un'auto parcheggiandole davanti può essere violenza privata.
+? fatti; testimoni; video
+~ un tizio ha messo l'auto davanti alla mia per non farmi uscire | violenza privata | mi hanno costretto a scendere dalla macchina | mi hanno obbligato a cancellare un video | il vicino mi impedisce di entrare in casa mia | mi ha strappato il telefono per non farmi chiamare | il caporeparto mi ha chiuso in ufficio finché non firmavo | mi hanno sbarrato la strada in macchina | mi hanno costretta a firmare con le minacce | parcheggio fatto per dispetto davanti al cancello
+
+@ ar_mangia_e_scappa | penale | chi compra o consuma sapendo di non poter pagare
++ È reato prendere un impegno nascondendo di non avere soldi e con l'idea di non pagare. {cp:641 dissimulando il proprio stato d'insolvenza, contrae un'obbligazione col proposito di non adempierla}
++ Serve la querela e, se paga prima della condanna, il reato finisce. {cp:641 a querela della persona offesa} {cp:641 L'adempimento dell'obbligazione avvenuto prima della condanna estingue il reato}
+> Se ha usato bugie e documenti falsi può essere truffa.
+? conto o ordine; prove dell'inganno
+~ è scappato dal ristorante senza pagare il conto | il cliente ha dormito in albergo e non aveva soldi | insolvenza fraudolenta | ha ordinato merce sapendo di essere fallito | è reato non pagare un debito? | ha fatto benzina ed è andato via | un cliente si fa fare i lavori e poi dice che non ha niente | ha preso un taxi e non ha pagato la corsa | mi ha comprato tutto a credito e poi ha chiuso | posso querelare chi non mi paga? | Una coppia ha mangiato nel mio ristorante ed è scappata | Il cliente dell'albergo è andato via senza pagare | Ho fatto il pieno e non avevo il portafoglio | Mi ha ordinato la merce sapendo di essere fallito | Sono uscito dal bar senza pagare per distrazione | Il tassista mi denuncia perché non avevo contanti | Dorme in hotel con un documento finto e non paga | Hanno cenato in venti e hanno pagato in dodici | Un'azienda ha comprato da me e il giorno dopo ha chiuso | Se pago adesso ritira la denuncia per il conto non saldato?
+
+@ ar_furto_in_casa_parenti | penale | parente che ruba in famiglia
++ Non è punito chi ruba al coniuge non separato, ai genitori, ai figli o al fratello con cui vive. {cp:649 Non è punibile chi ha commesso alcuno dei fatti preveduti da questo titolo in danno} {cp:649 del coniuge non legalmente separato}
++ Se è separato, o è un fratello che vive altrove, serve la querela. {cp:649 a querela della persona offesa}
++ Non vale per rapina, estorsione e violenza. {cp:649 violenza alle persone}
+> I soldi si possono sempre chiedere indietro nella causa civile.
+? parentela; convivenza; che cosa è sparito
+~ mio figlio mi ruba i soldi per la droga | mia moglie ha preso i miei gioielli e li ha venduti | mio fratello ha prelevato dal mio conto | furto fra familiari | posso denunciare mia figlia che mi ha derubato? | mio nipote ha portato via l'argenteria | mio marito separato è entrato e ha preso la televisione | il convivente mi ha rubato i risparmi | mio padre mi ha preso i soldi del libretto | reati contro il patrimonio tra parenti
+
+@ ar_segreto_spifferato | penale | medico, avvocato o impiegato che racconta un segreto
++ Chi rivela senza motivo un segreto saputo per lavoro commette un reato, se può fare danno. {cp:622 avendo notizia, per ragione del proprio stato o ufficio, o della propria professione o arte, di un segreto, lo rivela, senza giusta causa}
++ Serve la querela. {cp:622 è punibile a querela della persona offesa}
+> Puoi segnalarlo anche all'Ordine e al Garante della privacy.
+? chi ha parlato; che cosa ha detto; danno
+~ il medico ha raccontato a mia suocera la mia malattia | la segretaria dello studio ha detto in giro i fatti miei | segreto professionale violato | il farmacista ha parlato delle mie medicine | l'avvocato ha rivelato quello che gli avevo detto | la psicologa ha riferito tutto a mio marito | il commercialista ha dato i miei dati a un concorrente | l'infermiera ha mostrato la mia cartella | posso denunciare chi ha tradito il segreto? | il mio consulente ha fatto vedere il progetto riservato
+
+@ ar_comprato_forse_rubato | penale | aver comprato una cosa forse rubata
++ Chi compra una cosa sospetta senza controllare da dove viene rischia già una sanzione penale. {cp:712 senza averne prima accertata la legittima provenienza, acquista o riceve a qualsiasi titolo cose, che, per la loro qualità o per la condizione di chi le offre o per la entità del prezzo, si abbia motivo di sospettare che provengano da reato}
++ Se sapeva che era rubata è ricettazione, molto più grave. {cp:648 acquista, riceve od occulta denaro o cose provenienti da un qualsiasi delitto} {cp:648 con la reclusione da due ad otto anni}
+> Conserva l'annuncio, i messaggi e la prova del pagamento: mostrano la buona fede.
+? annuncio; prezzo; venditore
+~ ho comprato una bici online e i carabinieri dicono che è rubata | mi hanno sequestrato il telefono comprato usato | incauto acquisto | ho pagato poco un orologio e adesso sono indagato | non sapevo che la moto fosse rubata | mi ridanno i soldi se la cosa comprata era rubata? | differenza tra incauto acquisto e ricettazione | mio figlio ha comprato un monopattino rubato | ho un computer senza scontrino preso da un amico | come controllo se una cosa usata è rubata?
+
+@ ar_alcol_a_minori | penale | alcolici serviti a un minorenne
++ Un locale che dà alcolici a chi ha meno di sedici anni commette un reato. {cp:689 somministra, in un luogo pubblico o aperto al pubblico, bevande alcooliche a un minore degli anni sedici}
++ Fino a diciotto anni venderli è comunque vietato e si paga una sanzione. {l125_2001:14ter minori di anni diciotto}
+> Il gestore deve chiedere il documento, salvo che l'età sia evidente.
+? età; locale; prove
+~ il bar ha dato da bere a mia figlia di quindici anni | mi hanno multato perché ho venduto birra a un diciassettenne | vendita di alcolici ai minorenni | mio figlio è finito in ospedale dopo una festa con alcol | il ragazzo mi aveva mostrato un documento falso | somministrazione di alcol a minori di sedici anni | il supermercato può vendere vino a un minorenne? | rischio la chiusura del locale per un cocktail a un minore? | devo chiedere la carta d'identità a chi compra alcolici? | hanno servito superalcolici ai ragazzini in discoteca
+
+@ ar_ordine_non_rispettato | penale | non aver rispettato un ordine dell'autorità
++ Chi non rispetta un ordine dato per giustizia, sicurezza, ordine pubblico o igiene rischia l'arresto fino a tre mesi. {cp:650 Chiunque non osserva un provvedimento legalmente dato dall'Autorità per ragione di giustizia o di sicurezza pubblica, o d'ordine pubblico o d'igiene, è punito, se il fatto non costituisce un più grave reato, con l'arresto fino a tre mesi}
++ L'ordine deve essere legittimo e rivolto a te. {cp:650 un provvedimento legalmente dato dall'Autorità}
+> Spesso si chiude pagando l'oblazione prima del processo.
+? ordine scritto; notifica; motivo
+~ non mi sono presentato in questura quando mi hanno chiamato | non ho rispettato un'ordinanza del sindaco | inosservanza dei provvedimenti dell'autorità | mi hanno detto di andare via e sono rimasto | decreto penale per l'articolo seicentocinquanta | non ho tolto l'amianto nel termine ordinato dal comune | non sono andato dai carabinieri dopo l'invito | ordine di sgombero non rispettato | ho continuato i lavori nonostante lo stop | che cosa rischio se ignoro un ordine del sindaco?
+
+@ ar_cose_gettate | penale | cose buttate dal balcone o fumi che danno fastidio
++ Buttare cose che possono colpire o sporcare le persone, o mandare fumi e vapori non permessi, è reato. {cp:674 Chiunque getta o versa, in un luogo di pubblico transito o in un luogo privato ma di comune o di altrui uso, cose atte a offendere o imbrattare o molestare persone}
++ I danni si chiedono anche in sede civile. {cc:2043 obbliga colui che ha commesso il fatto a risarcire il danno}
+> Fai foto e video con la data; per i fumi chiedi il controllo dell'ARPA.
+? foto; date; testimoni
+~ la signora di sopra butta le briciole e l'acqua sporca sul mio balcone | dal terrazzo lanciano mozziconi accesi | getto pericoloso di cose | l'officina sotto casa manda fumi puzzolenti | mi hanno tirato uova addosso dal balcone | il vicino scuote i tappeti sui miei panni | odore di frittura del ristorante: è reato? | qualcuno butta sassi nel mio giardino | la fabbrica sparge polvere su tutto il paese | l'acqua dei vasi di sopra mi rovina le tende
+
+@ ar_palazzo_pericolante | penale | edificio pericolante non messo in sicurezza
++ Il proprietario deve fare subito i lavori per togliere il pericolo; se non li fa c'è una sanzione, e un reato se le persone sono in pericolo. {cp:677 il quale omette di provvedere ai lavori necessari per rimuovere il pericolo} {cp:677 pericolo per le persone}
++ Il sindaco può ordinare i lavori con urgenza. {tuel:54 al fine di prevenire e di eliminare gravi pericoli che minacciano l'incolumità pubblica}
+> Chiama i Vigili del fuoco: transennano e fanno il verbale.
+? verbale; ordinanza; foto
+~ la casa abbandonata vicino a noi sta per crollare | il sindaco mi ha ordinato di mettere in sicurezza il tetto | edificio che minaccia rovina | il balcone del palazzo perde pezzi e nessuno fa niente | sono comproprietario di un rudere pericoloso | non ho i soldi per riparare il muro pericolante | l'amministratore non fa i lavori urgenti alla facciata | il comune ha transennato la strada per colpa del mio palazzo | omissione di lavori in edifici pericolanti | chi paga i lavori fatti dal comune sulla casa pericolante?
+
+@ ar_tomba_rovinata | penale | tomba danneggiata o profanata
++ Danneggiare o offendere una tomba o gli oggetti messi per i defunti è reato, da sei mesi a tre anni. {cp:408 commette vilipendio di tombe, sepolcri o urne, o di cose destinate al culto dei defunti} {cp:408 con la reclusione da sei mesi a tre anni}
++ Rubare fiori o lampade è furto. {cp:624 Chiunque s'impossessa della cosa mobile altrui}
+> Avvisa subito il custode: molti cimiteri hanno le telecamere.
+? foto; custode; danni
+~ hanno rotto la lapide di mia madre | rubano i fiori dalla tomba di mio padre | vilipendio delle tombe | qualcuno ha scritto sulla tomba di famiglia | hanno portato via la statua dal cimitero | mia cognata ha tolto la foto dalla lapide | il comune ha spostato i resti senza avvisarci | danni alla cappella del cimitero | hanno profanato la tomba di mio figlio | chi risponde dei furti nel cimitero?
+
+@ ar_prove_modificate | penale | cambiare lo stato delle cose prima di una perizia
++ Modificare apposta luoghi o cose per ingannare il giudice o il perito è reato. {cp:374 al fine di trarre in inganno il giudice in un atto d'ispezione o di esperimento giudiziale, ovvero il perito nella esecuzione di una perizia, immuta artificiosamente lo stato dei luoghi o delle cose o delle persone}
+> Se devi riparare subito, avvisa l'altra parte e fai prima foto e perizia: così non è un inganno.
+? foto prima e dopo; date; motivo dei lavori
+~ il vicino ha sistemato il muro prima che arrivasse il perito | frode processuale | hanno spostato la macchina dopo l'incidente | l'azienda ha riparato il macchinario prima dell'ispezione | posso riparare il danno prima della perizia? | ha cancellato le prove dal computer | l'impresa ha coperto la crepa prima della consulenza del tribunale | hanno cambiato la scena dell'infortunio | è reato modificare i luoghi durante una causa? | il proprietario ha ridipinto la muffa prima della visita del CTU
+
+@ ar_incitare_in_rete | penale | incitare a commettere reati o esaltarli in rete
++ Incitare in pubblico a commettere reati è punito per il solo fatto di averlo fatto. {cp:414 Chiunque pubblicamente istiga a commettere uno o più reati è punito, per il solo fatto dell'istigazione}
++ Farlo sui social aumenta la pena. {cp:414 attraverso strumenti informatici o telematici}
+> Cancellare il messaggio non basta, ma conta: salva comunque tutta la conversazione.
+? messaggio; data; profilo
+~ mio figlio ha scritto un post che invita a picchiare una persona | ho commentato che quel politico meritava di essere bastonato | istigazione a delinquere sui social | in chat incitano a dare fuoco alle auto | apologia di reato | un video insegna a rubare le macchine | mi hanno denunciato per un commento su Facebook | è reato esaltare un terrorista in rete? | hanno invitato tutti a occupare le case | ho condiviso un messaggio violento scritto da altri

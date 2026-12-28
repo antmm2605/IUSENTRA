@@ -102,3 +102,54 @@ def test_una_scelta_senza_proposte_si_dice_subito(detto, a_vuoto):
 def test_dopo_nessuna_di_queste_il_compenso_non_si_unisce_al_racconto():
     assert scelte.racconto_completo("Quanto posso chiedere per un decreto ingiuntivo da 8.000 euro?",
                                     {"domanda": "Mio padre è stato dimesso", "scartate": []}) == ""
+
+
+# ------------------------------------------- «no, non è questo» dopo una risposta data con un'altra lettura possibile
+CON_IL_DUBBIO = ("**Ho preparato la risposta per: truffa online**\n- È la voce più vicina alle parole usate: verifica che sia il tuo "
+                 "caso prima di usare norme e termini.\n- **Se invece il caso è «testamento «a chi si prenderà cura di me»» o "
+                 "«casa occupata»**, clicca sul pulsante dell'alternativa.\n\nSi può querelare.")
+ALTRE = {"domanda": "Che faccio?", "nomi": ["testamento «a chi si prenderà cura di me»", "casa occupata"]}
+
+
+@pytest.mark.parametrize("testo", [CON_IL_DUBBIO, CON_IL_DUBBIO.replace("**", "").replace("\n", " ")])
+def test_le_altre_letture_si_ricordano(testo):
+    assert scelte.altre_letture("Che faccio?", testo) == ALTRE
+    assert scelte.altre_letture("Che faccio?", "Si può querelare.") is None
+
+
+@pytest.mark.parametrize("detto", ["No, non è questo", "Non intendevo questo", "No, ha capito male", "Non hai capito", "No, è un'altra cosa",
+                                   "No, parlo della casa occupata"])
+def test_no_non_era_questo(detto):
+    assert scelte.non_era_questo(detto, ALTRE, resto_offerto=True)
+
+
+def test_un_no_solo_rifiuta_il_resto_se_era_offerto():
+    assert not scelte.non_era_questo("No", ALTRE, resto_offerto=True)
+    assert not scelte.non_era_questo("No, grazie", ALTRE, resto_offerto=True)
+    assert scelte.non_era_questo("No", ALTRE, resto_offerto=False)
+
+
+@pytest.mark.parametrize("detto", ["Sì, continui", "E quanto tempo ho?", "Che impegni ho domani?", "Non ho capito", "Grazie"])
+def test_un_seguito_qualunque_non_e_una_correzione(detto):
+    assert not scelte.non_era_questo(detto, ALTRE, resto_offerto=False)
+
+
+def test_lex_propone_le_altre_letture():
+    assert scelte.richiede(ALTRE) == "Mi scusi. Allora intende testamento «a chi si prenderà cura di me» o casa occupata?"
+    assert scelte.richiede({"domanda": "x", "nomi": ["casa occupata"]}) == "Mi scusi. Allora parliamo di casa occupata?"
+
+
+NOZZE = {"domanda": "Mi sono sposato in Marocco, vale anche qui?", "nomi": [
+    "matrimonio con una persona straniera", "matrimonio celebrato all'estero", "secondo matrimonio con il primo ancora valido"]}
+
+
+@pytest.mark.parametrize("detto, nome", [
+    ("La seconda.", 1), ("la seconda, grazie", 1), ("la 2", 1), ("L'ultima", 2), ("La prima", 0), ("Quella del secondo matrimonio", 2),
+    ("Il secondo matrimonio", 2), ("quella celebrata all'estero", 1)])
+def test_la_seconda_e_la_posizione_anche_se_un_nome_dice_secondo(detto, nome):
+    """Prova a voce del 27/12/2026: «La seconda» apriva «secondo matrimonio», che era la terza."""
+    assert scelte.domanda_scelta(detto, NOZZE) == f"{NOZZE['domanda']} (strumento: {NOZZE['nomi'][nome]})"
+
+
+def test_la_terza_quando_le_proposte_sono_due():
+    assert scelte.domanda_scelta("la terza", {**NOZZE, "nomi": NOZZE["nomi"][:2]}) == "quale"

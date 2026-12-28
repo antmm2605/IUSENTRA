@@ -36,6 +36,7 @@ STORIE = 2               # le storie di studio più simili accanto a ogni voce
 PESO_PRIMA = 0.5         # quando c'è la seconda lettura la prima, troppo sicura di sé, conta la metà
 PESO_GIUDICE = 0.5       # quanto conta la seconda lettura
 PESO_STORIA = 1.5      # quanto conta, con tre letture, la somiglianza con la storia più vicina
+PARTENZA_PRECISI = -0.6  # gli argomenti dei lotti sono casi precisi e più rari: a parità di lettura vince quello comune
 NESSUNA = 0.05           # peso di partenza di «nessuno di questi»
 # Soglie (certezza alta, certezza buona), misurate su 476 frasi mai viste con 1.296 argomenti (27/12/2026). Certezza alta:
 # la prima voce è giusta 99 volte su 100. Certezza buona: 90 volte su 100, 98 contando le due alternative che Lex tiene a
@@ -97,6 +98,17 @@ def _modello():
     with np.load(PESI, allow_pickle=False) as dati:
         pesi = dati["pesi"].astype(np.float32) * dati["misure"][..., None]
         return pesi, [str(r) for r in dati["regole"]], float(dati["scala"])
+
+
+@lru_cache(maxsize=1)
+def _partenza():
+    """Il punteggio di partenza di ogni argomento, prima di leggere la frase (``PARTENZA_PRECISI``)."""
+    import numpy as np
+
+    from . import argomenti
+
+    precisi = {regola for _, regola in argomenti.racconti()}
+    return np.array([PARTENZA_PRECISI if r in precisi else 0.0 for r in _modello()[1]], dtype=np.float32)
 
 
 @lru_cache(maxsize=1)
@@ -185,13 +197,15 @@ def apri() -> None:
 def probabilita(letture) -> list[tuple[str, float]]:
     """Gli argomenti dal più probabile, con la percentuale della prima lettura; ``letture``: la frase letta con ciascuna
     delle ``CONSEGNE``. Conta anche quanto la frase somiglia alla storia più vicina di ciascun argomento: su 539 frasi mai
-    viste il primo posto giusto passa dall'87,6% all'89,4% (27/12/2026)."""
+    viste il primo posto giusto passa dall'87,6% all'89,4% (27/12/2026). Gli argomenti precisi partono un poco indietro:
+    su 1.425 frasi mai viste il primo posto giusto passa dall'86,0% all'86,7% e gli errori sopra il 90% di certezza calano
+    dal 2,3% all'1,5%."""
     import numpy as np
 
     pesi, regole, scala = _modello()
     frasi = _unitari(letture)
     punti = np.einsum("cad,cd->a", pesi[:len(frasi)], frasi) + PESO_STORIA * _somiglianza(frasi[0], len(regole))
-    punti = scala / len(frasi) ** 0.5 * punti
+    punti = scala / len(frasi) ** 0.5 * punti + _partenza()
     quote = np.exp(punti - punti.max())
     quote /= quote.sum()
     return [(regole[int(i)], float(quote[int(i)])) for i in (-quote).argsort()]

@@ -1,0 +1,336 @@
+# Eredità, testamenti, lasciti, alimenti e persone fragili: articoli del codice civile ancora senza una risposta propria (27/12/2026)
+@ ar_adottato_ingrato | famiglia | togliere l'adozione a un adulto che ha fatto del male
++ L'adozione di un maggiorenne si può togliere solo in pochi casi gravi. {cc:305 L'adozione si può revocare soltanto nei casi preveduti dagli articoli seguenti}
++ Per esempio se l'adottato ha attentato alla vita di chi l'ha adottato o dei suoi familiari, o ha commesso contro di loro un reato grave. {cc:306 quando l'adottato abbia attentato alla vita di lui o del suo coniuge}
++ Se il male l'ha fatto chi ha adottato, può chiederlo l'adottato. {cc:307 la revoca può essere pronunciata su domanda dell'adottato}
+> Un litigio o il fatto che non si faccia più sentire non bastano.
+? che cosa è successo; denuncia o sentenza; data dell'adozione
+~ Ho adottato un uomo adulto e mi ha aggredito, posso annullare l'adozione? | Il ragazzo che ho adottato da grande mi ha rapinato | L'adottato non mi parla più, posso revocare l'adozione? | Mia zia ha adottato il vicino e lui l'ha picchiata | Chi mi ha adottato da adulto ha fatto del male a mia moglie | Si può disfare l'adozione di un maggiorenne? | Mi sono pentita di avere adottato la mia badante | Revoca dell'adozione per indegnità | Lui ha tentato di avvelenare il padre adottivo
+
+@ ar_affitti_casa_del_minore | famiglia | affitti e rendite dei beni di un figlio minorenne
++ I genitori possono usare le rendite dei beni del figlio fino ai diciotto anni, ma per la famiglia e per i suoi studi. {cc:324 hanno in comune l'usufrutto dei beni del figlio} {cc:324 sono destinati al mantenimento della famiglia e all'istruzione ed educazione dei figli}
++ Restano solo del figlio, per esempio, le cose comprate con il suo lavoro. {cc:324 i beni acquistati dal figlio con i proventi del proprio lavoro}
++ Chi si risposa deve mettere da parte per il figlio quello che avanza. {cc:328 con l'obbligo tuttavia di accantonare in favore del figlio quanto risulti eccedente}
+> Per vendere il bene, invece, serve il permesso del giudice tutelare.
+? bene del figlio; quanto rende; come vengono usati i soldi
+~ Mio figlio ha ereditato un appartamento affittato, l'affitto posso prenderlo io? | La casa è intestata a mia figlia di dieci anni, chi incassa? | Il mio ex usa gli affitti dell'immobile del bambino per sé | Mi sono risposata, posso ancora usare le rendite di mio figlio? | Mio figlio attore di sedici anni guadagna, quei soldi sono nostri? | Usufrutto legale dei genitori, che cos'è? | Le rendite dei titoli lasciati dal nonno al nipotino a chi vanno? | I creditori di mio marito possono prendere gli affitti di nostra figlia? | Il padre incassa i canoni del negozio del figlio e non dice niente | Fino a quando i genitori godono dei beni del figlio?
+
+@ ar_lasciare_al_nipote_minore | famiglia | lasciare beni a un minorenne senza farli gestire ai genitori
++ Chi dona o lascia per testamento a un minorenne può scegliere una persona di fiducia che amministri quei beni al posto dei genitori. {cc:356 può nominargli un curatore speciale per l'amministrazione dei beni donati o lasciati}
++ Per gli atti più importanti il curatore deve seguire le regole di legge, se non hai deciso altro. {cc:356 per il compimento di atti eccedenti l'ordinaria amministrazione}
+> Scrivi il nome del curatore nel testamento o nell'atto di donazione, e uno di riserva.
+? età del nipote; beni; persona di fiducia
+~ Come evito che il mio ex genero gestisca i soldi che lascio ai nipotini? | Dono dei soldi alla nipote di sei anni e li deve amministrare mia sorella | Se muoio il mio ex marito amministra quello che lascio a nostro figlio | Vorrei che un amico curasse i beni che lascio al bambino | Testamento a favore di un minorenne con un amministratore di fiducia | Il padre di mia nipote gioca, non voglio che tocchi l'eredità | Posso scegliere io chi gestisce l'eredità di mio nipote? | Regalo un terreno a un bambino, chi decide fino ai diciotto anni? | Lascio tutto ai figli piccoli ma non voglio che gestisca la mia ex moglie
+
+@ ar_ads_atto_nullo | famiglia | annullare un atto fatto con l'amministratore di sostegno
++ Se l'amministratore ha fatto più di quanto gli permetteva il giudice, l'atto si può annullare. {cc:412 in eccesso rispetto all'oggetto dell'incarico o ai poteri conferitigli dal giudice}
++ Si può annullare anche quello che la persona assistita ha firmato da sola, quando non poteva. {cc:412 gli atti compiuti personalmente dal beneficiario in violazione delle disposizioni di legge}
++ Ci sono cinque anni, che partono dalla fine dell'amministrazione. {cc:412 Il termine decorre dal momento in cui è cessato lo stato di sottoposizione all'amministrazione di sostegno}
+> Confronta l'atto con il decreto di nomina: lì sono scritti i poteri.
+? decreto di nomina; atto da annullare; data
+~ L'amministratore di sostegno di mia madre ha venduto l'auto senza permesso | Mio padre ha l'amministratore e ha firmato un prestito da solo | Lo zio seguito dall'amministratore di sostegno ha regalato dei soldi a una sconosciuta | L'amministratrice ha disdetto l'affitto della nonna senza chiedere al giudice | Ha comprato un materasso carissimo ma aveva l'amministratore di sostegno | Gli eredi possono annullare un contratto fatto dall'amministratore di sostegno? | Ha superato i poteri del decreto, che cosa possiamo fare? | Quanto tempo c'è per annullare l'atto di un beneficiario? | Mio fratello con l'amministratore ha firmato una fideiussione | L'amministratore ha chiuso il conto e non era autorizzato
+
+@ ar_figlio_disabile_diciotto | famiglia | figlio disabile che sta per compiere diciotto anni
++ La domanda per l'amministratore di sostegno si può fare già nell'ultimo anno prima dei diciotto: vale dal compleanno. {cc:405 può essere emesso solo nell'ultimo anno della sua minore età} {cc:405 dal momento in cui la maggiore età è raggiunta}
++ Lo stesso vale per l'interdizione, che si usa solo nei casi più gravi. {cc:416 può essere interdetto o inabilitato nell'ultimo anno della sua minore età}
++ Dopo i diciotto anni i genitori non possono più firmare al suo posto senza un incarico del giudice. {cc:2 Con la maggiore età si acquista la capacità di compiere tutti gli atti}
+> Prepara certificati medici, verbale di invalidità e accordo fra i genitori.
+? data di nascita; certificati; chi farà da amministratore
+~ Mia figlia con la sindrome di Down compie diciotto anni fra tre mesi | Mio figlio autistico diventa maggiorenne, posso ancora firmare io? | Che cosa devo fare prima dei diciott'anni di un ragazzo disabile grave? | Da maggiorenne chi riscuote la sua pensione di invalidità? | L'ospedale non accetta più la mia firma perché mio figlio disabile ha compiuto diciotto anni | Posso chiedere l'amministratore di sostegno a diciassette anni? | La scuola dice che a diciotto anni serve un tutore per nostro figlio | Il conto di mio figlio disabile si blocca quando diventa maggiorenne | Conviene l'interdizione o l'amministratore per un ragazzo che non parla? | Nostro figlio non è in grado di decidere e sta per essere maggiorenne
+
+@ ar_interdetto_ha_firmato | famiglia | contratto firmato da una persona interdetta
++ Quello che una persona interdetta firma dopo la sentenza si può annullare: lo chiedono il tutore, lei stessa o gli eredi. {cc:427 possono essere annullati su istanza del tutore, dell'interdetto o dei suoi eredi o aventi causa}
++ Vale anche per quello che ha firmato dopo la nomina del tutore provvisorio, se poi arriva la sentenza. {cc:427 dopo la nomina del tutore provvisorio, qualora alla nomina segua la sentenza d'interdizione}
++ Il giudice può permettere di fare da soli alcune cose di tutti i giorni. {cc:427 taluni atti di ordinaria amministrazione possano essere compiuti dall'interdetto senza l'intervento}
+> Manda subito all'altra parte copia della sentenza: di solito è annotata sull'atto di nascita.
+? data della sentenza; contratto firmato; tutore
+~ Mio fratello interdetto ha firmato un contratto telefonico | La mamma è interdetta e ha venduto un anello prezioso | Lui è interdetto e ha comprato un'auto a rate | Il venditore dice che non sapeva dell'interdizione | Sono il tutore e voglio annullare un acquisto fatto dal mio assistito | Una persona interdetta può fare la spesa da sola? | L'interdetto ha firmato una donazione | Gli eredi possono annullare la vendita fatta da un interdetto? | Contratto fatto prima della sentenza di interdizione | Il tutore provvisorio era già nominato quando ha firmato
+
+@ ar_alimenti_suoceri | famiglia | aiutare suoceri, generi e nuore
++ La legge mette anche generi, nuore e suoceri fra chi deve aiutare un parente che non ce la fa, ma dopo coniuge, figli e genitori. {cc:433 i generi e le nuore} {cc:433 il suocero e la suocera}
++ L'obbligo finisce se chi ha bisogno si risposa. {cc:434 quando la persona che ha diritto agli alimenti è passata a nuove nozze}
++ Finisce anche quando sono morti il coniuge che vi legava e i figli nati da quel matrimonio. {cc:434 sono morti}
+> Conta chi viene prima nell'ordine e quanto può dare davvero.
+? chi ha bisogno; parenti più vicini; redditi
+~ Devo mantenere mia suocera? | Mio suocero chiede gli alimenti a me che sono il genero | Sono vedova, devo ancora aiutare i genitori di mio marito? | La nuora è obbligata a pagare la casa di riposo della suocera? | Mio genero è senza lavoro e vuole soldi da me | Mia suocera si è risposata, le devo ancora qualcosa? | Il Comune chiede a me la retta di mio suocero | Mio marito non può, tocca a me pagare per sua madre? | Dopo il divorzio devo ancora aiutare i suoceri? | Mia nuora vedova ci chiede un aiuto ogni mese
+
+@ ar_alimenti_fratello | famiglia | aiutare un fratello o una sorella in difficoltà
++ I fratelli sono gli ultimi a dover aiutare, dopo tutti gli altri parenti. {cc:433 i fratelli e le sorelle germani o unilaterali}
++ Devono dare solo lo stretto necessario per vivere. {cc:439 nella misura dello stretto necessario}
++ Se il fratello è minorenne l'aiuto può comprendere anche la scuola. {cc:439 Possono comprendere anche le spese per l'educazione e l'istruzione}
+> Prima si guarda se possono aiutarlo il coniuge, i figli o i genitori.
+? bisogno del fratello; altri parenti; redditi
+~ Mio fratello è finito per strada, sono obbligato ad aiutarlo? | Mia sorella disoccupata mi chiede i soldi per vivere | Mio fratello non ha mai lavorato e vuole il mantenimento da me | Quanto devo dare a una sorella che non ha niente? | Il fratellastro può chiedermi gli alimenti? | I servizi sociali vogliono che paghi per mio fratello | Mia sorella ha figli grandi ma chiede a me | Devo pagare gli studi al mio fratellino orfano? | Mio fratello ha sperperato tutto e adesso ha fame | Obbligo di alimenti fra fratelli
+
+@ ar_alimenti_troppi | famiglia | più parenti chiedono aiuto alla stessa persona
++ Se non puoi aiutare tutti decide il giudice, guardando chi è il parente più vicino e chi ha più bisogno. {cc:442 tenendo conto della prossimità della parentela e dei rispettivi bisogni}
++ Conta anche se qualcuno può farsi aiutare da altri. {cc:442 abbia di conseguire gli alimenti da obbligati di}
+> Prepara un quadro chiaro delle tue entrate e di chi mantieni già.
+? chi chiede; quanto guadagni; altri obbligati
+~ Mi chiedono soldi sia mia madre sia mio fratello e non ce la faccio | Ho un solo stipendio e due genitori separati da aiutare | Mantengo i figli e adesso anche mio padre vuole gli alimenti | Non riesco a pagare per tutti i parenti che hanno bisogno | Mia nonna e mia sorella hanno fatto domanda contro di me | Chi ha la precedenza se in due mi chiedono gli alimenti? | Devo scegliere fra aiutare mamma e aiutare mio figlio grande | Il giudice può dividere il mio aiuto fra più parenti? | Aiuto già una zia, devo pagare anche per lo zio? | Due sorelle in miseria e io sono l'unico che lavora
+
+@ ar_alimenti_dopo_morte | famiglia | alimenti dopo la morte di chi li pagava
++ L'obbligo di dare gli alimenti finisce quando muore chi li pagava, anche se c'era una sentenza: non passa agli eredi. {cc:448 L'obbligo degli alimenti cessa con la morte dell'obbligato}
+> Gli importi già scaduti e non pagati sono un debito, e si chiedono agli eredi. Puoi chiedere gli alimenti a un altro parente obbligato.
+? data della morte; importi arretrati; altri parenti
+~ Mio fratello mi passava gli alimenti ed è morto, chi paga adesso? | È morto il figlio che manteneva la madre, tocca agli eredi? | Gli eredi di mio zio devono continuare a versarmi gli alimenti? | La sentenza diceva che mio padre doveva aiutarmi, ora è morto | Ricevevo cinquecento euro al mese da mia sorella che è mancata | Gli arretrati degli alimenti li posso chiedere ai suoi figli? | Mio nonno pagava per me per ordine del giudice ed è deceduto | L'obbligo di alimenti si eredita? | Mia cognata vedova non vuole più pagare quello che versava mio fratello | Chi pagava gli alimenti è morto a metà mese
+
+@ ar_alimenti_spesi_male | famiglia | alimenti spesi male da chi li riceve
++ Se hai pagato come stabilito non devi pagare una seconda volta, anche se i soldi sono stati spesi male. {cc:444 non può essere nuovamente richiesto, qualunque uso l'alimentando ne abbia fatto}
+> Paga con bonifico e causale chiara. Se teme che i soldi spariscano, si può chiedere al giudice di aiutare in un altro modo, per esempio in casa.
+? importo pagato; prove; accordo o sentenza
+~ Verso gli alimenti a mio padre e lui li gioca, mi chiede altri soldi | Mia madre ha speso in tre giorni l'assegno del mese e ne vuole un altro | Mio fratello beve con i soldi che gli do per mangiare | Ho già pagato gli alimenti, può chiedermeli di nuovo? | Il parente che aiuto ha perso i soldi, devo ridarglieli? | Le hanno rubato l'assegno che le avevo dato, pago ancora? | Mio figlio adulto butta via gli alimenti in scommesse | Ha regalato ad altri i soldi che gli passo per vivere | Devo controllare come spende gli alimenti? | Pagati gli alimenti ma l'affitto suo non è stato saldato
+
+@ ar_certificato_di_un_altro | registri | chiedere al Comune un certificato di un'altra persona
++ I registri di nascita, matrimonio e morte sono pubblici: il Comune deve dare gli estratti e i certificati che si chiedono. {cc:450 I registri dello stato civile sono pubblici} {cc:450 devono rilasciare gli estratti e i certificati che vengono loro domandati}
++ La copia intera dell'atto si dà solo a chi ha un interesse e se la legge non lo vieta. {dpr396:107 soltanto quando ne e' fatta espressa richiesta da chi vi ha interesse}
+> Scrivi nella domanda perché ti serve: eredità, causa, ricerca di famiglia.
+? nome e data; tipo di certificato; motivo
+~ Posso chiedere il certificato di morte di uno sconosciuto? | Mi serve l'atto di nascita del mio bisnonno per la cittadinanza | Il Comune non mi dà il certificato di matrimonio del mio ex | Come trovo la data di nozze di un debitore? | Voglio la copia integrale dell'atto di nascita di mio padre | L'ufficio anagrafe dice che serve la delega per un certificato di mia zia | Per una causa mi serve sapere se quella persona è sposata | Ho bisogno del certificato di morte della mia vicina per il condominio | Chiunque può vedere i registri dello stato civile? | Sto facendo l'albero genealogico e mi negano gli atti
+
+@ ar_coniuge_indagato_eredita | successioni | eredità quando il coniuge è indagato per omicidio
++ Chi è indagato per avere ucciso o tentato di uccidere il coniuge non può ereditare finché il procedimento è aperto. {cc:463bis Sono sospesi dalla successione il coniuge, anche legalmente separato} {cc:463bis fino al decreto di archiviazione o alla sentenza definitiva di proscioglimento}
++ Nel frattempo i beni li cura una persona nominata dal giudice. {cc:463bis si fa luogo alla nomina di un curatore}
++ Se viene condannato è escluso per sempre. Vale anche per chi è indagato per l'omicidio di un genitore o di un fratello. {cc:463bis il responsabile è escluso dalla successione} {cc:463bis nei confronti di uno o entrambi i genitori, del fratello o della sorella}
+> Chiedi subito la nomina del curatore al tribunale, per bloccare conti e case.
+? stato del procedimento; beni; altri eredi
+~ Mio cognato è accusato di avere ucciso mia sorella e vuole la casa | Il marito indagato per femminicidio può ereditare? | Mio fratello è indagato per la morte di papà, prende la sua parte? | Chi gestisce i beni di una donna uccisa dal compagno unito civilmente? | L'assassino di mia figlia era suo marito, che ne è dell'eredità? | Il genero è in carcere in attesa di giudizio e svuota il conto della moglie morta | Se viene assolto dall'omicidio della moglie eredita? | Come blocchiamo l'eredità finché c'è il processo per omicidio? | Ha tentato di uccidere la moglie, che poi è morta di malattia | I nipoti orfani e il padre accusato di avere ucciso la madre
+
+@ ar_accettato_con_inganno | successioni | accettare o rinunciare all'eredità perché ingannati o minacciati
++ Se hai accettato perché ingannato o minacciato puoi chiedere al giudice di annullare l'accettazione. {cc:482 si può impugnare quando è effetto di violenza o di dolo}
++ Lo stesso vale per la rinuncia. {cc:526 si può impugnare solo se è l'effetto di violenza o di dolo}
++ Hai cinque anni da quando la minaccia è finita o hai scoperto l'inganno. {cc:526 L'azione si prescrive in cinque anni dal giorno in cui è cessata la violenza o è stato scoperto il dolo}
+> Un semplice sbaglio, per esempio non sapere dei debiti, di regola non basta.
+? che cosa hai firmato; chi ti ha ingannato; quando l'hai scoperto
+~ Mia sorella mi ha fatto firmare la rinuncia dicendo che c'erano solo debiti | Ho rinunciato all'eredità perché mio fratello mi minacciava | Mi hanno nascosto i conti e ho rinunciato | Mi hanno convinto ad accettare un'eredità piena di debiti con una bugia | La matrigna mi ha fatto credere che papà non aveva niente | Ho scoperto che l'eredità a cui ho rinunciato valeva un milione | Mi hanno costretto ad accettare l'eredità | Quanti anni ho per impugnare una rinuncia estorta? | Ho firmato dal cancelliere sotto pressione dei miei fratelli
+
+@ ar_testamento_spuntato_dopo | successioni | testamento scoperto dopo avere accettato l'eredità
++ L'accettazione resta valida, ma non devi pagare i lasciti del nuovo testamento oltre il valore dell'eredità, né perdere la tua quota di legittima. {cc:483 l'erede non è tenuto a soddisfare i legati scritti in esso oltre il valore dell'eredità, o con pregiudizio della porzione legittima che gli è dovuta}
++ Il valore dell'eredità lo devi provare tu. {cc:483 L'onere di provare il valore dell'eredità incombe all'erede}
+> Se il testamento nomina altri eredi la questione cambia: porta subito copia al notaio.
+? data del testamento; lasciti; valore dell'eredità
+~ Abbiamo già diviso tutto ed è spuntato un testamento | Due anni dopo la morte di mamma salta fuori un foglio scritto a mano | Il notaio ci chiama per un testamento che non conoscevamo | Ho accettato l'eredità e adesso devo pagare un lascito alla badante | Un testamento nuovo lascia a un amico più di quanto c'è | È comparso un secondo testamento dopo la successione | Ho scoperto in un cassetto le ultime volontà di papà a eredità chiusa | Il nuovo testamento mi obbliga a dare trentamila euro a mio cugino | Avevamo già venduto la casa quando è uscito il testamento | Devo pagare di tasca mia i lasciti scoperti dopo?
+
+@ ar_beneficio_uno_per_tutti | successioni | inventario fatto da un solo erede
++ Se uno accetta con il beneficio d'inventario, giova anche agli altri chiamati, chiunque faccia l'inventario. {cc:510 giova a tutti gli altri, anche se l'inventario è compiuto da un chiamato diverso}
++ Le spese le paga l'eredità, non chi se n'è occupato. {cc:511 sono a carico dell'eredità}
+> Gli altri devono comunque decidere se accettare o rinunciare: non diventano eredi da soli.
+? chi ha accettato; data dell'inventario; altri chiamati
+~ Mio fratello ha già fatto l'inventario, devo rifarlo anch'io? | Basta che uno di noi accetti con beneficio d'inventario? | Chi paga il notaio per l'inventario dell'eredità? | Ho anticipato io le spese dell'inventario, me le rimborsano? | L'inventario di mia sorella vale anche per me? | Siamo quattro eredi e solo uno è andato dal cancelliere | Il cancelliere vuole soldi per i sigilli, li mette l'eredità? | Se accetta con beneficio mia madre siamo coperti anche noi figli? | Devo fare un altro inventario se accetto dopo mio cugino? | Costo dell'inventario diviso fra gli eredi
+
+@ ar_beneficio_rendere_conto | successioni | conti da dare ai creditori con il beneficio d'inventario
++ Chi ha accettato con il beneficio deve spiegare ai creditori come ha gestito i beni. {cc:496 ha l'obbligo di rendere conto della sua amministrazione ai creditori e ai legatari}
++ Se non presenta il conto dopo una richiesta formale rischia di pagare con i propri beni. {cc:497 se non quando è stato costituito in mora a presentare il conto}
++ Degli errori risponde solo se la colpa è grave. {cc:491 se non per colpa grave}
+> Tieni un registro di entrate e uscite con le ricevute, fin dal primo giorno.
+? somme incassate e pagate; richieste dei creditori; date
+~ I creditori di papà vogliono sapere come ho speso i soldi dell'eredità | Ho accettato con beneficio, devo tenere una contabilità? | La banca mi chiede il rendiconto dell'eredità | Ho venduto male un bene dell'eredità, rispondo io? | Che succede se non do i conti ai creditori del defunto? | Mio cugino gestisce l'eredità con beneficio e non mostra niente | Ho perso le ricevute delle spese ereditarie | Un creditore mi ha mandato una lettera perché presenti il conto | Rispondo con la mia casa se sbaglio a gestire l'eredità beneficiata? | Entro quando devo rendere conto ai creditori ereditari?
+
+@ ar_tutto_usufrutto_moglie | successioni | usufrutto di tutto alla moglie e proprietà ai figli
++ Se l'usufrutto lasciato supera quello di cui si poteva disporre, i figli scelgono: rispettano il testamento oppure lasciano la nuda proprietà della parte libera e prendono piena la loro quota. {cc:550 hanno la scelta o di eseguire tale disposizione o di abbandonare la nuda proprietà della porzione disponibile}
++ Per rispettare il testamento devono essere d'accordo tutti. {cc:550 occorre l'accordo di tutti perché la disposizione testamentaria abbia esecuzione}
+> Fate stimare i beni e il valore dell'usufrutto, che dipende dall'età.
+? età della moglie; valore dei beni; figli
+~ Il testamento dà a mamma l'usufrutto e a noi solo la nuda proprietà | Posso avere subito la mia quota invece della nuda proprietà? | La nuova moglie di mio padre ha trent'anni e l'usufrutto di ogni cosa | Il nonno ha lasciato una rendita enorme alla compagna | Usufrutto universale al coniuge, i figli possono opporsi? | Un fratello accetta il testamento e io no, che succede? | Lascio a mia moglie l'uso di tutto e ai figli la proprietà | Per cinquant'anni non potremo usare le case di papà | Il testamento toglie ai figli il godimento dei beni
+
+@ ar_rinuncio_ma_tengo_dono | successioni | rinunciare all'eredità e tenere la casa già ricevuta in dono
++ Un figlio che rinuncia può tenere quello che ha già avuto in dono, entro la parte di cui il defunto poteva disporre liberamente. {cc:552 può sulla disponibile ritenere le donazioni o conseguire i legati a lui fatti}
++ Se però agli altri manca la quota di legittima la donazione può essere ridotta. {cc:552 si riducono le donazioni e i legati fatti a quest'ultimo}
+> Prima di rinunciare fai calcolare quanto vale la donazione: a volte conviene accettare.
+? valore del dono; altri figli; debiti dell'eredità
+~ Ho avuto la casa in dono da papà, se rinuncio all'eredità la tengo? | Mia sorella ha rinunciato ma ha già ricevuto un appartamento | L'eredità ha debiti e io ho avuto dei soldi in regalo anni fa | Rinunciando perdo il terreno che mi aveva donato mia madre? | Mio fratello rinuncia per non mettere in conto la donazione | Conviene rinunciare se ho già ricevuto tanto in vita? | I fratelli possono toccare la donazione di chi ha rinunciato? | Dono ricevuto e rinuncia all'eredità insieme | Ha rinunciato all'eredità del padre ma vive nella villa che gli aveva regalato
+
+@ ar_restituire_parte_casa | successioni | casa donata o lasciata che va divisa con gli eredi esclusi
++ Se si può, si stacca dalla casa la parte che serve a completare la loro quota. {cc:560 la riduzione si fa separando dall'immobile medesimo la parte occorrente per integrare la quota riservata}
++ Se non si può dividere, a seconda dei valori la casa torna nell'eredità oppure chi l'ha la tiene e paga in denaro. {cc:560 l'immobile si deve lasciare per intero nell'eredità} {cc:560 può ritenere tutto l'immobile, compensando in danaro i legittimari}
+> Il primo passo è una stima: casa, eredità intera, quota di ciascuno.
+? valore della casa; divisibilità; quota degli esclusi
+~ Mio fratello ha vinto la causa di legittima, devo dargli metà casa? | La villa donata a me non si può dividere, come pago gli altri? | Posso tenere l'appartamento e dare i soldi a mia sorella esclusa? | Il giudice ha ridotto la donazione della casa | Un quarto della casa spetta a mio nipote, come si fa? | Ho ricevuto un immobile che valeva più della quota disponibile | Devo lasciare la casa per darla agli eredi lesi? | Riduzione della donazione di un immobile, si paga in denaro? | La casa è un monolocale, come si divide con chi era escluso? | Gli eredi vogliono la casa e io offro soldi
+
+@ ar_donatario_in_rovina | successioni | chi ha ricevuto la donazione non ha più niente
++ Se la casa donata è andata persa per colpa sua, o non si può più recuperare, e chi l'ha avuta non ha soldi, quella parte si toglie dal conto dell'eredità. {cc:562 il valore della donazione che non si può recuperare dal donatario si detrae dalla massa ereditaria}
++ Il credito contro di lui resta. {cc:562 restano impregiudicate le ragioni di credito del legittimario}
+> Controlla subito se ha intestato beni ad altri: ci sono rimedi, ma con termini brevi.
+? bene donato; che fine ha fatto; situazione di chi l'ha avuto
+~ Mio fratello ha avuto tutto in dono e l'ha perso al casinò | La casa donata è stata venduta e lui è fallito | Ho diritto alla legittima ma mia sorella non ha più un euro | Il fratello favorito è nullatenente, la mia quota chi me la dà? | Ha bruciato i soldi regalati da papà e l'eredità è vuota | Donazione dissipata e donatario insolvente | L'azienda regalata al primogenito è fallita, noi restiamo senza niente? | Come recupero la mia parte se chi ha avuto il dono è pieno di debiti? | Ha demolito la casa donata e non ha soldi per compensarci | Mio cugino ha ricevuto milioni dal nonno e oggi vive di aiuti
+
+@ ar_nonni_ereditano | successioni | eredità di chi muore senza figli: genitori, fratelli e nonni
++ Senza figli, coniuge e fratelli ereditano i genitori in parti uguali. {cc:568 succedono il padre e la madre in eguali porzioni, o il genitore che sopravvive}
++ Se ci sono anche fratelli dividono con i genitori, ai quali spetta almeno la metà. {cc:571 purché in nessun caso la quota, in cui succedono i genitori o uno di essi, sia minore della metà}
++ Se mancano genitori e fratelli ereditano i nonni, metà per ciascun ramo. {cc:569 succedono per una metà gli ascendenti della linea paterna e per l'altra metà gli ascendenti della linea materna}
+> Se c'era un coniuge le quote cambiano: dillo subito.
+? genitori vivi; fratelli; coniuge
+~ Nostro figlio celibe è morto, siamo noi gli eredi? | È morto mio fratello senza figli, dividiamo con mamma? | Il papà assente eredita dal figlio che non ha mai visto? | Ragazzo di vent'anni morto in moto, chi prende l'assicurazione e i risparmi? | I nonni materni e quelli paterni ereditano insieme? | Quanto spetta ai genitori se ci sono anche due fratelli? | Mia figlia single aveva una casa, a chi va? | Il fratellastro eredita quanto me? | Muore un figlio unico non sposato con un solo genitore vivo
+
+@ ar_tutore_nel_testamento | successioni | testamento a favore del tutore o dell'amministratore di sostegno
++ Il testamento a favore del tutore è nullo se fatto dopo la sua nomina e prima dell'approvazione dei conti. {cc:596 se fatte dopo la nomina di questo e prima che sia approvato il conto}
++ È valido se il tutore è un genitore, un figlio, un fratello o il coniuge. {cc:596 che è ascendente, discendente, fratello, sorella o coniuge del testatore}
++ Regole simili valgono per l'amministratore di sostegno, che però può ereditare se è un parente entro il quarto grado o la persona che viveva con lui. {cc:411 in favore dell'amministratore di sostegno che sia parente entro il quarto grado del beneficiario}
+> Confronta le date: nomina, testamento, approvazione del conto.
+? data della nomina; data del testamento; parentela
+~ La zia ha lasciato tutto al suo amministratore di sostegno | L'avvocato che faceva da tutore si trova nel testamento | L'amministratore di sostegno estraneo è diventato erede universale | Sono la figlia e la tutrice, posso ereditare da papà? | Il tutore ha convinto il nonno a scrivere il testamento per lui | Il testamento è di un mese dopo la nomina del tutore | Un amministratore di sostegno può ricevere un'eredità dall'assistito? | Il nipote che lo assisteva per nomina del giudice ha preso la casa | L'ex tutore era nel testamento fatto dopo la fine dell'incarico
+
+@ ar_notaio_testimone_erede | successioni | lascito al notaio o a un testimone del testamento
++ È nullo il lascito al notaio che ha ricevuto il testamento, ai testimoni o all'interprete. {cc:597 Sono nulle le disposizioni a favore del notaio o di altro ufficiale che ha ricevuto il testamento pubblico}
++ È nullo anche se il lascito passa da un prestanome. {cc:599 sono nulle anche se fatte sotto nome d'interposta persona}
+> Cade solo quel lascito: il resto del testamento di regola rimane.
+? testimoni presenti; lascito; legami fra le persone
+~ Il testimone del testamento della nonna ha ricevuto un quadro | Mia cugina era testimone dal notaio e ha avuto dei soldi | Il notaio si trova fra i beneficiari | Posso fare da testimone se nel testamento c'è un lascito per me? | L'interprete che traduceva per mio zio ha ereditato una moto | Ha lasciato una somma alla moglie del notaio | Chi non può fare da testimone a un testamento? | Il testimone ha preso la casa, il testamento è tutto nullo? | Lascito finto a un amico per darlo al testimone | Vorrei ricompensare nel testamento chi mi fa da testimone
+
+@ ar_testamento_segreto | successioni | testamento segreto
++ Si scrive da soli o si fa scrivere, si firma, si chiude in una busta sigillata e si consegna al notaio davanti a due testimoni. {cc:604 può essere scritto dal testatore o da un terzo} {cc:605 in presenza di due testimoni, consegna personalmente al notaio la carta così sigillata}
++ Se manca qualcosa può valere come testamento scritto a mano, quando ne ha i requisiti. {cc:607 ha effetto come testamento olografo, qualora di questo abbia i requisiti}
++ Si può ritirare quando si vuole. {cc:608 essere ritirati in ogni tempo dalle mani del notaio}
+> Chi non può leggere non può usare questa forma: serve il testamento pubblico.
+? chi scrive il testo; notaio; motivo della segretezza
+~ Vorrei un testamento che nemmeno il notaio conosca | Posso consegnare al notaio una busta chiusa con le mie volontà? | Voglio riprendermi il testamento che ho lasciato dal notaio | La busta sigillata del testamento era aperta | Il testamento in busta chiusa è scritto da mia figlia, vale? | Differenza fra testamento segreto e olografo | Non voglio che i testimoni sappiano che cosa ho scritto | Ho depositato un testamento e adesso lo rivoglio
+
+@ ar_testamento_in_viaggio | successioni | testamento fatto in nave o in aereo
++ Durante un viaggio in mare il testamento può riceverlo il comandante; in aereo anche, con uno o due testimoni. {cc:611 può essere ricevuto a bordo della nave dal comandante di essa} {cc:616 in presenza di uno o, quando è possibile, di due testimoni}
++ Perde valore tre mesi dopo lo sbarco in un posto dove si può fare un testamento normale. {cc:615 perde la sua efficacia tre mesi dopo lo sbarco del testatore}
+> In ogni caso resta possibile scriverlo a mano, con data e firma.
+? viaggio; data dello sbarco; testimoni
+~ Mio padre ha fatto testamento sulla nave da crociera | Si può dettare il testamento al comandante? | In volo è stato male e ha detto le sue volontà al pilota | Il testamento fatto a bordo vale ancora dopo un anno? | Lavoro sulle petroliere, posso fare testamento in mare? | Mio zio marinaio ha lasciato tutto a noi durante la traversata | Il capitano ha scritto le ultime volontà di un passeggero | Testamento durante una traversata oceanica | Quanto dura un testamento fatto in aereo? | È morto due mesi dopo lo sbarco e aveva fatto testamento in nave
+
+@ ar_testamento_militare | successioni | testamento di un militare in missione
++ In zona di guerra, o all'estero dove le comunicazioni sono interrotte, il testamento può riceverlo un ufficiale o un cappellano, con due testimoni. {cc:617 può essere ricevuto da un ufficiale o da un cappellano militare} {cc:617 in presenza di due testimoni}
++ Perde valore tre mesi dopo il ritorno dove si può fare un testamento normale. {cc:618 perde la sua efficacia tre mesi dopo il ritorno del testatore}
+> Prima di partire conviene lasciarne uno scritto a mano o dal notaio.
+? missione; data del rientro; chi l'ha ricevuto
+~ Mio figlio soldato ha fatto testamento in missione all'estero | Un cappellano militare può raccogliere un testamento? | Parto per una zona di guerra e voglio sistemare le mie cose | Il testamento dato all'ufficiale vale dopo il rientro? | Mio marito militare è morto in missione e aveva scritto le volontà | Volontario della Croce Rossa in zona di guerra e testamento | Testamento di un prigioniero di guerra | Sono di presidio fuori dall'Italia, come faccio testamento? | È tornato dalla missione da sei mesi, il testamento fatto là è buono? | L'ufficiale ha perso il testamento del soldato
+
+@ ar_erede_di_facciata | successioni | erede scelto per passare i beni a un'altra persona
++ Se il testamento nomina una persona ma il defunto voleva che i beni andassero a un'altra, non si può obbligarla in tribunale. {cc:627 Non è ammessa azione in giudizio per accertare che le disposizioni fatte a favore di persona dichiarata nel testamento sono soltanto apparenti}
++ Se però ha consegnato i beni di sua volontà, non può chiederli indietro. {cc:627 non può agire per la ripetizione, salvo che sia un incapace}
++ È diverso quando il giro serve a far avere i beni a chi per legge non può riceverli: allora si può contestare. {cc:627 impugnati come fatti per interposta persona a favore d'incapaci a ricevere}
+> Se puoi ancora scegliere, scrivi nel testamento il vero destinatario.
+? testo del testamento; accordo a voce; beni consegnati
+~ Papà ha lasciato la casa a un amico con l'accordo che la desse a me | L'erede doveva passarmi i soldi ma se li tiene | Mio zio ha usato un prestanome nel testamento per la sua amante | Mi ha promesso davanti a tutti che i beni erano per me ma il testamento dice lui | Ho consegnato i beni a chi voleva il defunto e ora mi pento | Posso fare causa a chi ha ereditato solo per conto mio? | Il testamento nomina mio cugino ma sapevamo tutti che era per me | Fiduciario che non rispetta la volontà del morto | Ha ereditato con la parola d'onore di dividere con noi | Si può lasciare a uno perché dia a un altro in segreto?
+
+@ ar_a_chi_mi_curera | successioni | testamento «a chi si prenderà cura di me»
++ Il lascito è nullo se non si riesce a capire con certezza chi è la persona. {cc:628 a favore di persona che sia indicata in modo da non poter essere determinata}
++ Se invece dal testamento e dai fatti si capisce chi è, il lascito vale. {cc:625 quando dal contesto del testamento o altrimenti risulta in modo non equivoco quale persona il testatore voleva nominare}
+> Scrivi sempre nome, cognome e data di nascita. Per avere assistenza in cambio c'è un contratto apposito.
+? parole del testamento; chi ha curato il defunto; altri eredi
+~ La nonna ha scritto «lascio tutto a chi mi curerà» | Nel testamento c'è scritto «alla mia cara amica» e basta | Ho assistito lo zio per anni e il testamento parla di chi lo avrebbe assistito | Ha lasciato i soldi al suo migliore amico senza dire il nome | Come si capisce chi è l'erede se il testamento è vago? | Il testamento dice solo «ai miei nipoti preferiti» | «Tutto a chi mi vorrà bene», è valido? | Due persone dicono di essere quella del testamento | Lascito a una persona che nessuno sa chi sia
+
+@ ar_lascito_messe_poveri | successioni | lasciti per messe, poveri o beneficenza
++ I lasciti per le messe valgono se si capisce la somma o quali beni usare: è un obbligo per l'erede. {cc:629 sono valide qualora siano determinati i beni o possa essere determinata la somma da impiegarsi a tale fine}
++ Se hai scritto solo «ai poveri», si intendono quelli del posto dove vivevi. {cc:630 s'intendono fatte in favore dei poveri del luogo in cui il testatore aveva il domicilio al tempo della sua morte}
+> Meglio indicare l'ente con nome e codice fiscale, e una persona che controlli.
+? testo del lascito; somma; ente
+~ Mia nonna ha lasciato diecimila euro per dire messe | Vorrei lasciare i miei soldi ai poveri, come lo scrivo? | L'erede deve far celebrare le messe volute dal defunto? | Lo zio ha scritto «tutto in beneficenza» senza dire a chi | Il parroco chiede i soldi delle messe scritte nel testamento | Un lascito ai poveri del paese chi lo riceve? | Lascio una somma per la mia anima, vale? | Come faccio a essere sicuro che la mia beneficenza sia rispettata? | Il testamento parla dei bisognosi senza nominare un ente | Voglio lasciare qualcosa per i senzatetto della mia città
+
+@ ar_erede_scelto_da_altri | successioni | testamento che fa scegliere l'erede a un'altra persona
++ Non puoi lasciare a un altro la scelta dell'erede o della sua quota: è nullo. {cc:631 si fa dipendere dall'arbitrio di un terzo l'indicazione dell'erede o del legatario}
++ Puoi però lasciare una cosa precisa a una persona da scegliere fra più persone che hai indicato tu. {cc:631 in favore di persona da scegliersi dall'onerato o da un terzo tra più persone determinate dal testatore}
+> Se hai dubbi su chi scegliere puoi cambiare il testamento tutte le volte che vuoi.
+? testo; persone indicate; chi deve scegliere
+~ Voglio che sia mia sorella a decidere chi eredita | Il testamento dice che sceglierà il parroco l'erede | Papà ha scritto «mia moglie deciderà le quote dei figli» | Posso far scegliere al mio avvocato a chi dare i beni? | Lascio il quadro a uno dei miei nipoti, scelga mio figlio quale | Chi decide se il testamento non dice a quale nipote va l'anello? | Il nonno ha delegato a un amico la divisione dell'eredità fra noi | È valido far decidere le percentuali a un'altra persona? | L'incaricato non vuole scegliere a chi dare il gioiello | Nel testamento la scelta dell'erede è lasciata al notaio
+
+@ ar_testamenti_a_scambio | successioni | ti lascio la casa se tu lasci la tua a me
++ È nullo il lascito fatto a condizione che l'altro ti metta nel suo testamento. {cc:635 a condizione di essere a sua volta avvantaggiato nel testamento dell'erede o del legatario}
+> Ognuno può fare il proprio testamento a favore dell'altro, su fogli separati e senza condizioni: ma ciascuno potrà cambiarlo quando vuole.
+? testo dei due testamenti; legame fra le persone; beni
+~ Io lascio a te e tu lasci a me, si può scrivere? | Mia sorella mi lascia la casa solo se io le lascio la mia | Due amici che si nominano eredi a vicenda | Testamento con la condizione che anche lui mi faccia erede | Il mio compagno vuole un patto per ereditare l'uno dall'altra | Ha scritto «gli lascio tutto se lui ha lasciato tutto a me» | Vorremmo testamenti legati uno all'altro | È valido un testamento che chiede un testamento in cambio? | Mio cugino mi nomina erede a patto che lo nomini anch'io
+
+@ ar_erede_per_tempo | successioni | erede solo per qualche anno
++ Non si può essere eredi fino a una certa data o da una certa data: la scadenza si considera non scritta. {cc:637 Si considera non apposto a una disposizione a titolo universale il termine dal quale l'effetto di essa deve cominciare o cessare}
+> Per lasciare qualcosa a tempo si può usare un lascito preciso, per esempio l'usufrutto di una casa per dieci anni.
+? testo del testamento; beni; durata voluta
+~ Voglio che mio figlio erediti solo fra dieci anni | Nominare erede una persona fino al 2040 | Papà ha scritto che siamo eredi quando compiamo trent'anni | Lascio tutto a mia moglie per cinque anni e poi ai nipoti | L'eredità con la scadenza è valida? | Il testamento dice che sarò erede dopo la laurea di mia sorella | Erede a tempo determinato | La nonna vuole che ereditiamo solo tre anni dopo la sua morte | Il termine scritto nel testamento va rispettato?
+
+@ ar_lascito_da_rifiutare | successioni | rifiutare una cosa lasciata per testamento
++ Il lascito di una cosa è tuo senza bisogno di accettarlo, ma puoi rinunciare. {cc:649 Il legato si acquista senza bisogno di accettazione, salva la facoltà di rinunziare}
++ Chi ha interesse può farti dare un termine dal giudice: se non rispondi non puoi più rinunciare. {cc:650 il legatario perde il diritto di rinunziare}
+> Se riguarda una casa la rinuncia va scritta: conviene passare dal notaio.
+? cosa lasciata; spese che comporta; richieste ricevute
+~ Mi hanno lasciato un rudere e non lo voglio | Posso rifiutare il cane che mi ha lasciato la zia nel testamento? | Il legato è una barca piena di debiti di ormeggio | Gli eredi vogliono sapere se accetto il quadro | Mi arriva una lettera del giudice per dire se rinuncio al lascito | Non voglio il terreno che mi ha lasciato un amico | Entro quando si rinuncia a un lascito? | Ho ereditato un garage che costa più di quanto vale | Se sto zitto il lascito diventa mio?
+
+@ ar_lascito_meta_casa | successioni | lasciare una casa che era solo in parte del defunto
++ Se il defunto aveva solo una parte della casa, il lascito vale per quella parte. {cc:652 il legato è valido solo relativamente a questa parte o a questo diritto}
++ Vale per tutta la casa solo se risulta che la voleva lasciare intera. {cc:652 salvo che risulti la volontà del testatore di legare la cosa per intero}
+> Controlla in catasto e nei registri immobiliari di chi è l'altra parte.
+? intestatari; testo del testamento; quota del defunto
+~ Mio zio mi ha lasciato la casa ma metà era della moglie | Il testamento mi dà l'appartamento intero e lui ne aveva un terzo | Papà ha lasciato a me la barca che aveva con un socio | Mi spetta tutta la casa se il defunto era comproprietario? | Mamma ha lasciato il box a mia sorella ma era cointestato con papà | Il lascito riguarda un terreno diviso con i cugini | Il nonno aveva solo la nuda proprietà e me l'ha lasciata | L'altro proprietario non vuole darmi la casa del testamento | Ha disposto di un immobile in comunione con la zia | Lasciata per testamento una casa di cui aveva la metà
+
+@ ar_lascito_generico | successioni | lascito di una cosa non precisata
++ Vale anche se è indicato solo il tipo di cosa, come «un'auto» o «un orologio», pure se il defunto non ne aveva. {cc:653 È valido il legato di cosa determinata solo nel genere}
++ Di solito sceglie l'erede, che deve dare una cosa almeno di qualità media. {cc:664 spetta all'onerato} {cc:664 di qualità non inferiore alla media}
++ Se il testamento dà due possibilità, la scelta è ancora dell'erede, salvo che dica altro. {cc:665 la scelta spetta all'onerato, a meno che il testatore l'abbia lasciata al legatario o a un terzo}
+> Se possibile accordatevi per iscritto sul valore.
+? parole del testamento; cose presenti nell'eredità; chi deve dare
+~ Nonno mi ha lasciato «un'automobile» senza dire quale | Il testamento mi dà un orologio ma ne aveva dieci | L'erede vuole darmi il gioiello più brutto | Posso scegliere io il quadro che mi spetta? | Ha lasciato un pianoforte ma in casa non c'era | «La casa al mare o quella in montagna», chi decide? | Mi tocca un cavallo della scuderia, quale? | Lascito di un anello d'oro qualsiasi | L'erede deve comprare la moto promessa nel testamento? | Il testamento dice «una somma o un terreno» e il figlio mi dà il terreno
+
+@ ar_lasciata_cosa_gia_mia | successioni | testamento che mi lascia una cosa già mia
++ Se la cosa era già tua quando ha scritto il testamento, e lo è ancora, il lascito è nullo. {cc:656 è nullo, se la cosa si trova in proprietà di lui anche al tempo dell'apertura della successione}
++ Se l'hai avuta dal defunto dopo il testamento, il lascito non ha più effetto. {cc:657 ha acquistato dal testatore, a titolo oneroso o a titolo gratuito, la cosa a lui legata, il legato è senza effetto}
+> Non puoi chiedere il valore al posto della cosa, salvo casi particolari di acquisto a pagamento da altri.
+? data del testamento; data in cui è diventata tua; come l'hai avuta
+~ Il testamento mi lascia la moto che papà mi aveva già regalato | Mi hanno lasciato un terreno che era già intestato a me | Avevo comprato la casa dallo zio e poi la trovo nel suo testamento | Mi spetta qualcosa al posto della cosa che avevo già? | Nel testamento c'è un gioiello che la nonna mi ha dato in vita | Ha scritto che mi lascia l'auto ma me l'aveva venduta l'anno prima | Il lascito riguarda un bene che è mio da sempre | Ho pagato quel quadro e dopo scopro che me lo lasciava | Posso chiedere i soldi se il bene lasciato era già mio? | Dono in vita e lascito della stessa cosa
+
+@ ar_erede_con_un_di_piu | successioni | erede che riceve anche una cosa in più
++ Se a uno degli eredi è lasciata anche una cosa precisa, gli spetta per intero, oltre alla sua quota: il peso è di tutta l'eredità. {cc:661 si considera come legato per l'intero ammontare}
+> Resta il limite della legittima degli altri: se la cosa vale molto va fatto il conto.
+? testo; valore della cosa in più; altri eredi
+~ Oltre alla mia quota il testamento mi dà il garage | Mio fratello prende un terzo e in più la casa, è giusto? | Che cos'è il prelegato? | Il quadro lasciato a me si toglie dalla mia parte? | Siamo tre eredi e a uno papà ha dato qualcosa in più | L'auto va a me e il resto si divide fra tutti | La somma in più per mio fratello la paghiamo tutti? | Prima si toglie il lascito e poi si divide? | Al figlio che l'ha assistita ha lasciato una cosa extra
+
+@ ar_chi_consegna_lascito | successioni | chi deve consegnare e pagare un lascito
++ Se il testamento non dice niente ci pensano tutti gli eredi, ciascuno in proporzione alla sua quota. {cc:662 Quando il testatore non ha disposto, alla prestazione sono tenuti gli eredi}
++ Se è stato incaricato un solo erede, tocca solo a lui. {cc:663 questi solo è tenuto a soddisfarlo}
++ Le spese per la consegna sono di chi deve darlo. {cc:672 sono a carico dell'onerato}
+> Chiedi la consegna per iscritto, con una data.
+? testo; eredi e quote; spese previste
+~ Il testamento mi lascia ventimila euro, a quale erede li chiedo? | Mio fratello dice che il lascito alla colf lo pago io | Chi paga il trasporto del pianoforte lasciato a mia cugina? | Siamo tre eredi, dobbiamo dare i soldi all'associazione tutti insieme? | Papà ha messo il lascito solo a carico mio | Gli eredi si rimpallano chi deve darmi il lascito | Spese di consegna di un legato | La mia parte di eredità è piccola, quanto devo mettere per il lascito?
+
+@ ar_lascito_rovinato | successioni | cosa lasciata per testamento distrutta o cambiata
++ La cosa si riceve come si trova quando muore il testatore, con tutto quello che le appartiene. {cc:667 deve essere prestata al legatario nello stato in cui si trova al tempo della morte del testatore}
++ Se era andata distrutta prima della morte, il lascito non vale più. {cc:673 Il legato non ha effetto se la cosa legata è interamente perita durante la vita del testatore}
++ Se è un terreno, comprende anche quello che vi è stato costruito. {cc:667 sono comprese nel legato anche le costruzioni fatte nel fondo}
+> Se si è rovinata dopo la morte per colpa dell'erede si possono chiedere i danni.
+? cosa lasciata; quando si è rovinata; colpa di qualcuno
+~ La casa del testamento è crollata prima che lui morisse | Mi ha lasciato un terreno e poi ci ha costruito una villa | Il quadro lasciato a me è bruciato a casa dell'erede | Chi ripara la casa lasciata per testamento? | La barca è affondata una settimana dopo la morte | Il motorino del testamento non funziona, lo devono aggiustare? | Con la casa mi spettano anche cantina e posto auto? | L'orologio lasciato a me era già stato rubato | Il terreno lasciato a mio cugino adesso ha un capannone
+
+@ ar_rendita_nel_testamento | successioni | somma ogni mese lasciata per testamento
++ La prima rata parte dalla morte di chi ha fatto il testamento. {cc:670 il primo termine decorre dalla morte del testatore}
++ Di regola si può chiedere quando la rata scade; se è per vivere, anche all'inizio. {cc:670 Si può tuttavia esigere all'inizio del termine il legato a titolo di alimenti}
++ Se il lascito è «per gli alimenti» copre il necessario per vivere, salvo parole diverse. {cc:660 comprende le somministrazioni indicate dall'art. 438}
+> Chiedi agli eredi un accordo scritto con date e conto su cui pagare.
+? importo; ogni quanto; eredi che devono pagare
+~ Papà ha ordinato agli eredi di darmi mille euro al mese | La zia mi ha lasciato una rendita, da quando parte? | Gli eredi non mi versano l'assegno mensile scritto nel testamento | Voglio lasciare alla mia compagna una somma fissa ogni mese | Il testamento prevede gli alimenti per la vecchia domestica | La rendita annuale si paga a inizio o a fine anno? | È morto a marzo, il primo pagamento quando spetta? | Mio fratello deve mantenermi per volere di mamma nel testamento | Lascito di una cifra ogni anno a un'amica | Chi riceveva la rendita del testamento è morto a metà periodo
+
+@ ar_stessa_cosa_a_due | successioni | stessa cosa lasciata a due persone
++ Se la stessa cosa è lasciata a più persone e una non può o non vuole, la sua parte va agli altri, salvo che il testamento dica diversamente. {cc:675 L'accrescimento ha luogo anche tra più legatari ai quali è stato legato uno stesso oggetto}
++ Con l'usufrutto lasciato insieme succede anche quando uno muore dopo. {cc:678 viene a mancare dopo conseguito il possesso della cosa su cui cade l'usufrutto}
+> Prima si guarda se chi manca ha figli che prendono il suo posto.
+? testo; chi manca; figli di chi manca
+~ La nonna ha lasciato la casa al mare a me e a mio cugino che è morto prima | Il quadro è per noi due sorelle ma una non lo vuole | Usufrutto lasciato ai miei genitori insieme, papà è mancato | Il terreno era per tre nipoti e uno ha rinunciato | Lo stesso gioiello è lasciato a due persone | La parte dell'amico che rinuncia al lascito va a me? | Mio zio e mia zia avevano l'usufrutto, adesso è morto lui | Due beneficiari per la stessa auto | Uno dei due a cui era lasciata la barca è morto prima del testatore | Il lascito era a me e a mia moglie, che è deceduta
+
+@ ar_ritorna_vecchio_testamento | successioni | ripensarci e far valere di nuovo il vecchio testamento
++ Puoi annullare la revoca: il vecchio testamento torna valido. {cc:681 può essere a sua volta revocata sempre con le forme stabilite dall'articolo precedente} {cc:681 rivivono le disposizioni revocate}
++ Se un secondo testamento ha revocato il primo, la revoca resta anche quando l'erede nuovo è morto prima o rinuncia. {cc:683 conserva la sua efficacia anche quando questo rimane senza effetto}
+> È più sicuro scrivere un testamento nuovo che dica tutto.
+? date dei testamenti; testo della revoca; dove si trovano
+~ Ho revocato il testamento e adesso voglio che valga di nuovo quello vecchio | Papà ha annullato l'ultimo testamento, torna buono il primo? | Il secondo testamento nominava uno che è morto, vale il primo? | Come si revoca una revoca? | Mia zia ha cambiato idea tre volte sul testamento | Ho strappato la revoca, basta? | Rivive il testamento di dieci anni fa? | La nonna ha scritto «torno al testamento del 2015» | Il testamento nuovo non serve più, posso usare quello di prima?
+
+@ ar_dopo_di_me_figlio | successioni | che cosa succede al figlio disabile dopo la morte dei genitori
++ Se il figlio è interdetto, un genitore può lasciargli i beni con l'obbligo che alla sua morte vadano a chi si è preso cura di lui. {cc:692 con l'obbligo di conservare e restituire alla sua morte i beni anche costituenti la legittima}
++ Se le persone che lo curano sono più d'una, dividono in base al tempo di assistenza. {cc:692 sono attribuiti proporzionalmente al tempo durante il quale gli stessi hanno avuto cura dell'interdetto}
++ Il figlio usa i beni e li amministra; per venderli serve il permesso del giudice. {cc:693 ha il godimento e la libera amministrazione dei beni che formano oggetto della sostituzione} {cc:694 può consentire l'alienazione dei beni che formano oggetto della sostituzione in caso di utilità evidente}
+> Fuori da questo caso un vincolo così è nullo. Ci sono altre strade: trust, amministratore di sostegno, lascito con obbligo di assistenza.
+? situazione del figlio; interdizione o amministratore; chi lo può seguire
+~ Chi penserà a mio figlio disabile quando non ci sarò più? | Voglio lasciare i beni a nostra figlia e poi a chi l'ha assistita | Testamento per un figlio che non può gestirsi | Dopo di noi, come proteggo mio figlio autistico? | Lascio la casa a mio figlio interdetto e poi alla comunità che lo cura | Mia sorella si occuperà del ragazzo, vorrei che ereditasse dopo di lui | Come garantisco una rendita a una figlia non autosufficiente? | Ho paura che dopo la mia morte rubino tutto a mio figlio malato | Sostituzione fedecommissaria, a che serve? | Siamo anziani e nostro figlio ha bisogno di assistenza a vita
+
+@ ar_usufrutto_a_catena | successioni | usufrutto lasciato prima a uno e poi a un altro
++ Se lasci l'usufrutto a più persone una dopo l'altra, vale solo per la prima. {cc:698 ha valore soltanto a favore di quelli che alla morte del testatore si trovano primi chiamati a goderne}
++ Lo stesso vale per una rendita. {cc:698 è lasciato a più persone successivamente l'usufrutto, una rendita o un'annualità}
+> Se vuoi proteggere due persone, puoi lasciare l'usufrutto a tutte e due insieme.
+? persone indicate; bene; testo
+~ Lascio l'usufrutto a mia moglie e dopo di lei a mia sorella | Papà ha dato l'usufrutto prima a mamma e poi a me | Quando muore la zia l'usufrutto passa a mio cugino? | Voglio che la casa la usi mio fratello e alla sua morte la badante | Usufrutto successivo, è valido? | Il testamento prevede tre usufruttuari uno dopo l'altro | La rendita doveva passare da mia nonna a mia madre | Il secondo della lista può pretendere l'usufrutto? | Usufrutto a vita a uno e poi a un altro nel testamento | Prima il compagno e poi la figlia possono usare la casa lasciata
+
+@ ar_borsa_di_studio_testamento | successioni | premi o borse di studio lasciati per testamento
++ Puoi lasciare somme da dare ogni anno, anche per sempre, per studio, lavoro, nascite, matrimoni o assistenza. {cc:699 È valida la disposizione testamentaria avente per oggetto l'erogazione periodica, in perpetuo o a tempo}
++ Chi le riceve si sceglie in una categoria o fra i discendenti di certe famiglie. {cc:699 a favore di persone da scegliersi entro una determinata categoria}
+> Indica chi gestisce i soldi e con quali criteri. Per cifre importanti conviene una fondazione.
+? somma; chi può riceverla; chi la gestisce
+~ Vorrei creare con il testamento una borsa di studio per i ragazzi del paese | Il nonno ha lasciato un premio per ogni nipote che si sposa | Un lascito annuale per i giovani musicisti | Come faccio un premio di studio in memoria di mia figlia? | Il testamento dà mille euro a ogni bambino nato in famiglia | Posso lasciare soldi per aiutare chi impara il mestiere di falegname? | Gli eredi devono pagare ogni anno il premio voluto dallo zio? | Borsa di studio perpetua, è possibile? | Lasciare fondi per l'assistenza agli anziani del quartiere | Voglio che i miei risparmi paghino l'università ai più bravi

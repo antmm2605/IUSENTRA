@@ -1,0 +1,205 @@
+# Reati contro lo Stato, la giustizia, la religione, i defunti e la salute pubblica ancora senza risposta (27/12/2026)
+@ ar_offesa_presidente | penale | offesa al Presidente della Repubblica
++ Chi offende l'onore del Presidente della Repubblica rischia da uno a cinque anni. {cp:278 Chiunque offende l'onore o il prestigio del Presidente della Repubblica, è punito con la reclusione da uno a cinque anni}
+> Criticare le sue scelte è permesso: il reato è l'insulto. Vale anche per un post.
+? parole usate; dove; atto ricevuto
+~ Ho scritto un insulto al Capo dello Stato sotto un video | Mi hanno denunciato per un post contro Mattarella | Si può criticare il Presidente della Repubblica? | Mio figlio ha fatto un meme offensivo sul Presidente | Rischio il carcere per una battuta sul Quirinale? | Ho cancellato il commento contro il Presidente, basta? | In piazza ho urlato parolacce al Capo dello Stato | Offendere il Presidente è diverso da offendere un ministro? | La polizia postale mi chiama per una frase sul Presidente | Vignetta satirica sul Capo dello Stato
+
+@ ar_offesa_istituzioni | penale | offesa alla Repubblica, al Governo, ai giudici o alla bandiera
++ Chi disprezza in pubblico la Repubblica, il Parlamento, il Governo o la magistratura rischia una multa da mille a cinquemila euro. {cp:290 Chiunque pubblicamente vilipende la Repubblica, le Assemblee legislative o una di queste, ovvero il Governo o la Corte Costituzionale o l'Ordine giudiziario, è punito} {cp:290 con la multa da euro 1.000 a euro 5.000}
++ Per gli insulti alla bandiera c'è la multa; chi la distrugge o la imbratta apposta rischia fino a due anni. {cp:292 Chiunque vilipende con espressioni ingiuriose la bandiera nazionale o un altro emblema dello Stato è punito con la multa} {cp:292 è punito con la reclusione fino a due anni}
+> La critica anche dura è libera: conta se le parole sono solo disprezzo.
+? parole o gesti; luogo; atto ricevuto
+~ Ho bruciato una bandiera italiana durante una protesta | Ho scritto che il Governo è una banda di ladri | Posso insultare i giudici su internet? | Mio nipote ha imbrattato la bandiera della scuola | Mi accusano di vilipendio, che vuol dire? | Ho strappato il tricolore a uno stadio | Un comico offende il Parlamento, è reato? | Ho detto in piazza che lo Stato fa schifo | La bandiera appesa sul balcone è a brandelli, rischio? | Offese alle forze armate in un comizio
+
+@ ar_soldi_a_funzionario | penale | offrire soldi a un poliziotto o a un impiegato pubblico
++ È reato anche solo offrire soldi, pure se l'altro rifiuta. {cp:322 Chiunque offre o promette denaro od altra utilità non dovuti ad un pubblico ufficiale o ad un incaricato di un pubblico servizio} {cp:322 qualora l'offerta o la promessa non sia accettata}
++ Se accetta siete puniti tutti e due. {cp:321 si applicano anche a chi}
+> Non fare altre proposte per rimediare e parla subito con un avvocato.
+? che cosa hai offerto; a chi; verbale
+~ Ho dato cinquanta euro al vigile per non farmi fare la multa | L'impiegato del Comune mi ha chiesto un regalo per la pratica | Ho offerto una cena al funzionario e mi ha denunciato | Il carabiniere ha scritto che volevo corromperlo | Ho portato un prosciutto al geometra del Comune | Se il medico pubblico prende soldi per anticipare la visita? | Avevo solo scherzato offrendo soldi all'ispettore | Tentata corruzione, che cosa rischio? | Il collaudatore vuole una busta | Ho promesso un lavoro al figlio dell'assessore
+
+@ ar_confessare_mazzetta | penale | confessare una mazzetta prima delle indagini
++ Non sei punito se denunci tutto da solo entro quattro mesi dal fatto, prima di sapere delle indagini, e dai prove utili. {cp:323ter prima di avere notizia che nei suoi confronti sono svolte indagini in relazione a tali fatti e, comunque, entro quattro mesi dalla commissione del fatto, lo denuncia volontariamente e fornisce indicazioni utili e concrete}
++ Devi anche mettere a disposizione quello che hai ricevuto. {cp:323ter è subordinata alla messa a disposizione dell'utilità dallo stesso percepita}
+> Il tempo è breve: vai da un avvocato penalista prima di parlare con altri.
+? data del fatto; somme; prove
+~ Ho pagato una tangente e me ne pento | Ho preso una bustarella due mesi fa e voglio dirlo | Se denuncio io la corruzione mi puniscono? | Il funzionario mi ha obbligato a pagare e vorrei denunciarlo | Quanto tempo ho per confessare una mazzetta? | Ho ricevuto soldi per una gara truccata e voglio collaborare | Posso evitare il processo restituendo la tangente? | La mia azienda pagava un dirigente pubblico | Denunciare un giro di mazzette a cui ho partecipato | Ho paura che gli altri parlino prima di me
+
+@ ar_contributo_speso_altrove | penale | contributo pubblico speso per un'altra cosa
++ Chi riceve un contributo pubblico per uno scopo e lo usa per altro rischia da sei mesi a quattro anni. {cp:316bis destinati alla realizzazione di una o più finalità, non li destina alle finalità previste} {cp:316bis è punito con la reclusione da sei mesi a quattro anni}
+> Se il progetto è saltato avvisa l'ente e proponi di restituire: farlo prima delle indagini conta molto.
+? bando; somma; come è stata spesa
+~ Ho preso i fondi per il negozio e ho pagato i debiti | Il contributo per i macchinari l'ho usato per gli stipendi | Mi chiedono indietro il finanziamento europeo | Avevo soldi pubblici per ristrutturare e non ho fatto i lavori | Il finanziamento agevolato serviva per un'altra cosa | L'associazione ha usato i fondi del Comune per una festa | La Finanza controlla il bando che ho vinto | Posso cambiare progetto dopo aver ricevuto il contributo? | Ho venduto il trattore comprato con i fondi agricoli | Malversazione, che cosa rischio?
+
+@ ar_impiegato_tiene_soldi_errore | penale | impiegato pubblico che si tiene soldi dati per sbaglio
++ Il pubblico impiegato che approfitta di un tuo errore e tiene i soldi commette reato, da sei mesi a tre anni. {cp:316 giovandosi dell'errore altrui, riceve o ritiene indebitamente, per sé o per un terzo, denaro od altra utilità, è punito con la reclusione da sei mesi a tre anni}
+> Chiedi subito la restituzione per iscritto all'ufficio e tieni la ricevuta.
+? ufficio; somma; ricevuta
+~ Ho pagato due volte allo sportello e l'impiegato ha fatto finta di niente | Ho lasciato il resto in cassa all'ufficio postale e l'hanno tenuto | L'addetto sapeva che il bollettino era sbagliato e ha preso i soldi | Mi hanno fatto pagare una tassa non dovuta e l'ha intascata | L'impiegato non mi ha dato la ricevuta della somma in più | Il messo comunale ha preso soldi che non dovevo | Ho dato cento euro invece di dieci alla cassa dell'ospedale | Il dipendente pubblico si è tenuto i soldi trovati allo sportello | Mi accusano di aver tenuto un pagamento fatto per errore al Comune | Resto sbagliato alla cassa di un ufficio pubblico
+
+@ ar_giudice_comprato | penale | sentenza comprata o giudice corrotto
++ Se qualcuno paga per cambiare l'esito di una causa rischia da sei a dodici anni, e di più se un innocente viene condannato. {cp:319ter sono commessi per favorire o danneggiare una parte in un processo civile, penale o amministrativo, si applica la pena della reclusione da sei a dodici anni}
++ Una sentenza frutto del dolo del giudice, accertato, si può far revocare. {cpc:395 se la sentenza è effetto del dolo del giudice, accertato con sentenza passata in giudicato}
+> Il sospetto non basta: accusare un giudice senza prove può essere calunnia.
+? causa; prove; da chi l'hai saputo
+~ Dicono che la controparte ha pagato il giudice | Il consulente del tribunale ha preso soldi dall'altra parte | Il mio avversario è amico del giudice e ha vinto | Ho le prove di una mazzetta per una sentenza | Un tale mi propone di aggiustare la causa | Il giudice è stato arrestato, la mia sentenza vale ancora? | Mi hanno offerto di comprare il perito | Posso rifare la causa se il giudice era corrotto? | L'avvocato vuole soldi da dare al cancelliere | Corruzione in atti giudiziari, che cosa vuol dire?
+
+@ ar_auto_sequestrata_usata | penale | usare, vendere o far sparire una cosa sequestrata
++ Chi fa sparire o rovina una cosa sequestrata che gli era stata affidata commette un reato, anche se è sua. {cp:334 Chiunque sottrae, sopprime, distrugge, disperde o deteriora una cosa sottoposta a sequestro disposto nel corso di un procedimento penale o dall'autorità amministrativa e affidata alla sua custodia} {cp:334 sono commessi dal proprietario della cosa, affidata alla sua custodia}
++ È punito anche chi la lascia rubare o rovinare per trascuratezza. {cp:335 per colpa ne cagiona la distruzione o la dispersione, ovvero ne agevola la sottrazione o la soppressione}
+> Non toccarla. Per usarla o spostarla chiedi il permesso all'autorità che l'ha sequestrata.
+? verbale di sequestro; custode; che cosa è successo
+~ Ho guidato l'auto che i vigili avevano sequestrato | Ero custode del motorino sequestrato e me l'hanno rubato | Ho venduto i pezzi della macchina sotto sequestro | Il furgone sequestrato è sparito dal mio cortile | Posso spostare l'auto sequestrata nel garage di un amico? | Hanno trovato la merce sequestrata mezza vuota | Mio figlio ha preso la moto con i sigilli | Sono custode giudiziario, che cosa rischio? | L'auto in custodia è marcita sotto la pioggia | Ho demolito la macchina senza sapere che era sequestrata
+
+@ ar_minaccia_pubblico_ufficiale | penale | minacciare un vigile, un insegnante o un impiegato pubblico
++ Chi minaccia un pubblico ufficiale per costringerlo a fare o non fare qualcosa rischia da sei mesi a cinque anni. {cp:336 Chiunque usa violenza o minaccia a un pubblico ufficiale o ad un incaricato di un pubblico servizio, per costringerlo a fare un atto contrario ai propri doveri} {cp:336 è punito con la reclusione da sei mesi a cinque anni}
++ La pena sale se è un genitore che minaccia un insegnante. {cp:336 La pena è aumentata fino alla metà se il fatto è commesso dal genitore esercente la responsabilità genitoriale}
+> Una protesta accesa non è una minaccia: raccogli i nomi di chi era presente.
+? parole dette; a chi; testimoni
+~ Ho detto al professore di mio figlio che gliela facevo pagare | Ho urlato all'assistente sociale che la aspettavo fuori | L'impiegata dice che l'ho minacciata allo sportello | Ho minacciato il vigile per farmi togliere la multa | Il padre di un alunno mi ha minacciata per il voto | Ho perso la pazienza al pronto soccorso | Mi accusano di aver spaventato l'ufficiale giudiziario | Ho scritto una mail minacciosa al sindaco | Il messo comunale dice che gli ho mostrato un bastone | Violenza a pubblico ufficiale senza averlo toccato
+
+@ ar_offesa_giudice_udienza | penale | offendere un giudice in udienza
++ Chi offende un magistrato in udienza rischia da sei mesi a tre anni. {cp:343 Chiunque offende l'onore o il prestigio di un magistrato in udienza è punito con la reclusione}
++ Offendere un Consiglio comunale o un altro collegio mentre è riunito è punito con una multa. {cp:342 al cospetto del Corpo, della rappresentanza o del collegio, è punito}
+> Se non sei d'accordo parla con l'avvocato: la decisione si contesta con un'impugnazione.
+? parole dette; verbale; udienza
+~ Ho detto al giudice che era venduto | Mi sono arrabbiato in aula e ho insultato il magistrato | In udienza ho urlato che era una vergogna | Mia moglie ha offeso il giudice della separazione | Ho insultato i consiglieri durante il consiglio comunale | Il presidente mi ha fatto allontanare dall'aula | Ho mandato una lettera offensiva al tribunale | Che cosa rischio se rispondo male al giudice? | Oltraggio al magistrato | Il testimone ha preso in giro il giudice
+
+@ ar_fingersi_pubblico_impiegato | penale | fare il lavoro di un pubblico ufficiale senza esserlo
++ Chi si mette a fare le funzioni di un ufficio pubblico senza averle rischia fino a due anni. {cp:347 Chiunque usurpa una funzione pubblica o le attribuzioni inerenti a un pubblico impiego è punito con la reclusione fino a due anni}
++ Vale anche per chi è stato sospeso o mandato via e continua. {cp:347 avendo ricevuta partecipazione del provvedimento che fa cessare o sospende le sue funzioni o le sue attribuzioni, continua ad esercitarle}
+> Annota nome, data e quello che ha fatto, poi avvisa l'ufficio vero.
+? persona; che cosa ha fatto; documenti firmati
+~ Un tale faceva le multe ma non era un vigile | Il funzionario sospeso continua a firmare | Una guardia privata mi ha perquisito la borsa | Il segretario licenziato rilascia ancora certificati | Un volontario mi ha fermato e chiesto i documenti | Si presentava come ufficiale giudiziario e ha portato via il televisore | L'assessore decaduto dà ancora ordini | Il finto ispettore del lavoro è venuto in cantiere | Può un ausiliario del traffico multarmi ovunque? | Usurpazione di funzioni pubbliche
+
+@ ar_documenti_spariti_ufficio | penale | fascicolo o documento sparito da un ufficio pubblico
++ Chi toglie o distrugge atti custoditi in un ufficio pubblico rischia da uno a cinque anni. {cp:351 Chiunque sottrae, sopprime, distrugge, disperde o deteriora corpi di reato, atti, documenti, ovvero un'altra cosa mobile particolarmente custodita in un pubblico ufficio}
+> Chiedi per iscritto l'attestazione che il fascicolo manca e deposita di nuovo le tue copie.
+? ufficio; documento; richieste fatte
+~ Il tribunale non trova più il mio fascicolo | Dal Comune è sparita la pratica edilizia | Qualcuno ha tolto una pagina dal fascicolo della causa | Ho portato via per sbaglio un documento dalla cancelleria | La cartella clinica è scomparsa dall'archivio | L'impiegato ha distrutto la mia domanda | Il verbale originale non si trova | La prova del processo è andata persa | Il collega ha fatto sparire una determina | Come rifaccio un fascicolo perduto?
+
+@ ar_gara_truccata | penale | bando o gara pubblica truccati
++ Chi con regali, accordi o inganni manipola il bando per far vincere qualcuno rischia da sei mesi a cinque anni. {cp:353bis turba il procedimento amministrativo diretto a stabilire il contenuto del bando o di altro atto equipollente al fine di condizionare le modalità di scelta del contraente} {cp:353bis con la reclusione da sei mesi a cinque anni}
+> Per annullare la gara c'è anche il TAR, con soli trenta giorni di tempo.
+? bando; indizi; data dell'esito
+~ Il bando sembra scritto per una ditta sola | Le imprese si sono messe d'accordo sui prezzi della gara | Il vincitore della gara è il cognato del dirigente | Mi hanno chiesto di fare un'offerta finta | So che l'appalto era già deciso | Hanno cambiato i requisiti del bando all'ultimo momento | Mi offrono dei soldi per non partecipare alla gara | L'asta pubblica è stata pilotata | Il Comune ha fatto un bando su misura | Turbativa d'asta, che cosa rischio?
+
+@ ar_fornitura_pubblica_frode | penale | fornitura a un ente pubblico fatta male o mai fatta
++ Chi imbroglia nell'eseguire un contratto con un ente pubblico rischia da uno a cinque anni. {cp:356 Chiunque commette frode nella esecuzione dei contratti di fornitura} {cp:356 è punito con la reclusione da uno a cinque anni}
++ È reato anche far mancare cose necessarie a un servizio pubblico non rispettando il contratto. {cp:355 fa mancare, in tutto o in parte, cose od opere, che siano necessarie a uno stabilimento pubblico o ad un pubblico servizio}
+> Se hai solo un ritardo, avvisa per iscritto e proponi una nuova data: il reato chiede l'inganno o il danno al servizio.
+? contratto; difetto; ente
+~ Ho fornito alla scuola merce diversa da quella del contratto | La mensa ospedaliera dà cibo peggiore di quello previsto | Ho consegnato in ritardo i banchi al Comune | L'impresa delle pulizie dell'ospedale fa metà delle ore | Mi accusano di frode nelle pubbliche forniture | L'asfalto della strada nuova è più sottile del dovuto | Ho finito i soldi e non riesco a consegnare all'ASL | Il fornitore del Comune usa materiali scadenti | Le mascherine vendute alla Regione non erano a norma | La ditta della mensa scolastica ha smesso di colpo
+
+@ ar_rifiutare_perito_custode | penale | rifiutare di fare il testimone, il perito o il custode
++ Chi è chiamato dal giudice e rifiuta di giurare, di dire chi è o di fare il suo compito rischia fino a sei mesi o una multa. {cp:366 rifiuta di dare le proprie generalità, ovvero di prestare il giuramento richiesto, ovvero di assumere o di adempiere le funzioni medesime} {cp:366 Le disposizioni precedenti si applicano alla persona chiamata a deporre come testimonio}
+> Se hai un motivo serio, come malattia o parentela, comunicalo prima e per iscritto.
+? convocazione; motivo; data
+~ Non voglio fare il custode dell'auto sequestrata | Il giudice mi ha nominato perito e non ho tempo | Posso dire di no all'incarico di interprete in tribunale? | Ho finto di stare male per non andare a testimoniare | Mi hanno chiamato come perito ma conosco l'imputato | Mi rifiuto di giurare per motivi religiosi | Che cosa succede se non accetto di fare il consulente? | Il testimone non vuole dire il suo nome | Hanno scritto che ho rifiutato la custodia | Non voglio rispondere alle domande del giudice
+
+@ ar_giuramento_falso | penale | aver giurato il falso in una causa civile
++ Chi in una causa civile giura il falso rischia da sei mesi a tre anni. {cp:371 Chiunque, come parte in giudizio civile, giura il falso è punito con la reclusione da sei mesi a tre anni}
++ La causa però non si riapre: la parte che ha perso può chiedere i danni dopo la condanna. {cc:2738 domandare il risarcimento dei danni nel caso di condanna penale per falso giuramento}
+> Prima di giurare o di far giurare l'altro parla bene con l'avvocato: decide la causa.
+? causa; parole giurate; prove del falso
+~ Il debitore ha giurato di aver pagato e non è vero | Ho giurato una cosa sbagliata davanti al giudice | Il giudice ha accettato il giuramento e adesso ho torto | Posso denunciarlo se ha giurato il falso? | Ho trovato la ricevuta che dimostra che mentiva sotto giuramento | Il giudice mi ha chiesto di giurare | Se il giuramento era falso rifanno il processo? | Sono pentito di quello che ho giurato
+
+@ ar_bugia_all_avvocato | penale | mentire all'avvocato che raccoglie testimonianze
++ Chi dà dichiarazioni false al difensore che fa indagini rischia fino a quattro anni, ma può anche scegliere di non rispondere. {cp:371ter non essendosi avvalso della facoltà di cui alla lettera d) del comma 3 del medesimo articolo, rende dichiarazioni false è punito con la reclusione fino a quattro anni}
+> L'avvocato deve dirti prima chi è e che puoi non rispondere. Leggi tutto prima di firmare.
+? chi ti ha sentito; verbale; che cosa hai detto
+~ L'avvocato dell'imputato vuole parlarmi, devo andare? | Ho firmato una dichiarazione falsa per aiutare un amico | Posso rifiutarmi di parlare con il difensore dell'altro? | Il legale mi ha registrato senza dirmelo | Ho detto all'avvocato che ero con lui quella sera ma non è vero | Le indagini difensive valgono come una testimonianza? | Mi hanno chiesto di confermare un alibi | Dopo la dichiarazione all'avvocato ho cambiato versione | Un avvocato mi ha telefonato per sapere che cosa ho visto | Rischio qualcosa se non dico tutto al difensore?
+
+@ ar_perito_bugiardo | penale | perito che scrive il falso
++ Il perito nominato dal giudice che dà un parere bugiardo è punito come il testimone falso e può perdere la professione. {cp:373 dà parere o interpretazioni mendaci, o afferma fatti non conformi al vero, soggiace alle pene stabilite nell'articolo precedente} {cp:373 l'interdizione dalla professione o dall'arte}
+> Un errore non è reato. Contestalo subito nella causa con il tuo consulente di parte.
+? perizia; errori; data del deposito
+~ Il perito del tribunale ha scritto cose false | Il consulente del giudice non è mai venuto a vedere la casa | La perizia dice che il muro è sano e invece crolla | Il CTU è amico della controparte | L'interprete ha tradotto male le mie parole | Voglio denunciare il perito | Il medico nominato dal giudice non mi ha visitato | Hanno copiato la perizia da un'altra causa | Come contesto la relazione del consulente? | La perizia falsa mi ha fatto perdere
+
+@ ar_comprare_testimone | penale | soldi o minacce a un testimone
++ Offrire soldi a un testimone o a un perito perché dica il falso è reato anche se rifiuta. {cp:377 Chiunque offre o promette denaro o altra utilità alla persona chiamata a rendere dichiarazioni davanti all'autorità giudiziaria} {cp:377 qualora l'offerta o la promessa non sia accettata}
++ È reato anche se accetta ma poi dice la verità. {cp:377 qualora l'offerta o la promessa sia accettata, ma la falsità non sia commessa}
+> Se ti hanno avvicinato salva i messaggi e vai dai carabinieri prima dell'udienza.
+? messaggi; chi ti ha contattato; processo
+~ Mi hanno offerto mille euro per cambiare la testimonianza | Il fratello dell'imputato mi minaccia prima dell'udienza | Ho chiesto a un testimone di dire una bugia | La controparte paga i testimoni | Mi hanno detto di dimenticare quello che ho visto | Un testimone vuole soldi per dire la verità | Ho telefonato al perito per convincerlo | Subornazione di testimone | Posso parlare con i miei testimoni prima della causa?
+
+@ ar_avvocato_traditore | penale | avvocato che aiuta la controparte
++ L'avvocato che tradisce il cliente e gli fa danno rischia da uno a tre anni, di più se era d'accordo con l'altra parte. {cp:380 rendendosi infedele ai suoi doveri professionali, arreca nocumento agli interessi della parte da lui difesa} {cp:380 colludendo con la parte avversaria}
++ Non può difendere due parti contrarie, né passare con l'altra parte nello stesso processo senza il tuo consenso. {cp:381 presta contemporaneamente, anche per interposta persona, il suo patrocinio o la sua consulenza a favore di parti contrarie} {cp:381 assume, senza il consenso di questa, nello stesso procedimento, il patrocinio o la consulenza della parte avversaria}
+> Puoi fare anche l'esposto al Consiglio di disciplina e chiedere i danni.
+? mandato; che cosa ha fatto; danno
+~ Il mio avvocato era d'accordo con quello di mio marito | Lo stesso legale difende me e chi mi ha fatto causa | L'avvocato che mi seguiva adesso difende la controparte | Ha passato i miei documenti all'altra parte | Posso denunciare il mio avvocato? | Il consulente che pagavo io lavorava anche per l'assicurazione | L'avvocato della separazione consensuale ha favorito lei | Patrocinio infedele, che cosa vuol dire?
+
+@ ar_avvocato_dice_conosco_giudice | penale | avvocato che chiede soldi per il giudice
++ L'avvocato che si fa dare soldi dicendo che deve pagare il giudice, un testimone o il perito rischia da due a otto anni. {cp:382 col pretesto di doversi procurare il favore del giudice o del pubblico ministero, o del testimone, perito o interprete, ovvero di doverli remunerare, è punito con la reclusione da due a otto anni}
+> Non pagare e salva i messaggi. Fai l'esposto in Procura e all'Ordine.
+? somma; messaggi; causa
+~ Il mio legale dice che conosce il giudice e servono cinquemila euro | L'avvocato vuole contanti per ammorbidire il perito | Mi ha detto che con un regalo la sentenza esce prima | Ho pagato l'avvocato per far assolvere mio figlio | Un avvocato mi assicura la vittoria perché è amico del pubblico ministero | Mi chiede soldi senza fattura per il cancelliere | Ha detto che il testimone va pagato | Millantato credito dell'avvocato | Mi sono fidato delle sue conoscenze in tribunale | Posso riavere i soldi dati per corrompere il giudice?
+
+@ ar_aiutare_evasione | penale | aiutare qualcuno a scappare dal carcere o dai domiciliari
++ Chi aiuta un detenuto a evadere rischia da sei mesi a cinque anni; la pena è più bassa per un parente stretto. {cp:386 Chiunque procura o agevola l'evasione di una persona legalmente arrestata o detenuta per un reato, è punito con la reclusione da sei mesi a cinque anni} {cp:386 se il colpevole è un prossimo congiunto}
++ È punito anche chi aiuta un condannato a non scontare la pena. {cp:390 aiuta taluno a sottrarsi all'esecuzione della pena}
+> Entro tre mesi farlo tornare o farlo trovare abbassa la pena.
+? persona; che aiuto; data
+~ Ho dato un passaggio a mio fratello che era ai domiciliari | Ho nascosto mio figlio scappato dalla comunità | Il mio ragazzo è evaso e dorme da me | Ho prestato la macchina a uno che doveva andare in carcere | Mia madre ha aiutato mio padre a fuggire | Rischio qualcosa se do soldi a un evaso? | Ho comprato il biglietto a un amico condannato | L'ho accompagnato alla stazione senza sapere che era evaso | Se lo convinco a costituirsi mi aiuta? | Ho mentito ai carabinieri per coprire chi era scappato
+
+@ ar_telefono_in_carcere | penale | portare o usare un telefono in carcere
++ Chi porta un telefono a un detenuto rischia da uno a quattro anni, da due a cinque se è un avvocato o un agente. {cp:391ter chiunque indebitamente procura a un detenuto un apparecchio telefonico o altro dispositivo idoneo ad effettuare comunicazioni} {cp:391ter è punito con la pena della reclusione da uno a quattro anni} {cp:391ter Si applica la pena della reclusione da due a cinque anni}
+> Per parlare di più con un familiare detenuto si chiede al direttore: ci sono telefonate e videochiamate autorizzate.
+? che cosa è stato portato; colloquio; verbale
+~ Hanno trovato un cellulare nella cella di mio marito | Mi hanno chiesto di portare una sim in carcere | Ho nascosto un telefono nel pacco per mio fratello | Mio figlio detenuto mi chiama da un numero strano | Che cosa rischia chi usa il telefono in cella? | Ho lanciato un pacchetto oltre il muro del carcere | L'agente gli ha dato lo smartphone in cambio di soldi | Ho portato un orologio che fa le telefonate | Posso portare le cuffie a un detenuto? | Mi hanno fermata al colloquio con un microtelefono
+
+@ ar_offesa_religione | penale | offesa a una religione o messa disturbata
++ Chi in pubblico offende una religione insultando chi la pratica rischia una multa, più alta se insulta un prete o un altro ministro. {cp:403 Chiunque pubblicamente offende una confessione religiosa, mediante vilipendio di chi la professa, è punito con la multa da euro 1.000 a euro 5.000}
++ Chi impedisce o disturba una cerimonia religiosa rischia fino a due anni. {cp:405 Chiunque impedisce o turba l'esercizio di funzioni, cerimonie o pratiche religiose}
+> Vale per tutte le religioni allo stesso modo. Criticare un'idea religiosa non è reato.
+? fatto; luogo; testimoni
+~ Un gruppo ha interrotto la messa urlando | Mi hanno insultata perché porto il velo | Hanno preso in giro la nostra preghiera in piazza | Mio figlio ha fatto il cretino in chiesa durante il funerale | Hanno rotto la statua della Madonna | Una vignetta offende la mia religione | Hanno scritto parolacce sulla porta della moschea | Ho criticato il parroco su internet, è reato? | Hanno sputato sull'ostia | Un vicino mette la musica alta durante la processione apposta
+
+@ ar_funerale_disturbato | penale | funerale disturbato o salma trattata male
++ Chi impedisce o disturba un funerale rischia fino a un anno. {cp:409 impedisce o turba un funerale o un servizio funebre è punito con la reclusione fino a un anno}
++ Chi oltraggia un corpo o le ceneri rischia da uno a tre anni. {cp:410 Chiunque commette atti di vilipendio sopra un cadavere o sulle sue ceneri è punito con la reclusione da uno a tre anni}
+> Se l'errore è dell'impresa funebre o dell'ospedale puoi chiedere anche i danni.
+? fatto; luogo; responsabile
+~ Una parente ha fatto una scenata al cimitero durante la sepoltura | L'agenzia funebre ha scambiato le salme | Hanno fatto le foto a papà morto e le hanno messe in rete | L'ospedale ha perso il corpo di mio zio per un giorno | Mia cognata ci ha impedito di entrare al funerale | Le ceneri della nonna sono state buttate | Hanno tolto l'anello alla mamma morta | Il becchino rideva e faceva video | Hanno interrotto la cerimonia per una lite sui soldi | L'impresa funebre ha trattato male la bara
+
+@ ar_spargere_ceneri | penale | spargere o tenere le ceneri di un defunto
++ Spargere le ceneri si può solo con l'autorizzazione del Comune e se lo voleva il defunto. {cp:411 Non costituisce reato la dispersione delle ceneri di cadavere autorizzata dall'ufficiale dello stato civile sulla base di espressa volontà del defunto}
++ Senza permesso è reato. {cp:411 La dispersione delle ceneri non autorizzata dall'ufficiale dello stato civile, o effettuata con modalità diverse rispetto a quanto indicato dal defunto, è punita}
+> Serve una volontà scritta: testamento o iscrizione a un'associazione per la cremazione. Per tenerle in casa si chiede l'affidamento dell'urna.
+? volontà del defunto; Comune; luogo scelto
+~ Mio padre voleva le ceneri in mare | Posso tenere l'urna di mia moglie in salotto? | Abbiamo sparso le ceneri in montagna senza chiedere | Chi decide dove vanno le ceneri se i figli litigano? | Si possono dividere le ceneri fra fratelli? | Posso portare le ceneri all'estero? | La nonna aveva detto a voce che voleva essere sparsa nel lago | Che permesso serve per disperdere le ceneri? | Voglio seppellire l'urna in giardino
+
+@ ar_nascondere_corpo | penale | nascondere un corpo o non dire che una persona è morta
++ Nascondere un corpo è punito fino a tre anni; distruggerlo o farlo sparire da due a sette. {cp:412 Chiunque occulta un cadavere, o una parte di esso, ovvero ne nasconde le ceneri, è punito con la reclusione fino a tre anni} {cp:411 è punito con la reclusione da due a sette anni}
+> Chiama subito il 112 e un avvocato. Prendere la pensione di chi è morto è un altro reato, la truffa.
+? che cosa è successo; quando; chi lo sa
+~ È morto mio nonno e la zia non l'ha detto a nessuno | Ho trovato un corpo nel bosco, che cosa devo fare? | Mio cugino ha tenuto la madre morta in casa per la pensione | Un amico è morto per droga e l'abbiamo spostato | Hanno nascosto il corpo dell'operaio caduto | Ho paura di dire che è morto in casa mia | Il vicino non si vede da mesi e c'è cattivo odore | Rischio qualcosa se non ho chiamato subito quando è morto? | Hanno seppellito un neonato in giardino | Ossa umane trovate negli scavi
+
+@ ar_cibo_adulterato | penale | cibo o medicine guasti e pericolosi in vendita
++ Chi rende pericoloso un cibo rischia da tre a dieci anni, e le stesse pene valgono per chi lo vende sapendolo. {cp:440 rendendole pericolose alla salute pubblica, è punito con la reclusione da tre a dieci anni} {cp:442 soggiace alle pene rispettivamente stabilite nei detti articoli}
++ È reato anche vendere medicine guaste. {cp:443 Chiunque detiene per il commercio, pone in commercio o somministra medicinali guasti o imperfetti}
+> Conserva il prodotto con lo scontrino e avvisa i NAS o l'ASL.
+? prodotto; dove l'hai comprato; sintomi
+~ Il ristorante serviva pesce andato a male | Ho comprato vino con dentro alcol che fa male | Siamo stati male in venti dopo il matrimonio | La farmacia mi ha dato una medicina scaduta | Nella mia macelleria hanno sequestrato la carne | Ho trovato vetro nel barattolo di marmellata | Il bar allungava il latte con una sostanza | Mi accusano di aver venduto formaggio con la listeria | Vendono integratori con farmaci nascosti dentro | L'acqua del pozzo che vendono è contaminata
+
+@ ar_protezioni_tolte | penale | sicurezza tolta dai macchinari
++ Chi toglie o non mette apposta le protezioni contro gli infortuni rischia da sei mesi a cinque anni, da tre a dieci se qualcuno si fa male. {cp:437 Chiunque omette di collocare impianti, apparecchi o segnali destinati a prevenire disastri o infortuni sul lavoro, ovvero li rimuove o li danneggia, è punito con la reclusione da sei mesi a cinque anni} {cp:437 Se dal fatto deriva un disastro o un infortunio, la pena è della reclusione da tre a dieci anni}
+> Fai fotografie e segnala al rappresentante per la sicurezza o all'Ispettorato.
+? macchinario; chi l'ha deciso; infortuni
+~ Il capo ha tolto il riparo dalla pressa per andare più veloci | Hanno disattivato il sensore della macchina | In cantiere mancano i parapetti e lo sanno tutti | Mi sono tagliato perché la protezione era smontata | Il titolare ha staccato l'allarme antincendio | Ci dicono di bloccare la fotocellula con lo scotch | Un collega è morto schiacciato, il blocco di sicurezza era spento | Sono caposquadra e ho tolto io la barriera | L'azienda nasconde i cartelli di pericolo quando arriva il cliente | Il freno del muletto non funziona e nessuno lo ripara
+
+@ ar_crollo_doloso | penale | crollo di un edificio e responsabilità penale
++ Chi fa apposta qualcosa per far crollare un edificio, con pericolo per tutti, rischia da uno a cinque anni, da tre a dodici se crolla davvero. {cp:434 commette un fatto diretto a cagionare il crollo di una costruzione o di una parte di essa} {cp:434 La pena è della reclusione da tre a dodici anni se il crollo o il disastro avviene}
++ Se è successo per colpa, per esempio per lavori fatti male, la pena è più bassa ma il reato c'è. {cp:449 Chiunque, al di fuori delle ipotesi previste nel secondo comma dell'articolo 423-bis, cagiona per colpa un incendio, o un altro disastro}
+> Se vedi crepe che si allargano esci e chiama i Vigili del fuoco.
+? edificio; lavori fatti; danni
+~ Il palazzo è crollato dopo gli scavi del vicino | Hanno tolto un muro portante e il soffitto è venuto giù | Sono l'ingegnere della palazzina crollata | Il tetto della palestra è caduto sui ragazzi | Chi risponde se crolla un ponte? | La gru è precipitata sulla strada | Il proprietario voleva far cadere il rudere | Sotto indagine per disastro colposo | La scuola è crollata e ci sono feriti | L'impresa ha demolito senza puntellare
+
+@ ar_rivolta_carcere | penale | proteste e rivolte in carcere
++ Chi partecipa a una rivolta in carcere con violenza, minacce o resistenza agli ordini, in tre o più, rischia da uno a cinque anni. {cp:415bis partecipa ad una rivolta mediante atti di violenza o minaccia o di resistenza all'esecuzione degli ordini} {cp:415bis è punito con la reclusione da uno a cinque anni}
++ Può contare anche la resistenza passiva, se impedisce il lavoro degli agenti. {cp:415bis costituiscono atti di resistenza anche le condotte di resistenza passiva}
+> Per le condizioni del carcere c'è il reclamo al magistrato di sorveglianza.
+? fatti; ruolo; rapporto disciplinare
+~ Mio fratello è accusato di aver partecipato a una rivolta in cella | I detenuti si sono rifiutati di rientrare | Ha solo battuto le pentole sulle sbarre, è reato? | Dopo la protesta in carcere lo hanno trasferito | Sciopero della fame in prigione e punizioni | Era presente ma non ha fatto niente durante i disordini | Hanno bruciato i materassi nella sezione | Che cosa rischia chi si siede per terra e non obbedisce agli agenti? | Mio marito ha preso un rapporto dopo i disordini | Come si protesta in modo legale dentro il carcere?

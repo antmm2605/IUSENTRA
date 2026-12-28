@@ -475,7 +475,7 @@
 {"domanda": "Che cos'è il lavoro a chiamata?", "regola": "vy_lavoro_chiamata"}
 {"domanda": "Che differenza c'è tra partita IVA e dipendente?", "regola": "vl_subordinato_autonomo"}
 {"domanda": "Mi è arrivata una cartella esattoriale, cosa faccio?", "regola": "risc_cartella_ricevuta"}
-{"domanda": "Dopo quanti anni si prescrive il bollo auto?", "regola": "trib_prescrizione"}
+{"domanda": "Dopo quanti anni si prescrive il bollo auto?", "regola": "wb_bollo_auto"}
 {"domanda": "Che cos'è la rottamazione delle cartelle?", "regola": "trib_definizione_agevolata"}
 {"domanda": "Possono pignorarmi la casa per le tasse?", "regola": "ese_prima_casa"}
 {"domanda": "Che cos'è il ravvedimento?", "regola": "vu_ravvedimento"}

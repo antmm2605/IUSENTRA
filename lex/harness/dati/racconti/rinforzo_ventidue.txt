@@ -41,7 +41,7 @@ trib_adesione: Vorrei mettermi d'accordo con l'Agenzia delle Entrate su un accer
 trib_avviso_accertamento: L'Agenzia dice che nel 2021 ho guadagnato di più | Mi chiedono ventimila euro di tasse per un anno vecchio | Ho ricevuto un accertamento e non so da dove cominciare
 trib_fermo_auto: Mi hanno messo il fermo alla macchina per una cartella | Posso guidare un'auto con il fermo? | La macchina mi serve per lavorare e l'hanno bloccata per le tasse
 trib_ipoteca: Per quale somma il fisco può ipotecare la casa? | Mi avvisano che iscriveranno ipoteca fra trenta giorni
-trib_prescrizione: Una cartella del 2012 si paga ancora? | Dopo quanto tempo non si paga più il bollo? | Mi chiedono l'Irpef di tredici anni fa
+trib_prescrizione: Una cartella del 2012 si paga ancora? | Mi chiedono l'Irpef di tredici anni fa
 trib_rateizzazione: In quante rate si può dividere una cartella da trentamila euro? | Ho saltato delle rate con l'Agenzia Riscossione
 trib_richiesta_autotutela: L'Agenzia ha fatto un errore evidente, glielo faccio correggere? | Hanno scambiato me per un altro con lo stesso nome
 trib_definizione_agevolata: C'è un modo per pagare le cartelle senza sanzioni? | Ho sentito che si può chiudere con il fisco pagando meno | È uscita una nuova rottamazione delle cartelle?

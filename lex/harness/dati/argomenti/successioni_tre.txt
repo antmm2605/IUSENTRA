@@ -1,0 +1,266 @@
+# Successioni: punti precisi chiesti da eredi e avvocati (27/12/2026). Norme rilette parola per parola.
+@ ar_gestire_prima_accettare | successioni | gestire i beni prima di accettare l'eredità
++ Prima di accettare si possono fare solo atti di conservazione e gestione provvisoria: riparare, sorvegliare, difendere il possesso. {cc:460 può compiere atti conservativi, di vigilanza e di amministrazione temporanea}
++ Per vendere cose che si rovinano o costano troppo da tenere serve il permesso del giudice. {cc:460 può farsi autorizzare dall'autorità giudiziaria a vendere i beni che non si possono conservare}
++ Se poi si rinuncia, quelle spese le paga l'eredità. {cc:461 le spese sostenute per gli atti indicati dall'articolo precedente sono a carico dell'eredità}
+> Tieni ogni ricevuta e non usare i soldi del defunto: può valere come accettazione.
+? data della morte; beni da proteggere; ricevute
+~ mio padre è morto e la casa ha una perdita: posso ripararla senza accettare? | posso pagare le bollette del defunto se non ho ancora deciso? | atti conservativi del chiamato all'eredità | chi si occupa del cane e della casa prima di accettare? | non so se accettare ma la macchina prende multe | se pago il funerale accetto l'eredità? | il negozio di mio fratello morto ha merce che scade | poteri del chiamato prima dell'accettazione | ho cambiato la serratura della casa del defunto: ho accettato? | mi rimborsano le spese se poi rinuncio?
+
+@ ar_escluso_per_indegnita | successioni | chi non può ereditare per quello che ha fatto
++ Non eredita chi ha ucciso o tentato di uccidere il defunto o i suoi familiari stretti. {cc:463 chi ha volontariamente ucciso o tentato di uccidere la persona della cui successione si tratta}
++ Non eredita nemmeno chi ha falsificato, nascosto o distrutto il testamento, o lo ha ottenuto con inganno o violenza. {cc:463 ha indotto con dolo o violenza la persona} {cc:463 ha soppresso, celato o alterato il testamento}
++ Chi è escluso può essere perdonato con un atto pubblico o un testamento. {cc:466 ve lo ha espressamente abilitato con atto pubblico o con testamento}
+> L'esclusione non è automatica: serve una sentenza, che chiunque eredita al suo posto può chiedere.
+? sentenza penale; prove; testamento
+~ mio fratello ha distrutto il testamento di papà | il marito che ha ucciso la moglie eredita? | indegnità a succedere: chi la può chiedere? | ha falsificato il testamento e adesso vuole la sua parte | chi ha picchiato la madre può ereditare? | l'erede ha nascosto il testamento per anni | si può perdonare un figlio indegno? | i figli dell'indegno ereditano al suo posto? | costringere un anziano a fare testamento | entro quanto si chiede l'indegnità?
+
+@ ar_accettato_senza_volere | successioni | accettare l'eredità senza accorgersene
++ Si accetta anche senza firmare niente, facendo cose che solo un erede può fare. {cc:476 compie un atto che presuppone necessariamente la sua volontà di accettare}
++ Per esempio vendere o donare la propria parte, o rinunciare in cambio di soldi o a favore di uno solo. {cc:477 importa accettazione dell'eredità} {cc:478 qualora sia fatta verso corrispettivo o a favore di alcuni soltanto dei chiamati, importa accettazione}
+> La sola dichiarazione di successione al Fisco non vale come accettazione; la voltura al catasto sì, secondo i giudici.
+? che cosa hai fatto; documenti firmati; data
+~ ho svuotato il conto di mio padre: ho accettato l'eredità? | accettazione tacita: quali atti? | ho firmato la voltura catastale, posso ancora rinunciare? | la dichiarazione di successione vale come accettazione? | ho venduto la macchina del defunto | mia sorella ha rinunciato a favore mio: è valida? | ho incassato l'affitto della casa di mia madre morta | i creditori dicono che ho accettato perché vivo nella casa | rinuncio se mi danno diecimila euro: si può? | ho fatto causa come erede, ho accettato?
+
+@ ar_erede_morto_prima_accettare | successioni | erede morto prima di accettare
++ Il diritto di accettare passa ai suoi eredi. {cc:479 il diritto di accettarla si trasmette agli eredi}
++ Se non sono d'accordo, chi accetta prende tutto, con beni e debiti; gli altri restano fuori. {cc:479 colui che accetta l'eredità acquista tutti i diritti e soggiace a tutti i pesi ereditari}
++ Chi rinuncia all'eredità di chi è morto dopo rinuncia anche alla prima. {cc:479 include rinunzia all'eredità che al medesimo è devoluta}
+> Metti in fila le date delle due morti: cambia chi eredita e quanto.
+? date delle due morti; accettazioni fatte; stato di famiglia
+~ mio padre è morto un mese dopo il nonno senza aver accettato | trasmissione del diritto di accettare | due successioni una dopo l'altra: che cosa eredito? | il figlio è morto prima di decidere sull'eredità della madre | posso accettare l'eredità del nonno e rifiutare quella di papà? | differenza fra trasmissione e rappresentazione | mia zia è morta dopo mio nonno, che eredito? | gli eredi dell'erede non vanno d'accordo | morte del chiamato prima dell'accettazione | doppia successione nella stessa famiglia
+
+@ ar_obbligare_a_decidere | successioni | obbligare un erede a dire se accetta
++ Chi ha interesse può chiedere al giudice un termine entro cui l'altro deve dire se accetta o rinuncia. {cc:481 può chiedere che l'autorità giudiziaria fissi un termine entro il quale il chiamato dichiara se accetta o rinunzia}
++ Se il termine passa in silenzio, perde il diritto di accettare. {cc:481 il chiamato perde il diritto di accettare}
+> Serve anche ai creditori del defunto, per sapere a chi chiedere i soldi.
+? nome del chiamato; tuo interesse; data della morte
+~ mio fratello non dice se accetta e siamo tutti bloccati | actio interrogatoria | il debitore è morto e i figli non decidono | come costringo un erede a scegliere? | sono creditore del defunto: a chi chiedo? | termine per dichiarare se si accetta l'eredità | aspettare dieci anni per sapere se accetta? | la banca vuole sapere chi è l'erede | che succede se non rispondo al termine del giudice? | mia sorella all'estero non risponde sull'eredità
+
+@ ar_vivere_casa_defunto | successioni | chi vive nella casa del defunto e l'inventario
++ Chi ha già in mano beni del defunto deve fare l'inventario entro tre mesi. {cc:485 deve fare l'inventario entro tre mesi dal giorno dell'apertura della successione}
++ Se non lo fa, diventa erede a tutti gli effetti, anche per i debiti. {cc:485 è considerato erede puro e semplice}
++ Finito l'inventario ha quaranta giorni per dire se accetta o rinuncia. {cc:485 ha un termine di quaranta giorni}
+> È la trappola più comune per chi viveva con il genitore: se ci sono debiti, muoviti subito.
+? data della morte; chi vive in casa; debiti conosciuti
+~ vivevo con mia madre e lei è morta con tanti debiti | sono passati quattro mesi e abito nella casa del defunto | possesso dei beni ereditari e termine di tre mesi | ho le chiavi della casa di papà: devo fare l'inventario? | la vedova che resta in casa risponde dei debiti? | chi convive con il defunto può rinunciare dopo un anno? | avere la macchina del defunto significa possedere l'eredità? | proroga dei tre mesi per l'inventario | ho il cointestato con mio padre morto: sono nel possesso? | erede puro e semplice per non aver fatto l'inventario
+
+@ ar_perdere_beneficio | successioni | perdere il beneficio d'inventario
++ Si perde se si vende o ipoteca un bene dell'eredità senza il permesso del giudice. {cc:493 L'erede decade dal beneficio d'inventario, se aliena o sottopone a pegno o ipoteca beni ereditari}
++ Si perde se nell'inventario si nascondono beni o si inventano debiti in mala fede. {cc:494 ha omesso in mala fede di denunziare nell'inventario beni appartenenti all'eredità}
++ Per le cose mobili il permesso non serve più dopo cinque anni. {cc:493 Per i beni mobili l'autorizzazione non è necessaria trascorsi cinque anni}
+> Chi perde il beneficio paga i debiti anche con i suoi soldi: chiedi sempre prima di vendere.
+? inventario; bene da vendere; autorizzazione
+~ ho accettato con beneficio d'inventario e ho venduto la macchina | decadenza dal beneficio d'inventario | posso vendere la casa ereditata con beneficio? | ho dimenticato un conto nell'inventario | serve il permesso del giudice per vendere i mobili ereditati? | l'erede beneficiato ha fatto un accordo con un creditore senza autorizzazione | chi può far dichiarare la decadenza dal beneficio? | posso affittare la casa ereditata con beneficio d'inventario? | il creditore dice che ho perso il beneficio | quanto dura il vincolo dopo il beneficio d'inventario?
+
+@ ar_pagare_debiti_beneficio | successioni | pagare i creditori con il beneficio d'inventario
++ Se nessuno si oppone, dopo un mese si pagano i creditori man mano che si presentano. {cc:495 paga i creditori e i legatari a mis}
++ Se un creditore si oppone, i pagamenti si fermano e si liquida tutto con un notaio. {cc:498 l'erede non può eseguire pagamenti, ma deve provvedere alla liquidazione dell'eredità}
++ In alternativa si possono lasciare tutti i beni ai creditori. {cc:507 può rilasciare tutti i beni ereditari a favore dei creditori e dei legatari}
+> Non pagare subito chi urla di più: se i soldi non bastano per tutti, si rischia di risponderne.
+? elenco dei creditori; inventario; opposizioni
+~ ho accettato con beneficio, chi pago per primo? | un creditore si è opposto ai pagamenti dell'eredità | liquidazione concorsuale dell'eredità beneficiata | l'eredità ha più debiti che beni: come si divide? | rilascio dei beni ai creditori | posso pagare le tasse di papà prima degli altri debiti? | i creditori si presentano dopo che ho finito i soldi | stato di graduazione dell'eredità | quanto tempo ho per liquidare l'eredità con beneficio? | devo pagare con i miei soldi i debiti del defunto?
+
+@ ar_creditore_del_defunto | successioni | creditore di chi è morto con eredi pieni di debiti
++ Il creditore può far tenere separati i beni del defunto da quelli dell'erede, per essere pagato prima. {cc:512 assicura il soddisfacimento, con i beni del defunto, dei creditori di lui}
++ Ha solo tre mesi dalla morte. {cc:516 entro il termine di tre mesi dall'apertura della successione}
+> Per i mobili si fa ricorso al tribunale, per le case un'iscrizione nei registri immobiliari.
+? data della morte; prova del credito; beni del defunto
+~ il mio debitore è morto e il figlio è pieno di debiti | separazione dei beni del defunto da quelli dell'erede | come mi pago sull'eredità prima dei creditori dell'erede? | termine per la separazione dei beni ereditari | mi doveva dei soldi ed è morto: che cosa faccio subito? | i creditori del figlio si prendono la casa del padre morto | posso iscrivere qualcosa sulla casa del debitore morto? | concorrenza fra creditori del defunto e dell'erede | l'erede sta vendendo i beni del mio debitore | sono passati due mesi dalla morte del debitore
+
+@ ar_rinuncia_in_parte | successioni | rinunciare solo a una parte dell'eredità
++ Non si può rinunciare solo ai debiti o a un singolo bene: la rinuncia parziale o con condizioni è nulla. {cc:520 È nulla la rinunzia fatta sotto condizione o a termine o solo per parte}
++ Si può però tenere un lascito preciso e rinunciare all'eredità, o il contrario. {cc:649 Il legato si acquista senza bisogno di accettazione, salva la facoltà di rinunziare}
+> Se temi i debiti, la strada giusta è accettare con beneficio d'inventario.
+? testamento; elenco di beni e debiti
+~ posso prendere la casa e rinunciare ai debiti? | rinuncia parziale all'eredità | rinuncio al terreno ma tengo i soldi | posso rinunciare a condizione che la mia parte vada a mio figlio? | tengo il gioiello lasciato nel testamento e rinuncio al resto | voglio l'eredità della nonna ma non il garage abusivo | accettare solo una parte dell'eredità | rinuncia con riserva è valida? | posso accettare solo il conto in banca? | legato e rinuncia all'eredità insieme
+
+@ ar_beni_nascosti_eredita | successioni | erede che nasconde beni dell'eredità
++ Chi sottrae o nasconde beni non può più rinunciare e diventa erede pieno, anche per i debiti. {cc:527 decadono dalla facoltà di rinunziarvi e si considerano eredi puri e semplici, nonostante la loro rinunzia}
++ I beni nascosti vanno rimessi nella divisione. {cc:762 dà luogo a nullità della divisione, ma soltanto a un supplemento della divisione stessa}
+> Chiedi alla banca i movimenti dell'ultimo periodo: come erede ne hai diritto.
+? elenco dei beni; movimenti del conto; testimoni
+~ mia sorella ha preso i gioielli di mamma e non lo dice | un erede ha prelevato dal conto prima della morte | sottrazione di beni ereditari: conseguenze | ha rinunciato ma si è tenuto i soldi | mio fratello ha svuotato la cassaforte del nonno | come provo che ha nascosto dei beni? | chi nasconde beni può ancora rinunciare? | il nipote ha portato via i quadri la notte del decesso | prelievi con la delega dopo la morte | abbiamo diviso tutto ma mancava un conto
+
+@ ar_eredita_senza_nessuno | successioni | eredità che nessuno ha ancora accettato
++ Se nessuno accetta e nessuno ha in mano i beni, il tribunale nomina un curatore. {cc:528 nomina un curatore dell'eredità}
++ Lo può chiedere chi ha interesse, per esempio un creditore o il condominio. {cc:528 su istanza delle persone interessate o anche d'ufficio}
++ Il curatore fa l'inventario, amministra e paga i debiti con i soldi dell'eredità. {cc:529 a procedere all'inventario dell'eredità} {cc:530 può provvedere al pagamento dei debiti ereditari}
+> Preparati ad anticipare un fondo per le spese del curatore.
+? data della morte; ultimo domicilio; tuo interesse
+~ è morto un condomino e nessuno paga le spese | chi nomina il curatore dell'eredità giacente? | il proprietario della casa che affitto è morto senza eredi conosciuti | tutti hanno rinunciato, chi paga i debiti? | eredità giacente: costi e tempi | sono creditore di uno morto solo | la casa del vicino morto è abbandonata: a chi mi rivolgo? | il curatore può vendere la casa? | quando finisce l'eredità giacente? | la causa contro un morto senza eredi come prosegue?
+
+@ ar_lascito_al_posto_legittima | successioni | bene lasciato al posto della quota di legittima
++ Chi riceve un bene «al posto della legittima» può scegliere: tenerlo, oppure rinunciarvi e chiedere la legittima. {cc:551 egli può rinunziare al legato e chiedere la legittima}
++ Se lo tiene non può chiedere altro, anche se vale meno, e non diventa erede. {cc:551 perde il diritto di chiedere un supplemento} {cc:551 non acquista la qualità di erede}
+> Fai stimare tutto prima di decidere: la scelta di solito non si può cambiare.
+? testamento; valore del bene; valore dell'eredità
+~ papà mi ha lasciato solo un garage «a tacitazione della legittima» | legato in sostituzione di legittima | mi conviene tenere il bene o chiedere la legittima? | ho già preso il bene lasciato, posso chiedere altro? | la rinuncia al legato va scritta? | mia madre ha lasciato a mio padre solo l'usufrutto al posto della quota | differenza fra legato in conto e in sostituzione | se tengo il lascito pago i debiti dell'eredità? | il lascito vale meno della mia quota | entro quando decido se rinunciare al legato?
+
+@ ar_condizioni_alla_legittima | successioni | testamento che mette condizioni alla legittima
++ Sulla quota di legittima non si possono mettere pesi né condizioni. {cc:549 Il testatore non può imporre pesi o condizioni sulla quota spettante ai legittimari}
++ Le condizioni sono valide solo sulla parte libera; quelle impossibili o illecite si ignorano. {cc:634 si considerano non apposte le condizioni impossibili e quelle contrarie a norme imperative}
+> Calcola prima quanto vale la legittima: solo quello che la supera può avere condizioni.
+? testamento; quote; condizione scritta
+~ eredito solo se mi laureo: è valido? | mio padre mi lascia la casa se non la vendo per vent'anni | pesi e condizioni sulla legittima | il testamento dice che perdo tutto se faccio causa | posso lasciare l'eredità a mia figlia a patto che lasci il fidanzato? | clausola del testamento che obbliga ad assistere la nonna | condizione impossibile nel testamento | il testamento vieta di dividere la casa ai miei figli | se la condizione è illecita eredito lo stesso? | la quota del figlio può essere vincolata?
+
+@ ar_vietato_risposarsi | successioni | testamento che vieta di risposarsi
++ La condizione di non sposarsi o non risposarsi è illecita e si considera come non scritta. {cc:636 È illecita la condizione che impedisce le prime nozze o le ulteriori} {cc:634 si considerano non apposte}
++ È invece valido lasciare un usufrutto o una rendita solo per il tempo della vedovanza. {cc:636 non può goderne che durante il celibato o la vedovanza}
+> Leggi bene le parole: «finché resta vedova» è diverso da «a condizione che non si risposi».
+? testamento; tipo di lascito
+~ mio marito mi lascia la casa se non mi risposo | condizione di vedovanza nel testamento | lascio l'usufrutto a mia moglie finché resta vedova | l'eredità è mia solo se non sposo quell'uomo | il nonno ha scritto che eredito solo se resto nubile | divieto di nozze nel testamento | mi risposo: perdo l'usufrutto lasciato dal primo marito? | è valido un lascito legato alla vedovanza? | se convivo perdo il lascito? | testamento che impone chi sposare
+
+@ ar_onere_nel_testamento | successioni | obbligo scritto nel testamento
++ Il testamento può dare un obbligo a chi eredita, per esempio curare una tomba o assistere qualcuno. {cc:647 Tanto all'istituzione di erede quanto al legato può essere apposto un onere}
++ Chi ha interesse può farlo rispettare in causa. {cc:648 Per l'adempimento dell'onere può agire qualsiasi interessato}
++ Chi ha avuto un solo bene risponde fino al suo valore. {cc:671 entro i limiti del valore della cosa legata}
+> Se l'obbligo era il solo motivo del lascito, chi non lo rispetta può perdere tutto.
+? testamento; che cosa è stato fatto; valore del bene
+~ mia nipote ha ereditato con l'obbligo di assistermi e non lo fa | onere testamentario non rispettato | ho ereditato la casa ma devo mantenere il cane | chi può far rispettare gli obblighi del testamento? | il testamento dice di far dire delle messe | devo pagare una somma ogni mese a mia zia per testamento | si può togliere l'eredità a chi non rispetta l'obbligo? | differenza fra onere e condizione | l'obbligo costa più di quello che ho ricevuto | borsa di studio imposta dal testamento agli eredi
+
+@ ar_incapace_di_testare | successioni | testamento di chi non capiva più
++ Il testamento si può annullare se si prova che in quel momento la persona non capiva, anche solo per poco tempo. {cc:591 incapaci di intendere e di volere nel} {cc:591 per qualsiasi causa, anche transitoria}
++ Non può fare testamento chi è minorenne o interdetto. {cc:591 coloro che non hanno compiuto la maggiore età} {cc:591 gli interdetti per infermità di mente}
++ Si hanno cinque anni da quando il testamento è stato eseguito. {cc:591 si prescrive nel termine di cinque anni dal giorno in cui è stata data esecuzione alle disposizioni testamentarie}
+> Procurati subito cartelle cliniche e certificati di quei mesi: sono la prova più forte.
+? cartelle cliniche; data del testamento; testimoni
+~ mia nonna aveva l'Alzheimer quando ha fatto testamento | incapacità naturale del testatore | come provo che mio padre non era lucido? | testamento dal notaio di una persona malata di mente | chi ha l'amministratore di sostegno può fare testamento? | aveva preso la morfina il giorno del testamento | entro quanti anni impugno il testamento di un incapace? | il testamento di un interdetto è valido? | a ottantanove anni ha cambiato testamento in favore del vicino | perizia sulla capacità di chi è già morto
+
+@ ar_testamento_carpito | successioni | testamento scritto per paura o inganno
++ Si può annullare se è nato da minacce, inganno o errore. {cc:624 può essere impugnata da chiunque vi abbia interesse quando è l'effetto di errore, di violenza o di dolo}
++ Si hanno cinque anni da quando si è scoperto. {cc:624 L'azione si prescrive in cinque anni dal giorno in cui si è avuta notizia della violenza, del dolo o dell'errore}
+> Non bastano le attenzioni interessate: servono bugie o pressioni che hanno cambiato la volontà.
+? testamento; messaggi; testimoni; chi stava con lui
+~ la badante lo ha convinto a scrivere il testamento con le bugie | captazione del testamento | mio zio è stato minacciato per cambiare testamento | gli hanno detto che i figli lo volevano in ospizio e ha cambiato tutto | testamento fatto sotto pressione | dolo nel testamento: come si prova? | il testatore credeva che il figlio fosse morto | hanno isolato mia madre e fatto il testamento | annullare un testamento per inganno: termini | la nuova moglie lo ha obbligato a scrivere
+
+@ ar_testamento_senza_data | successioni | testamento a mano con qualcosa che manca
++ Se non è scritto tutto a mano o manca la firma, è nullo. {cc:606 Il testamento è nullo quando manca l'autografia o la sottoscrizione}
++ Se manca o è sbagliata la data, o c'è un altro difetto, si può annullare entro cinque anni. {cc:606 Per ogni altro difetto di forma il testamento può essere annullato} {cc:602 La data deve contenere l'indicazione del giorno, mese e anno}
++ Chi conosceva il difetto e lo ha eseguito lo stesso non può più contestarlo. {cc:590 ha, dopo la morte del testatore, confermato la disposizione o dato ad essa volontaria esecuzione}
+> Fai controllare l'originale: una sola riga scritta da un altro può rovinare tutto.
+? originale del testamento; data di esecuzione
+~ il testamento di mio nonno non ha la data | testamento scritto al computer e firmato a mano | la firma è in alto e non in fondo | testamento olografo senza giorno | una parte del testamento l'ha scritta mia zia | manca la firma sul testamento a mano | testamento nullo ma l'abbiamo già eseguito | la data del testamento è impossibile: 31 febbraio | un testamento scritto a matita vale? | qual è la differenza fra testamento nullo e annullabile?
+
+@ ar_consegnare_testamento | successioni | testamento trovato in casa dopo la morte
++ Chi ha un testamento scritto a mano deve portarlo a un notaio appena sa della morte. {cc:620 deve presentarlo a un notaio per la pubblicazione, appena ha notizia della morte del testatore}
++ Se qualcuno non lo consegna, si chiede al giudice di dargli un termine. {cc:620 che sia fissato un termine per la presentazione}
++ Il notaio poi avvisa eredi e chi ha ricevuto lasciti. {cc:623 comunica l'esistenza del testamento agli eredi e legatari}
+> Non tagliare, scrivere o plastificare il foglio. Nasconderlo o distruggerlo fa perdere l'eredità ed è reato.
+? testamento originale; certificato di morte
+~ ho trovato un testamento in un cassetto, che cosa faccio? | mio fratello ha un testamento e non lo vuole mostrare | pubblicazione del testamento olografo: chi la fa? | quanto costa pubblicare un testamento? | ho il testamento di un amico morto: a chi lo do? | come obbligo una persona a consegnare il testamento? | sono obbligato a portare il testamento dal notaio? | il testamento non mi favorisce, posso non dirlo? | il notaio deve avvisare tutti gli eredi? | abbiamo trovato una busta chiusa con scritto testamento
+
+@ ar_due_testamenti | successioni | due testamenti della stessa persona
++ Vale l'ultimo, ma il precedente resta per le parti che non sono in contrasto. {cc:682 annulla in questi soltanto le disposizioni che sono con esso incompatibili}
++ Se l'ultimo dice che revoca i precedenti, valgono solo le ultime volontà. {cc:680 La revocazione espressa può farsi soltanto con un nuovo testamento}
+> Confronta le date e i beni nominati, uno per uno: spesso i due testamenti convivono.
+? tutti i testamenti; date; elenco dei beni
+~ mio padre ha lasciato due testamenti diversi | vale il testamento dal notaio o quello scritto a mano dopo? | testamento posteriore incompatibile | il secondo testamento parla solo della casa: il primo resta valido? | c'è un testamento del 2010 e uno del 2022 | il testamento a mano può annullare quello del notaio? | due testamenti con la stessa data | revoca espressa del testamento precedente | nel nuovo testamento non sono nominata, ma nel vecchio sì | come si capisce quale testamento conta?
+
+@ ar_testamento_strappato | successioni | testamento strappato o cancellato
++ Un testamento a mano strappato o cancellato si considera revocato. {cc:684 si considera in tutto o in parte revocato}
++ Non è così se si prova che l'ha distrutto un'altra persona, o che il defunto non voleva revocarlo. {cc:684 fu distrutto, lacerato o cancellato da persona diversa dal testatore}
+> Se resta solo una fotocopia, serve provare com'è sparito l'originale.
+? pezzi o copia del testamento; testimoni
+~ abbiamo trovato il testamento strappato in due | il testamento originale non si trova, ho solo la fotocopia | una riga del testamento è cancellata con la penna | mio cognato ha bruciato il testamento | testamento olografo distrutto e revoca | la fotocopia del testamento vale? | come provo che non l'ha strappato lui? | nel testamento c'è una frase coperta con il bianchetto | il testamento accartocciato nel cestino è valido? | ricostruire un testamento perduto
+
+@ ar_figlio_dopo_testamento | successioni | figlio nato o riconosciuto dopo il testamento
++ Se quando scriveva il testamento la persona non aveva figli, o non lo sapeva, la nascita di un figlio lo annulla da sola. {cc:687 sono revocate di diritto per l'esistenza o la sopravvenienza di un figlio o discendente}
++ Vale anche per un figlio adottivo o riconosciuto dopo. {cc:687 adottivo, ovvero per il riconoscimento di un figlio}
+> Se avevi già un figlio quando hai scritto il testamento, non si annulla: vanno rispettate le quote di legittima.
+? data del testamento; data di nascita o riconoscimento
+~ ho fatto testamento prima di avere figli, vale ancora? | è nato un bambino dopo il testamento | è spuntato un figlio che nessuno conosceva | revoca del testamento per sopravvenienza di figli | mio marito ha riconosciuto un figlio dopo il testamento | ho adottato una bambina: devo rifare il testamento? | testamento a favore dei nipoti e poi nasce un figlio | avevo un figlio e ne è nato un altro: il testamento vale? | il testatore non sapeva di avere un figlio | figlio nato dopo la morte del padre e testamento
+
+@ ar_ritirare_lascito | successioni | come avere la cosa lasciata nel testamento
++ Il lascito è tuo dal giorno della morte, senza doverlo accettare. {cc:649 Il legato si acquista senza bisogno di accettazione} {cc:649 al momento della morte del testatore}
++ Devi però chiedere all'erede di consegnartelo. {cc:649 deve domandare all'onerato il pos}
++ Affitti e frutti ti spettano dal giorno della morte, se la cosa era del defunto. {cc:669 i frutti o gli interessi sono dovuti al legatario da questo momento}
+> Scrivi subito all'erede: il diritto alla consegna si prescrive in dieci anni.
+? testamento; nome degli eredi; descrizione della cosa
+~ la zia mi ha lasciato una casa e i cugini non me la danno | legato di cosa determinata: come lo ottengo? | devo accettare il lascito dal notaio? | l'erede non mi consegna l'orologio lasciato dal nonno | da quando mi spetta l'affitto della casa ricevuta per testamento? | mi hanno lasciato diecimila euro: chi me li paga? | posso entrare da solo nella casa che mi è stata lasciata? | legatario e consegna del bene | il lascito in denaro produce interessi? | chi paga il lascito se gli eredi sono tre?
+
+@ ar_lascito_con_mutuo | successioni | casa lasciata per testamento con mutuo o vincoli
++ I pesi che stanno sulla cosa, come una servitù, li sopporta chi la riceve. {cc:668 Se la cosa legata è gravata da una servitù, da un canone o da altro onere inerente al fondo} {cc:668 il peso ne è sopportato dal legatario}
++ I debiti del defunto legati alla cosa, come le rate, restano agli eredi, salvo che il testamento dica altro. {cc:668 l'erede è tenuto al pagamento} {cc:756 Il legatario non è tenuto a pagare i debiti ereditari}
++ L'ipoteca però resta: se gli eredi non pagano, la banca può vendere la casa e tu ti rivali su di loro. {cc:756 salvo ai creditori l'azione ipotecaria sul fondo legato}
+> Chiedi alla banca il debito residuo e se c'era un'assicurazione sulla vita.
+? testamento; mutuo; visura ipotecaria
+~ mi ha lasciato la casa ma c'è ancora il mutuo | chi paga le rate della casa ricevuta per testamento? | legato di immobile ipotecato | l'erede dice che il mutuo lo devo pagare io | la casa lasciata ha una servitù di passaggio | la banca può prendersi la casa che mi è stata lasciata? | sono legatario: rispondo dei debiti del defunto? | il testamento non dice chi paga il mutuo | ho pagato le rate al posto degli eredi | casa lasciata in legato con canone
+
+@ ar_debito_cancellato_testamento | successioni | debito perdonato nel testamento
++ Con il testamento si può cancellare un debito o lasciare un credito: vale per quello che resta al momento della morte. {cc:658 ha effetto per la sola parte del credito o del debito che sussiste al tempo della morte del testatore}
++ Se il defunto lascia qualcosa a chi gli aveva fatto un prestito, il lascito non si considera pagamento del prestito. {cc:659 il legato non si presume fatto per soddisfare il legatario del suo credito}
+> Fatti dare dall'erede i documenti del credito: ne hai diritto.
+? testamento; prestito; rate già pagate
+~ mio padre ha scritto che mi perdona il prestito | legato di liberazione da debito | nel testamento mi cancella il debito ma avevo già pagato metà | gli eredi mi chiedono i soldi che lo zio mi aveva condonato | mi ha lasciato il credito che aveva verso un amico | avevo prestato soldi al defunto e mi ha lasciato un quadro: ho ancora diritto ai soldi? | legato di credito: che cosa mi danno gli eredi? | il debito condonato conta nella legittima? | rinuncia al credito per testamento | remissione del debito nel testamento e fratelli
+
+@ ar_erede_di_riserva_quota | successioni | quota dell'erede che non vuole o non può
++ Se il testamento nomina un sostituto, eredita lui. {cc:688 Il testatore può sostituire all'erede istituito altra persona}
++ Se no, e il defunto lascia figli o fratelli del chiamato, si applica la rappresentazione. {cc:467 La rappresentazione fa subentrare i discendenti} {cc:467 nel luogo e nel grado del loro ascendente}
++ Altrimenti la parte va agli altri eredi nominati insieme senza quote o in quote uguali. {cc:674 la sua parte si accresce agli altri}
+> L'ordine conta: prima il testamento, poi i discendenti, poi gli altri eredi.
+? testamento; stato di famiglia; rinunce
+~ un erede nominato nel testamento è morto prima del testatore | accrescimento fra coeredi testamentari | mio fratello ha rinunciato: la sua parte va ai suoi figli o a me? | nominati eredi in tre e uno rifiuta | sostituzione ordinaria nel testamento | rappresentazione o accrescimento: quale prevale? | il nipote prende il posto della zia che rinuncia? | l'amico nominato erede è morto: chi prende la sua parte? | il testamento non dice niente se l'erede non accetta | quota libera di un erede testamentario
+
+@ ar_esecutore_doveri | successioni | che cosa deve fare l'esecutore testamentario
++ Deve far rispettare il testamento e amministrare i beni, tenendoli al massimo un anno. {cc:703 deve curare che siano esattamente eseguite le disposizioni di ultima volontà del defunto} {cc:703 Il possesso non può durare più di un anno}
++ Deve dare agli eredi i beni che non gli servono e rendere il conto. {cc:707 deve consegnare all'erede, che ne fa richiesta, i beni dell'eredità che non sono necessari all'esercizio del suo ufficio} {cc:709 deve rendere il conto della sua gestione}
++ È gratis, salvo che il testamento gli dia un compenso. {cc:711 L'ufficio dell'esecutore testamentario è gratuito}
+> Chi è nominato può rifiutare: va detto nella cancelleria del tribunale.
+? testamento; accettazione dell'incarico; conto
+~ l'esecutore testamentario non ci dà le chiavi della casa | sono stato nominato esecutore testamentario: devo accettare? | l'esecutore testamentario va pagato? | rendiconto dell'esecutore testamentario | quanto tempo può tenere i beni l'esecutore? | l'esecutore ha venduto un quadro senza chiederci | come si toglie un esecutore testamentario? | posso nominare mio fratello esecutore del testamento? | l'esecutore testamentario risponde dei danni? | due esecutori testamentari che non vanno d'accordo
+
+@ ar_divisione_bloccata | successioni | eredità che non si può dividere subito
++ La divisione si può chiedere sempre, ma si aspetta se deve nascere un bambino che eredita o se è in corso una causa sulla filiazione. {cc:713 I coeredi possono sempre domandare la divisione} {cc:715 la divisione non può aver luogo prima della nascita del medesimo}
++ Il giudice può rinviarla fino a cinque anni se farla subito rovina il patrimonio. {cc:717 per un periodo di tempo non eccedente i cinque anni}
++ Anche il testamento può rinviarla per qualche anno. {cc:713 non abbia luogo prima che sia trascorso un anno dalla maggiore età dell'ultimo nato}
+> Nel frattempo si può nominare un amministratore e dividere gli affitti.
+? eredi; motivo del rinvio; testamento
+~ mia cognata è incinta e il marito è morto: possiamo dividere? | il testamento vieta di dividere l'eredità per cinque anni | sospensione della divisione ereditaria | dividere adesso farebbe crollare il prezzo dell'azienda | un presunto figlio ha fatto causa: la divisione si ferma? | impedimenti alla divisione dell'eredità | posso chiedere di rinviare la divisione? | gli eredi sono minorenni: la divisione aspetta? | voglio dividere subito ma gli altri no | quanto si può rimandare la divisione dell'eredità?
+
+@ ar_conguaglio_quote | successioni | dividere quando le parti non sono uguali
++ La differenza fra le parti si compensa in denaro. {cc:728 L'ineguaglianza in natura nelle quote ereditarie si compensa con un equivalente in danaro}
++ Se le quote sono uguali si estrae a sorte; se sono diverse si assegnano. {cc:729 L'assegnazione delle porzioni eguali è fatta mediante estrazione a sorte} {cc:729 Per le porzioni diseguali si procede mediante attribuzione}
++ Prima si fanno i conti di affitti, spese e debiti. {cc:723 si procede ai conti che i condividenti si devono rendere}
+> Una stima fatta da un tecnico scelto da tutti evita quasi sempre la causa.
+? stime; quote; spese pagate da ciascuno
+~ a me tocca la casa e a lui il terreno che vale meno: come pareggiamo? | conguaglio in denaro nella divisione | estrazione a sorte delle quote ereditarie | voglio scegliere io quale appartamento prendere | mia sorella ha preso il pezzo migliore | come si calcolano i conti fra gli eredi? | quando si paga il conguaglio? | le porzioni non sono uguali: si può sorteggiare? | rendiconto degli affitti prima della divisione | chi decide quale bene va a ciascun erede?
+
+@ ar_donazioni_da_conteggiare | successioni | donazioni ricevute in vita da contare nell'eredità
++ Figli e coniuge devono contare quello che hanno avuto in dono, salvo dispensa. {cc:737 devono conferire ai coeredi tutto ciò che hanno ricevuto dal defunto per donazione} {cc:737 salvo che il defunto non li abbia da ciò dispensati}
++ Contano anche i soldi dati per il matrimonio, per aprire un'attività o per pagare debiti. {cc:741 per avviarli all'esercizio di una attività produttiva o professionale} {cc:741 per pagare i loro debiti}
++ Non contano mantenimento, studi normali e cure. {cc:742 Non sono soggette a collazione le spese di mantenimento e di educazione e quelle sostenute per malattia}
+> Cerca bonifici e atti: anche la casa comprata con i soldi del genitore si conta.
+? bonifici; atti; eventuale dispensa
+~ papà ha comprato la casa a mio fratello: si conta nell'eredità? | i soldi dati per aprire il negozio entrano nella divisione? | gli studi all'estero pagati a mia sorella si contano? | donazione indiretta e collazione | regalo di nozze di ventimila euro e fratelli | mio padre ha pagato i debiti di gioco di mio fratello | dispensa dalla collazione: che cosa significa? | i nipoti devono conferire le donazioni fatte al padre? | la macchina regalata al figlio va contata? | spese mediche pagate dal genitore e divisione
+
+@ ar_casa_donata_valore | successioni | come si conta una casa ricevuta in dono
++ Chi l'ha ricevuta sceglie: la rende, oppure la conta per il suo valore. {cc:746 o col rendere il bene in natura o con l'imputarne il valore alla propria porzione, a scelta di chi conferisce}
++ Se l'ha venduta o ipotecata può solo contarne il valore. {cc:746 Se l'immobile è stato alienato o ipotecato, la collazione si fa soltanto con l'imputazione}
++ Il valore è quello del giorno della morte, togliendo le migliorie pagate da chi l'ha avuta. {cc:747 al valore dell'immobile al tempo dell'aperta successione} {cc:748 il valore delle migliorie apportate al fondo}
+> Tieni le fatture dei lavori fatti: abbassano la somma da contare.
+? atto di donazione; valore alla morte; fatture dei lavori
+~ la casa donata vale il triplo di allora: quale valore conta? | collazione per imputazione dell'immobile | ho ristrutturato la casa che mi aveva donato papà | ho venduto l'appartamento ricevuto in donazione, che cosa conto? | posso restituire la casa donata invece di contarla? | valore della donazione alla data della morte | i soldi ricevuti in dono si rivalutano? | la casa donata è stata distrutta dal terremoto | come si detraggono le migliorie dalla collazione? | stima della casa donata nell'eredità
+
+@ ar_debiti_fra_eredi | successioni | un creditore chiede tutto a un solo erede
++ Ogni erede paga i debiti solo per la sua quota. {cc:754 personalmente in proporzione della loro quota ereditaria}
++ Se però c'è un'ipoteca su un bene, chi ha quel bene può dover pagare tutto e poi rivalersi sugli altri. {cc:754 ipotecariamente per l'intero} {cc:754 può ripetere dagli altri coeredi soltanto la parte per cui essi devono contribuire}
++ Per le imposte il Fisco può invece chiedere tutto a uno solo. {dpr600:65 Gli eredi rispondono in solido delle obbligazioni tributarie}
+> Rispondi subito al creditore indicando la tua quota e i nomi degli altri eredi.
+? richiesta del creditore; quote; ipoteche
+~ la finanziaria chiede a me tutto il debito di papà | siamo tre eredi, quanto devo pagare io? | parziarietà dei debiti ereditari | ho pagato tutto il debito del defunto: mi rivalgo sui fratelli? | la banca chiede il mutuo solo a me | l'Agenzia delle Entrate vuole tutte le tasse del defunto da un solo erede | mio fratello non paga la sua parte dei debiti | solidarietà fra coeredi | decreto ingiuntivo contro un solo erede | chi eredita la casa ipotecata paga tutto?
+
+@ ar_bene_diviso_altrui | successioni | il bene avuto nella divisione era di un altro
++ Gli eredi si garantiscono fra loro: se uno perde il bene per una causa nata prima della divisione, tutti dividono la perdita. {cc:758 I coeredi si devono vicendevole garanzia per le sole molestie ed evizioni derivanti da causa anteriore alla divisione} {cc:759 deve essere ripartito tra tutti i coeredi}
++ Non vale se l'atto lo esclude o se il bene si perde per colpa di chi lo aveva. {cc:758 se è stata esclusa con clausola espressa nell'atto di divisione}
+> Se qualcuno ti fa causa per quel bene, chiama subito gli altri eredi nel processo.
+? atto di divisione; causa ricevuta; valore del bene
+~ il terreno che mi è toccato nell'eredità lo reclama il vicino | garanzia per evizione fra coeredi | la casa ricevuta nella divisione era ipotecata | ho perso il bene ereditato in una causa: gli altri mi rimborsano? | evizione dopo la divisione ereditaria | un estraneo dimostra che il garage era suo | chi mi risarcisce se il bene diviso non era del defunto? | molestie sul bene avuto in divisione | nella divisione non si parla di garanzie | dopo dieci anni mi tolgono il terreno ereditato
+
+@ ar_rinuncia_futura | successioni | rinunciare adesso a un'eredità futura
++ Non si può rinunciare all'eredità di una persona ancora viva né venderla: l'accordo è nullo. {cc:458 È del pari nullo ogni atto col quale taluno dispone dei diritti che gli possono spettare su una successione non ancora aperta, o rinunzia ai medesimi}
++ Non si può nemmeno promettere di non contestare una donazione finché il genitore è vivo. {cc:557 Essi non possono rinunziare a questo diritto, finchè vive il donante}
++ L'unica eccezione è il patto di famiglia per l'azienda. {cc:458 Fatto salvo quanto disposto dagli articoli 768-bis e seguenti}
+> Una scrittura firmata fra fratelli mentre il padre è vivo non vale: non fidarti.
+? accordo firmato; data; chi è vivo
+~ ho firmato che non chiederò niente dell'eredità di papà | mio padre vuole che rinunciamo adesso alla legittima | posso vendere la mia futura eredità? | accordo fra fratelli prima della morte della madre | rinuncia preventiva alla legittima | ho preso dei soldi in cambio della mia futura parte | patto successorio rinunciativo | è valida la promessa di non impugnare la donazione? | il genitore è vivo: possiamo già dividere? | firma di rinuncia all'azione di riduzione

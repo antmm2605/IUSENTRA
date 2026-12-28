@@ -119,7 +119,7 @@ QUOTE_EREDITA = Scheda(
 COSTO_RICORSO_TAR = Scheda(
     regola="amm_costo_ricorso_tar", materia="amministrativo", nome="contributo unificato per il ricorso al TAR",
     segnali=(r"\btar\b|tribunale amministrativo|consiglio di stato|ricorso amministrativo",
-             r"quanto (?:costa|si paga|viene|verrebbe|devo pagare)|\bcost[oi]\b|contributo unificato|\bspes[ae] (?:per|del|di)"),
+             r"quanto (?:(?:mi |ci |gli )?costa|si paga|viene|verrebbe|devo pagare)|\bcost[oi]\b|contributo unificato|\btass[ae] (?:per|del|di) |\bspes[ae] (?:per|del|di)"),
     esclusi=(_REDAZIONE, r"condann|compensat|rimbors|omess|invito al pagamento"),
     punteggio=10,
     capito="Costo di un ricorso al TAR: il contributo unificato da versare.",

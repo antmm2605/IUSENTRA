@@ -155,6 +155,15 @@ FUORI_AMBITO = "FUORI"
 _POSTA_PROPOSTA = re.compile(r"pec\b", re.IGNORECASE)
 _POSTA_DETTA = re.compile(r"\b(?:pec|posta|messagg\w*|mail|email|comunicazion\w*|notific\w*|cancelleri\w*|"
                           r"arrivat\w*|ricevut\w*|letter\w*)\b")
+# Lo stesso per l'agenda: a chi raccontava una caduta al supermercato il modello proponeva «impegni di oggi» (telefonata
+# del 28/12/2026). Serve una parola del tempo o dell'agenda, oppure un seguito brevissimo («e poi?»).
+_AGENDA_PROPOSTA = re.compile(r"(?:impegni|udienz[ae]|prossima udienza|appuntamenti|scadenze)\b", re.IGNORECASE)
+_AGENDA_DETTA = re.compile(
+    r"\b(?:impegn\w*|udienz\w*|appuntament\w*|scad\w*|agenda|calendario|programma\w*|giornata|giorno|settimana|mese|"
+    r"oggi|domani|dopodomani|ieri|stamattina|stasera|mattin\w*|pomeriggi\w*|sera|dopo|poi|prossim\w*|luned\w*|marted\w*|"
+    r"mercoled\w*|gioved\w*|venerd\w*|sabat\w*|domenic\w*|liber[oaie]|occupat\w*|termin[ei]|tribunale|causa|cause|"
+    r"cosa (?:ho|abbiamo|devo|dobbiamo|c e|mi aspetta)|(?:devo|dobbiamo) (?:fare|andare|vedere|incontrare|sentire)|"
+    r"(?:come|dove) (?:sono|siamo|sto) (?:messo|messa|messi|con)|ho (?:qualcosa|qualche|altro|niente)|chi (?:vedo|viene|arriva))\b")
 
 
 def capisci(domanda: str, storia: list) -> str | None:
@@ -180,6 +189,8 @@ def capisci(domanda: str, storia: list) -> str | None:
         return None
     detto = _piano(" ".join([domanda] + [str(t[0]) for t in storia or [] if isinstance(t, (list, tuple)) and t]))
     if _POSTA_PROPOSTA.match(richiesta) and not _POSTA_DETTA.search(detto):
+        return None
+    if _AGENDA_PROPOSTA.match(richiesta) and len(domanda.split()) > 3 and not _AGENDA_DETTA.search(_piano(domanda)):
         return None
     richiesta = richiesta[:1].lower() + richiesta[1:]
     for parola, _ in _nomi(richiesta):

@@ -184,7 +184,8 @@ def puo_essere_una_questione(testo: str) -> bool:
             and not _VITA_QUOTIDIANA.search(t) and not _CONVERSAZIONE.search(t))
 
 
-_CAPITATO_A_CHI_PARLA = re.compile(r"\b(?:mi|ci|mi[oa]|miei|mie|nostr[oaie]|ho|abbiamo|sono stat[oa]|controparte|altra parte)\b")
+_CAPITATO_A_CHI_PARLA = re.compile(r"\b(?:mi|ci|mi[oa]|miei|mie|nostr[oaie]|ho|abbiamo|controparte|altra parte|"
+                                  r"sono (?:stat|cadut|scivolat|inciampat|rimast|finit)[oa])\b")
 
 
 # «Mi hanno sequestrato il telefono», «un cliente mi ha pagato con un assegno scoperto»: è successo qualcosa a qualcuno. Le
@@ -204,11 +205,17 @@ _ORDINE = re.compile(
     r"scriv(?:i|a|imi|ere|ermi)|redig(?:i|a|imi|ere|ermi)|apr(?:i|a|imi|ire|irmi)|cerc(?:a|hi|ami|are|armi)|trov(?:a|i|ami|are|armi)|"
     r"mostr(?:a|i|ami|are|armi)|mand(?:a|i|ami|are|armi)|invi(?:a|ami|are|armi)|aggiung(?:i|a|ere)|fiss(?:a|i|ami|are|armi)|segn(?:a|i|ami|are|armi)|"
     r"chiam(?:a|i|ami|are|armi)|ricord(?:a|i|ami|are|armi))\b")
+# «Elimina la scadenza di lunedì», «puoi spostare l'appuntamento?»: un lavoro sull'agenda. «Annullare un'udienza è possibile?» no.
+_VERBI_AGENDA = r"(?:elimin|cancell|spost|togl|rinvi|modific|annull|anticip|posticip|complet|chiud)"
+_ORDINE_AGENDA = re.compile(
+    rf"^(?:lex )?(?:per favore )?(?:mi |ci )?(?:{_VERBI_AGENDA}(?:a|i|ami|imi)|(?:puoi|puo|potrebbe|potresti) {_VERBI_AGENDA}(?:are|ere|armi|ermi))\b"
+    r".{0,40}\b(?:scadenz\w*|appuntament\w*|impegn\w*|udienz\w*|promemoria|attivita|agenda)\b")
 
 
 def ordina_un_lavoro(testo: str) -> bool:
     """La frase chiede a Lex di fare qualcosa («mi leggi…», «prepara…»): il modello di decisione non la porta alla legge."""
-    return bool(_ORDINE.search(piano(testo)))
+    t = piano(testo)
+    return bool(_ORDINE.search(t) or _ORDINE_AGENDA.search(t))
 
 
 def racconto_di_un_fatto(testo: str) -> bool:

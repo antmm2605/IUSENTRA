@@ -160,7 +160,7 @@ trib_avviso_accertamento: Il fisco dice che ho guadagnato di più | Ho ricevuto 
 trib_definizione_agevolata: C'è una rottamazione delle cartelle?
 trib_fermo_auto: Mi hanno messo il fermo alla macchina per una cartella
 trib_ipoteca: Il fisco ha messo l'ipoteca sulla mia casa
-trib_prescrizione: Le cartelle vecchie si cancellano? | Mi chiedono un bollo auto di otto anni fa | Una cartella per una sanzione del 2016 vale ancora?
+trib_prescrizione: Le cartelle vecchie si cancellano? | Una cartella per una sanzione del 2016 vale ancora?
 trib_rateizzazione: Il contribuente vuole dilazionare il ruolo
 trib_richiesta_autotutela: L'Agenzia ha sbagliato, possono correggere senza ricorso?
 vs_rate_fisco: Non riesco a pagare le tasse tutte insieme | Vorrei pagare le cartelle un po' alla volta

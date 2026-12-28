@@ -1,10 +1,10 @@
 # Famiglia, secondo lotto (27/12/2026).
-@ ar_divorzio_estero | famiglia | divorzio o matrimonio fatto all'estero
+@ ar_divorzio_estero | famiglia | divorzio fatto all'estero
 + Una sentenza di divorzio straniera vale in Italia senza un nuovo processo, se l'altro coniuge è stato avvisato e la sentenza è definitiva. {l218_1995:64 La sentenza straniera è riconosciuta in Italia senza che sia necessario il ricorso ad alcun procedimento} {l218_1995:64 essa è passata in giudicato secondo la legge del luogo in cui è stata pronunziata}
 + Va comunque registrata in Comune, altrimenti qui risulti ancora sposato. {dpr396:63 l'ufficiale dello stato civile trascrive}
 > Porta al Comune, oppure al consolato, la sentenza tradotta e legalizzata; per i Paesi dell'Unione europea basta il certificato del tribunale. Se il Comune rifiuta decide la corte d'appello.
 ? copia della sentenza; Paese; Comune dove è registrato il matrimonio
-~ Il mio divorzio francese non risulta al Comune | Mi sono sposato a Las Vegas, il matrimonio è valido in Italia? | Il mio divorzio albanese non risulta in Comune | In Italia sono ancora sposata ma all'estero ho divorziato | Come registro in Comune il divorzio fatto a Londra? | Il Comune non vuole trascrivere il mio divorzio straniero | Voglio risposarmi ma il primo divorzio è stato fatto in Marocco | Ho una sentenza di separazione rumena, serve in Italia?
+~ Il mio divorzio francese non risulta al Comune | Ho divorziato in Germania, devo rifarlo qui? | Il mio divorzio albanese non risulta in Comune | In Italia sono ancora sposata ma all'estero ho divorziato | Come registro in Comune il divorzio fatto a Londra? | Il Comune non vuole trascrivere il mio divorzio straniero | Voglio risposarmi ma il primo divorzio è stato fatto in Marocco | Ho una sentenza di separazione rumena, serve in Italia?
 @ ar_riconciliazione | famiglia | tornare insieme dopo la separazione
 + Marito e moglie separati possono tornare insieme senza andare dal giudice: basta una dichiarazione o una vita di nuovo in comune. {cc:157 I coniugi possono di comune accordo far cessare gli effetti della sentenza di separazione, senza che sia necessario l'intervento del giudice, con una espressa dichiarazione o con un comportamento non equivoco}
 + Se poi le cose vanno male serve una nuova separazione, e contano solo i fatti successivi. {cc:157 La separazione può essere pronunziata nuovamente soltanto in relazione a fatti e comportamenti intervenuti dopo la riconciliazione}

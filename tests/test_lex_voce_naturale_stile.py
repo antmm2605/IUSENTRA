@@ -367,3 +367,20 @@ def test_l_etichetta_parte_soggetto_non_si_legge():
 
     detto = colloquio_parlato("Deposito note scritte per la causa di prova Parte/soggetto: Mario Rossi, RG 10/2026.", OGGI)
     assert "soggetto:" not in detto and "/" not in detto.replace("10/2026", "")
+
+
+def test_il_resoconto_dell_agenda_di_lex_ai_si_dice_in_parole():
+    """Telefonata del 27/12/2026: «Periodo: domani, domani. Scadenze consultabili: 3 (termini aperti nel periodo)…»."""
+    from datetime import date, timedelta
+
+    from web.services.lex_voce_naturale import lex_parlato
+
+    def scritto(periodo, scadenze, impegni, titolo="termini aperti nel periodo"):
+        return (f"Periodo: {periodo}.\nScadenze consultabili: {scadenze} ({titolo}).\nImpegni agenda consultabili: {impegni}.\n"
+                "Fonti interne: agenda e scadenziario del tenant corrente.")
+
+    domani = f"domani, {OGGI + timedelta(days=1):%d/%m/%Y}"
+    assert lex_parlato(scritto(domani, 3, 0), OGGI).startswith("Domani ha tre scadenze aperte e non ha appuntamenti in agenda.")
+    assert lex_parlato(scritto(domani, 0, 1), OGGI).startswith("Domani non ha scadenze aperte e ha un appuntamento in agenda.")
+    assert lex_parlato(scritto(domani, 0, 0), OGGI).startswith("Domani non ha scadenze aperte né appuntamenti in agenda.")
+    assert "ancora aperte" in lex_parlato(scritto("fino al 23/12/2026", 2, 0, "termini aperti già scaduti"), date(2026, 12, 24))

@@ -1,0 +1,114 @@
+# Argomenti mancanti emersi dalle storie mai viste del 27/12/2026
+@ ar_portierato_soppresso | condominio | togliere il servizio di portineria
++ Decide l'assemblea: se la portineria è prevista dal regolamento, serve la maggioranza che serve per il regolamento, cioè la maggioranza dei presenti e almeno metà del valore del palazzo. {cc:1138 deve essere approvato dall'assemblea con la maggioranza stabilita dal secondo comma dell'articolo 1136} {cc:1136 maggioranza degli intervenuti e almeno la metà del valore dell'edificio}
++ Se il regolamento è quello firmato da tutti negli atti di acquisto, i diritti di ognuno non si toccano a maggioranza. {cc:1138 non possono in alcun modo menomare i diritti di ciascun condomino, quali risultano dagli atti di acquisto}
+> Il portiere va licenziato con il preavviso e la liquidazione, e l'alloggio va lasciato: mettete in conto anche questa spesa. Chi non è d'accordo ha trenta giorni per contestare la delibera.
+? regolamento; delibera; contratto del portiere
+~ l'assemblea vuole eliminare la portineria per risparmiare | possiamo licenziare il custode del palazzo? | hanno votato per mettere il videocitofono al posto del portinaio | quale maggioranza serve per abolire il portierato? | non voglio più pagare il portinaio, è obbligatorio? | il custode va in pensione e non lo sostituiscono | il regolamento prevede il portiere ma qualcuno vuole toglierlo | che fine fa la casa del portinaio se lo mandiamo via? | soppressione del servizio di portierato | i condomini del piano terra non vogliono più il portinaio
+
+@ ar_segreto_indagini | penale | segreto delle indagini
++ Gli atti delle indagini sono segreti finché l'indagato non può conoscerli, e comunque non oltre la fine delle indagini. {cpp:329 sono coperti dal segreto fino a quando l'imputato non ne possa avere conoscenza e, comunque, non oltre la chiusura delle indagini preliminari}
++ Il pubblico ufficiale che racconta notizie segrete commette un reato. {cp:326 rivela notizie di ufficio, le quali debbano rimanere segrete}
+> Per sapere se c'è un procedimento a tuo nome il difensore può chiederlo in Procura: alcune iscrizioni però non vengono comunicate.
+? procura; atti ricevuti; difensore
+~ fino a quando sono segrete le indagini? | il giornale ha pubblicato le carte dell'inchiesta su di me | posso leggere gli atti dell'indagine che mi riguarda? | un maresciallo ha raccontato in giro che sono indagato | quando posso vedere il fascicolo del pubblico ministero? | segreto istruttorio | la procura non mi dice se sono indagato | chi ha sporto querela può vedere le indagini? | hanno fatto uscire le intercettazioni prima del processo | il mio avvocato dice che per ora non può vedere niente
+
+@ ar_testatore_divide | successioni | divisione dei beni già decisa nel testamento
++ Chi fa testamento può dividere lui i beni fra gli eredi, o dire come vanno formate le parti: gli eredi devono rispettarlo. {cc:734 può dividere i suoi beni tra gli eredi comprendendo nella divisione anche la parte non disponibile} {cc:733 queste norme sono vincolanti per gli eredi, salvo che l'effettivo valore dei beni non corrisponda alle quote stabilite}
++ Può anche incaricare una persona di fiducia, che non sia erede: la sua proposta non vale se il giudice la trova chiaramente ingiusta. {cc:733 la divisione si effettui secondo la stima di persona da lui designata che non sia erede o legatario} {cc:733 contraria alla volontà del testatore o manifestamente iniqua}
++ Se ha dimenticato un erede che ha diritto per legge, la divisione è nulla. {cc:735 non abbia compreso qualcuno dei legittimari o degli eredi istituiti è nulla}
+> Fate stimare i beni: serve a capire se le parti rispettano davvero le quote.
+? testamento; valore dei beni; elenco degli eredi
+~ papà ha scritto chi prende la casa e chi il terreno | la zia ha incaricato il commercialista di fare le parti fra noi nipoti | il testamento assegna a ognuno un appartamento diverso | possiamo cambiare la divisione scritta da nostra madre? | mio padre ha diviso tutto fra i figli ma si è dimenticato di me | divisione fatta dal testatore | la persona scelta dal nonno per dividere ha favorito mio cugino | nel testamento manca il garage, a chi va? | le parti decise dal defunto non hanno lo stesso valore | assegno divisionale e porzioni nel testamento
+
+@ ar_minore_orfano | famiglia | minorenne rimasto senza genitori
++ Se mancano tutti e due i genitori si apre la tutela e il giudice tutelare nomina subito un tutore. {cc:343 si apre la tutela presso il tribunale del circondario} {cc:346 procede alla nomina del tutore e del protutore}
++ Prima si guarda chi avevano indicato i genitori, poi si sceglie di preferenza fra nonni e parenti stretti; il ragazzo che ha dodici anni va ascoltato. {cc:348 nomina tutore la persona designata dal genitore} {cc:348 preferibilmente tra gli ascendenti o tra gli altri prossimi parenti o affini del minore} {cc:348 dispone l'ascolto del minore che abbia compiuto gli anni dodici}
++ I parenti stretti devono avvisare il giudice entro dieci giorni. {cc:345 I parenti entro il terzo grado devono denunziare al giudice tutelare il fatto da cui deriva l'apertura della tutela entro dieci giorni}
+> Scrivete subito al giudice tutelare dicendo chi può occuparsene e dove vive il ragazzo. Chiedete anche la pensione ai superstiti per lui.
+? età del minore; parenti disponibili; eventuale testamento
+~ i miei nipoti hanno perso entrambi i genitori in un incidente | chi decide con chi va a vivere un bambino orfano? | vorrei tenere con me la mia sorellina dopo la morte di mamma e papà | come si diventa tutore di un nipote? | i nonni possono prendere i bambini se muoiono i genitori? | posso scrivere adesso a chi affidare mio figlio se muoio? | mio fratello di dodici anni non ha più nessuno | apertura della tutela di un minorenne | gli zii litigano per chi deve tenere il bambino | il bambino orfano ha ereditato una casa, chi la gestisce?
+
+@ ar_telefono_al_lavoro | lavoro | usare il telefono personale durante il lavoro
++ Durante l'orario bisogna seguire le regole dell'azienda: se vieta il cellulare, usarlo può portare a una sanzione, in base a quanto è grave. {cc:2104 osservare le disposizioni per l'esecuzione e per la disciplina del lavoro impartite dall'imprenditore} {cc:2106 può dar luogo all'applicazione di sanzioni disciplinari, secondo la gravità dell'infrazione}
++ Prima della sanzione il datore deve contestare il fatto e ascoltare la difesa. {l300:7 senza avergli preventivamente contestato l'addebito e senza averlo sentito a sua difesa}
+> Rispondi per iscritto entro cinque giorni dalla contestazione: spiega perché era necessario, per esempio una chiamata urgente di famiglia.
+? lettera di contestazione; regolamento aziendale; durata e motivo dell'uso
+~ mi hanno richiamato perché ero al cellulare in reparto | posso rispondere al telefono mentre lavoro? | l'azienda ci fa lasciare il cellulare nell'armadietto | sono stata sospesa per aver guardato i social in orario di lavoro | il capo può vietare il telefonino? | lettera disciplinare per l'uso del cellulare | rispondevo alla scuola di mio figlio e mi hanno fatto rapporto | licenziato perché chattavo durante il turno | il datore può controllare quanto uso il telefono in ufficio? | navigavo su internet dal computer dell'azienda
+
+@ ar_patente_sospesa_lavoro | strada | permesso di guidare per lavoro con la patente sospesa
++ Se non c'è stato un incidente si può chiedere al prefetto un permesso per guidare in certe ore, al massimo tre al giorno, per andare al lavoro quando non ci sono mezzi. {dlgs285:218 per determinate fasce orarie, e comunque di non oltre tre ore al giorno, adeguatamente motivato e documentato per ragioni di lavoro}
++ La domanda va fatta entro quindici giorni dal ritiro. {dlgs285:218 Entro il termine di quindici giorni dal ritiro}
++ Se viene accolta, la sospensione dura di più. {dlgs285:218 il periodo di sospensione è aumentato di un numero di giorni pari al doppio delle complessive ore per le quali è stata autorizzata la guida}
+> Allega la lettera del datore con gli orari e la prova che i mezzi pubblici non bastano. Per alcune violazioni, come la guida in stato di ebbrezza, il permesso di regola non viene dato.
+? verbale e data del ritiro; orari di lavoro; mezzi pubblici disponibili
+~ faccio il rappresentante e mi hanno ritirato la patente per un mese | posso avere la patente a ore per andare al lavoro? | senza macchina non riesco ad arrivare in fabbrica, la patente è sospesa | permesso orario di guida del prefetto | mi hanno preso la patente per il telefono alla guida e lavoro lontano | come chiedo di guidare solo per il tragitto casa lavoro? | assisto mio padre disabile e mi hanno ritirato la patente | sono autista e ho la patente ritirata | quanto tempo ho per chiedere le tre ore al prefetto? | patente sospesa per eccesso di velocità ma devo lavorare
+
+@ ar_coniuge_gioca | famiglia | marito o moglie che spende tutto al gioco
++ Se mette la famiglia in serio pericolo economico, si può chiedere al giudice di limitarlo: non potrà più fare da solo gli atti importanti. {cc:415 per prodigalità o per abuso abituale di bevande alcooliche o di stupefacenti, espongono sé o la loro famiglia a gravi pregiudizi economici}
++ Di solito si parte da una misura più leggera, l'amministrazione di sostegno. {cc:404 può essere assistita da un amministratore di sostegno}
++ Se siete in comunione, si può chiedere al giudice di separare i beni quando la gestione mette a rischio la famiglia. {cc:193 quando il disordine degli affari di uno dei coniugi}
+> Sposta stipendio e risparmi tuoi su un conto solo tuo e chiedi aiuto al servizio per le dipendenze della ASL: la relazione serve anche al giudice.
+? estratti conto; debiti; regime dei beni
+~ mia moglie si gioca lo stipendio alle slot | mio marito scommette e abbiamo la casa ipotecata | mio padre sta buttando via la pensione al gratta e vinci | come proteggo i risparmi da un marito giocatore? | mio figlio adulto ha la dipendenza dal gioco e fa debiti | si può bloccare il conto di chi è malato di gioco? | ho scoperto prestiti fatti per giocare online | marito spendaccione che dilapida il patrimonio | mia madre beve e regala soldi a tutti
+
+@ ar_rubato_in_vendita | penale | ritrovare in vendita una cosa che mi hanno rubato
++ Non ricomprarla e non andare da solo: fai subito denuncia, o completa quella già fatta, con il link e le foto dell'annuncio. {cpp:333 La denuncia è presentata oralmente o per iscritto, personalmente o a mezzo di procuratore speciale}
++ Chi vende o compra cose rubate sapendolo commette un reato. {cp:648 acquista, riceve od occulta denaro o cose provenienti da un qualsiasi delitto}
++ Se la polizia la sequestra, si può chiedere che venga restituita, anche prima della sentenza. {cpp:262 le cose sequestrate sono restituite a chi ne abbia diritto, anche prima della sentenza}
+> Cerca la prova che è tua: scontrino, numero di telaio o di serie, vecchie foto. Salva l'annuncio prima che sparisca.
+? denuncia di furto; annuncio; numero di serie o di telaio
+~ ho trovato su internet la mia bici rubata | il mio telefono rubato è in vendita su un'app | ho visto al mercatino l'orologio che mi hanno preso in casa | un negozio di usato vende la mia chitarra rubata | posso andare a riprendermi la bici che mi hanno rubato? | so chi ha il mio motorino rubato | la polizia ha ritrovato la mia roba rubata, come la riavrò? | fingo di comprare per farmi ridare il computer rubato? | ho riconosciuto i miei gioielli in un compro oro | il monopattino che mi hanno preso è su un sito di annunci
+
+@ ar_socio_firma | impresa | socio che firma o decide senza dirlo agli altri
++ Nelle società di persone, se non è scritto altro, ogni socio può amministrare da solo; gli altri possono opporsi prima che l'affare sia concluso. {cc:2257 l'amministrazione della società spetta a ciascuno dei soci disgiuntamente dagli altri} {cc:2257 ha diritto di opporsi all'operazione che un altro voglia compiere, prima che sia compiuta}
++ Se avete deciso di firmare insieme, da solo può agire solo per evitare un danno urgente. {cc:2258 non possono compiere da soli alcun atto, salvo che vi sia urgenza di evitare un danno alla società}
++ In una srl il contratto firmato dall'amministratore vale di regola anche se aveva superato i suoi poteri. {cc:2475bis non sono opponibili ai terzi, salvo che si provi che questi abbiano intenzionalmente agito a danno della società}
+> Guarda subito statuto e visura: dicono chi può firmare. Al socio che ha fatto danni si possono chiedere i danni.
+? tipo di società; statuto; contratto firmato
+~ il mio socio ha comprato un furgone senza chiedermelo | mio fratello ha impegnato la nostra snc da solo | l'altro socio ha preso un prestito a nome della società | posso bloccare un contratto che il socio sta per firmare? | siamo due amministratori ma decide sempre lui | firma congiunta e il socio ha firmato da solo | il socio ha assunto una persona senza avvisarmi | l'amministratore della srl ha superato i suoi poteri | un socio può decidere da solo nella sas? | ho scoperto un contratto firmato dal mio socio
+
+@ ar_piccioni | casa | vicino che dà da mangiare a piccioni o gatti
++ Se lo sporco e gli odori superano quello che si può sopportare, il giudice può far smettere. {cc:844 se non superano la normale tollerabilità}
++ Buttare cibo che sporca o dà fastidio agli altri può essere un reato minore. {cp:674 cose atte a offendere o imbrattare o molestare persone}
+> Spesso è vietato da un regolamento del Comune: segnala alla polizia locale con foto e date. Scrivi anche all'amministratore, se siete in condominio.
+? foto; regolamento comunale; regolamento di condominio
+~ la signora di sopra butta le briciole ai colombi e sporcano tutto | si può dare da mangiare ai piccioni in condominio? | il balcone è pieno di escrementi per colpa della vicina che nutre gli uccelli | una condomina ha riempito il cortile di ciotole per i gatti | mi hanno multato perché davo da mangiare ai piccioni | chi pulisce il guano sulla facciata? | il vicino attira i topi lasciando cibo in giardino | colonia di gatti nel cortile del palazzo | piccioni sul tetto del condominio, chi paga i dissuasori? | vicino che lascia cibo per animali sulle scale
+
+@ ar_cose_lasciate_casa | affitto | mobili e oggetti lasciati in casa da chi è andato via
++ Durante lo sfratto l'ufficiale giudiziario dà un termine per portarli via; se nessuno lo fa può nominare un custode, venderli o farli smaltire. {cpc:609 intima alla parte tenuta al rilascio ovvero a colui al quale gli stessi risultano appartenere di asportarli, assegnandogli il relativo termine}
+> Se l'inquilino se n'è andato da solo, non buttare niente: scrivigli una raccomandata con un termine per ritirare, fai le foto e l'elenco davanti a testimoni. Buttare la roba altrui può costare un risarcimento.
+? verbale di rilascio; elenco e foto; indirizzo dell'inquilino
+~ l'inquilino ha lasciato la cantina piena di roba | posso buttare i mobili lasciati dal vecchio inquilino? | dopo lo sfratto la casa è ancora piena delle sue cose | il coinquilino è sparito e ha lasciato i vestiti | ho comprato una casa piena di mobili del vecchio proprietario | il mio ex non viene a riprendersi la sua roba | il proprietario ha buttato le mie cose dopo lo sfratto | quanto devo tenere gli oggetti di chi è andato via? | mi chiedono di pagare lo sgombero dei mobili rimasti | beni mobili estranei all'esecuzione per rilascio
+
+@ ar_asta_casa_occupata | esecuzioni | casa comprata all'asta e ancora occupata
++ Con il decreto che ti trasferisce la casa il giudice ordina anche di liberarla. {cpc:586 ingiunzione al debitore o al custode di rilasciare l'immobile venduto}
++ Il proprietario e la famiglia che ci vivono possono di regola restare solo fino a quel decreto. {cpc:560 non perdono il possesso dell'immobile e delle sue pertinenze sino alla pronuncia del decreto di trasferimento}
+> Chiedi subito al custode di occuparsi della liberazione. Se dentro c'è un inquilino controlla se il contratto è di prima del pignoramento: in quel caso può restare fino alla scadenza.
+? decreto di trasferimento; chi occupa; contratto di affitto
+~ ho vinto l'asta ma il vecchio proprietario non se ne va | nell'appartamento comprato in tribunale c'è ancora la famiglia | chi manda via chi abita nella casa all'asta? | l'inquilino della casa comprata all'asta dice di avere un contratto | quanto ci vuole per entrare nella casa aggiudicata? | ho pagato tutto ma non mi danno le chiavi | il custode deve liberare l'immobile venduto? | dentro la casa all'asta c'è un signore anziano | devo fare lo sfratto dopo aver comprato all'asta? | la casa aggiudicata è piena dei mobili del debitore
+
+@ ar_multa_penale_rate | penale | pagare a rate una multa penale
++ Il giudice può far pagare la multa in rate mensili, da sei a sessanta, senza interessi. {cp:133ter venga pagata in rate mensili ((da sei a sessanta))} {cp:133ter Non sono dovuti interessi per la rateizzazione}
+> Si può chiedere anche dopo la condanna, quando arriva l'ordine di pagare: allega i redditi e le spese della famiglia. Se non si paga affatto, la multa può diventare lavoro o semilibertà.
+? sentenza o decreto penale; redditi; ordine di pagamento
+~ mi hanno condannato a una multa di seimila euro e non ce l'ho | decreto penale da pagare: si può dividere in rate? | non riesco a pagare l'ammenda del tribunale | quante rate si possono avere per una pena pecuniaria? | la procura mi chiede di pagare la multa della sentenza | rateizzazione della pena pecuniaria | se non pago la multa penale vado in carcere? | sono disoccupato e devo pagare un'ammenda | rate per la multa del giudice, non del vigile | posso pagare poco alla volta la condanna in denaro?
+
+@ ar_risarcire_estingue | penale | risarcire il danno per chiudere il processo
++ Per i reati a querela che si può ritirare, se l'imputato ripara tutto il danno prima che si apra il dibattimento, il giudice chiude il processo, anche se la vittima non accetta i soldi. {cp:162ter il giudice dichiara estinto il reato, sentite le parti e la persona offesa, quando l'imputato ha riparato interamente} {cp:162ter formulata dall'imputato e non accettata dalla persona offesa}
++ Chi non ce la fa in tempo per un motivo non suo può chiedere un altro termine. {cp:162ter l'imputato può chiedere al giudice la fissazione di un ulteriore}
+> La somma deve essere giusta: prepara un conto dei danni e versala con l'offerta formale.
+? reato contestato; data dell'udienza; danni richiesti
+~ pagando la vittima si chiude la causa penale? | voglio risarcire la persona che mi ha querelato | la vittima non accetta i miei soldi, che faccio? | condotte riparatorie | ho restituito la merce rubata, mi assolvono? | entro quando devo pagare per evitare la condanna? | l'imputato mi offre duemila euro per chiudere, devo accettare? | estinzione del reato per risarcimento | posso rimediare a una truffa ridando il denaro? | ho riparato la macchina che avevo rigato, c'è ancora il processo?
+
+@ ar_servizio_interrotto | penale | bloccare un servizio pubblico, un treno o una strada
++ Chi blocca o disturba un servizio pubblico rischia fino a un anno di reclusione, di più se succede durante una manifestazione. {cp:340 cagiona una interruzione o turba la regolarità di un ufficio o servizio pubblico o di un servizio di pubblica necessità}
+> Una protesta rumorosa non basta: conta se il servizio si è davvero fermato o è stato alterato. Conserva video e nomi dei presenti.
+? luogo e durata; servizio fermato; verbale
+~ abbiamo bloccato l'autobus per protesta | mi hanno denunciato perché urlavo al pronto soccorso | ho fermato il treno tirando il freno di emergenza | interruzione di pubblico servizio | ho occupato l'ufficio del Comune finché non mi ricevevano | discutevo con l'autista e la corsa è saltata | gli studenti hanno occupato la scuola: è reato? | ho parcheggiato sui binari del tram | lite allo sportello della posta e hanno chiamato i carabinieri | sciopero e blocco dei cancelli dell'ospedale
+
+@ ar_finto_nome | penale | fingersi un'altra persona
++ Usare il nome di un altro, o un nome o un titolo falso, per ingannare qualcuno e averne un vantaggio o fare un danno è reato: fino a un anno. {cp:494 induce taluno in errore, sostituendo illegittimamente la propria all'altrui persona, o attribuendo a sé o ad altri un falso nome} {cp:494 reclusione fino a un anno}
+> Vale anche per i profili falsi: salva le pagine con data e indirizzo, segnala al sito e fai denuncia.
+? profilo o messaggi; chi si sospetta; danni avuti
+~ qualcuno ha aperto un profilo con le mie foto | si è finto me al telefono con la banca | la mia ex scrive a tutti usando il mio nome | mi sono presentato come avvocato per farmi ascoltare | sostituzione di persona | ha dato i miei dati alla polizia al posto dei suoi | un finto tecnico del gas è entrato da mia nonna | ho usato il documento di mio fratello per entrare in discoteca | profilo falso su un sito di incontri con il mio numero | hanno attivato un contratto fingendosi me

@@ -1,0 +1,219 @@
+# Assicurazioni, garanzie personali, banca e promesse: articoli del codice civile ancora senza una risposta propria (27/12/2026)
+@ ar_proposta_polizza_ritirata | assicurazioni | ripensarci dopo aver firmato la proposta di una polizza
++ La proposta scritta di assicurazione resta ferma quindici giorni, o trenta se serve una visita medica. {cc:1887 rimane ferma per il termine di quindici giorni, o di trenta giorni quando occorre una visita medica}
+> Per le polizze vita e per quelle vendute a distanza ci sono diritti di ripensamento in più: leggi il fascicolo informativo.
+? proposta firmata; data; tipo di polizza
+~ Ho firmato la proposta per una polizza e il giorno dopo ho cambiato idea | L'agente dice che ormai sono vincolato alla proposta | Quanto tempo ha la compagnia per accettare la mia richiesta di assicurazione? | Mi hanno fatto la visita e non rispondono da due mesi | La proposta di polizza si può ritirare? | Ho trovato un'assicurazione più conveniente dopo la firma della proposta | La compagnia non mi ha più fatto sapere se mi assicura | Mia madre ha compilato una proposta senza capire | Si è rotto tutto mentre aspettavo la risposta dell'assicurazione | Entro quando devono darmi la polizza?
+
+@ ar_polizza_persa | assicurazioni | polizza persa o mai consegnata
++ L'assicurazione deve darti la polizza e, se la chiedi, una copia a tue spese. {cc:1888 è obbligato a rilasciare al contraente la polizza di assicurazione o altro documento da lui sottoscritto} {cc:1888 è anche tenuto a rilasciare, a richiesta e a spese del contraente, duplicati o copie della polizza}
++ Il contratto si prova solo per iscritto. {cc:1888 deve essere provato per iscritto}
+> Chiedi la copia con PEC. Se non rispondono fai reclamo e poi scrivi all'IVASS.
+? compagnia; numero di polizza; ricevute dei pagamenti
+~ Ho perso il contratto dell'assicurazione sulla casa | Pago la polizza ma non mi hanno mai dato niente di scritto | L'agenzia non mi manda la copia della polizza | L'assicurazione era solo a voce, vale? | Mio padre aveva una polizza ma non troviamo le carte | Mi chiedono dei soldi per un duplicato della polizza | La compagnia nega che ci fosse un contratto | Ho solo la ricevuta del premio | L'agente ha chiuso e non ho i documenti assicurativi | Come dimostro di essere assicurato senza polizza?
+
+@ ar_polizza_fatta_da_un_altro | assicurazioni | assicurazione pagata da uno a favore di un altro
++ Se la polizza è fatta per conto di un'altra persona, i soldi spettano a lei; chi l'ha firmata può chiederli solo con il suo consenso. {cc:1891 I diritti derivanti dal contratto spettano all'assicurato, e il contraente, anche se in possesso della polizza, non può farli valere senza espresso consenso dell'assicurato medesimo}
+> Guarda nella polizza chi è il «contraente» e chi è l'«assicurato».
+? polizza; contraente e assicurato; danno
+~ L'azienda ha una polizza infortuni per noi dipendenti e tiene lei i soldi | L'assicurazione della scuola la gestisce la scuola, posso chiedere io? | Il trasportatore ha assicurato la mia merce e non mi versa il risarcimento | Polizza stipulata dal condominio e danno nel mio appartamento | La banca ha incassato l'assicurazione del mio mutuo | La società sportiva aveva una polizza per gli iscritti | Mio marito ha firmato la polizza ma l'assicurata sono io | Il proprietario ha assicurato i miei mobili? | Chi può chiedere i soldi se la polizza è per conto altrui? | Il datore dice che l'indennizzo è suo perché paga lui il premio
+
+@ ar_rischio_finito | assicurazioni | polizza per una cosa che non c'è più
++ Se il rischio non esiste più il contratto finisce, ma paghi fino a quando lo comunichi. {cc:1896 l'assicuratore ha diritto al pagamento dei premi finchè la cessazione del rischio non gli sia comunicata}
++ Se il rischio non c'era già all'inizio la polizza è nulla. {cc:1895 Il contratto è nullo se il rischio non è mai esistito o ha cessato di esistere prima della conclusione del contratto}
+> Avvisa subito con PEC o raccomandata: il premio dell'anno in corso è dovuto per intero.
+? cosa assicurata; da quando non c'è più; premi pagati
+~ Ho demolito il capannone ma continuo a pagare la polizza | Il cavallo assicurato è morto e vogliono ancora il premio | Ho chiuso il negozio, l'assicurazione va avanti? | Pago la polizza furto di una barca che non ho più | L'assicurazione copriva un viaggio che non ho fatto | La casa è crollata e arrivano ancora i bollettini della polizza | Mi hanno venduto una polizza per un rischio che non esisteva | Ho smesso l'attività a marzo e chiedono tutto l'anno | Il cane assicurato non c'è più | Posso riavere i premi pagati dopo la fine del rischio?
+
+@ ar_rischio_cambiato | assicurazioni | situazione cambiata dopo aver fatto la polizza
++ Se il rischio aumenta devi avvisare subito l'assicurazione: se non lo fai puoi ricevere meno o niente. {cc:1898 ha l'obbligo di dare immediato avviso all'assicuratore dei mutamenti che aggravano il rischio}
++ Se diminuisce puoi pagare meno dalla rata successiva. {cc:1897 non può esigere che il minor premio}
+> Avvisa per lavori in casa, casa vuota, nuovo mestiere, attività pericolose.
+? polizza; che cosa è cambiato; quando hai avvisato
+~ Ho cominciato ad affittare la casa ai turisti, devo dirlo all'assicurazione? | L'appartamento assicurato è vuoto da un anno e sono entrati i ladri | Ho messo l'allarme, posso pagare meno di polizza? | Ho cambiato lavoro e adesso salgo sui tetti | Nel magazzino ora teniamo vernici infiammabili | L'assicurazione non paga perché non l'avevo avvisata dei lavori | Ho aperto un forno sotto casa e la polizza incendio è quella vecchia | Devo comunicare che ho iniziato a fare paracadutismo? | La compagnia vuole recedere perché il rischio è aumentato | Ho venduto la moto e il rischio è diminuito
+
+@ ar_colpa_grave_assicurato | assicurazioni | assicurazione che non paga perché dà la colpa a me
++ Di regola l'assicurazione non paga i danni che hai causato apposta o con una colpa molto grave, ma la polizza può coprire la colpa grave. {cc:1900 non è obbligato per i sinistri cagionati da dolo o da colpa grave del contraente, dell'assicurato o del beneficiario, salvo patto contrario per i casi di colpa grave}
++ Paga invece quando il danno è di persone di cui rispondi, come i dipendenti, o se hai agito per aiutare qualcuno. {cc:1900 è obbligato per il sinistro cagionato da dolo o da colpa grave delle persone del fatto delle quali l'assicurato deve rispondere} {cc:1900 compiuti per dovere di solidarietà umana}
+> Una semplice distrazione non è colpa grave: contesta per iscritto.
+? polizza; lettera della compagnia; come è successo
+~ Ho dimenticato la pentola sul fuoco e l'assicurazione rifiuta | La porta era aperta quando sono entrati i ladri | Il mio dipendente ha dato fuoco al magazzino, l'assicurazione paga? | Mi sono fatto male salvando un bambino e la compagnia non risarcisce | Dicono che sono stato troppo imprudente | Colpa grave dell'assicurato, che cosa vuol dire? | Ho lasciato la candela accesa e mi negano il rimborso | La finestra era socchiusa e la compagnia parla di negligenza | Mio figlio ha rotto tutto apposta, la polizza famiglia copre?
+
+@ ar_assicurazione_fallita | assicurazioni | compagnia di assicurazione che chiude o viene comprata
++ Se la compagnia si fonde con un'altra il contratto continua con quella nuova. {cc:1902 Il contratto continua con l'impresa assicuratrice che risulta dalla fusione o che incorpora le imprese preesistenti}
++ Se viene messa in liquidazione il contratto si scioglie secondo regole speciali. {cc:1902 il contratto di assicurazione si scioglie nei modi e con gli effetti stabiliti dalle leggi speciali}
+> Controlla sul sito dell'IVASS se la compagnia è autorizzata e a chi scrivere.
+? compagnia; polizza; danni ancora aperti
+~ La mia assicurazione è stata comprata da un'altra compagnia | La compagnia è in liquidazione e aspetto un risarcimento | Ho pagato un anno di polizza a una società fallita | Devo rifare il contratto se la compagnia cambia nome? | Assicurazione estera sparita con i miei soldi | Il sito dell'IVASS dice che la mia compagnia è stata chiusa | A chi mando la denuncia di un danno se l'assicurazione non c'è più? | Hanno trasferito la mia polizza vita a un altro gruppo | Dopo la fusione vogliono aumentarmi il premio | Chi paga l'incidente se la compagnia dell'altro è fallita?
+
+@ ar_assicurato_per_meno | assicurazioni | polizza per un valore più basso o più alto del vero
++ Se la cosa vale più di quanto hai assicurato, ti pagano solo in proporzione. {cc:1907 l'assicuratore risponde dei danni in proporzione della parte suddetta, a meno che non sia diversamente convenuto}
++ Se hai assicurato per una cifra troppo alta, vale solo fino al valore vero. {cc:1909 il contratto ha effetto fino alla concorrenza del valore reale della cosa assicurata}
+> Aggiorna il valore ogni pochi anni o chiedi una polizza «a primo rischio assoluto».
+? valore assicurato; valore vero; perizia
+~ Il perito dice che la casa era assicurata per la metà | Mi danno solo il sessanta per cento per la regola proporzionale | Ho assicurato i mobili per troppo poco | Pagavo il premio per una moto valutata più del suo valore | Regola proporzionale, che cosa significa? | La villa è stata ristrutturata e la polizza è di dieci anni fa | Danno da diecimila euro e me ne offrono quattromila per sottoassicurazione | Ho dichiarato un valore gonfiato, rischio qualcosa? | L'auto era assicurata a un prezzo più alto di quello di mercato | Avevo assicurato i gioielli per mille euro e ne valevano ottomila
+
+@ ar_quanto_vale_cosa_assicurata | assicurazioni | valore di una cosa vecchia per l'assicurazione
++ L'assicurazione paga il valore che la cosa aveva il giorno del danno, non quello da nuova. {cc:1908 non si può attribuire alle cose perite o danneggiate un valore superiore a quello che avevano al tempo del sinistro}
++ Fa eccezione la stima accettata per iscritto da tutti e due. {cc:1908 mediante stima accettata per iscritto dalle parti}
+> Il valore scritto da solo nella polizza non è una stima. Tieni fatture e fotografie.
+? polizza; età della cosa; fatture
+~ Mi rimborsano il televisore come usato e non come nuovo | Il tetto aveva vent'anni e l'assicurazione toglie il degrado | Come si calcola il valore dei mobili bruciati? | L'auto rubata la pagano al prezzo di oggi | Nella polizza c'era scritto ventimila e me ne danno otto | Il perito ha tolto la vecchiaia dell'impianto | Valore a nuovo e valore allo stato d'uso | Il pianoforte antico quanto me lo pagano? | Posso far scrivere nella polizza il valore del quadro? | Il computer dell'ufficio aveva tre anni, che cosa mi danno?
+
+@ ar_due_assicurazioni | assicurazioni | stesso danno coperto da due assicurazioni
++ Se hai due polizze per lo stesso danno devi dirlo a tutte le compagnie. {cc:1910 l'assicurato deve dare avviso di tutte le assicurazioni a ciascun assicuratore}
++ Puoi chiedere a ognuna la sua parte, ma senza prendere più del danno. {cc:1910 Se l'assicurato omette dolosamente di dare l'avviso, gli assicuratori non sono tenuti a pagare l'indennità}
+> Quando denunci il danno scrivi a tutte, con il nome delle altre.
+? polizze; danno; comunicazioni fatte
+~ Ho due polizze sulla casa, posso farmi pagare due volte? | La carta di credito e l'agenzia coprono lo stesso viaggio | Il condominio è assicurato e anch'io, chi paga l'infiltrazione? | Non avevo detto che avevo già un'altra assicurazione | La seconda compagnia rifiuta perché c'era già una polizza | Ho una polizza con la banca e una con l'agente per lo stesso furto | A quale assicurazione mando la denuncia se ne ho due? | Posso sommare i rimborsi di due polizze? | Mi accusano di aver nascosto l'altra assicurazione | Le due compagnie si rimpallano il danno
+
+@ ar_terremoto_polizza | assicurazioni | terremoto e polizza della casa
++ Il codice esclude terremoto, guerra e sommosse, a meno che la polizza dica il contrario. {cc:1912 Salvo patto contrario, l'assicuratore non è obbligato per i danni determinati da movimenti tellurici, da guerra, da insurrezione o da tumulti popolari}
+> Cerca nella polizza la voce «eventi catastrofali». Dopo un terremoto chiedi anche i contributi pubblici.
+? polizza; garanzie aggiuntive; danni
+~ La scossa ha crepato la casa, l'assicurazione paga? | La mia polizza incendio copre il terremoto? | Vetrina rotta in un corteo e assicurazione che rifiuta | La compagnia dice che il sisma è escluso | Devo aggiungere il terremoto alla polizza di casa? | La facciata è caduta dopo una scossa | I danni di una rivolta sono coperti? | La banca mi obbliga all'assicurazione, vale anche per il terremoto? | Crepe dopo il sisma e nessun rimborso
+
+@ ar_spese_per_salvare | assicurazioni | spese fatte per limitare un danno assicurato
++ Devi fare il possibile per ridurre il danno, e l'assicurazione ti rimborsa quelle spese in proporzione, anche se non è servito. {cc:1914 L'assicurato deve fare quanto gli è possibile per evitare o diminuire il danno} {cc:1914 Le spese fatte a questo scopo dall'assicurato sono a carico dell'assicuratore}
+> Conserva le ricevute e fai fotografie prima e dopo.
+? spese; ricevute; polizza
+~ Ho chiamato di notte l'idraulico per fermare l'allagamento, me lo rimborsano? | Ho pagato il telo per coprire il tetto rotto | L'assicurazione non rimborsa la pompa noleggiata per l'acqua | Ho spostato i mobili in un deposito dopo l'incendio | Gli estintori svuotati per spegnere il fuoco chi li paga? | Dovevo salvare la merce o aspettare il perito? | La compagnia dice che non ho fatto niente per limitare il danno | Ho rotto la porta del vicino per chiudere il gas | Spese di salvataggio della polizza | Ho fatto portare via la barca prima della tempesta
+
+@ ar_venduta_cosa_assicurata | assicurazioni | casa o cosa assicurata che viene venduta
++ Vendere la cosa non chiude la polizza: passa a chi compra, se non la rifiuta in tempo. {cc:1918 L'alienazione delle cose assicurate non è causa di scioglimento del contratto di assicurazione} {cc:1918 I diritti e gli obblighi dell'assicurato passano all'acquirente}
++ Se non avvisi compagnia e compratore continui a pagare tu. {cc:1918 rimane obbligato a pagare i premi che scadono posteriormente alla data dell'alienazione}
+> Per l'assicurazione auto ci sono regole diverse: puoi spostarla su un'altra macchina o chiuderla.
+? data della vendita; polizza; avvisi mandati
+~ Ho venduto la casa e mi arriva ancora il premio della polizza incendio | Compro un appartamento, l'assicurazione del vecchio proprietario vale per me? | Il venditore non mi ha detto che c'era una polizza da pagare | Devo disdire l'assicurazione del negozio che ho venduto? | Ho comprato una barca con la polizza ancora attiva | L'assicurazione pluriennale segue il capannone venduto? | Dopo il rogito c'è stato un incendio, chi è assicurato? | La compagnia vuole tre anni di premi per una casa non più mia | Entro quanto posso rifiutare la polizza di chi mi ha venduto? | Ho ceduto l'attività con tutte le assicurazioni
+
+@ ar_polizza_vita_su_un_altro | assicurazioni | assicurazione sulla vita di un'altra persona
++ Una polizza per la morte di un'altra persona vale solo se lei ha dato il consenso scritto. {cc:1919 non è valida se questi o il suo legale rappresentante non dà il consenso alla conclusione del contratto. Il consenso deve essere provato per iscritto}
+> Chiedi alla compagnia una copia del consenso firmato.
+? polizza; consenso; chi paga
+~ Mia moglie ha fatto una polizza sulla mia vita senza dirmelo | Posso assicurare la vita di mio padre? | Il socio ha un'assicurazione sulla mia morte | La firma sul consenso della polizza non è mia | L'azienda ha assicurato la mia vita a suo favore | Serve il permesso per una polizza caso morte su un altro? | Ho scoperto un'assicurazione sulla vita di mia nonna | Polizza sulla vita del figlio minorenne | L'ex ha ancora una polizza in cui l'assicurato sono io | La banca ha fatto la polizza sul mutuo a nome mio senza chiedere
+
+@ ar_cambiare_beneficiario | assicurazioni | cambiare il beneficiario della polizza vita
++ Puoi cambiare il beneficiario con una lettera alla compagnia o nel testamento. {cc:1921 La designazione del beneficiario è revocabile con le forme con le quali può essere fatta}
++ Dopo la morte gli eredi non possono più cambiarlo. {cc:1921 La revoca non può tuttavia farsi dagli eredi dopo la morte del contraente}
+> Se avevi rinunciato per iscritto a cambiare, dopo l'accettazione del beneficiario non puoi più.
+? polizza; beneficiario attuale; rinunce firmate
+~ Ho divorziato e la polizza vita è ancora a favore della mia ex | Come tolgo mio fratello dalla polizza? | Papà aveva cambiato beneficiario prima di morire | Possiamo cambiare noi eredi il beneficiario dell'assicurazione? | Posso scrivere nel testamento a chi vanno i soldi della polizza? | Il beneficiario ha già accettato, posso ripensarci? | La compagna di papà risulta beneficiaria al posto nostro | Voglio lasciare la polizza ai miei nipoti invece che a mia moglie | Il beneficiario è morto prima di me | Il modulo di cambio non è mai arrivato alla compagnia
+
+@ ar_premi_polizza_vita_saltati | assicurazioni | polizza vita non pagata o chiusa prima
++ Se salti i premi degli anni dopo il primo, passati il tempo di tolleranza o venti giorni la polizza finisce. {cc:1924 nel termine di venti giorni dalla scadenza, il contratto è risoluto di diritto}
++ La polizza deve sempre farti sapere quanto prendi se la chiudi prima. {cc:1925 l'assicurato sia in grado, in ogni momento, di conoscere quale sarebbe il valore di riscatto o di riduzione dell'assicurazione}
+> Chiedi per iscritto il «valore di riscatto» e quello di «riduzione» prima di decidere.
+? polizza; premi pagati; anni passati
+~ Non riesco più a pagare la polizza vita | Ho saltato due rate dell'assicurazione vita, perdo tutto? | Quanto mi danno se chiudo la polizza dopo otto anni? | L'agente dice che chiudendo adesso prendo la metà | La compagnia ha annullato la polizza per un mese di ritardo | Valore di riscatto molto più basso di quello versato | Posso smettere di versare e lasciare lì i soldi? | Papà aveva smesso di pagare i premi prima di morire | Nessuno mi sa dire quanto vale la mia polizza | Riattivare una polizza vita sospesa
+
+@ ar_suicidio_polizza | assicurazioni | polizza vita quando chi era assicurato si è tolto la vita
++ L'assicurazione non paga se succede nei primi due anni dal contratto, salvo che la polizza dica diversamente. Dopo paga. {cc:1927 avvenuto prima che siano decorsi due anni dalla stipulazione del contratto, l'assicuratore non è tenuto al pagamento delle somme assicurate, salvo patto contrario}
+> Se sei tu a stare male parlane subito con qualcuno: il 112 risponde a ogni ora.
+? data della polizza; data della morte; condizioni
+~ Mio marito si è tolto la vita e la compagnia non paga la polizza | L'assicurazione dice che non spetta niente per come è morto | La polizza era di cinque anni prima del suicidio | Aveva firmato l'assicurazione un anno prima di farla finita | La compagnia parla di suicidio ma è stato un incidente | Chi deve provare che si è ucciso? | Mio figlio era depresso e aveva una polizza vita | Il mutuo era coperto da polizza e lui si è suicidato | La polizza era stata sospesa e poi riattivata prima del gesto | Hanno rifiutato il pagamento a mia madre dopo il suicidio di papà
+
+@ ar_scommessa_sportiva_privata | giochi | scommessa fra amici su una gara sportiva
++ Per le gare sportive la scommessa si può far valere davanti al giudice, che però può ridurla se è esagerata. {cc:1934 le corse di ogni specie e ogni altra competizione sportiva} {cc:1934 il giudice può rigettare o ridurre la domanda, qualora ritenga la posta eccessiva}
++ Per gli altri giochi non si può chiedere in giudizio, ma chi ha pagato non può riavere i soldi. {cc:1933 Non compete azione per il pagamento di un debito di giuoco o di scommessa, anche se si tratta di giuoco o di scommessa non proibiti}
+> Con i siti e le agenzie autorizzate valgono le regole del concessionario.
+? scommessa; gara; prova dell'accordo
+~ Ho vinto una scommessa con un amico sulla maratona e non paga | Avevamo puntato cinquecento euro sulla corsa in bici | Scommessa sulla partita fra colleghi, me li può negare? | Ho perso una scommessa sul tennis e vuole duemila euro | Una scommessa con stretta di mano vale? | Ha puntato la moto su una gara fra noi due | Posso fare causa per una scommessa sportiva? | Il mio amico ha perso a carte e non mi paga | Ho pagato la scommessa persa e me ne pento | Scommessa fra tifosi scritta su un foglio
+
+@ ar_garante_di_contratto_nullo | garanzie | garante di un debito che non è valido
++ Se il debito principale non è valido non vale neanche la garanzia, salvo quella data per una persona incapace. {cc:1939 La fideiussione non è valida se non è valida l'obbligazione principale, salvo che sia prestata per un'obbligazione assunta da un incapace}
++ Il garante può usare quasi tutte le difese del debitore. {cc:1945 può opporre contro il creditore tutte le eccezioni che spettano al debitore principale, salva quella derivante dall'incapacità}
+> Attento alla scritta «a prima richiesta»: limita molto queste difese.
+? contratto garantito; testo della garanzia; difetti del debito
+~ Ho garantito un prestito con interessi da usura | Il contratto che avevo garantito è stato dichiarato nullo | Il debito del mio amico è prescritto, vale anche per me garante? | Avevo fatto da garante a un minorenne | Il debitore aveva già pagato una parte e chiedono tutto a me | Come garante posso contestare gli interessi? | Il mio socio aveva un accordo di sconto con la banca, posso usarlo io? | La fornitura garantita non è mai arrivata | Garanzia a prima richiesta, posso oppormi? | Se il debitore non deve più niente il garante è libero?
+
+@ ar_garante_solo_in_parte | garanzie | quanto deve pagare il garante
++ Il garante non può dovere più del debitore, e può impegnarsi anche solo per una parte. {cc:1941 non può eccedere ciò che è dovuto dal debitore, né può essere prestata a condizioni più onerose. Può prestarsi per una parte soltanto del debito}
+> Prima di firmare fai scrivere un importo massimo.
+? garanzia firmata; importo massimo; debito residuo
+~ Il debitore deve ottomila euro e a me garante ne chiedono dodici | Posso garantire solo metà del prestito? | Ho firmato per cinquantamila e il debito era venti | Il garante paga anche le spese di avvocato? | Vorrei fare da garante solo per il primo anno | Il debito è sceso ma continuano a chiedermi la cifra iniziale | Fideiussione con importo massimo, come funziona? | Il debitore ha avuto uno sconto, vale anche per il garante? | Mi hanno fatto garantire più di quello che serviva
+
+@ ar_piu_garanti | garanzie | più garanti per lo stesso debito
++ Se siete in più a garantire, ognuno può dover pagare tutto, a meno che abbiate scritto la divisione. {cc:1946 ciascuna di esse è obbligata per l'intero debito, salvo che sia stato pattuito il beneficio della divisione}
++ Chi ha pagato può chiedere agli altri garanti la loro parte. {cc:1954 ha regresso contro gli altri fideiussori per la loro rispettiva porzione}
+> Se paghi tu, scrivi subito agli altri con la ricevuta.
+? garanti; somma pagata; testo della garanzia
+~ Eravamo tre garanti e la banca chiede tutto a me | Ho pagato io, posso chiedere la metà all'altro garante? | Mia sorella ha garantito con me ma non vuole pagare | L'altro fideiussore è nullatenente | Come si divide il debito fra due garanti? | La banca ha scelto me perché ho lo stipendio | Il mio ex socio ha firmato la stessa garanzia | Beneficio della divisione, che cosa significa? | Uno dei garanti è morto | Ho versato diecimila euro e gli altri fanno finta di niente
+
+@ ar_garante_ha_pagato | garanzie | garante che ha pagato e vuole i soldi dal debitore
++ Se hai pagato come garante prendi il posto del creditore, con le sue garanzie, e puoi chiedere tutto al debitore. {cc:1949 è surrogato nei diritti che il creditore aveva contro il debitore} {cc:1950 Il fideiussore che ha pagato ha regresso contro il debitore principale}
+> Avvisa il debitore prima di pagare e fatti dare la quietanza.
+? quietanza; somma; beni del debitore
+~ Ho pagato il debito di mio cugino come garante, adesso come li riprendo? | La finanziaria ha scalato le rate dal mio stipendio di garante | Mio figlio non paga e io garante ho saldato | Posso chiedere anche gli interessi a chi ho garantito? | Il garante che paga entra nell'ipoteca della banca? | Ho pagato senza dirlo al debitore e lui aveva già versato | L'amica che ho garantito è sparita dopo che ho pagato | Quanto tempo ho per farmi ridare i soldi pagati come fideiussore? | Ho pagato io le rate del nipote
+
+@ ar_garante_vuole_uscire | garanzie | garante che ha paura di dover pagare
++ Anche prima di pagare puoi chiedere al debitore di liberarti o di darti garanzie, per esempio se ti hanno fatto causa o se non può più pagare. {cc:1953 anche prima di aver pagato, può agire contro il debitore perché questi gli procuri la liberazione o, in mancanza, presti le garanzie necessarie} {cc:1953 quando il debitore è divenuto insolvente}
+> Agisci appena vedi i primi ritardi, non dopo il decreto.
+? garanzia; ritardi del debitore; atti ricevuti
+~ Come esco da una fideiussione se il debitore sta fallendo? | Sono garante da sette anni di un prestito senza scadenza | Mi hanno citato in giudizio come garante e lui ha dei beni | Posso obbligare mio cognato a togliermi dalla garanzia? | Il debitore aveva promesso di liberarmi entro un anno | Voglio che il debitore mi dia un'ipoteca visto che garantisco per lui | Ho venduto le quote ma resto garante della società | Rilievo del fideiussore | La ditta che garantisco ha i conti in rosso
+
+@ ar_creditore_perde_garanzie | garanzie | garante liberato per colpa della banca
++ Se per colpa del creditore non puoi più usare le sue garanzie contro il debitore, la tua fideiussione finisce. {cc:1955 La fideiussione si estingue quando, per fatto del creditore, non può avere effetto la surrogazione del fideiussore nei diritti, nel pegno, nelle ipoteche e nei privilegi del creditore}
+> Chiedi alla banca che fine ha fatto l'ipoteca o il pegno.
+? garanzie iniziali; che cosa ha fatto la banca; date
+~ La banca ha cancellato l'ipoteca del debitore e adesso chiede a me | Il creditore ha lasciato scadere l'ipoteca | Hanno restituito il pegno al debitore senza avvisarmi | Come garante sono libero se la banca ha perso le garanzie? | Il creditore non si è insinuato nel fallimento e vuole i soldi da me | Avevo garantito perché c'era anche una casa ipotecata | La finanziaria ha liberato l'auto data in garanzia | La banca ha aspettato anni e intanto lui ha venduto tutto | Il fideiussore si libera per colpa del creditore? | Hanno fatto scadere la cambiale e ora pago io
+
+@ ar_se_non_paghi_la_casa_e_mia | garanzie | patto «se non paghi la casa diventa mia»
++ L'accordo per cui la cosa passa al creditore se non paghi è nullo, anche se fatto dopo. {cc:2744 È nullo il patto col quale si conviene che, in mancanza del pagamento del credito nel termine fissato, la proprietà della cosa ipotecata o data in pegno passi al creditore} {cc:1963 È nullo qualunque patto, anche posteriore alla conclusione del contratto, con cui si conviene che la proprietà dell'immobile passi al creditore nel caso di mancato pagamento del debito}
+> Vale anche per le finte vendite fatte per garantire un prestito. Per i mutui con le banche ci sono regole speciali.
+? documento firmato; prestito; valore della cosa
+~ Mi ha prestato i soldi e ho firmato che se non pago si prende la casa | Ho fatto una finta vendita della casa per avere un prestito | Il creditore vuole l'auto perché avevamo scritto così | Patto commissorio, che cos'è? | Ho dato l'orologio in garanzia e lui dice che ormai è suo | Mi ha fatto firmare un preliminare come garanzia del debito | Il terreno passa a lui se salto una rata, è legale? | L'usuraio si è fatto intestare il negozio | Vendita con patto di riscatto usata per un prestito | Se non restituisco entro giugno perdo l'appartamento
+
+@ ar_accordo_su_carte_false | contratti | accordo firmato sulla base di documenti falsi
++ L'accordo che chiude una lite si può annullare se era basato su documenti poi riconosciuti falsi. {cc:1973 È annullabile la transazione fatta, in tutto o in parte, sulla base di documenti che in seguito sono stati riconosciuti falsi}
++ Vale anche se la causa era già stata decisa in modo definitivo e uno di voi non lo sapeva. {cc:1974 È pure annullabile la transazione fatta su lite già decisa con sentenza passata in giudicato, della quale le parti o una di esse non avevano notizia}
+> Per annullare ci sono cinque anni: conserva la prova del falso.
+? accordo; documento falso; quando l'hai scoperto
+~ Ho firmato un accordo con l'assicurazione su una perizia falsa | Abbiamo chiuso la lite e poi ho scoperto che la ricevuta era falsificata | Non sapevo di avere già vinto la causa e ho accettato di meno | La transazione si basava su una fattura inventata | Posso annullare un accordo se la firma dell'altro era falsa? | Mio fratello mi ha mostrato un testamento falso e ho rinunciato a tutto | Ho pagato per chiudere e le foto erano ritoccate | La sentenza definitiva era uscita prima dell'accordo | Accordo dal conciliatore su documenti contraffatti | L'azienda mi ha fatto transigere con buste paga truccate
+
+@ ar_accordo_non_rispettato | contratti | accordo per chiudere una lite non rispettato
++ Se l'altro non rispetta l'accordo puoi scioglierlo, ma non quando ha sostituito del tutto il vecchio rapporto, se non l'avete previsto. {cc:1976 non può essere richiesta se il rapporto preesistente è stato estinto per novazione, salvo che il diritto alla risoluzione sia stato espressamente stipulato}
+> Quando firmi fai scrivere: «se salta una rata torna dovuto tutto».
+? testo dell'accordo; pagamenti saltati; importo iniziale
+~ Avevamo chiuso a tremila euro e non ne ha pagato nemmeno uno | L'accordo prevedeva rate che non arrivano, posso tornare a chiedere tutto? | L'ex datore non rispetta la transazione | Ha firmato di lasciare il garage entro maggio ed è ancora lì | Se non mi paga l'accordo torna valido il debito vecchio? | Saldo e stralcio non rispettato dal debitore | Ho accettato meno soldi e non mi ha dato neanche quelli | Il verbale di mediazione non viene rispettato | Ho pagato in ritardo una rata dell'accordo e rivogliono tutto | Transazione novativa, che cosa cambia?
+
+@ ar_beni_ai_creditori | debiti | dare i propri beni ai creditori perché li vendano
++ Puoi incaricare i creditori di vendere i tuoi beni e dividersi il ricavato. {cc:1977 il debitore incarica i suoi creditori o alcuni di essi di liquidare tutte o alcune sue attività}
++ Sei libero solo per quello che ricevono davvero, se non avete scritto altro. {cc:1984 il debitore è liberato verso i creditori solo dal giorno in cui essi ricevono la parte loro spettante sul ricavato della liquidazione, e nei limiti di quanto hanno ricevuto}
+> Prima valuta le procedure di sovraindebitamento: possono cancellare il resto dei debiti.
+? debiti; beni; creditori
+~ Voglio dare tutto ai creditori e chiudere | I fornitori possono vendersi il mio magazzino per pagarsi? | Ho lasciato ai creditori il capannone e vogliono ancora soldi | Cessione dei beni ai creditori, come si fa? | Cinque creditori sono d'accordo e uno no | Posso affidare alla banca la vendita dei miei beni? | Ho consegnato le macchine ai creditori, sono libero? | Accordo privato con chi deve avere soldi da me | I creditori non vendono i beni che ho ceduto
+
+@ ar_promessa_ricompensa | promesse | ricompensa promessa in pubblico
++ Chi promette in pubblico una ricompensa deve darla a chi fa quella cosa. {cc:1989 è vincolato dalla promessa non appena questa è resa pubblica}
++ Se non c'è una data, l'obbligo finisce dopo un anno senza risposte. {cc:1989 qualora entro l'anno dalla promessa non gli sia stato comunicato l'avveramento della situazione}
++ Non può ritirarla se l'hai già fatta; se siete in più, vince chi avvisa per primo. {cc:1990 In nessun caso la revoca può avere effetto se la situazione prevista nella promessa si è già verificata o se l'azione è già stata compiuta} {cc:1991 spetta a colui che per primo ne ha dato notizia al promittente}
+> Fai una foto del volantino o del post prima che sparisca.
+? annuncio; che cosa hai fatto; quando l'hai comunicato
+~ Ho ritrovato il cane e il padrone non mi dà la ricompensa del volantino | Aveva scritto su internet mille euro a chi trova l'anello | Ho promesso una mancia e adesso si presentano in due | L'azienda prometteva un premio a chi risolveva il problema | Ha cancellato il post dopo che avevo trovato la borsa | La ricompensa promessa in tv vale davvero? | Posso ritirare la ricompensa che ho offerto? | Ho riportato il gatto smarrito e mi ha dato solo grazie | Il concorso sul giornale non ha dato il premio | Dopo due anni ho trovato quello che cercava, mi paga?
+
+@ ar_libretto_perso | banca | libretto, buono o titolo perso o distrutto
++ Se perdi un titolo nominativo o all'ordine puoi chiedere al presidente del tribunale di bloccarlo e di farti pagare. {cc:2016 può farne denunzia al debitore e chiedere l'ammortamento del titolo con ricorso al presidente del tribunale del luogo in cui il titolo è pagabile}
++ Per quelli al portatore l'ammortamento di regola non si può fare, ma se provi che è distrutto hai diritto a un duplicato. {cc:2006 non è ammesso l'ammortamento dei titoli al portatore smarriti o sottratti} {cc:2007 ha diritto di chiedere all'emittente il rilascio di un duplicato o di un titolo equivalente}
+> Denuncia subito a banca o Poste e ai carabinieri.
+? titolo; intestazione; denuncia
+~ Ho perso il libretto postale di mia madre | I buoni fruttiferi sono bruciati nell'incendio | Mi hanno rubato una cambiale | Ho smarrito il libretto di risparmio intestato a me | Il cane ha mangiato l'assegno circolare | Come si fa l'ammortamento di un titolo? | Il certificato azionario della nonna non si trova | Il buono postale è rovinato e non si legge | Le Poste mi chiedono il decreto del tribunale | Ho trovato solo la fotocopia del libretto
+
+@ ar_cassetta_scaduta | banca | cassetta di sicurezza rotta, svaligiata o aperta dalla banca
++ La banca risponde dei locali e della cassetta, salvo il caso fortuito. {cc:1839 la banca risponde verso l'utente per l'idoneità e la custodia dei locali e per l'integrità della cassetta, salvo il caso fortuito}
++ A contratto scaduto può farla aprire solo dopo averti avvisato, dopo sei mesi, con il giudice e un notaio. {cc:1841 decorsi sei mesi dalla data della medesima} {cc:1841 L'apertura si esegue con l'assistenza di un notaio}
+> Tieni foto e scontrini di quello che c'è dentro: il contenuto lo devi provare tu.
+? contratto; avvisi; prova del contenuto
+~ I ladri hanno svuotato il caveau della mia banca | La banca ha aperto la mia cassetta di sicurezza senza dirmelo | Non pago il canone della cassetta da un anno, possono aprirla? | Come provo che cosa c'era nella cassetta svaligiata? | Il contratto dice che rimborsano al massimo diecimila euro | Ho perso la chiave della cassetta di sicurezza | L'acqua ha allagato il caveau e i documenti sono rovinati | La filiale chiude e devo portare via tutto | Mancano dei gioielli dalla cassetta | La cassetta è cointestata, può aprirla solo mia moglie?
+
+@ ar_banca_compensa_conti | banca | banca che copre il rosso con un altro conto
++ Se hai più conti nella stessa banca, attivo e passivo si compensano, se il contratto non dice altro. {cc:1853 i saldi attivi e passivi si compensano reciprocamente, salvo patto contrario}
+> Su un conto cointestato con chi non è debitore la cosa è discutibile: contesta per iscritto.
+? conti; contratto; movimento contestato
+~ La banca ha preso i soldi dal mio libretto per coprire il conto in rosso | Ho due conti e uno è stato svuotato per pagare l'altro | Possono usare il conto personale per il fido della ditta? | Hanno compensato lo scoperto con i miei risparmi | La banca si è presa lo stipendio per il debito della carta | Dal conto cointestato con mia madre hanno tolto il mio debito | È legale che la banca faccia girare i soldi fra i miei conti? | Conto titoli usato per coprire il rosso | Mi hanno avvisato solo dopo aver spostato i soldi | Il conto in dollari è stato usato per il conto in euro
+
+@ ar_vitalizio_non_pagato | rendite | rendita vitalizia o casa in cambio di assistenza non rispettata
++ Se non paga le rate della rendita non puoi sciogliere il contratto, ma puoi far vendere i suoi beni per garantirti i pagamenti. {cc:1878 non può domandare la risoluzione del contratto, ma può far sequestrare e vendere i beni del suo debitore}
++ Puoi scioglierlo se non ti dà o riduce le garanzie promesse. {cc:1877 può chiedere la risoluzione del contratto, se il promittente non gli dà o diminuisce le garanzie pattuite}
+> Per la casa data in cambio di cure la regola è diversa: di solito si può chiedere di sciogliere il contratto. Fallo leggere.
+? contratto; rate saltate; garanzie
+~ Ho venduto la casa in cambio di una rendita e non mi pagano più | Il nipote doveva mantenermi a vita e non lo fa | Mia zia ha ceduto l'appartamento per ottocento euro al mese che non arrivano | Chi mi paga il vitalizio vuole ridarmi il capitale e chiudere | La rendita è diventata troppo cara, posso smettere? | Casa in cambio di assistenza e poi abbandono | La persona su cui era calcolata la rendita era già morta | Voglio riprendermi la casa perché non rispettano il vitalizio | Ha venduto l'immobile che garantiva la mia rendita | Pago un vitalizio da vent'anni e lei ne ha novantotto

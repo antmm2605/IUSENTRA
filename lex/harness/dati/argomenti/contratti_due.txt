@@ -1,0 +1,326 @@
+# Vendita, locazione, appalto, mandato, deposito, prestito: punti precisi (27/12/2026). Norme rilette parola per parola.
+@ ar_documenti_venduti | vendita | venditore che non dà i documenti della cosa
++ Chi vende deve consegnare anche i documenti sulla proprietà e sull'uso. {cc:1477 Il venditore deve pure consegnare i titoli e i documenti relativi alla proprietà}
++ Deve dare anche accessori e pertinenze, salvo accordo diverso. {cc:1477 la cosa deve essere consegnata insieme con gli accessori, le pertinenze e i frutti dal giorno della vendita}
+> Scrivi con un termine preciso: se il documento è essenziale, come l'agibilità, puoi chiedere anche lo scioglimento del contratto.
+? contratto; documento che manca; lettera al venditore
+~ mi ha venduto la moto ma non mi dà il libretto | il venditore non consegna il certificato di agibilità | ho comprato un macchinario senza manuale né certificazione | mancata consegna dei documenti della cosa venduta | il costruttore non mi dà le certificazioni degli impianti | ho comprato casa e il venditore si è portato via la caldaia | il venditore ha tolto le lampade e i condizionatori prima del rogito | mi deve dare le chiavi della cantina venduta con la casa? | accessori e pertinenze nella vendita | auto usata senza certificato di proprietà
+
+@ ar_comprato_con_ipoteca | vendita | scoperta un'ipoteca o un pignoramento sulla casa comprata
++ Chi compra senza saperlo può smettere di pagare il prezzo finché il vincolo non viene tolto. {cc:1482 Il compratore può altresì sospendere il pagamento del prezzo, se la cosa venduta risulta gravata da garanzie reali o da vincoli derivanti da pignoramento o da sequestro, non dichiarati dal venditore}
++ Può far dare al venditore un termine per liberare la casa; se passa, chiede lo scioglimento e i danni. {cc:1482 Egli può inoltre far fissare dal giudice un termine}
+> Se conoscevi il vincolo non puoi sciogliere il contratto: fai la visura prima del preliminare.
+? contratto; visura ipotecaria; prezzo ancora da pagare
+~ posso non pagare il saldo se c'è un'ipoteca? | il venditore ha nascosto un sequestro sull'immobile | cosa gravata da garanzie non dichiarate | far fissare un termine al venditore per cancellare l'ipoteca | l'auto che ho comprato ha un fermo amministrativo | il venditore promette di cancellare l'ipoteca ma non lo fa | Mi hanno venduto un box con sopra un vincolo a favore di una finanziaria | Chi deve estinguere il vecchio mutuo che grava sull'immobile acquistato?
+
+@ ar_casa_con_servitu_nascosta | vendita | casa comprata con un peso non dichiarato
++ Se la casa ha una servitù, un affitto o un altro peso non visibile e non scritto nel contratto, chi compra può chiedere uno sconto o lo scioglimento. {cc:1489 gravata da oneri o da diritti reali o personali non apparenti che ne diminuiscono il libero godimento e non sono stati dichiarati nel contratto} {cc:1489 può domandare la risoluzione del contratto oppure una riduzione del prezzo}
+> Se la strada o il tubo si vedevano, il venditore dirà che dovevi accorgertene: porta le foto.
+? contratto; peso scoperto; foto
+~ ho comprato un terreno e poi è uscita una servitù di passaggio | la casa comprata è affittata e nessuno me l'aveva detto | oneri non apparenti non dichiarati nella vendita | sotto il giardino passa la fogna del vicino e il venditore taceva | sull'immobile c'è un vincolo che non sapevo | riduzione del prezzo per servitù non dichiarata | ho scoperto che il vicino ha diritto di parcheggiare nel mio cortile | il venditore doveva dirmi della servitù? | usufrutto della suocera non indicato nell'atto | casa gravata da diritti di terzi
+
+@ ar_perso_bene_comprato | vendita | bene comprato e poi preso da un altro proprietario
++ Se un altro dimostra che il bene è suo e te lo toglie, il venditore deve restituire il prezzo e risarcire. {cc:1483 il venditore è tenuto a risarcirlo del danno}
++ Se ne perdi solo una parte puoi avere uno sconto o sciogliere il contratto. {cc:1484 In caso di evizione parziale della cosa}
++ Devi chiamare subito il venditore nella causa, altrimenti puoi perdere la garanzia. {cc:1485 deve chiamare in causa il venditore}
+> Anche se il contratto dice «senza garanzia», il venditore risponde di ciò che ha fatto lui.
+? contratto; causa ricevuta; prezzo pagato
+~ ho comprato un terreno e un tribunale ha detto che è di un altro | garanzia per evizione | un parente del venditore dice che la casa è sua | l'evizione parziale che cosa comporta? | devo avvisare il venditore se qualcuno mi fa causa per la casa? | clausola di esclusione della garanzia per evizione | ho perso una parte del giardino dopo una causa del confinante | mi rimborsa il prezzo o il valore di oggi? | il quadro comprato era stato rubato
+
+@ ar_visto_e_piaciuto | vendita | clausola «visto e piaciuto»
++ La clausola toglie la garanzia per i difetti, ma non vale se il venditore li conosceva e li ha taciuti. {cc:1490 Il patto con cui si esclude o si limita la garanzia non ha effetto, se il venditore ha in mala fede taciuto al compratore i vizi}
++ Senza clausola, la garanzia non c'è per i difetti già noti o facili da vedere. {cc:1491 Non è dovuta la garanzia se al momento del contratto il compratore conosceva i vizi della cosa}
++ Se compri da un negoziante come privato, la garanzia non si può togliere. {dlgs206:135sexies È nullo ogni patto}
+> Cerca messaggi, foto dell'annuncio e vecchie fatture: provano che il venditore sapeva.
+? contratto; annuncio; prova che il venditore sapeva
+~ la clausola visto e piaciuto esclude ogni garanzia? | il privato mi ha venduto la moto nascondendo il guasto | nel contratto c'è scritto nello stato di fatto in cui si trova | casa venduta visto e piaciuto con infiltrazioni nascoste | il concessionario mi fa firmare che rinuncio alla garanzia | vizi taciuti in mala fede dal venditore | difetto facilmente riconoscibile: ho la garanzia? | ho comprato da un privato e la cosa non funziona | esclusione della garanzia per vizi
+
+@ ar_otto_giorni_difetti | vendita | quanto tempo c'è per segnalare un difetto
++ Fra privati o fra imprese il difetto va segnalato entro otto giorni dalla scoperta, e la causa va fatta entro un anno dalla consegna. {cc:1495 se non denunzia i vizi al venditore entro otto giorni dalla scoperta} {cc:1495 L'azione si prescrive, in ogni caso, in un anno dalla consegna}
++ La segnalazione non serve se il venditore ha ammesso o nascosto il difetto. {cc:1495 La denunzia non è necessaria se il venditore ha riconosciuto l'esistenza del vizio o l'ha occultato}
++ Per chi compra come privato da un negozio valgono invece due anni. {dlgs206:133 entro due anni}
+> Manda subito PEC o raccomandata: una telefonata non si prova.
+? data della consegna; data della scoperta; segnalazione
+~ ho scoperto il difetto dopo venti giorni, sono in tempo? | denuncia dei vizi entro otto giorni | la casa comprata un anno e mezzo fa perde acqua | il macchinario comprato per la ditta è difettoso: termini | il venditore aveva promesso di riparare, posso ancora fare causa? | prescrizione dell'azione per vizi della vendita | da quando partono gli otto giorni? | merce difettosa ricevuta dal fornitore | ho telefonato per il difetto ma non ho scritto | garanzia di un anno o di due anni?
+
+@ ar_sconto_o_restituzione | vendita | difetto grave: scegliere fra sconto e restituzione
++ Chi compra sceglie: riavere i soldi rendendo la cosa, oppure uno sconto. {cc:1492 il compratore può domandare a sua scelta la risoluzione del contratto ovvero la riduzione del prezzo}
++ La scelta fatta in causa non si cambia più. {cc:1492 La scelta è irrevocabile quando è fatta con la domanda giudiziale}
++ In più spettano i danni, se il venditore non prova che non poteva saperlo. {cc:1494 se non prova di avere ignorato senza colpa i vizi della cosa}
+> Non riparare e non rivendere la cosa prima di averla fatta vedere a un tecnico.
+? difetto; prezzo; perizia
+~ la barca comprata ha il motore da buttare: posso ridarla indietro? | posso chiedere uno sconto invece di restituire la casa? | azione redibitoria o estimatoria | il venditore vuole ripararla ma io voglio i soldi | ho chiesto la riduzione in causa, posso cambiare idea? | danni causati dal difetto della cosa comprata | ho già venduto l'auto difettosa: posso avere lo sconto? | il cavallo comprato è malato | la cosa difettosa si è distrutta, che cosa chiedo? | risarcimento del danno per vizi della vendita
+
+@ ar_cosa_diversa_promessa | vendita | cosa comprata senza le qualità promesse
++ Se mancano le qualità promesse o necessarie all'uso si può sciogliere il contratto, con gli stessi termini brevi dei difetti. {cc:1497 Quando la cosa venduta non ha le qualità promesse ovvero quelle essenziali per l'uso a cui è destinata} {cc:1497 è soggetto alla decadenza e alla prescrizione stabilite dall'art. 1495}
++ Se ti danno una cosa del tutto diversa, i giudici applicano invece il termine normale di dieci anni. {cc:1453 può a sua scelta chiedere l'adempimento o la risoluzione del contratto} {cc:2946 i diritti si estinguono per prescrizione con il decorso di dieci anni}
+> Una casa venduta senza poter mai avere l'agibilità, per i giudici, può essere una cosa del tutto diversa.
+? contratto; qualità promesse; perizia
+~ il terreno venduto come edificabile non lo è | mi hanno venduto un quadro falso | aliud pro alio | mancanza di qualità promesse | il negozio comprato non può avere l'agibilità | l'anello d'oro è placcato | il cane di razza non è di razza | la macchina doveva essere del 2020 ed è del 2016 | differenza fra vizio e cosa diversa
+
+@ ar_comprare_a_rate | vendita | cosa comprata a rate che diventa tua alla fine
++ Con la riserva di proprietà la cosa è tua solo dopo l'ultima rata, ma i rischi sono tuoi dalla consegna. {cc:1523 il compratore acquista la proprietà della cosa col pagamento dell'ultima rata di prezzo, ma assume i rischi dal momento della consegna}
++ Una sola rata saltata, se non supera un ottavo del prezzo, non basta per riprenderla. {cc:1525 il mancato pagamento di una sola rata, che non superi l'ottava parte del prezzo, non dà luogo alla risoluzione del contratto}
++ Se il contratto si scioglie, il venditore restituisce le rate e tiene un compenso per l'uso. {cc:1526 il venditore deve restituire le rate riscosse, salvo il diritto a un equo compenso per l'uso della cosa}
+> Se il contratto dice che tiene tutto, il giudice può ridurre la somma.
+? contratto; rate pagate; rate saltate
+~ ho comprato il trattore a rate e ne ho saltata una | vendita con riserva di proprietà | il venditore vuole riprendersi i mobili comprati a rate | ho pagato metà delle rate e non ce la faccio più | se la cosa si rompe devo continuare a pagare le rate? | restituzione delle rate pagate | il compratore non paga più: come riprendo la macchina? | patto di riservato dominio | la cosa presa a rate me l'hanno rubata | il contratto dice che le rate pagate restano al venditore
+
+@ ar_vendita_con_riscatto | vendita | vendere con il diritto di ricomprare
++ Chi vende può riservarsi di riavere la cosa rendendo il prezzo e le spese. {cc:1500 Il venditore può riservarsi il diritto di riavere la proprietà della cosa venduta mediante la restituzione del prezzo}
++ Al massimo due anni per le cose e cinque per le case. {cc:1501 non può essere maggiore di due anni nella vendita di beni mobili e di cinque anni in quella di beni immobili}
++ Se serve solo a garantire un prestito è nullo. {cc:2744 È nullo il patto col quale si conviene che, in mancanza del pagamento del credito nel termine fissato, la proprietà della cosa ipotecata o data in pegno passi al creditore}
+> Attenzione a chi ti presta soldi facendoti «vendere» la casa: fai vedere il contratto prima di firmare.
+? contratto; prezzo; termine del riscatto
+~ ho venduto la casa con patto di riscatto e voglio riprenderla | mi presta i soldi se gli vendo la casa e poi la ricompro | termine per il riscatto dell'immobile | patto commissorio nascosto in una vendita | il prezzo per riavere la casa è più alto: è legale? | vendita con diritto di ricomprare | ho perso il termine per il riscatto di pochi giorni | chi ha comprato non vuole ridarmela | posso prorogare il patto di riscatto? | vendita con patto di retrovendita
+
+@ ar_compratore_non_ritira | vendita | cliente che non ritira la merce comprata
++ Il venditore può depositarla in un magazzino a spese del cliente, avvisandolo subito. {cc:1514 il venditore può depositarla, per conto e a spese del compratore medesimo, in un locale di pubblico deposito}
++ Può anche venderla per conto del cliente che non paga. {cc:1515 Se il compratore non adempie l'obbligazione di pagare il prezzo, il venditore può far vendere senza ritardo la cosa per conto e a spese di lui}
+> Prima manda una lettera con un giorno preciso per il ritiro.
+? ordine; pagamento; lettera al cliente
+~ il cliente ha ordinato una cucina e non la ritira | ho il magazzino pieno di merce pagata e mai ritirata | il compratore non viene a prendere l'auto | posso rivendere la merce non ritirata? | deposito della cosa venduta a spese del compratore | posso chiedere le spese di magazzino? | vendita in danno del compratore | l'acconto lo tengo se il cliente sparisce? | mobili su misura mai ritirati | quanto devo aspettare prima di vendere a un altro?
+
+@ ar_prova_e_gradimento | vendita | comprare con prova o se piace
++ Con la prova, la vendita vale solo se la cosa ha le qualità promesse. {cc:1521 si presume fatta sotto la condizione sospensiva che la cosa abbia le qualità pattuite}
++ Con il gradimento decide chi compra: finché non dice di sì, non c'è vendita. {cc:1520 la vendita non si perfeziona fino a che il gradimento non sia comunicato al venditore}
+> Se hai la cosa in casa e il termine passa senza dire niente, si considera che ti piace.
+? accordo; termine; stato della cosa
+~ ho preso un divano in prova per una settimana | vendita a prova o con riserva di gradimento | il cavallo in prova si è fatto male: chi paga? | ho tenuto l'aspirapolvere in prova oltre il termine | posso restituire una cosa presa in prova senza motivo? | macchinario in prova che non fa quello che promettono | non ho risposto e ora dicono che ho comprato | il cliente ha in prova la merce e non decide | la prova è andata male ma vogliono i soldi | riserva di gradimento: devo spiegare perché no?
+
+@ ar_comprare_eredita | vendita | comprare l'eredità di un altro
++ La vendita di un'eredità va fatta per iscritto. {cc:1543 La vendita di un'eredità deve farsi per atto scritto, sotto pena di nullità}
++ Chi compra paga anche i debiti dell'eredità insieme a chi vende. {cc:1546 è obbligato in solido col venditore a pagare i debiti ereditari}
++ Se non si dice che cosa c'è dentro, chi vende garantisce solo di essere erede. {cc:1542 non è tenuto a garantire che la propria qualità di erede}
+> Prima di comprare fai le visure e chiedi i debiti: e ricorda che gli altri eredi hanno la precedenza.
+? atto; beni e debiti dell'eredità; altri eredi
+~ mio cugino mi vende la sua parte di eredità | compro un'eredità: rispondo dei debiti? | cessione di quota ereditaria a un parente | ho venduto la mia eredità e i creditori vengono da me | vendita dell'eredità: serve il notaio? | nell'eredità comprata non c'era quasi niente | chi vende l'eredità che cosa garantisce? | posso comprare l'eredità di un vicino morto dai suoi figli? | dopo aver venduto l'eredità è spuntato un altro bene | tasse sulla vendita di una quota ereditaria
+
+@ ar_permuta_casa | vendita | scambiare una casa con un'altra
++ La permuta è lo scambio di proprietà fra due persone; per le case si fa per iscritto. {cc:1552 il reciproco trasferimento della proprietà di cose, o di altri diritti} {cc:1350 i contratti che trasferiscono la proprietà di beni immobili}
++ Valgono in gran parte le regole della vendita, anche per i difetti. {cc:1555 Le norme stabilite per la vendita si applicano alla permuta}
++ Le spese si dividono a metà, salvo accordo. {cc:1554 le spese della permuta e le altre accessorie sono a carico di entrambi i contraenti in parti uguali}
+> Se scambi il terreno con appartamenti da costruire, pretendi una fideiussione dal costruttore.
+? valore dei due beni; conguaglio; garanzie
+~ vorrei scambiare il mio appartamento con quello di mia sorella | il costruttore mi offre due appartamenti in cambio del terreno | permuta immobiliare con conguaglio | nella permuta la casa ricevuta ha dei difetti | chi paga il notaio nella permuta? | scambio di terreni fra vicini | permuta di cosa futura: che rischi ci sono? | scambio di auto fra privati | l'altra casa scambiata non era sua | tasse sulla permuta di due case
+
+@ ar_affitto_casa_pericolosa | locazioni | casa in affitto pericolosa per la salute
++ Se i difetti mettono in serio pericolo la salute, l'inquilino può sciogliere il contratto anche se li conosceva e anche se vi aveva rinunciato. {cc:1580 il conduttore può ottenere la risoluzione del contratto, anche se i vizi gli erano noti, nonostante qualunque rinunzia}
++ Per gli altri difetti gravi può chiedere uno sconto o lo scioglimento. {cc:1578 il conduttore può domandare la risoluzione del contratto o una riduzione del corrispettivo}
+> Chiedi il controllo dell'ASL: il verbale vale più di mille foto.
+? verbale ASL; certificati medici; lettera al proprietario
+~ in casa c'è l'amianto e il proprietario non fa nulla | la caldaia dell'appartamento in affitto perde gas | mio figlio ha l'asma per la muffa della casa in affitto | posso lasciare subito una casa pericolosa? | impianto elettrico non a norma nella casa affittata | avevo accettato la casa com'era ma è insalubre | monossido di carbonio nell'appartamento in affitto | vizi pericolosi per la salute nella locazione | il soffitto della casa affittata rischia di cadere | devo pagare l'affitto di una casa dichiarata inabitabile?
+
+@ ar_lavori_urgenti_inquilino | locazioni | riparazione urgente pagata dall'inquilino
++ L'inquilino può fare da sé le riparazioni urgenti e farsi rimborsare, avvisando subito il proprietario. {cc:1577 Se si tratta di riparazioni urgenti, il conduttore può eseguirle direttamente, salvo rimborso, purché ne dia contemporaneamente avviso al locatore}
++ Le piccole riparazioni dovute all'uso restano a carico suo, non quelle dovute alla vecchiaia. {cc:1609 sono quelle dipendenti da deterioramenti prodotti dall'uso, e non quelle dipendenti da vetustà o da caso fortuito}
+> Non scalare la spesa dall'affitto senza accordo scritto: rischi lo sfratto.
+? fattura; avviso al proprietario; foto
+~ si è rotto lo scaldabagno e l'ho cambiato io: chi paga? | il tubo è scoppiato di notte e ho chiamato l'idraulico | rimborso delle riparazioni urgenti fatte dall'inquilino | posso togliere dall'affitto la spesa della caldaia? | il proprietario non risponde e la porta è rotta | piccola manutenzione: che cosa paga l'inquilino? | la tapparella si è rotta: tocca a me? | ho riparato il tetto della casa in affitto | il rubinetto che perde lo paga l'inquilino? | devo avvisare prima di fare una riparazione urgente?
+
+@ ar_lavori_in_casa_affittata | locazioni | lavori del proprietario mentre l'inquilino ci abita
++ L'inquilino deve sopportare i lavori che non si possono rinviare. {cc:1583 il conduttore deve tollerarle anche quando importano privazione del godimento di parte della cosa locata}
++ Se durano più di venti giorni ha diritto a uno sconto sull'affitto; se la casa diventa inabitabile può andarsene. {cc:1584 per oltre venti giorni, il conduttore ha diritto a una riduzione del corrispettivo} {cc:1584 il conduttore può ottenere, secondo le circostanze, lo scioglimento del contratto}
+> Segna le date di inizio e fine dei lavori e quali stanze non hai potuto usare.
+? date dei lavori; stanze inutilizzabili; contratto
+~ il proprietario rifà il bagno e siamo senza da un mese | devo far entrare gli operai mentre vivo in affitto? | sconto sull'affitto per lavori in casa | ponteggi e finestre chiuse per tre mesi nella casa in affitto | i lavori del condominio mi tolgono il balcone | riparazioni urgenti e riduzione del canone | mi chiedono di uscire di casa per i lavori | chi paga l'albergo durante i lavori nella casa affittata? | il locatore vuole ristrutturare con me dentro | negozio in affitto chiuso per lavori
+
+@ ar_riconsegna_casa | locazioni | restituire la casa alla fine dell'affitto
++ La casa si rende come era stata ricevuta, salvo la normale usura. {cc:1590 Il conduttore deve restituire la cosa al locatore nello stato medesimo in cui l'ha ricevuta} {cc:1590 salvo il deterioramento o il consumo risultante dall'uso}
++ Se non c'è un verbale di consegna, si presume che fosse in buono stato. {cc:1590 In mancanza di descrizione, si presume}
++ Chi la rende in ritardo paga l'affitto fino alla consegna, più i danni. {cc:1591 è tenuto a dare al locatore il corrispettivo convenuto fino alla riconsegna, salvo l'obbligo di risarcire il maggior danno}
+> Fai un verbale firmato con le foto il giorno delle chiavi; se il proprietario non le vuole, offrile per iscritto.
+? verbale di consegna; foto; data della riconsegna
+~ il proprietario vuole che imbianchi prima di andare via | i buchi nei muri li devo chiudere? | normale usura della casa in affitto | verbale di riconsegna dell'immobile | ho reso le chiavi con un mese di ritardo | il parquet rovinato lo paga l'inquilino? | il proprietario rifiuta di riprendersi le chiavi | non abbiamo fatto il verbale all'inizio dell'affitto | danni all'appartamento alla fine della locazione
+
+@ ar_migliorie_inquilino | locazioni | migliorie fatte dall'inquilino
++ Di regola l'inquilino non ha diritto a niente per le migliorie, salvo che il proprietario abbia dato il consenso. {cc:1592 il conduttore non ha diritto a indennità per i miglioramenti apportati alla cosa locata} {cc:1592 Se però vi è stato il consenso del locatore}
++ Le cose aggiunte le può portare via se non fa danni. {cc:1593 ha diritto di toglierle alla fine della locazione qualora ciò possa avvenire senza nocumento della cosa}
+> Il consenso va scritto prima dei lavori: il silenzio del proprietario non basta.
+? consenso scritto; fatture; contratto
+~ ho rifatto il bagno della casa in affitto: me lo rimborsano? | posso portare via la cucina che ho montato? | il proprietario si tiene il condizionatore che ho messo io | miglioramenti e addizioni del conduttore | nel contratto c'è scritto che le migliorie restano al proprietario | ho ristrutturato il negozio in affitto | il padrone di casa sapeva dei lavori ma non ha detto niente | l'inquilino vuole i soldi delle finestre nuove | ho messo il parquet in una casa in affitto | tende da sole dell'inquilino: di chi sono?
+
+@ ar_disturbi_a_inquilino | locazioni | inquilino disturbato da un estraneo
++ Se un estraneo dice di avere diritti sulla casa, deve difenderti il proprietario: avvisalo subito. {cc:1585 Il locatore è tenuto a garantire il conduttore dalle molestie} {cc:1586 il conduttore è tenuto a darne pronto avviso al locatore}
++ Se invece è solo un vicino rumoroso, l'inquilino può agire da solo contro di lui. {cc:1585 salva al conduttore la facoltà di agire contro di essi}
+> Avvisa il proprietario per iscritto: se non lo fai e subisce un danno, può chiederlo a te.
+? chi disturba; che cosa pretende; avviso al proprietario
+~ un signore dice che la casa che ho in affitto è sua | il vicino del piano di sopra disturba e sono in affitto | molestie di diritto e molestie di fatto | l'ex moglie del proprietario vuole entrare nella casa che affitto | posso fare causa al vicino se sono solo inquilino? | il padrone di casa deve far smettere i rumori del vicino? | un parente del proprietario usa il mio garage in affitto | garanzia per molestie nella locazione | un creditore del proprietario bussa alla mia porta
+
+@ ar_inquilino_danni_incendio | locazioni | incendio o danno nella casa in affitto
++ L'inquilino paga i danni, anche da incendio, se non prova che la causa non dipende da lui. {cc:1588 Il conduttore risponde della perdita e del deterioramento della cosa che avvengono nel corso della locazione, anche se derivanti da incendio, qualora non provi che siano accaduti per causa a lui non imputabile}
++ Risponde anche dei danni fatti da ospiti e subinquilini. {cc:1588 È pure responsabile della perdita e del deterioramento cagionati da persone che egli ha ammes}
+> Fatti dare il rapporto dei Vigili del fuoco: spesso indica la causa vera.
+? rapporto dei Vigili del fuoco; polizza; foto
+~ è bruciata la cucina della casa in affitto | l'incendio è partito dall'impianto elettrico vecchio: devo pagare io? | un mio ospite ha rotto la vetrata | responsabilità del conduttore per incendio | l'assicurazione del proprietario mi chiede i soldi | l'inquilino ha allagato l'appartamento | presunzione di colpa dell'inquilino | la casa affittata è andata a fuoco mentre ero in vacanza | danni fatti dal subinquilino
+
+@ ar_subappalto_senza_permesso | appalto | lavori passati a un'altra impresa senza permesso
++ La ditta non può passare i lavori ad altri senza il permesso di chi li ha ordinati. {cc:1656 L'appaltatore non può dare in subappalto l'esecuzione dell'opera o del servizio, se non è stato autorizzato dal committente}
++ Verso il cliente risponde sempre la ditta scelta. {cc:1228 risponde anche dei fatti dolosi o colposi di costoro}
+> Chiedi per iscritto chi lavora in cantiere e se è in regola con i contributi: puoi risponderne anche tu.
+? contratto; nome dell'impresa in cantiere; autorizzazioni
+~ avevo scelto una ditta e sono venuti altri operai | subappalto non autorizzato | l'impresa ha passato i lavori a un'altra senza dirmelo | il subappaltatore vuole i soldi da me | chi risponde degli errori del subappaltatore? | il contratto non parla di subappalto | posso cacciare la ditta che ha mandato altri? | il subappaltatore non è stato pagato e ferma i lavori | devo pagare due volte se la ditta non paga il subappaltatore? | autorizzazione al subappalto fra privati
+
+@ ar_lavori_costano_di_piu | appalto | la ditta chiede più soldi del preventivo
++ Le modifiche decise dalla ditta non si pagano senza un'autorizzazione scritta del cliente. {cc:1659 L'appaltatore non può apportare variazioni alle modalità convenute dell'opera se il committente non le ha autorizzate} {cc:1659 L'autorizzazione si deve provare per iscritto}
++ Le modifiche chieste dal cliente invece si pagano. {cc:1661 L'appaltatore ha diritto al compenso per i maggiori lavori eseguiti}
++ Per aumenti imprevedibili dei materiali oltre un decimo si può chiedere una revisione. {cc:1664 superiori al decimo del prezzo complessivo convenuto}
+> Metti per iscritto ogni modifica con il prezzo, anche con un messaggio.
+? preventivo firmato; modifiche; messaggi
+~ il preventivo era ventimila e adesso ne vuole trentacinque | lavori extra non autorizzati | variazioni al progetto non concordate | devo pagare i lavori in più che non ho chiesto? | ho chiesto io una modifica a voce, la pago? | revisione del prezzo nell'appalto | l'elettricista ha fatto più punti luce e li vuole pagati | appalto a prezzo fisso e aumento dei costi | il preventivo è vincolante?
+
+@ ar_fermare_ditta | appalto | mandare via la ditta a metà lavori
++ Il cliente può fermare i lavori quando vuole, ma paga le spese, i lavori fatti e il guadagno perso. {cc:1671 Il committente può recedere dal contratto} {cc:1671 purché tenga indenne l'appaltatore delle spese sostenute, dei lavori eseguiti e del mancato guadagno}
++ Se la ditta lavora male, le dà un termine per rimediare; se non lo fa il contratto si scioglie senza quel costo. {cc:1662 il committente può fissare un congruo termine entro il quale l'appaltatore si deve conformare a tali condizioni}
+> Prima di chiudere il cantiere fai una perizia con foto: dopo non si dimostra più niente.
+? contratto; stato dei lavori; contestazioni scritte
+~ voglio cambiare impresa a metà ristrutturazione | recesso dal contratto d'appalto | la ditta lavora male, posso mandarla via? | i lavori sono fermi da due mesi | devo pagare il mancato guadagno alla ditta? | diffida all'impresa per lavori fatti male | la ditta ha abbandonato il cantiere | come chiudo il contratto con il muratore? | ho pagato metà e la ditta è sparita | sostituire l'impresa durante i lavori
+
+@ ar_collaudo_lavori | appalto | controllare e accettare i lavori finiti
++ Il cliente ha diritto di controllare prima di accettare. {cc:1665 Il committente, prima di ricevere la consegna, ha diritto di verificare l'opera compiuta}
++ Se non controlla dopo l'invito, o prende i lavori senza riserve, si considerano accettati. {cc:1665 l'opera si considera accettata}
++ Se il contratto non dice altro, si paga quando i lavori sono accettati. {cc:1665 ha diritto al pagamento del corrispettivo quando l'opera è accettata dal committente}
+> Accettare senza scrivere i difetti visibili fa perdere la garanzia su quelli.
+? verbale; elenco dei difetti; saldo
+~ la ditta ha finito e vuole il saldo ma ci sono difetti | collaudo dei lavori in casa | ho preso le chiavi senza controllare | che cosa scrivo nel verbale di fine lavori? | accettazione dell'opera senza riserve | posso non pagare il saldo finché non sistemano? | sono entrato in casa: ho accettato i lavori? | l'impresa mi invita a verificare l'opera | quando va pagato il muratore? | riserve sui lavori finiti
+
+@ ar_gravi_difetti_dieci_anni | appalto | gravi difetti della casa entro dieci anni
++ Se entro dieci anni la casa ha gravi difetti o rischia di crollare, risponde chi l'ha costruita. {cc:1669 nel corso di dieci anni dal compimento} {cc:1669 ovvero presenta evidente pericolo di rovina o gravi difetti}
++ Vale anche verso chi ha comprato dopo. {cc:1669 nei confronti del committente e dei suoi aventi causa}
++ Va segnalato entro un anno dalla scoperta e la causa va fatta entro un anno dalla segnalazione. {cc:1669 purché sia fatta la denunzia entro un anno dalla scoperta} {cc:1669 Il diritto del committente si prescrive in un anno dalla denunzia}
+> La scoperta vera è quasi sempre la perizia: da lì si contano i giorni.
+? data di fine lavori; perizia; segnalazione
+~ la casa nuova ha crepe nei muri dopo sei anni | il costruttore risponde dopo otto anni? | infiltrazioni dal tetto in un palazzo nuovo | responsabilità decennale del costruttore | ho comprato da un privato, posso agire contro l'impresa? | il cappotto del palazzo si stacca | da quando decorre l'anno per denunciare i gravi difetti? | pavimenti che si sollevano in tutta la casa | il direttore dei lavori risponde dei gravi difetti? | il condominio può agire contro il costruttore
+
+@ ar_ditta_morta | appalto | muratore o artigiano morto a metà lavoro
++ Il contratto continua con gli eredi, salvo che contasse proprio quella persona. {cc:1674 non si scioglie per la morte dell'appaltatore, salvo che la considerazione della sua persona sia stata motivo determinante del contratto}
++ Il cliente può sciogliersi se gli eredi non danno sicurezza. {cc:1674 se gli eredi dell'appaltatore non danno affidamento per la buona esecuzione dell'o}
++ Se si scioglie, paga agli eredi quello che è stato fatto. {cc:1675 il committente è tenuto a pagare agli eredi il valore delle opere eseguite}
+> Se avevi dato un acconto più alto dei lavori fatti, chiedi la differenza agli eredi.
+? contratto; lavori fatti; acconti
+~ è morto l'artigiano che mi faceva i mobili | il muratore è morto e i lavori sono a metà | gli eredi dell'impresario vogliono continuare | devo pagare gli eredi del falegname? | morte dell'appaltatore e contratto | avevo dato un acconto al pittore che è morto | il figlio del titolare vuole finire i lavori | come chiudo il contratto con gli eredi della ditta? | l'architetto è morto prima di finire il progetto | restauratore morto con il mio mobile in laboratorio
+
+@ ar_pacco_danneggiato | trasporto | pacco perso o rotto dal corriere
++ Il corriere risponde da quando prende il pacco a quando lo consegna. {cc:1693 dal momento in cui le riceve a quello in cui le riconsegna al destinatario}
++ Il rimborso ha però un tetto di pochi euro al chilo, salvo dolo o colpa grave o valore dichiarato. {cc:1696 non può essere superiore a 1 euro per ogni chilogramm} {cc:1696 dolo o colpa grave}
++ Se il danno non si vede, va scritto al corriere entro otto giorni. {cc:1698 non oltre otto giorni dopo il ricevimento}
+> Se hai comprato da un negozio, il problema è del venditore: fino alla consegna il rischio è suo.
+? ricevuta di spedizione; foto; valore
+~ è arrivata la televisione rotta | quanto rimborsa lo spedizioniere per un pacco smarrito? | ho firmato la consegna ma dentro era tutto rotto | responsabilità del vettore per perdita e avaria | ho spedito un orologio e non è mai arrivato | il corriere mi offre venti euro per un danno di mille | riserva di controllo sul pacco | il venditore dice di chiedere al corriere
+
+@ ar_valigia_o_ferito_viaggio | trasporto | ferito o derubato durante un viaggio in autobus o taxi
++ Chi trasporta risponde dei danni al passeggero e alle sue cose, se non prova di aver fatto tutto il possibile. {cc:1681 il vettore risponde dei sinistri che colpiscono la persona del viaggiatore durante il viaggio e della perdita o dell'avaria delle cose che il viaggiatore porta con sé} {cc:1681 tutte le misure idonee a evitare il danno}
++ Le clausole che limitano questa responsabilità sono nulle. {cc:1681 Sono nulle le clausole che limitano la responsabilità del vettore per i sinistri che colpiscono il viaggiatore}
++ C'è un anno di tempo. {cc:2951 Si prescrivono in un anno i diritti derivanti dal contratto di spedizione e dal contratto di trasporto}
+> Tieni il biglietto e chiama subito il conducente: il suo rapporto è la prova migliore.
+? biglietto; referto; testimoni
+~ mi hanno rubato la valigia dal bagagliaio del pullman | responsabilità del vettore per i passeggeri | la porta della metro mi ha schiacciato la mano | mi sono fatto male su un taxi | viaggio in autobus gratuito e infortunio | il bagaglio lasciato sul pullman è sparito | entro quando chiedo i danni alla ditta di autobus? | il traghetto ha danneggiato la mia auto
+
+@ ar_incarico_ecceduto | mandato | chi agiva per me ha fatto più di quello che gli avevo chiesto
++ Chi supera l'incarico risponde da solo di quello che ha fatto, salvo che tu lo approvi. {cc:1711 L'atto che esorbita dal mandato resta a carico del mandatario, se il mandante non lo ratifica}
++ Deve lavorare con cura; se lo fa gratis la sua colpa si giudica con meno severità. {cc:1710 se il mandato è gratuito, la responsabilità per colpa è valutata con minor rigore}
+> Se non sei d'accordo scrivilo subito: il silenzio può valere come approvazione.
+? incarico scritto; che cosa ha fatto; tua risposta
+~ avevo detto a mio cugino di vendere l'auto a cinquemila e l'ha venduta a tremila | l'incaricato ha comprato cose che non volevo | mandatario che eccede i limiti del mandato | il commercialista ha fatto una pratica che non gli avevo chiesto | un amico doveva solo ritirare i soldi e ha firmato un accordo | ratifica dell'operato del mandatario | mi rappresentava gratis e ha sbagliato | responsabilità di chi gestisce per conto di altri | ha speso più di quello che avevamo stabilito | come contesto quello che ha fatto il mio incaricato?
+
+@ ar_rendiconto_incaricato | mandato | chi gestiva i miei soldi non dà i conti
++ Chi ha gestito soldi o affari per un altro deve dare il conto e restituire tutto quello che ha ricevuto. {cc:1713 Il mandatario deve rendere al mandante il conto del suo operato e rimettergli tutto ciò che ha ricevuto a causa del mandato}
++ Vale anche per chi aveva la delega sul conto. {cc:1713 rendere al mandante il conto del suo operato}
+> Chiedilo per iscritto con un termine; poi si può chiedere al giudice di ordinare il conto.
+? delega o procura; estratti conto; richieste scritte
+~ mia sorella aveva la delega sul conto di mamma e non dice come ha speso i soldi | obbligo di rendiconto del mandatario | l'amministratore della casa al mare non mi dà i conti | chi incassava gli affitti per me non mi versa niente | il nipote ha gestito i soldi della nonna | come obbligo una persona a dare il rendiconto? | l'agenzia incassa i miei affitti e non mi manda i conti | sono erede: posso chiedere i conti a chi aveva la procura? | rendiconto della procura generale | ha usato i miei soldi per sé con la delega
+
+@ ar_rimborso_incaricato | mandato | rimborso di chi ha speso soldi per conto mio
++ Chi dà l'incarico deve rimborsare le spese con gli interessi e pagare il compenso. {cc:1720 Il mandante deve rimborsare al mandatario le anticipazioni, con gli interessi legali dal giorno in cui sono state fatte, e deve pagargli il compenso che gli spetta}
++ Deve anche risarcire i danni subiti per l'incarico. {cc:1720 deve inoltre risarcire i danni che il mandatario ha subiti a causa dell'incarico}
++ L'incarico si presume a pagamento. {cc:1709 Il mandato si presume oneroso}
+> Conserva le ricevute con la data: senza, il rimborso si discute.
+? incarico; ricevute; accordo sul compenso
+~ ho pagato io le tasse per un amico e non mi rimborsa | ho seguito la vendita della casa di mio zio, mi spetta un compenso? | rimborso delle spese al mandatario | mi aveva chiesto di occuparmi di tutto e ora non paga | ho anticipato i soldi per la pratica di un parente | il mandato si presume gratuito o a pagamento? | mi sono fatto male mentre facevo una commissione per lui | interessi sulle somme anticipate per altri | nessuno ha parlato di compenso ma ho lavorato mesi | spese di viaggio per un incarico
+
+@ ar_revoca_incarico_professionale | mandato | togliere un incarico già dato
++ Chi ha dato l'incarico può toglierlo quando vuole. {cc:1723 Il mandante può revocare il mandato}
++ Se era a pagamento e a termine, senza un buon motivo deve i danni; se era senza termine deve dare un preavviso. {cc:1725 obbliga il mandante a risarcire i danni, se è fatta prima della scadenza del termine o del compimento dell'affare, salvo che ricorra una giusta causa}
++ Anche chi rinuncia senza motivo deve i danni. {cc:1727 Il mandatario che rinunzia senza giusta causa al mandato deve risarcire i danni}
+> Con i professionisti, come avvocati e commercialisti, basta pagare il lavoro fatto e le spese.
+? incarico; durata; motivo della revoca
+~ ho dato un incarico in esclusiva a un'agenzia e voglio toglierlo | revoca del mandato oneroso prima della scadenza | il mandatario ha rinunciato all'improvviso | posso licenziare l'amministratore dei miei beni? | mandato irrevocabile: si può revocare lo stesso? | devo pagare una penale se tolgo l'incarico? | giusta causa di revoca dell'incarico | ho nominato un altro per lo stesso affare: il primo è revocato? | chi rinuncia all'incarico deve avvisare prima? | preavviso per la revoca del mandato
+
+@ ar_agente_provvigioni | agenzia | provvigioni non pagate all'agente di commercio
++ L'agente ha diritto alla provvigione per ogni affare concluso grazie a lui, anche con clienti che aveva portato prima. {cc:1748 l'agente ha diritto alla provvigione quando l'operazione è stata conclusa per effetto del suo intervento} {cc:1748 anche per gli affari conclusi dal preponente con terzi che l'agente aveva in precedenza acquisito come clie}
++ L'azienda deve dargli un estratto conto e i documenti per controllare. {cc:1749 Il preponente consegna all'agente un estratto conto delle provvigioni dovute}
++ Nella stessa zona non può usare un altro agente. {cc:1743 Il preponente non può valersi contemporaneamente di più agenti nella stessa zona}
+> Chiedi per iscritto gli estratti conto: anche i libri contabili si possono vedere.
+? contratto di agenzia; ordini; estratti conto
+~ sono un agente e la ditta non mi paga le provvigioni | l'azienda vende direttamente ai miei clienti | provvigioni sugli affari dopo la fine del contratto | la mandante ha messo un altro agente nella mia zona | come controllo quante provvigioni mi spettano? | estratto conto delle provvigioni mai consegnato | affare annullato: perdo la provvigione? | esclusiva di zona dell'agente violata | quando matura la provvigione dell'agente? | il cliente portato da me ha comprato online dalla ditta
+
+@ ar_agente_indennita | agenzia | indennità alla fine del contratto di agenzia
++ L'agente ha diritto a un'indennità se ha portato nuovi clienti e l'azienda continua a guadagnarci. {cc:1751 il preponente è tenuto a corrispondere all'agente un'indennità}
++ Non spetta se si dimette senza un motivo valido o è mandato via per una colpa grave. {cc:1751 quando l'agente recede dal contratto} {cc:1751 L'indennità non è dovuta}
++ Va chiesta entro un anno. {cc:1751 nel termine di un anno dallo scioglimento del rapporto}
+> Il preavviso è un'altra somma: va da uno a sei mesi secondo gli anni di rapporto.
+? contratto; anni di rapporto; elenco dei clienti
+~ l'azienda ha chiuso il contratto di agenzia dopo dieci anni | indennità di fine rapporto dell'agente | sono un rappresentante e vado in pensione: mi spetta l'indennità? | preavviso nel contratto di agenzia | la mandante mi ha revocato per giusta causa | entro quando chiedo l'indennità di agenzia? | mi sono dimesso da agente perché non mi pagavano | quanto vale l'indennità di cessazione dell'agente? | l'agente è morto, l'indennità va agli eredi?
+
+@ ar_agenzia_ha_taciuto | mediazione immobiliare | l'agenzia immobiliare non ha detto un problema
++ L'agenzia deve dire tutto quello che sa e che conta per l'affare. {cc:1759 Il mediatore deve comunicare alle parti le circostanze a lui note, relative alla valutazione e alla sicurezza dell'affare}
++ Se non lo fa, risponde dei danni. {cc:1218 è tenuto al risarcimento del danno}
++ La provvigione spetta solo se l'affare si conclude grazie all'agenzia, e all'agente iscritto. {cc:1755 se l'affare è concluso per effetto del suo intervento} {l39_1989:6 Hanno diritto alla provvigione soltanto coloro che sono iscritti nei ruoli}
+> Chiedi per iscritto visura, planimetria e abusi prima di firmare la proposta.
+? proposta; messaggi con l'agenzia; problema scoperto
+~ l'agente immobiliare sapeva dell'ipoteca e ha taciuto | responsabilità del mediatore per informazioni false | l'agenzia aveva scritto che c'era l'agibilità | obbligo di informazione dell'agente immobiliare | chiedo i danni all'agenzia immobiliare | l'agente non è iscritto: devo pagarlo? | mi hanno nascosto le spese condominiali arretrate | l'agenzia deve controllare la planimetria catastale?
+
+@ ar_provvigione_saltata | mediazione immobiliare | affare saltato e provvigione
++ Se il contratto dipende da una condizione, come il mutuo, la provvigione si deve solo quando la condizione si avvera. {cc:1757 il diritto alla provvigione sorge nel momento in cui si verifica la condizione}
++ Se invece il contratto valeva subito ed è caduto dopo, la provvigione resta dovuta. {cc:1757 Se il contratto è sottoposto a condizione risolutiva, il diritto alla provvigione non viene meno col verificarsi della condizione}
++ L'agenzia può chiedere il rimborso delle spese a chi le ha dato l'incarico, se così è stabilito. {cc:1756 il mediatore ha diritto al rimborso delle spese nei confronti della persona per incarico della quale sono state eseguite}
++ Il diritto alla provvigione si prescrive in un anno. {cc:2950 Si prescrive in un anno il diritto del mediatore al pagamento della provvigione}
+> Fai scrivere nella proposta: «provvigione dovuta solo se la banca concede il mutuo».
+? proposta; condizione; richiesta dell'agenzia
+~ la banca non mi ha dato il mutuo e l'agenzia vuole la provvigione | il preliminare è saltato, devo pagare l'agente? | provvigione su contratto con condizione sospensiva | ho comprato dal proprietario senza l'agenzia che me l'aveva fatta vedere | dopo un anno e mezzo l'agenzia chiede i soldi | il venditore si è tirato indietro: chi paga l'agenzia? | l'incarico è scaduto e ho venduto a un cliente dell'agenzia | rimborso spese dell'agenzia per affare non concluso | provvigione già pagata e contratto annullato | La banca non mi ha dato il mutuo e l'agenzia vuole lo stesso la commissione | La proposta era salvo mutuo, devo pagare il mediatore? | L'affare è saltato perché mancava il permesso e l'agente chiede i soldi | Ho già pagato la provvigione e la vendita non si è fatta | Il compromesso si è sciolto dopo sei mesi, mi restituiscono la commissione? | L'acquirente non ha venduto la sua casa e tutto è caduto | L'agenzia incassa anche se il contratto non parte? | Provvigione e condizione sospensiva | Il contratto è stato annullato e l'agente non restituisce niente | Quando nasce il diritto alla provvigione?
+
+@ ar_furto_in_albergo | deposito | furto in albergo o nel bed and breakfast
++ L'albergo risponde delle cose rubate o rovinate in camera, fino a cento volte il prezzo della stanza al giorno. {cc:1783 Gli albergatori sono responsabili di ogni deterioramento, distruzione o sottrazione delle cose portate dal cliente in albergo} {cc:1783 cento volte il prezzo di locazione dell'alloggio per giornata}
++ Risponde per intero se le cose erano state consegnate alla cassaforte, o se ha rifiutato di prenderle. {cc:1784 La responsabilità dell'albergatore è illimitata}
++ Il cliente deve denunciare subito il danno. {cc:1785ter denunci il fatto all'albergatore con ritardo ingiustificato}
+> I cartelli «non rispondiamo dei furti» non valgono.
+? denuncia; ricevuta dell'albergo; valore delle cose
+~ mi hanno rubato il computer dalla camera d'albergo | l'hotel dice che non risponde dei furti | furto nella cassaforte della stanza | responsabilità dell'albergatore per le cose portate in albergo | nel bed and breakfast è sparito l'orologio | l'albergo non voleva tenere i miei gioielli | quanto rimborsa l'hotel per un furto? | la lavanderia dell'albergo ha rovinato un vestito | furto nello spogliatoio della palestra
+
+@ ar_cosa_lasciata_a_un_altro | deposito | cosa lasciata in custodia e rovinata o non restituita
++ Chi custodisce deve usare cura e non può adoperare la cosa. {cc:1768 Il depositario deve usare nella custodia la diligenza del buon padre di famiglia} {cc:1770 Il depositario non può servirsi della cosa depositata}
++ Deve restituirla appena la chiedi. {cc:1771 Il depositario deve restituire la cosa appena il depositante la richiede}
+> Se la tiene perché non hai pagato la custodia può farlo, ma solo fino al pagamento.
+? ricevuta; foto prima e dopo; richiesta di restituzione
+~ ho lasciato i mobili in un magazzino e sono ammuffiti | la tintoria ha perso il cappotto | ho dato i gioielli a un'amica e non me li rende | responsabilità del depositario | il rimessaggio ha danneggiato la barca | mi hanno usato la moto che avevo lasciato in garage | il custode vuole soldi per ridarmi le mie cose | auto rubata dal parcheggio custodito | la pensione per cani ha perso il mio cane
+
+@ ar_casa_prestata_rivolere | comodato | riavere una casa o una cosa prestata
++ Se non c'è un termine, chi l'ha avuta deve restituirla appena la chiedi. {cc:1810 il comodatario è tenuto a restituirla non appena il comodante la richiede}
++ Se c'è un termine o un uso preciso si aspetta, salvo un bisogno urgente e imprevisto. {cc:1809 sopravviene un urgente e impreveduto bisogno al comodante}
++ La casa data al figlio per la sua famiglia, secondo i giudici, dura finché serve alla famiglia. {cc:1809 quando se ne è servito in conformità del contratto}
+> Manda una raccomandata con la data: poi si può chiedere il rilascio al giudice.
+? accordo; durata; per quale uso era stata data
+~ la nuora separata non lascia la casa che avevo prestato | un amico vive gratis nel mio appartamento e non se ne va | comodato precario | ho prestato la macchina e non me la ridà | urgente bisogno di riavere la casa in comodato | serve lo sfratto per chi è in comodato? | la casa familiare in comodato dopo la separazione | Ospito da anni un parente senza contratto e vorrei che se ne andasse | Avevo dato in uso gratuito un magazzino e mi serve indietro
+
+@ ar_spese_casa_prestata | comodato | spese di chi usa gratis una casa
++ Chi usa la casa in prestito paga le spese normali e non ha rimborso. {cc:1808 Il comodatario non ha diritto al rimborso delle spese sostenute per servirsi della cosa}
++ Ha diritto al rimborso solo delle spese straordinarie necessarie e urgenti. {cc:1808 ha diritto di essere rimborsato delle spese straordinarie sostenute per la conservazione della cosa, se queste erano necessarie e urgenti}
++ Non può darla ad altri senza permesso. {cc:1804 Non può concedere a un terzo il godimento della cosa senza il consenso del comodante}
+> Scrivete due righe su chi paga condominio, bollette e lavori.
+? accordo; fatture; urgenza dei lavori
+~ vivo gratis nella casa di mia zia e ho rifatto il tetto | chi paga il condominio se la casa è in comodato? | spese straordinarie nel comodato | ho ristrutturato la casa prestata dai suoceri: me la rimborsano? | mio cognato in comodato ha affittato una stanza | il comodatario deve pagare la TARI? | la caldaia della casa in prestito si è rotta | migliorie nella casa in comodato | chi ha la casa in uso gratuito può subaffittarla? | rimborso dei lavori dopo la fine del comodato
+
+@ ar_prestito_interessi | prestito | interessi su un prestito fra privati
++ Se non si è detto niente, gli interessi si devono, nella misura di legge. {cc:1815 Salvo diversa volontà delle parti, il mutuatario deve corrispondere gli interessi al mutuante}
++ Se sono più alti di quelli legali devono essere scritti. {cc:1284 Gli interessi superiori alla misura legale devono essere determinati per iscritto}
++ Se sono da usura non si deve nessun interesse. {cc:1815 Se sono convenuti interessi usurari, la clausola è nulla e non sono dovuti interessi}
+> Un prestito in famiglia senza interessi si può fare, ma scrivetelo.
+? accordo scritto; somma; tasso
+~ ho prestato diecimila euro a un amico: posso chiedere gli interessi? | quanto interesse si può chiedere fra privati? | il prestito tra parenti è senza interessi? | interessi non scritti in un prestito | mi chiede il dieci per cento al mese | mutuo fra privati e tasso legale | ho firmato un prestito con interessi altissimi | scrittura privata di prestito infruttifero | gli interessi concordati a voce valgono? | interessi usurari: devo restituire solo il capitale?
+
+@ ar_prestito_a_rate_saltate | prestito | rate del prestito fra privati non pagate
++ Se salta anche una sola rata, chi ha prestato può chiedere tutto indietro, secondo le circostanze. {cc:1819 non adempie l'obbligo del pagamento anche di una sola rata, il mutuante può chiedere, secondo le circostanze, l'immediata restituzione dell'intero}
++ Se non era stata scelta una data, la fissa il giudice, anche quando si era detto «paga quando può». {cc:1817 Se non è fissato un termine per la restituzione, questo è stabilito dal giudice} {cc:1817 paghi solo quando potrà}
+> Prima scrivi e proponi un piano firmato: con quella firma il decreto ingiuntivo è molto più facile.
+? prova del prestito; rate pagate; messaggi
+~ mi ha detto che mi ridà i soldi quando può | posso chiedere tutto il prestito se salta una rata? | fissazione del termine per la restituzione del mutuo | mio fratello doveva rendermi duecento euro al mese | ho prestato soldi senza scadenza | non ha pagato gli interessi: posso chiudere il prestito? | il prestito fra privati non ha una data di restituzione | decadenza dal beneficio del termine nel mutuo | un conoscente mi restituisce i soldi un po' alla volta

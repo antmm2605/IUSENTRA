@@ -1,0 +1,57 @@
+# Lavoro: articoli del codice civile ancora senza una risposta propria (27/12/2026)
+@ ar_lavoratore_morto_soldi | lavoro | liquidazione e soldi quando muore un lavoratore
++ TFR e indennità di preavviso vanno al coniuge e ai figli e, se erano a suo carico, ai parenti fino al terzo grado. {cc:2122 le indennità, indicate dagli articoli 2118 e 2120 devono corrispondersi al coniuge, ai figli e, se vivevano a carico del prestatore di lavoro, ai parenti entro il terzo grado}
++ Se non siete d'accordo si dividono secondo il bisogno di ciascuno. {cc:2122 deve farsi secondo il bisogno di ciascuno}
++ Se nessuno di loro c'è, seguono le regole dell'eredità. {cc:2122 le indennità sono attribuite secondo le norme della successione legittima}
+> Questi soldi spettano anche a chi rinuncia all'eredità. Gli stipendi arretrati invece sono eredità.
+? familiari; chi era a carico; data della morte
+~ L'azienda deve pagare il preavviso anche se il dipendente è mancato? | Ho rinunciato all'eredità di papà, perdo il suo TFR? | La seconda moglie e i figli del primo matrimonio si dividono il TFR | Mio fratello viveva con me ed è morto, mi spetta qualcosa dalla ditta? | Il datore vuole la successione prima di pagare la liquidazione | Quanto ci mette l'azienda a pagare agli eredi? | Mia figlia lavorava in fabbrica ed è mancata senza marito né figli | Gli arretrati di stipendio del defunto a chi vanno?
+
+@ ar_conto_preavviso | lavoro | come si calcola l'indennità di preavviso
++ Si contano anche provvigioni, premi e ogni compenso fisso; restano fuori i rimborsi spese. {cc:2121 deve calcolarsi computando le provvigioni, i premi di produzione, le partecipazioni agli utili o ai prodotti ed ogni altro compenso di carattere continuativo, con esclusione di quanto è corrisposto a titolo di rimborso spese}
++ Se vieni pagato a provvigioni si fa la media degli ultimi tre anni. {cc:2121 è determinata sulla media degli emolumenti degli ultimi tre anni di servizio}
+> I giorni di preavviso sono nel contratto collettivo: dipendono da livello e anzianità.
+? contratto collettivo; livello; ultime buste paga
+~ Nel preavviso non mi hanno contato i premi | Sono venditore a provvigione, quanto mi danno di preavviso? | L'alloggio di servizio conta nell'indennità? | Mi hanno pagato il preavviso solo sulla paga base | Come faccio il conto del mancato preavviso? | Mi trattengono il preavviso perché me ne sono andato subito | I buoni pasto entrano nel calcolo del preavviso? | Quanti giorni di preavviso devo dare? | L'azienda mi lascia a casa e mi paga il preavviso | Indennità sostitutiva del preavviso troppo bassa
+
+@ ar_certificato_di_lavoro | lavoro | certificato che dimostra dove si è lavorato
++ Quando il rapporto finisce, per qualsiasi motivo, il datore deve darti un certificato con periodo e mansioni. {cc:2124 l'imprenditore deve rilasciare un certificato con l'indicazione del tempo durante il quale il prestatore di lavoro è stato occupato alle sue dipendenze e delle mansioni esercitate}
++ Vale anche per colf e badanti. {cc:2246 ha diritto al rilascio di un certificato che attesti la natura delle mansioni disimpegnate e il periodo di servizio prestato}
+> Non può scriverci giudizi negativi. Se non lo dà, chiedi l'estratto contributivo all'INPS e il modello del Centro per l'impiego.
+? datore; periodo; richiesta fatta
+~ Mi serve un foglio che dica che ho lavorato lì cinque anni | Il vecchio capo non mi vuole fare la referenza | La famiglia dove facevo la colf non mi dà il certificato | Per un concorso devo provare le mansioni che facevo | L'azienda ha scritto sul certificato che sono stato licenziato | Hanno sbagliato le date del mio lavoro nel certificato | Dopo le dimissioni ho diritto all'attestato di servizio? | Il datore dice che non è obbligato a certificare niente | Certificato di servizio per la pensione estera | Come dimostro l'esperienza se la ditta non risponde?
+
+@ ar_apprendista_solo_lavoro | lavoro | apprendista sfruttato o senza formazione
++ Il datore deve lasciarti frequentare i corsi e farti fare solo lavori legati al mestiere che impari. {cc:2132 L'imprenditore deve permettere che l'apprendista frequenti i corsi per la formazione professionale e deve destinarlo soltanto ai lavori attinenti alla specialità professionale}
++ Non può pagarti a cottimo. {cc:2131 La retribuzione dell'apprendista non può assumere la forma del salario a cottimo}
+> Se la formazione è mancata puoi chiedere di essere trattato come un dipendente normale fin dall'inizio.
+? contratto; piano formativo; lavori svolti
+~ Faccio l'apprendista ma pulisco solo il magazzino | Non mi hanno mai fatto fare i corsi dell'apprendistato | Il tutor dell'apprendistato non esiste | Alla fine dell'apprendistato mi mandano via | Mio figlio apprendista viene usato come fattorino | L'azienda non mi lascia andare a scuola il giorno del corso | Apprendistato finto per pagarmi meno | Posso lasciare l'apprendistato prima della fine?
+
+@ ar_pagato_a_cottimo | lavoro | paga a cottimo
++ Se il ritmo lo decide la macchina o ti misurano i tempi, la paga va calcolata a cottimo. {cc:2100 deve essere retribuito secondo il sistema del cottimo quando, in conseguenza dell'organizzazione del lavoro, è vincolato all'osservanza di un determinato ritmo produttivo}
++ La paga deve comunque bastare per vivere con dignità. {cost:36 in ogni caso sufficiente ad assicurare a sé e alla famiglia un'esistenza libera e dignitosa}
+> Il contratto collettivo fissa di solito un minimo garantito: controllalo.
+? contratto collettivo; pezzi prodotti; buste paga
+~ Mi pagano a pezzo cucito | Alla catena di montaggio hanno aumentato i ritmi | Con il cottimo guadagno meno del minimo | In campagna mi pagano a cassetta di pomodori | Il capo cronometra ogni mio gesto | Il cottimo è legale? | Lavoro da casa e mi pagano a numero di pezzi | Mi hanno abbassato la tariffa per ogni consegna | A quanto ho diritto se produco poco un giorno?
+
+@ ar_colf_prova_ferie | lavoro | prova e ferie di colf e badanti
++ I primi otto giorni si considerano di prova anche se non l'avete scritto. {cc:2241 Il patto di prova si presume per i primi otto giorni}
++ Oltre al riposo settimanale spettano le ferie pagate. {cc:2243 oltre al riposo settimanale secondo gli usi, ha diritto}
+> Il contratto collettivo del lavoro domestico prevede ventisei giorni lavorativi di ferie e, per chi convive, una prova più lunga: scrivi sempre la lettera di assunzione.
+? data di inizio; contratto; giorni di ferie
+~ Ho provato una badante per cinque giorni e non va bene | La colf dopo una settimana chiede il preavviso | Quante ferie spettano alla donna delle pulizie? | La badante va in ferie ad agosto, la devo pagare? | Posso mandare via la colf in prova senza motivo? | La signora che assisto non mi dà mai un giorno libero | La baby sitter vuole le ferie pagate | Periodo di prova della badante mai scritto | Se le ferie non le faccio me le pagano? | La domestica lavora anche la domenica
+
+@ ar_committente_ferma_lavoro | impresa | fermare un artigiano a metà lavoro
++ Puoi fermare il lavoro quando vuoi, ma devi pagare spese, lavoro fatto e guadagno perso. {cc:2227 Il committente può recedere dal contratto, ancorché sia iniziata l'esecuzione dell'opera, tenendo indenne il prestatore d'opera delle spese, del lavoro eseguito e del mancato guadagno}
++ Se il lavoro diventa impossibile senza colpa di nessuno, paghi solo la parte utile. {cc:2228 ha diritto ad un compenso per il lavoro prestato in relazione all'utilità della parte dell'opera compiuta}
+> Se lo fermi perché lavora male è diverso: fai fotografie e scrivi prima una diffida.
+? accordo; lavoro fatto; motivo
+~ Ho cambiato idea sul mobile che il falegname sta costruendo | Voglio mandare via l'imbianchino a metà | Il cliente mi ha bloccato dopo due giorni, che cosa mi spetta? | L'orto dove il giardiniere lavorava è stato espropriato | Ho disdetto il fabbro e vuole tutto il prezzo | Posso fermare il sarto se l'abito non mi serve più? | Il committente ha chiuso il cantiere e non mi paga il guadagno | La casa è bruciata prima che l'elettricista finisse | Annullare un lavoro già ordinato all'artigiano | Il tappezziere aveva già comprato la stoffa
+
+@ ar_contabilita_corretta | impresa | cancellature e buchi nella contabilità
++ I registri vanno tenuti senza spazi vuoti e senza raschiature; se cancelli, le parole devono restare leggibili. {cc:2219 Tutte le scritture devono essere tenute secondo le norme di un'ordinata contabilità, senza spazi in bianco} {cc:2219 questa deve eseguirsi in modo che le parole cancellate siano leggibili}
++ Si possono tenere anche solo al computer, purché si possano leggere in ogni momento. {cc:2215bis possono essere formati e tenuti con strumenti informatici}
+> Una contabilità disordinata pesa molto in caso di controllo o di crisi dell'azienda.
+? registro; errore; anno
+~ Ho corretto il libro giornale con il bianchetto | Nel registro ci sono pagine vuote | Posso tenere la contabilità solo al computer? | Il commercialista ha cancellato delle righe | Manca un mese nelle scritture della ditta | Come si corregge un errore nel libro contabile? | Il file della contabilità si è danneggiato | Devo ancora stampare i registri? | La Finanza contesta le cancellature | Il vecchio contabile teneva i conti su foglietti

@@ -9,6 +9,7 @@ CASI = [
     ("Mio padre è morto a marzo lasciando solo debiti con le banche: io e mia sorella non vogliamo l'eredita, come si fa?", "suc_rinuncia_eredita"),
     ("Buongiorno avvocato, mia madre è mancata e ho saputo che aveva un sacco di debiti. Posso rinunciare all'eredità? E i miei figli?", "suc_rinuncia_eredita"),
     ("rinuncia eredita: dal notaio o in tribunale?", "suc_rinuncia_eredita"),
+    ("Non voglio accettare l'eredità di mia madre, era piena di debiti", "suc_rinuncia_eredita"),
     ("Ho rinunciato all'eredità dello zio ma ora so che c'era una casa: posso tornare indietro?", "suc_rinuncia_eredita"),
     ("La cliente non vuole accettare l'eredità del marito perché ci sono cartelle esattoriali enormi.", "suc_rinuncia_eredita"),
     ("Il cliente è stato tamponato a giugno, la compagnia non paga: prima di fare causa serve l'invito alla negoziazione?", "rc_negoziazione_sinistri"),

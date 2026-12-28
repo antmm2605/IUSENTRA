@@ -79,6 +79,8 @@ def test_le_schede_delle_domande_tacciono_nei_casi_scritti_per_esteso():
 @pytest.mark.parametrize("frase, ordine", [
     ("Mi leggi il contratto di affitto?", True), ("Prepara una lettera per l'inquilino che non paga", True),
     ("Può aprire il fascicolo di ieri?", True), ("Legga pure", True),
+    ("Elimina la scadenza di lunedì", True), ("Puoi spostare l'appuntamento con Rossi a martedì?", True),
+    ("Annullare un'udienza è possibile?", False), ("Posso cancellare l'ipoteca prima della scadenza del mutuo?", False),
     ("Il vicino mi legge la posta", False), ("Ho aperto un bar e il Comune me lo chiude", False),
     ("Mi scrive di continuo e mi segue", False), ("L'inquilino non paga da tre mesi", False),
 ])

@@ -1,0 +1,124 @@
+# Vita comune, scuola, animali, commercio: situazioni scoperte (27/12/2026, seconda parte).
+@ ar_spiaggia_libera | mare | spiaggia libera, stabilimento balneare e battigia
++ La spiaggia è pubblica: lo stabilimento ne ha solo l'uso per un periodo, con una concessione. {codnav:36 può concedere l'occupazione e l'uso, anche esclusivo, di beni demaniali e di zone di mare territoriale per un determinato periodo di tempo}
++ Chi occupa la spiaggia senza permesso, o impedisce agli altri di usarla, commette un reato. {codnav:1161 Chiunque arbitrariamente occupa uno spazio del demanio marittimo} {codnav:1161 ne impedisce l'uso pubblico}
+> Se ti impediscono di passare chiama la Capitaneria di porto. Per l'ombrellone lasciato di notte guarda l'ordinanza del Comune.
+? spiaggia e stabilimento; cartelli e ordinanza; chi ha impedito il passaggio
+~ lo stabilimento mi vieta di camminare sulla riva | posso lasciare l'ombrellone sulla spiaggia libera di notte? | il bagnino mi ha cacciata dalla battigia | il lido vuole farmi pagare per arrivare al mare | hanno messo i lettini sulla spiaggia pubblica | un privato ha chiuso l'accesso al mare | mi hanno sequestrato l'asciugamano lasciato in spiaggia | il lido non mi fa entrare con il pranzo | quanto dura la concessione di uno stabilimento? | la spiaggia davanti all'albergo è privata?
+@ ar_posto_barca | mare | posto barca negato o tolto
++ Il posto in porto dipende da una concessione, che dura solo per il tempo stabilito. {codnav:36 per un determinato periodo di tempo}
++ Si può perdere se non si paga il canone o se lo si usa male. {codnav:47 per omesso pagamento del canone per il numero di rate fissato}
+> Con un porto turistico privato conta il contratto: leggi durata, prezzo e disdetta.
+? contratto o concessione; pagamenti; lettera ricevuta
+~ il porto turistico non mi rinnova l'ormeggio | mi hanno spostato la barca senza avvisarmi | aspetto un ormeggio da dieci anni | il canone del pontile è raddoppiato | posso cedere il mio ormeggio a un amico? | la marina mi ha staccato luce e acqua al molo | il Comune vuole togliermi la boa | ho comprato la barca e il posto non era compreso | mi chiedono le rate dell'ormeggio di un anno fa | il gestore del porto ha dato il mio posto a un altro
+@ ar_metal_detector | beni culturali | cercare oggetti antichi con il metal detector
++ Cercare reperti antichi senza permesso è un reato. {dlgs42_2004:175 chiunque esegue ricerche archeologiche o, in genere, opere per il ritrovamento di cose indicate all'articolo 10 senza concessione}
++ Chi trova per caso qualcosa di antico deve denunciarlo entro ventiquattro ore e lasciarlo dov'è. {dlgs42_2004:90 ne fa denuncia entro ventiquattro ore al soprintendente o al sindaco ovvero all'autorità di pubblica sicurezza}
++ Per chi denuncia può esserci un premio, fino a un quarto del valore. {dlgs42_2004:92 un premio non superiore al quarto del valore delle cose ritrovate}
+> Non pulire e non spostare gli oggetti: fai una foto e chiama i carabinieri.
+? dove e quando; che cosa hai trovato; di chi è il terreno
+~ uso il cercametalli nei campi per passione | con il metal detector ho tirato fuori delle monete romane | i carabinieri mi hanno preso il cercametalli | posso cercare reperti nel mio terreno? | ho trovato una punta di freccia antica scavando | serve un permesso per il metal detector in spiaggia? | mio nonno ha un vaso etrusco in casa | mi accusano di scavi clandestini | ho trovato ossa e cocci arando il campo | quanto spetta a chi trova un reperto?
+@ ar_alcolici_notte | commercio | vendita di alcolici dopo mezzanotte
++ Da mezzanotte alle sette gli alcolici si possono servire solo nei locali con la licenza. {l125_2001:14bis dalle ore 24 alle ore 7, possono essere effettuati esclusivamente negli esercizi muniti della licenza}
++ Chi li vende in strada o in piazza in quelle ore paga da duemila a dodicimila euro. {l125_2001:14bis è punito con la sanzione amministrativa pecuniaria da euro 2.000 a euro 12.000}
+> Controlla anche l'ordinanza del Comune: spesso fissa orari più stretti.
+? tipo di locale; licenza; orario; verbale
+~ fino a che ora posso servire da bere nel mio locale? | multa per aver dato un cocktail all'una di notte | il distributore automatico vende birre di notte | il minimarket chiude alle due e vende vino | il sindaco ha vietato gli alcolici da asporto la sera | organizzo una sagra, posso servire birra dopo le ventiquattro? | i vigili hanno chiuso il chiosco per gli alcolici | posso vendere bottiglie di notte? | il pub resta aperto fino alle tre, che regole ci sono? | sanzione per alcol venduto su un furgone in piazza
+@ ar_secondo_lavoro_pubblico | pubblico impiego | secondo lavoro di un dipendente pubblico
++ Il dipendente pubblico deve chiedere prima il permesso alla sua amministrazione per un incarico pagato. {dlgs165:53 non possono svolgere incarichi retribuiti che non siano stati conferiti o previamente autorizzati dall'amministrazione di appartenenza}
++ Senza permesso rischia una sanzione e deve versare quello che ha guadagnato. {dlgs165:53 il compenso dovuto per le prestazioni eventualmente svolte deve essere versato}
++ La regola non vale per chi lavora a metà tempo o meno. {dlgs165:53 con prestazione lavorativa non superiore al cinquanta per cento di quella a tempo pieno}
+> Chiedi l'autorizzazione per iscritto prima di cominciare e aspetta la risposta.
+? ente e orario; tipo di secondo lavoro; compensi; autorizzazione chiesta
+~ sono un'impiegata comunale e vorrei fare la barista nel fine settimana | un insegnante può aprire la partita IVA? | lavoro al ministero e do ripetizioni | mi contestano un incarico fatto senza autorizzazione | sono infermiere in ospedale e lavoro anche in una clinica privata | un vigile urbano può fare l'amministratore di condominio? | l'ente vuole indietro i soldi della mia seconda attività | posso gestire un bed and breakfast se sono statale? | sono in part time al cinquanta per cento, posso fare l'avvocato? | dipendente della ASL con una ditta intestata
+@ ar_casa_pagata_genitore | famiglia | casa pagata da un genitore e intestata a un figlio
++ Pagare la casa a un figlio è una donazione, anche se nel rogito non c'è scritto. {cc:809 Le liberalità, anche se risultano da atti diversi da quelli previsti dall'art. 769}
++ Quando il genitore muore, gli altri figli possono chiedere che se ne tenga conto. {cc:809 a quelle sulla riduzione delle donazioni per integrare la quota dovuta ai legittimari} {cc:737 devono conferire ai coeredi tutto ciò che hanno ricevuto dal defunto per donazione direttamente o indirettamente}
+> Conserva i bonifici: dimostrano chi ha pagato. Nel rogito conviene scrivere da dove vengono i soldi.
+? chi ha pagato e come; atto; altri figli; quota di patrimonio
+~ mio padre ha dato i soldi per la casa di mia sorella | i miei suoceri hanno pagato l'appartamento intestato a mia moglie | la mamma ha comprato casa a mio fratello e a me niente | ho pagato io la casa ma l'ho messa a nome di mio figlio | i genitori mi hanno regalato i soldi per comprare casa, devo dirlo nell'atto? | alla morte di papà conta la casa che ha pagato a uno solo? | ci separiamo e la casa l'hanno pagata i miei | voglio aiutare mia figlia a comprare senza litigi fra fratelli | donazione indiretta di un immobile | il bonifico di mio padre al notaio è una donazione?
+@ ar_cane_trovato | animali | cane o gatto randagio trovato o da adottare
++ Il cane trovato va segnalato al servizio veterinario o ai vigili: se ha un padrone gli viene restituito. {l281_1991:2 tituiti al proprietario o al detentore}
++ Se nessuno lo chiede entro sessanta giorni si può adottare. {l281_1991:2 se non reclamati entro il termine di sessanta giorni possono essere ceduti a privati che diano garanzie di buon trattamento}
+> Fai leggere il microchip da un veterinario prima di tenerlo: potrebbe essere di qualcuno che lo cerca.
+? luogo e giorno; microchip; stato dell'animale
+~ un cagnolino mi segue da due giorni, posso portarlo a casa? | voglio prendere un cane dal canile | ho raccolto un gattino per strada | il padrone è tornato dopo un anno a riprendersi il cane che ho curato | nel canile mi hanno rifiutato l'adozione | ho trovato un cane ferito sulla statale | chi paga il veterinario per un randagio? | l'associazione vuole riprendersi il cane adottato | un branco di cani randagi gira vicino alla scuola | che documenti firmo per adottare un gatto?
+@ ar_microchip | animali | microchip e iscrizione all'anagrafe degli animali
++ Chi ha un cane deve farlo identificare e registrare, e comunicare ogni cambiamento. {dlgs134_2022:16 provvedono all'identificazione dell'animale ai fini della registrazione}
++ Chi non lo fa paga da centocinquanta a novecento euro per ogni animale. {dlgs134_2022:20 da 150 euro a 900 euro per ciascun animale}
+> Lo mette il veterinario. Avvisa entro pochi giorni se cambi casa, se perdi l'animale o se lo dai a un altro.
+? animale ed età; veterinario; intestatario; cambi di casa
+~ il mio cane non ha il chip, rischio una multa? | il chip del mio cane porta il nome di chi lo aveva prima | ho cambiato città, devo aggiornare l'anagrafe canina? | è obbligatorio il chip per i gatti? | l'allevatore mi ha dato il cagnolino senza registrarlo | il cane è morto, a chi lo comunico? | multa dei vigili perché il cane non è registrato | l'ex non firma il passaggio di proprietà del cane | quanto tempo ho per registrare un cucciolo? | ho regalato il cane ma risulta ancora mio
+@ ar_animali_esotici | animali | animali esotici o pericolosi tenuti in casa
++ Alcuni animali non si possono tenere: quelli selvatici presi in natura e quelli pericolosi per le persone. {dlgs135_2022:4 e' vietato a chiunque detenere animali vivi di specie selvatica, anche nati e allevati in cattivita', che costituiscano pericolo per la salute e per l'incolumita' pubblica}
++ Chi li tiene rischia l'arresto fino a sei mesi o una multa molto alta. {dlgs135_2022:14 e' punito con l'arresto fino a sei mesi o con l'ammenda da 20.000 euro a 150.000 euro}
+> Se vedi un animale pericoloso chiama i carabinieri forestali e non avvicinarti. Per tartarughe e pappagalli servono i documenti di acquisto.
+? specie; documenti; dove è tenuto
+~ il condomino di sotto ha un pitone | posso tenere una scimmia? | ho ereditato due tartarughe di terra senza documenti | mi hanno sequestrato il pappagallo | il ragazzo del terzo piano alleva ragni velenosi | posso comprare un'iguana? | un uomo tiene un lupo in giardino | ho trovato una tartaruga, posso tenerla? | un circo con animali è venuto in paese | che documenti servono per un rettile?
+@ ar_ora_religione | scuola | ora di religione, battesimo e scelte religiose dei figli
++ A scuola la religione è una scelta: si decide ogni anno all'iscrizione, senza svantaggi. {dlgs297_1994:310 il diritto di scegliere se avvalersi o non avvalersi dell'insegnamento della religione cattolica} {dlgs297_1994:310 senza che la loro scelta possa dar luogo ad alcuna forma di discriminazione}
++ Alle superiori decide lo studente. {dlgs297_1994:310 Gli studenti della scuola secondaria superiore esercitano personalmente}
++ Le scelte importanti sui figli, come il battesimo, si prendono insieme; se i genitori non sono d'accordo decide il giudice. {cc:337ter Le decisioni di maggiore interesse per i figli}
+> Prova prima a trovare un accordo scritto: il giudice guarda alla vita che il bambino ha fatto finora.
+? età del figlio; classe; che cosa dice l'altro genitore
+~ il padre non vuole che faccia battezzare nostra figlia | mio figlio non vuole più fare religione | la scuola non organizza niente per chi non fa l'ora di religione | la mia ex ha iscritto il bambino a catechismo senza dirmelo | siamo di fedi diverse e litighiamo sull'educazione del bimbo | posso cambiare scelta sulla religione a metà anno? | l'insegnante di religione dà voti che contano per la media? | mio marito vuole mandare il figlio in una scuola coranica | il crocifisso in classe mi dà fastidio, posso farlo togliere? | la comunione di nostro figlio la decide solo la madre?
+@ ar_velo_lavoro | lavoro | velo e altri simboli religiosi al lavoro
++ Il datore non può trattare peggio una persona per la sua religione, né quando assume né dopo. {dlgs216_2003:2 per religione, per convinzioni personali, per handicap} {dlgs216_2003:3 compresi i criteri di selezione e le condizioni di assunzione}
++ Il giudice può ordinare di smettere e condannare a pagare i danni. {dlgs150:28 può condannare il convenuto al risarcimento del danno anche non patrimoniale e ordinare la cessazione del comportamento}
+> Una regola uguale per tutti e con un motivo serio, come l'igiene o la sicurezza, può essere valida: chiedi il motivo per iscritto.
+? regola aziendale; che cosa ti hanno detto; testimoni; mansione
+~ al colloquio mi hanno detto che con il velo non mi prendono | il capo mi ha detto di togliere la catenina con la croce | posso pregare durante la pausa in fabbrica? | sono sikh e non mi fanno lavorare con il turbante | mi hanno scartata al colloquio per la mia fede | chiedo il giorno libero per una festa ebraica | in negozio vietano i simboli religiosi | l'azienda mi ha trasferita perché indosso l'hijab | il datore prende in giro la mia religione | discriminazione religiosa sul posto di lavoro
+@ ar_acqua_sporca | utenze | acqua del rubinetto sporca o non potabile
++ L'acqua di casa deve essere pulita e sicura. {dlgs18_2023:4 Le acque destinate al consumo umano devono essere salubri e pulite}
++ Il gestore deve informare gli utenti sulla qualità, e chi dà acqua non sicura rischia una multa da sedicimila a novantaduemila euro. {dlgs18_2023:18 assicurano agli utenti informazioni adeguate e aggiornate sulla produzione, gestione e qualita' dell'acqua potabile fornita} {dlgs18_2023:23 sanzione amministrativa pecuniaria da 16.000 a 92.000 euro}
+> Segnala alla ASL e al gestore, conserva un campione e gli scontrini dell'acqua in bottiglia, e chiedi uno sconto in bolletta.
+? Comune e gestore; da quando; analisi; ordinanza del sindaco
+~ dal rubinetto esce acqua marrone | il sindaco ha vietato di bere l'acqua | l'acqua di casa puzza di cloro | c'è l'arsenico nell'acqua del paese | pago la bolletta ma l'acqua non si può bere | siamo stati male per l'acqua dell'acquedotto | nel condominio l'acqua è gialla, chi paga i tubi? | la ASL ha trovato batteri nell'acqua | senza acqua potabile da un mese, chiedo i danni? | l'autoclave sporca rovina l'acqua del palazzo
+@ ar_banco_mercato | commercio | banco al mercato e vendita ambulante
++ Per vendere al mercato o in giro serve l'autorizzazione; il posto fisso si ha con una concessione. {dlgs114_1998:28 su posteggi dati in concessione} {dlgs114_1998:28 e' soggetto ad apposita autorizzazione}
++ Chi vende senza autorizzazione paga una multa e perde la merce. {dlgs114_1998:29 con la confisca delle attrezzature e della merce}
+> Le regole cambiano da Regione a Regione: chiedi allo sportello delle attività produttive del Comune.
+? Comune; tipo di merce; autorizzazione; verbale
+~ vorrei vendere vestiti al mercato del sabato | mi hanno tolto il posteggio al mercato | posso vendere le mie collane in piazza? | i vigili mi hanno sequestrato la merce | voglio comprare la licenza da un ambulante | vendo frutta con il furgone lungo la strada | il Comune ha spostato il mercato e perdo clienti | mercatino dell'usato, serve un permesso? | sono hobbista e partecipo alle fiere | quanto dura la concessione del banco?
+@ ar_fattura_sdi | fisco | fattura elettronica obbligatoria o scartata
++ Fra chi vive o ha sede in Italia la fattura si fa solo in formato elettronico, tramite il sistema dell'Agenzia delle Entrate. {dlgs127_2015:1 sono emesse esclusivamente fatture elettroniche utilizzando il Sistema di Interscambio}
++ Se è fatta in un altro modo è come se non esistesse, e scattano le sanzioni. {dlgs127_2015:1 la fattura si intende non emessa e si applicano le sanzioni}
+> Se il sistema la scarta, correggila e rimandala entro pochi giorni con lo stesso numero e la stessa data.
+? data della fattura; messaggio di scarto; tipo di cliente
+~ il Sistema di Interscambio mi ha rifiutato la fattura | il cliente dice che non ha ricevuto la fattura elettronica | ho mandato una fattura in PDF, va bene? | sono in regime forfettario, devo fare la fattura elettronica? | la fattura non ha il codice destinatario giusto | il fornitore mi ha dato solo una ricevuta di carta | la fattura è stata scartata e ho già incassato | quanti giorni ho per rimandare una fattura scartata? | l'azienda pretende la fattura elettronica da un privato | multa per fatture elettroniche inviate in ritardo
+@ ar_split_payment | fisco | fattura a un ente pubblico con IVA pagata dall'ente
++ Quando il cliente è un ente pubblico, l'IVA la versa lui allo Stato: a te paga solo la parte senza IVA. {dpr633:17ter l'imposta è in ogni caso versata dai medesimi}
+> Scrivi in fattura «scissione dei pagamenti». Se resti sempre a credito di IVA puoi chiedere il rimborso.
+? ente cliente; tipo di compenso; fatture emesse
+~ il Comune mi ha pagato la fattura senza IVA | la scuola pubblica trattiene l'imposta sulla mia fattura | che cosa vuol dire scissione dei pagamenti? | split payment per un fornitore di ospedali | l'ASL mi ha versato meno di quanto ho fatturato | con lo split payment sono sempre in credito di IVA | un professionista che lavora per un ministero ha lo split payment? | la società del Comune non mi dà l'IVA | come scrivo la fattura a una pubblica amministrazione? | l'ente ha pagato solo l'imponibile
+@ ar_funghi | natura | raccolta di funghi e prodotti del bosco
++ Ogni Regione ha le sue regole, ma il limite massimo è di tre chili al giorno per persona. {l352_1993:4 entro il limite massimo di tre chilogrammi complessivi}
++ Sono vietati i rastrelli e le buste di plastica. {l352_1993:5 e' vietato l'uso di rastrelli, uncini o altri mezzi} {l352_1993:5 E' vietato in ogni caso l'uso di contenitori di plastica}
++ È vietato raccogliere nei giardini e nei terreni vicino alle case degli altri. {l352_1993:6 nei giardini e nei terreni di pertinenza degli immobili ad uso abitativo}
+> Informati in Comune sul tesserino e fai controllare i funghi dall'ispettorato della ASL prima di mangiarli.
+? Regione e luogo; quantità; tesserino; verbale
+~ mi hanno fatto una multa perché avevo troppi porcini | serve il tesserino per andare a funghi? | la gente entra nel mio bosco a cercare tartufi | posso raccogliere castagne nel bosco di un altro? | il guardaboschi mi ha sequestrato i funghi | siamo stati avvelenati dai funghi raccolti da un amico | posso vendere i porcini che trovo? | raccolta di funghi in un parco nazionale | ho usato un sacchetto di plastica e mi hanno multata | il proprietario mi vieta di raccogliere asparagi selvatici
+@ ar_taxi_caro | trasporto | taxi troppo caro o che rifiuta la corsa
++ Il prezzo del taxi lo dà il tassametro, con le tariffe decise dal Comune. {l21_1992:13 calcolato con tassametro omologato sulla base di tariffe determinate dalle competenti autorita' amministrative}
++ Nel territorio del Comune il tassista di regola deve accettare la corsa. {l21_1992:2 la prestazione del servizio e' obbligatoria}
+> Chiedi la ricevuta con il numero della licenza e fai reclamo al Comune: può sospendere il tassista.
+? città e percorso; ricevuta; numero della licenza; prezzo
+~ il tassista mi ha chiesto cento euro dall'aeroporto | il taxi non ha acceso il tassametro | un taxi si è rifiutato di portarmi perché la corsa era corta | il tassista non accettava la carta | il conducente ha fatto un giro lunghissimo | un noleggio con conducente mi ha chiesto più del concordato | il taxi ha rifiutato il mio cane guida | tariffa fissa non rispettata dal taxi | ho dimenticato la borsa su un taxi | il taxi prenotato non è arrivato e ho perso l'aereo
+@ ar_impianto_certificato | casa | dichiarazione di conformità di impianto elettrico, gas o caldaia
++ Finiti i lavori l'installatore deve consegnare la dichiarazione di conformità dell'impianto. {dm37_2008:7 l'impresa installatrice rilascia al committente la dichiarazione di conformita' degli impianti realizzati}
++ I lavori vanno affidati solo a imprese abilitate. {dm37_2008:8 ad imprese abilitate ai sensi dell'articolo 3}
++ Chi non la rilascia paga una sanzione da cento a mille euro. {dm37_2008:15 sanzioni amministrative da euro 100,00 ad euro 1.000,00}
+> Chiedila per iscritto e trattieni una parte del saldo finché non arriva. Per i vecchi impianti un tecnico può fare una dichiarazione di rispondenza.
+? tipo di impianto e anno; impresa; pagamenti; documenti ricevuti
+~ l'elettricista non mi dà il certificato dell'impianto | per vendere la casa mi chiedono la conformità degli impianti | la caldaia è stata montata senza documenti | l'idraulico era senza abilitazione | il gestore del gas vuole la dichiarazione prima di allacciare | la casa che ho comprato ha l'impianto elettrico fuori norma | l'inquilino pretende il certificato dell'impianto | l'impresa è fallita e non ho la dichiarazione di conformità | impianto fatto da un amico, posso metterlo in regola? | chi risponde se l'impianto prende fuoco?
+@ ar_bambini_rumorosi | vicini | bambini e passi rumorosi nell'appartamento di sopra
++ I rumori si possono fermare solo se superano quello che si sopporta di solito, guardando il luogo. {cc:844 se non superano la normale tollerabilità, avuto anche riguardo alla condizione dei luoghi}
+> I giochi dei bambini di giorno di regola si sopportano. Parla con i vicini, chiedi tappeti e il rispetto degli orari del regolamento di condominio.
+? orari; regolamento; segnalazioni all'amministratore; misure del rumore
+~ i figli dei vicini saltano sopra la mia testa | la signora di sopra cammina con i tacchi all'alba | spostano mobili ogni sera a mezzanotte | il neonato dei vicini piange tutta la notte | i ragazzini giocano a pallone in casa | si sentono tutti i passi dal piano di sopra | il vicino di sotto si lamenta perché i miei bimbi giocano | posso obbligare il vicino a mettere la moquette? | il solaio non isola e sento tutto | i bambini urlano nel cortile il pomeriggio
+@ ar_cantiere_orari | vicini | cantiere che comincia troppo presto o fa troppo rumore
++ Il rumore del cantiere non può superare quello che normalmente si sopporta in quella zona. {cc:844 se non superano la normale tollerabilità}
++ Per i cantieri rumorosi serve l'autorizzazione del Comune, che fissa le regole da rispettare. {l447_1995:6 per lo svolgimento di attivita' temporanee e di manifestazioni in luogo pubblico o aperto al pubblico}
+> Chiama la polizia locale durante i lavori e chiedi al Comune l'autorizzazione del cantiere, con gli orari.
+? orari dei lavori; autorizzazione; foto e video; tipo di cantiere
+~ gli operai cominciano a martellare alle sei e mezza | la ditta lavora anche la domenica | il vicino usa il trapano fino alle dieci di sera | in che orari si possono fare lavori in casa? | il cantiere del palazzo accanto fa tremare tutto | lavorano con la ruspa nell'ora di pranzo | polvere e rumore del cantiere davanti a casa | i lavori di ristrutturazione del condomino non finiscono mai | posso far fermare un cantiere troppo rumoroso? | la betoniera è accesa dalle cinque

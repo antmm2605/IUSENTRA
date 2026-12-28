@@ -506,6 +506,9 @@ _CONGEDO_FINALE = re.compile(r".*\b(?:a dopo|a domani|a presto|ciao|arrivederci|
                              r"non serve altro|ci sentiamo(?: dopo| domani| presto)?|ci vediamo|alla prossima|buonanotte|buona notte)$")
 # «Grazie Lex, a dopo» sentito «Grazie legs, a dopo»: fra il grazie e il saluto al massimo due parole capite male.
 _GRAZIE_E_SALUTO = re.compile(r"grazie(?: [a-z]+){0,2} (?:a dopo|a domani|a presto|arrivederci|buona serata|buona giornata|buon lavoro)")
+# Lo stesso saluto sentito «Grazie, la sera dopo.» (prova a voce del 27/12/2026): finiva a Lex AI per ventotto secondi.
+# «Grazie, e la settimana dopo?» chiede l'agenda e non è un saluto.
+_GRAZIE_DOPO = re.compile(r"grazie(?: (?!e |settiman|giorn|mes|ann|lune|marte|merco|giove|vener|sabat|domenic|udienz|che |cosa |quand)[a-z]{1,12}){0,3} dopo")
 
 
 # Il nome di Lex dopo un ringraziamento, com'è stato sentito nelle telefonate vere («Grazie, lei.», «Grazie, Lexa»).
@@ -518,9 +521,10 @@ def _cortesia(question):
         return None
     # «Grazie, ad dopo»: il riconoscimento a volte aggiunge la «d» (prova a voce del 25/12/2026).
     q = _NOME_SENTITO.sub(r"\1 lex", re.sub(r"\bad (dopo|domani|presto)\b", r"a \1", norm(question)))
-    if not (_CORTESIA.fullmatch(q) or _GRAZIE_E_SALUTO.fullmatch(q)) or q in {"lex", "ok", "allora", "ancora", "davvero"}:
+    sentito_male = "?" not in question and bool(_GRAZIE_DOPO.fullmatch(q))
+    if not (_CORTESIA.fullmatch(q) or _GRAZIE_E_SALUTO.fullmatch(q) or sentito_male) or q in {"lex", "ok", "allora", "ancora", "davvero"}:
         return None
-    if _CONGEDO_FINALE.fullmatch(q):
+    if sentito_male or _CONGEDO_FINALE.fullmatch(q):
         from web.services.lex_segretaria import titolo
 
         return (f"A domani{titolo()}." if "domani" in q else f"A dopo{titolo()}. Buon lavoro."), "", {}
@@ -775,14 +779,22 @@ def _con_lex_ai(question, state, storia, opened):
     """La domanda a Lex AI (o alla Guida pratica, se Lex AI non ha una risposta): testo, fonte, stato ed esito."""
     from web.services.lex_colloquio_ponte import chiedi_a_lex
 
+    esito = _con_guida(question, chiedi_a_lex(question, dict(state, storia=storia), opened))
+    dopo, esito = _con_le_scelte(question, _stato_dopo_lex_ai(state, esito), esito)
+    return esito[0], esito[2], dopo, esito
+
+
+def _con_le_scelte(question, dopo, esito):
+    """Ricorda le voci che Lex AI ha proposto, da qualunque strada sia passata la domanda (27/12/2026: «la seconda» dopo
+    «mi sono sposato in Marocco, vale anche qui?» riceveva «non le ho proposto una scelta»)."""
     from web.services import lex_colloquio_scelte as scelte
 
-    esito = _con_guida(question, chiedi_a_lex(question, dict(state, storia=storia), opened))
-    dopo = _stato_dopo_lex_ai(state, esito)
     if in_sospeso := scelte.proposte(question, esito[0]):
-        dopo["scelta_lex"] = in_sospeso  # «Intende questo o quello?»: la prossima frase può essere la scelta
-        esito = (scelte.scritta(in_sospeso), *esito[1:])
-    return esito[0], esito[2], dopo, esito
+        # «Intende questo o quello?»: la prossima frase può essere la scelta.
+        return {**dopo, "scelta_lex": in_sospeso}, (scelte.scritta(in_sospeso), *esito[1:])
+    if altre := scelte.altre_letture(question, esito[0]):
+        return {**dopo, "altre_lex": altre}, esito  # «no, non è questo»: le altre letture si propongono subito
+    return dopo, esito
 
 
 def _con_guida(question, esito):
@@ -982,6 +994,7 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False, _pr
     from lex.harness import decisione
     from lex.harness.fattispecie.materia_domande_frequenti import domanda_frequente
     from lex.harness.voci_vicine import questione_di_legge
+    from web.services import lex_colloquio_battute as battute
     from web.services import lex_colloquio_naturale as naturale
     from web.services import lex_colloquio_vita as vita
     from web.services.lex_dialogo_professionale import colloquio
@@ -1009,6 +1022,25 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False, _pr
     if attesa := _solo_intercalare(question, state):
         # Il contesto resta lo stesso: l'offerta in sospeso e «me lo ripeti?» valgono ancora.
         return {"text": attesa, "voice": attesa, "source": "", "context": token}
+    if ponte_attivo() and not interrupted and not any(state.get(k) for k in ("atto", "scelta_lex", *_IN_SOSPESO)):
+        # «E quindi?», «ho capito», «può parlare più piano?»: si risponde subito, senza ricerche (27/12/2026).
+        battuta, al_posto = battute.risposta(norm(question), ultima=ultima, resto=bool(state.get("resto")))
+        if battuta:
+            return {"text": battuta, "voice": battuta, "source": "", "context": token}
+        question = al_posto or question
+    from web.services import lex_colloquio_scelte as scelte
+
+    altre_lex = state.pop("altre_lex", None)
+    if altre_lex and scelte.non_era_questo(question, altre_lex, resto_offerto=bool(state.get("resto"))):
+        state = {k: v for k, v in state.items() if k != "resto"} | {"scelta_lex": altre_lex}
+        interrupted = ""
+        if scelte.domanda_scelta(question, altre_lex) in {"", "no", "quale"}:
+            testo = scelte.richiede(altre_lex)
+            return {"text": testo, "voice": testo, "source": "", "context": signer.dumps(state)}
+    elif (ponte_attivo() and not interrupted and str(ultima.get("fonte", "")).startswith("Lex AI") and not state.get("scelta_lex")
+          and scelte.non_era_questo(question, {"nomi": []}, resto_offerto=True)):
+        # Nessun'altra lettura da proporre: Lex chiede un particolare, non di ripetere la stessa frase.
+        return {"text": scelte.NESSUNA, "voice": scelte.NESSUNA, "source": "", "context": token}
     repair = state.pop("repair", None)
     storia = state.pop("storia", None) or []
     ultimo = state.pop("ultimo_fascicolo", "") or state.get("case", "")
@@ -1032,8 +1064,6 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False, _pr
 
     # Promemoria offerto all'apertura della chiamata («vuole che gliele legga?»): il sì diventa la domanda.
     question, rifiuto = segretaria.risposta_all_offerta(question, state.pop("offerta", ""))
-    from web.services import lex_colloquio_scelte as scelte
-
     # «La prima», «quella del testamento» dopo «Intende questo o quello?»: torna la domanda di prima con la voce scelta.
     proposte_lex = state.pop("scelta_lex", None)
     scelta = "" if (interrupted or rifiuto) else scelte.domanda_scelta(question, proposte_lex)
@@ -1095,7 +1125,8 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False, _pr
         elif cortesia:
             text, source, state = cortesia
             # «Grazie, per ora è tutto»: Lex saluta e smette di ascoltare, come chi chiude una telefonata.
-            pause_voice = bool(_CONGEDO_FINALE.fullmatch(re.sub(r"\bad (dopo|domani|presto)\b", r"a \1", norm(question))))
+            detto = re.sub(r"\bad (dopo|domani|presto)\b", r"a \1", norm(question))
+            pause_voice = bool(_CONGEDO_FINALE.fullmatch(detto) or _GRAZIE_DOPO.fullmatch(detto))
         elif operazione:
             text, source, state, lex_ai = operazione
         elif retry and norm(question) in {"si", "esatto", "si grazie", "quella", "proprio quella", "confermo"}:
@@ -1185,8 +1216,8 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False, _pr
             lex_ai = _domanda_per_lex_ai(exc, question, dict(state, storia=storia), opened)
             lex_ai = _con_guida(question, lex_ai) if lex_ai else lex_ai
         if lex_ai:
+            state, lex_ai = _con_le_scelte(question, _stato_dopo_lex_ai(state, lex_ai), lex_ai)
             text, source = lex_ai[0], lex_ai[2]
-            state = _stato_dopo_lex_ai(state, lex_ai)
             exc.repair = None
         if exc.repair in {"topic", "unbound_reply", "document"}:
             kind = "document" if state.get("atto") else exc.repair

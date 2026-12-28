@@ -14,6 +14,7 @@ CASI = [
     ("Quanto spetta alla moglie se il marito muore senza testamento?", "suc_quote_eredita"),
     ("Mio padre è morto senza testamento: che quote spettano a mia madre e a noi tre figli?", "suc_quote_eredita"),
     ("Quanto costa fare un ricorso al TAR?", "amm_costo_ricorso_tar"),
+    ("Quanto mi costa di tasse un ricorso al tribunale amministrativo?", "amm_costo_ricorso_tar"),
     ("Quanto si paga di contributo unificato al TAR?", "amm_costo_ricorso_tar"),
     ("Il datore non paga lo stipendio da tre mesi, il lavoratore può dimettersi per giusta causa?",
      "lav_dimissioni_giusta_causa"),

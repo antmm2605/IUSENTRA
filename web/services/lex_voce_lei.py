@@ -64,6 +64,9 @@ _CLITICI = {
     "tutelar": "si", "aiutar": "la", "presentar": "si", "accorger": "si", "chieder": "le", "dar": "le", "dir": "le", "pagar": "le",
     "cercar": "la", "dimetter": "si", "identificar": "la", "trattener": "la", "ritirar": "si", "ridar": "le", "rifiutar": "si", "scriver": "le", "versar": "le", "mandar": "le", "restituir": "le", "liberar": "si", "sentir": "la",
     "separar": "si", "assentar": "si", "multar": "la",
+    "riservar": "si", "preparar": "si", "perquisir": "la", "impedir": "le", "fidar": "si",
+    "appoggiar": "si", "avvicinar": "si", "muover": "si", "riprender": "si", "assister": "la", "ringraziar": "la", "seguir": "la",
+    "donar": "le", "garantir": "le",
 }
 _INIZIO = r"(?:^|(?<=[.!?:;,»«*] )|(?<=«)|(?<=\be )|(?<=\bpoi )|(?<=\bdenaro )|(?<=prima di andare )|(?<=prima di comprare )|(?<=prima di lasciare il lavoro ))"
 _TERZE = {**_VERBI, **_ANCHE_ALTRO, "tiri": "tira", "rivolgi": "rivolge", "opponi": "oppone"}

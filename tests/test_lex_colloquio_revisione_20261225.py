@@ -180,14 +180,14 @@ def test_un_saluto_di_apertura_non_chiude_la_chiamata(chiamata, senza_modello, f
 
 
 def _detto(giorno):
-    """«lunedì 28», oppure «domani» quando la prova gira di domenica."""
+    """«lunedì 28», oppure «domani» o «oggi» quando la prova gira di domenica o di lunedì."""
     return studio._giorno_parlato(giorno, datetime.now(studio.db.ROME).date())
 
 
 @pytest.fixture
 def lunedi_scade(monkeypatch):
     oggi = datetime.now(studio.db.ROME).date()
-    lunedi = oggi + timedelta(days=7 - oggi.weekday())
+    lunedi = oggi + timedelta(days=-oggi.weekday() % 7)  # detto di lunedì, «lunedì» è oggi
     scadenza = SimpleNamespace(titolo="Appello (termine breve)", perentorio=True, id_fascicolo="")
     monkeypatch.setattr(studio.db, "allowed", lambda *_: True)
     monkeypatch.setattr(studio.db, "appointments", lambda *_: [])

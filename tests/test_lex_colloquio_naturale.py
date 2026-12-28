@@ -673,3 +673,74 @@ def test_la_voce_tiene_il_si_o_il_no_della_risposta(modello, dati, detta, attesa
     risposte, _ = modello
     risposte.append(detta)
     assert naturale.parla("e lunedì ho tempo?", dati, []) == attesa
+
+
+# ------------------------------------------- le voci proposte restano ricordate, da qualunque strada (27/12/2026)
+_PROPONE = ("**Serve una precisazione**\n- Dai fatti descritti non riconosco con certezza lo strumento.\n\n"
+            "1. Vale anche qui? (strumento: matrimonio con una persona straniera)\n"
+            "2. Vale anche qui? (strumento: matrimonio celebrato all'estero)")
+_NON_CERTA = ("**Ho preparato la risposta per: annullamento del contratto**\n- È la voce più vicina alle parole usate.\n- **Se invece "
+              "il caso è «contratto firmato in casa o per strada»**, clicca sul pulsante dell'alternativa.\n\nSi può annullare.")
+
+
+@pytest.fixture
+def _lex_ai_finta(monkeypatch):
+    from web.services import lex_colloquio_ponte as ponte
+
+    chieste, risposte = [], []
+    monkeypatch.setattr(studio, "ponte_attivo", lambda: True)
+    monkeypatch.setattr(naturale, "attivo", lambda: False)
+    monkeypatch.setattr(ponte, "chiedi_a_lex", lambda q, s, o="": chieste.append(q) or (*[risposte.pop(0)] * 2, "Lex AI", ""))
+    return chieste, risposte
+
+
+def test_la_seconda_apre_la_voce_proposta(chiamata, _lex_ai_finta):
+    chieste, risposte = _lex_ai_finta
+    risposte += [_PROPONE, "Vale se è valido nel Paese dove è stato celebrato."]
+    primo = studio.dialogue("Mi sono sposato in Marocco, vale anche qui?", "")
+    studio.dialogue("La seconda", primo["context"])
+    assert chieste[-1] == "Mi sono sposato in Marocco, vale anche qui? (strumento: matrimonio celebrato all'estero)"
+
+
+def test_non_e_questo_propone_l_altra_lettura_e_il_si_la_apre(chiamata, _lex_ai_finta):
+    chieste, risposte = _lex_ai_finta
+    risposte += [_NON_CERTA, "Può ripensarci entro quattordici giorni."]
+    primo = studio.dialogue("Mi sono sposato in Marocco, vale anche qui?", "")
+    secondo = studio.dialogue("No, non è questo", primo["context"], interrupted="Mi sono sposato in Marocco, vale anche qui?")
+    assert secondo["voice"] == "Mi scusi. Allora parliamo di contratto firmato in casa o per strada?" and len(chieste) == 1
+    studio.dialogue("Sì", secondo["context"])
+    assert chieste[-1].endswith("(strumento: contratto firmato in casa o per strada)")
+
+
+def test_e_quindi_legge_il_seguito_e_non_cerca_altro(chiamata, _lex_ai_finta, monkeypatch):
+    from web.services import lex_colloquio_ponte as ponte
+
+    class Voce(str):
+        resto = "Scriva subito che contesta il licenziamento, entro sessanta giorni."
+
+    chieste = []
+    monkeypatch.setattr(ponte, "chiedi_a_lex", lambda q, s, o="": chieste.append(q) or ("Non vale.", Voce("Non vale."), "Lex AI", ""))
+    primo = studio.dialogue("Mi sono sposato in Marocco, vale anche qui?", "")
+    secondo = studio.dialogue("E quindi?", primo["context"])
+    assert "entro sessanta giorni" in secondo["voice"] and len(chieste) == 1
+
+
+@pytest.mark.parametrize("detto, risposta", [
+    ("Va bene, allora ci penso", "Va bene. Se le serve altro, mi dica."),
+    ("No, non è questo", "Va bene. Mi aggiunga un particolare o me lo racconti con altre parole, e cerco la regola giusta."),
+    ("Può parlare più piano?", "La velocità della voce per ora non la posso cambiare. Le ripeto: Non vale."),
+])
+def test_le_battute_hanno_risposta_subito(chiamata, _lex_ai_finta, detto, risposta):
+    chieste, risposte = _lex_ai_finta
+    risposte += ["Non vale."]
+    primo = studio.dialogue("Mi sono sposato in Marocco, vale anche qui?", "")
+    secondo = studio.dialogue(detto, primo["context"])
+    assert secondo["voice"] == risposta and len(chieste) == 1
+    assert studio.dialogue("Può ripetere?", secondo["context"])["voice"].endswith("Non vale.")  # il filo resta
+
+
+def test_grazie_la_sera_dopo_e_un_saluto(chiamata, _lex_ai_finta):
+    """«Grazie Lex, a dopo» sentito male (27/12/2026)."""
+    esito = studio.dialogue("Grazie, la sera dopo.", "")
+    assert esito["text"].startswith("A dopo") and esito.get("pause_voice") is True
+    assert studio._cortesia("Grazie, e la settimana dopo?") is None and studio._cortesia("Grazie, la settimana dopo") is None

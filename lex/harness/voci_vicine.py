@@ -32,6 +32,12 @@ DUBBIO_FUORI = (0.08, 0.30)   # fra questi due valori, se c'è, decide il giudic
 CERTO_RACCONTO = (0.15, 0.02)
 CERTO_DOMANDA = (0.30, 0.02)
 CERTO_CORTA = (0.90, 0.01)    # frasi di tre o quattro parole
+# Al telefono una risposta sbagliata si ascolta per intero, una domanda dura tre secondi: Lex chiede quando un'altra lettura
+# vale almeno un quinto di quella che sta per dire. Misura del 27/12/2026 su cento frasi mai viste: risposte sbagliate dette
+# da 17 a 1, giuste subito o dopo una domanda da 81 a 94. Rispetto a una soglia sulla sola certezza chiede dieci volte su
+# cento in meno, con gli stessi errori. La seconda cifra vale quando il modello di decisione non risponde.
+ALTRA_LETTURA_AL_TELEFONO = 0.20
+CERTEZZA_AL_TELEFONO = 0.85
 
 @lru_cache(maxsize=1)
 def domande_comuni() -> tuple[tuple[str, str], ...]:
@@ -115,7 +121,7 @@ def _netta(domanda: str) -> tuple[str, float, list[str], bool] | None:
     if generica.generica(domanda):  # «ho un problema con un contratto»: non c'è ancora un fatto, Lex chiede
         return None
     presa, trovate = decisione.decidi(domanda), vicine(domanda)
-    if not trovate:
+    if presa is None or not trovate:  # il servizio dei significati può tacere una volta e rispondere quella dopo
         return None
     prima, certezza = trovate[0]
     if not presa.probabile and not (certezza >= decisione.VICINA and voce_del_racconto(domanda) == prima):
@@ -150,11 +156,28 @@ def con_il_dubbio(domanda: str, regola: str, altre: list[str], certezza: float, 
 def _riconoscimento(certezza: float) -> dict:
     return {"fonte": "modello di decisione", "certezza": round(certezza, 3)}
 
+def _altra_lettura_vicina(domanda: str, regola: str, certezza: float) -> bool:
+    """Un'altra voce, con una risposta diversa, è quasi altrettanto probabile di quella che Lex sta per dire."""
+    from . import decisione
+
+    presa = decisione.decidi(domanda)
+    if presa is None:
+        return certezza < CERTEZZA_AL_TELEFONO
+    uguali = decisione.gemelli().get(regola, frozenset({regola}))
+    quote = ((presa.regola, presa.certezza), *presa.altre)
+    detta = max((p for r, p in quote if r in uguali), default=0.0)
+    altra = max((p for r, p in quote if r not in uguali and r not in decisione.FUORI), default=0.0)
+    return altra > 0 and altra >= ALTRA_LETTURA_AL_TELEFONO * detta
+
 def _dubbio_in_testa(domanda: str, esito, altre: list[str], certezza: float):
-    from . import AFFIDABILITA_STRUMENTO_PROPOSTO
+    from . import AFFIDABILITA_STRUMENTO_PROPOSTO, in_chiamata
     from .chiarimenti import testo_ipotesi_vicina
 
     nome, alternative = nome_della_regola(esito.regola), [x for r in altre if (x := _scelta(domanda, r))]
+    if alternative and in_chiamata.in_corso() and _altra_lettura_vicina(domanda, esito.regola, certezza):
+        chiesta = chiede_fra(domanda, [esito.regola, *altre])
+        chiesta.registro["riconoscimento"] = _riconoscimento(certezza)
+        return chiesta
     esito.testo = testo_ipotesi_vicina(nome, [x["nome"] for x in alternative]) + "\n\n" + esito.testo
     esito.affidabilita = min(esito.affidabilita, AFFIDABILITA_STRUMENTO_PROPOSTO)
     esito.registro = {**esito.registro, "scelta": "proposta", "alternative": alternative,

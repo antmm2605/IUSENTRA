@@ -144,7 +144,7 @@ def test_domanda_di_diritto_va_ancora_a_lex_ai(chiamata, modello, agenda_vuota):
 
 def test_agenda_del_giorno_con_una_scadenza(chiamata, monkeypatch, senza_lex_ai):
     oggi = datetime.now(studio.db.ROME).date()
-    lunedi = oggi + timedelta(days=7 - oggi.weekday())
+    lunedi = oggi + timedelta(days=-oggi.weekday() % 7)  # di lunedì «lunedì» è oggi
     scadenza = SimpleNamespace(titolo="Appello (termine breve)", perentorio=True, id_fascicolo="")
     monkeypatch.setattr(naturale, "attivo", lambda: False)
     monkeypatch.setattr(studio.db, "allowed", lambda *_: True)
@@ -306,3 +306,26 @@ def test_caricabatterie_senza_modello_risposta_onesta(chiamata, agenda_vuota, se
     monkeypatch.setattr(naturale, "capisci", lambda *a, **k: None)  # modello della voce non disponibile
     risposta = chiamata.dico("Dove posso comprare un caricabatterie per il telefono?")
     assert risposta["text"].startswith(ONESTA)
+
+
+@pytest.mark.parametrize("detto", ("Sono caduta sulle scale bagnate del supermercato.", "Il vicino ha tagliato il mio albero.",
+                                   "Il mio capo non mi paga da due mesi."))
+def test_un_fatto_raccontato_non_diventa_gli_impegni_di_oggi(modello, detto):
+    """Telefonata del 28/12/2026: con il servizio dei significati occupato il modello proponeva «impegni di oggi» e Lex
+    leggeva scadenze e PEC a chi raccontava una caduta."""
+    modello["valore"] = "impegni di oggi"
+    assert naturale.capisci(detto, [("Che impegni ho domani?", "")]) is None
+
+
+@pytest.mark.parametrize("detto", ("Che cosa ho in programma?", "Mi ricordi che cosa devo fare?", "E dopo?", "Come sono messo?",
+                                   "Ho qualcosa giovedì mattina?", "Sono libero nel pomeriggio?", "Chi devo incontrare?"))
+def test_la_giornata_detta_con_parole_libere_resta_agenda(modello, detto):
+    modello["valore"] = "impegni di oggi"
+    assert naturale.capisci(detto, []) == "impegni di oggi"
+
+
+def test_la_caduta_di_chi_parla_e_un_fatto_con_la_sua_regola(monkeypatch):
+    from lex import ambito_domande
+
+    monkeypatch.setattr("lex.harness.decisione.decidi", lambda _: None)  # servizio dei significati muto
+    assert ambito_domande.storia_con_una_regola("Sono caduta sulle scale bagnate del supermercato.")

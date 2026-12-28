@@ -116,7 +116,19 @@ def test_nessuna_pronuncia_pertinente_lo_dice_senza_citarne_di_estranee(tmp_path
     e = G.per_norme(["cc:2051"], tema="danni da animali selvatici sulla strada provinciale")
     assert e.pronunce == [] and e.stato.startswith("nessuna pronuncia pertinente")
     blocco = G.sezione(e)
-    assert "nessuna riguarda il tema" in blocco and "28768" not in blocco
+    assert "nessuna riguarda il caso raccontato" in blocco and "28768" not in blocco
+
+
+def test_le_parole_cercate_non_si_mostrano_troncate_e_senza_accenti(tmp_path, monkeypatch):
+    """27/12/2026: «non posso dire quali riguardano il tema «prestato soldi amico rida»» non è italiano da studio legale."""
+    from lex.harness.giurisprudenza import EsitoGiurisprudenza, sezione
+
+    G = _indice_2051(tmp_path, monkeypatch)
+    trovate = G.sezione(G.per_norme(["cc:2051"], tema="caso fortuito nella responsabilità da cose in custodia"))
+    vuoto = sezione(EsitoGiurisprudenza("nessuna pronuncia pertinente (non valutabile)", tema="prestato soldi amico rida",
+                                        ricerca="/giurisprudenza/?q=art.+1813+c.c."))
+    assert "«" not in trovate.splitlines()[0]
+    assert "rida" not in vuoto and "tema" not in vuoto and "](/giurisprudenza/?q=" in vuoto
 
 
 def test_mai_il_json_grezzo_di_italgiure():

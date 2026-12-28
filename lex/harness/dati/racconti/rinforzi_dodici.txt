@@ -1,0 +1,30 @@
+# Frasi corte e modi di dire comuni dove il modello era incerto (560 situazioni provate il 27/12/2026).
+ar_crociera_pacchetto: la nave non si è fermata in due porti previsti | il villaggio era diverso dalle foto del pacchetto | l'hotel del viaggio organizzato era in costruzione | escursioni comprese nel pacchetto e mai fatte | in vacanza con il tour operator ci hanno cambiato albergo
+ar_visita_detenuto: come si va a trovare un parente in galera? | mio marito è detenuto e vorrei vederlo | quante visite al mese può avere un carcerato? | posso portare vestiti a mio figlio in cella?
+vq_passo_carrabile: come si chiede il passo carrabile al Comune? | vorrei il cartello di divieto di sosta davanti al mio cancello | serve l'autorizzazione per aprire un accesso alla strada? | quanto costa il passo carraio?
+vr_lesioni: un uomo mi ha aggredito per strada | mi hanno picchiato fuori da un locale | mi hanno menato e ho il referto | sono stata aggredita da una vicina | il mio ex mi ha spinta e mi sono rotta un braccio
+ar_mutuo_variabile: gli interessi del mutuo variabile continuano a salire | la rata del mutuo è raddoppiata e non ce la faccio
+ban_interessi_usurari: come si verifica se il tasso supera la soglia di usura? | il tasso del prestito è sopra la soglia di legge | la banca ha superato il tasso soglia
+ve_collazione: le donazioni ai figli si rimettono nel conto dell'eredità? | che cosa significa collazione delle donazioni? | la casa donata a mio fratello conta nella divisione? | imputazione e collazione fra coeredi
+ve_legittima: azione di riduzione contro una donazione | come si fa l'azione di riduzione? | il testamento ha leso la mia quota, che azione ho? | lesione di legittima e riduzione delle disposizioni
+suc_divisione: noi eredi vogliamo dividere i beni di nostro padre | come si dividono i beni ereditati? | causa di divisione ereditaria | un coerede non vuole dividere
+ar_minore_erede: mio figlio di nove anni ha ereditato una quota | eredità a un minorenne: chi firma? | serve il giudice tutelare se eredita un bambino? | l'erede ha meno di diciotto anni
+con_preliminare: il venditore non si presenta dal notaio per il rogito | è passata la data del compromesso e lui non vuole vendere | esecuzione in forma specifica del compromesso | ho firmato il compromesso e adesso il proprietario si tira indietro
+ar_asta_casa_occupata: ho vinto l'asta ma dentro ci vive il debitore | il vecchio proprietario non lascia la casa aggiudicata | come libero un immobile comprato in tribunale?
+ar_conto_erede_banca: ho chiesto gli estratti degli ultimi dieci anni e non rispondono | quanto tempo ha la banca per darmi le copie? | voglio copia di un vecchio bonifico
+ar_querela_scaduta: querela presentata fuori tempo | ho saputo tardi chi era stato, il termine riparte?
+vj_colf_preavviso: quanti giorni di preavviso devo dare alla badante? | la colf se n'è andata senza avvisare
+vs_auto_rimossa: hanno portato via l'auto e l'hanno restituita ammaccata | rimozione forzata con danni alla carrozzeria
+ar_garage_danno: l'autolavaggio mi ha rotto l'antenna | le spazzole del lavaggio hanno graffiato la vernice | il gommista ha montato male la ruota
+vu_punti_patente: quanti punti mi restano sulla patente? | mi hanno tolto dieci punti | come si recuperano i punti della patente?
+vk_misure_alternative: che cos'è la semilibertà? | può uscire di giorno per lavorare e tornare in carcere la sera? | detenzione domiciliare invece del carcere
+ass_non_paga: il perito della compagnia non si fa vedere | aspetto da mesi l'offerta dell'assicurazione | la compagnia rimanda sempre la perizia
+ar_prova_paternita: esame del DNA per la paternità | il presunto padre rifiuta il test genetico | si può obbligare qualcuno a fare il test del DNA?
+ar_agente_indennita: indennità di fine rapporto dell'agente di commercio | la mandante chiude il contratto di agenzia, che cosa mi spetta? | sono un rappresentante e mi hanno tolto la zona
+lav_preavviso_dimissioni: il mio dipendente se n'è andato senza preavviso | posso trattenere i giorni di preavviso non lavorati? | si è licenziato oggi e non viene più da domani
+fam_spese_straordinarie: l'apparecchio ai denti del bambino chi lo paga dei due? | gita, sport e libri si dividono fra genitori separati? | la retta universitaria va divisa a metà?
+vb_soci_assemblea: patti parasociali fra soci | accordo fra soci sul voto e sulla vendita delle quote | come si approva il bilancio di una srl?
+vg_notifica_nulla: il decreto ingiuntivo è stato notificato a un indirizzo sbagliato | la notifica è stata fatta a una persona che non conosco | l'atto non mi è mai arrivato perché avevo cambiato casa
+ar_pec_non_consegnata: la PEC dell'avvocato è tornata indietro per casella piena | la notifica telematica risulta non consegnata | la ricevuta di consegna manca, la notifica vale?
+rc_auto_non_assicurata: il pirata della strada non si trova, chi mi risarcisce?
+vq_fuga_incidente: sono andato via dopo aver urtato una persona | ho toccato un motorino e non mi sono fermato

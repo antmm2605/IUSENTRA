@@ -1,0 +1,219 @@
+# Persone, associazioni, matrimonio, rapporti patrimoniali e filiazione: articoli del codice civile ancora senza una risposta propria (27/12/2026)
+@ ar_nome_usato_da_altri | persone | nome proprio usato da altri senza permesso
++ Chi usa il tuo nome senza diritto e ti danneggia può essere fermato dal giudice, che riconosce anche i danni. {cc:7 può chiedere giudizialmente la cessazione del fatto lesivo, salvo il risarcimento dei danni}
++ Il giudice può far pubblicare la sentenza sui giornali. {cc:7 può ordinare che la sentenza sia pubblicata in uno o più giornali}
++ Anche il nome d'arte è protetto, se è diventato importante come un nome vero. {cc:9 in modo che abbia acquistato l'importanza del nome}
+> Fai le schermate o le foto di dove compare il nome e manda prima una diffida.
+? dove è usato il nome; da quando; danno subito
+~ Un ristorante ha messo il mio nome e cognome sull'insegna senza chiedermelo | In un romanzo c'è un assassino con il mio nome identico | Usano il mio nome d'arte per vendere i biglietti di un altro cantante | Una pubblicità dice che io consiglio quel prodotto ma non è vero | Il giornale mi chiama sempre con un nome che non è il mio e non corregge | Un partito ha scritto il mio nome fra i sostenitori | Sono un illustratore e un altro firma con il mio pseudonimo | Come faccio a impedire a qualcuno di usare il mio nome? | Il mio ex capo firma ancora le lettere con il mio nome | Hanno intitolato un corso a mio nome senza permesso
+
+@ ar_assoc_quorum | associazioni | voti e presenze nell'assemblea di un'associazione
++ La prima volta serve almeno la metà degli iscritti e la maggioranza dei voti. In seconda convocazione basta chi c'è. {cc:21 sono prese a maggioranza di voti e con la presenza di almeno la metà degli associati} {cc:21 In seconda convocazione la deliberazione è valida qualunque sia il numero degli intervenuti}
++ Sul bilancio e sulla loro responsabilità gli amministratori non votano. {cc:21 gli amministratori non hanno voto}
++ Per cambiare lo statuto servono di solito i tre quarti degli iscritti. {cc:21 la presenza di almeno tre quarti degli}
+> Guarda prima lo statuto: può avere regole proprie. Scrivi nel verbale presenti, deleghe e voti.
+? numero degli iscritti; presenti e voti; testo dello statuto
+~ Quanti soci devono esserci perché l'assemblea del circolo sia valida? | Eravamo in sei su cinquanta iscritti, la votazione vale? | Il direttivo ha votato il proprio bilancio | Vogliamo cambiare lo statuto della nostra associazione culturale | In seconda convocazione bastano tre persone? | Alla riunione della bocciofila c'era poca gente e hanno deciso lo stesso | Che maggioranza serve per modificare lo statuto? | Il presidente può votare quando si discute dei suoi errori? | La prima assemblea è andata deserta, e la seconda? | Come si contano i voti in un'associazione di volontariato?
+
+@ ar_assoc_danni_direttivo | associazioni | danni fatti dal presidente o dal direttivo di un'associazione
++ Chi amministra risponde dei danni verso l'associazione, come chi ha ricevuto un incarico. {cc:18 sono responsabili verso l'ente secondo le norme del mandato}
++ Non risponde chi non ha partecipato all'atto, a meno che lo sapesse e non abbia detto di essere contrario. {cc:18 È però esente da responsabilità quello degli amministratori il quale non abbia partecipato all'atto che ha causato il danno}
++ L'azione la decide l'assemblea e la portano avanti i nuovi amministratori. {cc:22 sono deliberate dall'assemblea e sono esercitate dai nuovi amministratori o dai liquidatori}
+> Se sei nel direttivo e non sei d'accordo, fallo scrivere nel verbale.
+? carica ricoperta; decisione che ha fatto danno; verbali
+~ L'ex presidente della pro loco ha lasciato un buco di ventimila euro | Il direttivo ha firmato un affitto assurdo e ora paghiamo noi | Ero consigliere e non sapevo niente della spesa, rispondo anch'io? | Chi può fare causa al vecchio presidente del circolo? | Il tesoriere ha comprato un pulmino inutile con i soldi dell'associazione | Il consiglio ha perso il contributo del Comune per negligenza | Voglio che il presidente uscente rimborsi l'associazione | Avevo votato contro in direttivo, sono al sicuro? | La nuova dirigenza della squadra vuole i danni da quella vecchia | Gli amministratori di un'associazione pagano di tasca loro?
+
+@ ar_assoc_chiudere | associazioni | chiudere un'associazione e destinare i suoi beni
++ L'associazione finisce per le ragioni scritte nello statuto, quando lo scopo è raggiunto o è impossibile, o quando non resta nessun iscritto. {cc:27 si estingue quando lo scopo è stato raggiunto o è divenuto impossibile} {cc:27 quando tutti gli associati sono venuti a mancare}
++ Prima si pagano i debiti con la liquidazione. {cc:30 si procede alla liquidazione del patrimonio}
++ Quello che avanza va dove dice lo statuto, altrimenti decide l'assemblea che ha votato la chiusura. {cc:31 sono devoluti in conformità dell'atto costitutivo o dello statuto} {cc:31 si osservano le deliberazioni dell'assemblea che ha stabilito lo scioglimento}
+> Un ente del terzo settore ha regole proprie sui beni che restano: controlla l'iscrizione al registro.
+? statuto; beni e debiti; iscrizione al registro del terzo settore
+~ Vogliamo chiudere il circolo, i soldi in cassa a chi vanno? | L'associazione sportiva non ha più soci, come la sciolgo? | Possiamo dividerci fra noi quello che resta dell'associazione? | La nostra onlus ha raggiunto il suo scopo e vogliamo finire | Come si scioglie un'associazione culturale? | Chi paga i debiti del comitato di quartiere che chiude? | Siamo rimasti in due nella banda musicale e vogliamo smettere | A chi lasciamo gli strumenti quando chiudiamo la scuola di musica? | Serve il notaio per sciogliere un'associazione? | Il gruppo teatrale finisce e abbiamo un furgone intestato
+
+@ ar_residenza_non_comunicata | persone | casa cambiata senza comunicarlo
++ Se non hai comunicato il cambio di residenza al Comune, chi ti ha scritto in buona fede al vecchio indirizzo può farlo valere. {cc:44 non può essere opposto ai terzi di buona fede, se non è stato denunciato nei modi prescritti dalla legge}
++ Se domicilio e residenza erano nello stesso posto, spostando la residenza si considera spostato anche il domicilio. {cc:44 di fronte ai terzi di buona fede si considera trasferito pure il domicilio}
+> Fai subito la dichiarazione al Comune e chiedi la posta seguita. Controlla se nel frattempo è arrivato qualche atto.
+? data del trasloco; data della dichiarazione al Comune; atti arrivati al vecchio indirizzo
+~ Mi sono trasferito due anni fa e non l'ho mai detto al Comune | La lettera è andata alla casa vecchia perché non avevo cambiato residenza | Ho traslocato e non ho aggiornato l'anagrafe, cosa rischio con i creditori? | Vivo a Torino ma risulto ancora a Bari | Mi hanno scritto dove non abito più, vale? | Non ho comunicato il nuovo indirizzo e ho perso una scadenza | Abito da un'altra parte ma per comodità ho lasciato la residenza dai miei | Ho cambiato casa e l'atto è arrivato ai nuovi inquilini | Quando il trasferimento vale anche per gli altri? | La banca continua a scrivermi al vecchio appartamento perché lì ho la residenza
+
+@ ar_residenze_diverse_coniugi | famiglia | marito e moglie che vivono in città diverse
++ Ciascuno dei due ha il proprio domicilio dove ha il centro dei suoi affari: possono essere diversi. {cc:45 Ciascuno dei coniugi ha il proprio domicilio nel luogo in cui ha stabilito la sede principale dei propri affari o interessi}
++ I figli minorenni hanno il domicilio dove vive la famiglia; se i genitori sono separati, dal genitore con cui vivono. {cc:45 Il minore ha il domicilio nel luogo di residenza della famiglia o quello del tutore}
++ La residenza della famiglia si decide insieme. {cc:144 fissano la residenza della famiglia}
+> Vivere lontani per lavoro, d'accordo tutti e due, non è una colpa. Conserva messaggi che provano l'accordo.
+? motivo della lontananza; accordo fra i due; figli minorenni
+~ Mio marito lavora a Milano e io sto a Palermo, è un problema per la legge? | Possiamo essere sposati e avere due residenze? | Mia moglie vuole spostare la residenza da sua madre | Lavoriamo in due città e ci vediamo nel fine settimana | Siamo sposati ma abitiamo separati per scelta | Il domicilio di mio figlio qual è se noi genitori viviamo lontani? | Lui è in caserma a Udine e io resto a casa con i bimbi | Il Comune dice che marito e moglie devono stare allo stesso indirizzo | Ho accettato un lavoro fuori regione, mio marito può opporsi? | Vivere in case diverse vale come separazione?
+
+@ ar_assente_beni | persone | beni di una persona dichiarata assente
++ Dopo la sentenza di assenza chi sarebbe erede può chiedere di tenere i beni per il momento. {cc:50 possono domandare l'immissione nel possesso temporaneo dei beni}
++ Coniuge, figli e genitori tengono tutte le rendite; gli altri devono metterne da parte un terzo. {cc:53 ritengono a loro profitto la totalità delle rendite} {cc:53 Gli altri devono riservare all'assente il terzo delle rendite}
++ Non si può vendere o ipotecare senza il permesso del tribunale. {cc:54 se non per necessità o utilità evidente riconosciuta dal tribunale}
++ Se la persona ritorna i beni vanno restituiti. {cc:56 I possessori temporanei dei beni devono restituirli}
+> Fai un inventario prima di prendere in mano i beni.
+? data della sentenza di assenza; parentela; beni e rendite
+~ Mio padre è stato dichiarato assente, posso affittare la sua casa? | Il tribunale ha dichiarato l'assenza di mio marito, chi gestisce i suoi beni? | Possiamo vendere il terreno dello zio dichiarato assente? | Sono la sorella di una persona assente, gli affitti li tengo io? | Con la sentenza di assenza possiamo aprire il testamento? | Mio fratello assente ha un negozio, chi lo porta avanti? | Che cosa significa possesso temporaneo dei beni dell'assente? | L'assente è tornato e vuole indietro la casa | Serve un inventario per i beni di chi è stato dichiarato assente? | Mio cugino manca da tre anni e c'è già la sentenza, i soldi in banca?
+
+@ ar_disperso_disastro | persone | persona dispersa in mare, in guerra o in un incidente
++ Se è sparita in un incidente e non se ne sa più niente, il tribunale può dichiararla morta anche prima dei cinque anni normali. {cc:60 può essere dichiarata la morte presunta nei casi seguenti} {cc:58 anni dal giorno a cui risale l'ultima notizia dell'assente}
++ La domanda la fanno il pubblico ministero, il coniuge o i possibili eredi. {cc:58 su istanza del pubblico ministero o di taluna delle persone indicate}
++ Se si scopre che è viva, o quando è morta davvero, si può sempre far correggere. {cc:67 possono essere sempre fatti, su richiesta del pubblico ministero o di qualunque interessato}
+> Raccogli denuncia di scomparsa, verbali dei soccorsi e articoli sull'incidente.
+? data e luogo dell'incidente; ricerche fatte; parentela
+~ Mio figlio era su una barca affondata e non l'hanno mai trovato | Il peschereccio è sparito con mio marito a bordo | Mio fratello è disperso dopo la valanga | Era sull'aereo caduto in mare e non c'è il corpo | Un'alluvione ha portato via mio zio e non si trova | Mia cugina è scomparsa durante il terremoto all'estero | Quanto si deve aspettare per dichiarare morto un disperso? | L'alpinista non è mai tornato, la moglie come fa con la pensione? | Mio nonno non è mai tornato dalla guerra, come si sistemano le carte? | Senza il corpo si può avere il certificato di morte?
+
+@ ar_comune_non_celebra | matrimonio | Comune che rifiuta di celebrare un matrimonio
++ L'ufficiale di stato civile può rifiutare solo per un motivo previsto dalla legge, e deve scriverlo. {cc:112 non può rifiutare la celebrazione del matrimonio se non per una causa ammessa dalla legge} {cc:112 deve rilasciare un certificato con l'indicazione dei motivi}
++ Contro il rifiuto si va in tribunale. {cc:112 Contro il rifiuto è dato ricorso al tribunale}
+> Chiedi il certificato con i motivi: senza quello il ricorso è difficile.
+? motivo del rifiuto; certificato; data prevista
+~ Il sindaco non vuole sposarci | L'ufficiale di stato civile si rifiuta di celebrare le nostre nozze | Il Comune ha annullato la data del matrimonio senza spiegare | Mi hanno detto che non possono sposarmi e non mi danno niente di scritto | Siamo due stranieri e l'ufficio non celebra il matrimonio | Come faccio ricorso se il Comune dice no al matrimonio? | L'impiegato pretende documenti che non esistono per sposarci | Il funzionario non celebra perché il mio fidanzato non ha il permesso | Possono rifiutarsi di sposarci il sabato pomeriggio? | Il Comune sospetta che il matrimonio sia finto e non ci sposa
+
+@ ar_rito_civile | matrimonio | testimoni e regole del matrimonio in Comune
++ Servono due testimoni, anche parenti, e ciascuno degli sposi deve dire di persona di sì. {cc:107 alla presenza di due testimoni, anche se parenti} {cc:107 riceve da ciascuna delle parti personalmente}
++ Non si possono mettere condizioni o scadenze al matrimonio. {cc:108 non può essere sottoposta né a termine né a condizione}
+> Porta i documenti dei testimoni qualche giorno prima.
+? Comune scelto; testimoni; documenti degli sposi
+~ Mia sorella può farmi da testimone al matrimonio civile? | Quanti testimoni servono in Comune? | Vorrei sposarmi a condizione che lui smetta di bere | Ci si può sposare con una scadenza di cinque anni? | Chi legge gli articoli durante la cerimonia in municipio? | Come funziona la cerimonia civile? | Il mio fidanzato è timido, può rispondere un altro per lui? | I testimoni di nozze possono essere stranieri? | Ci sposiamo in Comune, che cosa succede quel giorno? | Senza testimoni il matrimonio civile è valido?
+
+@ ar_finto_celebrante | matrimonio | matrimonio celebrato da chi non aveva il potere
++ Se chi vi ha sposato faceva pubblicamente l'ufficiale di stato civile, il matrimonio vale lo stesso. {cc:113 la quale, senza avere la qualità di ufficiale dello stato civile, ne esercitava pubblicamente le funzioni}
++ Non vale se tutti e due sapevate che non aveva quella qualità. {cc:113 a meno che entrambi gli sposi, al momento della celebrazione, abbiano saputo}
+> Controlla che l'atto sia nei registri del Comune: se c'è, il matrimonio risulta.
+? chi ha celebrato; atto nei registri; che cosa sapevano gli sposi
+~ Ci ha sposato un consigliere che non era delegato | Ho scoperto che il celebrante non aveva i poteri | La delega del sindaco era scaduta il giorno delle nozze | Un amico ha officiato la cerimonia, siamo sposati? | Chi ci ha sposati non era un vero ufficiale di stato civile | Il nostro matrimonio è nullo perché mancava la delega? | Ci ha uniti un attore durante una festa, vale? | L'assessore che ci ha sposato si era dimesso il giorno prima | Sapevamo che non era autorizzato e l'ha fatto lo stesso | Il funzionario che ha celebrato era sospeso
+
+@ ar_nozze_incapace | matrimonio | matrimonio di una persona che non capiva
++ Chi era incapace di capire quel giorno, anche solo per poco, può chiedere di annullare il matrimonio. {cc:120 provi di essere stato incapace di intendere o di volere, per qualunque causa, anche transitoria}
++ Non può più farlo se ha vissuto un anno con l'altro dopo essere tornato lucido. {cc:120 se vi è stata coabitazione per un anno dopo che il coniuge incapace ha recuperato la pienezza delle facoltà mentali}
++ Se era interdetto possono agire il tutore, il pubblico ministero e chi ha un interesse. {cc:119 può essere impugnato dal tutore, dal pubblico ministero e da tutti coloro che abbiano un interesse legittimo}
+> Servono cartelle cliniche e testimoni vicini alla data del matrimonio.
+? stato di salute alla data; eventuale interdizione; convivenza successiva
+~ Mio padre malato di demenza ha sposato la badante | Si è sposato ubriaco a Las Vegas e non ricorda niente | Mia zia non capiva più niente e l'hanno fatta sposare | Mio fratello interdetto si è sposato di nascosto | Ero sotto farmaci pesanti il giorno del matrimonio | La nonna con l'Alzheimer ha detto sì in Comune | Il figlio può annullare il matrimonio del genitore malato? | Durante una crisi psichiatrica ho sposato uno sconosciuto | Hanno sposato il nonno in ospedale quando non riconosceva nessuno | Sono tornato lucido e voglio cancellare quel matrimonio
+
+@ ar_prova_matrimonio | matrimonio | matrimonio che non risulta nei registri
++ Se i registri sono andati distrutti o persi, il matrimonio si può provare in altro modo. {cc:132 Nel caso di distruzione o di smarrimento dei registri dello stato civile}
++ Se l'atto non è stato registrato per colpa del funzionario o per un fatto imprevisto, serve dimostrare che avete vissuto e siete stati considerati marito e moglie. {cc:132 sempre che risulti in modo non dubbio un conforme possesso di stato}
+> Cerca foto, partecipazioni, stato di famiglia, libretto e testimoni della cerimonia.
+? data e luogo delle nozze; prove della vita in comune; motivo della mancanza
+~ Il Comune non trova il nostro atto di matrimonio | Ci siamo sposati nel 1968 e non risulta da nessuna parte | L'archivio è bruciato e non possiamo dimostrare il matrimonio | Per la pensione di reversibilità mi chiedono un atto che non esiste | Come provo di essere sposata se mancano le carte? | I registri del paese sono andati persi nel terremoto | Il parroco non ha mai trasmesso l'atto al Comune | Mia madre risulta nubile ma era sposata con papà | Il certificato di nozze dei miei nonni non si trova
+
+@ ar_patti_coniugi_cambiare | famiglia | cambiare i patti economici fra marito e moglie
++ Serve un atto dal notaio con il consenso di tutti quelli che avevano firmato i patti, o dei loro eredi. {cc:163 non hanno effetto se l'atto pubblico non è stipulato col consenso di tutte le persone che sono state parti nelle convenzioni medesime}
++ I patti devono essere scritti in modo preciso: non basta richiamare una legge straniera o un'usanza. {cc:161 devono enunciare in modo concreto il contenuto dei patti}
+> Fai annotare la modifica accanto all'atto di matrimonio: così vale anche per i creditori.
+? patti attuali; chi li ha firmati; che cosa si vuole cambiare
+~ Vorremmo modificare la convenzione matrimoniale che abbiamo fatto dal notaio | Come cambiamo gli accordi patrimoniali firmati prima delle nozze? | Possiamo seguire le regole del paese di mia moglie per i nostri soldi? | Mio suocero aveva firmato la nostra convenzione, serve ancora lui? | Il patto fra coniugi si può correggere con una scrittura fra noi? | Vogliamo togliere una casa dagli accordi fatti dal notaio | Mio marito è morto dopo aver accettato la modifica dei patti | Quanto costa cambiare una convenzione matrimoniale? | I creditori devono sapere che abbiamo cambiato regime? | Nel nostro accordo c'è scritto solo «secondo gli usi del paese»
+
+@ ar_fondo_patrimoniale_fine | famiglia | fine del fondo patrimoniale
++ Il fondo finisce con l'annullamento o lo scioglimento del matrimonio. {cc:171 termina a seguito dell'annullamento o dello scioglimento o della cessazione degli effetti civili del matrimonio}
++ Se ci sono figli minorenni dura finché l'ultimo non è maggiorenne. {cc:171 il fondo dura fino al compimento della maggiore età dell'ultimo figlio}
++ Finché dura, i frutti servono ai bisogni della famiglia e i beni sono di tutti e due, se l'atto non dice altro. {cc:168 sono impiegati per i bisogni della famiglia} {cc:168 spetta ad entrambi i coniugi, salvo che sia diversamente stabilito nell'atto di costituzione}
+> La separazione da sola non lo fa finire: serve il divorzio.
+? figli minorenni; stato del matrimonio; beni nel fondo
+~ Ci siamo divorziati, che fine fa il fondo patrimoniale? | Il fondo patrimoniale finisce con la separazione? | Quando i figli crescono il fondo patrimoniale si scioglie? | Vogliamo sciogliere il fondo fatto dieci anni fa | La casa del fondo di chi è dopo il divorzio? | Abbiamo un figlio di otto anni e stiamo divorziando, il fondo resta? | Gli affitti della casa messa nel fondo a chi vanno? | Come si cancella un fondo patrimoniale? | Il giudice può dare ai figli una parte del fondo?
+
+@ ar_azienda_del_coniuge | famiglia | azienda di un coniuge e comunione dei beni
++ L'azienda aperta da uno solo dopo le nozze non è subito di tutti e due: entra nei conti solo per quello che c'è quando la comunione finisce. {cc:178 si considerano oggetto della comunione solo se sussistono al momento dello scioglimento di questa}
++ Vale anche per la crescita dell'azienda aperta prima del matrimonio. {cc:178 gli incrementi dell'impresa costituita anche precedentemente}
+> Se la gestite insieme le regole sono diverse: conta chi lavora e decide davvero.
+? data di apertura; chi la gestisce; data in cui finisce la comunione
+~ Mio marito ha aperto un'officina dopo le nozze, è anche mia? | Siamo in comunione e lei ha un negozio di parrucchiera, mi spetta metà? | L'impresa di mia moglie è cresciuta durante il matrimonio | Ci separiamo e lui ha una ditta individuale | Avevo già il bar prima di sposarmi, lei ha diritto a qualcosa? | Il furgone dell'attività di mio marito rientra nella comunione? | Ho lavorato gratis nella ditta di lui, alla separazione che cosa ho? | Quanto vale per me l'azienda del mio ex? | I macchinari comprati per la mia impresa sono di tutti e due? | Mia moglie vende l'attività prima di separarsi
+
+@ ar_coniuge_non_firma | famiglia | coniuge che non vuole firmare un atto necessario
++ Se serve la firma di tutti e due e uno rifiuta, l'altro può chiedere il permesso al giudice, quando l'atto è necessario per la famiglia o per l'azienda comune. {cc:181 l'altro coniuge può rivolgersi al giudice per ottenere l'autorizzazione}
++ Vale anche se l'altro è lontano o non può firmare. {cc:182 In caso di lontananza o di altro impedimento di uno dei coniugi}
+> Porta al giudice le prove che l'atto serve davvero: debiti, spese mediche, offerta di acquisto.
+? atto da firmare; perché è necessario; motivo del rifiuto
+~ Mia moglie non vuole firmare la vendita della casa e abbiamo i debiti | Mio marito è in coma e devo vendere il box di tutti e due | Lui si rifiuta di firmare il mutuo che ci serve | Siamo in comunione e lei blocca la vendita del terreno | Mio marito è all'estero e non risponde, posso firmare da sola? | Serve la firma di mia moglie ma è sparita | Il giudice può autorizzarmi al posto di mio marito? | Lei dice no alla vendita solo per farmi dispetto | Mia moglie è in carcere e dobbiamo vendere l'auto | Come faccio se il coniuge in comunione non firma dal notaio?
+
+@ ar_coniuge_amministra_male | famiglia | coniuge che gestisce male i beni comuni
++ Se uno dei due ha amministrato male, l'altro può chiedere al giudice di escluderlo dalla gestione. {cc:183 l'altro coniuge può chiedere al giudice di escluderlo dall'amministrazione}
++ Potrà tornare a gestire quando i motivi non ci sono più. {cc:183 può chiedere al giudice di esservi reintegrato}
+> L'esclusione non cambia la proprietà dei beni. Per fermare la comunione si chiede la separazione dei beni in tribunale.
+? beni in comune; errori di gestione; documenti e conti
+~ Lei affitta la casa comune a prezzi ridicoli | Voglio togliere a mio marito la gestione dei beni in comunione | Mia moglie firma contratti sbagliati per la nostra casa | Lui non paga le tasse dei beni comuni e arrivano cartelle | Posso far escludere il coniuge dalle decisioni sui beni? | Gestisce lui il negozio di entrambi e lo sta rovinando | Il giudice può lasciare a me sola l'amministrazione? | Ero stato escluso dalla gestione, come torno a decidere?
+
+@ ar_debiti_prima_nozze | famiglia | debiti fatti prima del matrimonio
++ I beni messi insieme con la comunione non rispondono, di regola, dei debiti fatti da uno prima delle nozze. {cc:187 non rispondono delle obbligazioni contratte da uno dei coniugi prima del matrimonio}
++ Lo stesso vale per i debiti arrivati con un'eredità o una donazione di uno solo. {cc:188 non rispondono delle obbligazioni da cui sono gravate le donazioni e le successioni}
++ I creditori possono però arrivare alla quota di chi ha il debito, se i suoi beni non bastano. {cc:189 fino al valore corrispondente alla quota del coniuge obbligato}
+> Tieni separati i conti e conserva le prove di chi ha comprato che cosa.
+? data del debito; regime dei beni; beni comuni
+~ Mio marito aveva dei debiti prima di sposarmi, pago anch'io? | Sto per sposare una persona piena di debiti | I creditori della mia futura moglie possono toccare i miei soldi? | Lui aveva un finanziamento da celibe e adesso pignorano la nostra casa | Ho ereditato debiti da mio padre, mia moglie rischia? | Se ci sposiamo in comunione i suoi vecchi debiti diventano miei? | Il mio fidanzato ha cartelle del Fisco, conviene la separazione dei beni? | Debiti di prima delle nozze e conto cointestato | Mia moglie ha un vecchio prestito non pagato di quando era single | La banca vuole la casa comune per un debito che lui aveva prima
+
+@ ar_riprendere_cose_personali | famiglia | riprendersi le proprie cose quando finisce la comunione
++ Ognuno riprende i mobili che aveva prima delle nozze o che ha avuto in eredità o in regalo. {cc:195 hanno diritto di prelevare i beni mobili che appartenevano ai coniugi stessi prima della comunione}
++ Senza prova contraria si pensa che i mobili siano di tutti e due. {cc:195 In mancanza di prova contraria si presume che i beni mobili facciano parte della comunione}
++ Se quelle cose non ci sono più si può chiedere il loro valore. {cc:196 possono ripeterne il valore provandone l'ammontare anche per notorietà}
+> Cerca scontrini, foto vecchie e testimoni che dimostrino di chi erano.
+? elenco delle cose; quando le hai avute; prove
+~ Il pianoforte era di mia nonna, lo posso riprendere dopo la separazione? | Lei ha venduto l'orologio che avevo prima di sposarmi | Come provo che il divano era mio prima delle nozze? | Mio marito dice che i quadri ereditati da me sono di tutti e due | Voglio indietro i gioielli di famiglia che ho portato nel matrimonio | La collezione che avevo da ragazzo è sparita durante la separazione | La moto l'avevo già prima del matrimonio | I mobili regalati da mia madre a me sola a chi vanno? | Lui ha buttato le cose che avevo prima di conoscerlo | Finisce la comunione, chi tiene i mobili portati da casa mia?
+
+@ ar_comunione_allargata | famiglia | mettere in comune anche altri beni fra marito e moglie
++ I coniugi possono cambiare la comunione con un atto del notaio, per esempio mettendoci anche beni di prima. {cc:210 modificare il regime della comunione legale dei beni}
++ Restano sempre fuori le cose strettamente personali, quelle per il lavoro e i risarcimenti. {cc:210 non possono essere compresi nella comunione convenzionale}
++ Non si possono cambiare le quote uguali e le regole di gestione. {cc:210 Non sono derogabili le norme della comunione legale}
+> Attenzione ai creditori: i beni che entrano rispondono anche dei tuoi debiti precedenti, nei limiti del loro valore.
+? beni da mettere in comune; debiti di ciascuno; regime attuale
+~ Vorrei mettere in comunione anche la casa che avevo prima delle nozze | Comunione convenzionale, che cosa significa? | Possiamo decidere che lei abbia il settanta per cento? | Voglio che mia moglie diventi comproprietaria di tutto quello che ho | Si può far entrare nella comunione un'eredità? | Come faccio a mettere in comune con mio marito il terreno di famiglia? | Che beni non possono mai entrare nella comunione dei beni? | Il risarcimento del mio incidente può diventare di entrambi? | Vogliamo una comunione più ampia di quella normale | Dal notaio possiamo aggiungere beni alla comunione?
+
+@ ar_gestisce_beni_coniuge | famiglia | coniuge che gestisce i beni personali dell'altro
++ Ciascuno gestisce i beni che sono solo suoi. {cc:217 Ciascun coniuge ha il godimento e l'amministrazione dei beni di cui è titolare esclusivo}
++ Se hai dato la procura con l'obbligo di rendere conto, l'altro risponde come chi ha un incarico. {cc:217 egli è tenuto verso l'altro coniuge secondo le regole del mandato}
++ Chi usa i beni dell'altro ha gli obblighi di un usufruttuario: deve averne cura. {cc:218 è soggetto a tutte le obbligazioni dell'usufruttuario}
+> Se non sei d'accordo con la sua gestione dillo per iscritto e revoca la procura.
+? beni gestiti; procura; somme incassate
+~ Mio marito incassa gli affitti della casa che è solo mia | Mia moglie amministra il mio appartamento e non mi dice niente | Siamo in separazione dei beni e lui usa la mia casa al mare | Ho dato la procura a mio marito per i miei terreni, deve dirmi i conti? | Lei ha affittato il mio garage senza chiedermelo | Mio marito si comporta da padrone con i miei beni personali | Per anni ho curato i terreni di mia moglie, mi spetta qualcosa? | Voglio sapere quanto ha guadagnato lui con il mio negozio | Mia moglie vive nella mia casa e la sta rovinando | Come tolgo a mio marito la gestione delle mie cose?
+
+@ ar_nato_dopo_separazione | famiglia | figlio nato dopo la separazione o il divorzio
++ Il figlio nato entro trecento giorni dalla fine del matrimonio si considera del marito. {cc:232 quando non sono ancora trascorsi trecento giorni}
++ La regola non vale più dopo trecento giorni dalla separazione. {cc:232 La presunzione non opera decorsi trecento giorni dalla pronuncia di separazione giudiziale}
++ Dopo i trecento giorni si può comunque provare che è stato concepito durante il matrimonio. {cc:234 nato dopo i trecento giorni}
+> Conta la data esatta della separazione e quella della nascita. La prova del DNA decide i dubbi.
+? data della separazione; data di nascita; chi si pensa sia il padre
+~ Sono separata da cinque mesi e aspetto un bambino da un altro uomo | Mia figlia è nata sei mesi dopo il divorzio, di chi risulta? | Il mio ex marito risulta padre del bimbo del mio compagno | Quanti giorni dopo la separazione il figlio è ancora del marito? | Ho partorito un anno dopo la separazione | L'ospedale vuole scrivere il cognome del mio ex | Trecento giorni e paternità | Il bambino è nato dopo l'annullamento del matrimonio
+
+@ ar_scambiato_alla_nascita | famiglia | bambino scambiato in ospedale o atto di nascita non vero
++ Se c'è stato uno scambio di neonati o una nascita inventata, il figlio può chiedere di risultare figlio dei veri genitori, senza limiti di tempo. {cc:239 si tratti di supposizione di parto o di sostituzione di neonato} {cc:249 L'azione è imprescrittibile}
++ Anche i genitori scritti nell'atto e chi ha un interesse possono contestare. {cc:248 spetta a chi dall'atto di nascita del figlio risulti suo genitore e a chiunque vi abbia interesse}
+> La prova principale è il test del DNA. Chiedi all'ospedale i registri dei parti di quel giorno.
+? data e ospedale; test del DNA; atto di nascita
+~ Ho scoperto che mia figlia è stata scambiata in ospedale | Il DNA dice che nessuno dei due è mio genitore | I miei genitori mi hanno registrato come loro ma ero figlio di un'altra | Due neonate scambiate trent'anni fa | Sull'atto di nascita c'è una madre che non mi ha partorito | Voglio sapere chi sono i miei veri genitori, all'anagrafe hanno mentito | Posso ancora correggere la mia nascita a sessant'anni? | Mia zia mi ha cresciuto facendosi passare per mia madre in Comune | Risulto figlio di ignoti ma i miei erano sposati | L'ospedale ha confuso i braccialetti dei bambini
+
+@ ar_riconoscimento_ritirare | famiglia | ripensarci dopo avere riconosciuto un figlio
++ Il riconoscimento non si ritira: vale per sempre, anche se era scritto in un testamento poi annullato. {cc:256 Il riconoscimento è irrevocabile}
++ Non si possono mettere limiti o condizioni. {cc:257 È nulla ogni clausola diretta a limitare gli effetti del riconoscimento}
++ Chi lo ha fatto perché minacciato può impugnarlo entro un anno da quando la minaccia è finita. {cc:265 entro un anno dal giorno in cui la violenza è cessata}
+> Se invece il figlio non è tuo si può contestare la verità del riconoscimento: i tempi sono brevi.
+? data del riconoscimento; motivo del ripensamento; test del DNA
+~ Ho riconosciuto un bambino e adesso vorrei tornare indietro | L'ho riconosciuto solo perché suo padre mi minacciava | Ho riconosciuto la bimba ma senza volerle lasciare niente | Il nonno aveva riconosciuto un figlio nel testamento e poi lo ha cambiato | Ho firmato in Comune come padre e me ne sono pentito | Riconoscere un figlio con la condizione di non mantenerlo | Mi hanno costretto a dichiararmi padre | Ho dichiarato in Comune che ero il padre e ora ci ripenso | Il riconoscimento fatto dal notaio si può ritirare?
+
+@ ar_presunto_padre_morto | famiglia | far riconoscere la paternità di un uomo morto
++ La causa si fa contro gli eredi; se non ci sono, contro un curatore nominato dal giudice. {cc:276 nei confronti del presunto genitore o, in sua mancanza, nei confronti dei suoi eredi} {cc:276 nei confronti di un curatore nominato dal giudice}
++ La sentenza ha gli stessi effetti di un riconoscimento: anche per l'eredità. {cc:277 produce gli effetti del riconoscimento}
+> La prova si può fare con il DNA dei parenti. Agisci presto se l'eredità è già stata divisa.
+? data della morte; eredi conosciuti; prove del legame
+~ Voglio dimostrare che ero figlio di un uomo ormai defunto | Si può fare il DNA su una persona morta per la paternità? | Chi cito in giudizio se il presunto padre non c'è più? | Mia madre mi ha detto chi era mio padre dopo il suo funerale | Non ha eredi, contro chi chiedo la paternità? | Riesumazione per la prova di paternità | Quell'uomo è sepolto da un anno e voglio la prova che ero suo figlio | La causa per la paternità si fa contro i fratellastri? | Il presunto padre di mia figlia è deceduto in un incidente
+
+@ ar_mantenuto_senza_riconoscimento | famiglia | mantenimento quando la paternità non si può dichiarare
++ Se non si può chiedere al giudice di dichiarare chi è il genitore, il figlio può comunque chiedere il mantenimento e l'istruzione. {cc:279 può agire per ottenere il mantenimento, l'istruzione}
+> È un caso raro: prima va verificato se la causa di paternità è davvero impossibile.
+? motivo per cui la causa non si può fare; età del figlio; prove del legame
+~ Non posso fare la causa di paternità ma voglio che paghi per me | Sono nato da due parenti stretti e nessuno mi mantiene | Mio padre biologico deve mantenermi anche se non risulta? | Ho già un padre sui documenti ma il vero padre è un altro, mi deve aiutare? | Il figlio non riconoscibile ha diritto agli studi pagati? | Azione per il mantenimento senza riconoscimento | Il genitore vero non si può dichiarare, che diritti ha il ragazzo? | Chiedere gli alimenti al genitore biologico non riconosciuto | Il giudice non ammette la paternità ma il bimbo va mantenuto
+
+@ ar_riconoscere_figlio_morto | famiglia | riconoscere un figlio già morto
++ Si può riconoscere un figlio che è morto, ma solo a favore dei suoi discendenti. {cc:255 Può anche aver luogo il riconoscimento del figlio premorto, in favore dei suoi discendenti}
++ Il riconoscimento vale per chi lo fa e per i suoi parenti. {cc:258 produce effetti riguardo al genitore da cui fu fatto e riguardo ai parenti di esso}
+> Serve soprattutto ai nipoti, che così entrano nella famiglia e nell'eredità.
+? figli del defunto; atto di nascita; motivo della richiesta
+~ Mio figlio è morto e non lo avevo mai riconosciuto, posso farlo ora? | Voglio che i figli di mio figlio morto diventino miei nipoti anche per legge | Il nonno può riconoscere papà che è già morto? | Riconoscimento di un figlio premorto | Il mio bambino è morto a tre anni, posso dargli il mio cognome? | Sono nipote di un uomo che vuole riconoscere mia madre defunta | Se riconosce papà ora che è morto, io eredito dal nonno? | Ho saputo di avere avuto un figlio quando era già scomparso | Si può riconoscere un figlio dopo la sua morte?
+
+@ ar_adottare_consensi | famiglia | consensi per adottare un maggiorenne
++ Servono anche l'accordo dei genitori della persona da adottare e quello dei coniugi di tutti e due. {cc:297 è necessario l'assenso dei genitori dello adottando e l'assenso del coniuge dell'adottante e dello adottando}
++ Se qualcuno dice no senza un buon motivo il tribunale può decidere lo stesso. {cc:297 può, ove ritenga il rifiuto ingiustificato o contrario all'interesse dell'adottando, pronunziare ugualmente l'adozione}
++ Fino al decreto si può cambiare idea. {cc:298 tanto l'adottante quanto l'adottando possono revocare il loro consenso}
+> Una persona può essere adottata da due persone solo se sono marito e moglie.
+? chi deve dare l'accordo; chi si oppone; età
+~ I genitori del ragazzo di trent'anni che voglio adottare dicono no | Serve il permesso di mio marito per essere adottata da mia zia? | Posso cambiare idea sull'adozione di un adulto prima della sentenza? | Mio zio vuole adottarmi, i miei devono firmare? | L'altra figlia si oppone all'adozione di un adulto | Due amici possono adottare insieme la stessa persona maggiorenne? | L'adottante è morto prima del decreto, che succede? | Il tribunale può decidere se il coniuge nega l'assenso all'adozione? | Chi deve essere d'accordo per l'adozione di un maggiorenne?

@@ -257,6 +257,8 @@ def _model_error_notice(kind: str, timeout_s: int, *, has_content: bool) -> str:
 
 
 def _deterministic_runtime_fallback(request, context, evidence, workflow, metadata: dict[str, Any]):
+    from lex.harness import in_chiamata
+
     from .deterministic_provider import DeterministicProvider
 
     draft = DeterministicProvider().generate(request, context, evidence, workflow or "chat")
@@ -265,6 +267,8 @@ def _deterministic_runtime_fallback(request, context, evidence, workflow, metada
     timeout_s = int(metadata.get("timeout_s") or lex_generation_settings().timeout_s)
     notice = _model_error_notice(kind, timeout_s, has_content=bool(deterministic_text))
     draft.text = f"{notice}\n\n{deterministic_text}" if deterministic_text else notice
+    if kind == "timeout" and in_chiamata.in_corso():
+        draft.text = notice = in_chiamata.TROPPO_TEMPO
     draft.metadata = {
         **dict(getattr(draft, "metadata", {}) or {}),
         **metadata,

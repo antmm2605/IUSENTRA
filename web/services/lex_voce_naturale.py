@@ -92,6 +92,8 @@ def date_parlate(testo: str, rif: date | None = None) -> str:
     testo = re.sub(r"\balle (\d{1,2}):(\d{2})\b", lambda m: "alle " + _ora(m[1], m[2]), testo)
     # La risposta scritta può già portare il giorno («lunedì 12/10/2026»): a voce si dice una volta sola.
     testo = re.sub(r"\b(lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica) \1\b", r"\1", testo)
+    # «Periodo: domani, 28/12/2026» a voce diventava «domani, domani» (telefonata del 27/12/2026).
+    testo = re.sub(r"\b(oggi|domani|ieri|dopodomani), \1\b", r"\1", testo)
     # A voce si dice «è mercoledì 23 dicembre», non «è il mercoledì 23 dicembre».
     # L'articolo resta quando la data non c'è («lo stesso vale per il sabato»).
     return re.sub(r"\bil (oggi|domani|ieri|dopodomani|(?:lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica)(?= (?:\d|primo)))\b",
@@ -629,6 +631,22 @@ def _righe_come_frasi(testo: str) -> str:
     return " ".join(righe)
 
 
+# Resoconto tecnico dell'agenda scritto da Lex AI: a voce si dicono i numeri, senza intestazioni (27/12/2026).
+_AGENDA_DI_LEX = re.compile(r"Periodo: ([^\n]{1,120})\.\s{1,3}Scadenze consultabili: (\d{1,4}) \(([^)\n]{0,60})\)\.\s{1,3}"
+                            r"Impegni agenda consultabili: (\d{1,4})\.")
+
+
+def _agenda_di_lex(m: re.Match, rif: date | None) -> str:
+    una, piu = (("scadenza già passata e ancora aperta", "scadenze già passate e ancora aperte") if "già scaduti" in m[3]
+                else ("scadenza aperta", "scadenze aperte"))
+    scadenze, impegni = int(m[2]), int(m[4])
+    quando = _quando(date_parlate(m[1], rif))
+    if not scadenze and not impegni:
+        return f"{quando} non ha {piu} né appuntamenti in agenda."
+    detto = f"ha {_quanti(scadenze, una, piu)}" if scadenze else f"non ha {piu}"
+    return f"{quando} {detto} e {'ha ' + _quanti(impegni, 'appuntamento', 'appuntamenti') if impegni else 'non ha appuntamenti'} in agenda."
+
+
 def lex_parlato(risposta: str, rif: date | None = None, massimo: int = 420, domanda: str = "",
                 resto: list[str] | None = None) -> str:
     """Parte discorsiva di una risposta di Lex AI, breve e con le date dette a voce.
@@ -646,6 +664,7 @@ def lex_parlato(risposta: str, rif: date | None = None, massimo: int = 420, doma
     tecnica = bool(sezione)
     if sezione:
         testo = testo[:sezione.start()]
+    testo = _AGENDA_DI_LEX.sub(lambda m: _agenda_di_lex(m, rif), testo)
     testo = _INTESTAZIONI.sub("", testo)
     testo = _SEZIONE.sub("", testo)
     # Note di metodo e di provenienza: restano scritte, al telefono non si dicono.

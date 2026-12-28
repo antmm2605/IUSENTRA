@@ -100,6 +100,15 @@ def test_il_giudice_sposta_la_decisione():
     assert esito.regola == "vj_treno_ritardo" and esito.certezza > 0.6 and esito.due_letture
 
 
+def test_a_parita_di_lettura_vince_l_argomento_piu_comune():
+    from lex.harness import argomenti
+
+    nomi, partenza = decisione._modello()[1], decisione._partenza()
+    precisi = {r for _, r in argomenti.racconti()}
+    assert {bool(p < 0) for r, p in zip(nomi, partenza, strict=True) if r in precisi} == {True}
+    assert {float(p) for r, p in zip(nomi, partenza, strict=True) if r not in precisi} == {0.0}
+
+
 def test_conta_la_somiglianza_con_la_storia_piu_vicina():
     """Una frase uguale a una storia di studio dà a quell'argomento la somiglianza più alta (27/12/2026): su 539 frasi mai
     viste il primo posto giusto passa dall'87,6% all'89,4%."""

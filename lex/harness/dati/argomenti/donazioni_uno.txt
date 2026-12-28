@@ -1,0 +1,184 @@
+# Donazioni e conti fra eredi: articoli del codice civile ancora senza una risposta propria (27/12/2026)
+@ ar_dono_al_nipote_conteggio | successioni | regali fatti ai nipoti o alla nuora e conti dell'eredità
++ Quello che i nonni hanno donato ai tuoi figli o al tuo coniuge non si conta nella tua parte di eredità. {cc:739 L'erede non è tenuto a conferire le donazioni fatte ai suoi discendenti o al coniuge}
++ Se il dono era per te e il tuo coniuge insieme, si conta solo la tua metà. {cc:739 la sola porzione a questo donata è soggetta a collazione}
+> Il dono può comunque essere ridotto se toglie la legittima a qualcuno.
+? chi ha ricevuto il dono; atto; valore
+~ Papà ha regalato la casa a mia nuora, mio fratello vuole contarla | I nonni hanno dato cinquantamila euro ai miei figli, li devo mettere in conto? | Il terreno era stato donato a mio marito da mio padre | Mia sorella dice che i regali ai suoi bambini non contano | La casa era un dono a me e a mia moglie insieme | La mamma ha favorito i nipoti di un solo figlio | Si calcola nell'eredità la donazione fatta alla moglie del figlio? | Mio fratello ha fatto intestare tutto ai suoi ragazzi per non dividerlo | Il regalo di laurea al nipote entra nella divisione? | Il nonno ha comprato l'auto a mio figlio, se ne parla fra eredi?
+
+@ ar_nipote_conta_dono_del_padre | successioni | nipote che eredita al posto del padre e doni ricevuti dal padre
++ Se erediti al posto di tuo padre o di tua madre, devi contare anche quello che il nonno aveva donato a loro. {cc:740 deve conferire ciò che è stato donato all'ascendente}
++ Vale anche se hai rinunciato all'eredità del genitore. {cc:740 anche nel caso in cui abbia rinunziato all'eredità di questo}
+> Chiedi agli zii l'atto della donazione e il valore alla data della morte del nonno.
+? dono fatto al genitore; data; valore
+~ Eredito dal nonno al posto di papà morto, gli zii vogliono contare la casa che aveva avuto lui | Mio padre aveva ricevuto un terreno dal nonno e adesso tocca a me | Non ho preso niente da papà ma mi contano il suo regalo | Ho rinunciato all'eredità di mamma, devo contare i suoi doni? | Lo zio dice che la mia parte è già stata data a mio padre | Rappresentazione e collazione dei doni al genitore | Sono nipote ed erede, mio padre aveva avuto dei soldi in vita | La nonna aveva aiutato mia madre a comprare casa | I cugini dicono che abbiamo già avuto tutto tramite papà | Rispondo io delle donazioni fatte a mio padre dal nonno?
+
+@ ar_dono_perso_senza_colpa | successioni | dono andato distrutto e conti dell'eredità
++ Se la cosa ricevuta in dono è andata persa senza colpa tua, non si conta nella divisione. {cc:744 Non è soggetta a collazione la cosa perita per causa non imputabile al donatario}
++ Se è rovinata per colpa tua se ne tiene conto. {cc:748 è obbligato per i deterioramenti che, per sua colpa, hanno diminuito il valore dell'immobile}
+> Prepara le prove dell'evento: verbali, perizia, assicurazione.
+? cosa donata; che cosa è successo; indennizzo avuto
+~ La casa che papà mi aveva donato è crollata col terremoto | L'auto regalata mi è stata rubata, devo contarla nell'eredità? | Il negozio avuto in dono è bruciato | La barca che mi aveva dato il nonno è affondata in una tempesta | L'alluvione ha distrutto il capannone donato | I miei fratelli vogliono contare una casa che non esiste più | Il cavallo che mi ha regalato mamma è morto | Il dono è andato perso senza che io c'entrassi | Ho ricevuto un quadro in dono e me l'hanno rubato | La donazione è perita, si fa la collazione?
+
+@ ar_migliorie_casa_donata | successioni | lavori fatti nella casa ricevuta in dono
++ Quando si fanno i conti con gli altri eredi, ti viene riconosciuto il valore dei miglioramenti che hai fatto. {cc:748 si deve dedurre a favore del donatario il valore delle migliorie apportate al fondo}
++ Contano anche le spese straordinarie per conservarla. {cc:748 le spese straordinarie da lui sostenute per la conservazione della cosa}
++ Vale anche se la casa è già stata venduta e i lavori li ha fatti chi l'ha comprata. {cc:749 i miglioramenti e i deterioramenti fatti dall'acquirente devono essere computati}
+> Cerca fatture, permessi e foto di com'era prima.
+? lavori e spese; date; valore attuale
+~ Ho ristrutturato la casa che mi aveva donato papà, i fratelli contano il valore nuovo | Mi hanno donato un rudere e io l'ho rifatto | Ho speso sessantamila euro per il tetto della casa ricevuta in dono | La casa donata vale di più grazie ai miei lavori | Mia sorella vuole metà del valore di oggi ma l'ho sistemata io | Le migliorie si tolgono dal conto della donazione? | Ho perso le fatture dei lavori sulla casa avuta dai miei | Ho aggiunto un piano alla casa che mi avevano donato | Il fratello ha lasciato rovinare la casa ricevuta | Chi ha comprato la casa donata l'ha migliorata, conta?
+
+@ ar_soldi_donati_conteggio | successioni | soldi e mobili ricevuti in dono e divisione dell'eredità
++ I soldi donati si contano prendendo meno denaro dall'eredità. {cc:751 prendendo una minore quantità del danaro che si trova nell'eredità}
++ Per gioielli, auto e mobili conta il valore alla data della morte. {cc:750 sulla base del valore che essi avevano al tempo dell'aperta successione}
++ Interessi e rendite si contano solo dalla morte in poi. {cc:745 non sono dovuti che dal giorno in cui si è aperta la successione}
+> Metti in fila i bonifici ricevuti da ciascuno: è il modo più veloce per mettersi d'accordo.
+? somme e date; beni ricevuti; che cosa c'è nell'eredità
+~ Papà mi aveva dato trentamila euro nel 2005, quanto conto oggi? | Mio fratello ha ricevuto i soldi per l'azienda, come si calcolano? | La moto donata vale quanto costava o quanto vale adesso? | I soldi ricevuti in dono vanno rivalutati? | Sul denaro regalato devo pagare gli interessi agli altri eredi? | I gioielli che ho avuto dalla mamma si contano nella divisione? | Mia sorella ha avuto l'anticipo per la casa dai genitori | Se nel conto non ci sono abbastanza soldi come si pareggia? | Ho ricevuto un'auto nuova dieci anni fa | Le azioni donate a quale prezzo si contano?
+
+@ ar_soci_con_genitore | successioni | società fra genitore e un solo figlio e gli altri eredi
++ Quello che il figlio ha guadagnato con una società vera fatta con il genitore non si conta nell'eredità, se le condizioni sono in un atto con data certa. {cc:743 Non è dovuta collazione di ciò che si è conseguito per effetto di società contratta senza frode}
+> Se la società era solo un modo per regalargli l'azienda, gli altri figli possono contestarlo.
+? atto della società; quote; lavoro svolto dal figlio
+~ Mio fratello era socio di papà e adesso ha tutto lui | Il padre ha fatto una società con il figlio maggiore | Gli utili presi dal figlio socio si dividono con noi? | La ditta era di papà e di mia sorella, che cosa entra nell'eredità? | Ha dato le quote a mio fratello a un prezzo ridicolo | Lavoravo in società con mamma, i miei fratelli vogliono una parte | La società col genitore era finta | Quanto preso dalla snc con papà va contato? | Il figlio socio si è arricchito alle spalle nostre | Azienda di famiglia con un solo figlio dentro
+
+@ ar_vendere_per_debiti_eredita | successioni | vendere un bene dell'eredità per pagare i debiti
++ Se gli eredi che hanno più della metà sono d'accordo, si possono vendere i mobili e, se serve, gli immobili che creano meno danno. {cc:719 Se i coeredi aventi diritto a più della metà dell'asse concordano nella necessità della vendita per il pagamento dei debiti}
++ Se siete tutti d'accordo potete vendere fra voi, senza asta, se creditori e legatari non si oppongono. {cc:719 Quando concorre il consenso di tutte le parti, la vendita può seguire tra i soli condividenti}
++ Se non vi accordate sulle condizioni della vendita di una casa decide il giudice. {cc:721 sono stabiliti dall'autorità giudiziaria}
+> Fate l'elenco dei debiti con le scadenze prima di scegliere che cosa vendere.
+? debiti; beni; quote di chi è d'accordo
+~ L'eredità ha dei debiti e tre fratelli su quattro vogliono vendere | Per pagare il mutuo di papà dobbiamo vendere il garage | Uno degli eredi blocca la vendita ma ci sono i creditori | Serve l'asta per vendere un bene ereditato e saldare i debiti? | Ho due terzi dell'eredità, posso far vendere il terreno per i debiti? | Che cosa si vende prima per pagare i debiti ereditari? | Non siamo d'accordo sul prezzo della casa da vendere per i debiti | Vendere i mobili della mamma per pagare il funerale e le bollette
+
+@ ar_documenti_dopo_divisione | successioni | documenti e rogiti dopo la divisione dell'eredità
++ Ciascuno ha diritto ai documenti dei beni che ha ricevuto. {cc:736 si devono rimettere a ciascuno dei condividenti i documenti relativi ai beni e diritti particolarmente loro assegnati}
++ Se il bene è stato diviso, li tiene chi ha la parte più grande e deve mostrarli agli altri. {cc:736 rimangono a quello che ne ha la parte maggiore, con l'obbligo di comunicarli agli altri}
+> Chiedi copia per iscritto: rogiti e visure si trovano anche dal notaio e in catasto.
+? documenti che mancano; chi li tiene; divisione fatta
+~ Mio fratello non mi dà il rogito della casa che è toccata a me | Dopo la divisione chi tiene le carte di papà? | Mi servono le planimetrie e le ha mia sorella | La cugina ha i documenti del terreno che abbiamo diviso | Non riesco a vendere perché mancano le carte in mano a mio fratello | Chi conserva i documenti comuni dell'eredità? | Le foto e le lettere di famiglia a chi vanno? | Lo zio non mostra i contratti di affitto dei beni divisi | Ho diritto a vedere l'atto originale? | Dopo la divisione il fratello si è tenuto tutti i fascicoli
+
+@ ar_dono_per_ringraziare | donazioni | regalo fatto per ringraziare
++ Un regalo importante fatto per riconoscenza è una donazione: di regola serve il notaio. {cc:770 È donazione anche la liberalità fatta per riconoscenza o in considerazione dei meriti del donatario} {cc:782 La donazione deve essere fatta per atto pubblico, sotto pena di nullità}
++ Non lo è il pensiero che si usa fare per un servizio ricevuto, come una mancia o un regalo adeguato. {cc:770 Non costituisce donazione la liberalità che si suole fare in occasione di servizi resi o comunque in conformità agli usi}
+> Conta quanto vale il regalo rispetto ai mezzi di chi lo fa.
+? valore; motivo; come è stato dato
+~ Ho regalato un orologio d'oro al medico che mi ha salvato | La nonna ha dato ventimila euro all'infermiera per ringraziarla | Posso regalare l'auto a chi mi ha aiutato tutta la vita? | Gli eredi vogliono indietro il regalo che mi aveva fatto l'anziano che assistevo | Una mancia molto alta è una donazione? | Ho ricevuto una casa in segno di gratitudine | Donazione rimuneratoria, che cosa vuol dire? | Il mio capo mi ha dato un assegno per i miei meriti | Per ringraziare la vicina le ho intestato il box | Ha premiato il suo autista con una somma enorme
+
+@ ar_donare_cose_future | donazioni | donare quello che non si ha ancora
++ Si possono donare solo le cose che si hanno adesso: la donazione di quelle future è nulla. {cc:771 La donazione non può comprendere che i beni presenti del donante} {cc:771 Se comprende beni futuri, è nulla rispetto a questi}
++ Fanno eccezione i frutti ancora da raccogliere. {cc:771 salvo che si tratti di frutti non ancora separati}
+> Se aspetti un'eredità o una casa, la donazione si fa quando diventa tua.
+? bene promesso; quando arriverà; scritti fatti
+~ Mi ha donato la vincita se un giorno vince alla lotteria | Donare l'appartamento che comprerò l'anno prossimo | Ho firmato che regalo a mia sorella tutto quello che avrò | Posso regalare il raccolto di quest'anno prima della mietitura? | Mio zio mi ha donato una casa che non era ancora sua | Regalare la liquidazione che prenderò alla pensione | Donazione di beni futuri, è valida? | Ha promesso in dono la barca che stava facendo costruire | Mi dona i guadagni futuri della sua azienda
+
+@ ar_dono_a_rate | donazioni | somma donata ogni mese
++ Chi si è impegnato a donarti una somma ogni mese la deve fino alla sua morte: gli eredi non devono continuare, se l'atto non lo dice. {cc:772 si estingue alla morte del donante, salvo che risulti dall'atto una diversa volontà}
+> L'impegno vale solo se è stato preso con un atto del notaio.
+? atto; importo; data dell'ultimo versamento
+~ Lo zio si era impegnato a darmi trecento euro al mese ed è morto | Mio nonno mi pagava l'università con una somma fissa, gli eredi devono continuare? | Donazione di una rendita e morte di chi la paga | Mia madrina mi versa un mensile in regalo, può smettere? | Dopo la morte della nonna i soldi mensili sono finiti | Aveva firmato dal notaio di aiutarmi ogni mese | La vedova non vuole più darmi quello che mi dava lui | Un regalo periodico passa agli eredi di chi lo fa? | Ricevo ogni anno una somma in dono da un amico anziano | Mi doveva mille euro l'anno per regalo
+
+@ ar_dono_a_piu_persone | donazioni | donazione a più persone insieme
++ Se l'atto non dice altro, la donazione a più persone è in parti uguali. {cc:773 s'intende fatta per parti uguali, salvo che dall'atto risulti una diversa volontà}
++ Chi dona può scrivere che la parte di chi rifiuta va agli altri. {cc:773 la sua parte si accresca agli altri}
+> Se vuoi quote diverse, scrivile nell'atto.
+? persone; quote; testo dell'atto
+~ La zia ha donato la casa a noi tre fratelli, quanto a testa? | Uno dei due non vuole accettare la donazione, la sua parte? | I nonni hanno donato il terreno a quattro nipoti | Donazione a marito e moglie insieme, metà per uno? | Voglio donare la casa a due figli ma non in parti uguali | Mio cugino non firma la donazione fatta a tutti e due | La casa ci è stata donata senza dire le quote | Un regalo di diecimila euro a me e a mia sorella | Se uno rinuncia al dono prendo tutto io? | Dono congiunto, come si divide?
+
+@ ar_donato_senza_capire | donazioni | donazione fatta da chi non capiva
++ Se chi ha donato in quel momento non era in grado di capire, la donazione si può annullare: lo chiede lui o i suoi eredi. {cc:775 incapace d'intendere o di volere al momento in cui la donazione è stata fatta} {cc:775 può essere annullata su istanza del donante, dei suoi eredi o aventi causa}
++ Ci sono cinque anni dal giorno della donazione. {cc:775 L'azione si prescrive in cinque anni dal giorno in cui la donazione è stata fatta}
+> Servono cartelle cliniche e testimoni di quel periodo. Attenzione: il tempo parte dal dono, non dalla scoperta.
+? data della donazione; malattia; chi ha ricevuto
+~ Papà aveva la demenza quando ha donato la casa a mio fratello | La nonna ricoverata ha regalato tutto alla vicina | Ho donato dei soldi durante una crisi di nervi | Mia zia non riconosceva nessuno e ha firmato una donazione | Sei anni fa mamma ha donato la casa ma era già malata | Come provo che non era lucido quando ha donato? | Il notaio non si è accorto che lo zio non capiva | Voglio annullare la donazione fatta da mio padre dopo l'ictus | Era sotto morfina e ha donato l'appartamento | Quanto tempo ho per annullare la donazione di un malato?
+
+@ ar_minorenne_dona | donazioni | donazione fatta da un minorenne o per suo conto
++ Un minorenne non può fare donazioni. {cc:774 Non possono fare donazione coloro che non hanno la piena capacità di disporre dei propri beni}
++ Nemmeno il genitore o il tutore possono donare i beni della persona che rappresentano. {cc:777 non possono fare donazioni per la persona incapace da essi rappresentata}
+> I piccoli regali di tutti i giorni restano possibili.
+? età; che cosa è stato donato; a chi
+~ Mio figlio di quindici anni ha regalato il motorino a un amico | Il tutore ha donato la casa dello zio interdetto | Mio marito ha regalato i soldi di nostro figlio a suo fratello | Mia figlia minorenne ha dato i suoi risparmi al fidanzato | Posso donare a nome di mia madre interdetta? | Un ragazzo di sedici anni può donare la chitarra di valore? | La madre ha regalato i gioielli lasciati alla bambina | Donazione firmata da un diciassettenne | L'amministratore ha fatto beneficenza con i soldi dell'assistito
+
+@ ar_delega_a_donare | donazioni | incaricare un altro di donare per me
++ Non puoi dare una procura che lasci a un altro la scelta di chi riceve o di che cosa donare: è nulla. {cc:778 È nullo il mandato con cui si attribuisce ad altri la facoltà di designare la persona del donatario o di determinare l'oggetto della donazione}
++ Puoi indicare tu più persone o più cose e lasciare scegliere fra quelle. {cc:778 a favore di persona che un terzo sceglierà tra più persone designate dal donante}
+> La procura per donare va fatta dal notaio, con nome e bene scritti.
+? testo della procura; chi riceve; bene
+~ Mia sorella con la procura ha regalato la mia casa | La procura generale permette di fare donazioni? | Sono all'estero, può donare un amico al posto mio? | Con la delega ha donato i miei soldi alla sua famiglia | Posso incaricare qualcuno di decidere quale quadro regalare? | Mio marito con la procura ha intestato la casa a sé stesso come dono | Procura a donare, come si scrive? | Lascio scegliere al parroco a quale famiglia donare | Il procuratore può regalare i beni di chi gli ha dato la procura?
+
+@ ar_dono_al_tutore | donazioni | donazione al proprio tutore
++ La donazione a chi ti ha fatto da tutore è nulla se fatta prima che i suoi conti siano approvati. {cc:779 se fatta prima che sia stato approvato il conto}
++ Regole simili valgono per l'amministratore di sostegno. {cc:411 si applicano altresì, in quanto compatibili, le disposizioni degli articoli 596, 599 e 779}
+> Se l'amministratore è un parente stretto o il convivente ci sono eccezioni: guarda il legame.
+? incarico; data del dono; conti approvati
+~ Mio zio ha donato la casa al suo tutore | L'amministratore di sostegno si è fatto regalare un'auto | Vorrei fare un dono a chi mi ha seguito come tutrice | Appena finita la tutela gli ha donato dei soldi | L'avvocato tutore ha ricevuto un quadro dal suo assistito | La donazione al tutore è valida? | Il ragazzo diventato maggiorenne ha donato la casa a chi era suo tutore | L'ex tutore ha avuto un terreno in regalo prima di chiudere i conti | È vietato fare regali all'amministratore di sostegno? | La zia assistita ha donato gioielli all'amministratrice
+
+@ ar_dono_fra_coniugi | donazioni | donazione fra marito e moglie
++ Marito e moglie possono farsi donazioni: il vecchio divieto è stato cancellato dalla Corte costituzionale nel 1973. {cc:781 I coniugi non possono, durante il matrimonio, farsi l'uno all'altro alcuna liberalità}
++ Per una casa o per somme importanti serve l'atto del notaio. {cc:782 La donazione deve essere fatta per atto pubblico, sotto pena di nullità}
+> Alla morte la donazione può contare nei calcoli con i figli, e i creditori possono contestarla.
+? bene; atto; regime dei beni; debiti
+~ Posso donare metà casa a mia moglie? | Mio marito mi ha regalato l'appartamento, è valido? | Ho sentito che fra coniugi non si possono fare donazioni | Ho pagato io la casa intestata a mia moglie, è un regalo? | Ci separiamo, può riprendersi quello che mi ha donato? | Donare le mie quote a mio marito | Mia moglie mi ha dato centomila euro, servono carte? | Intestare tutto alla moglie con una donazione | I figli di primo letto contestano la donazione che mi ha fatto mio marito | Regalo di valore fra marito e moglie durante il matrimonio
+
+@ ar_dono_a_chi_non_e_nato | donazioni | donare a un bambino non ancora nato
++ Puoi donare a un bambino già concepito, o ai figli futuri di una persona che oggi è viva. {cc:784 La donazione può essere fatta anche a favore di chi è soltanto concepito, ovvero a favore dei figli di una determinata persona vivente}
++ Fino alla nascita i beni li amministra chi dona, se non decide diversamente. {cc:784 l'amministrazione dei beni donati spetta al donante o ai suoi eredi}
+> Prevedi nell'atto che cosa succede se il bambino non nasce.
+? bene; chi sono i genitori; atto
+~ Mia figlia è incinta e voglio donare una casa al nipotino | Posso donare ai figli che mio figlio avrà? | Donazione a un nascituro, come si fa? | Vorrei intestare un conto al bambino che deve nascere | I nonni donano un terreno ai nipoti non ancora nati | Chi gestisce il bene donato fino alla nascita? | Se la gravidanza non va bene la donazione che fine fa? | Voglio pensare già ora ai futuri nipoti | Donare alla prole di mia nipote che ha vent'anni | Il bimbo nascerà a maggio, posso donargli già adesso?
+
+@ ar_dono_per_motivo_sbagliato | donazioni | donazione fatta per un motivo sbagliato
++ Se il motivo scritto nell'atto era falso ed era l'unica ragione del dono, la donazione si può contestare. {cc:787 quando il motivo risulta dall'atto ed è il solo che ha determinato il donante a compiere la liberalità}
++ Se il motivo era illecito, la donazione è nulla. {cc:788 Il motivo illecito rende nulla la donazione quando risulta dall'atto}
+> Se nell'atto il motivo non c'è scritto è molto difficile.
+? testo dell'atto; motivo vero; prove
+~ Ho donato la casa a chi credevo mi avesse salvato la vita, ma non era lui | Pensavo fosse mio figlio e gli ho donato un appartamento | Ho donato perché mi avevano detto che era malato e non era vero | Ho regalato la casa a mia nipote credendola in miseria | L'atto dice «perché mi hai curato», ma non l'aveva fatto | Ha donato in cambio di un favore illecito | Mi sono sbagliato sulla persona a cui ho donato | Il motivo della donazione era una bugia | Ho donato un terreno a un'associazione che non fa quello che diceva
+
+@ ar_dono_non_consegnato | donazioni | chi ha donato non consegna o consegna una cosa difettosa
++ Chi ha donato con l'atto giusto deve consegnare, ma risponde del ritardo solo se lo ha fatto apposta o con colpa grave. {cc:789 è responsabile soltanto per dolo o per colpa grave}
++ Per i difetti della cosa di regola non risponde, a meno che li abbia nascosti. {cc:798 la garanzia del donante non si estende ai vizi della cosa, a meno che il donante sia stato in dolo}
+> Una promessa di regalo senza atto non obbliga nessuno.
+? atto di donazione; cosa; difetto o ritardo
+~ Lo zio mi ha donato l'auto ma non me la consegna | La casa ricevuta in dono ha l'impianto fuori norma, chi paga? | Mi hanno donato un cavallo malato | Il donante mi doveva dare le chiavi sei mesi fa | Ho avuto in dono un camper con il motore rotto | Chi dona risponde dei difetti? | Sapeva che il tetto perdeva e mi ha donato la casa senza dirlo | La donazione è firmata ma lui si tiene il quadro | Mi ha regalato un computer con un virus e ho perso tutto | Posso chiedere i danni a chi mi ha fatto un regalo difettoso?
+
+@ ar_dono_di_cosa_altrui_perso | donazioni | bene ricevuto in dono e tolto da un altro proprietario
++ Chi ti ha fatto il dono risponde solo in pochi casi: se l'ha promesso, se è colpa sua, o se il dono aveva degli obblighi o era per ringraziarti. {cc:797 se ha espressamente promesso la garanzia} {cc:797 se l'evizione dipende dal dolo o dal fatto personale di lui}
+> Appena ricevi la causa del vero proprietario avvisa chi ti ha donato il bene.
+? chi rivendica il bene; atto di donazione; obblighi previsti
+~ Mi hanno donato un terreno e si è presentato il vero proprietario | La casa ricevuta in dono era di un altro | Il giudice mi ha tolto il box che mi aveva donato mio cugino | Chi mi ha donato la moto non era il proprietario | Devo restituire il quadro avuto in regalo perché rubato | Evizione di una cosa donata | Mi aveva garantito che era tutto suo quando me l'ha donato | Ho speso soldi sul terreno donato e adesso me lo portano via | Lo zio mi ha donato una quota che aveva già venduto
+
+@ ar_dono_con_obbligo | donazioni | donazione con un obbligo da rispettare
++ Chi riceve deve rispettare l'obbligo, ma solo entro il valore di quello che ha avuto. {cc:793 Il donatario è tenuto all'adempimento dell'onere entro i limiti del valore della cosa donata}
++ Può pretenderlo chi ha donato e chiunque ne abbia interesse. {cc:793 può agire, oltre il donante, qualsiasi interessato, anche durante la vita del donante stesso}
++ La donazione si può sciogliere solo se l'atto lo prevede. {cc:793 se preveduta nell'atto di donazione, può essere domandata dal donante o dai suoi eredi}
+> Un obbligo illecito o impossibile si considera non scritto.
+? testo dell'atto; obbligo; che cosa non è stato fatto
+~ Ho donato la casa a mio nipote perché mi assistesse e non viene mai | Mi hanno donato la casa con l'obbligo di mantenere la zia | Donazione modale, che cosa succede se non rispetto l'obbligo? | Mantenere la zia mi costa più della casa che mi ha donato | Dovevo tenere aperta la cappella in cambio del terreno donato | Mia sorella ha avuto la casa con il patto di curare mamma | Gli eredi possono pretendere che rispetti la condizione del dono? | Ho donato a un'associazione per una scuola che non ha mai costruito | Riavere la casa donata se non rispetta i patti
+
+@ ar_dono_tenendo_usufrutto | donazioni | donare la casa e continuare a usarla
++ Puoi donare la casa e tenerti l'usufrutto, cioè il diritto di usarla o affittarla. {cc:796 È permesso al donante di riservare l'usufrutto dei beni donati a proprio vantaggio}
++ Dopo di te può passare a un'altra persona, o a più persone insieme, ma non una dopo l'altra. {cc:796 dopo di lui a vantaggio di un'altra persona o anche di più persone, ma non successivamente}
+> È una soluzione comune per i genitori: calcola imposte, notaio e diritti degli altri figli.
+? età; altri figli; chi deve avere l'usufrutto dopo
+~ Vorrei donare la casa a mia figlia ma restarci fino alla morte | Dono la nuda proprietà e tengo l'usufrutto | Se dono la casa ai figli possono mandarmi via? | Voglio che dopo di me l'usufrutto vada a mia moglie | Papà ha donato la casa con riserva di usufrutto | Posso affittare la casa che ho donato tenendo l'usufrutto? | Conviene donare adesso la casa ai figli tenendo l'uso? | Riserva di usufrutto a favore mio e poi di mio fratello | Donazione della casa e diritto di abitarci
+
+@ ar_dono_nullo_confermato | donazioni | donazione nulla rispettata dagli eredi
++ Gli eredi che sapevano del difetto e, dopo la morte, hanno confermato o eseguito la donazione non possono più farla annullare. {cc:799 hanno, dopo la morte di lui, confermato la donazione o vi hanno dato volontaria esecuzione}
+> Prima di consegnare un bene o firmare qualcosa, controlla se la donazione era valida.
+? difetto dell'atto; che cosa hai firmato o consegnato; date
+~ Il regalo della casa era senza notaio ma dopo la morte di papà abbiamo consegnato le chiavi | Ho confermato la donazione di mio padre e poi ho saputo che era nulla | Mio fratello ha avuto i soldi con una scrittura privata, posso ancora contestare? | Dopo il funerale abbiamo rispettato il dono fatto a voce | Gli eredi possono cambiare idea su una donazione nulla? | Sapevamo che l'atto non valeva e abbiamo lasciato tutto com'era | Donazione senza testimoni confermata dai figli | Ho firmato che accettavo il dono fatto dalla nonna a mio cugino | Mamma aveva regalato il terreno con un foglio scritto a mano | La donazione nulla diventa valida se la rispettiamo?
+
+@ ar_dono_e_figlio_dopo | donazioni | donazione fatta prima di avere figli
++ Chi ha donato quando non aveva figli, o non sapeva di averne, può chiedere indietro il dono se poi ne arriva uno. {cc:803 possono essere revocate per la sopravvenienza o l'esistenza di un figlio o discendente del donante}
++ Ci sono cinque anni dalla nascita, o da quando si è saputo del figlio. {cc:804 entro cinque anni dal giorno della nascita dell'ultimo figlio}
++ Non vale l'impegno preso prima a non chiederlo mai. {cc:806 Non è valida la rinunzia preventiva alla revocazione della donazione}
++ Chi ha ricevuto restituisce il bene, o il suo valore se l'ha venduto. {cc:807 deve restituirne il valore, avuto riguardo al tempo della domanda}
+> Chi ha comprato quel bene prima della causa resta protetto.
+? data del dono; data di nascita; bene ancora presente
+~ Ho scoperto di avere una figlia di dieci anni dopo avere donato tutto | Revoca della donazione per nascita di un figlio | Mia moglie aspetta un bambino e io avevo regalato il terreno a mio cugino | Avevo promesso di non chiedere mai indietro la donazione | Lo zio ha avuto un figlio a sessant'anni e rivuole la casa che mi ha donato | Quanto tempo ho per revocare un dono dopo la nascita? | Il bene donato è già stato venduto, che cosa mi restituisce? | Ho adottato un bambino, posso riprendermi quello che avevo donato? | Il donante ha riconosciuto un figlio e vuole tutto indietro
+
+@ ar_pagato_al_posto_mio | donazioni | casa comprata con i soldi di un altro come regalo
++ Anche il regalo indiretto, come pagare la casa intestata a un altro, segue le regole sulla legittima e sulla revoca. {cc:809 Le liberalità, anche se risultano da atti diversi da quelli previsti dall'art. 769}
++ Può quindi essere ridotto se toglie agli altri la quota di eredità. {cc:809 sulla riduzione delle donazioni per integrare la quota dovuta ai legittimari}
+> Conserva i bonifici e scrivi nel rogito da dove vengono i soldi.
+? chi ha pagato; intestatario; data; altri eredi
+~ Mio padre ha pagato la casa intestata a mio fratello | La suocera ha versato l'anticipo del nostro appartamento | Il nonno ha pagato i debiti di mia sorella, conta come regalo? | Ho cointestato il conto a mia nipote, è una donazione? | La casa è a nome mio ma i soldi li ha messi il mio ex compagno | Donazione indiretta, che cosa vuol dire? | Ha comprato l'auto al figlio della compagna | Papà ha fatto l'assicurazione sulla vita a favore dell'amante | Il regalo fatto pagando al posto mio si può revocare?

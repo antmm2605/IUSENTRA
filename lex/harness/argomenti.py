@@ -121,8 +121,9 @@ def chiesto(domanda: str) -> str | None:
 
 @lru_cache(maxsize=1)
 def _per_nome_detto() -> dict[str, str]:
-    """I nomi come si dicono a voce, senza segni."""
-    return {" ".join(re.sub(r"[^a-z0-9 ]+", " ", n).split()): regola for n, regola in _per_nome().items()}
+    """I nomi come si dicono a voce, senza segni; anche senza l'articolo iniziale, che la domanda perde («la ditta chiede…»)."""
+    detti = {" ".join(re.sub(r"[^a-z0-9 ]+", " ", n).split()): regola for n, regola in _per_nome().items()}
+    return {**{re.sub(r"^(?:il|lo|la|l|i|gli|le) ", "", n): regola for n, regola in detti.items()}, **detti}
 
 
 def regola_harness(regola: str):

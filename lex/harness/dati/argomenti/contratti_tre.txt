@@ -1,0 +1,199 @@
+# Affitti, appalti e trasporti: articoli del codice civile ancora senza una risposta propria (27/12/2026)
+@ ar_affitto_lunghissimo | locazioni | affitto per più di nove anni
++ Un affitto non può superare i trent'anni; se ne scrivi di più vale per trenta. {cc:1573 la locazione non può stipularsi per un tempo eccedente i trenta anni}
++ Oltre i nove anni è una decisione importante: chi amministra beni di altri ha bisogno di poteri speciali, e il contratto va trascritto. {cc:1572 per una durata superiore a nove anni è atto eccedente l'ordinaria amministrazione} {cc:2643 i contratti di locazione di beni immobili che hanno durata superiore a nove anni}
+> Se non è trascritto, chi compra l'immobile lo rispetta solo per nove anni dall'inizio.
+? durata; chi firma; trascrizione
+~ Vogliono affittarmi il terreno per l'antenna per ventinove anni | Posso fare un affitto di quarant'anni? | Un solo comproprietario ha firmato un affitto di quindici anni | Il fotovoltaico chiede il mio campo per trent'anni | L'amministratore ha affittato il locale comune per dodici anni | Serve il notaio per un affitto di vent'anni? | Il contratto dice che dura per sempre | Affitto decennale non trascritto e casa venduta | Il tutore può affittare la casa per più di nove anni? | Mio padre aveva dato in affitto il capannone fino al 2060
+
+@ ar_affitto_per_tutta_la_vita | locazioni | affitto per tutta la vita dell'inquilino
++ Una casa si può affittare per tutta la vita dell'inquilino e per due anni dopo la sua morte. {cc:1607 può essere convenuta per tutta la durata della vita dell'inquilino e per due anni successivi alla sua morte}
+> Scrivilo chiaro nel contratto e fallo trascrivere, così vale anche per chi compra.
+? contratto; età; chi vive nella casa
+~ Mia zia vorrebbe restare in affitto finché campa | Posso firmare un affitto a vita? | Voglio dare casa in affitto a un'anziana per sempre | Dopo la morte dell'inquilino a vita quando torna libera? | Il proprietario promette che resto finché vivo, come lo scrivo? | Affitto vitalizio e figli che vogliono restare | I nuovi padroni vogliono mandare via nonna che ha l'affitto a vita | È legale un contratto di affitto senza fine per un disabile? | Meglio un affitto a vita o l'usufrutto?
+
+@ ar_noleggio_senza_scadenza | locazioni | noleggio di una cosa senza una data di fine
++ Se non avete deciso la durata, il noleggio di una cosa dura quanto il periodo su cui si calcola il prezzo: al giorno, alla settimana, al mese. {cc:1574 per la durata corrispondente all'unità di tempo a cui è commisurato il corrispettivo}
++ Per finirlo serve la disdetta, altrimenti continua. {cc:1596 non cessa, se prima della scadenza stabilita a norma dell'art. 1574 una delle parti non comunica all'altra disdetta}
+> Manda la disdetta scritta prima che cominci un nuovo periodo.
+? cosa noleggiata; prezzo e periodo; disdetta
+~ Ho noleggiato una stampante a mese e continuano a fatturare | Il ponteggio è a noleggio settimanale, quando posso smettere? | Non avevamo detto per quanto tempo prendevo il furgone | Pago ogni mese il noleggio del depuratore senza contratto | Il gruppo elettrogeno preso a giornata è rimasto lì un mese | Come disdico il noleggio di un macchinario senza scadenza? | Il pianoforte in noleggio, quando devo renderlo? | Mi chiedono un altro mese perché ho avvisato tardi | Vogliono indietro subito la gru presa a noleggio | Il contratto del muletto non dice quando finisce
+
+@ ar_difetti_taciuti_affitto | locazioni | clausola che scarica sull'inquilino i difetti della casa
++ La clausola «l'inquilino accetta i difetti» non vale se il proprietario li ha nascosti in mala fede o se la casa non si può usare. {cc:1579 non ha effetto se il locatore li ha in mala fede taciuti al conduttore oppure se i vizi sono tali da rendere impossibile il godimento della cosa}
++ Se c'è pericolo per la salute puoi sciogliere il contratto anche se conoscevi il difetto. {cc:1580 anche se i vizi gli erano noti, nonostante qualunque rinunzia}
+> Fotografa tutto e scrivi al proprietario prima di smettere di pagare.
+? clausola; difetto; che cosa sapeva il proprietario
+~ Nel contratto ho firmato che la casa mi va bene così com'è e poi ho trovato le infiltrazioni | Il proprietario sapeva del tetto rotto e non me l'ha detto | Ho rinunciato a lamentarmi dei difetti, vale? | C'è scritto visto e piaciuto ma non c'è l'acqua calda | Ha dipinto sopra l'umidità prima di farmi vedere la casa | L'impianto elettrico è pericoloso e lui dice che ho accettato | La clausola toglie ogni responsabilità al locatore | Mi aveva nascosto che lo scarico torna indietro | Ho firmato che conoscevo lo stato dei luoghi | Il seminterrato affittato si allaga e lui lo sapeva
+
+@ ar_proprietario_toglie_comodita | locazioni | proprietario che cambia qualcosa e la casa peggiora
++ Il proprietario non può fare modifiche che ti fanno godere meno la casa. {cc:1582 non può compiere sulla cosa innovazioni che diminuiscano il godimento da parte del conduttore}
+> Scrivigli di rimettere tutto com'era. Se non lo fa puoi chiedere al giudice di ordinarlo e uno sconto sull'affitto.
+? modifica; contratto; da quando
+~ Il padrone di casa ha chiuso il terrazzo che usavo | Ha tolto l'ascensore che c'era quando ho firmato | Il locatore ha trasformato il mio giardino in parcheggio | Ha murato una finestra della casa che affitto | Mi ha tolto la cantina e l'ha data a un altro | Il proprietario ha staccato la caldaia centralizzata | Vuole dividere l'appartamento mentre ci abito | Ha messo un cancello e non passo più con l'auto | Ha eliminato il posto bici compreso nell'affitto | Può ridurmi il cortile durante il contratto?
+
+@ ar_incendio_palazzo_affittato | locazioni | incendio in una casa affittata a più persone
++ L'inquilino risponde dell'incendio se non prova che non è colpa sua. {cc:1588 anche se derivanti da incendio, qualora non provi che siano accaduti per causa a lui non imputabile}
++ Se gli inquilini sono più di uno pagano in proporzione alla parte occupata, tranne chi prova che il fuoco non è partito da lui. {cc:1611 proporzionatamente al valore della parte occupata} {cc:1611 l'incendio non è potuto cominciare nella sua abitazione}
++ Se il proprietario era assicurato, l'inquilino paga solo la differenza. {cc:1589 è limitata alla differenza tra l'indennizzo corrisposto dall'assicuratore e il danno effettivo}
+> Chiedi il verbale dei vigili del fuoco: dice da dove è partito l'incendio.
+? verbale dei vigili del fuoco; polizze; chi abitava dove
+~ È andata a fuoco la villa divisa fra tre inquilini | Il fuoco è partito dal piano di sotto e vogliono i soldi da me | L'assicurazione del proprietario ha pagato, devo pagare anch'io? | Un corto circuito ha bruciato la casa che affitto | Siamo due famiglie in affitto e nessuno sa dove è cominciato l'incendio | Come provo che le fiamme non sono partite dalla mia stanza? | Il locatore abita al primo piano della casa bruciata | L'incendio del camino ha danneggiato l'appartamento preso in locazione | Mi chiedono il danno intero dopo che la polizza lo ha rimborsato | Il mio ospite ha provocato un incendio nella casa in affitto
+
+@ ar_subinquilino_e_proprietario | locazioni | chi è in subaffitto e il proprietario della casa
++ Il proprietario può chiedere direttamente al subinquilino quello che deve ancora pagare. {cc:1595 ha azione diretta contro il subconduttore per esigere il prezzo della sublocazione, di cui questi sia ancora debitore}
++ Se il contratto principale finisce, finisce anche per chi è in subaffitto. {cc:1595 la nullità o la risoluzione del contratto di locazione ha effetto anche nei confronti del subconduttore}
+> Paga sempre con bonifico e non in anticipo: gli anticipi di regola non valgono verso il proprietario.
+? contratto di subaffitto; pagamenti; contratto principale
+~ L'inquilino principale è stato sfrattato, devo andarmene anch'io? | Sono in subaffitto e l'altro non paga il proprietario | Il proprietario mi ha scritto direttamente | Ho anticipato sei mesi a chi mi subaffitta | Il ragazzo che ha la casa in affitto è andato via, il mio contratto vale? | Il locatore può mandare via il mio subinquilino? | Mi hanno notificato una sentenza fra il proprietario e l'inquilino | La sentenza di sfratto vale anche per me che sono subconduttore? | Chi devo pagare se sono in subaffitto?
+
+@ ar_garante_affitto_rinnovato | locazioni | garante dell'affitto dopo il rinnovo
++ La garanzia data da un'altra persona non copre i periodi di proroga del contratto, se non è stato scritto. {cc:1598 non si estendono alle obbligazioni derivanti da proroghe della durata del contratto}
+> Rileggi la garanzia: spesso c'è scritto «anche per i rinnovi».
+? testo della garanzia; date; mesi non pagati
+~ Avevo garantito l'affitto di mio nipote per quattro anni e ne sono passati sei | Il contratto si è rinnovato, sono ancora garante? | Mi chiedono gli affitti non pagati dopo la proroga | La fideiussione per la locazione vale per il secondo periodo? | Ho firmato come garante nel 2018 e adesso vogliono i soldi | La banca aveva garantito solo il primo contratto | Come garante posso uscire quando il contratto si rinnova? | Mio padre garante è libero dopo la scadenza? | Il proprietario non mi ha avvisato che il contratto continuava | L'inquilino ha prorogato senza dirmelo
+
+@ ar_nuovo_padrone_contratto_vecchio | locazioni | nuovo proprietario e contratto senza data certa
++ Il nuovo proprietario deve rispettare l'affitto se ha una data certa prima della vendita, per esempio con la registrazione. {cc:1599 è opponibile al terzo acquirente, se ha data certa anteriore all'alienazione della cosa}
++ Se la data non è certa ma abitavi già lì, vale per il tempo previsto dal codice per gli affitti senza durata. {cc:1600 per una durata corrispondente a quella stabilita per le locazioni a tempo indeterminato}
++ Se devi andartene, il vecchio proprietario ti paga i danni. {cc:1601 il locatore è tenuto a risarcirgli il danno}
+> Per case e negozi valgono anche leggi speciali sulla durata: fai controllare il contratto.
+? contratto e registrazione; data della vendita; da quando ci abiti
+~ Il contratto non era registrato e la casa ha un nuovo padrone | Chi ha comprato dice che il mio contratto non vale | Abito qui da anni ma lo scritto non ha una data sicura | Il nuovo proprietario mi vuole fuori in un mese | Ho solo una scrittura privata non registrata e hanno venduto | Posso chiedere i danni al vecchio locatore che ha venduto? | Data certa del contratto di locazione, che cosa significa? | L'acquirente aveva promesso di rispettare il mio affitto | Ho comprato un appartamento e spunta un inquilino con un foglio | Il capannone è stato venduto e il contratto era a voce
+
+@ ar_affitto_anticipato_e_vendita | locazioni | affitto pagato in anticipo e casa venduta
++ Gli affitti pagati in anticipo valgono verso il nuovo proprietario solo con uno scritto di data certa prima della vendita. {cc:1605 non può opporsi al terzo acquirente della cosa locata, se non risulta da atto scritto avente data certa anteriore al trasferimento}
++ Se l'anticipo supera i tre anni bisogna anche trascriverlo. {cc:1605 è stata fatta per un periodo eccedente i tre anni e non è stata trascritta, può essere opposta solo entro i limiti di un triennio}
+> Paga con bonifico e scrivi i mesi nella causale.
+? ricevute; mesi pagati; data della vendita
+~ Il nuovo padrone vuole di nuovo gli affitti già versati | Avevo dato tutto l'affitto prima perché ero straniero | Ho versato sei mesi in contanti al vecchio proprietario | Il vecchio locatore mi aveva abbonato due mesi per dei lavori | Chi ha comprato dice che non gli risulta il mio anticipo | Ho scalato i lavori dagli affitti futuri e adesso c'è un altro proprietario | Anticipo di quattro anni di canoni sul negozio | L'acquirente può chiedermi i mesi che ho già pagato? | Mi avevano regalato tre mesi di affitto, vale con il nuovo?
+
+@ ar_pozzo_nero_affitto | locazioni | svuotare il pozzo nero della casa in affitto
++ Pulire pozzi e fosse di scarico tocca al proprietario. {cc:1610 Lo spurgo dei pozzi e delle latrine è a carico del locatore}
+> Nei condomini guarda anche il contratto e la tabella delle spese: spesso questa spesa è divisa in modo diverso.
+? contratto; fattura; tipo di scarico
+~ Chi paga lo spurgo della fossa biologica, io o il proprietario? | Il pozzo nero è pieno e il padrone dice che tocca a me | Sono in affitto e lo scarico va svuotato ogni anno | Mi ha messo in conto l'autospurgo | La fossa settica trabocca nella casa che affitto | Il pozzo dell'acqua va pulito, a chi spetta? | Ho pagato l'autobotte per svuotare la fossa, posso riavere i soldi? | L'inquilino pretende che paghi lo spurgo | Casa in campagna in locazione e fossa Imhoff | Nel contratto non si parla della pulizia dei pozzi
+
+@ ar_statale_trasferito | locazioni | dipendente pubblico trasferito e casa in affitto
++ Se lavori per lo Stato o un ente pubblico e ti trasferiscono senza che tu l'abbia chiesto, puoi lasciare la casa anche se il contratto lo vieta. {cc:1613 possono, nonostante patto contrario, recedere dal contratto nel caso di trasferimento, purché questo non sia stato disposto su loro domanda}
++ La disdetta va motivata e vale dal secondo mese dopo quello in cui la mandi. {cc:1613 ha effetto dal secondo mese successivo a quello in corso alla data della disdetta}
+> Allega l'ordine di trasferimento alla raccomandata.
+? ordine di trasferimento; contratto; data della disdetta
+~ Sono un carabiniere trasferito in un'altra regione e ho la casa in affitto | Insegno e mi hanno spostato d'ufficio, posso lasciare l'appartamento? | Il ministero mi manda a Roma e il contratto dura altri tre anni | Quanto preavviso deve dare un militare trasferito? | Il proprietario dice che un poliziotto deve pagare fino alla scadenza | Infermiere dell'ASL spostato di sede e affitto in corso | Ho chiesto io il trasferimento, posso recedere lo stesso? | Mia moglie è un'impiegata comunale distaccata lontano | Il contratto vieta la disdetta ma sono un dipendente statale | Magistrato trasferito e casa in locazione
+
+@ ar_azienda_affittata_trascurata | impresa | chi ha in affitto un'azienda o un albergo e lo lascia andare
++ Il proprietario può controllare in ogni momento, anche andando sul posto. {cc:1619 può accertare in ogni tempo, anche con accesso in luogo}
++ Può chiedere di chiudere il contratto se chi gestisce non mette i mezzi necessari o cambia attività. {cc:1618 Il locatore può chiedere la risoluzione del contratto, se l'affittuario non destina al servizio della cosa i mezzi necessari per la gestione di essa}
+> Fai un sopralluogo con un verbale e fotografie, poi manda una diffida.
+? contratto; stato dei locali; attività svolta
+~ Ho affittato il mio ristorante e lo stanno rovinando | Chi gestisce il mio albergo non fa più manutenzione | Posso entrare a controllare il bar che ho dato in gestione? | Il gestore ha trasformato la mia trattoria in una sala giochi | L'affittuario del distributore non lo tiene aperto | Il mulino dato in affitto è fermo da mesi | Non mi fanno entrare nell'azienda che ho affittato | Il campeggio affittato sta andando in malora | Chi ha il mio negozio in gestione ha licenziato tutti | La cava data in affitto viene sfruttata male
+
+@ ar_riparazioni_azienda_affittata | impresa | riparazioni nell'azienda o nel locale dato in gestione
++ Le riparazioni straordinarie le paga il proprietario, le altre chi gestisce. {cc:1621 Il locatore è tenuto ad eseguire a sue spese, durante l'affitto, le riparazioni straordinarie. Le altre sono a carico dell'affittuario}
+> Leggi il contratto di gestione: può dividere le spese in modo diverso.
+? contratto; guasto; preventivi
+~ La cella frigorifera del bar in gestione si è rotta, chi paga? | Il tetto dell'albergo che gestisco perde | Il forno della pizzeria affittata va cambiato | Il proprietario dell'azienda non ripara l'impianto antincendio | Gestisco una palestra e la caldaia è da sostituire | Tocca a me rifare i bagni del ristorante in affitto d'azienda? | L'insegna del negozio in gestione è caduta | Il locatore dell'officina vuole che paghi il ponte sollevatore | Lavori straordinari nell'albergo dato in affitto | Il capannone con macchinari in affitto ha il pavimento sfondato
+
+@ ar_morto_il_gestore | impresa | morte di chi aveva in affitto l'azienda o il terreno
++ Se muore chi aveva l'affitto, gli eredi e il proprietario possono chiudere il contratto entro tre mesi, con sei mesi di preavviso. {cc:1627 possono, entro tre mesi dalla morte, recedere dal contratto mediante disdetta comunicata all'altra parte con preavviso di sei mesi}
+> Per i terreni coltivati da una famiglia contadina guarda anche la legge speciale sugli affitti agrari.
+? data della morte; contratto; chi vuole continuare
+~ Papà gestiva un bar in affitto ed è morto, dobbiamo continuare? | È deceduto chi aveva in gestione il mio albergo | Gli eredi del gestore vogliono restare nel ristorante | Mio marito aveva preso in affitto un'officina ed è mancato | Quanto tempo abbiamo per disdire la gestione dopo il funerale? | Il pastore che aveva il pascolo in affitto è morto | Posso riprendermi il negozio se il gestore è morto? | I figli non vogliono portare avanti il distributore del padre | Sono erede di chi aveva un'azienda in affitto | La panetteria era affittata a un signore che non c'è più
+
+@ ar_raccolto_perso_affitto | agricoltura | raccolto distrutto e affitto del terreno
++ Se in un affitto di più anni perdi almeno metà del raccolto di un anno per un caso sfortunato, puoi chiedere di pagare meno. {cc:1635 almeno la metà dei frutti di un anno non ancora separati perisce per caso fortuito, l'affittuario può domandare una riduzione del fitto}
++ Non vale se gli anni prima sono andati così bene da compensare, e lo sconto non supera la metà. {cc:1635 salvo che la perdita trovi compenso nei precedenti raccolti} {cc:1635 La riduzione non può mai eccedere la metà del fitto}
+> Fai accertare subito il danno da un tecnico agrario e chiedi se c'è un fondo per le calamità.
+? contratto; danno accertato; raccolti degli anni prima
+~ La grandine ha distrutto l'uva del vigneto che ho in affitto | Alluvione sul campo affittato, devo pagare tutto il canone? | La gelata ha bruciato i frutti del terreno in locazione | Ho perso metà del grano per la siccità | I cinghiali hanno rovinato il mais del fondo preso in affitto | Il proprietario del terreno non mi fa sconti dopo la tempesta | Annata persa per una malattia delle olive | Posso avere una riduzione se il raccolto è andato male? | Le cavallette hanno mangiato tutto e devo ancora pagare il fitto | Il fiume ha coperto di fango le mie coltivazioni in affitto
+
+@ ar_materiali_del_cantiere | appalti | materiali dei lavori: chi li compra
++ Se non avete deciso altro, i materiali li mette la ditta. {cc:1658 deve essere fornita dall'appaltatore, se non è diversamente stabilito dalla convenzione o dagli usi}
++ Se li hai comprati tu e sono difettosi, la ditta deve avvisarti subito. {cc:1663 è tenuto a dare pronto avviso al committente dei difetti della materia da questo fornita}
+> Scrivi nel preventivo chi compra che cosa e chi paga gli avanzi.
+? preventivo; chi ha comprato; difetti
+~ L'imbianchino vuole che compri io la pittura | Nel preventivo non era scritto che i materiali erano a parte | Ho comprato io le piastrelle e la ditta le ha posate anche se erano storte | Il muratore dice che il cemento era a carico mio | Chi deve fornire i sanitari nella ristrutturazione? | L'elettricista ha usato i fili che gli ho dato e ora non funziona niente | La ditta mi mette in conto sabbia e mattoni | Ho fornito il legno e si è deformato, la colpa di chi è? | Il falegname non mi ha detto che le tavole erano umide | I materiali avanzati sono miei o dell'impresa?
+
+@ ar_modifiche_necessarie_lavori | appalti | modifiche al progetto senza le quali i lavori non si possono finire
++ Se servono modifiche per fare bene i lavori e non vi mettete d'accordo, decide il giudice modifiche e prezzo. {cc:1660 spetta al giudice di determinare le variazioni da introdurre e le correlative variazioni del prezzo}
++ Se costano più di un sesto del prezzo la ditta può andarsene; se sono grandi puoi uscire tu, pagando un indennizzo. {cc:1660 Se l'importo delle variazioni supera il sesto del prezzo complessivo convenuto, l'appaltatore può recedere dal contratto} {cc:1660 Se le variazioni sono di notevole entità, il committente può recedere dal contratto}
+> Chiedi al direttore dei lavori una relazione che dica perché la modifica serve davvero.
+? contratto; modifica chiesta; costo
+~ Scavando hanno trovato l'acqua e bisogna cambiare le fondamenta | La ditta dice che senza un rinforzo in più il tetto non regge | Il progetto era sbagliato e servono altri ventimila euro | L'impresa vuole andarsene perché le modifiche costano troppo | Posso rinunciare ai lavori se diventano molto più grandi? | Il muro era marcio e va rifatto tutto | Non siamo d'accordo sul prezzo della variante indispensabile | L'architetto ha dimenticato una trave | Durante la ristrutturazione è uscito l'amianto | Le modifiche obbligatorie quanto possono far salire il prezzo?
+
+@ ar_pagare_a_pezzi_i_lavori | appalti | pagare i lavori un pezzo alla volta
++ Se i lavori si fanno a pezzi, ognuno dei due può chiedere di controllarli pezzo per pezzo, e la ditta può farsi pagare in proporzione. {cc:1666 ciascuno dei contraenti può chiedere che la verifica avvenga per le singole partite} {cc:1666 può domandare il pagamento in proporzione dell'opera eseguita}
++ Attento: pagare un pezzo fa pensare che lo hai accettato, un semplice acconto no. {cc:1666 Il pagamento fa presumere l'accettazione della parte di opera pagata; non produce questo effetto il versamento di semplici acconti}
+> Nella causale del bonifico scrivi «acconto, salvo verifica dei lavori».
+? contratto; pagamenti fatti; lavori finiti
+~ L'impresa vuole i soldi per ogni piano finito | Ho pagato la prima parte dei lavori e poi ho visto i difetti | Se pago lo stato di avanzamento sto dicendo che va bene? | La ditta chiede il saldo del bagno prima di iniziare la cucina | Ho versato tre acconti, posso ancora contestare? | Pagamento a SAL, che cosa significa? | Controllo dei lavori fase per fase, posso pretenderlo? | Hanno fatto metà del recinto e vogliono metà dei soldi | Il muratore dice che pagando ho accettato i lavori | Come scrivo il bonifico per non accettare i lavori?
+
+@ ar_lavori_diventati_impossibili | appalti | lavori fermati per un fatto di cui nessuno ha colpa
++ Se i lavori non si possono più finire e non è colpa di nessuno, paghi solo la parte già fatta che ti è utile. {cc:1672 il committente deve pagare la parte dell'opera già compiuta, nei limiti in cui è per lui utile, in proporzione del prezzo pattuito per l'opera intera}
+> Fai un verbale di quello che è stato fatto, con foto, prima che il cantiere sia chiuso.
+? causa del fermo; lavori fatti; somme pagate
+~ Il Comune ha vietato l'area e la casa non si può più finire | La frana ha cancellato il terreno dove stavano costruendo | Hanno trovato reperti antichi e il cantiere è chiuso per sempre | L'edificio da ristrutturare è crollato per il terremoto | I lavori sono impossibili, devo pagare tutto il contratto? | Una nuova legge vieta quello che stavamo costruendo | La ditta vuole il prezzo intero anche se si è fermata per l'alluvione | Quello che hanno fatto fin qui non mi serve a niente | Il ponte è chiuso e i macchinari non possono arrivare più | Contratto di lavori finito a metà senza colpa di nessuno
+
+@ ar_lavoro_distrutto_prima | appalti | lavoro distrutto prima della consegna
++ Se il lavoro va distrutto senza colpa prima che tu lo accetti, il danno è della ditta quando i materiali erano suoi. {cc:1673 il perimento o il deterioramento è a carico dell'appaltatore, qualora questi abbia fornito la materia}
++ Per i materiali che avevi dato tu, la perdita è tua. {cc:1673 è a suo carico per quanto riguarda la materia da lui fornita}
+> Se eri in ritardo con il controllo dei lavori le cose cambiano: fai la verifica appena te la chiedono.
+? data; chi ha fornito i materiali; controllo dei lavori
+~ La tettoia appena montata è volata via con il vento prima della consegna | Hanno rubato gli infissi già installati nel cantiere | L'allagamento ha rovinato il pavimento finito ieri | Il muro è stato abbattuto da un camion prima che lo controllassi | L'impresa vuole essere pagata per un lavoro bruciato | Chi rifà il tetto se la tempesta lo ha distrutto a lavori in corso? | I vandali hanno rovinato la facciata nuova | Il mobile su misura è andato distrutto nel laboratorio del falegname | Le mie piastrelle si sono rotte nel cantiere per la grandine | Il fulmine ha bruciato l'impianto non ancora collaudato
+
+@ ar_operai_non_pagati_chiedono_a_me | appalti | operai della ditta che chiedono i soldi al cliente
++ Gli operai non pagati dalla ditta possono chiedere i soldi a te, ma solo fino a quello che devi ancora alla ditta. {cc:1676 possono proporre azione diretta contro il committente per conseguire quanto è loro dovuto, fino alla concorrenza del debito che il committente ha verso l'appaltatore nel tempo in cui essi propongono la domanda}
+> Appena arriva la richiesta non pagare più la ditta senza un accordo scritto con gli operai.
+? somma ancora da pagare; richieste ricevute; contratto
+~ I muratori del mio cantiere non hanno preso lo stipendio e vengono da me | Ho già pagato la ditta e gli operai chiedono di nuovo | Due manovali mi hanno mandato una lettera perché il capo non li paga | Un operaio può farmi causa se l'impresa non lo paga? | Devo ancora cinquemila euro all'impresa e i dipendenti li vogliono | Lavoro per una ditta che non paga, posso rivolgermi al padrone di casa? | L'aiuto elettricista vuole i soldi da me | Ho fatto rifare il bagno e gli operai protestano davanti a casa | Se pago gli operai posso toglierlo dal conto della ditta? | Il subappaltato non è stato pagato e bussa alla mia porta
+
+@ ar_avvisare_subappaltatore | appalti | difetti fatti dal subappaltatore: tempo per avvisarlo
++ La ditta che vuole rifarsi sul subappaltatore deve girargli la contestazione entro sessanta giorni da quando l'ha ricevuta. {cc:1670 deve, sotto pena di decadenza, comunicare ad essi la denunzia entro sessanta giorni dal ricevimento}
+> Usa la PEC: serve la prova del giorno.
+? data della contestazione; lavoro in subappalto; comunicazioni
+~ Il cliente contesta l'impianto fatto dalla ditta a cui l'avevo dato | Ho passato il lavoro a un altro e adesso ci sono difetti | Quanto tempo ho per dirlo al subappaltatore? | La mia impresa risponde degli errori di chi ha posato i tubi | Il committente mi ha scritto a marzo e io ho avvisato a luglio | Posso farmi rimborsare dal subappaltatore? | Il piastrellista esterno ha sbagliato e pago io | Regresso contro la ditta che ha fatto l'intonaco | Abbiamo ricevuto la denuncia dei vizi e il lavoro non era nostro | L'artigiano a cui ho affidato il tetto nega tutto
+
+@ ar_spedizione_dati_sbagliati | trasporti | indirizzo o dati sbagliati sulla spedizione
++ Chi spedisce deve dare al corriere dati giusti: se sbaglia, i danni sono suoi. {cc:1683 Sono a carico del mittente i danni che derivano dall'omissione o dall'inesattezza delle indicazioni}
++ Vale anche per i documenti che mancano. {cc:1683 dalla mancata consegna o irregolarità dei documenti}
+> Controlla l'etichetta e salva una foto prima di consegnare il pacco.
+? etichetta; dati forniti; danno
+~ Ho scritto male il numero civico e il pacco è sparito | La merce è ferma in dogana perché mancava un documento | Ho dichiarato un peso più basso e il corriere vuole i danni | Il mittente ha sbagliato indirizzo e non ricevo niente | Non avevo detto che dentro c'era del vetro | Il pacco conteneva batterie non dichiarate | Il cliente mi ha dato un indirizzo vecchio | Spedizione tornata indietro per il nome sbagliato, chi paga? | Il camion è stato multato per colpa dei miei documenti | Ho indicato un numero di colli sbagliato
+
+@ ar_fermare_spedizione | trasporti | fermare o cambiare una spedizione già partita
++ Chi spedisce può fermare il trasporto, farsi ridare la merce o cambiare destinatario, pagando le spese. {cc:1685 può sospendere il trasporto e chiedere la restituzione delle cose, ovvero ordinarne la consegna a un destinatario diverso da quello originariamente indicato} {cc:1685 salvo l'obbligo di rimborsare le spese e di risarcire i danni derivanti dal contrordine}
+> Muoviti prima che il pacco arrivi: dopo decide il destinatario.
+? numero di spedizione; dove si trova; ricevuta
+~ Ho spedito al cliente e ho scoperto che non mi pagherà, posso bloccare il camion? | Voglio far tornare indietro un pacco già partito | Posso cambiare indirizzo mentre la merce viaggia? | Il corriere non accetta di fermare la consegna | Ho mandato il pacco alla persona sbagliata | Vorrei far consegnare a un altro il macchinario in viaggio | La merce è sul treno e il compratore è fallito | Quanto costa richiamare una spedizione? | Ho perso la ricevuta e non mi fanno modificare la consegna | Il mittente ha ripreso la merce che stavo aspettando
+
+@ ar_destinatario_non_ritira | trasporti | pacco rifiutato o destinatario che non si trova
++ Se il destinatario non si trova o rifiuta, il corriere deve chiedere subito istruzioni a chi ha spedito. {cc:1690 il vettore deve domandare immediatamente istruzioni al mittente}
++ Può depositare la merce o, se si rovina in fretta, farla vendere, e deve avvisarti. {cc:1690 può farle vendere a norma dell'art. 1515 per conto dell'avente diritto} {cc:1690 Il vettore deve informare prontamente il mittente del deposito o della vendita}
+> Rispondi subito al corriere: la giacenza si paga.
+? avvisi del corriere; merce; spese di giacenza
+~ Il cliente ha rifiutato il pacco e il corriere mi chiede la giacenza | Hanno venduto la mia merce perché nessuno la ritirava | La frutta spedita è marcita in deposito | Dopo dieci giorni il pacco è tornato indietro e devo pagare | Il destinatario dice di non avere ordinato niente | Chi paga il deposito se la persona non ritira? | Mi hanno distrutto un pacco non ritirato senza avvisarmi | Due persone litigano su chi deve ricevere la merce | Il negozio era chiuso e la spedizione è rimasta ferma un mese
+
+@ ar_contrassegno_non_incassato | trasporti | corriere che consegna senza farsi pagare
++ Se il corriere doveva incassare i soldi e consegna senza farlo, quella somma la deve lui a chi ha spedito. {cc:1692 è responsabile verso il mittente dell'importo degli assegni dovuti al medesimo}
+> Chiedi la prova di consegna e l'ordine con la scritta «contrassegno».
+? ordine; importo; prova di consegna
+~ Il fattorino ha accettato un assegno invece dei contanti | Il cliente ha la merce e io non ho visto un euro | La ditta di trasporti dice che si è dimenticata di riscuotere | Il corriere ha incassato ma non mi versa i soldi | Spedizione con pagamento alla consegna finita male | Chi mi paga se l'autista non ha chiesto il contrassegno? | Ha consegnato la moto senza farsi dare il saldo | Il trasportatore ora vuole anche essere pagato da me | Contrassegno mai arrivato dopo due mesi
+
+@ ar_controllare_prima_di_ritirare | trasporti | controllare la merce prima di accettarla dal corriere
++ Chi riceve può far controllare lo stato della merce prima di ritirarla; se è rovinata il corriere rimborsa la spesa. {cc:1697 ha diritto di fare accertare a sue spese, prima della riconsegna, l'identità e lo stato delle cose trasportate} {cc:1697 Se la perdita o l'avaria esiste, il vettore deve rimborsargli le spese}
+> Se il corriere ha fretta, firma scrivendo che cosa vedi di preciso: scatola ammaccata, angolo bagnato.
+? stato dell'imballaggio; che cosa hai firmato; foto
+~ Il corriere non mi fa aprire il pacco prima di firmare | Posso controllare il frigorifero prima di accettarlo? | L'autista ha fretta e la cassa è bagnata | Voglio verificare la merce con un tecnico prima di ritirarla | Lo scatolone è schiacciato, firmo o no? | Mi obbligano a firmare senza guardare | Chi paga il controllo se la merce era davvero rotta? | Devo accettare i mobili anche se l'imballo è strappato? | Posso rifiutare la consegna finché non vedo dentro? | Il pallet arrivato pesa meno di quello ordinato e vogliono la firma
+
+@ ar_corriere_chiede_soldi_consegna | trasporti | corriere che chiede soldi per consegnare
++ Chi riceve deve pagare al trasportatore quello che è ancora dovuto per il viaggio, altrimenti non può pretendere la consegna. {cc:1689 Il destinatario non può esercitare i diritti nascenti dal contratto se non verso pagamento al vettore dei crediti derivanti dal trasporto}
++ Se non siete d'accordo sulla cifra, depositi in banca la parte contestata. {cc:1689 il destinatario deve depositare la differenza contestata presso un istituto di credito}
+> Se avevi già pagato il trasporto al venditore mandagli subito la ricevuta. Attento ai falsi messaggi che chiedono pochi euro per un pacco.
+? richiesta del corriere; che cosa hai già pagato; ordine
+~ Il corriere vuole cinquanta euro in più per lasciarmi la lavatrice | Mi chiedono di pagare il trasporto che era compreso nel prezzo | Non mi scaricano la merce se non pago subito | La cifra chiesta dal trasportatore è più alta di quella concordata | Devo pagare le spese di dogana al fattorino? | L'autista pretende contanti per portare il mobile al piano | Il porto era assegnato e io non lo sapevo | Posso pagare solo la parte giusta e avere la merce? | Il venditore non ha pagato il camionista e lui chiede a me | Trasporto a carico del destinatario, posso rifiutare?
+
+@ ar_pesa_meno_all_arrivo | trasporti | merce che all'arrivo pesa meno
++ Per la merce che perde peso da sola, come frutta o legna, il trasportatore risponde solo di quello che manca in più del normale. {cc:1695 il vettore risponde solo delle diminuzioni che oltrepassano il calo naturale}
+> Pesa ogni collo all'arrivo: il conto si fa collo per collo.
+? peso alla partenza; peso all'arrivo; tipo di merce
+~ La frutta arrivata pesa venti chili in meno | Il grano è calato durante il viaggio | Mancano cento chili di legna rispetto alla bolla | Il trasportatore dice che è un calo naturale | Il pesce è arrivato con meno peso di quello fatturato | Quanto calo è normale per il formaggio trasportato? | Il cliente mi contesta il peso della carne spedita | Le cipolle hanno perso peso, chi ci rimette? | L'olio sfuso è meno di quello caricato | Il camion ha consegnato un quintale in meno di uva

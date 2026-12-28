@@ -1,0 +1,239 @@
+# Proprietà, uso, acque, servitù e comunione: articoli del codice civile ancora senza una risposta propria (27/12/2026)
+@ ar_che_cosa_e_compreso | immobili | che cosa è compreso quando si compra una casa
++ Insieme alla casa passano anche le cose che la servono in modo stabile, come cantina, box o giardino, se il contratto non dice altro. {cc:817 Sono pertinenze le cose destinate in modo durevole a servizio o ad ornamento di un'altra cosa} {cc:818 comprendono anche le pertinenze, se non è diversamente disposto}
++ Si possono però vendere anche da sole. {cc:818 Le pertinenze possono formare oggetto di separati atti o rapporti giuridici}
+> Nel contratto fai elencare tutto con i dati del catasto: così non ci sono dubbi.
+? contratto; planimetria; cosa contesa
+~ Ho comprato casa e il venditore si è tenuto la cantina | Il box era compreso nel prezzo dell'appartamento? | Il vecchio proprietario ha portato via il cancello e i lampioni del giardino | La soffitta non era nel rogito, è mia? | Hanno venduto l'appartamento a me e il posto auto a un altro | La casetta degli attrezzi in giardino a chi va? | Il proprietario dice che la caldaia non era compresa nella vendita | Che cosa sono le pertinenze? | Posso vendere il garage senza vendere la casa? | Comprando la villa mi spetta anche il pozzo?
+
+@ ar_frutti_di_chi | proprietà | raccolto, affitti e altri frutti di una cosa
++ I frutti sono del proprietario della cosa, salvo che un contratto li dia a un altro. {cc:821 appartengono al proprietario della cosa che li produce, salvo che la loro proprietà sia attribuita ad altri}
++ Chi se li prende deve rimborsare le spese a chi ha coltivato, entro il loro valore. {cc:821 rimborsare colui che abbia fatto spese per la produzione e il raccolto}
++ Affitti e interessi si contano giorno per giorno. {cc:821 si acquistano giorno per giorno, in ragione della durata del diritto}
+> Se la casa cambia proprietario a metà mese l'affitto si divide per giorni.
+? di chi è la cosa; chi ha lavorato; date
+~ Ho seminato io ma il terreno è stato venduto, il raccolto è mio? | L'affitto di questo mese spetta a me o a chi ha comprato la casa? | Il vicino ha raccolto le olive dai miei alberi | La mucca data in custodia ha avuto un vitello, di chi è? | Ho venduto casa il quindici, l'inquilino paga a me o al nuovo proprietario? | Il contadino ha curato la vigna e io mi tengo l'uva? | A chi vanno gli interessi del conto fra la vendita e il saldo? | Mio cugino ha tagliato la legna del bosco che è mio | I frutti dell'albero al confine di chi sono? | Il cavallo in pensione ha fatto un puledro
+
+@ ar_casa_senza_proprietario | immobili | casa o terreno che non è di nessuno
++ Un immobile che non è di nessuno è dello Stato: non si prende occupandolo. {cc:827 I beni immobili che non sono in proprietà di alcuno spettano al patrimonio dello Stato}
++ Se qualcuno lo usa da vent'anni come fosse suo può chiedere l'usucapione, se ne ha i requisiti. {cc:1158 in virtù del possesso continuato per venti anni}
+> Prima fai una visura in catasto e nei registri: spesso un proprietario c'è.
+? dove si trova; visura; da quanto è abbandonato
+~ C'è un rudere in paese che non è di nessuno, lo posso prendere? | Il terreno accanto al mio non ha proprietario | Ho trovato una casa abbandonata senza eredi | Come si compra un immobile che non è intestato a nessuno? | In catasto quel pezzo di terra risulta senza nome | A chi appartengono le case disabitate da cent'anni? | Vorrei sistemare una stalla che nessuno reclama | Un appartamento di cui tutti gli eredi sono morti | Se occupo un casolare vuoto diventa mio? | Bene vacante dello Stato, si può chiedere in vendita?
+
+@ ar_esproprio_giusto | immobili | esproprio: quando è permesso
++ Ti possono togliere un bene solo per un interesse pubblico dichiarato nei modi di legge e pagando una giusta indennità. {cc:834 se non per causa di pubblico interesse, legalmente dichiarata, e contro il pagamento di una giusta indennità}
+> Leggi subito le date sugli avvisi: per fare osservazioni e per contestare la somma ci sono termini brevi.
+? avviso ricevuto; opera prevista; somma offerta
+~ Il Comune può togliermi il giardino per un parcheggio? | Mi offrono pochissimo per il terreno espropriato | Possono espropriarmi la casa per la ferrovia? | Ho ricevuto un avviso di avvio dell'esproprio | Il Comune espropria per costruire una scuola | Possono rifiutarsi di pagarmi il terreno che mi tolgono? | Una società privata può farmi espropriare per un impianto? | Hanno iniziato i lavori sul mio terreno prima di pagarmi | L'esproprio si può fermare?
+
+@ ar_cacciatori_sul_terreno | proprietà | cacciatori e pescatori sul proprio terreno
++ Non puoi vietare l'ingresso ai cacciatori, a meno che il terreno sia chiuso nei modi della legge sulla caccia o abbia colture che si possono rovinare. {cc:842 non può impedire che vi si entri per l'esercizio della caccia, a meno che il fondo sia chiuso} {cc:842 vi siano colture in atto suscettibili di danno}
++ Puoi sempre fermare chi non ha la licenza. {cc:842 Egli può sempre opporsi a chi non è munito della licenza}
++ Per pescare serve invece il tuo permesso. {cc:842 Per l'esercizio della pesca occorre il consenso del proprietario del fondo}
+> Per spari vicino a case o strade chiama subito i carabinieri forestali o la polizia provinciale.
+? terreno chiuso o coltivato; distanza dalle case; licenza
+~ I cacciatori attraversano il mio campo con i cani | Posso vietare la caccia sulla mia proprietà? | Sparano vicino a casa mia la domenica mattina | Hanno calpestato l'orto per inseguire una lepre | Un pescatore entra nel mio laghetto senza chiedere | Basta il cartello di proprietà privata per tenere fuori i cacciatori? | Ho recintato, i cacciatori possono entrare lo stesso? | Il cane di un cacciatore ha ucciso le mie galline | Voglio che nessuno cacci nel mio bosco | Hanno pescato le trote nel mio stagno
+
+@ ar_vincolo_idrogeologico | immobili | terreno con vincolo idrogeologico
++ Se il terreno è vincolato per evitare frane e danni delle acque, l'uso ha dei limiti: boschi, pascoli, scavi e trasformazioni. {cc:866 possono essere sottoposti a vincolo idrogeologico} {cc:866 sono assoggettati, per effetto del vincolo, alle limitazioni stabilite dalle leggi in materia}
+> Prima di scavare o tagliare alberi chiedi alla Regione o al Comune se serve un'autorizzazione.
+? dove si trova; lavoro da fare; certificato di destinazione urbanistica
+~ Voglio tagliare gli alberi ma mi dicono che c'è un vincolo per le frane | Il terreno che compro ha il vincolo idrogeologico, che cosa posso fare? | Mi hanno multato per avere spianato un pendio | Posso fare una strada nel mio bosco in montagna? | Il Comune blocca i lavori per il rischio di dissesto | Come faccio a sapere se il mio campo è vincolato? | Devo chiedere il permesso per scavare in un terreno in pendenza? | Vincolo forestale su un pascolo che ho ereditato | Vorrei trasformare il bosco in vigna | Hanno negato la piscina perché la zona frana
+
+@ ar_costruire_attaccato | immobili | costruire attaccato al muro del vicino
++ Se il muro del vicino è sul confine puoi costruire attaccato, senza appoggiarti e senza comprarne metà. {cc:877 può costruire sul confine stesso in aderenza, ma senza appoggiare la sua fabbrica a quella preesistente}
+> Controlla prima il regolamento del Comune: può imporre una distanza dal confine.
+? posizione del muro; regolamento del Comune; progetto
+~ Il vicino ha la casa sul confine, posso attaccarci la mia? | Voglio fare una stanza contro il muro di quello accanto | Devo pagare il muro del vicino se ci costruisco vicino senza toccarlo? | Costruzione in aderenza, è permessa? | Il vicino dice che non posso addossare il garage al suo | Fra le due case resterebbe un vuoto di dieci centimetri | Posso alzare un capannone attaccato a quello del confinante? | Il mio geometra vuole costruire a filo del muro esistente | Quanto spazio lascio se lui è già sul confine? | La nuova casa accanto è stata attaccata alla mia
+
+@ ar_muro_di_cinta_spesa | immobili | vicino che non vuole pagare il muro di cinta
++ In città o in paese puoi obbligare il vicino a pagare metà del muro che divide case, cortili e giardini. {cc:886 Ciascuno può costringere il vicino a contribuire per metà nella spesa di costruzione dei muri di cinta}
++ Se non c'è un'altra regola, il muro è alto tre metri. {cc:886 deve essere di tre metri}
++ Il vicino può evitare la spesa cedendo gratis metà del terreno su cui sta il muro. {cc:888 cedendo, senza diritto a compenso, la metà del terreno su cui il muro di separazione deve essere costruito}
+> Manda prima due preventivi con una lettera, e solo dopo comincia i lavori.
+? dove si trovano le case; preventivi; regolamento del Comune
+~ Voglio fare un muro fra i due giardini e il vicino non paga | Posso obbligare il confinante a dividere la spesa della recinzione in muratura? | Quanto deve essere alto il muro di cinta? | Ho costruito il muro divisorio da solo, mi spetta metà? | Il vicino vuole che paghi metà del suo muro | Non ho i soldi per il muro di confine che vuole fare lui | In campagna devo contribuire al muro del vicino? | Il cortile è aperto e chi abita accanto rifiuta il muro | Muro fra due villette a schiera, chi paga? | Lui cede un pezzo di terreno per non pagare il muro
+
+@ ar_finestrella_muro_comune | immobili | aprire una piccola finestra nel muro in comune
++ Nel muro tuo sul confine puoi aprire finestre per la luce, nei limiti di legge. Se il muro è in comune serve il consenso dell'altro. {cc:903 Se il muro è comune, nessuno dei proprietari può aprire luci senza il consenso dell'altro}
++ Chi ha alzato il muro da solo può aprirle nella parte nuova. {cc:903 può aprirle nella maggiore altezza a cui il vicino non abbia voluto contribuire}
+> Le regole su altezza e inferriata valgono comunque.
+? di chi è il muro; tipo di finestra; consenso
+~ Vorrei fare una finestrella nel muro in comune con il vicino | Il confinante ha aperto una luce nel muro di tutti e due | Serve il permesso per il vetrocemento sul muro comune? | Ho alzato io il muro, posso fare un'apertura in alto? | Il bagno è cieco e l'unico muro è quello condiviso | Il vicino non mi dà il consenso per una finestra piccola | Aprire un lucernario nella parete divisoria | Posso chiudere la finestra che ha fatto nel muro di entrambi?
+
+@ ar_acqua_nel_mio_terreno | acque | usare l'acqua che si trova nel proprio terreno
++ Puoi usare l'acqua che c'è nel tuo terreno, ma per quella pubblica e per il sottosuolo valgono leggi speciali. {cc:909 ha il diritto di utilizzare le acque in esso esistenti, salve le disposizioni delle leggi speciali per le acque pubbliche e per le acque sotterranee}
++ Dopo averla usata non puoi deviarla facendo danno agli altri terreni. {cc:909 non può divertirle in danno d'altri fondi}
++ Se due vicini litigano per la stessa acqua decide il giudice guardando gli interessi di tutti. {cc:912 deve valutare l'interesse dei singoli proprietari}
+> Per un pozzo chiedi prima in Regione o in Provincia quali comunicazioni servono.
+? sorgente, ruscello o pozzo; uso; danno ad altri
+~ C'è una sorgente nel mio campo, posso usarla? | Il vicino devia il ruscello e a me non arriva più acqua | Posso scavare un pozzo in giardino? | Quello a monte si prende tutta l'acqua | L'acqua che nasce da me la posso vendere? | Ci contendiamo una fonte fra due terreni | Voglio irrigare con l'acqua del fosso che passa da me | Ha chiuso il canale che portava acqua al mio orto | Di chi è l'acqua piovana raccolta nel mio terreno? | Il laghetto è alimentato da una vena che passa sotto casa mia
+
+@ ar_cose_abbandonate | proprietà | prendere cose buttate via
++ Le cose abbandonate, che non sono di nessuno, diventano di chi le prende. {cc:923 Le cose mobili che non sono proprietà di alcuno si acquistano con l'occupazione} {cc:923 Tali sono le cose abbandonate}
++ Le cose perse invece hanno un proprietario: vanno consegnate al sindaco. {cc:927 deve consegnarla senza ritardo}
+> Quello che è nei cassonetti o nell'isola ecologica può essere già del Comune: chiedi prima di prendere.
+? che cosa; dove era; segni che fosse abbandonata
+~ Posso prendere un mobile lasciato vicino ai rifiuti? | Ho trovato una bici arrugginita nel fosso, è mia? | In strada c'era un divano buttato e me lo sono portato a casa | Ho recuperato una sedia antica dalla discarica | Il vicino ha lasciato sul marciapiede un televisore | Prendere roba dai cassonetti è reato? | Come capisco se una cosa è persa o abbandonata? | L'ex inquilino ha lasciato i mobili, li posso tenere? | Barca abbandonata sulla spiaggia da anni | Ho preso del ferro vecchio da un cantiere chiuso
+
+@ ar_animale_scappato | proprietà | animale scappato nel terreno di un altro
++ Puoi inseguirlo nel terreno del vicino, pagando gli eventuali danni. {cc:925 possono essere inseguiti dal proprietario nel fondo altrui, salvo il diritto del proprietario del fondo a indennità per il danno}
++ Se sai dov'è e non lo reclami entro venti giorni, resta a chi l'ha preso. {cc:925 se non sono reclamati entro venti giorni}
++ Piccioni, conigli e pesci che passano da soli in un altro allevamento diventano del proprietario di quello. {cc:926 purché non vi siano stati attirati con arte o con frode}
+> Per cani e gatti contano microchip e anagrafe: avvisa subito il Comune e il veterinario.
+? animale; dove si trova; da quando lo sai
+~ Il mio pappagallo è volato dal vicino e non me lo ridà | I miei piccioni sono andati nella piccionaia di un altro | Il pavone è scappato nel giardino accanto | Posso entrare nel campo del vicino per riprendere la capra? | Il cavallo ha saltato il recinto e ha rovinato il campo del confinante | I miei conigli si sono trasferiti nella conigliera di mio cugino | Quanto tempo ho per riprendermi l'animale fuggito? | Ho trovato un falco addestrato con il sonaglio | Il vicino attira i miei colombi con il mangime | Un'oca è entrata da me e nessuno la cerca
+
+@ ar_costruito_con_materiale_altrui | proprietà | costruzione fatta con materiali di un altro
++ Chi costruisce sul proprio terreno con materiali di un altro deve pagarli, se non si possono togliere senza gravi danni. {cc:935 deve pagarne il valore, se la separazione non è chiesta dal proprietario dei materiali}
++ Il proprietario dei materiali ha sei mesi da quando lo sa per chiederli indietro. {cc:935 la rivendicazione dei materiali non è ammessa trascorsi sei mesi}
+> Se i materiali erano rubati c'è anche il lato penale: fai denuncia.
+? materiali; chi li ha usati; data in cui l'hai saputo
+~ Il vicino ha usato i miei mattoni per il suo muro | Ho costruito il gazebo con legno che non era mio | L'impresa ha messo nella mia casa le piastrelle di un altro cliente | Mi hanno preso le tegole e adesso sono sul suo tetto | Ho piantato nel mio orto gli alberi del vivaio non pagati | Il muratore ha usato materiale rubato in casa mia | Posso far smontare il cancello fatto con il mio ferro? | Le mie pietre sono finite nella strada del vicino | Ha cementato i miei blocchi nella sua rampa | Dopo un anno posso chiedere indietro le travi?
+
+@ ar_cose_mescolate | proprietà | cose di due persone mescolate o unite
++ Se si possono separare senza rovinarle ciascuno si riprende la sua. {cc:939 ciascuno conserva la proprietà della cosa sua e ha diritto di ottenerne la separazione}
++ Se non si può, diventano in comune in proporzione al valore. {cc:939 la proprietà ne diventa comune in proporzione del valore delle cose spettanti a ciascuno}
++ Se una vale molto di più, resta tutto al suo proprietario, che paga l'altro. {cc:939 il proprietario della cosa principale acquista la proprietà del tutto}
+> Fai pesare o stimare tutto prima di toccare qualcosa.
+? cose; quantità e valore; chi le ha mescolate
+~ Il mio grano è finito nel silo con quello del vicino | Hanno fuso insieme il mio oro e il suo | Il vino delle due cantine è stato mescolato | La mia pietra è stata montata sull'anello di un'altra persona | L'olio del frantoio è stato unito a quello degli altri | Il mio motore è stato messo sulla sua barca | Il miele di due apicoltori nello stesso fusto | Hanno mischiato le mie pecore con le sue | Come si divide il raccolto unito per sbaglio? | Il tappezziere ha usato la mia stoffa sul divano di un altro cliente
+
+@ ar_lavorato_materia_altrui | proprietà | oggetto nuovo fatto con materiale di un altro
++ Chi crea una cosa nuova con materiale non suo ne diventa proprietario, pagando il materiale. {cc:940 ne acquista la proprietà pagando al proprietario il prezzo della materia}
++ Se il materiale vale molto più del lavoro la cosa è del proprietario del materiale, che paga la mano d'opera. {cc:940 la cosa spetta al proprietario della materia, il quale deve pagare il prezzo della mano d'opera}
+> Metti a confronto il valore del materiale e quello del lavoro con due preventivi.
+? materiale; lavoro fatto; valori
+~ Ho scolpito una statua con un marmo che non era mio | La sarta ha fatto un abito con la mia seta e non me lo dà | Ha costruito un tavolo con il mio legno, di chi è? | Un artista ha dipinto sulla mia tela | L'orafo ha fatto un bracciale con le mie monete d'oro | Ho fatto il vino con l'uva del vicino | Mio fratello ha realizzato una libreria con le assi di papà | Il fabbro ha usato il mio ferro per un cancello che ha venduto | Con la mia lana ha fatto un tappeto | Ho restaurato un mobile rotto trasformandolo, è mio?
+
+@ ar_garage_sotto_terreno | immobili | costruire sotto il terreno di un altro
++ Si può concedere il diritto di costruire e tenere un locale sotto il terreno di un altro, come un garage interrato. {cc:955 il diritto di fare e mantenere costruzioni al disotto del suolo altrui} {cc:952 Il proprietario può costituire il diritto di fare e mantenere al disopra del suolo una costruzione}
+> Serve un atto dal notaio, con durata, accessi e chi paga i danni.
+? chi è il proprietario sopra; durata; progetto
+~ Vogliono fare un parcheggio sotto il nostro cortile | Posso scavare una cantina sotto il giardino del vicino? | Il box interrato è sotto un terreno del Comune | Mi hanno venduto un garage sotto una piazza per novant'anni | Concedere il sottosuolo del mio terreno a un'impresa | Il condominio cede il sottosuolo per fare i box | La mia cantina va sotto la casa accanto | Una società vuole costruire un deposito sotto il mio campo | Chi è proprietario di quello che si costruisce sotto terra? | Metropolitana sotto la mia casa, possono?
+
+@ ar_diritto_uso | immobili | diritto d'uso su un terreno o su una cosa
++ Chi ha il diritto d'uso può servirsi della cosa e raccogliere i frutti che servono a lui e alla famiglia, non di più. {cc:1021 può raccogliere i frutti per quanto occorre ai bisogni suoi e della sua famiglia}
++ Non può cederlo né affittarlo. {cc:1024 non si possono cedere o dare in locazione}
+> È diverso dall'usufrutto, che permette anche di affittare.
+? atto che dà il diritto; uso che ne fai; proprietario
+~ Ho il diritto d'uso sull'orto di mio zio, posso vendere la verdura? | Differenza fra uso e usufrutto | Mi hanno lasciato l'uso di un terreno, lo posso affittare? | Il posto auto è in uso esclusivo, posso darlo a un amico? | Ho l'uso del giardino condominiale scritto nel rogito | Chi ha l'uso della barca può noleggiarla? | L'usuario si prende tutto il raccolto | Diritto d'uso su un magazzino, quanto dura? | Lascio a mia sorella l'uso della vigna | Il proprietario mi impedisce di raccogliere le olive del campo che ho in uso
+
+@ ar_abitazione_chi_puo_viverci | immobili | chi può vivere nella casa con diritto di abitazione
++ Puoi viverci con la tua famiglia, compresi i figli nati, adottati o riconosciuti dopo, e chi vive con te per assisterti. {cc:1022 può abitarla limitatamente ai bisogni suoi e della sua famiglia} {cc:1023 i figli nati dopo che è cominciato il diritto d'uso o d'abitazione} {cc:1023 le persone che convivono con il titolare del diritto per prestare a lui o alla sua famiglia i loro servizi}
++ Chi usa tutta la casa paga riparazioni ordinarie e tasse. {cc:1025 è tenuto alle spese di coltura, alle riparazioni ordinarie e al pagamento dei tributi come l'usufruttuario}
+> Non puoi affittarla, nemmeno in parte.
+? atto o eredità; chi vive nella casa; spese contese
+~ Ho il diritto di abitazione, può venire a vivere da me la badante? | Vedova con diritto di abitazione, mio figlio può trasferirsi qui? | Chi paga le tasse della casa in cui ho il diritto di abitare? | Il proprietario non vuole che mia figlia viva con me | Ho il diritto di abitazione e vorrei affittare una stanza | La caldaia si è rotta e ho solo il diritto di abitazione | Mi sono risposato, mia moglie può vivere nella casa? | Uso solo due stanze, devo pagare tutte le spese? | I figli del defunto vogliono mandare via il mio compagno | Con il diritto di abitazione posso ospitare i nipoti?
+
+@ ar_acqua_attraverso_vicino | acque | far passare l'acqua nel terreno del vicino
++ Il vicino deve lasciar passare nei suoi terreni l'acqua che ti serve per vivere o per lavorare la terra. {cc:1033 è tenuto a dare passaggio per i suoi fondi alle acque di ogni specie}
++ Non vale per case, cortili e giardini. {cc:1033 Sono esenti da questa servitù le case, i cortili, i giardini e le aie ad esse attinenti}
++ Prima dei lavori devi pagare il valore del terreno occupato e i danni. {cc:1038 deve pagare il valore, secondo la stima, dei terreni da occupare}
+> Proponi il percorso che dà meno fastidio, con un disegno.
+? da dove arriva l'acqua; percorso; uso
+~ Il confinante non vuole l'acquedotto sul suo terreno | Quanto pago per far passare le condutture dell'acqua? | L'unico modo per avere acqua è attraversare il giardino di un altro | Devo portare l'acqua alla stalla attraverso un terreno altrui | Il vicino vuole scavare da me per i suoi tubi dell'acqua | Acquedotto forzoso, che cosa significa? | La sorgente è dall'altra parte del campo di mio cugino | Mi ha tagliato il tubo che passava dal suo terreno | Posso rifiutare il passaggio dell'acqua nel mio cortile?
+
+@ ar_scarico_attraverso_vicino | acque | far passare gli scarichi nel terreno del vicino
++ Puoi chiedere di far passare nel terreno del vicino l'acqua in eccesso, se lui non la vuole ricevere. {cc:1043 al fine di scaricare acque sovrabbondanti che il vicino non consente di ricevere nel suo fondo}
++ Vale anche per gli scarichi sporchi, con le precauzioni necessarie. {cc:1043 purché siano adottate le precauzioni atte a evitare qualsiasi pregiudizio o molestia}
+> Serve comunque il rispetto delle regole del Comune sulle fognature.
+? tipo di scarico; percorso; altre soluzioni
+~ La fogna può passare solo dal terreno del vicino | Il campo si allaga e devo scaricare l'acqua verso il fosso del vicino | Il confinante vuole mettere il tubo della fossa biologica da me | Per allacciarmi alla fognatura devo passare da un altro terreno | Scarico coattivo delle acque, che cos'è? | Le acque nere del vicino passano sotto il mio orto | Come porto via l'acqua in eccesso dalla mia vigna? | Il tubo di scarico perde nel terreno che attraversa | Posso obbligarlo a lasciarmi passare con la fognatura?
+
+@ ar_casa_senza_acqua | acque | casa senza acqua e vicino che ne ha in più
++ Se in casa manca l'acqua per vivere e averla costerebbe troppo, il vicino deve lasciarti prendere quella che gli avanza. {cc:1049 deve consentire che sia dedotta l'acqua di sopravanzo nella misura indispensabile per le necessità anzidette}
++ Prima dei lavori paghi il valore dell'acqua per un anno e tutte le opere. {cc:1049 deve pagarsi il valore dell'acqua, che si chiede di dedurre, calcolato per un'annualità}
+> Chiedi al gestore quanto costa l'allaccio: serve a dimostrare che sarebbe troppo caro.
+? quanta acqua serve; costo dell'allaccio; acqua del vicino
+~ La mia casa in campagna non ha acqua e il vicino ha un pozzo | L'acquedotto non arriva da noi | Il confinante ha una sorgente abbondante ma non me ne dà | Per gli animali non ho abbastanza acqua | L'allaccio costa ventimila euro, posso usare l'acqua del vicino? | Ho comprato una baita senza acqua potabile | Il vicino può negarmi l'acqua che butta via? | Quanto si paga per prendere acqua dal pozzo di un altro? | Il nostro pozzo si è seccato | D'estate restiamo senz'acqua e lui riempie la piscina
+
+@ ar_strada_troppo_stretta | servitù | strada che c'è ma non basta per il terreno
++ Se la tua strada è troppo stretta e non si può allargare, il giudice può darti un passaggio dal vicino anche se il terreno non è chiuso. {cc:1052 ma questo è inadatto o insufficiente ai bisogni del fondo e non può essere ampliato}
++ Il codice parla di esigenze agricole o industriali; la Corte costituzionale nel 1999 ha aggiunto le persone con disabilità. {cc:1052 risponde alle esigenze dell'agricoltura o dell'industria}
+> Porta foto, misure e una perizia che dica perché la strada attuale non si può allargare.
+? larghezza della strada; mezzi che devono passare; uso del terreno
+~ Il trattore non passa dalla stradina che ho | Ho un accesso ma è una scala ripida e mio figlio è in carrozzina | Il camion non riesce ad arrivare al capannone | La strada c'è ma è troppo stretta per la mietitrebbia | Posso avere un passaggio dal vicino se il mio è scomodo? | L'ambulanza non arriva a casa nostra dalla strada attuale | Il sentiero non si può allargare perché c'è la roccia | Il mio terreno non è chiuso ma l'ingresso non basta | Per raggiungere la serra devo fare tre chilometri di giro | Passaggio più largo attraverso il campo di un altro
+
+@ ar_passaggio_non_serve_piu | servitù | passaggio obbligato che non serve più
++ Se il passaggio non è più necessario, per esempio perché è stata fatta una strada, si può far togliere. {cc:1055 può essere soppresso in qualunque tempo a istanza del proprietario del fondo dominante o del fondo servente}
++ Chi lo subiva deve restituire i soldi ricevuti, ma il giudice può ridurli. {cc:1055 Quest'ultimo deve restituire il compenso ricevuto}
+> Vale per il passaggio dato perché il terreno era chiuso, non per quello nato da un contratto libero.
+? come è nato il passaggio; nuova strada; somma pagata
+~ Il vicino passa ancora da me ma ora ha la strada sua | Hanno fatto una via pubblica davanti al suo campo, deve smettere di passare? | Posso togliere la servitù se il terreno non è più chiuso? | Mi aveva pagato per il passaggio, devo ridargli i soldi? | Ha comprato il terreno accanto e adesso arriva da solo alla strada | Il passaggio obbligato non serve più a nessuno | Come cancello il passaggio dato dal giudice trent'anni fa? | Il mio vicino ha due accessi e usa sempre il mio | Pago ogni anno per un passaggio che non uso più | Con la nuova strada il passaggio dal mio cortile finisce?
+
+@ ar_passaggio_da_uno_solo | servitù | passaggio concesso da un solo comproprietario
++ Se il terreno è di più persone, il passaggio nasce solo quando lo concedono tutti. {cc:1059 non è costituita se non quando gli altri l'hanno anch'essi concessa}
++ Chi ha detto sì però non può più impedirtelo. {cc:1059 obbliga il concedente e i suoi eredi o aventi causa a non porre impedimento}
+> Prima di pagare, controlla in catasto quanti sono i proprietari.
+? comproprietari; accordo scritto; chi si oppone
+~ Mio cugino mi ha dato il passaggio ma il terreno è anche dei suoi fratelli | Uno dei proprietari mi ha fatto passare e l'altro ha chiuso | Ho pagato il passaggio a uno solo dei tre fratelli | Può mia sorella concedere il passaggio sul campo che è di tutti e due? | Il comproprietario ha firmato una servitù senza dirmelo | Serve la firma di tutti per una servitù? | Gli eredi di chi mi aveva fatto passare adesso dicono no | Il marito ha dato il permesso ma la moglie proprietaria no | Il condominio ha concesso il passaggio con la firma di uno | Servitù su terreno in comunione
+
+@ ar_servitu_con_usufrutto | servitù | passaggio su un terreno in usufrutto
++ Il proprietario può concedere il passaggio senza chiedere all'usufruttuario, se non gli toglie niente. {cc:1060 senza il consenso dell'usufruttuario, imporre sul fondo le servitù che non pregiudicano il diritto di usufrutto}
+> Se il passaggio disturba davvero chi ha l'usufrutto, serve anche il suo consenso.
+? chi è nudo proprietario; chi ha l'usufrutto; disturbo
+~ Ho l'usufrutto e mio nipote ha dato il passaggio al vicino | Mia zia usufruttuaria non vuole che passi nessuno | Serve la firma dell'usufruttuario per il passaggio? | Passano davanti alla casa di cui ho l'usufrutto | Il figlio proprietario ha venduto il passaggio senza dirlo a mamma | Chi decide sul passaggio se c'è l'usufrutto? | Il vicino ha un accordo solo con il nudo proprietario | Nuda proprietà mia e usufrutto di papà: chi firma per la strada? | Il vicino chiede di passare e la nonna ha l'usufrutto del campo
+
+@ ar_terreno_diviso_passaggio | servitù | terreno diviso e diritto di passaggio
++ Se si divide il terreno che ha il passaggio, il diritto resta a ogni parte, senza peggiorare le cose per il vicino. {cc:1071 la servitù è dovuta a ciascuna porzione, senza che però si renda più gravosa la condizione del fondo servente}
++ Se si divide quello su cui si passa, restano obbligate solo le parti attraversate. {cc:1071 le altre parti sono liberate}
+> Nell'atto di divisione disegna il percorso e scrivi chi ripara la strada.
+? quale terreno è stato diviso; percorso; nuovi proprietari
+~ Il campo del vicino è stato diviso in dieci lotti e tutti passano da me | Abbiamo diviso il terreno con mio fratello, il passaggio vale per tutti e due? | Hanno costruito sei villette e usano la mia stradina | La strada passa solo sulla parte di mia sorella, io sono libero? | Dopo la divisione il vicino dice che non ho più il passaggio | Il fondo servente è stato venduto a pezzi | Troppe auto da quando hanno frazionato il terreno | Ho comprato un lotto, ho diritto di passare come prima? | La servitù resta dopo il frazionamento? | Con la divisione dell'eredità il passaggio è rimasto solo su un lotto
+
+@ ar_regole_fra_comproprietari | proprietà | regole fra comproprietari di una casa
++ La maggioranza, calcolata in base alle quote, può fare un regolamento per usare la cosa e scegliere chi la gestisce. {cc:1106 può essere formato un regolamento per l'ordinaria amministrazione e per il miglior godimento della cosa comune} {cc:1106 può essere delegata ad uno o più partecipanti, o anche a un estraneo}
++ Chi non è d'accordo può andare dal giudice entro trenta giorni. {cc:1107 entro trenta giorni dalla deliberazione che lo ha approvato}
+> Scrivete turni, spese e ospiti: è il modo migliore per non litigare.
+? quote; decisione presa; data
+~ La casa al mare è di quattro fratelli, come facciamo i turni? | I miei cugini hanno deciso le regole senza di me | Possiamo nominare uno che gestisca la casa di famiglia? | Mia sorella usa la casa comune tutta l'estate | Ho votato contro il regolamento della casa in comune | Quanto tempo ho per contestare la decisione dei comproprietari? | Vogliamo un regolamento per il terreno di tutti | Chi ha il sessanta per cento può decidere i turni? | Un amministratore per l'immobile ereditato in comune | Mi hanno comunicato le nuove regole della casa comune per posta
+
+@ ar_decisione_comproprietari_dannosa | proprietà | decisione dei comproprietari che mi danneggia
++ Chi è in minoranza può andare dal giudice se la decisione danneggia molto la cosa comune o se non è stato avvisato prima. {cc:1109 se la deliberazione è gravemente pregiudizievole alla cosa comune} {cc:1105 tutti i partecipanti siano stati preventivamente informati dell'oggetto della deliberazione}
++ Il tempo è di trenta giorni. {cc:1109 L'impugnazione deve essere proposta, sotto pena di decadenza, entro trenta giorni}
+> Si può chiedere al giudice di fermare i lavori nel frattempo.
+? decisione; quote; come sei stato avvisato
+~ Gli altri proprietari vogliono abbattere la stalla in comune | Hanno deciso di affittare la casa comune senza avvisarmi | La maggioranza vuole trasformare il giardino di tutti in parcheggio | Ho solo un quinto e fanno tutto senza di me | I miei fratelli hanno venduto gli alberi del bosco comune | Posso bloccare i lavori votati dai comproprietari? | Non mi hanno chiamato alla riunione sulla casa di famiglia | La decisione dei cugini rovina l'immobile | Entro quando impugno la decisione sulla cosa comune? | Vogliono spendere una fortuna per la casa comune contro il mio parere
+
+@ ar_dividere_casa_in_due | proprietà | dividere davvero una casa o un terreno in comune
++ Se la cosa si può dividere comodamente, ciascuno riceve un pezzo secondo la sua quota. {cc:1114 La divisione ha luogo in natura, se la cosa può essere comodamente divisa}
++ I creditori di un comproprietario possono partecipare alla divisione. {cc:1113 possono intervenire nella divisione a proprie spese}
+> Se non si può dividere, uno la prende e paga gli altri, oppure si vende.
+? quote; planimetria; debiti di qualcuno
+~ Vogliamo dividere la casa in due appartamenti, uno a testa | Io e mio fratello abbiamo un terreno insieme e vogliamo due pezzi | La villa si può dividere senza rovinarla? | Il mio comproprietario non vuole dividere | La banca di mio cugino vuole entrare nella divisione | Possiamo fare due lotti con quote diverse? | Come si divide un capannone fra due soci? | L'altro proprietario ha dei debiti, la divisione si può fare? | Io ho un terzo, quale parte mi tocca? | Frazionare la casa comune e intestarsi un piano ciascuno
+
+@ ar_uso_vietato_parti_comuni | condominio | spazio comune usato per un altro scopo
++ Se qualcuno rovina o cambia lo scopo di una parte comune, anche un solo condomino può diffidarlo e far convocare l'assemblea. {cc:1117quater l'amministratore o i condomini, anche singolarmente, possono diffidare l'esecutore}
++ L'assemblea può decidere di andare dal giudice. {cc:1117quater per far cessare la violazione, anche mediante azioni giudiziarie}
+> Fai foto con la data e scrivi all'amministratore.
+? spazio usato; chi lo usa; regolamento
+~ Un condomino usa il cortile come deposito di mobili | Il ristorante ha messo i tavoli nel nostro androne | Hanno trasformato il locale bici in un'officina | Il vicino parcheggia il furgone nel giardino condominiale | Il portico comune è diventato il magazzino del negozio | Usano la terrazza comune per feste private a pagamento | L'amministratore non fa niente contro chi occupa il pianerottolo | Posso diffidare da solo chi usa male le parti comuni? | Il lavatoio di tutti è diventato una stanza da affittare | Nel cortile hanno aperto un autolavaggio
+
+@ ar_venduto_due_volte_oggetto | proprietà | stesso oggetto venduto a due persone
++ Se una cosa mobile è venduta a più persone, vince chi per primo l'ha ricevuta in buona fede, anche se ha comprato dopo. {cc:1155 quella tra esse che ne ha acquistato in buona fede il possesso è preferita alle altre}
++ Chi resta senza può chiedere indietro i soldi e i danni a chi ha venduto. {cc:1218 è tenuto al risarcimento del danno}
+> Per case e terreni è diverso: vince chi trascrive prima.
+? oggetto; chi l'ha in mano; date degli acquisti
+~ Ha venduto la stessa moto d'epoca a me e a un altro | Avevo pagato il quadro ma l'ha consegnato a un'altra persona | Il violino era già stato venduto a me per primo | Due persone hanno comprato lo stesso orologio dallo stesso venditore | Ho comprato il mobile ma lui l'ha dato a chi offriva di più | L'altro compratore ha già la barca a casa sua | Chi vince se una cosa è venduta due volte? | Ho la ricevuta con data precedente ma non l'oggetto | Il computer usato promesso a me l'ha preso un altro | Mi ha rivenduto un tappeto già pagato da un cliente
+
+@ ar_da_inquilino_a_padrone | proprietà | chi ha una casa in affitto o in prestito e vuole l'usucapione
++ Chi usa una casa con un contratto non la usucapisce finché le cose restano così: deve opporsi apertamente al proprietario, o ricevere un titolo da un altro. {cc:1141 in forza di opposizione da lui fatta contro il possessore} {cc:1164 se il titolo del suo possesso non è mutato}
++ I vent'anni partono da quel momento. {cc:1164 decorre dalla data in cui il titolo del possesso è stato mutato}
+> Smettere di pagare l'affitto da solo di regola non basta.
+? contratto iniziale; quando sono cambiate le cose; atti verso il proprietario
+~ Sono in affitto da trent'anni e il padrone è sparito, la casa è mia? | Mio zio mi aveva prestato la casa vent'anni fa | Non pago l'affitto dal 1995, posso usucapire? | L'inquilino dice che ormai l'appartamento è suo | Il custode della villa la vuole per usucapione | Avevo l'usufrutto e voglio diventare proprietario | Il comodato può diventare usucapione? | Ho cambiato la serratura al proprietario vent'anni fa | Mio cugino vive gratis nella casa di papà e la reclama | Interversione del possesso, che cosa vuol dire?
+
+@ ar_ha_comprato_cosa_tolta | proprietà | casa o terreno tolto con la forza e poi venduto
++ Puoi chiedere la restituzione anche a chi l'ha comprato, se sapeva che ti era stato tolto. {cc:1169 fatto con la conoscenza dell'avvenuto spoglio}
++ C'è un anno di tempo da quando ti è stato tolto. {cc:1168 entro l'anno dal sofferto spoglio}
+> Se chi ha comprato non sapeva niente resta la causa di proprietà, più lunga.
+? quando è successo; chi ha comprato; che cosa sapeva
+~ Mi hanno occupato il box e poi l'hanno venduto a un altro | Il vicino si è preso la striscia di terra e ha venduto tutto | Il nuovo proprietario sapeva che il terreno mi era stato tolto | Ha cambiato la serratura e ha rivenduto l'appartamento | Posso agire contro chi ha comprato da chi mi ha spogliato? | Il compratore dice che non c'entra con quello che è successo prima | Mi hanno chiuso il passaggio e poi hanno venduto la casa | La cantina occupata è già passata a un'altra persona | Tolto con la forza il campo e ceduto al cognato | Chi ha acquistato era presente quando mi hanno buttato fuori
+
+@ ar_chiesa_privata | proprietà | chiesa o cappella di proprietà privata
++ Una chiesa aperta al culto cattolico, anche se è di un privato, non può essere usata per altro finché dura il culto, nemmeno se viene venduta. {cc:831 non possono essere sottratti alla loro destinazione neppure per effetto di alienazione}
+> Per cambiarne l'uso serve prima l'atto dell'autorità della Chiesa che chiude il culto.
+? proprietario; se si celebrano messe; vincoli storici
+~ Ho comprato una cappella, posso farci una casa? | Nella villa ereditata c'è una chiesetta ancora usata | Vogliono trasformare la chiesa in un ristorante | La cappella di famiglia è aperta alle messe, posso chiuderla? | Vendono una chiesa sconsacrata, che cosa controllo? | Il parroco dice che non posso chiudere la mia cappella | Un privato può essere proprietario di una chiesa? | Vorrei fare concerti nella chiesetta di mia proprietà | Che cosa serve per cambiare uso a una chiesa? | Mio nonno ha lasciato un oratorio dove dicono ancora messa

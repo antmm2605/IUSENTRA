@@ -1,0 +1,343 @@
+# Persone, matrimonio, beni dei coniugi, figli, tutela, alimenti, danni: punti precisi (27/12/2026). Norme rilette parola per parola.
+@ ar_assoc_delibera | associazioni | annullare una decisione dell'assemblea di un'associazione
++ Le decisioni contro la legge o lo statuto possono essere annullate dal giudice, su richiesta di qualunque associato. {cc:23 Le deliberazioni dell'assemblea contrarie alla legge, all'atto costitutivo o allo statuto possono essere annullate su istanza degli organi dell'ente, di qualunque associato o del pubblico ministero}
++ Si può chiedere anche di sospenderle subito, per gravi motivi. {cc:23 può sospendere}
+> Prendi lo statuto e il verbale: la violazione va indicata con precisione.
+? statuto; verbale; convocazione
+~ l'assemblea della mia associazione ha votato senza avvisarmi | impugnare una delibera dell'associazione | il circolo ha cambiato lo statuto senza i voti necessari | il presidente ha contato male i voti in assemblea | la pro loco ha deciso cose contro lo statuto | come faccio annullare l'elezione del direttivo? | sospensione della delibera di un'associazione | la mia associazione ha aumentato le quote in modo irregolare | assemblea della società sportiva non valida | votazione truccata nel direttivo del club
+
+@ ar_assoc_dimettersi | associazioni | lasciare un'associazione e riavere la quota
++ Si può sempre uscire, scrivendolo agli amministratori; vale dalla fine dell'anno se lo dici almeno tre mesi prima. {cc:24 L'associato può sempre recedere dall'associazione se non ha assunto l'obbligo di farne parte per un tempo determinato} {cc:24 ha effetto con lo scadere dell'anno in corso, purché sia fatta almeno tre mesi prima}
++ Le quote versate non si riprendono. {cc:37 né pretenderne la quota in caso di recesso}
+> Manda una PEC o una raccomandata: da lì si contano i tre mesi.
+? statuto; data di iscrizione; lettera
+~ voglio uscire da un'associazione e mi chiedono ancora le quote | recesso da associazione non riconosciuta | mi sono dimesso dal circolo: mi ridanno la quota? | il club dice che devo pagare tutto l'anno | come si scrive la lettera di dimissioni da un'associazione? | sono socio di un'associazione e non riesco a cancellarmi | quanto preavviso serve per lasciare il sindacato? | l'associazione può trattenermi per forza? | ho lasciato la banda musicale e vogliono altri soldi | la quota versata all'associazione è persa?
+
+@ ar_assoc_convocare | associazioni | presidente che non convoca l'assemblea
++ L'assemblea va convocata almeno una volta l'anno per il bilancio, e quando lo chiede almeno un decimo degli associati. {cc:20 deve essere convocata dagli amministratori una volta l'anno per l'approvazione del bilancio} {cc:20 quando ne è fatta richiesta motivata da almeno un decimo degli associati}
++ Se il presidente non lo fa, può ordinarlo il tribunale. {cc:20 la convocazione può essere ordinata dal presidente del tribunale}
+> Raccogliete le firme con il motivo scritto: senza motivo la richiesta non vale.
+? statuto; firme; richiesta scritta
+~ il presidente dell'associazione non fa mai l'assemblea | non vediamo un bilancio del circolo da tre anni | come si obbliga il direttivo a convocare i soci? | un decimo dei soci può chiedere l'assemblea? | convocazione dell'assemblea ordinata dal tribunale | la società sportiva non presenta i conti | il presidente del club fa tutto da solo | vogliamo cambiare il presidente ma non convoca nessuno | bilancio dell'associazione mai approvato | i soci chiedono l'assemblea e nessuno risponde
+
+@ ar_domicilio_eletto | persone | scegliere un indirizzo per un affare o una causa
++ Si può scegliere un indirizzo speciale per un atto o un affare, ma va scritto in modo chiaro. {cc:47 Si può eleggere domicilio speciale per determinati atti o affari} {cc:47 Questa elezione deve farsi espressamente per iscritto}
++ La residenza è dove si abita di solito, il domicilio dove si hanno gli interessi principali. {cc:43 La residenza è nel luogo in cui la persona ha la dimora abituale}
+> Se hai scelto l'indirizzo di un avvocato o di un amico, controlla che ti avvisi: gli atti arrivano lì.
+? contratto o verbale; indirizzo scelto
+~ nel contratto ho eletto domicilio da un'altra parte | che cosa vuol dire eleggere domicilio? | la polizia mi ha fatto scegliere dove ricevere gli atti | elezione di domicilio presso l'avvocato | posso cambiare il domicilio eletto? | le lettere arrivano a casa di mio cugino perché avevo dato il suo indirizzo | differenza tra residenza e domicilio eletto | nel mutuo c'è scritto che eleggo domicilio nella casa comprata | ho cambiato avvocato e gli atti vanno ancora al vecchio | domicilio speciale per un affare
+
+@ ar_scomparso_curatore | persone | persona sparita da poco: chi si occupa dei suoi beni
++ Se di una persona non si hanno più notizie, i familiari possono chiedere al tribunale un curatore che si occupi delle sue cose. {cc:48 può nominare un curatore che rappresenti la persona}
++ Dopo un anno si può chiedere la dichiarazione di assenza. {cc:49 Trascorso un anno} {cc:49 ne sia dichiarata l'assenza}
+> Fai subito la denuncia di scomparsa: la data dell'ultima notizia conta per tutto.
+? denuncia di scomparsa; ultima notizia; beni e scadenze
+~ mio fratello è sparito da sei mesi e ha un negozio aperto | mio padre è scomparso in montagna e la banca blocca tutto | chi paga il mutuo di una persona scomparsa? | curatore dello scomparso | mio marito è andato via e nessuno sa dov'è | come si gestisce la casa di una persona sparita? | dichiarazione di assenza dopo un anno | mio zio non dà notizie dall'estero da due anni | posso usare il conto del coniuge scomparso? | bisogna vendere un bene di una persona che non si trova più
+
+@ ar_scomparso_torna | persone | persona creduta morta che ritorna
++ Se torna, riprende i suoi beni nello stato in cui si trovano. {cc:66 ricupera i beni nello stato in cui si trovano}
++ Il nuovo matrimonio del coniuge diventa nullo, ma restano gli effetti già prodotti. {cc:68 è nullo, qualora la persona della quale fu dichiarata la morte presunta ritorni} {cc:68 Sono salvi gli effetti civili del matrimonio dichiarato nullo}
+> Se i beni sono stati venduti ha diritto al prezzo ancora da incassare o a ciò che è stato comprato con quei soldi.
+? sentenza di morte presunta; beni; matrimonio
+~ mio marito dichiarato morto è ricomparso | che succede se una persona dichiarata morta ritorna? | mi sono risposata e il primo marito è tornato vivo | lo zio scomparso è tornato e rivuole la casa | ritorno dopo la dichiarazione di morte presunta | abbiamo venduto i beni dello scomparso e lui è vivo | il matrimonio dopo la morte presunta resta valido? | mio padre era sparito vent'anni fa e adesso è qui | devo ridare l'eredità se la persona è viva? | nullità del nuovo matrimonio per ritorno dell'assente
+
+@ ar_erede_scomparso | successioni | erede che non si trova o non si sa se è vivo
++ Se non si sa se un erede è ancora vivo, la sua parte va agli altri, salvo che abbia figli che prendono il suo posto. {cc:70 la successione è devoluta a coloro ai quali sarebbe spettata in mancanza della detta persona, salvo il diritto di rappresentazione}
++ Chi la riceve deve fare l'inventario e può dover dare una garanzia. {cc:70 procedere all'inventario dei beni}
+> Se invece l'erede è vivo ma irreperibile, si può chiedere un curatore al tribunale.
+? certificati anagrafici; ultime notizie; altri eredi
+~ un erede è emigrato in Argentina e non sappiamo se è vivo | non troviamo il cugino che dovrebbe ereditare | la divisione è ferma perché manca un erede che non si trova | erede irreperibile e successione | mio fratello è sparito da vent'anni e papà è morto | come si divide se uno degli eredi non dà notizie? | quota dell'erede di cui si ignora l'esistenza | il notaio dice che manca un erede sconosciuto | gli zii d'America nella successione | posso vendere la casa ereditata senza l'erede scomparso?
+
+@ ar_lutto_vedovile | famiglia | quanto aspettare prima di risposarsi
++ La donna di regola deve aspettare trecento giorni dalla fine del matrimonio precedente. {cc:89 Non può contrarre matrimonio la donna, se non dopo trecento giorni}
++ Dopo un divorzio arrivato da una separazione l'attesa di regola non serve, e il tribunale può autorizzare prima se non c'è una gravidanza. {cc:89 Sono esclusi dal divieto} {cc:89 può autorizzare il matrimonio quando è inequivocabilmente escluso lo stato di gravidanza}
+> Per l'uomo non c'è nessuna attesa.
+? sentenza di divorzio o certificato di morte; data
+~ sono vedova e voglio risposarmi subito | dopo il divorzio quanto devo aspettare per sposarmi di nuovo? | divieto temporaneo di nuove nozze | trecento giorni prima del nuovo matrimonio | mio marito è morto a marzo, posso sposarmi a settembre? | il comune mi ha detto che devo aspettare dieci mesi | il lutto vedovile esiste ancora? | posso chiedere al tribunale di sposarmi prima? | anche gli uomini devono aspettare per risposarsi? | matrimonio subito dopo la sentenza di divorzio
+
+@ ar_pubblicazioni_scadute | famiglia | pubblicazioni di matrimonio scadute o rifiutate
++ Ci si sposa dal quarto giorno dopo le pubblicazioni ed entro centottanta giorni; poi vanno rifatte. {cc:99 non può essere celebrato prima del quarto giorno dopo compiuta la pubblicazione} {cc:99 Se il matrimonio non è celebrato nei centottanta giorni successivi, la pubblicazione si considera come non avvenuta}
++ Se il comune le rifiuta deve scrivere perché, e si può fare ricorso al tribunale. {cc:98 rilascia un certificato coi motivi del rifiuto} {cc:98 Contro il rifiuto è dato ricorso al tribunale}
+> Per gravi motivi il tribunale può accorciare i tempi.
+? pubblicazioni; certificato del comune; data scelta
+~ abbiamo fatto le pubblicazioni un anno fa, valgono ancora? | il comune non vuole fare le pubblicazioni di matrimonio | quanto durano le pubblicazioni? | sono passati sei mesi dalle pubblicazioni e non ci siamo sposati | quanti giorni prima vanno fatte le pubblicazioni? | rifiuto della pubblicazione di matrimonio | possiamo saltare le pubblicazioni? | abbiamo rimandato le nozze: vanno rifatti i documenti? | ricorso contro l'ufficiale di stato civile che nega il matrimonio | matrimonio urgente senza aspettare le pubblicazioni
+
+@ ar_parenti_che_si_sposano | famiglia | matrimonio fra parenti
++ Sono vietati i matrimoni fra genitori e figli, fratelli, zii e nipoti, suoceri e generi o nuore. {cc:87 gli ascendenti e i discendenti in linea retta} {cc:87 i fratelli e le sorelle germani, consanguinei o uterini} {cc:87 lo zio e la nipote, la zia e il nipote} {cc:87 gli affini in linea retta}
++ I cugini possono sposarsi. {cc:87 Non possono contrarre matrimonio fra loro}
+> Per zii e nipoti, e in alcuni casi per gli affini, il tribunale può dare un permesso.
+? grado di parentela; certificati
+~ due cugini possono sposarsi? | posso sposare la sorella della mia ex moglie? | mio zio vuole sposare sua nipote | impedimento di parentela nel matrimonio | cugini di primo grado e nozze | posso sposare la vedova di mio figlio? | dispensa del tribunale per sposare un parente | i fratelli adottivi possono sposarsi? | cognati che si vogliono sposare | divieto di matrimonio fra affini
+
+@ ar_coniuge_ha_nascosto | famiglia | malattia o segreto grave scoperto dopo le nozze
++ Il matrimonio si può annullare se l'altro ha nascosto una malattia grave, una condanna pesante o una gravidanza con un altro, e non ti saresti sposato sapendolo. {cc:122 errore essenziale su qualità personali dell'altro coniuge} {cc:122 non avrebbe prestato il suo consenso}
++ Non si può più fare se avete vissuto insieme un anno dopo averlo scoperto. {cc:122 vi è stata coabitazione per un anno}
+> Se la nullità è colpa dell'altro, spetta un'indennità pari almeno a tre anni di mantenimento.
+? che cosa è stato nascosto; quando l'hai scoperto; prove
+~ dopo il matrimonio ho scoperto che è malata da anni e non me l'aveva detto | mio marito non mi aveva detto di essere stato in carcere | mia moglie era incinta di un altro quando ci siamo sposati | errore sulle qualità del coniuge | posso annullare il matrimonio perché mi ha mentito? | mi ha nascosto di non poter avere figli | mi hanno costretta a sposarmi con le minacce | matrimonio per paura della famiglia | ha nascosto una dipendenza dalla droga prima delle nozze | entro quando posso chiedere l'annullamento del matrimonio?
+
+@ ar_nozze_nulle_effetti | famiglia | effetti di un matrimonio annullato
++ Per chi era in buona fede il matrimonio vale fino alla sentenza. {cc:128 gli effetti del matrimonio valido si producono, in favore dei coniugi, fino alla sentenza che pronunzia la nullità, quando i coniugi stessi lo hanno contratto in buona fede}
++ I figli restano figli a tutti gli effetti. {cc:128 ha gli effetti del matrimonio valido rispetto ai figli}
++ Chi ha causato la nullità paga un'indennità pari almeno a tre anni di mantenimento. {cc:129bis una somma corrispondente al mantenimento per tre anni}
+> Vale anche per l'annullamento della Chiesa, quando è riconosciuto in Italia.
+? sentenza; figli; buona fede
+~ il matrimonio è stato annullato: e i figli? | la Sacra Rota ha annullato il matrimonio, mi spetta qualcosa? | matrimonio putativo | dopo l'annullamento ho diritto al mantenimento? | la casa comprata insieme dopo la nullità del matrimonio | il mio matrimonio era nullo ma io non lo sapevo | indennità del coniuge in mala fede | i figli di un matrimonio nullo ereditano? | mi ha sposata quando era già sposato: cosa mi spetta? | effetti della nullità del matrimonio
+
+@ ar_separazione_beni_dopo | famiglia | passare alla separazione dei beni dopo le nozze
++ Si può fare in ogni momento, davanti al notaio. {cc:162 Le convenzioni matrimoniali debbono essere stipulate per atto pubblico sotto pena di nullità} {cc:162 Le convenzioni possono essere stipulate in ogni tempo}
++ Vale verso gli altri solo quando è annotata accanto all'atto di matrimonio. {cc:162 Le convenzioni matrimoniali non possono essere opposte ai terzi quando a margine dell'atto di matrimonio non risultano annotati}
+> Le cose comprate prima restano di tutti e due finché non le dividete.
+? estratto del matrimonio; beni comprati insieme
+~ siamo in comunione e vogliamo passare alla separazione dei beni | quanto costa cambiare il regime dei beni dopo il matrimonio? | mio marito apre una ditta: conviene la separazione dei beni? | serve il notaio per la separazione dei beni? | non ricordo che cosa abbiamo scelto quando ci siamo sposati | cambio di regime patrimoniale dopo dieci anni | la separazione dei beni protegge la mia casa dai suoi debiti? | annotazione sull'atto di matrimonio della convenzione | possiamo tornare alla comunione dei beni? | la casa già comprata resta in comunione?
+
+@ ar_beni_solo_miei | famiglia | che cosa resta personale nella comunione dei beni
++ Restano personali i beni di prima delle nozze, le eredità e le donazioni, le cose di uso personale o di lavoro e i risarcimenti. {cc:179 i beni di cui, prima del matrimonio, il coniuge era proprietario} {cc:179 per effetto di donazione o successione} {cc:179 i beni di uso strettamente personale} {cc:179 i beni ottenuti a titolo di risarcimento del danno}
++ Anche ciò che compri con quei soldi è personale, ma va scritto nell'atto. {cc:179 purché ciò sia espressamente dichiarato all'atto dell'acquisto}
+> Per una casa l'altro coniuge deve essere presente all'atto e confermarlo.
+? atto di acquisto; provenienza dei soldi
+~ ho ereditato una casa: è anche di mia moglie? | ho comprato casa con i soldi di mio padre dopo le nozze | la casa che avevo prima di sposarmi entra in comunione? | beni personali del coniuge | il risarcimento dell'incidente è anche del marito? | i gioielli di mia nonna sono miei o di tutti e due? | ho venduto un mio terreno e ho comprato un appartamento | lo studio e gli strumenti di lavoro sono in comunione? | donazione dei genitori a un figlio sposato | come dimostro che un bene è solo mio?
+
+@ ar_stipendio_in_comunione | famiglia | stipendio e risparmi nella comunione dei beni
++ Finché siete sposati i soldi che guadagni restano tuoi; quando la comunione finisce si divide quello che è rimasto. {cc:177 i proventi dell'attività separata di ciascuno dei coniugi se, allo scioglimento della comunione, non siano stati consumati}
++ Le case e le cose comprate durante il matrimonio sono invece subito di tutti e due. {cc:177 gli acquisti compiuti dai due coniugi insieme o separatamente durante il matrimonio}
+> Salva gli estratti conto alla data della separazione: contano quelli.
+? estratti conto; data della separazione; acquisti
+~ i soldi sul conto di mio marito sono anche miei? | siamo in comunione: lo stipendio è di tutti e due? | comunione de residuo | dopo la separazione si dividono i risparmi? | lei ha un conto segreto pieno di soldi | la liquidazione entra nella comunione dei beni? | mio marito ha speso tutti i suoi risparmi prima di lasciarmi | i titoli comprati con il mio stipendio di chi sono? | la casa intestata solo a lui ma comprata durante il matrimonio | l'azienda aperta dopo le nozze è anche mia?
+
+@ ar_venduto_senza_mio_consenso | famiglia | coniuge che vende la casa comune senza il consenso dell'altro
++ Per vendere una casa in comunione dei beni servono tutti e due; se manca un consenso, la vendita si può annullare. {cc:184 Gli atti compiuti da un coniuge senza il necessario consenso dell'altro coniuge e da questo non convalidati sono annullabili se riguardano beni immobili}
++ C'è un anno da quando lo si scopre e comunque dalla trascrizione. {cc:184 entro un anno dalla data in cui ha avuto conoscenza dell'atto}
++ Per i mobili e i soldi si può solo pretendere che rimetta a posto. {cc:184 è obbligato su istanza di quest'ultimo a ricostituire la comunione}
+> Fai subito una visura: la data di trascrizione fa partire l'anno.
+? visura; atto di vendita; regime dei beni
+~ mio marito ha venduto la casa senza dirmi niente | mia moglie ha dato in affitto l'appartamento comune senza chiedermelo | atto compiuto senza il consenso del coniuge | ha venduto l'auto che era di tutti e due | posso annullare la vendita fatta da mio marito? | ha messo un'ipoteca sulla casa in comunione da solo | quanto tempo ho per impugnare la vendita del coniuge? | ha venduto i mobili di casa mentre ero via | il notaio doveva chiedere anche a me? | ha firmato un preliminare per la casa comune senza la mia firma
+
+@ ar_quando_finisce_comunione | famiglia | quando finisce la comunione dei beni
++ Finisce con la separazione, il divorzio, la morte, il cambio di regime davanti al notaio o la liquidazione giudiziale di uno dei due. {cc:191 per la separazione personale} {cc:191 per mutamento convenzionale del regime patrimoniale}
++ Nella separazione finisce quando il giudice vi autorizza a vivere separati, o quando firmate l'accordo. {cc:191 nel momento in cui il presidente del tribunale a}
++ Poi si divide tutto a metà, crediti e debiti. {cc:194 ripartendo in parti uguali l'attivo e il passivo}
+> Quello che compri dopo quella data è solo tuo.
+? data della separazione; beni comuni; debiti comuni
+~ da quando non siamo più in comunione dei beni? | ho comprato una macchina dopo l'udienza di separazione: è anche sua? | scioglimento della comunione legale | viviamo separati ma non in tribunale: siamo ancora in comunione? | come si dividono i beni della comunione? | lui guadagna di più e vuole di più nella divisione | la comunione finisce con la morte del coniuge? | la vincita alla lotteria dopo la separazione si divide? | divisione a metà dei beni comuni | anche i debiti si dividono a metà?
+
+@ ar_coniuge_dilapida | famiglia | coniuge che sperpera i soldi della famiglia
++ Se uno amministra male e mette in pericolo i beni, l'altro può chiedere al giudice la separazione dei beni, anche senza separarsi. {cc:193 La separazione giudiziale dei beni può essere pronunziata in caso di interdizione o di inabilitazione di uno dei coniugi o di cattiva amministrazione della comunione}
++ Deve rimborsare i soldi comuni usati per cose sue. {cc:192 Ciascuno dei coniugi è tenuto a rimborsare alla comunione le somme prelevate dal patrimonio comune}
+> Se la causa è il gioco, si può chiedere anche un amministratore di sostegno.
+? estratti conto; debiti; prove delle spese
+~ mio marito si gioca tutto lo stipendio | mia moglie spende i soldi della famiglia in borse e viaggi | cattiva amministrazione della comunione | separazione giudiziale dei beni senza separarsi | lui presta i nostri soldi agli amici | ha perso i risparmi di famiglia in borsa | come fermo un marito che si indebita? | rimborso alla comunione dei soldi usati per sé | mio marito ha la mania delle scommesse | proteggere i risparmi dal coniuge che sperpera
+
+@ ar_fondo_patrimoniale_fare | famiglia | creare un fondo patrimoniale
++ I coniugi, dal notaio, possono riservare case, auto o titoli ai bisogni della famiglia. {cc:167 possono costituire un fondo patrimoniale, destinando determinati beni, immobili o mobili iscritti in pubblici registri, o titoli di credito, a far fronte ai bisogni della famiglia}
++ Per venderli servono tutti e due e, con figli minori, il giudice, salvo che l'atto dica altro. {cc:169 non si possono alienare, ipotecare, dare in pegno o comunque vincolare beni del fondo patrimoniale se non con il consenso di entrambi i coniugi}
+> I conviventi non possono farlo: serve il matrimonio o l'unione civile.
+? beni; figli minori; debiti già esistenti
+~ vogliamo mettere la casa in un fondo patrimoniale | posso vendere una casa che sta nel fondo patrimoniale? | fondo patrimoniale e figli minorenni | i conviventi possono fare il fondo patrimoniale? | quanto dura il fondo patrimoniale? | serve il giudice per vendere un bene del fondo? | il fondo finisce con il divorzio? | proteggere la casa per i figli con un atto dal notaio | mio suocero vuole costituire un fondo per noi | annotazione del fondo patrimoniale
+
+@ ar_fondo_patrimoniale_creditori | famiglia | creditori e casa nel fondo patrimoniale
++ I creditori non possono prenderla solo se sapevano che il debito era per scopi estranei alla famiglia. {cc:170 non può aver luogo per debiti che il creditore conosceva essere stati contratti per scopi estranei ai bisogni della famiglia}
++ Se il fondo è nato dopo il debito, il creditore può farlo cadere entro cinque anni. {cc:2901 siano dichiarati inefficaci nei suoi confronti gli atti di disposizione del patrimonio} {cc:2903 si prescrive in cinque anni dalla data dell'atto}
+> Spetta a chi ha il fondo provare che il debito non era per la famiglia.
+? data del fondo; data e motivo del debito; annotazione
+~ la banca può pignorare la casa nel fondo patrimoniale? | l'Agenzia delle Entrate ha messo l'ipoteca sulla casa nel fondo | revocatoria del fondo patrimoniale | ho fatto il fondo dopo i debiti: vale? | il fondo patrimoniale protegge dai debiti della ditta? | debiti estranei ai bisogni della famiglia | il debitore ha messo tutto nel fondo patrimoniale: che cosa posso fare? | cartelle esattoriali e fondo patrimoniale | chi deve provare che il debito era per il lavoro? | pignoramento di un bene in fondo patrimoniale
+
+@ ar_madre_nega_riconoscimento | famiglia | madre che non vuole il riconoscimento del padre
++ Sotto i quattordici anni serve il consenso del genitore che ha già riconosciuto il figlio, ma non può negarlo se il riconoscimento fa bene al bambino. {cc:250 non può avvenire senza il consenso dell'alt} {cc:250 Il consenso non può essere rifiutato se risponde all'interesse del figlio}
++ In quel caso il padre fa ricorso al giudice. {cc:250 ricorre al giudice competente}
++ Dai quattordici anni decide il figlio. {cc:250 non produce effetto senza il suo assenso}
+> Il padre può chiedere subito anche di incontrare il bambino.
+? atto di nascita; rifiuto scritto; età del figlio
+~ la madre non vuole che io riconosca mio figlio | sono il padre ma sul certificato non ci sono | riconoscimento negato dall'altro genitore | la mia ex dice che il bambino non è mio ma so che lo è | come posso riconoscere un figlio se lei si oppone? | mio figlio ha quindici anni: può rifiutare il mio cognome? | ricorso per il riconoscimento del figlio | è nato mio figlio e lei non mi ha detto niente | posso vedere il bambino prima del riconoscimento? | il padre biologico vuole riconoscere mio figlio dopo anni
+
+@ ar_nonni_pagano | famiglia | nonni chiamati a pagare per i nipoti
++ Se i genitori non hanno mezzi sufficienti, i nonni devono aiutarli a mantenere i figli. {cc:316bis Quando i genitori non hanno mezzi sufficienti, gli altri ascendenti, in ordine di prossimità, sono tenuti a fornire ai genitori stessi i mezzi necessari}
++ Vale per i nonni di tutte e due le parti, solo se nessuno dei due genitori ce la fa. {cc:316bis affinchè possano adempiere i loro doveri nei confronti dei figli}
+> Non basta che il padre non paghi: prima bisogna provare a incassare da lui.
+? redditi dei genitori; tentativi di incasso; redditi dei nonni
+~ mio figlio non paga il mantenimento e la nuora chiede i soldi a me | i nonni devono pagare gli alimenti per i nipoti? | il padre è sparito: posso chiedere ai suoceri? | obbligo degli ascendenti di mantenere i nipoti | ho la pensione minima e vogliono che paghi per i nipoti | il mio ex non lavora ma i suoi genitori sono ricchi | decreto contro i nonni per il mantenimento | i suoceri possono essere obbligati a pagare la scuola? | la madre lavora: i nonni devono pagare lo stesso? | contributo dei nonni quando il padre è disoccupato
+
+@ ar_curatore_speciale_minore | famiglia | figlio in conflitto di interessi con i genitori
++ Se gli interessi di genitori e figlio sono opposti, il giudice nomina un curatore speciale. {cc:320 Se sorge conflitto di interessi patrimoniali} {cc:320 nomina ai figli un curatore speciale}
++ Lo può nominare anche quando i genitori non possono o non vogliono fare un atto utile al figlio. {cc:321 può nominare al figlio un curatore speciale autorizzandolo al compimento di tali atti}
+> Serve quasi sempre nelle divisioni ereditarie fra un genitore e i figli minorenni.
+? atto da fare; motivo del contrasto; parenti
+~ io e mio figlio minorenne siamo coeredi: chi firma per lui? | curatore speciale del minore | la madre non vuole accettare l'eredità per il bambino | il notaio chiede un curatore per mia figlia | conflitto di interessi tra genitore e figlio | i genitori non fanno causa per il figlio investito | chi rappresenta il bambino contro il padre? | divisione della casa tra la vedova e i figli piccoli | lo zio può chiedere la nomina di un curatore? | nella separazione il giudice ha nominato un curatore a mio figlio
+
+@ ar_riavere_responsabilita | famiglia | riavere la responsabilità sui figli dopo averla persa
++ Il giudice può ridarla quando i motivi sono finiti e non c'è più pericolo per il figlio. {cc:332 il genitore che ne è decaduto, quando, cessate le ragioni per le quali la decadenza è stata pronunciata, è escluso ogni pericolo di pregiudizio per il figlio}
++ I provvedimenti meno gravi si possono cambiare in qualsiasi momento. {cc:333 Tali provvedimenti sono revocabili in qualsiasi}
+> Porta prove concrete: percorso di cura finito, lavoro, casa, relazioni dei servizi.
+? provvedimento; percorso fatto; relazioni dei servizi
+~ ho perso la patria potestà e voglio riavere mia figlia | sono uscito dalla dipendenza: posso riprendere i miei figli? | reintegrazione nella responsabilità genitoriale | il tribunale mi aveva tolto i bambini cinque anni fa | come faccio a riavere la responsabilità genitoriale? | sono cambiata e voglio di nuovo mio figlio | revoca della decadenza dalla responsabilità genitoriale | il padre decaduto vuole tornare a decidere | quanto tempo deve passare per riavere i figli? | la limitazione della responsabilità si può togliere?
+
+@ ar_adottato_adulto_eredita | famiglia | diritti di chi è adottato da maggiorenne
++ Chi è adottato da adulto eredita dall'adottante come un figlio, ma non diventa parente dei suoi parenti. {cc:567 Ai figli sono equiparati gli adottivi} {cc:300 né tra l'adottato e i parenti dell'adottante}
++ L'adottante invece non eredita da lui, e i legami con la famiglia di origine restano. {cc:304 L'adozione non attribuisce all'adottante alcun diritto di successione} {cc:300 L'adottato conserva tutti i diritti e i doveri verso la sua famiglia di origine}
+> Si revoca solo per fatti gravissimi, non perché si è litigato.
+? sentenza di adozione; famiglia; eredità
+~ mi ha adottato da adulto il compagno di mia madre: eredito? | adozione di maggiorenne e successione | mio zio ha adottato la badante: noi nipoti perdiamo tutto? | l'adottato maggiorenne eredita anche dai nonni adottivi? | conservo il rapporto con i miei veri genitori se mi adottano? | si può annullare l'adozione di un adulto? | revoca dell'adozione di maggiorenne | l'adottato si comporta male: posso togliere l'adozione? | che cognome prendo se mi adottano da grande? | adottare un adulto per lasciargli la casa
+
+@ ar_rifiutare_tutela | famiglia | non voler fare il tutore
++ Chi ha più di sessantacinque anni, tanti figli minori, una malattia o altri impegni previsti dalla legge può chiedere di non farlo. {cc:352 Hanno diritto di essere dispensati su loro domanda} {cc:352 chi ha compiuto gli anni sessantacinque}
++ La domanda si fa prima del giuramento, e si resta in carica finché non c'è un sostituto. {cc:353 prima della prestazione del giuramento} {cc:353 Il tutore è tenuto ad assumere e a mantenere l'ufficio fino a quando la tutela non sia stata conferita ad altra persona}
++ Se diventa troppo pesante si può essere sostituiti. {cc:383 può sempre esonerare il tutore dall'ufficio}
+> Scrivi al giudice tutelare con i documenti; se puoi, indica chi può prendere il tuo posto.
+? decreto di nomina; motivi; persona disponibile
+~ mi hanno nominato tutore di mio zio ma non posso farlo | posso rifiutare la nomina a tutore? | sono anziana e il giudice mi vuole tutrice | dispensa dall'ufficio di tutore | non ce la faccio più a fare l'amministratore di sostegno | voglio lasciare l'incarico di tutore di mia sorella | vivo lontano e mi hanno scelto come tutore | come si chiede l'esonero dalla tutela? | se rinuncio alla tutela chi la prende? | il tutore può dimettersi?
+
+@ ar_tutore_conti | famiglia | conti e inventario del tutore
++ Il tutore comincia l'inventario entro dieci giorni e lo finisce in trenta. {cc:362 nei dieci giorni successivi a quello in cui ha avuto legalmente notizia della sua nomina, deve procedere all'inventario} {cc:362 nel termine di trenta giorni}
++ Ogni anno dà il conto al giudice, e quello finale entro due mesi dalla fine. {cc:380 renderne conto ogni anno al giudice tutelare} {cc:385 presentare nel termine di due mesi il conto finale}
++ Di regola non è pagato, ma il giudice può dargli un'indennità. {cc:379 L'ufficio tutelare è gratuito} {cc:379 può assegnare al tutore un'equa indennità}
+> Tieni un quaderno con entrate, uscite e ricevute: è la base del conto.
+? decreto di nomina; estratti conto; ricevute
+~ sono tutore di mia madre: che cosa devo presentare ogni anno? | rendiconto annuale del tutore | il tutore viene pagato? | inventario dei beni dopo la nomina a tutore | non ho mai fatto il rendiconto al giudice tutelare | conto finale della tutela dopo la morte | quanto tempo ho per fare l'inventario? | che cosa rischio se non presento i conti? | indennità per il tutore che lavora tanto | mia madre è morta: finisce il mio lavoro di tutore?
+
+@ ar_tutore_compra | famiglia | tutore che compra o affitta i beni di chi assiste
++ Il tutore non può comprare i beni di chi assiste, nemmeno all'asta, e per affittarli serve il giudice. {cc:378 non possono, neppure all'asta pubblica, rendersi acquirenti direttamente} {cc:378 Non possono prendere in locazione i beni del minore senza l'autorizzazione}
++ Se lo fa, l'atto si può annullare. {cc:378 possono essere annullati}
++ Vale anche per l'amministratore di sostegno. {cc:411 da 374 a 388}
+> Se sei un parente e vedi un atto così, segnalalo subito al giudice tutelare.
+? atto; decreto di nomina; parentela
+~ il tutore di mia nonna si è comprato la sua casa | sono amministratore di sostegno: posso comprare la casa di mio padre? | il tutore ha affittato l'appartamento a suo figlio | conflitto di interessi del tutore | l'amministratrice di sostegno ha comprato i gioielli della zia | acquisto vietato al tutore | mia cugina tutrice vende i beni a un prestanome | posso prendere in affitto la casa di chi assisto? | annullare la vendita fatta dal tutore a sé stesso | il tutore può farsi fare una donazione?
+
+@ ar_togliere_tutore | famiglia | far togliere un tutore
++ Il giudice può rimuovere il tutore negligente, incapace o che abusa dei suoi poteri. {cc:384 può rimuovere dall'ufficio il tutore che si sia reso colpevole di negligenza o abbia abusato dei suoi poteri}
++ Il tutore risarcisce i danni fatti violando i suoi doveri. {cc:382 Egli risponde verso il minore di ogni danno a lui cagionato violando i propri doveri}
++ Le azioni contro di lui si prescrivono in cinque anni. {cc:387 si prescrivono in cinque anni}
+> Basta una segnalazione scritta al giudice tutelare, con fatti e documenti.
+? fatti precisi; documenti; decreto di nomina
+~ il tutore di mio fratello lo trascura | come si cambia il tutore di un minore? | rimozione del tutore | il tutore ha usato i soldi del ragazzo | il tutore di mia zia non le compra le medicine | segnalare un tutore al giudice tutelare | da bambino il mio tutore mi ha venduto tutto: posso chiedere i danni? | il tutore non risponde mai alla famiglia | sostituire il tutore di un interdetto | responsabilità del tutore per i danni
+
+@ ar_ads_chi_chiede | famiglia | chi può chiedere l'amministratore di sostegno
++ Lo può chiedere la persona stessa, il coniuge, il convivente, i parenti fino al quarto grado e gli affini fino al secondo. {cc:406 dallo stesso soggetto beneficiario} {cc:417 dal coniuge, dalla persona stabilmente convivente, dai parenti entro il quarto grado, dagli affini entro il secondo grado}
++ Il giudice decide entro sessanta giorni. {cc:405 provvede entro sessanta giorni dalla data di presentazione della richiesta}
+> Anche i servizi sociali devono segnalare; di regola non serve l'avvocato.
+? certificati medici; elenco dei parenti; documenti
+~ posso chiedere l'amministratore di sostegno per il mio vicino? | sono il nipote: posso fare la domanda per la zia? | quanto tempo ci mette il giudice a nominare l'amministratore di sostegno? | serve l'avvocato per chiedere l'amministrazione di sostegno? | mio cognato non sta bene e nessuno se ne occupa | ricorso per amministrazione di sostegno: chi lo firma? | mia madre è contraria ma ne ha bisogno | la convivente può chiedere l'amministratore di sostegno? | l'assistente sociale può fare la richiesta? | domanda al giudice tutelare per un genitore
+
+@ ar_ads_cosa_posso_fare | famiglia | che cosa può ancora fare chi ha l'amministratore di sostegno
++ Può fare da solo tutto ciò che il decreto non affida all'amministratore. {cc:409 Il beneficiario conserva la capacità di agire per tutti gli atti che non richiedono la rappresentanza esclusiva o l'assistenza necessaria}
++ Può sempre fare le cose di ogni giorno. {cc:409 può in ogni caso compiere gli atti necessari a soddisfare le esigenze della propria vita quotidiana}
++ L'amministratore deve ascoltarlo e informarlo. {cc:410 deve tener conto dei bisogni e delle aspirazioni del beneficiario}
+> Leggi il decreto: elenca gli atti uno per uno.
+? decreto di nomina; atto che si vuole fare
+~ mio padre ha l'amministratore di sostegno: può fare testamento? | mia sorella con l'amministratore può sposarsi? | ho l'amministratore di sostegno e non mi dà i soldi per la spesa | posso votare se ho l'amministratore di sostegno? | chi ha l'amministratore può firmare un contratto? | l'amministratore decide tutto senza chiedermi niente | può guidare chi ha un amministratore di sostegno? | il beneficiario può avere un conto suo? | capacità del beneficiario dell'amministrazione di sostegno | mia zia assistita vuole fare un regalo
+
+@ ar_inabilitare_prodigo | famiglia | parente che butta via tutti i soldi
++ Chi sperpera, o abusa di alcol o droghe, e mette in pericolo sé e la famiglia può essere inabilitato. {cc:415 per prodigalità o per abuso abituale di bevande alcooliche o di stupefacenti, espongono sé o la loro famiglia a gravi pregiudizi economici}
++ Di solito basta l'amministratore di sostegno, che è meno pesante. {cc:404 può essere assistita da un amministratore di sostegno}
+> Regalare molto non basta: servono spese senza senso e un danno serio.
+? spese; debiti; certificati
+~ mio padre regala tutti i soldi a una ragazza | mio fratello beve e ha venduto la casa per pochi euro | inabilitazione per prodigalità | mia madre spende la pensione in televendite | il nonno gioca alle macchinette tutti i risparmi | come blocco un figlio che si rovina con la droga? | mio marito compra cose inutili di continuo e siamo pieni di debiti | si può togliere la gestione dei soldi a un parente? | curatore per chi sperpera | mio zio dona tutto a una setta
+
+@ ar_firmato_senza_capire | contratti | contratto firmato da chi non era capace di capire
++ Se in quel momento la persona non era capace di capire, il contratto si può annullare quando le fa un grave danno e l'altro era in mala fede. {cc:428 incapace d'intendere o di volere al momento in cui gli atti sono stati compiuti, possono essere annullati su istanza della persona medesima o dei suoi eredi} {cc:428 la malafede dell'altro contraente}
++ Ci sono cinque anni di tempo dal giorno dell'atto. {cc:428 L'azione si prescrive nel termine di cinque anni dal giorno in cui l'atto o il contratto è stato compiuto}
+> Servono i certificati medici di quel periodo. Se qualcuno ne ha approfittato è anche un reato.
+? contratto; certificati medici; valore dell'affare
+~ mio nonno con la demenza ha firmato un finanziamento | mia madre malata di Alzheimer ha venduto la casa a metà prezzo | incapacità naturale e annullamento del contratto | ero sotto l'effetto di farmaci quando ho firmato | hanno fatto firmare un contratto a mio padre in ospedale | la zia confusa ha comprato pentole per duemila euro | un venditore si è approfittato della vecchiaia di mia nonna | contratto firmato da una persona malata di mente | mio fratello era ubriaco quando ha venduto l'auto | posso annullare la vendita fatta da mio padre che non capiva più?
+
+@ ar_uscire_interdizione | famiglia | togliere l'interdizione a una persona
++ Se la malattia è passata o migliorata, il tribunale può togliere l'interdizione. {cc:429 Quando cessa la causa dell'interdizione o dell'inabilitazione, queste possono essere revocate}
++ Lo possono chiedere il coniuge, i parenti fino al quarto grado, gli affini fino al secondo, il tutore o il pubblico ministero. {cc:429 dei parenti entro il quarto grado o degli affini entro il secondo grado, del tutore dell'interdetto}
+> Spesso si chiede insieme il passaggio all'amministratore di sostegno.
+? sentenza di interdizione; certificati recenti
+~ mio fratello interdetto adesso sta bene | revoca dell'interdizione | si può passare dall'interdizione all'amministratore di sostegno? | mia figlia è interdetta da vent'anni e vorrei toglierla | chi può chiedere la revoca dell'interdizione? | l'interdetto può sposarsi se guarisce? | l'interdizione dura per sempre? | mia madre è stata interdetta per sbaglio | certificati per far cessare l'interdizione | trasformare l'interdizione in amministrazione di sostegno | Mio fratello è interdetto da vent'anni ma ora sta bene | Come si annulla un'interdizione? | Voglio tornare a gestire i miei soldi, ero stato interdetto | La zia interdetta può passare all'amministratore di sostegno? | Il tutore non vuole che tolgano l'interdizione | Dopo le cure mia madre ragiona benissimo | Chi può chiedere di togliere l'inabilitazione? | I parenti si oppongono alla mia richiesta di libertà | Interdetto da giovane per una malattia guarita | Che documenti servono per revocare l'interdizione?
+
+@ ar_alimenti_chi_prima | famiglia | quale parente deve aiutare per primo
++ L'ordine è: coniuge, figli, genitori, generi e nuore, suoceri, fratelli e sorelle. {cc:433 All'obbligo di prestare gli alimenti sono tenuti, nell'ordine}
++ Prima di tutti c'è chi ha ricevuto una donazione. {cc:437 Il donatario è tenuto, con precedenza su ogni altro obbligato, a prestare gli alimenti al donante}
++ Chi sta sullo stesso gradino paga in proporzione a quello che ha. {cc:441 ciascuna in proporzione delle proprie condizioni economiche}
+> Fra fratelli si deve solo lo stretto necessario.
+? parenti; redditi; donazioni fatte
+~ mio padre non ce la fa: tocca a me o a mio fratello più ricco? | chi deve mantenere una zia senza figli? | la nuora deve dare gli alimenti alla suocera? | ordine degli obbligati agli alimenti | mia sorella ha avuto la casa in regalo: deve pagare lei per mamma? | mio fratello è senza lavoro, devo mantenerlo io? | i nipoti devono aiutare lo zio povero? | siamo tre figli e uno solo paga per il papà | donazione e obbligo di alimenti | il genero deve pagare la casa di riposo della suocera?
+
+@ ar_alimenti_da_quando | famiglia | da quando si devono gli alimenti
++ Si devono dal giorno della domanda al giudice, o dalla lettera di richiesta se la causa parte entro sei mesi. {cc:445 dal giorno della domanda giudiziale o dal giorno della costituzione in mora dell'obbligato, quando questa costituzione sia entro sei mesi seguita dalla domanda giudiziale}
++ Il giudice può ordinare subito un assegno provvisorio. {cc:446 ordinare un assegno in via provvisoria}
++ Gli arretrati non si compensano con altri debiti. {cc:447 non può opporre all'altra parte la compensazione}
+> Per il passato non si ottiene niente: manda subito la raccomandata.
+? lettera di richiesta; spese urgenti; redditi
+~ mia madre ha bisogno adesso, quanto ci vuole per gli alimenti? | posso chiedere gli alimenti degli anni passati? | assegno alimentare provvisorio | da quando mio figlio deve aiutarmi? | ho mandato la lettera a mio fratello per gli alimenti | gli alimenti arretrati si possono compensare? | aiuto urgente dai figli in attesa della causa | decorrenza degli alimenti | mio padre mi deve gli alimenti ma dice che gli devo dei soldi | il credito alimentare si può pignorare o cedere?
+
+@ ar_alimenti_in_casa | famiglia | aiutare un parente ospitandolo invece di pagare
++ Chi deve gli alimenti può scegliere: un assegno anticipato oppure ospitare il parente in casa. {cc:443 o mediante un assegno alimentare corrisposto in periodi anticipati, o accogliendo e mantenendo nella propria casa colui che vi ha diritto}
++ Il giudice può però decidere diversamente. {cc:443 può però, secondo le circostanze, determinare il modo di somministrazione}
++ Se cambiano i redditi, l'importo cambia. {cc:440 provvede per la cessazione, la riduzione o l'aumento}
+> Se la convivenza è impossibile per motivi seri, dillo al giudice con i fatti.
+? redditi; casa disponibile; motivi
+~ invece di pagare posso prendere mia madre a casa mia? | mio figlio vuole che vada a vivere da lui ma io non voglio | modo di prestare gli alimenti | posso ospitare mio padre al posto dell'assegno? | mia sorella dice che paga solo se la mamma vive da lei | ho perso il lavoro e pago gli alimenti a mio padre | ridurre l'assegno alimentare al genitore | il genitore aiutato si comporta male: posso smettere? | mio fratello ha trovato lavoro: devo ancora aiutarlo? | gli alimenti si pagano ogni mese?
+
+@ ar_danno_per_salvarsi | responsabilità civile | danno fatto per salvare sé o un altro
++ Chi fa un danno perché costretto a salvare qualcuno da un pericolo grave non paga tutto: deve solo un'indennità decisa dal giudice. {cc:2045 costretto dalla necessità di salvare sé o altri dal pericolo attuale di un danno grave alla persona} {cc:2045 è dovuta un'indennità, la cui misura è rimessa all'equo apprezzamento del giudice}
++ Non vale se il pericolo l'ha creato lui o si poteva evitare. {cc:2045 non è stato da lui volontariamente causato né era altrimenti evitabile}
+> Chiama subito i soccorsi e annota i testimoni.
+? fatti; testimoni; danno
+~ per evitare un pedone sono finito contro un'auto parcheggiata | stato di necessità nel codice civile | ho rotto il finestrino per salvare un cane chiuso in auto | mi chiedono i danni ma stavo scappando da un'aggressione | ho danneggiato il cancello per far passare l'ambulanza | ho sterzato per non investire una persona e ho distrutto un muro | chi paga i danni fatti dai soccorritori? | ho rovinato la barca di un altro per salvarmi | indennità per danno causato in emergenza
+
+@ ar_danno_di_incapace | responsabilità civile | danno fatto da una persona che non capisce
++ Chi non era capace di capire non risponde, salvo che si sia messo da solo in quello stato. {cc:2046 Non risponde delle conseguenze dal fatto dannoso chi non aveva la capacità d'intendere o di volere al momento in cui lo ha commesso, a meno che lo stato d'incapacità derivi da sua colpa}
++ Paga chi doveva sorvegliarlo, se non prova che non poteva impedirlo. {cc:2047 il risarcimento è dovuto da chi è tenuto alla sorveglianza dell'incapace, salvo che provi di non aver potuto impedire il fatto}
++ Se nessuno paga, il giudice può dare un'indennità. {cc:2047 in considerazione delle condizioni economiche delle parti}
+> Cerca se c'è una polizza della famiglia o della struttura.
+? certificati; chi sorvegliava; danno
+~ un signore con problemi mentali mi ha spaccato la vetrina | un malato di Alzheimer mi ha tamponato | danno causato da un incapace | il paziente della comunità ha aggredito mio padre | mio zio schizofrenico ha danneggiato l'auto di un vicino: pago io? | un bambino di quattro anni ha graffiato la mia macchina | era ubriaco e dice che non capiva: deve pagare? | responsabilità di chi sorveglia un malato | l'aggressore è stato dichiarato incapace: chi mi risarcisce? | la casa famiglia risponde dei danni dei ragazzi?
+
+@ ar_danno_del_dipendente | responsabilità civile | danno fatto da un dipendente
++ L'azienda risponde dei danni che il dipendente fa agli altri mentre lavora. {cc:2049 sono responsabili per i danni arrecati dal fatto illecito dei loro domestici e commessi nell'esercizio delle incombenze a cui sono adibiti}
++ Rispondono tutti e due, e chi paga può rivalersi sull'altro. {cc:2055 tutte sono obbligate in solido al risarcimento del danno} {cc:2055 ha regresso contro ciascuno degli altri}
+> Chiedi i danni direttamente alla ditta: di solito è assicurata.
+? nome della ditta; fatti; prove
+~ il fattorino mi ha investito con il furgone della ditta | un operaio ha rotto il vaso antico in casa mia | l'impiegato della banca mi ha truffato: paga la banca? | responsabilità del datore per il dipendente | la domestica ha allagato l'appartamento di sotto | un mio dipendente ha fatto un danno a un cliente: devo pagare io? | il buttafuori del locale mi ha picchiato | l'autista dell'azienda ha causato un incidente | il commesso ha insultato e spinto una signora | posso rivalermi sul dipendente che ha sbagliato?
+
+@ ar_crollo_cornicione | responsabilità civile | tegole, cornicione o muro che cadono e fanno danni
++ Il proprietario risponde dei danni causati dal crollo di una costruzione, se non prova che non dipende da cattiva manutenzione o da un difetto. {cc:2053 è responsabile dei danni cagionati dalla loro rovina, salvo che provi che questa non è dovuta a difetto di manutenzione o a vizio di costruzione}
++ Se il pezzo è del condominio pagano tutti i proprietari. {cc:1123 sono sostenute dai condomini in misura proporzionale al valore della proprietà}
+> Chiama i Vigili del fuoco: il loro verbale è la prova migliore.
+? verbale; foto; referto o preventivo
+~ è caduto un pezzo di cornicione sulla mia auto | una tegola mi ha colpito mentre camminavo | il muro del vicino è crollato nel mio giardino | rovina di edificio e risarcimento | il balcone del palazzo ha perso dei calcinacci | la casa abbandonata accanto alla mia sta cadendo | il vento ha fatto volare il tetto del capannone sulla mia casa | un vaso caduto dal davanzale mi ha ferito | chi paga se cade l'intonaco della facciata? | crollo di un muretto su un'auto in sosta
+
+@ ar_piu_responsabili | responsabilità civile | danno causato da più persone
++ Chi ha subito il danno può chiedere tutto a uno solo dei responsabili. {cc:2055 Se il fatto dannoso è imputabile a più persone, tutte sono obbligate in solido al risarcimento del danno}
++ Chi paga si fa rendere dagli altri la loro parte; nel dubbio le colpe sono uguali. {cc:2055 nella misura determinata dalla gravità della rispettiva colpa} {cc:2055 Nel dubbio, le singole colpe si presumono uguali}
+> Scegli chi è assicurato: è il modo più rapido per essere pagato.
+? nomi dei responsabili; prove; polizze
+~ mi hanno picchiato in tre: a chi chiedo i danni? | un incidente con due auto che hanno torto tutte e due | responsabilità solidale nel risarcimento | ho pagato tutto io il danno ma eravamo in quattro | il danno è colpa sia dell'impresa sia del progettista | uno dei responsabili non ha soldi: posso chiedere all'altro? | come mi faccio ridare la parte dagli altri colpevoli? | errore di due medici insieme | un gruppo di ragazzi ha distrutto il mio bar | il giudice ha condannato tutti insieme: chi paga?
+
+@ ar_rendita_risarcimento | responsabilità civile | risarcimento pagato ogni mese invece che subito
++ Per un danno che resta per sempre, il giudice può decidere una rendita per tutta la vita al posto della somma unica. {cc:2057 Quando il danno alle persone ha carattere permanente la liquidazione può essere fatta dal giudice} {cc:2057 sotto forma di una rendita vitalizia}
++ In quel caso ordina anche una garanzia. {cc:2057 In tal caso il giudice dispone le opportune cautele}
+> Conviene valutarla per i danni molto gravi in persone giovani.
+? cartella clinica; percentuale di invalidità; età
+~ mio figlio è rimasto invalido: ci danno i soldi tutti insieme? | risarcimento sotto forma di rendita vitalizia | l'assicurazione vuole pagarmi un tanto al mese | meglio la somma unica o la rendita? | il danno permanente si paga ogni mese? | rendita al posto del capitale dopo un incidente | cosa succede alla rendita se la persona muore? | garanzie se l'assicurazione paga a rate | invalidità totale e rendita dal giudice | posso chiedere io la rendita invece dei soldi subito?
+
+@ ar_riparare_invece_pagare | responsabilità civile | far riparare il danno invece di ricevere soldi
++ Si può chiedere che tutto torni com'era, se è possibile. {cc:2058 Il danneggiato può chiedere la reintegrazione in forma specifica, qualora sia in tutto o in parte possibile}
++ Se costa troppo, il giudice può dare solo i soldi. {cc:2058 può disporre che il risarcimento avvenga solo per equivalente}
+> Per l'auto, se la riparazione costa molto più del valore, di solito si riceve il valore.
+? preventivi; valore della cosa; foto
+~ voglio che il vicino mi ricostruisca il muro, non i soldi | la riparazione costa più del valore dell'auto | reintegrazione in forma specifica | l'assicurazione vuole darmi solo il valore dell'auto vecchia | mi hanno tagliato gli alberi: possono ripiantarli? | chi mi ha rotto la recinzione può ripararla da solo? | rimettere a posto invece di risarcire | danno antieconomico da riparare | il giudice può obbligare a rifare il lavoro?
+
+@ ar_pagato_per_dovere | obbligazioni | riavere soldi dati per dovere morale
++ Quello che si dà liberamente per un dovere morale non si può chiedere indietro. {cc:2034 Non è ammessa la ripetizione di quanto è stato spontaneamente prestato in esecuzione di doveri morali o sociali}
++ Vale anche per i debiti di gioco pagati. {cc:1933 Non compete azione per il pagamento di un debito di giuoco o di scommessa}
++ Se la somma era sproporzionata rispetto a quello che si poteva dare, il discorso cambia. {cc:2041 Chi, senza una giusta causa, si è arricchito a danno di un'altra persona è tenuto}
+> Fra conviventi le spese di ogni giorno non si riprendono; i soldi per la casa dell'altro spesso sì.
+? importi; motivo; rapporto fra le persone
+~ ho mantenuto la mia compagna per anni: posso riavere i soldi? | ho pagato un debito di gioco e lo rivoglio | obbligazione naturale | ho aiutato un amico e adesso mi pento | ho pagato la ristrutturazione della casa del mio ex convivente | soldi dati a un figlio in difficoltà | ho pagato un debito prescritto senza saperlo | mia sorella mi ha aiutato e ora vuole tutto indietro | le spese fatte durante la convivenza si restituiscono? | ho dato soldi alla famiglia di lei per dovere
+
+@ ar_pagato_debito_altrui | obbligazioni | pagato per errore il debito di un altro
++ Chi paga per errore un debito non suo può riavere i soldi, se l'errore si può scusare. {cc:2036 Chi ha pagato un debito altrui, credendosi debitore in base a un errore scusabile, può ripetere ciò che ha pagato}
++ Se non può riaverli dal creditore, si rivale sul vero debitore. {cc:2036 subentra nei diritti del creditore}
+> Scrivi subito a chi ha incassato: se ha buttato le garanzie in buona fede, non può più restituire.
+? ricevuta; prova dell'errore; vero debitore
+~ ho pagato la bolletta del vecchio inquilino | ho pagato un debito di mio fratello credendo fosse mio | indebito soggettivo | ho pagato la multa di un altro con il mio stesso nome | ho versato le spese condominiali del vecchio proprietario | la società mi ha fatto pagare un debito non mio | posso riavere i soldi pagati al posto di un altro? | ho saldato la tassa di un omonimo | ho pagato per errore il creditore di mia madre | chi ha incassato non vuole restituire
+
+@ ar_arricchito_alle_mie_spalle | obbligazioni | qualcuno si è arricchito con i miei soldi o il mio lavoro
++ Chi si arricchisce senza motivo a danno di un altro deve indennizzarlo, nei limiti del guadagno. {cc:2041 è tenuto, nei limiti dell'arricchimento, a indennizzare quest'ultima della correlativa diminuzione patrimoniale}
++ Si usa solo se non c'è nessun'altra azione. {cc:2042 non è proponibile quando il danneggiato può esercitare un'altra azione per farsi indennizzare}
+> Se c'era un contratto si agisce con quello: questa è l'ultima strada.
+? lavoro o soldi dati; vantaggio dell'altro; prove
+~ ho lavorato gratis nel terreno dei suoceri e adesso l'hanno venduto | ho ristrutturato la casa della mia ex e lei la vende | arricchimento senza causa | il comune ha usato il mio progetto senza pagarmi | ho migliorato un immobile che non era mio | il mio ex si è tenuto l'auto pagata da me | azione di ingiustificato arricchimento contro un ente pubblico | ho costruito sul terreno di mio padre e ora va ai fratelli | qualcuno ha guadagnato grazie ai miei soldi | contratto nullo ma il lavoro l'ho fatto

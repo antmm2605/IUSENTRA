@@ -114,6 +114,14 @@ def _punto_preciso(presa, domanda: str) -> bool:
     return presa.certezza >= VOCE_IN_GENERALE and _in_generale(domanda)
 
 
+def _scavalca_il_nome(presa) -> bool:
+    """Un racconto usa le parole di uno strumento per dire altro («non mi ridà la caparra» dell'affitto): basta un argomento
+    nato per quel fatto letto con buona certezza, oppure un'altra voce con certezza da racconto (27/12/2026)."""
+    from . import argomenti
+
+    return presa.probabile and (presa.regola in argomenti.schede() or presa.certezza >= MODELLO_RACCONTO)
+
+
 def _al_punto(domanda: str, regola: str, presa, oggi=None):
     from ..ambito_domande import puo_essere_raccontata
     from . import voci_vicine
@@ -146,7 +154,7 @@ def strumento(domanda: str, regola: str, oggi=None):
         return None
     if (precisa := _al_punto(domanda, regola, presa, oggi)) is not None:
         return precisa
-    if not puo_essere_raccontata(domanda) or _nominato(regola, domanda):
+    if not puo_essere_raccontata(domanda) or (_nominato(regola, domanda) and not _scavalca_il_nome(presa)):
         # Una domanda («entro quando si propone il reclamo?») nomina lo strumento, e qualche racconto anche («voglio rinunciare
         # all'eredità»): è quello, e la lettura certa del modello resta a un clic. Misura del 27/12/2026 sulle domande in cui
         # i due discordano: strumento 246 volte, modello 4.

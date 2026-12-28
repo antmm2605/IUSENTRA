@@ -1,3 +1,8 @@
+## 2.504.1 — Un rifiuto detto a voce annulla sempre la conferma in attesa
+
+- **«No, non è questo» con una scrittura in attesa di conferma**: la proposta cade. Nella 2.504.0 Lex rispondeva subito e la conferma restava valida: un «sì, confermo» detto dopo avrebbe eseguito l'operazione rifiutata (`lex_colloquio_studio.dialogue`, revisione di sicurezza del 28/12/2026).
+- **«No, no, no»** è un rifiuto della lettura anche quando Lex aveva offerto di leggere il resto (`lex_colloquio_scelte.non_era_questo`).
+
 ## 2.504.0 — Al telefono Lex chiede quando ha un dubbio vero, invece di dire una risposta sbagliata; 2.437 argomenti di legge
 
 - **In chiamata il dubbio diventa una domanda**: se un'altra lettura della frase vale almeno un quinto di quella che Lex sta per dire, chiede «Intende questo o quello?» prima di rispondere (`lex/harness/voci_vicine.py`, `ALTRA_LETTURA_AL_TELEFONO`). A video resta la risposta pronta con le alternative a un clic. Su 100 frasi scritte apposta e mai usate prima, le risposte sbagliate dette ad alta voce passano da 17 a 1; quelle giuste, subito o dopo una sola domanda, da 81 a 94. Su altre 100 frasi scritte dopo: 86 giuste, 4 sbagliate; mancavano gli argomenti, ora scritti. Il traguardo resta 99 su 100.

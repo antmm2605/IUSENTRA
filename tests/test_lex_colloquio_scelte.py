@@ -153,3 +153,8 @@ def test_la_seconda_e_la_posizione_anche_se_un_nome_dice_secondo(detto, nome):
 
 def test_la_terza_quando_le_proposte_sono_due():
     assert scelte.domanda_scelta("la terza", {**NOZZE, "nomi": NOZZE["nomi"][:2]}) == "quale"
+
+
+@pytest.mark.parametrize("detto, rifiuta", [("No, no, no, no.", True), ("No no no", True), ("No.", False), ("No, no.", False)])
+def test_un_no_ripetuto_rifiuta_la_lettura_anche_con_il_resto_offerto(detto, rifiuta):
+    assert scelte.non_era_questo(detto, {"nomi": []}, resto_offerto=True) is rifiuta

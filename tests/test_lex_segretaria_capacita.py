@@ -165,6 +165,14 @@ def chiamata(monkeypatch, tmp_path):
             contesto["valore"] = esito.get("context", "")
             return esito
 
+        def aggiungi(**voci):
+            from web.services.lex_colloquio_studio import context_signer
+
+            with app.test_request_context():
+                _identita()
+                firma = context_signer()
+                contesto["valore"] = firma.dumps(dict(firma.loads(contesto["valore"]), **voci))
+
         def stato():
             from web.services.lex_colloquio_studio import context_signer
 
@@ -172,7 +180,7 @@ def chiamata(monkeypatch, tmp_path):
                 _identita()
                 return context_signer().loads(contesto["valore"]) if contesto["valore"] else {}
 
-        yield SimpleNamespace(dico=dico, lex=lex, stato=stato, app=app, nuova=lambda: contesto.update(valore=""),
+        yield SimpleNamespace(dico=dico, lex=lex, stato=stato, aggiungi=aggiungi, app=app, nuova=lambda: contesto.update(valore=""),
                               pratica=pratica, identita=_identita)
 
 
@@ -415,6 +423,23 @@ def test_con_una_proposta_in_attesa_un_no_la_lascia_cadere_e_non_interroga_lex(c
 
 
 # ---------------------------------------------------------------- capacità che leggono
+
+
+@pytest.mark.parametrize("rifiuto", ["No, non è questo.", "non intendevo questo", "no, non è questo che ti ho chiesto"])
+@pytest.mark.parametrize("altre", [None, {"nomi": ["sfratto per morosità"], "domanda": "non mi paga l'affitto"}])
+def test_non_e_questo_con_una_scrittura_in_attesa_la_fa_cadere(chiamata, rifiuto, altre):
+    """Revisione di sicurezza del 28/12/2026: «no, non è questo» rispondeva subito e lasciava valida la conferma, così un
+    «sì, confermo» detto dopo eseguiva l'operazione appena rifiutata."""
+    chiamata.dico("Prendi nota: comprare le marche da bollo")
+    assert chiamata.stato()["conferma_lex"]
+    if altre:
+        chiamata.aggiungi(altre_lex=altre)
+    chiamata.dico(rifiuto)
+    assert "conferma_lex" not in chiamata.stato()
+    chiamata.dico("sì, confermo")
+    assert chiamata.lex.scritture == []
+
+
 def test_lettura_di_un_articolo_dal_testo_ufficiale(chiamata, monkeypatch):
     monkeypatch.setattr("lex.retrieval.normativa.search_normativa_sources", lambda *a, **k: [])
     risposta = chiamata.dico("Leggimi l'articolo 2043 del codice civile")

@@ -104,7 +104,8 @@ def altre_letture(domanda: str, risposta: str) -> dict | None:
 def non_era_questo(detto: str, altre: dict, *, resto_offerto: bool) -> bool:
     """L'avvocato corregge la lettura di Lex. Un «no» da solo vale solo se Lex non aveva offerto di leggere il resto."""
     frase = piano(detto)
-    if _NON_QUESTO.fullmatch(frase) or (not resto_offerto and re.fullmatch(r"no(?: no)?", frase)):
+    # «No, no, no» è un rifiuto anche se Lex aveva offerto di leggere il resto (telefonata del 28/12/2026).
+    if _NON_QUESTO.fullmatch(frase) or re.fullmatch(r"no(?: no){2,5}", frase) or (not resto_offerto and frase in {"no", "no no"}):
         return True
     return (frase.startswith("no ") and len(frase.split()) <= PAROLE_MASSIME
             and _per_parole(frase, altre["nomi"]) != "")

@@ -1031,13 +1031,16 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False, _pr
     from web.services import lex_colloquio_scelte as scelte
 
     altre_lex = state.pop("altre_lex", None)
-    if altre_lex and scelte.non_era_questo(question, altre_lex, resto_offerto=bool(state.get("resto"))):
+    # Con una conferma o una richiesta a metà il «no» la fa cadere (``_turno_operazione``): rispondere qui la lascerebbe
+    # valida, e un «sì, confermo» detto dopo eseguirebbe ciò che è stato appena rifiutato (28/12/2026).
+    in_sospeso = any(state.get(k) for k in ("atto", *_IN_SOSPESO))
+    if altre_lex and not in_sospeso and scelte.non_era_questo(question, altre_lex, resto_offerto=bool(state.get("resto"))):
         state = {k: v for k, v in state.items() if k != "resto"} | {"scelta_lex": altre_lex}
         interrupted = ""
         if scelte.domanda_scelta(question, altre_lex) in {"", "no", "quale"}:
             testo = scelte.richiede(altre_lex)
             return {"text": testo, "voice": testo, "source": "", "context": signer.dumps(state)}
-    elif (ponte_attivo() and not interrupted and str(ultima.get("fonte", "")).startswith("Lex AI") and not state.get("scelta_lex")
+    elif (ponte_attivo() and not in_sospeso and not interrupted and str(ultima.get("fonte", "")).startswith("Lex AI") and not state.get("scelta_lex")
           and scelte.non_era_questo(question, {"nomi": []}, resto_offerto=True)):
         # Nessun'altra lettura da proporre: Lex chiede un particolare, non di ripetere la stessa frase.
         return {"text": scelte.NESSUNA, "voice": scelte.NESSUNA, "source": "", "context": token}

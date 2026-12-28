@@ -46,6 +46,8 @@ EQUIVALENTI = {
     "pen_remissione_querela": {"ar_querelante_assente"}, "pen_riesame": {"ar_sequestro_preventivo"},
     "suc_beneficio_inventario": {"ar_vivere_casa_defunto"},  # chi abita nella casa del defunto: tre mesi, art. 485 c.c.
     "lav_crediti": {"ar_buca_paga_sbagliata"}, "cons_clausole_vessatorie": {"ar_palestra_disdetta"},
+    # Letti il 28/12/2026: tentativo obbligatorio al Corecom (l. 249/1997) e un sesto in meno a chi non appella l'abbreviato.
+    "cons_adr": {"ar_conciliazione_telefono"}, "pen_abbreviato": {"ar_limiti_appello_abbreviato"},
 }
 
 

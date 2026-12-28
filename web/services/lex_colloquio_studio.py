@@ -14,6 +14,7 @@ from web import helpers
 from web.services import lex_colloquio_fonti as db
 from web.services.lex_colloquio_ponte import aggiorna_storia, attivo as ponte_attivo
 from web.services.lex_voce_naturale import colloquio_parlato
+from web.services.lex_voce_nomi import nome_detto
 from web.services.lex_colloquio_seguiti import seguito
 from web.services.lex_colloquio_udienza import con_chi, con_cliente, fascicolo as _fascicolo_udienza, ruolo_e_cliente, ufficio as _ufficio
 from web.services.lex_giudice_voci import collega as _collega_giudice
@@ -563,6 +564,7 @@ def _turno_operazione(question, state, storia, opened):
         return None
     q = norm(question)
     from web.services import lex_segretaria_conferme as conferme
+    from web.services.lex_colloquio_scelte import non_era_questo
 
     if re.search(r"\b[a-f0-9]{24}\b", question.lower()):
         # I codici di conferma non si dettano: partono solo dal contesto firmato, dopo la conferma esplicita.
@@ -572,7 +574,8 @@ def _turno_operazione(question, state, storia, opened):
     cosa = state.pop("conferma_cosa", "")
     if in_attesa:
         scelta = risposta_conferma(q, tipo)
-        if scelta == "no" or (not scelta and conferme.rifiuto_di_una_proposta(q)):
+        if scelta == "no" or not scelta and (
+                conferme.rifiuto_di_una_proposta(q) or non_era_questo(question, {"nomi": []}, resto_offerto=True)):
             return "Va bene, non ho fatto nulla.", "", {k: v for k, v in state.items() if k in {"case", "client"}}, None
         if scelta == "ambigua":
             # Un «ok» o un sì generico non bastano: la proposta resta in sospeso e si chiede la frase esplicita.
@@ -582,7 +585,9 @@ def _turno_operazione(question, state, storia, opened):
             esito = chiedi_a_lex(in_attesa, dict(state, storia=storia), opened)
             parlato = esito_parlato(esito[0])
             return esito[0], esito[2], _stato_dopo_lex_ai(state, esito), (esito[0], parlato, esito[2], esito[3])
-    if conferme.e_assenso(q) and state.get("via_lex") and not state.get("operazione"):
+    # «Sì, confermo» senza nulla in attesa e senza un seguito offerto si dice subito, non si cerca (28/12/2026).
+    a_vuoto = "conferm" in q and not any(state.get(k) for k in _HA_UN_SEGUITO)
+    if conferme.e_assenso(q) and (state.get("via_lex") or a_vuoto) and not state.get("operazione"):
         return "Non ho operazioni in sospeso da confermare. Mi dica pure cosa devo fare.", "", {}, None
     if conferme.e_annullamento(q):
         # «Annulla» non è mai una domanda per Lex AI: chiude la richiesta lasciata a metà (un dato che mancava,
@@ -845,23 +850,6 @@ def _dopo_la_pausa(signer, token, exc):
     return {"salutato": True}
 
 
-# Uffici e sigle con la maiuscola: non sono il nome di un cliente («l'ordinanza del Garante», prova del 26/12/2026).
-_ISTITUZIONE = re.compile(r"(?:Garante|Ministero|Ministro|Comune|Provincia|Regione|Stato|Prefetto|Prefettura|Questura|Questore|"
-                          r"Tribunale|Corte|Cassazione|Consiglio|Procura|Agenzia|Entrate|Riscossione|Giudice|Pace|Codice|"
-                          r"Costituzione|Europa|Unione|Italia|Internet|Facebook|Instagram|Whatsapp|WhatsApp|Google|Amazon|"
-                          r"TikTok|YouTube|Youtube|Telegram|Linkedin|LinkedIn|Airbnb|Booking|Vinted|Ebay|EBay|Paypal|PayPal|Enel|Poste|"
-                          r"Capo|Presidente|Repubblica|Governo|Alzheimer|Parkinson|Covid|Down|Unicredit|Intesa|Vodafone|Fastweb|Sky|Tim|Wind|Trenitalia|Italo|Ryanair|Alitalia|Ikea|Subito|Netflix|Equitalia|Corecom|Parlamento|Camera|Senato|Fisco|Dogana|Finanza|Carabinieri|"
-                          r"Polizia|Natale|Pasqua|Ferragosto|Capodanno|Naspi|Inps|Inail|Isee|Imu|Tari|Iva|Irpef|Tfr|Caf|Durc|Srl|Spa|SpA|Tar|"
-                          r"[A-Z]{2,6}|[A-Z]{2,}[a-z]+[A-Z]*)")
-
-
-def _nome_detto(question):
-    """Una parola con l'iniziale maiuscola dentro la frase («il telefono di Bianchi»): è un nome, non vita quotidiana."""
-    from web.services.lex_colloquio_naturale import _nomi
-
-    return any(not a_inizio_frase and not _ISTITUZIONE.fullmatch(parola) for parola, a_inizio_frase in _nomi(question))
-
-
 def _vita_quotidiana(question, token, opened):
     """Vita quotidiana che nomina un giorno: l'agenda di quel giorno, letta dal colloquio, dopo la frase onesta.
 
@@ -874,11 +862,28 @@ def _vita_quotidiana(question, token, opened):
     return dialogue(f"impegni di {giorno}", token, opened, "", _riformulata=True, _premessa=vita.premessa())
 
 
+_CONFERMA_IN_ATTESA = ("conferma_lex", "conferma_tipo", "conferma_cosa")
+
+
+def _senza_conferma(token):
+    """Lo stesso contesto senza la scrittura in attesa: una frase che non la conferma la fa cadere (28/12/2026)."""
+    if not token:
+        return token
+    firma = context_signer()
+    try:
+        state = firma.loads(token)
+    except BadData:
+        return ""
+    if not any(k in state for k in _CONFERMA_IN_ATTESA):
+        return token
+    return firma.dumps({k: v for k, v in state.items() if k not in _CONFERMA_IN_ATTESA})
+
+
 def _non_capita(token):
     """Come una persona al telefono: «Scusi, non ho capito bene», senza cercare nulla e senza perdere il filo (il
     contesto resta quello di prima, così «me lo ripeti?» ridice ancora l'ultima risposta)."""
     testo = "Scusi, non ho capito bene. Può ripetere?"
-    return {"text": testo, "voice": testo, "source": "", "context": token}
+    return {"text": testo, "voice": testo, "source": "", "context": _senza_conferma(token)}
 
 
 def _da_capire(question, state, segretaria):
@@ -1075,7 +1080,7 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False, _pr
         testo = scelte.richiama(proposte_lex) if scelta == "quale" else scelte.NESSUNA
         if scelta == "no":
             state["racconto"] = scelte.racconto_in_sospeso(proposte_lex)
-        return {"text": testo, "voice": testo, "source": "", "context": token if scelta == "quale" else signer.dumps(state)}
+        return {"text": testo, "voice": testo, "source": "", "context": token if scelta == "quale" else _senza_conferma(signer.dumps(state))}
     if (not (interrupted or rifiuto or repair) and not any(state.get(k) for k in ("topic", "case", "atto", *_IN_SOSPESO))
             and scelte.scelta_a_vuoto(question, proposte_lex)):
         return {"text": scelte.A_VUOTO, "voice": scelte.A_VUOTO, "source": "", "context": token}
@@ -1091,7 +1096,7 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False, _pr
         cortesia = _cortesia(question) if not (operazione or letto or scelta or completo) else None
         # «Quanto tempo ho per fare appello?» senza una pratica in discorso: risponde la legge, non lo scadenziario.
         in_generale = (ponte_attivo() and not (interrupted or retry or opened or state.get("case") or state.get("atto"))
-                       and not any(k in state for k in _IN_SOSPESO) and not _nome_detto(question)
+                       and not any(k in state for k in _IN_SOSPESO) and not nome_detto(question)
                        and not _segue_il_compenso(question, state))
         di_un_atto = in_generale and termine_di_un_atto(question)  # prima lo scadenziario, poi la legge
         # «Quanto posso chiedere per un decreto ingiuntivo da 8.000 euro?» è la parcella dell'avvocato, non la regola.
@@ -1172,7 +1177,7 @@ def dialogue(question, token, opened="", interrupted="", _riformulata=False, _pr
             prima = dict(state)
             text, source, state = colloquio(question, state, opened)
             if (not (_riformulata or tentata) and not interrupted and text.startswith(_NESSUN_CLIENTE)
-                    and not _nome_detto(question)):
+                    and not nome_detto(question)):
                 if ponte_attivo() and questione_giuridica(question):
                     # «Il mio cliente ha avuto un incidente, a chi chiede i danni?»: una domanda di diritto detta in
                     # generale, non la ricerca di un cliente; va a Lex AI senza riformularla (prova del 25/12/2026).

@@ -1,0 +1,131 @@
+# Lavoro nel pubblico impiego (28/12/2026)
+
+@ ar_mansioni_superiori_pubblico | pubblico impiego | dipendente pubblico che fa un lavoro di livello più alto
++ Nel pubblico, fare un lavoro di livello superiore non dà diritto alla promozione. {dlgs165:52 in nessun caso lo svolgimento di mansioni superiori rispetto alla qualifica di appartenenza, può comportare il diritto ad avanzamenti automatici}
++ Dà però diritto alla differenza di paga, anche se l'ordine era irregolare. {dlgs165:52 al lavoratore è corrisposta la differenza di trattamento economico con la qualifica superiore}
++ Le mansioni superiori devono essere prevalenti, non occasionali. {dlgs165:52 l'attribuzione in modo prevalente, sotto il profilo qualitativo, quantitativo e temporale}
+> Raccogli ordini di servizio, firme e turni. I soldi si chiedono per iscritto: i crediti di lavoro si prescrivono di regola in cinque anni.
+? inquadramento; lavoro svolto e da quando; ordini scritti
+~ In Comune faccio il lavoro del mio capo da due anni | Sono un amministrativo dell'ASL ma svolgo compiti da funzionario | Sostituisco un collega di livello superiore in Provincia | Il ministero mi ha dato compiti più alti senza aumento | Posso avere il livello superiore se lo faccio da anni nell'ente? | Mi fanno firmare atti da responsabile ma sono un impiegato | L'ente non mi paga la differenza per le mansioni superiori | Faccio l'infermiera ma sono assunta come operatrice in ospedale pubblico | Un operaio comunale usato come capo squadra | Quanto può durare l'incarico superiore in un ente pubblico?
+
+@ ar_concorso_interno_progressione | pubblico impiego | passare a un livello più alto nell'ente pubblico
++ Si passa di area con una selezione che guarda valutazioni, titoli e incarichi, senza sanzioni disciplinari. {dlgs165:52 tramite procedura comparativa basata sulla valutazione positiva conseguita dal dipendente negli ultimi tre anni in servizio} {dlgs165:52 sull'assenza di provvedimenti disciplinari}
++ Almeno metà dei posti va a chi viene da fuori. {dlgs165:52 una riserva di almeno il 50 per cento delle posizioni disponibili destinata all'accesso dall'esterno}
+> Chiedi gli atti della selezione e i punteggi. Per il passaggio fra aree si va di solito al TAR entro sessanta giorni; per gli scatti dentro l'area al giudice del lavoro.
+? avviso della selezione; punteggio; valutazioni degli ultimi anni
+~ Non mi hanno ammesso alla progressione verticale | Il mio ente ha promosso solo gli amici | Nella selezione interna mi hanno dato meno punti | Sono da vent'anni in Comune allo stesso livello | La progressione economica è andata a chi ha meno anzianità | Ho una sanzione vecchia e mi escludono dal passaggio di area | Posso vedere i punteggi degli altri nella selezione interna? | L'avanzamento nell'ente richiede la laurea? | La valutazione bassa mi ha tolto la promozione | A quale giudice vado per la progressione negata in Regione?
+
+@ ar_mobilita_ente | pubblico impiego | passare da un ente pubblico a un altro
++ Si può chiedere il passaggio diretto a un altro ente che ha un posto libero della stessa qualifica. {dlgs165:30 mediante passaggio diretto di dipendenti} {dlgs165:30 che facciano domanda di trasferimento}
++ Il sì del tuo ente serve solo in certi casi: posto che non si può sostituire, assunzione da meno di tre anni, troppi posti vuoti. {dlgs165:30 personale assunto da meno di tre anni} {dlgs165:30 una carenza di organico superiore al 20 per cento}
++ L'ente può rimandare il passaggio fino a sessanta giorni. {dlgs165:30 fino ad un massimo di sessanta giorni dalla ricezione dell'istanza}
+> Per sanità, scuola ed enti locali piccoli il consenso serve sempre o ci sono regole proprie. Guarda i bandi sul portale InPA.
+? ente di partenza e di arrivo; anzianità; risposta ricevuta
+~ Il mio Comune non mi dà il nulla osta per la mobilità | Vorrei trasferirmi in un altro ente pubblico | Ho vinto la mobilità ma il mio ufficio non mi lascia andare | Lavoro in un ministero e voglio andare in Regione | Da quanto tempo devo essere assunto per chiedere la mobilità? | Scambio di posto fra due dipendenti comunali | L'ASL mi nega il trasferimento in un'altra ASL | Quanto possono rimandare la mia mobilità? | Passando a un altro ente perdo l'anzianità? | Sono in comando da tre anni, possono rimandarmi indietro?
+
+@ ar_aspettativa_pubblico | pubblico impiego | aspettativa del dipendente pubblico per un altro lavoro
++ Il dipendente pubblico può andare a lavorare altrove in aspettativa senza stipendio, tenendo il posto. {dlgs165:23bis in aspettativa senza assegni per lo svolgimento di attività presso soggetti e organismi, pubblici o privati} {dlgs165:23bis comporta il mantenimento della qualifica posseduta}
++ L'ente può dire di no solo con un motivo. {dlgs165:23bis salvo motivato diniego dell'amministrazione di appartenenza}
++ Fuori dal pubblico dura al massimo cinque anni e si può rinnovare una sola volta. {dlgs165:23bis non può superare i cinque anni, è rinnovabile per una sola volta}
+> Per aprire una propria attività c'è un'aspettativa diversa, di un anno. Controlla anche il contratto collettivo e i contributi per la pensione.
+? ente; nuovo lavoro; durata; risposta dell'ente
+~ Sono statale e mi offrono un lavoro in azienda per due anni | Posso tenere il posto in Comune e provare nel privato? | L'ente mi ha rifiutato l'aspettativa senza spiegare | Voglio lavorare all'estero e tenere il posto pubblico | Quanto dura al massimo l'aspettativa di un dipendente pubblico? | Durante l'aspettativa matura la pensione? | Ho vinto un altro concorso e vorrei conservare il vecchio posto | Mio marito lavora all'estero, posso seguirlo senza licenziarmi dal ministero? | Vorrei aprire un negozio e restare dipendente comunale | L'aspettativa è finita e non mi hanno ridato il mio ufficio
+
+@ ar_malattia_dipendente_pubblico | pubblico impiego | malattia del dipendente pubblico e visita fiscale
++ Dopo dieci giorni, o dalla terza malattia dell'anno, serve il certificato di un medico pubblico o convenzionato. {dlgs165:55septies per un periodo superiore a dieci giorni, e, in ogni caso, dopo il secondo evento di malattia nell'anno solare}
++ La visita di controllo la fa l'INPS, e parte dal primo giorno se la malattia tocca un giorno di festa. {dlgs165:55septies in via esclusiva dall'Inps} {dlgs165:55septies sin dal primo giorno quando l'assenza si verifica nelle giornate precedenti o successive a quelle non lavorative}
+> Resta in casa nelle fasce di reperibilità e avvisa prima se devi uscire per una visita. Per terapie ed esami conserva l'attestato con l'orario.
+? giorni di assenza; certificato; esito della visita
+~ Sono insegnante e il medico fiscale non mi ha trovata | Lavoro in Comune, dopo quante malattie serve il medico della mutua? | Mi hanno tolto lo stipendio per la visita fiscale | La mia guardia medica privata non vale per il ministero? | In quali ore devo stare a casa se sono statale in malattia? | Ero dal fisioterapista quando è passato il medico dell'INPS | Assenza di venerdì e visita fiscale subito | Il primo giorno di malattia mi trattengono dei soldi | Devo usare le ferie per fare una visita specialistica nel pubblico? | Il certificato telematico non è arrivato alla scuola
+
+@ ar_inidoneo_pubblico | pubblico impiego | dipendente pubblico non più idoneo al lavoro
++ Se l'inidoneità è permanente l'amministrazione può chiudere il rapporto. {dlgs165:55octies l'amministrazione può risolvere il rapporto di lavoro}
++ Rifiutare più volte la visita può portare allo stesso risultato. {dlgs165:55octies nel caso di reiterato rifiuto, da parte del dipendente, di sottoporsi alla visita di idoneità}
++ Se c'è un pericolo possono sospenderti in attesa della visita. {dlgs165:55octies provvedimenti di sospensione cautelare dal servizio, in attesa dell'effettuazione della visita di idoneità}
+> Prima del licenziamento devono cercare un altro posto adatto. Verifica con un patronato la pensione di inabilità e contesta il verbale medico nei termini.
+? verbale della commissione; mansione; età e contributi
+~ La commissione medica mi ha dichiarata inidonea all'insegnamento | L'ente mi manda a visita per vedere se posso lavorare | Sono un vigile e non posso più stare in strada per la schiena | Mi vogliono dispensare dal servizio per motivi di salute | Ho rifiutato la visita medica chiesta dal Comune | Inidonea come maestra, posso lavorare in segreteria? | Mi hanno sospeso fino alla visita della commissione | Prendo la pensione se la commissione mi dichiara inabile? | Operatore sanitario che non può più sollevare i malati
+
+@ ar_disciplinare_e_penale_pubblico | pubblico impiego | dipendente pubblico con un processo penale e una sanzione
++ L'ente può punire anche prima che finisca il processo penale. {dlgs165:55ter è proseguito e concluso anche in pendenza del procedimento penale}
++ Nei casi complicati può aspettare la sentenza. {dlgs165:55ter può sospendere il procedimento disciplinare fino al termine di quello penale}
++ Se poi vieni assolto perché il fatto non c'è o non l'hai commesso, chiedi di riaprire il caso entro sei mesi. {dlgs165:55ter entro il termine di decadenza di sei mesi dall'irrevocabilità della pronuncia penale}
+> Le due difese vanno coordinate: quello che scrivi all'ente può finire nel processo. Segna la data in cui la sentenza è diventata definitiva.
+? contestazione; stato del processo; sanzione già data
+~ Sono indagato e il Comune mi ha già sospeso | Mi hanno licenziato dal ministero e poi sono stato assolto | L'ente aspetta la fine del processo per decidere su di me | Possono punirmi al lavoro prima della sentenza penale? | Assolto dopo cinque anni, riavrò il posto pubblico? | Un'infermiera accusata di furto in ospedale rischia il posto? | Il patteggiamento mi fa perdere il lavoro statale? | Sono stato condannato e la scuola riapre il disciplinare | Il reato è prescritto, l'ente può ancora punirmi? | Mi hanno messo in sospensione cautelare con metà stipendio
+
+@ ar_regali_dipendente_pubblico | pubblico impiego | regali a un dipendente pubblico
++ Il dipendente pubblico non può chiedere né accettare regali per il suo lavoro, tranne quelli piccoli di cortesia. {dlgs165:54 il divieto di chiedere o di accettare, a qualsiasi titolo, compensi, regali o altre utilità} {dlgs165:54 i regali d'uso, purché di modico valore}
++ Chi viola il codice di comportamento riceve una sanzione e, se il fatto è grave o si ripete, può perdere il posto. {dlgs165:54 è fonte di responsabilità disciplinare}
+> Il limite di solito è centocinquanta euro. Un regalo più grande va restituito e dichiarato. Se serve ad avere un favore diventa corruzione.
+? valore del regalo; chi lo ha dato; pratica in corso
+~ Posso accettare un cesto di Natale da un cittadino? | Sono maestra e i genitori mi regalano un gioiello | L'impiegato si aspettava un regalo per la mia pratica | Un'impresa mi ha mandato un orologio in ufficio | Il medico dell'ospedale può prendere un regalo dal paziente? | Quanto può valere un regalo a un vigile? | Mi contestano di avere accettato una cena da un fornitore | Vorrei ringraziare l'infermiera con una busta | Il professore ha ricevuto un viaggio dalla casa editrice | Devo restituire il regalo di un utente del Comune?
+
+@ ar_social_dipendente_pubblico | pubblico impiego | post sui social di un dipendente pubblico
++ Il codice di comportamento ha regole anche sull'uso dei social, a tutela dell'immagine dell'ente. {dlgs165:54 corretto utilizzo delle tecnologie informatiche e dei mezzi di informazione e social media}
++ La violazione può portare a una sanzione disciplinare. {dlgs165:54 La violazione dei doveri contenuti nel codice di comportamento}
+> Criticare è un diritto, ma senza offese, segreti d'ufficio o dati dei cittadini. Conserva il testo intero del post: spesso viene contestata solo una frase.
+? testo del post; profilo pubblico o privato; contestazione
+~ Ho criticato il sindaco sui social e lavoro in Comune | Sono insegnante e mi contestano un post | Posso scrivere della mia amministrazione sul mio profilo? | L'ente mi ha sanzionato per un commento politico | Un infermiere ha pubblicato la foto del reparto | Ho messo mi piace a un post contro il mio dirigente | Lavoro in un ministero e ho un canale video | Il preside vuole che cancelli quello che ho scritto | Il mio profilo è privato, possono punirmi lo stesso? | Ho pubblicato un video in divisa
+
+@ ar_cartellino_nome_impiegato | amministrazione | impiegato pubblico che non dice il suo nome
++ Chi lavora a contatto con il pubblico deve far conoscere il suo nome, con il cartellino o la targa. {dlgs165:55novies sono tenuti a rendere conoscibile il proprio nominativo mediante l'uso di cartellini identificativi o di targhe}
++ Alcune categorie sono escluse. {dlgs165:55novies Dall'obbligo di cui al comma 1 è escluso il personale individuato da ciascuna amministrazione}
++ Per informazioni e reclami c'è l'ufficio relazioni con il pubblico. {dlgs165:11 uffici per le relazioni con il pubblico}
+> Segna giorno, ora e sportello e scrivi un reclamo. Per ogni pratica puoi chiedere anche il nome del responsabile.
+? ufficio; giorno e ora; che cosa è successo
+~ L'impiegata allo sportello non mi ha voluto dire come si chiama | Il vigile deve dirmi il suo nome? | Allo sportello del Comune mi hanno trattato male | L'infermiere del pronto soccorso non aveva il cartellino | A chi faccio reclamo per un impiegato maleducato? | Chiamo l'ufficio pubblico e nessuno dice il nome | Posso chiedere il nome a chi mi ha negato il documento? | Il poliziotto non si è identificato | L'operatore della ASL mi ha chiuso il telefono in faccia | Che cos'è l'ufficio relazioni con il pubblico?
+
+@ ar_registrarsi_concorso | pubblico impiego | domanda e regole per un concorso pubblico
++ Per molti concorsi ci si iscrive gratis dal portale InPA, dove arrivano anche date e punteggi. {dlgs165:35ter mediante registrazione nel Portale unico del reclutamento} {dlgs165:35ter La registrazione al Portale è gratuita}
++ Il curriculum vale come autocertificazione: dichiarare il falso è reato. {dlgs165:35ter con valore di dichiarazione sostitutiva di certificazione}
++ C'è almeno uno scritto e un orale, con una lingua straniera. {dlgs165:35quater almeno una prova scritta, anche a contenuto teorico-pratico, e di una prova orale}
+> Ti serve una PEC o un domicilio digitale. Non aspettare l'ultima ora: salva la ricevuta e fai una schermata se il sito si blocca.
+? bando e scadenza; ricevuta della domanda; requisiti
+~ Il sito dei concorsi si è bloccato l'ultimo giorno | Non ho la PEC, posso partecipare al concorso? | La convocazione alla prova era solo sul portale e non l'ho vista | Ho dimenticato di scrivere un titolo nella domanda | Al concorso chiedono l'inglese, è obbligatorio? | La domanda risulta non inviata ma io l'ho fatta | Serve pagare una tassa per il concorso? | Posso correggere la domanda dopo la scadenza?
+
+@ ar_concorso_cittadino_straniero | pubblico impiego | concorso pubblico con cittadinanza o titolo straniero
++ I cittadini europei e i familiari con diritto di soggiorno possono lavorare nel pubblico, tranne nei posti con poteri pubblici. {dlgs165:38 possono accedere ai posti di lavoro presso} {dlgs165:38 che non implicano esercizio diretto o indiretto di pubblici poteri}
++ Con un titolo preso all'estero si partecipa con riserva. {dlgs165:38 sono ammessi con riserva a partecipare ai concorsi}
++ Chi vince deve chiedere il riconoscimento del titolo entro quindici giorni dalla graduatoria. {dlgs165:38 entro quindici giorni dalla pubblicazione della graduatoria finale}
+> Possono partecipare anche i titolari del permesso di lungo periodo e i rifugiati. Scrivi nella domanda che il titolo è estero.
+? cittadinanza e permesso; titolo e Paese; bando
+~ Sono rumena, posso fare un concorso in Comune? | Ho la laurea presa in Spagna e voglio fare un concorso | Sono extracomunitario con la carta di soggiorno, posso lavorare per l'ASL? | Mi hanno escluso dal concorso perché non sono italiano | Il mio diploma argentino vale per i concorsi? | Moglie brasiliana di un italiano e concorso pubblico | Ho vinto ma il titolo estero non è ancora riconosciuto | Un rifugiato può diventare dipendente pubblico? | Quali posti pubblici sono solo per italiani? | Cittadino francese che vuole insegnare in Italia
+
+@ ar_punteggio_precari_concorso | pubblico impiego | concorso con posti riservati ai precari o ai disabili
++ L'ente può riservare fino al quaranta per cento dei posti a chi ha lavorato lì a termine per almeno tre anni. {dlgs165:35 con riserva dei posti, nel limite massimo del 40 per cento di quelli banditi} {dlgs165:35 almeno tre anni di servizio alle dipendenze dell'amministrazione che emana il bando}
++ C'è anche una riserva per le persone con disabilità. {dlgs165:35 una riserva pari al 10 per cento dei posti messi a concorso in favore delle persone con disabilità}
++ Può dare punti in più a chi ha già lavorato lì con contratti flessibili. {dlgs165:35 finalizzati a valorizzare, con apposito punteggio, l'esperienza professionale maturata}
+> La riserva va chiesta nella domanda: chi se ne dimentica di solito la perde. Controlla che sia scritta nel bando.
+? bando; contratti precedenti con le date; categoria protetta
+~ Lavoro a termine in Comune da quattro anni, ho dei posti riservati? | Il bando non prevede la riserva per i precari | Ho l'invalidità, ho diritto a un posto riservato nel concorso? | Ho dimenticato di chiedere la riserva nella domanda | Contano gli anni con la cooperativa che lavora per l'ospedale? | Sono figlio di un caduto sul lavoro, ho la precedenza nei concorsi? | Ho fatto il servizio civile, vale nei concorsi? | La riserva ai militari toglie il posto a me | Il precario interno mi è passato davanti in graduatoria | Tre anni da collaboratore valgono come punteggio?
+
+@ ar_incarico_dirigente_pubblico | pubblico impiego | incarico di dirigente negato, revocato o non rinnovato
++ L'ente deve pubblicare i posti da dirigente e valutare chi si propone. {dlgs165:19 acquisisce le disponibilità dei dirigenti interessati e le valuta}
++ L'incarico si può togliere prima solo per i risultati mancati o per avere ignorato le direttive, dopo la contestazione. {dlgs165:19 Gli incarichi dirigenziali possono essere revocati esclusivamente nei casi} {dlgs165:21 Il mancato raggiungimento degli obiettivi} {dlgs165:21 l'inosservanza delle direttive imputabili al dirigente}
+> Decide il giudice del lavoro. Chiedi gli atti della scelta: un incarico dato senza confronto e senza motivi si può contestare anche con un risarcimento.
+? contratto e scadenza; motivo della revoca; valutazioni
+~ Mi hanno tolto l'incarico di dirigente dopo le elezioni | Il nuovo sindaco non mi ha confermato | Hanno scelto un esterno invece di un dirigente interno | L'incarico di primario non è stato rinnovato | La valutazione negativa mi ha fatto perdere la retribuzione di risultato | Possono spostarmi da un ufficio all'altro se sono dirigente? | L'avviso per il posto da dirigente non è mai stato pubblicato | Mi hanno revocato l'incarico senza contestarmi niente | Sono segretario comunale e mi hanno mandato via | Il direttore generale mi ha lasciato senza incarico
+
+@ ar_esubero_pubblico | pubblico impiego | dipendente pubblico in esubero
++ L'ente con troppo personale deve prima cercare un altro posto, dentro o presso altri enti. {dlgs165:33 verifica la ricollocazione totale o parziale del personale in situazione di soprannumero o di eccedenza}
++ Se non si trova, il dipendente finisce in un elenco con un'indennità. {dlgs165:34 Il personale in disponibilità è iscritto in appositi elenchi} {dlgs165:34 ha diritto all'indennità di cui}
++ Il rapporto si chiude alla fine del periodo, o se rifiuti due volte un posto nella provincia. {dlgs165:34 rinunci o non accetti per due volte l'assegnazione disposta}
+> L'indennità è l'ottanta per cento dello stipendio per due anni al massimo. Controlla ogni proposta di posto prima di rifiutare.
+? comunicazione dell'ente; qualifica; posti proposti
+~ Il mio ente chiude e dicono che siamo in esubero | Mi hanno messo in disponibilità all'ottanta per cento | La Provincia deve ridurre il personale | Possono licenziare un dipendente pubblico per esubero? | Ho rifiutato un posto in un altro Comune | Quanto dura l'indennità di disponibilità nel pubblico? | L'ente è in dissesto e taglia i dipendenti | Sono finito nell'elenco del personale in disponibilità | L'azienda speciale del Comune viene sciolta, che fine facciamo?
+
+@ ar_cococo_ente_pubblico | pubblico impiego | collaborazione con un ente che è lavoro dipendente
++ Un ente pubblico non può usare collaboratori come se fossero dipendenti, decidendo orari e luogo. {dlgs165:7 È fatto divieto alle amministrazioni pubbliche di stipulare contratti di collaborazione}
++ Quei contratti sono nulli e il dirigente ne risponde. {dlgs165:7 sono nulli e determinano responsabilità erariale}
++ Il posto fisso non arriva, ma spettano paga e risarcimento. {dlgs165:36 Il lavoratore interessato ha diritto al risarcimento del danno}
+> Conserva turni, messaggi con gli ordini e badge. Si chiedono differenze di stipendio, contributi e danno.
+? contratto; orari imposti; durata
+~ Collaboro con la ASL da sei anni con orario fisso | L'università mi rinnova il contratto di collaborazione ogni anno | Sono un cococo del Comune e faccio lo sportello | Ho diritto all'assunzione dopo dieci anni di collaborazione con l'ente? | Mi pagano a prestazione ma timbro il cartellino in ospedale | Il museo pubblico mi usa come custode a partita IVA | L'ente non mi versa i contributi come collaboratore | Contratti a progetto con la Regione uno dietro l'altro | Posso chiedere le ferie se sono collaboratore di un ente?
+
+@ ar_danno_causato_da_impiegato | pubblico impiego | impiegato che fa condannare l'ente a pagare
++ Se per colpa di un dipendente l'ente paga un danno, il dipendente viene sospeso da tre giorni a tre mesi senza paga. {dlgs165:55sexies da un minimo di tre giorni fino ad un massimo di tre mesi}
++ Chi è incapace e blocca l'ufficio può essere spostato in disponibilità. {dlgs165:55sexies per inefficienza o incompetenza professionale accertate dall'amministrazione}
+> Oltre alla sanzione, la Corte dei conti può chiedere i soldi indietro al dipendente, se c'è dolo o colpa grave. Una polizza per la colpa grave è molto utile.
+? sentenza contro l'ente; compiti del dipendente; contestazione
+~ Il Comune ha perso la causa per un mio errore | L'ente mi vuole punire perché ha dovuto pagare un risarcimento | Ho sbagliato una pratica e la Regione ha pagato | Mi accusano di essere incapace e vogliono spostarmi | L'ospedale chiede a me i soldi dati al paziente | Rischio la sospensione se l'ufficio viene condannato? | La Corte dei conti mi ha mandato un invito per un errore | Posso assicurarmi contro gli errori nel lavoro pubblico? | Il mio dirigente scarica su di me il danno | Un errore nella gara è costato soldi all'ente

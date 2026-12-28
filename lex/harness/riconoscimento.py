@@ -62,11 +62,20 @@ def variante_attiva(indicata: str | None = None) -> str:
     return v
 
 
+def _oltre_i_confini(testo: str) -> frozenset[str]:
+    """Le regole che con queste parole non rispondono (``dati/confini.txt``): vale per le schede e per gli strumenti completi."""
+    from .fattispecie.materia_base import confini
+    from .norme import piano
+
+    t = piano(testo)
+    return frozenset(regola for regola, parole in confini().items() if re.search(parole, t))
+
+
 def scegli(c: Comprensione, f: Fatti, indicata: str | None = None):
     from .fattispecie import REGOLE
     from .fattispecie.monitorio import regole_incompatibili_monitorio
 
-    escluse = _ESCLUSE.get() | regole_incompatibili_monitorio(f.testo)
+    escluse = _ESCLUSE.get() | regole_incompatibili_monitorio(f.testo) | _oltre_i_confini(f.testo)
     segno = _ESCLUSE.set(escluse)
     try:
         punteggi = [(regola, regola[1](c, f)) for regola in REGOLE if regola[0] not in escluse]
@@ -1216,6 +1225,10 @@ def _esclusi_dal_testo(f: Fatti) -> frozenset[str]:
         # Previdenza senza un rapporto con il datore: i rimedi previdenziali (ricorso amministrativo, accertamento
         # tecnico, ricorso giudiziale con la decadenza dell'art. 47 d.P.R. 639/1970), non il ricorso di lavoro generico.
         out |= {"lav_ricorso_414", "crediti_lavoro", "lav_crediti", "lav_decreto_ingiuntivo", "lav_tfr"}
+    from .fattispecie.lavoro import SOLO_PROSPETTO
+
+    if re.search(SOLO_PROSPETTO, t):  # la busta paga mai consegnata non è una somma da chiedere (l. 4/1953)
+        out |= {"crediti_lavoro", "lav_crediti", "lav_decreto_ingiuntivo", "lav_tfr"}
     from .ambito import accusato_in_prima_persona
 
     if accusato_in_prima_persona(f.testo):

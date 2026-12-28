@@ -1,0 +1,119 @@
+# Ambiente: rifiuti, terreni inquinati, odori, impianti (28/12/2026)
+
+@ ar_raccogliere_ferro_senza_albo | ambiente | raccogliere ferro o svuotare cantine senza autorizzazione
++ Per raccogliere e trasportare rifiuti di altri bisogna essere iscritti all'Albo dei gestori ambientali. {dlgs152:212 L'iscrizione all'Albo è requisito per lo svolgimento delle attività di raccolta e trasporto di rifiuti}
++ Senza iscrizione si rischia l'arresto da tre mesi a un anno o un'ammenda; se i rifiuti sono pericolosi, la reclusione da uno a cinque anni. {dlgs152:256 è punito con la pena dell'arresto da tre mesi a un anno o con l'ammenda da duemilaseicento euro a ventiseimila euro} {dlgs152:256 Se i fatti riguardano rifiuti pericolosi, la pena è della reclusione da uno a cinque anni}
++ Chi usa un veicolo rischia anche la patente, da tre a nove mesi. {dlgs152:256 sospensione della patente di guida da tre a nove mesi}
+> Il furgone può essere sequestrato e poi confiscato. Portare al centro di raccolta le cose di casa propria è permesso.
+? verbale e sequestro; tipo di materiale; per chi era il trasporto
+~ Raccolgo il ferro vecchio con il furgone e mi hanno fermato | Svuoto cantine senza iscrizione, che cosa rischio? | Posso portare in discarica i mobili di un amico? | Serve una licenza per ritirare elettrodomestici usati? | Trasportavo calcinacci per un conoscente | Vendo il rame che trovo, è reato? | Come ci si iscrive all'albo dei gestori ambientali? | Mio figlio è stato denunciato perché raccoglieva metalli | Ho preso delle batterie vecchie per rivenderle
+
+@ ar_svuotacantine_ha_buttato | ambiente | la ditta che ho pagato ha buttato i rifiuti in strada
++ Consegnare i rifiuti a qualcuno non basta sempre a liberarsi: bisogna darli al Comune o a chi è autorizzato. {dlgs152:188 non costituisce esclusione automatica della responsabilità} {dlgs152:188 conferimento dei rifiuti a soggetti autorizzati alle attività di recupero o di smaltimento}
++ L'impresa deve riavere entro tre mesi il foglio firmato da chi ha ricevuto i rifiuti. {dlgs152:188 controfirmato e datato in arrivo dal destinatario entro tre mesi}
+> Chiedi il numero di iscrizione all'Albo prima di pagare e tieni ricevuta e messaggi: servono a dimostrare la buona fede. Se ti multano, indica subito chi li ha portati via.
+? ricevuta; messaggi; targa o nome della ditta; verbale
+~ Ho pagato uno svuotacantine e i miei mobili sono finiti in un fosso | Hanno trovato il mio nome nei rifiuti buttati in campagna | Il muratore ha scaricato i calcinacci di casa mia nel bosco | Come controllo se chi ritira i rifiuti è autorizzato? | Ho dato il vecchio frigorifero a uno che passava con il furgone | La ditta non mi ha restituito la copia firmata del formulario | Sono responsabile se il trasportatore butta i miei rifiuti? | Il traslocatore ha lasciato il divano accanto al fiume | Mi accusano di abbandono ma avevo pagato lo smaltimento
+
+@ ar_registro_e_formulario | ambiente | registro dei rifiuti e formulario di un'azienda
++ Molte imprese devono annotare i rifiuti in un registro, entro dieci giorni lavorativi. {dlgs152:190 almeno entro dieci giorni lavorativi dalla produzione del rifiuto e dallo scarico del medesimo}
++ Il trasporto fatto da imprese va accompagnato da un formulario. {dlgs152:193 è accompagnato da un formulario di identificazione}
++ Senza registro la sanzione va da quattromila a ventimila euro; senza formulario da milleseicento a diecimila. {dlgs152:258 da quattromila a ventimila euro} {dlgs152:258 da milleseicento euro a diecimila euro}
+> Per i rifiuti pericolosi le regole sono più severe e il trasporto senza formulario è reato. Se l'errore è solo formale e i dati risultano da altri documenti, la sanzione è molto più bassa.
+? tipo di impresa e di rifiuti; registri; verbale
+~ La mia officina deve tenere il registro dei rifiuti? | Multa perché il registro di carico e scarico non era aggiornato | Il formulario era compilato male | Sono parrucchiera, che cosa faccio con i rifiuti del salone? | L'autista viaggiava senza formulario | Che cos'è il FIR? | Ho sbagliato il peso sul formulario | Ogni quanto si scrive il registro dei rifiuti? | Uno studio dentistico deve avere il registro rifiuti? | Mi chiedono di iscrivermi al registro elettronico dei rifiuti
+
+@ ar_terreno_inquinato_comprato | ambiente | terreno inquinato da chi c'era prima
++ La bonifica spetta a chi ha inquinato. Il proprietario che scopre il problema deve però avvisare Regione, Provincia e Comune e fare le prime misure di prevenzione. {dlgs152:245 deve darne comunicazione alla regione, alla provincia ed al comune territorialmente competenti e attuare le misure di prevenzione}
++ Se il colpevole non si trova bonifica il Comune, che può chiedere le spese al proprietario, ma non oltre il valore del terreno. {dlgs152:250 sono realizzati d'ufficio dal comune territorialmente competente} {dlgs152:253 soltanto nei limiti del valore di mercato del sito}
++ Chi bonifica di sua volontà può farsi rimborsare da chi ha inquinato. {dlgs152:253 ha diritto di rivalersi nei confronti del responsabile dell'inquinamento}
+> Se hai comprato senza saperlo puoi agire anche contro il venditore: fallo subito e per iscritto.
+? atto di acquisto; analisi; storia del terreno; lettere degli enti
+~ Ho comprato un terreno e sotto ci sono fusti interrati | Il Comune mi chiede la bonifica ma non ho inquinato io | Il vecchio distributore di benzina ha inquinato il mio terreno | Scavando le fondamenta abbiamo trovato rifiuti tossici | Chi paga la bonifica di un capannone comprato all'asta? | Mi hanno iscritto un'ipoteca per la bonifica del terreno | L'azienda che ha inquinato è fallita | Il venditore sapeva che il terreno era inquinato | Devo fare io le analisi del terreno? | Ho ereditato un'area industriale contaminata
+
+@ ar_ho_versato_gasolio | ambiente | perdita di gasolio o sostanze che inquinano
++ Chi ha causato la perdita deve fermarla entro ventiquattro ore e avvisare subito gli enti. {dlgs152:242 il responsabile dell'inquinamento mette in opera entro ventiquattro ore le misure necessarie di prevenzione}
++ Chi non avvisa o non bonifica rischia l'arresto o un'ammenda. {dlgs152:257 se non provvede alla bonifica in conformità al progetto approvato dall'autorità competente} {dlgs152:257 In caso di mancata effettuazione della comunicazione}
+> Chiama i vigili del fuoco e l'ARPA, fai foto e avvisa l'assicurazione. Intervenire subito riduce molto i rischi e i costi.
+? che cosa è uscito e quanto; ora; avvisi inviati; analisi
+~ La cisterna del gasolio di casa ha perso | Il mio camion si è ribaltato e ha versato olio nel fosso | Dal serbatoio interrato esce gasolio | Ho rovesciato del diserbante nel canale | Entro quando devo avvisare dopo uno sversamento? | L'officina ha versato olio esausto nel tombino | Il pozzo sa di nafta dopo la perdita del vicino | Mi hanno denunciato per uno sversamento accidentale | Chi paga la pulizia del terreno dopo una perdita? | È uscito liquame dalla mia vasca ed è arrivato al fiume
+
+@ ar_depurazione_non_dovuta | consumatori | bolletta dell'acqua con depurazione che non c'è
++ Se il depuratore manca o è fermo la quota di depurazione non si deve: la Corte costituzionale ha cancellato la regola che la faceva pagare lo stesso. {dlgs152:155 anche nel caso in cui manchino impianti di depurazione o questi siano temporaneamente inattivi}
++ Non la paga nemmeno chi ha un proprio impianto approvato. {dlgs152:155 La tariffa non è dovuta se l'utente è dotato di sistemi di collettamento e di depurazione propri}
+> Chiedi al gestore per iscritto se la tua zona è collegata a un depuratore funzionante. Se la risposta è no, chiedi indietro le somme: di regola si torna indietro di dieci anni. Se il depuratore è in costruzione può restare dovuta una parte.
+? bollette; risposta del gestore; Comune
+~ Pago la depurazione ma il paese non ha il depuratore | Posso avere indietro i soldi della depurazione? | Il depuratore del Comune è rotto da anni | Ho la fossa biologica e pago la depurazione in bolletta | Non sono collegato alla fogna e mi fanno pagare la fognatura | Quanti anni di depurazione posso chiedere indietro? | Il gestore dell'acqua dice che il depuratore è in costruzione | Come faccio a sapere se la mia via è collegata al depuratore? | Nella bolletta dell'acqua c'è una voce che non mi spetta | Il canone di depurazione è legale senza impianto?
+
+@ ar_casa_senza_fogna | ambiente | casa non collegata alla fogna
++ Scaricare nella fogna pubblica è sempre permesso, con le regole del gestore. {dlgs152:124 gli scarichi di acque reflue domestiche in reti fognarie sono sempre ammessi nell'osservanza dei regolamenti}
++ Le case isolate possono usare altri sistemi, come la fossa, secondo le regole della Regione. {dlgs152:100 Per insediamenti, installazioni o edifici isolati che producono acque reflue domestiche}
++ Scaricare direttamente sul terreno senza regole è vietato. {dlgs152:103 È vietato lo scarico sul suolo o negli strati superficiali del sottosuolo}
+> Se la fogna arriva vicino a casa il regolamento comunale di solito obbliga a collegarsi. L'autorizzazione della fossa va rinnovata: controlla la data.
+? distanza dalla fogna; autorizzazione dello scarico; lettera del Comune
+~ La mia casa di campagna non ha la fogna | Il Comune mi obbliga ad allacciarmi alla fognatura | Che permessi servono per una fossa biologica? | La fossa Imhoff è vecchia e senza autorizzazione | Chi paga l'allaccio alla fogna nuova? | Il gestore rifiuta di collegarmi alla fognatura | Ho comprato una casa con lo scarico a dispersione | L'autorizzazione allo scarico è scaduta | Il vicino scarica le acque nere nel campo | Posso usare un impianto di fitodepurazione?
+
+@ ar_azienda_che_puzza | ambiente | azienda che fa puzza o fumo
++ Uno stabilimento che manda emissioni nell'aria deve essere autorizzato. {dlgs152:269 per tutti gli stabilimenti che producono emissioni deve essere richiesta una autorizzazione}
++ L'autorizzazione o la Regione possono fissare limiti anche per gli odori. {dlgs152:272bis misure per la prevenzione e la limitazione delle emissioni odorigene}
++ Chi lavora senza autorizzazione rischia l'arresto da due mesi a due anni o un'ammenda. {dlgs152:279 con la pena dell'arresto da due mesi a due anni o dell'ammenda da 1.000 euro a 10.000 euro}
+> Scrivi per qualche settimana giorni e ore della puzza, meglio con altri vicini, e manda tutto a Comune e ARPA. Se è troppo forte puoi anche chiedere al giudice di farla cessare e i danni.
+? diario degli odori; distanza; segnalazioni; certificati medici
+~ La fabbrica vicino casa manda un odore terribile | L'allevamento di polli si sente fino in paese | Il depuratore puzza tutta l'estate | Dalla carrozzeria arriva odore di vernice | L'ARPA ha detto che i limiti sono rispettati ma non respiriamo | A chi segnalo i fumi di uno stabilimento? | Il cementificio lascia polvere sulle auto | L'impianto di compostaggio ci costringe a tenere chiuse le finestre | La torrefazione sotto casa brucia il caffè di notte | Un'azienda può essere chiusa per la puzza?
+
+@ ar_stufa_camino_vietati | ambiente | stufa a legna, camino o caldaia vietati o multati
++ Regioni e Comuni possono mettere regole più severe per l'aria, e quindi bloccare gli impianti più inquinanti. {dlgs152:285 possono imporre ulteriori caratteristiche tecniche, ove necessarie}
++ Bruciare in casa materiali non ammessi costa da duecento a mille euro. {dlgs152:296 con una sanzione amministrativa pecuniaria da duecento euro a mille euro}
+> Guarda la targhetta con le stelle della stufa e le regole della tua Regione: in inverno, nei giorni di allerta, i divieti aumentano. Mai bruciare legno verniciato o plastica.
+? tipo di stufa e stelle; Regione; verbale
+~ Mi hanno multato perché usavo il camino | La mia stufa a pellet ha due stelle, posso accenderla? | Che cosa si può bruciare nella stufa di casa? | Il Comune ha vietato i caminetti | Ho bruciato vecchi mobili nel camino | La caldaia a gasolio è ancora permessa? | Il forno a legna della pizzeria è fuori norma? | Fino a che data si può tenere il riscaldamento acceso? | La mia casa si scalda solo con la legna e c'è il blocco | Devo cambiare la stufa vecchia per legge?
+
+@ ar_segnalare_danno_ambientale | ambiente | far intervenire lo Stato per un danno all'ambiente
++ È danno ambientale un peggioramento serio e misurabile di acqua, terra, piante o animali. {dlgs152:300 qualsiasi deterioramento significativo e misurabile, diretto o indiretto, di una risorsa naturale}
++ Chi ne è colpito può chiedere l'intervento del Ministero, consegnando la domanda in Prefettura. {dlgs152:309 depositandole presso le Prefetture} {dlgs152:309 chiedere l'intervento statale a tutela dell'ambiente}
++ Il risarcimento per l'ambiente lo chiede lo Stato, non il cittadino. {dlgs152:311 per il risarcimento del danno ambientale in forma specifica}
+> Tu puoi chiedere i danni tuoi: salute, casa che vale meno, raccolto perso. Allega foto, analisi e articoli.
+? luogo e date; foto e analisi; danni personali
+~ Il fiume del paese è diventato marrone e nessuno interviene | Come faccio a chiedere l'intervento del Ministero dell'Ambiente? | I pesci del lago stanno morendo tutti | Il nostro comitato vuole denunciare un danno alla spiaggia | Posso chiedere i danni per l'inquinamento della mia zona? | Vicino a noi hanno distrutto una palude protetta | Le falde sono contaminate da una sostanza chimica | Chi risarcisce un paese inquinato? | L'associazione ambientalista può entrare nel processo? | Il mio raccolto è rovinato dai fumi di un impianto
+
+@ ar_reato_ambientale_estinto | penale | chiudere un reato ambientale minore mettendosi in regola
++ Se non c'è stato danno per l'ambiente, l'autorità dà un ordine e un termine per rimediare. {dlgs152:318bis che non hanno cagionato danno o pericolo concreto e attuale di danno alle risorse ambientali} {dlgs152:318ter impartisce al contravventore un'apposita prescrizione}
++ Chi rimedia paga entro trenta giorni un quarto del massimo dell'ammenda, e il reato si chiude. {dlgs152:318quater una somma pari a un quarto del massimo dell'ammenda stabilita} {dlgs152:318septies La contravvenzione si estingue se il contravventore adempie alla prescrizione}
+> Se il tempo non basta chiedi la proroga prima della scadenza: si può avere una volta sola, fino a sei mesi.
+? verbale e termine; lavori fatti; ricevuta di pagamento
+~ I carabinieri forestali mi hanno dato un termine per rimuovere tutto | Come si evita il processo per un reato ambientale? | Ho sistemato lo scarico, adesso il reato è chiuso? | Quanto si paga per estinguere una contravvenzione ambientale? | Non mi hanno dato nessuna prescrizione e mi trovo a processo | Ho pagato in ritardo la somma ridotta per i rifiuti | La mia azienda ha ricevuto una prescrizione dall'ARPA | Posso avere più tempo per togliere i materiali dal piazzale? | Ho rimediato in un modo diverso da quello ordinato | L'oblazione per un reato sui rifiuti
+
+@ ar_mezzo_vecchio_in_cortile | ambiente | vecchio trattore, roulotte o rottame tenuto in cortile
++ È rifiuto ogni cosa di cui ci si disfa o si deve disfarsi. {dlgs152:183 di cui il detentore si disfi o abbia l'intenzione o abbia l'obbligo di disfarsi}
++ Un veicolo da demolire va dato a un centro autorizzato, che rilascia un certificato. {dlgs152:231 deve consegnarlo ad un centro di raccolta per la messa in sicurezza, la demolizione}
+> Se il mezzo è da restaurare e tenuto bene non è un rifiuto: conserva documenti, foto dei lavori e tienilo coperto. Se perde olio o è pieno d'erba, l'autorità lo considera abbandonato.
+? foto; documenti del mezzo; ordine ricevuto
+~ Ho un vecchio trattore fermo nel prato e il Comune vuole che lo tolga | Il vicino tiene tre rottami in giardino | La roulotte non cammina più, posso lasciarla nel cortile? | Colleziono auto d'epoca da restaurare e mi accusano di fare discarica | Come si demolisce un rimorchio agricolo? | Nel cortile del condominio c'è una moto abbandonata | Mi ordinano di rimuovere le carcasse di auto dal terreno | Una barca vecchia in giardino è un rifiuto? | Ho comprato una casa con un camion abbandonato dentro | Il furgone senza ruote nel mio terreno è di un altro
+
+@ ar_terra_dello_scavo | ambiente | terra e materiali di uno scavo o di una demolizione
++ La terra pulita usata nello stesso cantiere non è un rifiuto. {dlgs152:185 ove sia certo che esso verrà riutilizzato a fini di costruzione allo stato naturale e nello stesso sito in cui è stato escavato}
++ Quello che resta di costruzioni e demolizioni è rifiuto speciale. {dlgs152:184 i rifiuti prodotti dalle attività di costruzione e demolizione}
+> Per portare la terra in un altro posto serve prima una dichiarazione all'ARPA. I calcinacci li smaltisce l'impresa: fatti dare le copie dei documenti prima di pagare il saldo.
+? quantità; provenienza e destinazione; contratto con l'impresa
+~ Posso usare la terra dello scavo per alzare il giardino? | L'impresa ha lasciato i calcinacci nel mio cortile | Il vicino vuole la terra della mia piscina | Ho riempito un buco con macerie e mi hanno denunciato | Chi smaltisce i materiali della ristrutturazione? | Dove si portano i sanitari vecchi del bagno? | Mi chiedono mille euro in più per lo smaltimento delle macerie | Terra da scavo portata in un campo agricolo | Il muratore ha interrato i detriti nel mio giardino | Servono le analisi per spostare della terra?
+
+@ ar_ricorso_sanzione_ambientale | ambiente | contestare una sanzione della Provincia per l'ambiente
++ Per i rifiuti la sanzione amministrativa la decide di regola la Provincia. {dlgs152:262 provvede la provincia nel cui territorio è stata commessa la violazione}
++ Contro la decisione si fa opposizione al giudice, non al TAR. {dlgs152:262 previsto dall'articolo 22 della legge 24} {dlgs152:262 è esperibile il giudizio di opposizione}
+> Prima, entro trenta giorni dal verbale, manda le tue difese e chiedi di essere sentito. Poi, dall'ordinanza, hai trenta giorni per il tribunale.
+? verbale; ordinanza e data di notifica; documenti
+~ La Provincia mi chiede seimila euro per il registro dei rifiuti | A chi faccio ricorso contro una multa ambientale? | Ho ricevuto un'ordinanza ingiunzione per i rifiuti dell'azienda | Il verbale dei forestali ha un errore nella targa | Posso pagare a rate la sanzione della Provincia? | Entro quando mi oppongo alla multa per gli scarichi? | La sanzione sui rifiuti è arrivata dopo quattro anni | Voglio essere sentito dalla Provincia prima della multa | Tribunale o giudice di pace per una sanzione ambientale?
+
+@ ar_liquami_sui_campi | ambiente | letame e liquami sparsi sui campi
++ Si possono usare per concimare, ma prima bisogna avvisare l'autorità e seguire le regole della Regione. {dlgs152:112 è soggetta a comunicazione all'autorità competente} {dlgs152:112 Le regioni disciplinano le attività di utilizzazione agronomica}
++ Chi non rispetta le regole o il divieto commette un reato. {dlgs152:137 Chiunque effettui l'utilizzazione agronomica di effluenti di allevamento}
+> Le Regioni vietano lo spargimento in inverno, con la pioggia e vicino a case, pozzi e fiumi. Segnala con foto e orari ai carabinieri forestali o all'ARPA.
+? data e ora; distanza dalle case; foto; Regione
+~ Il contadino sparge il letame a dieci metri da casa mia | Quando è vietato spargere i liquami? | Dopo i liquami il mio pozzo è inquinato | Ho un allevamento e mi hanno multato per lo spandimento | L'odore del letame dura da una settimana | Il liquame è finito nel fosso e poi nel fiume | Che comunicazione serve per usare il digestato? | I reflui del frantoio si possono spargere nell'uliveto? | Il vicino concima con la pollina e ci riempie di mosche | L'azienda agricola svuota le vasche di notte sui campi
+
+@ ar_imballaggi_negozio | ambiente | imballaggi e rifiuti di un negozio
++ Gli imballaggi grandi usati per il trasporto non vanno nella raccolta normale del Comune. {dlgs152:226 è vietato immettere nel normale circuito di raccolta dei rifiuti urbani imballaggi terziari di qualsiasi natura}
++ Produttori e imprese pagano la gestione degli imballaggi che usano. {dlgs152:221 I produttori e gli utilizzatori sono responsabili della corretta ed efficace gestione ambientale degli imballaggi}
+> Pallet e teli grandi si danno a una ditta autorizzata. Se smaltisci da solo una parte dei rifiuti puoi chiedere al Comune di pagare meno.
+? tipo di imballaggi; regolamento del Comune; contratto con la ditta
+~ Il Comune non ritira i pallet del mio negozio | Multa per i cartoni del supermercato nei cassonetti | Devo pagare il contributo per gli imballaggi? | Dove butto i teli di plastica delle merci? | Il mio bar può usare i cassonetti normali? | Che cos'è il CONAI? | Smaltisco da solo i cartoni e pago la tassa intera | Il fornitore deve riprendersi le casse vuote? | Sul prodotto che vendo manca l'etichetta per la raccolta | Apro un negozio online, che obblighi ho per le scatole?

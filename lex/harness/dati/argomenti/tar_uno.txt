@@ -1,0 +1,271 @@
+# Processo davanti al TAR e al Consiglio di Stato (codice del processo amministrativo, d.lgs. 104/2010) — 28/12/2026.
+
+@ ar_tar_o_tribunale | processo amministrativo | scelta fra TAR e giudice ordinario
++ Al TAR si va contro le decisioni di un ufficio pubblico che usa il suo potere. {cpa:7 provvedimenti, atti, accordi o comportamenti riconducibili anche mediatamente all'esercizio di tale potere}
++ In alcune materie, come edilizia e servizi pubblici, il TAR decide anche sui diritti. {cpa:133 Sono devolute alla giurisdizione esclusiva del giudice amministrativo}
+> Se il Comune agisce come un privato, per esempio non paga una fattura, di regola si va in tribunale.
+? atto ricevuto; ufficio; che cosa si chiede
+~ Contro il Comune vado al TAR o in tribunale? | Il Comune non mi paga una fattura, è competente il TAR? | Quale giudice decide sulla graduatoria di un asilo? | L'ASL mi ha negato una cosa: a chi faccio causa? | Quando decide il giudice amministrativo e quando quello civile? | Lite con la Regione, non so davanti a quale giudice andare | Il dehors del bar me lo ha tolto il Comune, chi decide? | Giurisdizione esclusiva: che cosa vuol dire? | Il mio caso riguarda un'ordinanza del sindaco, dove si va?
+
+@ ar_tar_sbagliato_giudice | processo amministrativo | ricorso fatto al giudice sbagliato fra TAR e tribunale
++ Il TAR indica qual è il giudice giusto. {cpa:11 quando declina la propria giurisdizione, indica, se esistente, il giudice nazionale che ne è fornito}
++ La causa si salva se la riproponi entro tre mesi da quando la decisione è definitiva. {cpa:11 entro il termine perentorio di tre mesi dal suo passaggio in giudicato}
+> Segna subito la data: oltre i tre mesi si perde l'effetto della prima domanda.
+? sentenza; data di deposito; giudice indicato
+~ Il TAR ha detto che non è competente e devo andare in tribunale | Ho sbagliato giudice, ho perso tutto? | Il tribunale dice che doveva decidere il TAR | Difetto di giurisdizione: che cosa faccio adesso? | Il giudice amministrativo ha declinato la giurisdizione | Posso passare la causa dal TAR al tribunale senza ricominciare? | Hanno respinto il ricorso perché andava fatto al giudice del lavoro | Translatio iudicii: come funziona? | Rischio la decadenza se ho iniziato davanti al giudice sbagliato?
+
+@ ar_quale_tar | processo amministrativo | quale TAR è competente
++ Di regola decide il TAR della regione dove ha sede l'ufficio che ha deciso. {cpa:13 nella cui circoscrizione territoriale esse hanno sede}
++ Per alcune materie decide solo il TAR del Lazio, a Roma. {cpa:135 competenza inderogabile del Tribunale amministrativo regionale del Lazio, sede di Roma}
+> Se l'effetto dell'atto riguarda una sola regione, può essere competente il TAR di quella regione.
+? ente che ha deciso; dove vale l'atto; materia
+~ A quale TAR devo fare ricorso? | L'atto è di un Ministero, vado al TAR di Roma? | Abito a Bari ma l'ufficio è a Milano | Il TAR Lazio decide anche per i concorsi nazionali? | Il mio trasferimento è stato deciso a Roma ma lavoro in Sicilia | Ho fatto ricorso al TAR della mia città, è giusto? | Competenza del TAR per un atto della Prefettura | La sezione staccata di Brescia o Milano? | Contro il Garante della concorrenza quale TAR? | L'amministrazione dice che il TAR non è quello giusto
+
+@ ar_tar_competenza_contestata | processo amministrativo | regolamento di competenza fra TAR
++ Il TAR decide prima se è competente e solo dopo guarda la sospensiva. {cpa:15 il giudice decide sulla competenza prima di provvedere sulla domanda cautelare}
++ Contro quella decisione si va al Consiglio di Stato entro trenta giorni dalla notifica o sessanta dalla pubblicazione. {cpa:16 trenta giorni dalla notificazione ovvero di sessanta giorni dalla pubblicazione dell'ordinanza}
+> Il termine non si dimezza nemmeno nei riti veloci.
+? ordinanza; data; TAR indicato
+~ Il TAR si è dichiarato incompetente per territorio | Come si contesta l'ordinanza sulla competenza del TAR? | Devo riassumere davanti a un altro TAR? | Regolamento di competenza al Consiglio di Stato | Il TAR non ha deciso la sospensiva perché non era competente | La controparte dice che doveva decidere il TAR Lazio | Entro quando si eccepisce l'incompetenza al TAR? | Il TAR può accorgersi da solo di non essere competente? | L'ordinanza manda tutto al TAR di Roma | Chi decide quale TAR è giusto?
+
+@ ar_tar_senza_avvocato | processo amministrativo | andare al TAR senza avvocato
++ Da soli si può stare in giudizio per l'accesso agli atti, per le elezioni e per la circolazione dei cittadini europei. {cpa:23 Le parti possono stare in giudizio personalmente senza l'assistenza del difensore nei giudizi in materia di accesso} {cpa:23 in materia elettorale}
+> In tutti gli altri casi serve un avvocato. Se il reddito è basso si può chiedere il gratuito patrocinio.
+? materia; reddito; termine
+~ Posso fare ricorso al TAR da solo? | Serve per forza l'avvocato per il TAR? | Voglio chiedere i documenti al TAR senza pagare un legale | Un cittadino può scrivere il ricorso al TAR da sé? | Per l'accesso agli atti mi difendo da solo? | Sono candidato e voglio ricorrere senza avvocato | Quanto costa andare al TAR senza legale? | Mio cugino ha firmato da solo il ricorso al TAR, è valido? | Sono francese e mi negano la residenza, posso difendermi da solo? | Ho perso tempo e non trovo un avvocato per il TAR
+
+@ ar_tar_spese_perse | processo amministrativo | spese da pagare se si perde al TAR
++ Chi perde di regola paga le spese dell'altro. {cpa:26 il giudice provvede anche sulle spese del giudizio}
++ Se i motivi erano chiaramente infondati la somma può salire. {cpa:26 comunque non superiore al doppio delle spese liquidate, in presenza di motivi manifestamente infondati}
+> Il giudice può anche decidere che ognuno paga il suo avvocato: succede spesso quando il punto era incerto.
+? sentenza; valore; motivi
+~ Quanto rischio di pagare se perdo al TAR? | Il TAR mi ha condannato alle spese | Ho perso contro il Comune e chiedono cinquemila euro | Il ricorso è stato respinto, devo pagare l'avvocato della Regione? | Ho vinto al TAR, mi rimborsano le spese? | Mi restituiscono il contributo unificato se vinco al TAR? | Condanna per lite temeraria al TAR | Il giudice ha compensato le spese al TAR | Dobbiamo pagare anche il vincitore del concorso? | Prima di fare ricorso voglio sapere il rischio di spesa
+
+@ ar_controinteressato_dimenticato | processo amministrativo | ricorso al TAR non notificato a chi ci perde
++ Il ricorso va mandato all'ufficio e a chi ha un vantaggio dall'atto. {cpa:27 è notificato all'amministrazione resistente e, ove esistenti, ai controinteressati}
++ Se ne hai avvisato almeno uno, il giudice ti fa aggiungere gli altri entro un termine. {cpa:27 il giudice ordina l'integrazione del contraddittorio nei confronti delle altre entro un termine perentorio}
+> Se quel termine passa, il ricorso cade. In una graduatoria chiedi subito nomi e indirizzi.
+? elenco delle persone toccate; notifiche fatte; date
+~ A chi va notificato il ricorso al TAR? | Ho dimenticato di avvisare il vincitore del concorso | Chi sono i controinteressati? | Il TAR mi ordina di integrare il contraddittorio | Devo notificare a trecento candidati della graduatoria? | Non conosco l'indirizzo del vicino che ha avuto il permesso | Ho notificato solo al Comune e non al costruttore | Notifica per pubblici proclami al TAR | Il ricorso è inammissibile perché non ho avvisato l'altro concorrente | Quante persone devo avvisare per un ricorso contro la graduatoria?
+
+@ ar_entrare_in_ricorso_altrui | processo amministrativo | entrare in un ricorso al TAR fatto da altri
++ Chi ha interesse può entrare nella causa così com'è, se non ha perso il termine per fare la sua. {cpa:28 può intervenire accettando lo stato e il grado in cui il giudizio si trova}
++ Serve un atto con le ragioni e i documenti, notificato alle altre parti. {cpa:50 L'atto deve contenere le ragioni su cui si fonda, con la produzione dei documenti giustificativi}
+> Se l'atto danneggia direttamente te, non basta entrare: fai il tuo ricorso nei sessanta giorni.
+? ricorso in corso; interesse; date
+~ Il mio vicino ha fatto ricorso al TAR, posso unirmi? | Il comitato di quartiere vuole intervenire nella causa contro l'antenna | Intervento ad adiuvandum al TAR | Hanno impugnato la mia concessione e nessuno mi ha avvisato | Vorrei sostenere il Comune in un ricorso | Posso partecipare al ricorso degli altri candidati? | Un'associazione può entrare nel ricorso sull'inceneritore? | Entro quando si entra in un giudizio al TAR? | Ho saputo dal giornale di un ricorso che mi riguarda | Siamo in dieci con lo stesso problema, ci uniamo al ricorso già fatto?
+
+@ ar_ricorso_incidentale_tar | processo amministrativo | ricorso incidentale al TAR
++ Chi è chiamato in causa può contrattaccare entro sessanta giorni dal ricorso ricevuto. {cpa:42 a mezzo di ricorso incidentale} {cpa:42 nel termine di sessanta giorni decorrente dalla ricevuta notificazione del ricorso principale}
+> Negli appalti i termini sono dimezzati: controlla subito.
+? ricorso ricevuto; data; atto che dà fastidio
+~ Chi mi ha fatto ricorso doveva essere escluso lui dalla gara | Ho vinto il concorso ma un altro ha fatto ricorso | Ricorso incidentale: entro quando? | Voglio contestare il bando se l'altro vince il ricorso | La seconda classificata ci porta al TAR | Posso chiedere io qualcosa nella causa fatta da altri al TAR? | Domanda riconvenzionale davanti al TAR | Difendermi e attaccare nello stesso giudizio al TAR | Il ricorrente ha un punteggio sbagliato anche lui
+
+@ ar_termine_tar_saltato | processo amministrativo | termine per il ricorso al TAR passato
++ Il giudice può riaprire il termine se la regola era davvero incerta o c'è stato un impedimento grave. {cpa:37 la rimessione in termini per errore scusabile in presenza di oggettive ragioni di incertezza su questioni di diritto o di gravi impedimenti di fatto}
++ Altrimenti il ricorso in ritardo viene respinto senza guardare le ragioni. {cpa:35 irricevibile se accerta la tardività della notificazione o del deposito}
+> Controlla da quando hai conosciuto l'atto e se diceva a chi e entro quando ricorrere. Il ricorso straordinario ha un termine più lungo.
+? data dell'atto; come l'hai saputo; motivo del ritardo
+~ Sono passati settanta giorni, posso ancora fare ricorso al TAR? | Ho saputo tardi del permesso dato al vicino | L'atto non diceva entro quando ricorrere | Ero in ospedale e ho perso il termine del TAR | Ricorso irricevibile: che cosa significa? | Il TAR ha detto che siamo in ritardo di un giorno | Errore scusabile, quando si applica? | L'ufficio mi ha dato un'informazione sbagliata sul termine | Mi sono accorto solo ora di una delibera di quattro mesi fa | Il deposito al TAR non è riuscito per colpa del sistema
+
+@ ar_ricorso_tar_errori | processo amministrativo | errori nel ricorso al TAR o nella notifica
++ Il ricorso è nullo se manca la firma o se non si capisce chi e che cosa. {cpa:44 vi è incertezza assoluta sulle persone o sull'oggetto della domanda}
++ Gli errori minori si possono correggere entro il termine dato dal giudice. {cpa:44 il collegio può ordinare che sia rinnovato entro un termine a tal fine fissato}
+> Se l'altra parte si presenta lo stesso, l'errore nella notifica di solito si supera.
+? ricorso; notifica; che cosa è stato contestato
+~ Nel ricorso al TAR ho sbagliato il nome dell'ente | La notifica al Ministero è andata all'indirizzo sbagliato | Manca la firma digitale sul ricorso | L'Avvocatura dice che la notifica è nulla | Ho notificato alla sede e non all'Avvocatura dello Stato | Posso rifare la notifica al TAR? | Il ricorso ha un errore nella data dell'atto impugnato | Il TAR mi ha ordinato di rinnovare la notifica | Il Comune si è costituito dicendo che il ricorso è nullo | PEC sbagliata per notificare al Comune
+
+@ ar_straordinario_portato_al_tar | processo amministrativo | ricorso straordinario spostato al TAR
++ Se l'altra parte si oppone, la causa va al TAR e hai sessanta giorni per depositare l'atto. {cpa:48 entro il termine perentorio di sessanta giorni dal ricevimento dell'atto di opposizione, deposita nella relativa segreteria l'atto di costituzione in giudizio}
+> Va anche avvisata ogni altra parte con una notifica. Se lasci passare i sessanta giorni la causa finisce.
+? atto di opposizione; data in cui è arrivato; ricorso
+~ Hanno chiesto la trasposizione del mio ricorso straordinario | Il Comune si è opposto al ricorso al Presidente della Repubblica | Devo spostare al TAR il ricorso straordinario | Opposizione al ricorso al Capo dello Stato: che faccio? | Quanti giorni ho per costituirmi al TAR dopo l'opposizione? | Ho ricevuto un atto che vuole portare tutto davanti al TAR | Trasposizione in sede giurisdizionale | Ho scelto il ricorso straordinario per risparmiare e ora vogliono il TAR | Serve pagare di nuovo il contributo se la causa passa al TAR? | Il controinteressato non vuole il ricorso straordinario
+
+@ ar_tar_urgenza_prima_del_ricorso | processo amministrativo | fermare un atto prima ancora del ricorso al TAR
++ Nei casi gravissimi si chiede una misura al presidente del TAR prima di fare il ricorso. {cpa:61 In caso di eccezionale gravità e urgenza, tale da non consentire neppure la previa notificazione del ricorso}
+> È un caso raro. Se la ottieni, fai notificare subito il ricorso vero: la misura dura pochi giorni.
+? atto; quando produce effetto; danno
+~ Domani mattina abbattono il muro, come li fermo? | L'esame è fra due giorni e mi hanno escluso | Il Comune sgombera il mercato domattina | Posso bloccare un atto prima di fare ricorso? | Misure cautelari ante causam al TAR | La gara si chiude stasera e ci hanno esclusi ora | Non c'è tempo di scrivere il ricorso, serve un blocco subito | Il presidente del TAR può decidere in un giorno? | Mio figlio non può sostenere la prova di dopodomani
+
+@ ar_comune_ignora_sospensiva | processo amministrativo | amministrazione che non rispetta la sospensiva del TAR
++ Puoi chiedere al TAR di far rispettare l'ordine. {cpa:59 può chiedere al tribunale amministrativo regionale le opportune misure attuative}
++ Il giudice ha gli stessi poteri che ha quando una sentenza non viene eseguita. {cpa:59 Il tribunale esercita i poteri inerenti al giudizio di ottemperanza}
+> Manda prima una PEC con l'ordinanza e un termine breve. Il TAR può nominare un commissario che agisce al posto dell'ufficio.
+? ordinanza; data; che cosa non è stato fatto
+~ Il TAR ha sospeso l'atto ma il Comune va avanti | L'università non mi fa iscrivere nonostante l'ordinanza | Ho vinto la sospensiva e l'ufficio fa finta di niente | Come faccio rispettare un'ordinanza cautelare del TAR? | La scuola non riammette mio figlio malgrado il TAR | Hanno continuato i lavori dopo la sospensiva | Esecuzione della misura cautelare | L'ASL non applica la decisione provvisoria | Il dirigente dice che aspetta la sentenza vera | Il ministero non mi rimette in graduatoria
+
+@ ar_commissario_ad_acta | processo amministrativo | commissario ad acta
++ È la persona nominata dal giudice che agisce al posto dell'ufficio che non fa. {cpa:21 se deve sostituirsi all'amministrazione, può nominare come proprio ausiliario un commissario ad acta}
+> Lo paga di regola l'amministrazione. Se il commissario sbaglia o perde tempo, ci si rivolge allo stesso giudice.
+? sentenza; che cosa deve fare; termine
+~ Chi è il commissario ad acta? | Il commissario nominato dal TAR non fa niente | Chi paga il commissario? | Il commissario ha deciso contro di me, che faccio? | Il Comune può ancora decidere se c'è il commissario? | Possiamo chiedere un commissario se la Regione non risponde? | Il prefetto è stato nominato commissario per il nostro caso | Il commissario ad acta ha chiesto una proroga | Quanto tempo ha il commissario? | Il commissario può firmare il permesso al posto del Comune?
+
+@ ar_prove_al_tar | processo amministrativo | prove nel processo al TAR
++ Tu devi portare i documenti che hai. {cpa:64 Spetta alle parti l'onere di fornire gli elementi di prova che siano nella loro disponibilità}
++ Quelli che ha l'ufficio li può chiedere il giudice. {cpa:64 l'acquisizione di informazioni e documenti utili ai fini del decidere che siano nella disponibilità della pubblica amministrazione}
++ I testimoni parlano solo per iscritto. {cpa:63 è sempre assunta in forma scritta}
+> I fatti che l'altra parte non contesta in modo preciso valgono come provati.
+? documenti; che cosa manca; chi li ha
+~ Come provo le mie ragioni al TAR? | Il Comune non porta i documenti | Posso portare testimoni al TAR? | L'ufficio nasconde il verbale della commissione | Il TAR può ordinare al Comune di depositare le carte? | Servono foto e perizie per il TAR? | Non ho il documento perché lo tiene la Regione | Testimonianza scritta al TAR | Il Comune non ha contestato quello che ho scritto
+
+@ ar_perizia_al_tar | processo amministrativo | perizia o verificazione nel processo al TAR
++ Il giudice può far controllare un punto tecnico da un ente pubblico esterno. {cpa:19 La verificazione è affidata a un organismo pubblico, estraneo alle parti del giudizio}
++ Solo se serve davvero nomina un consulente. {cpa:19 se indispensabile, da uno o più consulenti}
+> Puoi nominare un tuo tecnico che segue le operazioni e scrive le sue osservazioni.
+? questione tecnica; ordinanza; termini
+~ Il TAR ha ordinato una verificazione | Il TAR nomina un perito? | Chi paga la verificazione? | Devono ricontrollare i miei punteggi | Il verificatore è l'università dove insegna il commissario | Posso avere il mio tecnico nella perizia del TAR? | Che differenza c'è fra verificazione e consulenza tecnica? | Il TAR fa rimisurare l'altezza del palazzo | Il consulente nominato dal TAR lavora per la controparte | La relazione del verificatore è sbagliata
+
+@ ar_documenti_tar_termini | processo amministrativo | termini per documenti e memorie al TAR
++ Prima dell'udienza: documenti quaranta giorni, memorie trenta, repliche venti. {cpa:73 documenti fino a quaranta giorni liberi prima dell'udienza, memorie fino a trenta giorni liberi} {cpa:73 fino a venti giorni liberi}
+> Sono giorni liberi: non si contano né il primo né l'ultimo. Negli appalti e nei riti veloci si dimezzano.
+? data dell'udienza; rito; documenti da depositare
+~ Entro quando deposito i documenti al TAR? | L'udienza al TAR è il 20 maggio, quando scade la memoria? | Termini a ritroso davanti al Consiglio di Stato | Ho trovato un documento a venti giorni dall'udienza | Posso rispondere alla memoria del Comune? | Il Comune ha depositato in ritardo | Quaranta, trenta e venti giorni al TAR | Che cosa sono i giorni liberi? | Memorie di replica nel processo amministrativo | Il documento tardivo viene scartato dal TAR?
+
+@ ar_rinvio_udienza_tar | processo amministrativo | rinvio dell'udienza al TAR
++ Il rinvio si concede solo per casi eccezionali. {cpa:73 Il rinvio della trattazione della causa è disposto solo per casi eccezionali}
++ Non si può più chiedere di togliere la causa dal ruolo. {cpa:73 la cancellazione della causa dal ruolo}
+> Se c'è una trattativa seria con il Comune, porta la prova scritta e chiedi il rinvio prima dell'udienza.
+? data; motivo; prove
+~ Posso far rinviare l'udienza al TAR? | Il mio avvocato è malato il giorno del TAR | Stiamo trattando con il Comune, vorrei più tempo | Il TAR non ha concesso il rinvio | Cancellazione dal ruolo al TAR | L'altra parte chiede sempre rinvii al Consiglio di Stato | Aspettiamo una legge nuova, si può rimandare la decisione? | Abbiamo chiesto il condono e vogliamo rinviare il TAR | Il rinvio va chiesto prima o in udienza? | L'udienza è stata spostata senza avvisarci
+
+@ ar_tar_decisione_subito | processo amministrativo | TAR che decide subito alla prima udienza
++ Se la causa è chiara, il TAR può decidere già all'udienza per la sospensiva. {cpa:60 può definire, in camera di consiglio, il giudizio con sentenza in forma semplificata}
++ Prima deve sentire le parti. {cpa:60 sentite sul punto le parti costituite}
+> Se vuoi aggiungere motivi o fare un ricorso incidentale dillo in udienza: la decisione immediata si ferma.
+? udienza; notifica; altri motivi da aggiungere
+~ Il TAR ha deciso tutto all'udienza della sospensiva | Sentenza breve del TAR: è normale? | Credevo fosse solo la sospensiva e invece hanno respinto il ricorso | Il TAR può decidere senza altra udienza? | Sentenza in forma semplificata | Voglio evitare che il TAR decida subito | Quando il TAR salta l'udienza di merito? | La sentenza è di mezza pagina, si può contestare? | Ci hanno avvisato in aula che decidevano la causa | Il giudice amministrativo ha chiuso in venti giorni
+
+@ ar_tar_troppo_lento | processo amministrativo | ricorso al TAR fermo da anni
++ Dopo cinque anni arriva un avviso: se vuoi andare avanti devi chiederlo entro centoventi giorni. {cpa:82 Dopo il decorso di cinque anni dalla data di deposito del ricorso} {cpa:82 giorni dalla data di ricezione dell'avviso}
++ Se non rispondi, il ricorso si chiude. {cpa:82 In difetto di tale nuova istanza, il ricorso è dichiarato perento}
+> La domanda va firmata anche da te. Per far prima si può chiedere al giudice di anticipare la causa; per la lentezza c'è un indennizzo.
+? data del ricorso; avviso; interesse attuale
+~ Il mio ricorso al TAR è fermo da sei anni | Ho ricevuto un avviso di perenzione | Che cosa succede se non rispondo all'avviso del TAR? | Perenzione ultraquinquennale | Come faccio a sollecitare il TAR? | Istanza di prelievo: a che serve? | Il TAR ha chiuso il ricorso perché vecchio | Dopo otto anni il Consiglio di Stato non ha ancora deciso | Mi interessa ancora la causa ma nessuno fissa l'udienza | L'avviso è arrivato al vecchio avvocato
+
+@ ar_tar_udienza_mai_chiesta | processo amministrativo | ricorso al TAR chiuso perché nessuno ha chiesto l'udienza
++ Se per un anno non si fa nessun atto, il ricorso si chiude. {cpa:81 Il ricorso si considera perento se nel corso di un anno non sia compiuto alcun atto di procedura}
+> La domanda per fissare l'udienza va depositata entro un anno dal deposito del ricorso: è l'errore da evitare.
+? data di deposito; domanda di fissazione; decreto
+~ L'avvocato non ha chiesto di fissare l'udienza al TAR | Il ricorso è stato dichiarato perento | Perenzione annuale | Istanza di fissazione di udienza dimenticata | Quanto tempo ho per chiedere l'udienza al TAR? | Il ricorso è depositato, l'udienza arriva da sola? | Il TAR ha chiuso tutto dopo un anno di silenzio | Posso oppormi al decreto di perenzione? | Abbiamo pagato il ricorso e non è mai stato discusso | Decreto che dichiara estinto il ricorso al TAR
+
+@ ar_rinuncia_ricorso_tar | processo amministrativo | rinunciare al ricorso al TAR
++ Si può rinunciare in ogni momento, con la tua firma o quella dell'avvocato con mandato speciale. {cpa:84 La parte può rinunciare al ricorso in ogni stato e grado della controversia}
++ Di regola paghi le spese fatte dagli altri. {cpa:84 Il rinunciante deve pagare le spese degli atti di procedura compiuti}
+> Accordati prima con l'altra parte sulle spese. La rinuncia va notificata almeno dieci giorni prima dell'udienza.
+? stato della causa; accordo; spese
+~ Voglio ritirare il ricorso al TAR | Il Comune mi ha dato ragione, che faccio del ricorso? | Se rinuncio al TAR pago le spese? | Non mi interessa più la causa contro la Regione | Come si chiude un ricorso al TAR prima della sentenza? | Un candidato ha ritirato il ricorso | Abbiamo trovato un accordo e vogliamo chiudere il TAR | Posso rinunciare all'appello al Consiglio di Stato? | Ho rinunciato, posso rifare il ricorso? | Sopravvenuta carenza di interesse
+
+@ ar_sentenza_tar_errore | processo amministrativo | errore di scrittura in una sentenza del TAR
++ Si chiede la correzione allo stesso giudice. {cpa:86 la domanda per la correzione deve essere proposta al giudice che ha emesso il provvedimento}
+> Vale per nomi, date, calcoli e spese dimenticate. Se invece non sei d'accordo con la decisione serve l'appello.
+? sentenza; errore; data
+~ Il TAR ha dimenticato di scrivere le spese | C'è un errore di calcolo nella sentenza amministrativa | Data sbagliata nell'ordinanza del TAR | Correggere un errore materiale al Consiglio di Stato | Nella sentenza hanno scritto Comune di Lodi e non Lecco | Manca il contributo unificato fra i rimborsi | Il dispositivo dice accoglie e la motivazione dice respinge | Serve l'appello per un refuso nella sentenza? | Quanto costa correggere la sentenza del TAR?
+
+@ ar_appello_consiglio_di_stato | processo amministrativo | appello al Consiglio di Stato
++ Contro la sentenza del TAR si va al Consiglio di Stato, a Roma. {cpa:100 Avverso le sentenze dei tribunali amministrativi regionali è ammesso appello al Consiglio di Stato}
++ Bisogna dire punto per punto che cosa è sbagliato. {cpa:101 le specifiche censure contro i capi della sentenza gravata}
++ Il termine è di sessanta giorni dalla notifica della sentenza. {cpa:92 devono essere notificate entro il termine perentorio di sessanta giorni}
+> Se nessuno notifica la sentenza ci sono sei mesi dalla pubblicazione. Poi si deposita entro trenta giorni.
+? sentenza; data di notifica; punti da contestare
+~ Ho perso al TAR, posso fare appello? | Entro quando si ricorre al Consiglio di Stato? | La sentenza del TAR è sbagliata | Il Comune ha fatto appello contro la sentenza che mi dava ragione | Quanto costa andare al Consiglio di Stato? | Appello TAR Sicilia, dove si fa? | Il mio avvocato può andare al Consiglio di Stato? | Nell'appello posso ripetere le stesse cose del ricorso? | Ho sei mesi o sessanta giorni per appellare il TAR? | Il TAR ha respinto tutto e non sono convinto
+
+@ ar_appello_tar_cose_nuove | processo amministrativo | documenti o richieste nuove nell'appello al Consiglio di Stato
++ In appello non si possono fare domande nuove. {cpa:104 Nel giudizio di appello non possono essere proposte nuove domande}
++ I documenti nuovi entrano solo se indispensabili o se prima non potevi averli. {cpa:104 salvo che il collegio li ritenga indispensabili ai fini della decisione della causa}
+> I motivi non esaminati dal TAR vanno riproposti in modo chiaro, altrimenti si considerano abbandonati.
+? documento; perché non c'era prima; motivi del primo grado
+~ Posso portare un documento nuovo al Consiglio di Stato? | Ho trovato la prova dopo la sentenza del TAR | In appello voglio chiedere anche i danni | Il TAR non ha esaminato tutti i miei motivi | Motivi assorbiti: che faccio in appello? | Il Comune porta carte nuove in secondo grado | Posso cambiare le ragioni del ricorso in appello amministrativo? | Il verbale è spuntato dopo il primo grado | Chiedere il risarcimento per la prima volta al Consiglio di Stato | Riproporre i motivi nel giudizio amministrativo di appello
+
+@ ar_sentenza_tar_sospendere | processo amministrativo | fermare gli effetti di una sentenza del TAR
++ La sentenza del TAR vale subito. {cpa:33 Le sentenze di primo grado sono esecutive}
++ Il Consiglio di Stato può fermarla se il danno è grave e non si può rimediare. {cpa:98 disporre la sospensione dell'esecutività della sentenza impugnata}
+> La richiesta si fa con l'appello, non da sola.
+? sentenza; danno; tempi
+~ La sentenza del TAR è già valida anche se faccio appello? | Il TAR ha annullato il mio permesso, posso bloccare la sentenza? | Il Comune demolisce dopo la sentenza del TAR | Sospensiva al Consiglio di Stato | Mi tolgono dal posto dopo la sentenza vinta da un altro | Quanto ci mette il Consiglio di Stato a sospendere? | Ho vinto al TAR ma il ministero aspetta l'appello | L'appello ferma la sentenza del TAR? | Devo chiudere il locale dopo la decisione del TAR | Come impedire che la sentenza abbia effetto
+
+@ ar_dopo_consiglio_di_stato | processo amministrativo | che cosa si può fare dopo il Consiglio di Stato
++ In Cassazione si va solo se si discute quale giudice doveva decidere. {cpa:110 per i soli motivi inerenti alla giurisdizione}
++ Se c'è un errore di fatto o una prova falsa si può chiedere allo stesso giudice di rivedere la decisione. {cpa:106 sono impugnabili per revocazione}
+> Se è stata violata la Convenzione europea resta Strasburgo, entro quattro mesi.
+? sentenza; motivo; data
+~ Ho perso al Consiglio di Stato, è finita? | Si può andare in Cassazione dopo il Consiglio di Stato? | Il Consiglio di Stato ha sbagliato a leggere un documento | Revocazione di una sentenza del Consiglio di Stato | Dopo la sentenza ho scoperto che un documento era falso | Ultimo grado della giustizia amministrativa | Ricorso alle Sezioni Unite contro il Consiglio di Stato | Posso riaprire una causa amministrativa finita? | Il Consiglio di Stato ha ignorato il mio secondo motivo | Corte europea contro una decisione amministrativa
+
+@ ar_sentenza_tar_fra_altri | processo amministrativo | sentenza del TAR fra altri che ti danneggia
++ Chi non era nella causa può opporsi, anche se la sentenza è definitiva. {cpa:108 pronunciata tra altri soggetti, ancorché passata in giudicato, quando pregiudica i suoi diritti o interessi legittimi}
+> Se la causa è ancora in corso è meglio entrarci subito. Controlla se dovevano avvisarti.
+? sentenza; che cosa hai perso; quando l'hai saputo
+~ Una sentenza del TAR mi ha tolto il posto e io non c'ero | Hanno annullato la licenza del mio fornitore e ci rimetto io | Opposizione di terzo al TAR | Il giudice ha annullato la graduatoria e nessuno mi aveva avvisato | Il mio permesso è caduto per una causa fra il vicino e il Comune | Posso contestare una sentenza se non ero parte? | Ho scoperto per caso una sentenza che cancella la mia concessione | Il TAR ha deciso senza sentire me che ero il vincitore | La causa era fra il Comune e un altro ma la strada è mia
+
+@ ar_adunanza_plenaria | processo amministrativo | adunanza plenaria
++ È il collegio più largo del Consiglio di Stato: decide quando i giudici non sono d'accordo fra loro. {cpa:99 può rimettere il ricorso all'esame dell'adunanza plenaria}
+> Quello che decide orienta tutti gli altri giudici amministrativi. Intanto le cause simili possono restare ferme.
+? questione; ordinanza; causa in corso
+~ Che cos'è l'adunanza plenaria? | La mia causa è stata mandata all'adunanza plenaria | Il Consiglio di Stato ha idee diverse sullo stesso punto | Aspettano la plenaria per decidere il mio ricorso | La decisione della plenaria vale anche per me? | Posso chiedere io la rimessione alla plenaria? | Che peso ha una sentenza dell'adunanza plenaria? | Contrasto di giurisprudenza al Consiglio di Stato | Quanto ci mette la plenaria? | Sezioni unite del giudice amministrativo
+
+@ ar_appalto_gia_firmato | processo amministrativo | contratto già firmato dopo una gara sbagliata
++ Se il giudice annulla la gara decide anche che fine fa il contratto. {cpa:122 il giudice che annulla l'aggiudicazione definitiva stabilisce se dichiarare inefficace il contratto}
++ Se il contratto resta, hai diritto ai danni che provi. {cpa:124 il giudice dispone il risarcimento per equivalente del danno subito e provato}
+> Chiedi subito nel ricorso di subentrare: se non lo chiedi, il giudice ne tiene conto contro di te.
+? aggiudicazione; data del contratto; lavori già fatti
+~ Ho vinto il ricorso ma hanno già firmato con un altro | La gara è annullata, che fine fa il contratto? | Inefficacia del contratto pubblico | Quanto mi spetta per la gara persa ingiustamente? | I lavori sono a metà e il TAR mi ha dato ragione | Il Comune ha firmato in fretta per non farmi vincere | Chiedere il mancato guadagno per un appalto | Subentro nell'appalto dopo la sentenza | La ditta esclusa a torto può avere un risarcimento?
+
+@ ar_affidamento_senza_gara | processo amministrativo | appalto dato senza gara
++ Se il bando era obbligatorio e non c'è stato, il giudice può cancellare il contratto. {cpa:121 se l'aggiudicazione è avvenuta senza pubblicazione del bando o avviso con cui si indice una gara}
++ L'ente può anche prendere una multa in percentuale sul contratto. {cpa:123 di importo dallo 0,5% al 5% del valore del contratto}
+> Sotto certe soglie l'affidamento diretto è permesso: prima controlla l'importo.
+? importo; delibera; data in cui l'hai saputo
+~ Il Comune ha dato i lavori a un amico senza gara | Affidamento diretto da cinquecentomila euro | Non hanno pubblicato nessun bando | Hanno prorogato per la quinta volta lo stesso appalto | La mensa scolastica è stata data senza gara | Posso contestare un affidamento diretto? | Come faccio a sapere se serviva la gara? | L'ASL compra sempre dalla stessa ditta | Hanno diviso il lavoro in tanti pezzi per non fare la gara | La nostra ditta non è stata invitata
+
+@ ar_risultato_elezioni | processo amministrativo | contestare il risultato delle elezioni comunali
++ Lo può fare ogni candidato o elettore, al TAR, dopo la proclamazione. {cpa:130 da parte di qualsiasi candidato o elettore dell'ente della cui elezione si tratta}
++ La causa non paga il contributo unificato. {cpa:127 Gli atti sono esenti dal contributo unificato e da ogni altro onere fiscale}
+> Il termine è di trenta giorni dalla proclamazione. Servono i verbali dei seggi e indicazioni precise, non sospetti.
+? data della proclamazione; seggi; differenza di voti
+~ Ho perso le comunali per tre voti | Nel seggio hanno annullato schede buone | Come si fa ricorso contro le elezioni del sindaco? | Un elettore può contestare il voto? | Chiedere il riconteggio delle schede | Entro quando si contesta il risultato delle elezioni regionali? | Al seggio hanno sbagliato a scrivere le preferenze | Il candidato eletto non poteva candidarsi | Il ricorso elettorale si paga? | Appello contro la sentenza sulle elezioni
+
+@ ar_lista_esclusa_elezioni | processo amministrativo | lista o candidato escluso dalle elezioni
++ Contro l'esclusione ci sono solo tre giorni per andare al TAR. {cpa:129 nel termine di tre giorni dalla pubblicazione}
+> Muoviti il giorno stesso. La decisione arriva in pochi giorni, prima del voto.
+? provvedimento; ora della comunicazione; motivo
+~ Hanno escluso la nostra lista dalle comunali | La commissione ha ricusato la lista per le firme | Il mio nome è stato tolto dai candidati | Quanto tempo c'è per contestare l'esclusione di una lista? | Mancava un documento e ci hanno esclusi dalle elezioni | Il simbolo della lista è stato bocciato | Ricorso urgente prima del voto | Hanno ammesso una lista che non doveva esserci | Le firme sono arrivate mezz'ora dopo | Candidato escluso per una vecchia condanna
+
+@ ar_ingiunzione_al_tar | processo amministrativo | decreto ingiuntivo chiesto al TAR
++ Nelle materie in cui il TAR decide anche sui diritti, si può chiedere a lui l'ordine di pagare. {cpa:118 Per l'ingiunzione è competente il presidente o un magistrato da lui delegato}
++ Chi lo riceve si oppone con un ricorso. {cpa:118 L'opposizione si propone con ricorso}
+> Per le fatture normali verso un ente pubblico si va invece in tribunale.
+? credito; rapporto con l'ente; documenti
+~ Il Comune mi chiede gli oneri di urbanizzazione con un decreto del TAR | Posso avere un decreto ingiuntivo dal TAR? | La Regione non paga il contributo già concesso | Ingiunzione del TAR per la convenzione urbanistica | Come mi oppongo al decreto ingiuntivo del TAR? | Il gestore del servizio pubblico non mi paga il corrispettivo della concessione | Decreto ingiuntivo contro un ente: tribunale o TAR? | La lottizzazione prevedeva opere e il Comune vuole i soldi | Quanti giorni ho contro l'ingiunzione del giudice amministrativo? | Ho un accordo scritto con il Comune e non paga
+
+@ ar_giudice_tar_non_imparziale | processo amministrativo | giudice del TAR non imparziale
++ Valgono le stesse regole del processo civile per chi deve farsi da parte. {cpa:17 si applicano le cause e le modalità di astensione previste dal codice di procedura civile}
++ La richiesta si fa almeno tre giorni prima dell'udienza. {cpa:18 almeno tre giorni prima dell'udienza designata}
+> Servono fatti precisi, come una parentela o una lite: non basta che abbia deciso male un altro caso.
+? nome del collegio; fatto; udienza
+~ Il giudice del TAR è parente del sindaco | Si può cambiare il giudice del TAR? | Il relatore ha lavorato per la controparte | Ricusare un magistrato amministrativo | Lo stesso giudice ha già deciso contro di me | Ho scoperto che il presidente del collegio conosce l'avvocato dell'altro | Entro quando si ricusa un giudice del TAR? | Rischio una multa se chiedo di cambiare il giudice? | Un consigliere di Stato ha scritto il parere che contesto
+
+@ ar_documento_falso_tar | processo amministrativo | documento falso in una causa al TAR
++ Il falso lo decide il tribunale civile, non il TAR. {cpa:77 domandare la fissazione di un termine entro cui possa proporla innanzi al tribunale ordinario competente}
++ Se la causa si può decidere senza quel documento, il TAR va avanti. {cpa:77 Qualora la controversia possa essere decisa indipendentemente dal documento del quale è dedotta la falsità}
+> Se il falso è di un pubblico ufficiale valuta anche la denuncia penale.
+? documento; che cosa è falso; prove
+~ Il verbale depositato al TAR è falso | La commissione ha cambiato il verbale dopo | Come dimostro al TAR che un documento non è vero? | Querela di falso nel processo amministrativo | La data della delibera è stata alterata | Il Comune ha prodotto una planimetria truccata | Il vicino ha allegato foto con date false al permesso | Firma falsa su una domanda al Comune portata al TAR | Il TAR ferma la causa se dico che il documento è falso? | Entro quanto devo fare la querela di falso per il TAR?
+
+@ ar_causa_tar_interrotta | processo amministrativo | causa al TAR sospesa o interrotta
++ Dopo la sospensione si chiede una nuova udienza entro novanta giorni. {cpa:80 entro novanta giorni dalla comunicazione dell'atto che fa venir meno la causa della sospensione}
++ Se una parte muore o l'avvocato non può più difendere, il processo si ferma. {cpa:79 L'interruzione del processo è immediatamente dichiarata dal presidente con decreto}
+> Se nessuno la riprende in tempo, la causa si chiude.
+? motivo; data del decreto; chi prosegue
+~ Mio padre è morto durante il ricorso al TAR | L'avvocato del ricorso è stato cancellato dall'albo | Il TAR ha sospeso la causa in attesa della Corte costituzionale | Come si riprende un ricorso al TAR interrotto? | Gli eredi possono continuare la causa contro il Comune? | La società ricorrente è fallita durante il TAR | Il TAR aspetta la Corte di giustizia europea | Il mio legale è morto e c'è una causa amministrativa | Riassunzione davanti al TAR | La causa era sospesa e ora è uscita la sentenza che aspettavamo
+
+@ ar_pec_del_tar | processo amministrativo | comunicazioni del TAR all'avvocato
++ Il TAR scrive alla PEC che risulta dagli elenchi pubblici. {cpa:136 all'indirizzo di posta elettronica certificata risultante da pubblici elenchi}
++ La sentenza si deposita e viene comunicata entro cinque giorni. {cpa:89 entro cinque giorni ne dà comunicazione alle parti costituite}
+> La comunicazione della segreteria non fa partire il termine breve per l'appello: serve la notifica della parte.
+? PEC; data; sentenza o avviso
+~ Come arrivano le comunicazioni del TAR? | La PEC era piena e non ho visto l'avviso del TAR | La sentenza del TAR è uscita ma nessuno mi ha avvisato | La comunicazione della segreteria fa partire i sessanta giorni? | Ho cambiato indirizzo PEC durante il ricorso | Dove leggo la sentenza del TAR? | Domicilio digitale nel processo amministrativo | L'avviso di udienza è arrivato al collega che ha lasciato lo studio | Quando viene pubblicata la decisione del TAR? | Il TAR ha deciso un mese fa e la sentenza non si vede
+
+@ ar_tar_risarcimento | processo amministrativo | che cosa può ordinare il TAR quando si vince
++ Può cancellare l'atto, obbligare l'ufficio a decidere e dare i danni. {cpa:34 annulla in tutto o in parte il provvedimento impugnato} {cpa:34 ordina all'amministrazione, rimasta inerte, di provvedere entro un termine} {cpa:34 anche a titolo di risarcimento del danno}
+> Spesso, dopo l'annullamento, l'ufficio deve solo rifare l'atto senza lo stesso errore: può anche dire di nuovo di no con motivi diversi.
+? atto impugnato; danno; documenti
+~ Se vinco al TAR che cosa ottengo? | Il TAR ha annullato il diniego, ora mi danno il permesso? | Ho vinto e il Comune mi ha detto di no un'altra volta | Il TAR può obbligare l'ufficio ad assumermi? | Posso avere i soldi persi per colpa della licenza negata? | Il giudice amministrativo può dare il risarcimento? | Hanno rifatto lo stesso atto dopo la sentenza | Il TAR può scrivere lui il permesso? | Dopo l'annullamento ricomincia tutto da capo? | Annullamento parziale della graduatoria

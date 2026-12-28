@@ -1,0 +1,66 @@
+# Regole recenti e domande di tutti i giorni ancora senza risposta (28/12/2026).
+
+@ ar_merce_falsa_comprata | consumatori | comprare borse, scarpe o orologi falsi
++ Anche chi compra rischia una multa da trecento a settemila euro. {dl35_2005:1 fino a 7.000 euro l'acquirente finale che acquista a qualsiasi titolo cose}
++ La merce viene tolta. {dl35_2005:1 si procede alla confisca amministrativa delle cose}
+> Conta se si poteva capire: prezzo troppo basso, venditore in strada, niente scontrino. Chi compra per rivendere rischia molto di più e un processo.
+? oggetto; prezzo; dove è stato comprato
+~ Ho comprato una borsa falsa in spiaggia e mi hanno multato | Rischio qualcosa se compro scarpe taroccate? | La finanza mi ha preso l'orologio imitazione | Alla dogana hanno bloccato il mio pacco perché contraffatto | Non sapevo che gli occhiali erano falsi | Mia figlia ha comprato un profumo finto dal venditore ambulante | Posso rivendere una borsa che ho scoperto essere falsa? | Che multa si prende per merce contraffatta? | Ho preso dieci magliette false per il mio negozio
+
+@ ar_prova_contratto_breve | lavoro | periodo di prova in un contratto a termine
++ Si conta un giorno di lavoro ogni quindici giorni di contratto. {dlgs104_2022:7 un giorno di effettiva prestazione per ogni quindici giorni di calendario}
++ Al minimo due giorni; al massimo quindici se il contratto dura fino a sei mesi. {dlgs104_2022:7 non può essere inferiore a due giorni ne' superiore a quindici giorni}
+> Una prova più lunga non vale per la parte in più, e il licenziamento dato in quei giorni si può contestare entro sessanta giorni.
+? durata del contratto; giorni di prova scritti; data del recesso
+~ Ho un contratto di tre mesi con un mese di prova | Quanto dura la prova in un contratto a tempo determinato? | Mi hanno mandato via al ventesimo giorno di un contratto di quattro mesi | Contratto di due settimane con prova di cinque giorni | Mi rinnovano il contratto a termine con una nuova prova | Il supermercato mi ha preso per l'estate con quindici giorni di prova | La prova si conta sui giorni lavorati o sul calendario? | Ero in malattia durante la prova del contratto a termine | Sei mesi di contratto, quanti giorni di prova possono mettere? | Nel contratto stagionale la prova è di trenta giorni
+
+@ ar_polizza_con_mutuo | banca | assicurazione chiesta dalla banca con il mutuo o il prestito
++ La banca deve accettare anche una polizza che trovi tu, uguale nelle garanzie, senza cambiare le condizioni. {dl1_2012:28 sono tenuti ad accettare, senza variare le condizioni offerte}
++ Se hai firmato quella della banca puoi uscirne entro sessanta giorni e il mutuo resta. {dl1_2012:28 ha diritto di recedere dalla stessa entro sessanta giorni} {dl1_2012:28 resta valido ed efficace il contratto di finanziamento}
+> Se estingui prima il prestito, chiedi indietro la parte di premio non goduta.
+? polizza; data; costo; finanziamento
+~ La banca mi obbliga a fare la loro assicurazione per il mutuo | Posso cambiare la polizza vita collegata al mutuo? | Ho estinto il prestito, mi ridanno l'assicurazione? | La finanziaria ha messo una polizza da duemila euro nel prestito | Senza la loro polizza il tasso sale | L'assicurazione del mutuo è obbligatoria? | Ho trovato una polizza scoppio e incendio più economica | Entro quando disdico la polizza firmata con il finanziamento? | Non sapevo che nella rata c'era un'assicurazione | Il direttore dice che senza polizza non danno il mutuo
+
+@ ar_scatola_nera_auto | assicurazioni | scatola nera sull'auto
++ Chi accetta la scatola nera ha diritto a uno sconto sulla polizza. {dlgs209:132ter le imprese di assicurazione praticano uno sconto}
+> I suoi dati contano molto in caso di incidente: per contestarli servono prove che era rotta o manomessa. Se cambi compagnia chiedi come toglierla e senza penali nascoste.
+? contratto; incidente; dati ricevuti
+~ L'assicurazione vuole mettermi la scatola nera | La scatola nera dice che non c'è stato l'urto | Posso togliere la scatola nera dalla macchina? | La scatola nera registra dove vado? | Ho cambiato compagnia e vogliono indietro la scatola nera | I dati della scatola nera sono sbagliati | Quanto sconto spetta con la scatola nera? | Posso avere i dati della mia scatola nera dopo un incidente? | Hanno rubato l'auto con la scatola nera e non la trovano | Il giudice crede alla scatola nera o al testimone?
+
+@ ar_rate_contributi_inps | fisco | pagare a rate i contributi INPS o INAIL
++ Se il debito non è ancora alla riscossione, si può arrivare fino a sessanta rate. {l203_2024:23 fino al numero massimo di sessanta rate mensili}
+> Chiedi le rate prima che arrivi la cartella; dopo, la domanda va ad Agenzia Riscossione. Le rate servono anche per avere il DURC, finché le paghi.
+? importo; anni; lettera ricevuta
+~ Ho diecimila euro di contributi arretrati, posso rateizzare? | Sono un artigiano e non ho pagato l'INPS | Quante rate dà l'INPS per i debiti? | Ho saltato una rata dei contributi, che cosa succede? | Il commercialista non ha versato i contributi dei dipendenti | Posso avere il DURC se sto pagando a rate? | L'INAIL mi chiede il premio di tre anni | Che differenza c'è fra rate INPS e rate della cartella? | La gestione separata mi chiede gli arretrati | Serve una garanzia per pagare a rate i contributi?
+
+@ ar_lavorare_in_cassa | lavoro | lavorare altrove durante la cassa integrazione
++ Si può, ma per quei giorni la cassa non si prende. {l203_2024:6 non ha diritto al relativo trattamento per le giornate di lavoro effettuate}
++ Bisogna avvisare l'INPS prima, altrimenti si perde tutto. {l203_2024:6 non abbia provveduto a dare preventiva comunicazione}
+> Controlla anche che il secondo lavoro non sia in concorrenza con la tua azienda.
+? secondo lavoro; date; comunicazioni
+~ Ho lavorato qualche giorno in nero durante la cassa | L'INPS mi chiede indietro la cassa integrazione | Devo dire all'INPS che ho trovato un lavoretto? | Posso aprire la partita IVA mentre sono in cassa? | In cassa a zero ore posso lavorare per mio fratello? | Ho dimenticato di avvisare del secondo lavoro in cassa integrazione | Perdo tutta la cassa se lavoro due giorni? | L'azienda in cassa mi vieta di lavorare altrove | Posso fare lezioni private durante la cassa integrazione?
+
+@ ar_parto_professionista_scadenze | professionisti | scadenze fiscali dei clienti durante parto o malattia del professionista
++ Dall'ottavo mese fino a trenta giorni dopo il parto le scadenze sono sospese. {l203_2024:7 a decorrere dall'ottavo mese di gestazione fino al trentesimo giorno successivo al parto}
++ Va mandato un certificato con l'elenco degli incarichi entro quindici giorni. {l203_2024:7 entro il quindicesimo giorno dal parto}
+> Vale per gli adempimenti dei clienti, se l'incarico è scritto e precedente.
+? data; certificato; incarichi scritti
+~ Sono commercialista e sto per partorire, le scadenze dei clienti? | Il mio commercialista era in ospedale e ha saltato la dichiarazione | Libera professionista incinta: chi manda gli F24? | Mio figlio è ricoverato e ho le scadenze fiscali dello studio | Consulente del lavoro in maternità, si sospendono i termini? | Che certificato mando all'Agenzia per il parto? | Dopo un infortunio quanto si fermano le scadenze dei miei clienti? | Il cliente prende la multa se io ero ricoverato? | La sospensione vale anche per i miei adempimenti personali? | Ho avuto un aborto e avevo le dichiarazioni da inviare
+
+@ ar_contributi_prescritti_rendita | previdenza | contributi mai versati e ormai prescritti
++ Il lavoratore può chiedere all'INPS di recuperarli pagando lui, anche dopo la prescrizione. {l203_2024:30 può chiedere all'Istituto nazionale della previdenza sociale la costituzione della rendita vitalizia con onere interamente a proprio carico}
+> Prima prova a far pagare il datore, che resta responsabile del danno. Servono documenti certi del rapporto: buste paga, libretto, lettere.
+? anni di lavoro; prove; ditta ancora esistente
+~ Mancano cinque anni di contributi di quando ero ragazzo | La ditta degli anni ottanta non ha mai versato e ora è chiusa | Posso pagarmi da solo i contributi non versati? | Quanto costa la rendita vitalizia all'INPS? | L'INPS dice che i miei contributi sono prescritti | Il vecchio padrone è morto e non mi aveva messo in regola | Con che prove dimostro di aver lavorato nel 1985? | Mi manca un anno per la pensione per colpa del datore | Contributi mai pagati quindici anni fa, li recupero? | Gli eredi possono chiedere i contributi mancanti di papà?
+
+@ ar_coperto_ristorante | consumatori | coperto, pane o servizio nel conto del ristorante
++ I prezzi devono essere esposti dove il cliente li vede. {rd635:180 la tariffa dei prezzi}
+> Il coperto si paga se è scritto nel listino o nel menu prima di ordinare. Se non c'era, chiedi di toglierlo; alcune regioni lo vietano. Chiedi sempre lo scontrino e fai una foto del menu.
+? conto; menu; regione
+~ Il ristorante mi ha messo il coperto ma non era scritto sul menu | Mi hanno fatto pagare il pane che non ho chiesto | Il servizio al tavolo costa il doppio e non lo dicevano | Devo pagare il coperto anche per il bambino? | Conto da trecento euro per due piatti di pesce senza prezzo | Il bar in piazza mi ha chiesto otto euro per un caffè | Il cameriere non mi ha detto il prezzo del piatto del giorno | Posso rifiutarmi di pagare un conto gonfiato? | Mi hanno chiesto due euro per l'acqua del rubinetto | Il locale non espone i prezzi
+
+@ ar_conciliazione_lavoro_online | lavoro | conciliazione di lavoro in videochiamata
++ Gli accordi davanti all'Ispettorato o al sindacato si possono fare anche online. {l203_2024:20 possono svolgersi in modalita' telematica e mediante collegamenti audiovisivi}
+> Prima di firmare fatti spiegare a che cosa rinunci: dopo, di solito non si torna indietro.
+? sede; proposta; data
+~ Il sindacato vuole fare la conciliazione su Zoom | Posso firmare l'accordo con l'azienda a distanza? | La commissione dell'Ispettorato mi convoca in videochiamata | Una conciliazione online vale come quella in presenza? | Come si firma un verbale di conciliazione da casa? | Abito lontano e l'azienda propone l'accordo in video | Durante la conciliazione online non sentivo bene | Posso avere il mio avvocato nella conciliazione in videochiamata? | Ho firmato online una rinuncia che non avevo capito | Mi collego dal telefono per la conciliazione?

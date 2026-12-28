@@ -1,0 +1,183 @@
+# Tasse nella vita di tutti i giorni: d.P.R. 917/1986 (testo unico imposte sui redditi) e l. 212/2000
+
+@ ar_mantenimento_tasse | tributi | assegno di mantenimento nella dichiarazione dei redditi
++ Chi versa l'assegno periodico all'ex coniuge lo toglie dal proprio reddito, se lo ha deciso il giudice. {dpr917:10 gli assegni periodici corrisposti al coniuge, ad esclusione di quelli destinati al mantenimento dei figli} {dpr917:10 nella misura in cui risultano da provvedimenti dell'autorita' giudiziaria}
++ L'ex coniuge che lo riceve ci paga le tasse. {dpr917:50 compresi quelli indicati alle lettere c) e d) del comma 1 dell'articolo 10}
++ L'assegno per i figli non si scala e non è reddito per chi lo riceve. {dpr917:3 gli assegni periodici destinati al mantenimento dei figli}
+> L'assegno pagato tutto in una volta non si scala. Paga sempre con bonifico e conserva la sentenza o l'accordo.
+? assegno per coniuge o figli; provvedimento del giudice; ricevute
+~ Verso ogni mese un assegno alla mia ex, lo metto nel 730? | Ricevo il mantenimento e mi chiedono le tasse | L'assegno per mio figlio lo devo dichiarare? | Il commercialista dice che non posso scalare l'assegno | Pago la ex moglie in contanti, posso scaricarlo? | Nella sentenza c'è una cifra unica per moglie e figli | Le ho dato una somma unica al divorzio, è deducibile? | Mio marito mi passa dei soldi senza sentenza, li dichiaro? | Il Fisco non mi riconosce il mantenimento pagato | Pago il mutuo della ex al posto dell'assegno, vale lo stesso?
+
+@ ar_affitto_non_incassato | tributi | tasse sull'affitto che l'inquilino non paga
++ L'affitto di una casa non incassato non si tassa, se lo provi con lo sfratto per morosità o con l'ingiunzione di pagamento. {dpr917:26 se non percepiti, non concorrono a formare il reddito, purche' la mancata percezione sia comprovata dall'intimazione di sfratto per morosita' o dall'ingiunzione di pagamento}
++ Se hai già pagato le tasse, dopo la convalida dello sfratto hai un credito. {dpr917:26 e' riconosciuto un credito di imposta di pari ammontare}
+> Vale solo per le case, non per negozi e uffici. Una semplice lettera di sollecito non basta: muoviti presto con lo sfratto.
+? casa o negozio; mesi non pagati; data dello sfratto
+~ L'inquilino non paga e il Fisco vuole le tasse sull'affitto | Devo dichiarare i canoni che non ho mai ricevuto? | Ho sfrattato l'inquilino, posso riavere le tasse pagate? | Il negozio non paga l'affitto e io ci pago l'IRPEF | Ho dichiarato affitti mai incassati per due anni | Basta la raccomandata per non pagare le tasse sull'affitto? | L'inquilino mi ha pagato gli arretrati tre anni dopo | Ho fatto lo sfratto ma il CAF vuole che dichiari tutto | Da quando l'affitto non pagato non è più tassato? | L'affittuario è scappato lasciando sei mesi da pagare
+
+@ ar_colf_nella_dichiarazione | tributi | contributi di colf e badanti nella dichiarazione dei redditi
++ I contributi versati per colf e badanti si tolgono dal reddito fino a tre milioni di lire, cioè 1.549,37 euro all'anno. {dpr917:10 fino all'importo di lire 3.000.000, i medesimi oneri versati per gli addetti ai servizi domestici e all'assistenza personale o familiare}
+> Conta solo la parte pagata da te, non quella trattenuta alla lavoratrice. Conserva le ricevute dei versamenti INPS. Per una persona non autosufficiente c'è anche uno sconto sulla paga della badante, con limiti di reddito.
+? contributi pagati nell'anno; ricevute; chi è assistito
+~ Posso scaricare i contributi della badante di mia madre? | Pago una colf tre volte a settimana, cosa metto nel 730? | Lo stipendio della badante si può detrarre? | La badante è assunta da mio padre ma pago io | Quanto recupero con i contributi della colf? | Mi serve la ricevuta dei contributi domestici | Pago la baby-sitter con regolare contratto, ho uno sconto? | La badante lavora in nero, posso scaricarla? | Ho due badanti per i miei genitori, vale il doppio? | Il CAF ha dimenticato i contributi della domestica
+
+@ ar_familiare_a_carico | tributi | familiare a carico: chi può esserlo
++ È a carico chi ha un reddito fino a 2.840,51 euro all'anno, 4.000 euro per i figli fino a ventiquattro anni. {dpr917:12 non superiore a 2.840,51 euro, al lordo degli oneri deducibili} {dpr917:12 Per i figli di eta' non superiore a ventiquattro anni il limite di reddito complessivo di cui al primo periodo e' elevato a 4.000 euro}
++ Lo sconto per i figli vale da ventuno a trent'anni, senza limite di età se hanno una disabilità. {dpr917:12 di eta' pari o superiore a 21 anni ma inferiore a 30 anni} {dpr917:12 di eta' pari o superiore a 30 anni con disabilita' accertata}
++ Per genitori e nonni vale solo se vivono con te. {dpr917:12 per ciascun ascendente che conviva con il contribuente}
+> Sotto i ventuno anni c'è l'assegno unico al posto dello sconto, ma il figlio resta a carico per le spese mediche e scolastiche.
+? chi è il familiare; età; reddito dell'anno
+~ Mia moglie ha lavorato due mesi, resta a carico? | Quanto può guadagnare mio figlio per restare a carico? | Mia madre vive con me e prende la pensione minima | Mio marito è disoccupato, ho diritto a uno sconto? | Ho superato di cento euro il limite per essere a carico | Mia figlia fa la cameriera d'estate, la perdo dal 730? | La NASpI conta per essere a carico? | Posso mettere a carico la mia compagna? | Mio figlio ha lavorato d'estate, è ancora a carico? | Posso mettere a carico mia madre? | Chi detrae i figli se siamo separati? | Mia moglie guadagna tremila euro l'anno, è a mio carico? | Il mio ex mette i figli a carico al cento per cento | Quanto può guadagnare un figlio per restare a carico? | Mio fratello disabile vive con me, è a carico? | Ho perso la detrazione perché mio figlio ha superato il limite
+
+@ ar_figli_a_carico_dopo_separazione | tributi | chi mette i figli a carico dopo la separazione
++ Se l'affidamento è condiviso lo sconto si divide a metà, salvo un accordo diverso. {dpr917:12 la detrazione e' ripartita, in mancanza di accordo, nella misura del 50 per cento tra i genitori}
++ Se il figlio è affidato a uno solo, spetta a quel genitore. {dpr917:12 la detrazione spetta, in mancanza di accordo, al genitore affidatario}
++ Se uno dei due ha un reddito troppo basso per usarlo, passa tutto all'altro, che però deve ridargli la sua parte. {dpr917:12 la detrazione e' assegnata per intero al secondo genitore} {dpr917:12 e' tenuto a riversare all'altro genitore affidatario un importo pari}
+> Le spese mediche e scolastiche le scala chi le ha pagate davvero, con le ricevute.
+? tipo di affidamento; redditi dei due genitori; età dei figli
+~ La mia ex ha messo il figlio a carico solo suo | Siamo separati, chi scarica i figli? | Il mio ex si prende tutta la detrazione dei figli | Mio figlio vive con me ma il padre lo mette nel 730 | Abbiamo messo tutti e due il figlio al cento per cento | Lei non lavora, posso prendere tutto io lo sconto? | Nella separazione non si parla di detrazioni | Non eravamo sposati, come dividiamo il figlio a carico? | Pago io tutte le spese mediche ma la detrazione è a metà | L'Agenzia delle Entrate contesta il figlio a carico
+
+@ ar_tasse_sul_tfr | tributi | tasse sulla liquidazione (TFR) e sulle somme per la fine del lavoro
++ Il TFR si tassa a parte, non insieme allo stipendio, con un'aliquota media. {dpr917:17 L'imposta si applica separatamente sui seguenti redditi: a) trattamento di fine rapporto} {dpr917:19 per il numero degli anni e frazione di anno preso a base di commisurazione}
++ Poi il Fisco rifà il conto sui cinque anni prima e chiede o restituisce la differenza. {dpr917:19 in base all'aliquota media di tassazione dei cinque anni precedenti}
++ Anche i soldi di una conciliazione per la fine del lavoro si tassano così, tolte le spese legali. {dpr917:17 al netto delle spese legali sostenute, anche se a titolo risarcitorio}
+> La lettera che arriva anni dopo con una richiesta sul TFR non è una multa: controlla il conto e, se è giusto, puoi pagare a rate.
+? anno di fine lavoro; somma lorda e netta; lettera ricevuta
+~ Mi hanno tolto un sacco di tasse dalla liquidazione | Dopo tre anni il Fisco mi chiede altri soldi sul TFR | Il TFR va messo nel 730? | Ho avuto dei soldi con la conciliazione, li dichiaro? | Quanto prende lo Stato sulla mia buonuscita? | L'incentivo per andare via è tassato? | Ho ricevuto l'anticipo del TFR per la casa, pago le tasse? | Il datore ha sbagliato la trattenuta sul trattamento di fine rapporto | Mi è arrivato un avviso per tassazione separata | L'indennità di mancato preavviso è tassata?
+
+@ ar_arretrati_tassati | tributi | tasse su stipendi o pensioni arretrati pagati tutti insieme
++ Gli arretrati di anni passati si tassano a parte, così non ti alzano le tasse dell'anno. {dpr917:17 emolumenti arretrati per prestazioni di lavoro dipendente riferibili ad anni precedenti} {dpr917:17 di sentenze o di atti amministrativi sopravvenuti o per altre cause non dipendenti dalla volonta' delle parti}
++ Si applica l'aliquota media dei due anni prima. {dpr917:21 l'aliquota corrispondente alla meta' del reddito complessivo netto del contribuente nel biennio anteriore}
+> Controlla nella certificazione unica che la somma sia fra gli arretrati. Se è stata messa nello stipendio normale chiedi la correzione al datore. Il ritardo normale di pochi giorni non conta.
+? anni a cui si riferiscono; perché in ritardo; certificazione unica
+~ Ho vinto la causa e mi hanno pagato gli arretrati di quattro anni | L'INPS mi ha dato gli arretrati e ora pago più tasse | Per colpa degli arretrati ho perso l'assegno unico pieno | Il contratto è stato rinnovato e mi hanno pagato gli aumenti vecchi | Gli arretrati vanno nel 730? | Mi hanno tassato gli arretrati come uno stipendio normale | La scuola mi ha riconosciuto gli scatti dopo la sentenza | Gli arretrati mi hanno fatto superare lo scaglione | Quanto trattengono sugli stipendi vecchi pagati ora? | Ho avuto cinque anni di pensione di invalidità tutti insieme
+
+@ ar_risarcimento_tassato | tributi | tasse sui soldi di un risarcimento
++ Si tassa il risarcimento che prende il posto di un guadagno perso. {dpr917:6 a titolo di risarcimento di danni consistenti nella perdita di redditi}
++ Non si tassa quello per invalidità permanente o per morte. {dpr917:6 esclusi quelli dipendenti da invalidita' permanente o da morte}
+> Il danno alla salute, il danno morale e il rimborso di un'auto rotta non sono reddito. Nell'accordo fai scrivere voce per voce per che cosa vengono pagati i soldi.
+? tipo di danno; accordo o sentenza; voci pagate
+~ L'assicurazione mi ha pagato trentamila euro, li dichiaro? | I soldi per il danno alla salute sono tassati? | Ho avuto un risarcimento per i mesi che non ho lavorato | Il datore mi ha risarcito per il licenziamento ingiusto | Mia madre ha ricevuto il risarcimento per la morte di mio padre | Il CAF vuole tassare il risarcimento dell'incidente | Mi pagano il danno morale per la diffamazione, ci sono tasse? | Ho perso clienti e mi hanno rimborsato il mancato guadagno | Il risarcimento per demansionamento va nel 730? | Il risarcimento fa salire il mio ISEE?
+
+@ ar_benefit_e_tasse | tributi | buoni pasto e regali dell'azienda: quando si pagano le tasse
++ I buoni pasto non si tassano fino a 4 euro al giorno, 10 euro se sono elettronici. {dpr917:51 fino all'importo complessivo giornaliero di euro 4, aumentato a euro 10 nel caso in cui le stesse siano rese in forma elettronica}
++ Beni e servizi regalati sono esenti fino a 258,23 euro all'anno: se superi il limite si tassa tutto. {dpr917:51 se complessivamente di importo non superiore nel periodo d'imposta a euro 258,23; se il predetto valore e' superiore al citato limite, lo stesso concorre interamente a formare il reddito}
++ Non si tassano gli abbonamenti ai mezzi pubblici dati a tutti i dipendenti. {dpr917:51 per l'acquisto degli abbonamenti per il trasporto pubblico locale, regionale e interregionale}
+> Le leggi di bilancio alzano spesso il limite dei regali per qualche anno: controlla quello dell'anno in corso. L'auto aziendale usata anche per sé ha regole sue.
+? che cosa hai ricevuto; valore; a tutti o solo a te
+~ I buoni pasto sono tassati in busta paga? | L'azienda ci ha dato buoni spesa a Natale | Ho superato il limite dei benefit per dieci euro | Mi danno l'abbonamento del treno, lo dichiaro? | Il cesto natalizio conta come stipendio? | L'azienda mi paga la palestra, ci sono tasse? | Mi hanno regalato un telefono e l'hanno messo in busta paga | I buoni benzina sono esenti? | Il datore mi paga l'asilo del bambino | Mi hanno tolto dei soldi per i fringe benefit
+
+@ ar_tasse_su_vincite | tributi | tasse su premi, vincite e concorsi
++ Premi e vincite di lotterie, concorsi e scommesse sono redditi diversi e si tassano per intero. {dpr917:67 le vincite delle lotterie, dei concorsi a premio, dei giochi e delle scommesse organizzati per il pubblico} {dpr917:69 costituiscono reddito per l'intero ammontare percepito nel periodo di imposta, senza alcuna deduzione}
++ Fanno eccezione le vincite nei casinò autorizzati in Italia e in Europa. {dpr917:69 Le vincite corrisposte da case da gioco autorizzate nello Stato o negli altri Stati membri dell'Unione europea}
+> In Italia di solito la tassa la trattiene già chi paga il premio, e non devi dichiarare altro: fattelo confermare per iscritto. Le vincite su siti stranieri non autorizzati invece vanno dichiarate.
+? tipo di premio; chi lo paga; se è già tassato
+~ Ho vinto al gratta e vinci, devo dichiararlo? | Ho vinto una macchina a un concorso del supermercato | Le vincite alle scommesse sportive si tassano? | Ho vinto al casinò di Venezia | Ho vinto a poker su un sito straniero | Quanto trattiene lo Stato su una vincita al Lotto? | Ho ricevuto un premio letterario in denaro | Il quiz in televisione paga in gettoni d'oro, ci sono tasse? | La vincita di mio figlio minorenne chi la dichiara? | Ho vinto una casa con una lotteria, che tasse pago?
+
+@ ar_residenza_fiscale | tributi | in quale Paese pagare le tasse (residenza fiscale)
++ Paga in Italia su tutto chi, per la maggior parte dell'anno, ha qui la residenza, il domicilio o ci vive di fatto. {dpr917:2 per la maggior parte del periodo d'imposta, considerando anche le frazioni di giorno, hanno la residenza ai sensi del codice civile o il domicilio nel territorio dello Stato ovvero sono ivi presenti}
++ Il domicilio è dove hai famiglia e affetti. {dpr917:2 il luogo in cui si sviluppano, in via principale, le relazioni personali e familiari della persona}
++ Se sei iscritto all'anagrafe italiana si presume che tu viva qui, ma puoi provare il contrario. {dpr917:2 Salvo prova contraria, si presumono altresi' residenti le persone iscritte per la maggior parte del periodo di imposta nelle anagrafi}
+> Se ti trasferisci iscriviti subito all'AIRE e conserva contratti, bollette e biglietti. Per i Paesi a tasse molto basse la prova tocca sempre a te. Il trattato fra i due Paesi evita di pagare due volte.
+? giorni passati in Italia; dove vive la famiglia; data di iscrizione all'AIRE
+~ Lavoro in Svizzera e la mia famiglia è in Italia | Mi sono trasferito a Dubai ma il Fisco vuole le tasse qui | Non mi sono iscritto all'AIRE, che cosa rischio? | Vivo sei mesi a Londra e sei a Milano | Da che giorno sono residente all'estero per il Fisco? | Sono pensionato e vivo in Portogallo | L'Agenzia dice che la mia residenza a Montecarlo è finta | Lavoro da casa in Italia per una ditta tedesca | Mio figlio studia all'estero e fa lavoretti lì | Pago le tasse in due Paesi sullo stesso stipendio
+
+@ ar_casa_estero_dichiarazione | tributi | casa posseduta all'estero e tasse in Italia
++ Chi vive in Italia deve dichiarare anche i redditi delle case che ha all'estero. {dpr917:67 i redditi di beni immobili situati all'estero} {dpr917:70 I redditi dei terreni e dei fabbricati situati all'estero}
++ La casa va indicata nel quadro dei beni esteri, altrimenti c'è una sanzione. {dl167_1990:4 devono indicarli nella dichiarazione annuale dei redditi}
+> C'è anche una tassa annuale sul valore della casa, da cui si toglie quella pagata nell'altro Paese. Se non l'hai mai dichiarata, sistemala con il ravvedimento prima che arrivi una lettera.
+? Paese; se è affittata; anni non dichiarati
+~ Mia zia mi ha lasciato una casetta in Bulgaria, la dichiaro? | Ho ereditato una casa in Romania, devo dichiararla? | Ho un appartamento a Parigi affittato ai turisti | Non ho mai dichiarato la casa in Marocco | Mi è arrivata una lettera per la casa che ho in Spagna | La casa all'estero è vuota, pago lo stesso? | Sono straniera e ho la casa dei miei genitori nel mio Paese | Che cos'è l'IVIE? | Pago già le tasse in Francia sulla casa | Ho un terreno in Albania, lo metto nel quadro RW? | Compro casa in Grecia, che cosa devo fare con il Fisco?
+
+@ ar_vendere_terreno_tasse | tributi | tasse sulla vendita di un terreno
++ Sul guadagno di un terreno edificabile si pagano sempre le tasse, anche se l'hai ereditato. {dpr917:67 in ogni caso, le plusvalenze realizzate a seguito di cessioni a titolo oneroso di terreni suscettibili di utilizzazione edificatoria}
++ Il guadagno è la differenza fra prezzo incassato e prezzo di acquisto con le spese. {dpr917:68 sono costituite dalla differenza tra i corrispettivi percepiti nel periodo di imposta e il prezzo di acquisto o il costo di costruzione del bene ceduto, aumentato di ogni altro costo inerente}
++ Per un terreno agricolo si pagano solo se l'hai comprato da meno di cinque anni. {dpr917:67 beni immobili acquistati o costruiti da non piu' di cinque anni, esclusi quelli acquisiti per successione}
+> Prima di vendere puoi far aggiornare il valore del terreno con una perizia e un'imposta ridotta, se la legge dell'anno lo permette. Chiedi il certificato di destinazione urbanistica.
+? edificabile o agricolo; data e prezzo di acquisto; prezzo di vendita
+~ Il mio campo è diventato edificabile e voglio venderlo | Quanto si paga di plusvalenza su un lotto? | Ho venduto un terreno e il Fisco vuole trentamila euro | Il terreno l'ho ricevuto in donazione due anni fa | Mi conviene rivalutare il terreno prima di vendere? | Vendo un orto agricolo che ho da vent'anni | Il Comune mi espropria il terreno, sono tassato? | Ho diviso il terreno in lotti e li vendo uno alla volta | Non ricordo quanto avevo pagato il terreno
+
+@ ar_vendere_casa_superbonus | tributi | vendere una casa ristrutturata con il superbonus
++ Se i lavori sono finiti da meno di dieci anni, sul guadagno della vendita si pagano le tasse. {dpr917:67 che si siano conclusi da non piu' di dieci anni all'atto della cessione}
++ Non si paga per le case ereditate e per quelle usate come abitazione principale per la maggior parte del tempo. {dpr917:67 esclusi gli immobili acquisiti per successione e quelli che siano stati adibiti ad abitazione principale del cedente o dei suoi familiari}
++ Entro cinque anni dai lavori le spese al 110 per cento con sconto in fattura non riducono il guadagno. {dpr917:68 non si tiene conto delle spese relative a tali interventi} {dpr917:68 nella misura del 110 per cento e siano state esercitate le opzioni}
+> Conta anche se il superbonus è stato fatto solo sulle parti comuni del condominio: controlla con il commercialista prima del compromesso.
+? data di fine lavori; uso della casa; sconto in fattura o cessione
+~ Ho fatto il superbonus e ora voglio vendere casa | Vendo l'appartamento nel condominio rifatto con il 110 | Quanto devo aspettare per vendere dopo il superbonus? | La casa col superbonus era dei miei genitori, la vendo | Il notaio parla di plusvalenza per il 110 | Ho avuto lo sconto in fattura e vendo dopo tre anni | Era la mia prima casa e l'ho ristrutturata col superbonus | Il compratore è pronto ma ho paura delle tasse del superbonus | Regalo la casa del superbonus a mio figlio, pago? | Il cappotto l'ha fatto il condominio, vale anche per me?
+
+@ ar_lavoro_saltuario | tributi | lavoro occasionale senza partita IVA
++ Il compenso di un lavoro fatto ogni tanto è un reddito diverso e va dichiarato, tolte le spese. {dpr917:67 i redditi derivanti da attivita' di lavoro autonomo non esercitate abitualmente} {dpr917:71 le spese specificamente inerenti alla loro produzione}
++ Sopra i cinquemila euro all'anno si pagano anche i contributi INPS. {dl269_2003:44 solo qualora il reddito annuo derivante da dette attivita' sia superiore ad euro 5.000}
+> Non esiste una soglia sotto la quale si può lavorare sempre senza partita IVA: conta se lo fai in modo abituale. Fatti pagare con ricevuta: se il cliente è un'azienda trattiene il 20 per cento.
+? quante volte nell'anno; somme; chi paga
+~ Ho fatto un lavoro da grafico per una ditta, che ricevuta faccio? | Che cos'è la ritenuta d'acconto del venti per cento? | Fino a quanto posso guadagnare con prestazioni occasionali? | Mi pagano per una traduzione ogni tanto | Ho superato cinquemila euro con lavoretti | Sono dipendente e faccio consulenze la sera | Il cliente vuole la fattura ma non ho la partita IVA | Devo fare il 730 per tre ricevute occasionali? | Ho tenuto un corso di due giorni in una scuola privata | Sono disoccupata e mi offrono un lavoro di una settimana
+
+@ ar_spese_dello_studio | tributi | spese che un professionista può scalare
++ Corsi e convegni si scalano per intero fino a 10.000 euro all'anno. {dpr917:54septies Sono integralmente deducibili, entro il limite annuo di 10.000 euro, le spese per l'iscrizione a master e a corsi di formazione}
++ Alberghi e ristoranti al 75 per cento e fino al 2 per cento dei compensi. {dpr917:54septies sono deducibili nella misura del 75 per cento e, in ogni caso, per un importo complessivamente non superiore al 2 per cento dell'ammontare dei compensi}
++ I beni usati anche in casa, come computer e telefono, a metà. {dpr917:54quinquies adibiti promiscuamente all'esercizio dell'arte o professione e all'uso personale o familiare del contribuente} {dpr917:54quinquies nella misura del 50 per cento}
+> Paga con carta o bonifico: per molte spese il contante fa perdere lo sconto. Queste regole non valgono per chi è nel regime forfettario.
+? regime fiscale; tipo di spesa; come hai pagato
+~ Sono avvocato, posso scaricare il corso di aggiornamento? | Lavoro in casa, quali spese posso dedurre? | La cena con il cliente si scarica? | Ho comprato un computer che uso anche a casa | Sono forfettario e ho tante spese | Posso scalare l'affitto dello studio che è anche casa mia? | Il Fisco mi contesta le spese di rappresentanza | Ho pagato l'albergo in contanti per una trasferta | Lo stipendio che do a mio figlio in studio è deducibile? | L'auto del professionista quanto si scarica?
+
+@ ar_spese_rimborsate_dal_cliente | tributi | spese anticipate per il cliente e rimborsate al professionista
++ Il rimborso delle spese messe una per una in fattura non è un guadagno. {dpr917:54 rimborso delle spese sostenute dall'esercente arte o professione per l'esecuzione di un incarico e addebitate analiticamente in capo al committente}
++ Vitto, alloggio, viaggi e taxi in Italia vanno pagati con mezzi tracciabili, altrimenti il rimborso si tassa. {dpr917:54 concorrono alla formazione del reddito se i pagamenti non sono eseguiti con versamento bancario o postale}
++ Se il cliente non rimborsa, le spese si scalano solo in certi casi, come il fallimento o il pignoramento a vuoto. {dpr917:54ter la procedura esecutiva individuale nei confronti del committente sia rimasta infruttuosa}
+> Nel preventivo scrivi quali spese restano a carico del cliente e allega sempre le ricevute alla fattura.
+? tipo di spesa; come è stata pagata; fattura
+~ Il contributo unificato pagato per il cliente è un mio reddito? | Ho anticipato il viaggio e il cliente me lo rimborsa | Il cliente è fallito senza ridarmi le spese | Come metto in fattura i rimborsi delle trasferte? | Le spese vive vanno con l'IVA? | Ho pagato l'albergo in contanti e il cliente me lo ridà | Dividiamo lo studio e i colleghi mi rimborsano le bollette | Il commercialista vuole tassarmi le spese anticipate | Il cliente non mi rimborsa le marche da bollo | Rimborso forfettario del quindici per cento, è tassato?
+
+@ ar_casa_comune_chi_dichiara | tributi | affitto di una casa di più proprietari: chi lo dichiara
++ Ognuno dichiara la parte che corrisponde alla sua quota. {dpr917:26 concorre a formare il reddito complessivo di ciascun soggetto per la parte corrispondente al suo diritto}
++ Vale anche per chi non ha incassato, perché conta la proprietà e non chi prende i soldi. {dpr917:26 I redditi fondiari concorrono, indipendentemente dalla percezione}
++ Se c'è un usufruttuario paga lui, non chi ha la nuda proprietà. {dpr917:26 a titolo di proprieta', enfiteusi, usufrutto o altro diritto reale}
+> Se un fratello incassa tutto, chiedigli la tua parte con una raccomandata: le tasse le chiedono a te. La cedolare secca si sceglie ognuno per sé.
+? quote; chi firma il contratto; chi incassa
+~ Affittiamo la casa dei nostri genitori e incassa solo mio fratello | Siamo tre eredi, chi mette l'affitto nel 730? | Il contratto è intestato a me ma la casa è anche di mia sorella | Mia madre ha l'usufrutto e io la nuda proprietà, chi paga? | La casa è mia e di mia moglie, dividiamo l'affitto? | Il Fisco mi chiede le tasse su un affitto che non ho visto | Posso scegliere la cedolare se mia sorella non vuole? | Mio marito dichiara tutto l'affitto della casa comune | L'usufruttuaria non ha dichiarato e cercano me
+
+@ ar_soldi_intestati_ai_figli | tributi | case e soldi intestati ai figli minorenni: chi paga le tasse
++ I guadagni dei beni di un figlio minorenne si dividono a metà fra i genitori che ne hanno l'usufrutto. {dpr917:4 i redditi dei beni dei Figli minori soggetti all'usufrutto legale dei genitori sono imputati per meta' del loro ammontare netto a ciascun genitore}
++ Se il genitore è uno solo li dichiara tutti. {dpr917:4 Se vi e' un solo genitore} {dpr917:4 i redditi gli sono imputati per l'intero ammontare}
+> Quello che il ragazzo guadagna con il suo lavoro invece è reddito suo. Per vendere la casa di un minorenne serve l'autorizzazione del giudice.
+? bene intestato; età; guadagno dell'anno
+~ Ho intestato una casa a mia figlia di sei anni e l'affitto | Mio figlio ha ereditato un appartamento dal nonno | Chi dichiara i soldi di un minorenne? | Mia figlia fa la modella e ha quindici anni | Conviene intestare la casa ai bambini per pagare meno tasse? | Mio figlio minorenne guadagna con i video | Sono vedova e i miei figli hanno la metà della casa affittata | L'IMU della casa intestata al bambino chi la paga? | Mio figlio di dodici anni ha un conto con interessi | Il Fisco ha scritto a mio figlio minorenne
+
+@ ar_spese_disabile_fisco | tributi | spese di cura e assistenza di una persona disabile nella dichiarazione
++ Le spese mediche e di assistenza specifica per chi ha una disabilità grave si tolgono dal reddito. {dpr917:10 le spese mediche e quelle di assistenza specifica necessarie nei casi di grave e permanente invalidita' o menomazione}
++ Le può togliere anche il familiare che le paga, pure se la persona non è a suo carico. {dpr917:10 sono deducibili anche se sono state sostenute per le persone indicate nell' articolo 433 del codice civile}
++ Per le medicine serve lo scontrino con il codice fiscale. {dpr917:10 l'indicazione del codice fiscale del destinatario}
+> Nella retta della casa di riposo si scala solo la parte per le cure: fattela scrivere nella ricevuta. Tieni il verbale della legge 104 o dell'invalidità.
+? tipo di spesa; verbale di invalidità; chi ha pagato
+~ Pago la casa di riposo di mia madre invalida | Posso scaricare il fisioterapista di mio figlio disabile? | La retta della RSA si mette nel 730? | Mio padre non è a mio carico ma pago io le cure | Le spese per l'infermiera a domicilio sono deducibili? | L'educatore di mio figlio autistico si può scaricare? | Quali documenti servono per dedurre le spese di un invalido? | Le medicine di mia sorella con la 104 le pago io | Il CAF ha messo le spese di assistenza nel posto sbagliato | Pannoloni e ausili si scaricano?
+
+@ ar_restituiti_soldi_gia_tassati | tributi | restituire all'INPS o al datore somme già tassate
++ Se restituisci somme su cui avevi pagato le tasse, le togli dal reddito di quell'anno o dei successivi, oppure chiedi il rimborso. {dpr917:10 le somme restituite al soggetto erogatore, se assoggettate a tassazione in anni precedenti} {dpr917:10 puo' chiedere il rimborso dell'imposta corrispondente all'importo non dedotto}
++ Se avevi già subito la trattenuta, restituisci solo il netto. {dpr917:10 sono restituite al netto della ritenuta subita}
+> Se ti chiedono il lordo rispondi per iscritto e chiedi il conteggio. Prima controlla se devi davvero restituire: per le pensioni ci sono limiti.
+? chi chiede; lordo e netto; anno in cui li avevi presi
+~ L'INPS rivuole soldi su cui ho già pagato le tasse | Il datore mi chiede indietro il lordo e non il netto | Devo ridare la NASpI, recupero le tasse? | Ho perso in appello e restituisco le somme del lavoro | Ho restituito gli stipendi avuti per errore | Come metto nel 730 i soldi che ho ridato? | Mi trattengono dalla pensione un vecchio indebito tassato | Il Comune rivuole un premio pagato tre anni fa | Restituisco a rate, ogni anno posso scalare la rata? | Il CAF non sa come farmi recuperare le tasse
+
+@ ar_detrazioni_reddito_alto | tributi | limite agli sconti fiscali per redditi alti
++ Sopra i 75.000 euro di reddito gli sconti hanno un tetto che dipende dal reddito e dai figli a carico. {dpr917:16ter per i soggetti con reddito complessivo superiore a 75.000 euro} {dpr917:16ter in corrispondenza del numero di figli}
++ La base è 14.000 euro fino a 100.000 euro di reddito, 8.000 oltre. {dpr917:16ter 14.000 euro, se il reddito complessivo del contribuente e' superiore a 75.000 euro e non superiore a 100.000 euro} {dpr917:16ter 8.000 euro, se il reddito complessivo del contribuente e' superiore a 100.000 euro}
++ Le spese sanitarie restano fuori dal tetto. {dpr917:16ter le spese sanitarie detraibili ai sensi dell'articolo 15, comma 1, lettera c)}
+> Restano fuori anche i mutui firmati entro il 2024 e le rate dei lavori pagati entro il 2024. Senza figli a carico la base si dimezza.
+? reddito dell'anno; figli a carico; spese e loro data
+~ Guadagno centomila euro e non mi danno più le detrazioni | Il CAF mi ha tagliato lo sconto sulla ristrutturazione | Quanto posso detrarre con ottantamila euro di reddito? | Le spese del dentista rientrano nel limite? | Ho tre figli e un reddito alto, che detrazioni ho? | Il mio vecchio mutuo è dentro il tetto? | Ho fatto lavori nel 2023, perdo le rate? | Perché il mio rimborso è più basso dell'anno scorso? | Superati i duecentomila euro perdo altri soldi? | Conviene che le spese le paghi mia moglie che guadagna meno?
+
+@ ar_risparmio_fiscale_contestato | tributi | operazione contestata perché fatta solo per risparmiare tasse
++ Il Fisco può ignorare un'operazione senza vera sostanza, fatta solo per pagare meno. {l212:10bis una o più operazioni prive di sostanza economica che, pur nel rispetto formale delle norme fiscali, realizzano essenzialmente vantaggi fiscali indebiti}
++ Non può farlo se c'è una ragione seria diversa dalle tasse. {l212:10bis le operazioni giustificate da valide ragioni extrafiscali, non marginali}
++ Fra due strade permesse puoi sempre scegliere quella che costa meno. {l212:10bis Resta ferma la libertà di scelta del contribuente}
+> Prima dell'avviso il Fisco deve chiederti spiegazioni: rispondi entro il termine scritto nella lettera, con i documenti sulle ragioni dell'operazione. Prima di un'operazione dubbia puoi chiedere un parere.
+? operazione; ragioni; lettera ricevuta
+~ Il Fisco dice che ho fatto un abuso del diritto | Ho diviso la società in due per pagare meno | Donare casa a mio figlio che la vende subito è vietato? | È legale scegliere la soluzione che fa pagare meno tasse? | Mi contestano la vendita fra le mie due società | L'Agenzia chiede perché ho fatto la scissione | Che differenza c'è fra elusione ed evasione? | Ho trasformato la ditta in società per risparmiare | Ho affittato l'azienda a mia moglie e mi accusano di elusione | Rischio il penale se cerco di pagare meno tasse?
+
+@ ar_dubbio_fiscale_gratis | tributi | trovare gratis la risposta del Fisco a un dubbio
++ I cittadini e le piccole società possono cercare gratis la soluzione nella banca dati del Fisco. {l212:10novies accedono gratuitamente, su richiesta relativa a casi concreti}
++ La risposta protegge chi ha fatto la domanda. {l212:10novies La risposta produce gli effetti di cui all'articolo 10, comma 2, esclusivamente nei confronti del contribuente istante}
++ Se la banca dati non risolve si può presentare l'interpello. {l212:10novies informa il contribuente che può presentare istanza di interpello}
+> Salva domanda e risposta con la data: se segui l'indicazione del Fisco non puoi essere punito.
+? dubbio; se sei privato o società; urgenza
+~ Dove trovo la risposta dell'Agenzia delle Entrate al mio caso? | Vorrei un parere ufficiale senza pagare | L'impiegato mi ha risposto a voce, vale qualcosa? | Le circolari del Fisco sono obbligatorie? | Il call center mi ha dato un'informazione sbagliata | Come faccio una domanda al Fisco sul mio caso? | Il mio commercialista e il CAF dicono cose diverse | C'è un servizio per chiarire un dubbio sulle tasse? | Posso fidarmi di una risposta data a un altro contribuente? | Prima di fare l'interpello devo cercare da qualche parte?

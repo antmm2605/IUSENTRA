@@ -1,0 +1,147 @@
+# Viaggi organizzati, aerei e treni: punti precisi (codice del turismo, reg. CE 261/2004, reg. UE 2021/782). 28/12/2026.
+
+@ ar_viaggio_aumento_prezzo | turismo | viaggio organizzato che costa di più dopo la prenotazione
++ Il prezzo può salire solo se il contratto lo prevede e solo per carburante, tasse o cambio della moneta. {dlgs79:39 i prezzi possono essere aumentati soltanto se il contratto lo prevede espressamente}
++ L'aumento va comunicato con il motivo e il calcolo almeno venti giorni prima della partenza. {dlgs79:39 almeno venti giorni prima dell'inizio del pacchetto}
++ Se supera l'otto per cento puoi rinunciare senza penali. {dlgs79:40 recedere dal contratto senza corrispondere spese di recesso}
+> Chiedi per iscritto come è stato calcolato l'aumento: senza giustificazione non è dovuto.
+? contratto; comunicazione dell'aumento e data; prezzo iniziale; data della partenza
+~ L'agenzia mi chiede trecento euro in più per il viaggio già prenotato | Una settimana prima della partenza vogliono un supplemento | Il tour operator parla di adeguamento carburante | Hanno aumentato il prezzo della crociera | Devo pagare la differenza per il volo del pacchetto? | Il viaggio di nozze costa più di quanto firmato | Se non pago l'aumento mi annullano la vacanza | Il cambio del dollaro fa salire il prezzo del tour | L'aumento è del dieci per cento, posso rinunciare? | Il carburante è sceso, mi spetta uno sconto sul viaggio?
+
+@ ar_viaggio_modificato_prima | turismo | viaggio cambiato dall'agenzia prima della partenza
++ L'agenzia non può cambiare le condizioni importanti da sola. {dlgs79:40 l'organizzatore non può unilateralmente modificare le condizioni del contratto diverse dal prezzo}
++ Se il cambio è grande puoi accettarlo o rinunciare gratis. {dlgs79:40 può accettare la modifica proposta oppure recedere dal contratto senza corrispondere spese di recesso}
++ Se rinunci devono restituirti tutto entro quattordici giorni. {dlgs79:40 entro quattordici giorni dal recesso dal contratto tutti i pagamenti effettuati}
+> Rispondi entro il termine che ti hanno dato: il silenzio può valere come accettazione, se te lo hanno scritto.
+? contratto e programma; comunicazione del cambio; termine per rispondere; pagamenti
+~ Prima di partire ci hanno cambiato hotel | L'agenzia ha spostato la partenza di tre giorni | Il volo diretto è diventato con due scali | Dovevamo andare in un villaggio e ci propongono un altro | Mi hanno cambiato le date del tour già pagato | Il pacchetto non comprende più le escursioni promesse | Devo accettare il cambio di programma prima della partenza? | Ci mettono in un albergo con una stella in meno | Hanno cambiato aeroporto di partenza | Al posto della camera vista mare ce ne danno un'altra e non siamo ancora partiti
+
+@ ar_viaggio_ceduto | turismo | dare il proprio viaggio organizzato a un'altra persona
++ Puoi cedere il viaggio a un altro avvisando per iscritto almeno sette giorni prima. {dlgs79:38 entro e non oltre sette giorni prima dell'inizio del pacchetto}
++ Chi cede e chi parte rispondono insieme del saldo e delle spese. {dlgs79:38 sono solidalmente responsabili per il pagamento del saldo del prezzo}
++ Le spese di cambio devono essere quelle vere. {dlgs79:38 non possono essere irragionevoli e non eccedono le spese realmente sostenute}
+> Il cambio di nome sul biglietto aereo può costare molto: chiedi prima il conto dettagliato.
+? data della partenza; dati di chi parte; contratto; costi chiesti
+~ Non posso partire, posso far andare mia sorella? | Vorrei vendere il mio viaggio a un amico | Cambiare il nome sulla prenotazione della crociera | L'agenzia non accetta la sostituzione del viaggiatore | Mi chiedono duecento euro per cambiare nominativo | Mi sono ammalato e cedo la vacanza a un collega | Fino a quando si può passare il pacchetto a un altro? | Ho regalato il viaggio che avevo prenotato per me | Chi paga il saldo se cedo il viaggio?
+
+@ ar_viaggio_ripensamento | turismo | ripensarci dopo aver comprato un viaggio organizzato
++ Prima della partenza puoi sempre rinunciare, pagando spese ragionevoli e giustificate. {dlgs79:41 in ogni momento prima dell'inizio del pacchetto}
++ Se lo hai comprato fuori dall'agenzia, per esempio a casa o in fiera, hai cinque giorni per ripensarci gratis. {dlgs79:41 entro un periodo di cinque giorni dalla data della conclusione del contratto}
++ Quello che resta va restituito entro quattordici giorni. {dlgs79:41 in ogni caso entro quattordici giorni dal recesso}
+> Le offerte molto scontate possono escludere il ripensamento gratuito: controlla che te lo abbiano scritto.
+> Se avevi un'assicurazione annullamento denuncia subito il motivo.
+? dove e quando hai comprato; contratto e penali; motivo; assicurazione
+~ Ho prenotato una vacanza e ci ho ripensato | L'agenzia trattiene metà della somma se disdico | Un venditore mi ha fatto comprare un viaggio in fiera | Non parto più, quanto mi restituiscono? | La penale del tour operator è del cento per cento | Ho disdetto un mese prima e non mi rendono nulla | Mia madre è in ospedale e devo rinunciare al viaggio | Posso farmi spiegare come hanno calcolato la penale? | Rinunciare alla crociera due mesi prima | Ho firmato per un viaggio durante una presentazione in hotel
+
+@ ar_viaggio_posto_pericoloso | turismo | viaggio in un Paese diventato pericoloso
++ Se dove devi andare c'è un fatto grave e inevitabile, come una guerra o un terremoto, rinunci senza spese e ti rendono tutto. {dlgs79:41 In caso di circostanze inevitabili e straordinarie verificatesi nel luogo di destinazione o nelle sue immediate vicinanze}
++ Non spetta però un risarcimento in più. {dlgs79:41 ma non ha diritto a un indennizzo supplementare}
+> Stampa l'avviso del ministero degli Esteri del giorno in cui rinunci: è la prova più usata.
+> La regola vale per i pacchetti: per il solo volo o il solo albergo contano le condizioni del contratto.
+? destinazione e date; avvisi ufficiali; contratto; risposta dell'agenzia
+~ Dovevamo andare in Israele e c'è la guerra | C'è stato un attentato dove dobbiamo andare in vacanza | Nel Paese del viaggio è scoppiata un'epidemia | L'isola è stata colpita da un uragano e partiamo fra dieci giorni | La Farnesina sconsiglia la meta e l'agenzia non rimborsa | Ho paura di partire per le proteste violente | L'agenzia dice che il tour si fa lo stesso nonostante il vulcano | Posso annullare la vacanza per un allarme terrorismo? | Gli incendi hanno distrutto la zona del villaggio | Il volo parte ma la città è allagata
+
+@ ar_viaggio_pochi_iscritti | turismo | viaggio di gruppo annullato perché ci sono pochi iscritti
++ L'agenzia può annullare se non si raggiunge il numero minimo scritto nel contratto. {dlgs79:41 il numero di persone iscritte al pacchetto è inferiore al minimo previsto dal contratto}
++ Deve dirlo per tempo: venti giorni prima se il viaggio dura più di sei giorni, sette giorni prima se è più breve. {dlgs79:41 non più tardi di venti giorni prima dell'inizio del pacchetto in caso di viaggi che durano più di sei giorni}
++ Ti restituisce tutto; se ha avvisato tardi puoi chiedere anche i danni. {dlgs79:41 il rimborso integrale dei pagamenti effettuati per il pacchetto}
+> Per i viaggi sotto i due giorni bastano quarantotto ore di preavviso.
+? contratto e numero minimo; data dell'avviso; durata del viaggio; spese già fatte
+~ Il viaggio di gruppo non si fa perché siamo in pochi | A tre giorni dalla partenza hanno annullato per mancanza di iscritti | La gita parrocchiale è stata cancellata | Non abbiamo raggiunto il numero minimo e perdo le ferie | Il tour è saltato perché eravamo solo in otto | Quanto prima devono dirmi che il viaggio di gruppo non parte? | Avevo già comprato i treni per arrivare all'aeroporto e il tour non si fa | Gruppo non confermato, mi spetta qualcosa? | L'agenzia sposta tutti su un altro gruppo | Il pellegrinaggio è annullato per pochi partecipanti
+
+@ ar_viaggio_reclamo | turismo | quando e a chi fare reclamo per una vacanza andata male
++ Segnala il problema subito, mentre sei ancora in viaggio. {dlgs79:42 tempestivamente, tenuto conto delle circostanze del caso, di eventuali difetti di conformità}
++ Puoi scrivere all'agenzia dove hai comprato: vale anche per chi ha organizzato il viaggio. {dlgs79:44 è considerata la data di ricezione anche per l'organizzatore}
++ Per i danni hai due anni dal rientro. {dlgs79:51quater si prescrive in due anni a decorrere dalla data del rientro del viaggiatore nel luogo di partenza}
+> Per la vacanza rovinata e per chi si è fatto male il termine può essere più lungo, ma non aspettare: manda una PEC o una raccomandata con foto e ricevute.
+? contratto; foto e messaggi; date; ricevute delle spese
+~ Siamo tornati da un mese, posso ancora fare reclamo? | A chi scrivo per lamentarmi della vacanza? | L'agenzia dice di rivolgermi al tour operator | Non ho detto niente in hotel, ho perso il diritto? | Entro quando si chiede il rimborso per un viaggio andato male? | Ho fatto le foto della camera sporca, e adesso? | Il villaggio non era come nelle foto e siamo già a casa | Reclamo respinto dal tour operator | Mi rispondono che dovevo protestare subito | La vacanza dell'anno scorso è stata un disastro
+
+@ ar_viaggio_in_difficolta | turismo | viaggiatore in difficoltà durante un viaggio organizzato
++ Chi ha organizzato il viaggio deve aiutarti subito: medici, consolato, comunicazioni, soluzioni alternative. {dlgs79:45 presta adeguata assistenza senza ritardo al viaggiatore che si trova in difficoltà}
++ Può farti pagare solo se il problema l'hai causato tu, e per le spese vere. {dlgs79:45 nei limiti delle spese effettivamente sostenute}
++ Se il rientro è impossibile paga l'alloggio fino a tre notti; di più per chi è incinta, malato, disabile o minorenne solo. {dlgs79:42 per un periodo non superiore a tre notti per viaggiatore}
+> Chiama il numero di emergenza scritto nel contratto e annota l'ora: poi conserva ogni ricevuta.
+? dove ti trovi; contratto e numero di emergenza; condizioni di salute; spese
+~ Siamo bloccati all'estero con un viaggio organizzato | Mio marito si è sentito male durante il tour | Hanno chiuso l'aeroporto e non possiamo rientrare dal villaggio | Il gruppo è partito senza di me | Mi hanno rubato il passaporto durante il viaggio organizzato | L'assistente del tour operator non risponde | Chi paga l'albergo in più se non possiamo tornare? | Sono incinta e bloccata in vacanza | Un'alluvione ci tiene fermi in hotel | Il capogruppo ci ha abbandonati
+
+@ ar_viaggio_errore_prenotazione | turismo | errore nella prenotazione di un viaggio
++ Chi fa la prenotazione per te risponde degli errori suoi e del suo sistema. {dlgs79:51 degli errori commessi durante il processo di prenotazione}
++ Non risponde se l'errore è tuo. {dlgs79:51 non è responsabile degli errori di prenotazione imputabili al viaggiatore}
+> Controlla nomi e date appena ricevi la conferma e segnala subito l'errore per iscritto.
+? conferma ricevuta; che cosa avevi chiesto; messaggi; costo per rimediare
+~ L'agenzia ha sbagliato il mio nome sul biglietto | Ho pagato per agosto e la prenotazione è per settembre | Il sito ha prenotato due volte la stessa vacanza | L'agente ha comprato il volo per la città sbagliata | Ho sbagliato data io, posso correggere? | Il sistema si è bloccato e mi hanno addebitato due pacchetti | Hanno prenotato per due persone invece di tre | Il check-in è stato rifiutato per il cognome scritto male | L'agenzia non ha confermato l'hotel | Mi hanno prenotato una camera singola e siamo in due
+
+@ ar_agenzia_viaggi_consiglio | turismo | agenzia di viaggi che non ha avvisato o ha sbagliato
++ L'agenzia risponde dell'incarico che le hai dato, con la cura di un professionista. {dlgs79:50 è responsabile dell'esecuzione del mandato conferitogli dal viaggiatore con il contratto di intermediazione di viaggio}
++ Se l'organizzatore ha sede fuori dall'Europa, l'agenzia italiana risponde anche come organizzatore. {dlgs79:51ter è soggetto agli obblighi previsti per gli organizzatori alle Sezioni IV e V}
+> Visto, passaporto e vaccini vanno spiegati prima dell'acquisto: conserva i messaggi con le tue domande.
+? contratto; informazioni date; documento mancante; danno
+~ L'agenzia non mi ha detto che serviva il visto | Ci hanno respinti all'aeroporto per il passaporto in scadenza | Nessuno ci ha avvisato delle vaccinazioni | L'agente ha dimenticato di prenotare il transfer | L'agenzia di viaggi scarica la colpa sull'organizzatore straniero | Mio figlio non è partito perché mancava l'autorizzazione per i minori | Il tour operator è americano, a chi chiedo i danni? | L'agenzia non ha consegnato i documenti di viaggio in tempo | Mi avevano garantito l'assicurazione medica e non c'era | L'agente mi ha venduto una coincidenza impossibile
+
+@ ar_viaggio_contratto_mancante | turismo | contratto del viaggio organizzato mai consegnato
++ Devono darti una copia o una conferma del contratto, chiara e leggibile. {dlgs79:36 fornisce al viaggiatore una copia o una conferma del contratto su un supporto durevole}
++ Se hai firmato in agenzia puoi averla di carta. {dlgs79:36 Il viaggiatore ha diritto a una copia cartacea}
++ Dentro devono esserci chi garantisce in caso di fallimento e un contatto per l'assistenza. {dlgs79:36 del soggetto incaricato della protezione in caso d'insolvenza}
+> Senza contratto conserva pubblicità, preventivo e ricevute: valgono come prova di quello che era promesso.
+? ricevute; preventivo o catalogo; messaggi; data della partenza
+~ L'agenzia non mi ha dato il contratto del viaggio | Ho solo la ricevuta dell'acconto della vacanza | Il contratto della crociera è in inglese | Mi hanno mandato solo un messaggio con il programma | Nel contratto non c'è il nome del fondo di garanzia | Ho pagato in contanti e non ho niente in mano | Che cosa deve esserci scritto nel contratto di viaggio? | Le condizioni del tour sono illeggibili | Parto fra una settimana e non ho documenti | Mi rifiutano la copia di quello che ho firmato
+
+@ ar_casa_vacanze_affitto | turismo | affitto di una casa per le vacanze
++ L'affitto per turismo segue le regole generali del codice civile, senza la durata minima delle case normali. {dlgs79:53 sono regolati dalle disposizioni del codice civile in tema di locazione}
++ La casa deve essere consegnata in buono stato e come promessa. {cc:1575 consegnare al conduttore la cosa locata in buono stato di manutenzione}
++ Se ha difetti che ne riducono molto l'uso puoi chiudere il contratto o chiedere uno sconto. {cc:1578 il conduttore può domandare la risoluzione del contratto o una riduzione del corrispettivo}
+> Fai foto appena entri e scrivi subito al proprietario e al sito dove hai prenotato.
+? contratto o prenotazione; annuncio; foto; caparra e saldo
+~ La casa al mare era sporca e diversa dalle foto | Ho affittato una villa per due settimane e la piscina è rotta | Nella casa in montagna non funziona il riscaldamento | Il proprietario ha disdetto il nostro agosto all'ultimo | Quanto può durare un affitto turistico? | Voglio andarmene prima dalla casa delle vacanze | Ci sono scarafaggi nell'appartamento affittato per le ferie | Devo pagare il saldo se la casa vacanze non è come promessa?
+
+@ ar_volo_classe_inferiore | trasporti | posto in una classe più bassa di quella pagata in aereo
++ Se ti mettono in una classe inferiore ti rimborsano entro sette giorni il trenta, il cinquanta o il settantacinque per cento del biglietto, secondo la distanza. {reg261:10 rimborsa entro sette giorni} {reg261:10 il 30 % del prezzo del biglietto per tutte le tratte aeree pari o inferiori a 1 500 km}
++ Se ti mettono in una classe superiore non possono chiederti soldi. {reg261:10 non può esigere alcun pagamento supplementare}
+> Conserva la carta d'imbarco con il posto assegnato: è la prova.
+? biglietto; carta d'imbarco; distanza del volo; risposta della compagnia
+~ Avevo la business e mi hanno messo in economica | Ho pagato la prima classe e ho viaggiato dietro | Mi hanno spostato di posto in una classe più bassa | La compagnia mi offre un buono per il cambio di classe | Quanto mi spetta se mi declassano sul volo? | Il posto con più spazio pagato non c'era | Mi hanno messo in business e ora vogliono la differenza | Volo intercontinentale con la classe sbagliata | Hanno cambiato aereo e la mia classe non esisteva più | Declassato perché l'aereo era pieno
+
+@ ar_volo_assistenza | trasporti | pasti e albergo quando il volo è in ritardo
++ Durante l'attesa la compagnia deve dare gratis pasti, bevande, e l'albergo con il trasporto se devi dormire fuori. {reg261:9 a pasti e bevande in congrua relazione alla durata dell'attesa} {reg261:9 qualora siano necessari uno o più pernottamenti}
++ Chi ha difficoltà a muoversi e i bambini soli hanno la precedenza. {reg261:11 hanno diritto a ricevere al più presto l'assistenza}
++ La compagnia deve darti un foglio con i tuoi diritti. {reg261:14 un avviso scritto contenente le regole in materia di compensazione pecuniaria ed assistenza}
+> Vale anche per neve o scioperi. Se nessuno ti aiuta paga tu il necessario e conserva gli scontrini.
+? volo e orari; spese sostenute; assistenza offerta; ricevute
+~ La compagnia non ci ha dato né acqua né cibo | Ho pagato io l'hotel perché il volo partiva il giorno dopo | Volo fermo per neve, ho diritto all'albergo? | Mio nonno in sedia a rotelle è rimasto ore senza assistenza | Il banco della compagnia era chiuso di notte | Mi rimborsano il taxi e la cena per il ritardo dell'aereo? | Bambino da solo bloccato in aeroporto | Ci hanno dato un buono da cinque euro per otto ore di attesa | Nessuno ci ha spiegato i nostri diritti in aeroporto
+
+@ ar_treno_coincidenza | trasporti | coincidenza del treno persa
++ Se il viaggio è comprato in una volta sola dalla stessa azienda ferroviaria, l'azienda risponde anche della coincidenza persa. {ue782_2021:12 l'impresa ferroviaria è responsabile ai sensi degli articoli 18, 19 e 20 se il passeggero perde una o più coincidenze}
++ Puoi scegliere fra rimborso, treno successivo o un altro giorno. {ue782_2021:18 seguire un itinerario alternativo, a condizioni di trasporto simili, verso la destinazione finale non appena possibile}
+> Se hai comprato biglietti separati la tutela è minore: controlla che cosa ti avevano scritto al momento dell'acquisto.
+? biglietti e come sono stati comprati; orari veri; treno preso dopo; spese
+~ Ho perso la coincidenza a Bologna | Il regionale in ritardo mi ha fatto perdere il Frecciarossa | Ho dovuto ricomprare il biglietto per il treno dopo | Con due aziende diverse chi paga la coincidenza persa? | Ho perso l'ultimo treno e ho dormito in stazione | La coincidenza era di otto minuti e il treno ha tardato | Mi fanno pagare un biglietto nuovo perché ho perso il cambio | Biglietti separati e cambio perso
+
+@ ar_treno_assistenza | trasporti | pasti e albergo quando il treno è fermo o soppresso
++ Dall'ora di ritardo in poi, o se il treno è soppresso, spettano pasti e bevande gratis se disponibili. {ue782_2021:20 pasti e bevande in quantità ragionevole in funzione dei tempi di attesa}
++ Se devi passare la notte spettano albergo e trasporto, dove possibile. {ue782_2021:20 qualora risulti necessario un soggiorno di una o più notti}
+> Chiedi al personale una conferma scritta del ritardo e conserva gli scontrini.
+? treno e ritardo; assistenza ricevuta; spese; conferma del ritardo
+~ Siamo rimasti fermi in galleria tre ore senza acqua | Treno soppresso di notte e nessun albergo | Il treno era guasto e ci hanno lasciati in stazione | Ho pagato io il taxi perché non c'erano più treni | Cinque ore di ritardo e nemmeno una bottiglia d'acqua | Bloccati sul treno senza aria condizionata | Ultimo treno cancellato e ho preso una stanza | Chi rimborsa la cena se il treno è bloccato? | Con la neve il treno si è fermato in mezzo ai campi | La ferrovia non ci ha dato alcuna informazione
+
+@ ar_treno_abbonamento | trasporti | pendolare con abbonamento e treni sempre in ritardo
++ Anche chi ha l'abbonamento ha diritto a un indennizzo se i ritardi o le cancellazioni si ripetono. {ue782_2021:19 un susseguirsi di ritardi o soppressioni di servizi durante il periodo di validità del titolo di viaggio o dell'abbonamento}
++ Anche i ritardi sotto l'ora, se continui, si sommano. {ue782_2021:19 ritardi inferiori a 60 minuti, essi possono essere calcolati cumulativamente}
+> Segna ogni ritardo con data e numero del treno e cerca sul sito dell'azienda la pagina degli indennizzi per abbonati.
+? abbonamento e periodo; elenco dei ritardi; regole dell'azienda; reclami fatti
+~ Sono pendolare e il treno è sempre in ritardo | Ho l'abbonamento mensile e hanno soppresso dieci treni | Arrivo tardi al lavoro ogni giorno per colpa del regionale | Come si chiede il bonus ritardi per gli abbonati? | L'abbonamento annuale mi ridà qualcosa se i treni non passano? | Ritardi di venti minuti tutti i giorni | La linea è chiusa per lavori e ho l'abbonamento | Il capo mi richiama perché il treno tarda | Quanto spetta ai pendolari per i disservizi? | Treni pieni e in ritardo, voglio indietro l'abbonamento
+
+@ ar_treno_bicicletta | trasporti | bicicletta sul treno
++ Hai diritto di portare la bici sul treno, anche pagando qualcosa, salvo limiti di spazio o sicurezza. {ue782_2021:6 i passeggeri hanno il diritto di portare biciclette a bordo del treno}
++ Se avevi prenotato e la rifiutano senza motivo spettano rimborso e indennizzo come per un treno soppresso. {ue782_2021:6 il trasporto di tale bicicletta sia rifiutato senza un motivo debitamente giustificato}
+> Le bici pieghevoli chiuse di solito viaggiano come bagaglio: controlla le regole dell'azienda.
+? treno; prenotazione della bici; motivo del rifiuto; spese
+~ Non mi hanno fatto salire con la bici sul treno | Avevo prenotato il posto bici e il vagone non c'era | Il controllore mi ha multato per la bicicletta | La bici elettrica si può portare in treno? | Quanto costa portare la bicicletta sul regionale? | Hanno danneggiato la mia bici sul treno | Con la bici pieghevole mi fanno pagare il biglietto | Gruppo di ciclisti lasciato a terra dal treno | Il capotreno dice che non c'è posto per le bici
+
+@ ar_treno_disabili | trasporti | persone con disabilità in treno
++ Biglietto e prenotazione non possono costare di più per chi ha una disabilità, né possono essere rifiutati. {ue782_2021:21 sono offerti alle persone con disabilità e alle persone a mobilità ridotta senza costi aggiuntivi}
++ L'aiuto per salire e scendere è gratuito, se lo chiedi almeno ventiquattro ore prima. {ue782_2021:24 con almeno 24 ore di anticipo}
++ Se l'azienda pretende un accompagnatore, questo viaggia gratis. {ue782_2021:23 l'accompagnatore ha diritto di viaggiare gratuitamente}
+> Se l'aiuto prenotato non arriva fai reclamo entro tre mesi e valuta l'azione per discriminazione.
+? viaggio; richiesta di assistenza e ora; che cosa è successo; costi
+~ Sono in carrozzina e nessuno mi ha aiutato a scendere dal treno | La stazione non ha l'ascensore e non posso prendere il treno | Mi hanno detto che devo viaggiare con un accompagnatore | Mio figlio disabile paga il biglietto intero? | L'assistenza prenotata in stazione non si è presentata | Il cane guida può salire sul treno? | Il treno non ha la pedana per la sedia a rotelle | Hanno rifiutato la prenotazione perché sono cieco | Quanto prima devo chiedere aiuto per il treno? | Sono rimasto sul treno perché nessuno mi ha fatto scendere

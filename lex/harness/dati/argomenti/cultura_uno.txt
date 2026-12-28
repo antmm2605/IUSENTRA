@@ -1,0 +1,131 @@
+# Beni culturali e paesaggio (28/12/2026)
+
+@ ar_casa_vincolata_dichiarazione | beni culturali | la Soprintendenza vuole vincolare la mia casa o un oggetto
++ Il vincolo nasce con una dichiarazione che la cosa ha un interesse particolarmente importante. {dlgs42_2004:13 La dichiarazione accerta la sussistenza, nella cosa che ne forma oggetto, dell'interesse} {dlgs42_2004:10 che presentano interesse artistico, storico, archeologico o etnoantropologico particolarmente importante}
++ Prima ti avvisano e hai almeno trenta giorni per dire la tua; intanto non puoi fare lavori senza permesso. {dlgs42_2004:14 comunque non inferiore a trenta giorni, per la presentazione di eventuali osservazioni} {dlgs42_2004:14 La comunicazione comporta l'applicazione, in via cautelare}
++ Una volta trascritto vale anche per chi compra dopo. {dlgs42_2004:15 ha efficacia nei confronti di ogni successivo proprietario}
+> Contro la dichiarazione puoi ricorrere al Ministero entro trenta giorni o al TAR entro sessanta. Fatti aiutare da uno storico dell'arte.
+? comunicazione ricevuta e data; foto e storia dell'immobile; visura
+~ La Soprintendenza ha iniziato la procedura di vincolo sul mio palazzo | Come faccio a sapere se la mia casa è vincolata? | Hanno notificato un quadro di famiglia | Voglio togliere il vincolo storico dalla villa | Che cosa comporta il vincolo diretto? | Mi vogliono dichiarare bene culturale il mulino | Il vincolo dei Beni culturali non risulta dal notaio | Ho comprato un appartamento in un palazzo storico vincolato | Posso oppormi alla dichiarazione di interesse culturale? | L'archivio di mio nonno interessa allo Stato
+
+@ ar_lavori_casa_vincolata | beni culturali | lavori in un edificio vincolato
++ Ogni lavoro va prima autorizzato dalla Soprintendenza. {dlgs42_2004:21 l'esecuzione di opere e lavori di qualunque genere su beni culturali è subordinata ad autorizzazione del soprintendente}
++ La risposta deve arrivare entro centoventi giorni; se tace, la solleciti con una diffida e poi vai al TAR. {dlgs42_2004:22 è rilasciata entro il termine di centoventi giorni} {dlgs42_2004:22 il richiedente può diffidare l'amministrazione a provvedere}
++ Per un'urgenza vera si può mettere in sicurezza subito, avvisando. {dlgs42_2004:27 purché ne sia data immediata comunicazione alla soprintendenza}
+> Vale anche per interni, impianti e colori. Il cambio d'uso va comunicato.
+? vincolo; progetto; data della domanda; lettere della Soprintendenza
+~ Devo rifare il bagno in un palazzo vincolato | La Soprintendenza non risponde alla mia richiesta | Mi hanno negato di cambiare le finestre di una casa storica | Il tetto della villa vincolata perde e devo intervenire subito | Posso mettere l'ascensore in un edificio storico? | Che permesso serve per ridipingere una facciata vincolata? | La Soprintendenza impone materiali troppo cari | Quanto tempo ha la Soprintendenza per rispondere? | Voglio aprire un ristorante in un palazzo storico | I condizionatori in un edificio tutelato sono permessi?
+
+@ ar_lavori_vincolati_senza_permesso | beni culturali | lavori o demolizione di un bene storico senza permesso
++ È un reato, con arresto da sei mesi a un anno e ammenda. {dlgs42_2004:169 È punito con l'arresto da sei mesi ad un anno e con l'ammenda da euro 775 a euro 38.734,50} {dlgs42_2004:169 chiunque senza autorizzazione demolisce, rimuove, modifica, restaura}
++ La Soprintendenza può fermare i lavori e ordinare di rimettere tutto com'era, a spese del responsabile. {dlgs42_2004:28 può ordinare la sospensione di interventi} {dlgs42_2004:160 l'esecuzione a sue spese delle opere necessarie alla reintegrazione}
++ Se non è possibile si paga il valore perso. {dlgs42_2004:160 Quando la reintegrazione non sia possibile}
+> Non continuare i lavori dopo l'ordine: è un altro reato. Un tecnico può chiedere di valutare se quello che è fatto si può mantenere.
+? ordine ricevuto; foto prima e dopo; chi ha deciso i lavori
+~ Hanno fermato i lavori nella mia casa storica | Ho tolto un camino antico senza chiedere | L'impresa ha demolito un muro del Settecento | Sono indagato per lavori in un palazzo vincolato | Ho staccato un affresco dalla parete | Il geometra non mi ha detto che serviva il permesso della Soprintendenza | Devo rimettere il pavimento vecchio che ho buttato | Il vicino ha intonacato la facciata antica | Ho venduto lo stemma di pietra del portone | Che multa si prende per lavori abusivi su un bene culturale?
+
+@ ar_vendere_bene_vincolato | beni culturali | vendere una casa o un oggetto vincolato
++ Vendita, donazione o eredità vanno denunciate al Ministero entro trenta giorni. {dlgs42_2004:59 sono denunciati al Ministero} {dlgs42_2004:59 La denuncia è effettuata entro trenta giorni}
++ Per sessanta giorni lo Stato può comprarlo lui allo stesso prezzo. {dlgs42_2004:60 hanno facoltà di acquistare in via di prelazione} {dlgs42_2004:61 La prelazione è esercitata nel termine di sessanta giorni}
++ Intanto non si può consegnare il bene. {dlgs42_2004:61 all'alienante è vietato effettuare la consegna della cosa}
++ Senza denuncia la vendita è nulla e il termine per lo Stato si allunga a centottanta giorni. {dlgs42_2004:164 sono nulli} {dlgs42_2004:61 nel termine di centottanta giorni}
+> Fallo fare al notaio, ma controlla che l'abbia inviata. Anche chi eredita deve presentare la denuncia.
+? atto; vincolo; ricevuta della denuncia; data
+~ Vendo un appartamento vincolato, che cosa devo fare? | Lo Stato può comprare la mia villa al posto del compratore? | Il notaio non ha fatto la denuncia alla Soprintendenza | Ho ereditato un palazzo storico | Dopo il rogito quanto devo aspettare per avere le chiavi? | Voglio vendere un quadro notificato | Il Comune ha esercitato la prelazione sul mio acquisto | La vendita di un immobile vincolato è nulla? | Affittare un immobile storico va comunicato?
+
+@ ar_restauro_obbligato | beni culturali | obbligo di restaurare o conservare un bene storico
++ Il proprietario privato deve conservare il bene. {dlgs42_2004:30 I privati proprietari, possessori o detentori di beni culturali sono tenuti a garantirne la conservazione}
++ Il Ministero può obbligarlo a fare i lavori o farli e poi chiedere i soldi. {dlgs42_2004:32 Il Ministero può imporre al proprietario} {dlgs42_2004:34 sono a carico del proprietario, possessore o detentore}
++ Hai trenta giorni per rispondere alla relazione della Soprintendenza. {dlgs42_2004:33 può far pervenire le sue osservazioni entro trenta giorni dal ricevimento degli atti}
+> Se il lavoro è molto importante o l'edificio è aperto al pubblico, chiedi che lo Stato paghi una parte.
+? relazione della Soprintendenza; preventivi; stato del bene
+~ Mi ordinano di restaurare la torre a mie spese | La mia villa antica cade a pezzi e non ho soldi | La Soprintendenza vuole che ripari il tetto della cappella | Sono comproprietario di un castello in rovina | Il Ministero ha fatto i lavori e mi manda il conto | Posso rinunciare a un immobile storico troppo costoso? | Il proprietario lascia crollare un palazzo antico in centro | Chi paga il restauro di un affresco in casa privata? | Devo restaurare la facciata per ordine dello Stato | Entro quando devo presentare il progetto di restauro?
+
+@ ar_contributo_restauro | beni culturali | contributi per restaurare un bene vincolato
++ Lo Stato può pagare fino a metà della spesa, o tutta nei casi più importanti. {dlgs42_2004:35 per un ammontare non superiore alla metà della stessa} {dlgs42_2004:35 il Ministero può concorrere alla spesa fino al suo intero ammontare}
++ Il contributo arriva a lavori finiti e controllati. {dlgs42_2004:36 a lavori ultimati e collaudati sulla spesa effettivamente sostenuta}
++ In cambio il bene va aperto al pubblico, secondo un accordo. {dlgs42_2004:38 sono resi accessibili al pubblico}
+> Fai certificare che i lavori erano necessari prima di iniziarli: serve anche per la detrazione nelle tasse. I fondi non bastano sempre per tutti.
+? autorizzazione dei lavori; preventivi e fatture; domanda di contributo
+~ Ci sono aiuti per restaurare una casa vincolata? | Lo Stato rimborsa i lavori su un palazzo storico? | Ho chiesto il contributo per il restauro e non arriva | Devo far entrare i visitatori dopo il restauro? | Posso scaricare dalle tasse le spese per un immobile vincolato? | Che documenti servono per il contributo del Ministero della Cultura? | Mi chiedono indietro l'acconto del contributo | Mutuo agevolato per restaurare un edificio storico | Il contributo copre tutta la spesa del restauro? | Una chiesa privata può avere fondi pubblici?
+
+@ ar_paesaggio_autorizzazione | edilizia | costruire o fare lavori in una zona con vincolo paesaggistico
++ Sono protette per legge, per esempio, le fasce di trecento metri da mare e laghi, di centocinquanta metri dai fiumi, i boschi e i parchi. {dlgs42_2004:142 i territori costieri compresi in una fascia della profondità di 300 metri dalla linea di battigia} {dlgs42_2004:142 per una fascia di 150 metri ciascuna}
++ Prima dei lavori serve l'autorizzazione paesaggistica, oltre al permesso edilizio; vale cinque anni. {dlgs42_2004:146 astenersi dall'avviare i lavori fino a quando non ne abbiano ottenuta l'autorizzazione} {dlgs42_2004:146 L'autorizzazione è efficace per un periodo di cinque anni}
++ Non serve per manutenzioni che non cambiano l'aspetto esterno. {dlgs42_2004:149 che non alterino lo stato dei luoghi e l'aspetto esteriore degli edifici}
+> Per molti piccoli interventi c'è una procedura semplificata o nessun obbligo: chiedi al tecnico di controllare gli elenchi del d.P.R. 31/2017.
+? luogo e vincolo; tipo di lavori; domanda e data
+~ Voglio costruire vicino al mare, che permesso serve? | La mia casa è in zona paesaggistica e devo fare una tettoia | Che cosa vuol dire vincolo paesaggistico? | Posso tagliare gli alberi in un'area protetta? | Mi hanno negato l'autorizzazione paesaggistica | Devo mettere una recinzione a cento metri dal fiume | L'autorizzazione paesaggistica è scaduta prima dei lavori | Serve il permesso per cambiare le tegole in zona vincolata? | Una piscina in un parco regionale è possibile? | Quanto dura l'autorizzazione paesaggistica?
+
+@ ar_abuso_zona_paesaggistica | edilizia | lavori senza autorizzazione paesaggistica
++ È un reato e bisogna rimettere tutto com'era. {dlgs42_2004:181 esegue lavori di qualsiasi genere su beni paesaggistici è punito} {dlgs42_2004:167 alla rimessione in pristino a proprie spese}
++ Si può regolarizzare solo se non sono nati spazi o volumi in più, se sono cambiati solo i materiali o se era manutenzione. {dlgs42_2004:167 che non abbiano determinato creazione di superfici utili o volumi} {dlgs42_2004:167 per l'impiego di materiali in difformità dall'autorizzazione paesaggistica}
++ La risposta arriva entro centottanta giorni e si paga una somma. {dlgs42_2004:167 entro il termine perentorio di centottanta giorni}
+> Chi demolisce da solo prima dell'ordine e della condanna estingue il reato. Per gli aumenti di volume le regole edilizie sono cambiate negli ultimi anni: fai controllare il caso da un tecnico.
+? data dei lavori; aumento di volume; ordine di demolizione; vincolo
+~ Si può sanare un abuso in area paesaggistica? | Mi ordinano di demolire la casetta nel bosco | Ho una condanna per un muretto in zona protetta | La sanatoria con il vincolo del mare è possibile? | Ho allargato la strada privata nel parco | Se demolisco io, il processo si ferma? | Il precedente proprietario ha fatto lavori in area vincolata | Che cos'è la compatibilità paesaggistica? | Ho messo un container in riva al lago
+
+@ ar_cartellone_su_monumento | beni culturali | pubblicità su edifici storici o in zone panoramiche
++ Sui beni culturali è vietata, salvo permesso della Soprintendenza. {dlgs42_2004:49 È vietato collocare o affiggere cartelli o altri mezzi di pubblicità sugli edifici e nelle aree tutelati come beni culturali}
++ Anche nelle zone paesaggistiche serve l'autorizzazione. {dlgs42_2004:153 è vietata la posa in opera di cartelli}
+> Vale anche per le insegne dei negozi. Sui ponteggi dei restauri la pubblicità si può fare, ma con un permesso a tempo.
+? foto; vincolo; domanda di autorizzazione
+~ Voglio mettere l'insegna del negozio su un palazzo storico | Mi fanno togliere il cartello davanti alla chiesa antica | Sul ponteggio del monumento c'è una pubblicità enorme | Posso appendere uno striscione su un edificio vincolato? | Multa per un cartellone in zona panoramica | L'insegna luminosa in centro storico è vietata? | Il Comune ha dato il permesso ma la Soprintendenza no | Il condominio vuole affittare la facciata storica per la pubblicità | Un manifesto elettorale sul muro di un castello | Il bar ha messo l'insegna sotto i portici antichi
+
+@ ar_vicino_a_monumento | beni culturali | limiti per chi sta vicino a un monumento
++ Il Ministero può fissare distanze, altezze e altri limiti per proteggere vista, luce e decoro di un monumento. {dlgs42_2004:45 prescrivere le distanze, le misure e le altre norme dirette ad evitare che sia messa in pericolo l'integrità dei beni culturali immobili}
++ I limiti sono trascritti e valgono anche per chi compra. {dlgs42_2004:47 Il provvedimento è trascritto nei registri immobiliari}
++ Il ricorso al Ministero è possibile, ma non sospende i limiti. {dlgs42_2004:47 non comporta la sospensione degli effetti del provvedimento impugnato}
+> Si chiama vincolo indiretto e di regola non dà diritto a un indennizzo. Controllalo prima di comprare vicino a chiese, ville e scavi.
+? provvedimento; visura; progetto fermato
+~ Non posso alzare la casa perché è vicino a una chiesa antica | Che cos'è il vincolo indiretto? | Il mio terreno accanto alla villa storica non è più edificabile | Mi danno dei soldi per il vincolo del monumento accanto? | Hanno limitato l'altezza del mio palazzo per la vista sul castello | Il venditore non mi ha detto del vincolo di rispetto | Voglio costruire vicino a un sito romano | Il vincolo indiretto si può cancellare? | La Soprintendenza mi vieta gli alberi davanti al monumento | Distanza minima da un bene culturale
+
+@ ar_trovato_reperto_cantiere | beni culturali | reperti antichi trovati durante i lavori
++ Quello che si trova sottoterra o in mare appartiene allo Stato. {dlgs42_2004:91 da chiunque e in qualunque modo ritrovate nel sottosuolo o sui fondali marini, appartengono allo Stato}
++ Solo il Ministero può fare gli scavi; può occupare il terreno, pagando un'indennità. {dlgs42_2004:88 sono riservate al Ministero} {dlgs42_2004:88 Il proprietario dell'immobile ha diritto ad un'indennità per l'occupazione}
++ Chi scopre per caso e il proprietario possono avere un premio, con un anticipo fino a un quinto. {dlgs42_2004:93 un acconto del premio in misura non superiore ad un quinto del valore}
+> Ferma lo scavo, non toccare niente e avvisa entro ventiquattro ore Soprintendenza, sindaco o carabinieri. Tenere un reperto è reato.
+? luogo; foto; data della segnalazione; permesso dei lavori
+~ Scavando la piscina è uscito un vaso antico | Il cantiere è fermo perché hanno trovato una tomba | Chi mi paga i mesi persi per gli scavi archeologici? | Ho trovato delle monete romane nel campo | Che premio spetta a chi trova un reperto? | Un sub ha trovato un'anfora in mare | La Soprintendenza ha occupato il mio terreno per scavare | Devo pagare io l'archeologo durante i lavori? | Mio nonno aveva una statuetta etrusca in casa | Il proprietario del terreno ha diritto al premio per il ritrovamento?
+
+@ ar_portare_opera_all_estero | beni culturali | portare o vendere all'estero quadri e oggetti antichi
++ I beni culturali non possono uscire per sempre dall'Italia. {dlgs42_2004:65 È vietata l'uscita definitiva dal territorio della Repubblica dei beni culturali mobili}
++ Per le altre cose vecchie e di valore serve un attestato, che dura cinque anni. {dlgs42_2004:68 al fine di ottenere l'attestato di libera circolazione} {dlgs42_2004:68 ha validità quinquennale}
++ Se lo negano parte la procedura per vincolare l'oggetto. {dlgs42_2004:68 Il diniego comporta l'avvio del procedimento di dichiarazione}
+> Per le opere sotto un certo valore può bastare un'autocertificazione. Portare fuori un bene protetto senza permesso è un reato.
+? oggetto, autore ed età; valore; destinazione
+~ Voglio vendere un quadro antico a un compratore francese | Mi trasferisco in America con i mobili del Settecento | La dogana ha bloccato un violino antico | Che documento serve per spedire un'opera d'arte? | Mi hanno negato l'esportazione di un dipinto | Una casa d'aste di Londra vuole il mio quadro | Dopo la domanda di esportazione vogliono vincolare la scultura | Posso portare all'estero un quadro dipinto trent'anni fa? | Ho spedito un libro antico senza dichiararlo | L'attestato di libera circolazione è scaduto
+
+@ ar_opera_dall_estero | beni culturali | opera d'arte antica portata in Italia dall'estero
++ Chi la fa entrare può chiedere un certificato che prova da dove viene. {dlgs42_2004:72 sono certificati, a domanda, dall'ufficio di esportazione} {dlgs42_2004:72 a comprovarne la provenienza}
+> Chiedilo subito e conserva fatture e documenti di viaggio: senza certificato l'opera può essere trattata come italiana e non poter più uscire. Una sentenza della Corte costituzionale del 2026 ha cambiato una parte di questa regola: fai controllare il caso.
+? fattura; documenti di trasporto; data d'ingresso
+~ Ho comprato un quadro antico a Parigi e lo porto in Italia | Serve un certificato per una statua comprata all'estero? | Vorrei riportare in Svizzera i mobili antichi arrivati con me | L'opera è entrata in Italia senza documenti | Ho ereditato una collezione da uno zio in Germania | Come provo che il dipinto viene dall'estero? | La galleria mi chiede il certificato di importazione | Un'opera arrivata per una mostra può restare in Italia? | Comprare arte antica a un'asta straniera | Il certificato di spedizione è scaduto
+
+@ ar_prestare_opera_mostra | beni culturali | prestare un'opera per una mostra
++ Per le opere protette serve l'autorizzazione. {dlgs42_2004:48 È soggetto ad autorizzazione il prestito per mostre ed esposizioni}
++ Spostarle va comunicato prima alla Soprintendenza, che ha trenta giorni per dare regole. {dlgs42_2004:21 è preventivamente denunciato al soprintendente, che, entro trenta giorni}
+> Fai firmare un contratto con assicurazione da chiodo a chiodo, valore dell'opera, luce e temperatura, data di ritorno.
+? opera e vincolo; contratto; polizza
+~ Un museo mi chiede in prestito un quadro | L'opera che ho prestato è tornata rovinata | Serve un permesso per spostare una statua vincolata in un'altra casa? | Chi assicura un'opera data a una mostra? | Il museo non mi restituisce il quadro prestato | Quanto tempo prima si chiede il permesso per il prestito? | Trasloco e ho dei mobili antichi vincolati | La fondazione vuole esporre i disegni di mio padre | Il trasportatore ha rotto la cornice antica | Posso farmi pagare per prestare un'opera?
+
+@ ar_foto_monumenti | beni culturali | foto e video di monumenti e musei
++ Sono libere se fatte senza guadagno, per studio, arte o per far conoscere il bene, senza toccarlo e nei musei senza cavalletto. {dlgs42_2004:108 Sono in ogni caso libere le seguenti attività, svolte senza scopo di lucro} {dlgs42_2004:108 l'uso di stativi o treppiedi}
++ Per usarle a scopo di guadagno serve il permesso di chi ha in custodia il bene, e di regola si paga. {dlgs42_2004:108 sono determinati dall'autorità che ha in consegna i beni}
+> Attenzione alle opere di artisti viventi o morti da meno di settanta anni: ci sono anche i loro diritti.
+? bene fotografato; uso previsto; richiesta di permesso
+~ Posso fotografare i quadri al museo? | Vendo calendari con le foto del Colosseo | Il custode mi ha impedito di fare foto alla statua | Voglio usare un monumento nella pubblicità della mia azienda | Mettere su internet le foto di un museo è legale? | Un matrimonio in un sito archeologico con fotografo | Mi chiedono soldi per l'immagine di una statua famosa | Posso far volare il drone sopra un castello? | Ho stampato magliette con un dipinto del Rinascimento | Girare un film in un palazzo pubblico storico
+
+@ ar_affittare_spazio_storico | beni culturali | usare un museo o un palazzo pubblico per un evento
++ Lo Stato e i Comuni possono concederlo a pagamento, se l'evento è adatto al luogo. {dlgs42_2004:106 possono concedere l'uso dei beni culturali che abbiano in consegna, per finalità compatibili con la loro destinazione culturale}
++ Il canone si paga di regola prima. {dlgs42_2004:108 I canoni e i corrispettivi sono corrisposti, di regola, in via anticipata}
+> Chiedi per tempo: per i beni dei Comuni serve anche il via libera del Ministero. Fatti dire per iscritto cauzione, orari e regole.
+? luogo e data; tipo di evento; preventivo
+~ Vorrei sposarmi in una villa del Comune | Quanto costa affittare un museo per una cena? | Il Comune ha annullato la concessione del castello per la festa | Posso fare un concerto in un teatro romano? | Mi trattengono la cauzione per il palazzo storico | Un'azienda vuole fare un evento in un chiostro pubblico | La Soprintendenza ha vietato la sfilata in piazza | Che permesso serve per usare un sito archeologico? | Gestire il bar dentro un museo | L'associazione vuole usare una torre comunale
+
+@ ar_esproprio_bene_culturale | beni culturali | esproprio di un bene storico o di ciò che lo circonda
++ Lo Stato può espropriare un bene culturale per proteggerlo e farlo vedere al pubblico. {dlgs42_2004:95 possono essere espropriati dal Ministero per causa di pubblica utilità}
++ Può farlo anche per edifici e terreni vicini, se serve a isolare o restaurare il monumento. {dlgs42_2004:96 quando ciò sia necessario per isolare o restaurare}
+> Spetta un indennizzo: se è basso si contesta alla Corte d'appello entro trenta giorni dalla notifica della stima.
+? avviso di esproprio; stima; uso del bene
+~ Lo Stato può prendersi un castello privato? | Espropriano il mio terreno vicino all'anfiteatro | L'indennizzo per la villa storica è ridicolo | Il Comune vuole espropriare una chiesa sconsacrata mia | Possono espropriare un quadro? | Mi hanno mandato l'avviso di esproprio per un sito archeologico | Come si calcola il prezzo di un bene culturale espropriato? | Una fondazione può ottenere l'esproprio di un palazzo? | Demoliranno la mia bottega per liberare le mura antiche

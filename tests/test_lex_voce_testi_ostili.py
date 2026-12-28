@@ -4,7 +4,7 @@ import time
 import pytest
 
 from lex.voce_giuridica import latino_sentito, parti
-from web.services import lex_voce_lei, lex_voce_naturale
+from web.services import lex_voce_lei, lex_voce_naturale, lex_voce_nomi
 
 LUNGO = 60_000
 
@@ -19,6 +19,11 @@ def _svelta(funzione, testo):
 @pytest.mark.parametrize("testo", ["a" + "\t" * LUNGO, "+ 1" + "/ " * LUNGO, "Rossi" + " " * LUNGO + "c", "/\t" * LUNGO])
 def test_parti_con_spazi_senza_fine(testo):
     _svelta(parti.leggi_parti, testo)
+
+
+@pytest.mark.parametrize("testo", ["a Milano " * (LUNGO // 9), "in " + " " * LUNGO + "Roma", "a " + "Bari e " * (LUNGO // 7)])
+def test_tanti_luoghi_di_fila(testo):
+    assert _svelta(lex_voce_nomi.nome_detto, testo) is False
 
 
 def test_virgolette_aperte_senza_fine():

@@ -10,16 +10,16 @@ vb_operazioni_societa: uscire|reced\w*|recesso|dissenzient\w*
 vi_concordato: composizione negoziata
 vi_sovraindebitamento: esdebitazion\w*|incapient\w*|ristrutturazione dei debiti
 vx_piani_crisi: consumator\w*|\bocc\b
-ese_prima_casa: divan\w*|mobil[ei]\b|mia proprieta|liquidazione controllata|iscrizione a ruolo|trascritt\w*|resto in casa|evitare la vendita|conversion\w*
+ese_prima_casa: divan\w*|mobil[ei]\b|mia proprieta|liquidazione controllata|iscrizione a ruolo|trascritt\w*|resto in casa|evitare la vendita|conversion\w*|mess\w* all asta|(?:casa|appartamento) dei miei
 vq_ufficiale_a_casa: vendita|dopo il verbale|\bruolo\b|mia proprieta|in casa di mi\w+
 vy_costituzione_attore: pignorament\w*|termini a comparire|notificare un atto
 proc_sentenza_esecutiva: opposizione di terzo
 ese_opposizione_decreto: mediazione|tardiv\w*|mai (?:ricevut\w*|notificat\w*)|solo ora|vecchio indirizzo|va notificato|emission\w*|dopo quanto si notifica
 vx_sequestri: reclamo|riesame|preventiv\w*(?!.{0,30}probatori)|impignorabil\w*
-lav_stipendio_non_pagato: prescri\w*|prescritt\w*|monitori\w*|ingiuntiv\w*|ingiunzion\w*|\btfr\b|livello inferiore|azienda sanitaria|\basl\b
+lav_stipendio_non_pagato: prescri\w*|prescritt\w*|monitori\w*|ingiuntiv\w*|ingiunzion\w*|\btfr\b|livello inferiore|azienda sanitaria|\basl\b|(?:dat\w*|consegn\w*|mand\w*|vist\w*|dann\w*|ricevut\w*) (?:mai )?(?:la |le |il |i )?(?:bust[ae] paga|cedolin\w*|prospett\w*)
 vl_ferie: monitori\w*|ingiuntiv\w*|\btfr\b|docent\w*|ferie non godute alla cessazione
 lav_in_nero: affitt\w*|inquilin\w*|canon\w*|locator\w*|proprietari\w*
-lav_mansioni_trasferimento: demansiona\w*|isolan\w*|fotocopie
+lav_mansioni_trasferimento: demansiona\w*|isolan\w*|fotocopie|perso il (?:lavoro|posto)|licenziat\w*|all estero
 vl_contratto_termine: impugn\w*|\basl\b|\bate\b|scuola|assunzione stabile
 vs_sostegno_scuola: contratti a termine|contratto a termine|precari\w*
 vl_permessi_104: verbale|ricorso|riconosciment\w*
@@ -38,7 +38,7 @@ suc_quote_senza_testamento: non ci sono figli|senza figli|blocca la vendita
 vq_impugna_testamento: diseredat\w*|testamento falso
 vs_lascito_associazione: inventari\w*|minor[ei]|(?:ai|al|a mio|a mia|ai miei) nipot\w*
 vz_conciliazione: \bctu\b|\batp\b|bollett\w*|telefon\w*
-cons_bolletta: arera|conciliazione|coinquilin\w*
+cons_bolletta: arera|conciliazione|coinquilin\w*|(?:pagat\w*|addebitat\w*) (?:due|tre) volte|doppio pagamento
 vs_rate_fisco: definizione agevolata|rottamazion\w*
 trib_avviso_accertamento: ridurre|trattare|adesione
 vu_ricorso_tar: sospensiv\w*|cautelar\w*|contributo unificato|quanto (?:costa|si paga)
@@ -114,7 +114,7 @@ cond_moroso: coinquilin\w*|bollett\w*|cappotto|facciata
 ar_regali_fisco: mi dev\w+
 ar_avvocato_non_risponde: lettera (?:di|da|dell) (?:un )?avvocato
 ar_palestra_disdetta: (?:ha|hanno) chiuso|fallit\w*
-vw_caduta_scale: badant\w*|colf|domestic\w*|operai\w*
+vw_caduta_scale: badant\w*|colf|domestic\w*|operai\w*|prova contraria|cose in custodia|caso fortuito
 vj_piscina_giardino: torto|negat\w*|respint\w*|rigettat\w*|dinieg\w*
 proc_urgenza: in banca|pratica urgente
 vq_inquilino_lavori: serratur\w*
@@ -156,3 +156,15 @@ trib_prescrizione: \bbollo\b
 gar_ipoteca: \b(?:vend\w+|rogito|comprator\w+|acquirent\w+)\b
 # «Non vogliamo l'eredità, come si fa?» chiede come si rinuncia, anche se racconta i debiti del padre.
 suc_debiti_defunto: \bnon (?:la )?(?:vogli\w+|vuole|vogliono)(?: accettare)?(?: la| l| questa| la sua| di)? ?eredita\b|\brinunci\w+
+pa_concorso: esame di stato|maturita|diploma|liceo|scuola
+vj_accusato_furto: davanti a|di fronte a|umiliat\w*|svergognat\w*|in giro che
+vk_domiciliari: condannat\w*|condanna|definitiv\w*|scontar\w*
+pen_arresti_domiciliari: condannat\w*|condanna|definitiv\w*|scontar\w*
+wa_casa_popolare: \bmuor\w*|\bmort[oae]\b|mancat[oa]\b|decedut\w*|subentr\w*|passa a me
+vd_confini: spostat\w*|rubat\w* .{0,20}(?:terra|metr\w*)
+vr_minaccia: minacci\w* (?:di|che) .{0,12}(?:denunci\w*|querel\w*|caus\w*|avvocat\w*|tribunale|licenzi\w*)
+wa_nonni_mantenimento: prestat\w*|prestit\w*
+con_risarcimento_inadempimento: concorso di colpa|colpa del danneggiato|danneggiat\w*
+pen_patteggiamento: certificat\w*|casellario|fedina
+fam_mantenimento: universit\w*|smett\w* di mantener\w*|maggiorenn\w*
+wa_tubi_nel_terreno: \bho (?:bucat|rott|forat|rovinat|danneggiat)\w*

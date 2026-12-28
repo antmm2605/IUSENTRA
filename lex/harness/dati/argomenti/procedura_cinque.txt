@@ -1,0 +1,298 @@
+# Procedura civile: articoli ancora senza una risposta (28/12/2026).
+
+@ ar_trasloco_dopo_causa | procedura | cambiare casa o città dopo l'inizio della causa
++ Il giudice resta quello di quando la causa è iniziata, anche se poi cambia la residenza o la legge. {cpc:5 si determinano con riguardo alla legge vigente e allo stato di fatto esistente al momento della proposizione della domanda}
+> Comunica subito al tuo avvocato il nuovo indirizzo. Per le decisioni sui figli possono valere regole diverse, se il bambino si trasferisce davvero.
+? data di inizio della causa; vecchia e nuova residenza
+~ Mi trasferisco a Bologna, la causa resta a Bari? | Il mio avversario ha cambiato città dopo la citazione | Ho cambiato residenza a processo iniziato | Dopo la prima udienza la legge sulla competenza è cambiata | Vado a vivere all'estero durante la causa | La ditta ha spostato la sede e dice che il tribunale è sbagliato | Posso chiedere di spostare la causa vicino alla nuova casa? | La controparte ha cambiato residenza apposta | Quando ho fatto ricorso abitavo in un'altra provincia | La sede legale è stata trasferita il giorno dopo la notifica
+
+@ ar_causa_contro_ministero | procedura | fare causa a un ministero o allo Stato
++ Si va dal giudice della città dove ha sede l'Avvocatura dello Stato del distretto. {cpc:25 il giudice del luogo dove ha sede l'ufficio dell'avvocatura dello Stato}
++ Anche l'atto di regola si notifica all'Avvocatura dello Stato. {cpc:144 la notificazione presso gli uffici dell'avvocatura dello Stato}
+> Non vale per Comuni, Regioni e ASL, che non sono lo Stato. Ci sono eccezioni, per esempio per il lavoro e per i giudizi davanti al giudice di pace.
+? ente da citare; motivo; luogo del fatto
+~ Voglio fare causa al Ministero della Salute | Lo Stato mi deve dei soldi, dove faccio la causa? | Un'auto dell'esercito mi ha tamponato, chi cito? | Devo notificare l'atto al Ministero o all'Avvocatura? | La causa contro la prefettura va fatta nel capoluogo? | Il Ministero dell'Istruzione non mi ha pagato gli arretrati | Ho notificato direttamente al ministero, è valido? | Contro l'Agenzia dello Stato qual è il tribunale giusto? | Causa di risarcimento contro il Ministero dell'Interno | Vivo in un paesino e devo citare lo Stato
+
+@ ar_errore_dell_ufficio_giudiziario | procedura | cancelliere o ufficiale giudiziario che sbaglia o non fa un atto
++ Risponde dei danni se rifiuta senza motivo un atto o non lo fa nel termine dato dal giudice. {cpc:60 senza giusto motivo, ricusano di compiere gli atti che sono loro legalmente richiesti}
++ Risponde anche se fa un atto nullo con dolo o colpa grave. {cpc:60 hanno compiuto un atto nullo con dolo o colpa grave}
+> Prima fai fissare un termine dal giudice da cui dipende. Conserva ricevute e richieste con la data.
+? richiesta fatta; data; danno subito
+~ L'ufficiale giudiziario ha notificato a un indirizzo sbagliato e ho perso la causa | La cancelleria non mi rilascia la copia da tre mesi | Il cancelliere si rifiuta di prendere il mio ricorso | L'ufficiale giudiziario non va mai a fare lo sfratto | La notifica è nulla per colpa di chi l'ha fatta | Hanno perso il mio fascicolo in tribunale | Posso chiedere i danni a un cancelliere? | L'atto è scaduto perché l'ufficio notifiche lo ha tenuto fermo | In cancelleria hanno registrato la causa con il nome sbagliato | L'ufficiale giudiziario ha pignorato la casa sbagliata
+
+@ ar_perito_tribunale_danni | procedura | perito del giudice che lavora male e provoca un danno
++ Se sbaglia per colpa grave rischia una pena e deve comunque risarcire le parti. {cpc:64 è dovuto il risarcimento dei danni causati alle parti}
+> Prima contesta la perizia nella causa con il tuo consulente e chiedi un'altra perizia. La causa contro il perito si fa dopo, se il danno resta.
+? perizia; errore trovato; danno
+~ Il perito del tribunale ha sbagliato a misurare e ho perso la causa | Il CTU ha rotto il pavimento per fare i controlli | Il consulente del giudice ha dimenticato metà dei documenti | Il perito ha valutato la casa la metà del suo valore | Il CTU non ha consegnato la perizia e la causa è ferma | Posso denunciare il consulente nominato dal giudice? | Il medico del tribunale non mi ha nemmeno visitato | Il perito è amico dell'altra parte e ha scritto il falso | Chi paga se il CTU sbaglia i calcoli? | L'errore del perito mi è costato trentamila euro
+
+@ ar_custode_negligente | procedura | custode che lascia rovinare i beni pignorati
++ Se non li cura come dovrebbe, paga i danni alle parti. {cpc:67 se non esercita la custodia da buon padre di famiglia}
+> Fai le foto e chiedi al giudice dell'esecuzione di sostituirlo. Se il custode usa o vende i beni può esserci un reato.
+? verbale di pignoramento; nome del custode; foto
+~ Il custode ha lasciato la casa pignorata aperta e l'hanno svaligiata | I mobili pignorati sono marciti nel deposito | Il custode giudiziario usa la mia macchina | Il custode non risponde alle telefonate | I macchinari sequestrati si sono arrugginiti | Nessuno ha pagato l'assicurazione del capannone in custodia | Il custode non incassa gli affitti della casa pignorata | Si può cambiare il custode nominato dal giudice? | La barca pignorata è affondata nel porto | Il custode fa entrare chi vuole nel mio appartamento
+
+@ ar_piu_perdenti_spese | procedura | come si dividono le spese fra più persone che perdono la causa
++ Ognuno paga in proporzione al suo interesse nella causa. {cpc:97 in proporzione del rispettivo interesse nella causa}
++ Se avevano lo stesso interesse, il giudice può farle pagare tutte a uno qualsiasi. {cpc:97 condanna solidale di tutte o di alcune tra esse, quando hanno interesse comune}
++ Se la sentenza non dice niente, si divide in parti uguali. {cpc:97 questa si fa per quote uguali}
+> Se hai pagato anche per gli altri, chiedi loro la parte che spetta.
+? sentenza; quante parti hanno perso; pagamenti fatti
+~ Eravamo in quattro a fare causa e abbiamo perso, chi paga? | Io e mio fratello dobbiamo le spese all'avversario | Mi chiedono tutte le spese ma eravamo in tre | La sentenza non dice come dividere le spese legali | Uno dei condannati è senza soldi | Ho pagato io per tutti le spese della causa persa | Due convenuti condannati in solido | Avevo un interesse piccolo nella causa e pago come gli altri | L'altro che ha perso con me non vuole pagare | Le spese di lite si dividono a metà?
+
+@ ar_giudice_vuole_un_altro | procedura | il giudice ordina di chiamare in causa un'altra persona
++ Lo può fare se la causa riguarda anche lei. {cpc:107 si svolga in confronto di un terzo al quale la causa è comune, ne ordina l'intervento}
++ Se nessuno la chiama, la causa viene cancellata dal ruolo. {cpc:270 dispone con ordinanza non impugnabile la cancellazione della causa dal ruolo}
+> Chiama il terzo entro la data scritta nell'ordinanza, anche se non sei d'accordo.
+? ordinanza; nome della persona; data fissata
+~ Il giudice ha detto di citare anche il condominio | Devo chiamare in causa uno che non c'entra? | Il tribunale ha ordinato l'intervento di mia sorella | Nessuno di noi ha citato il terzo e la causa è stata cancellata | L'ordinanza mi obbliga a notificare a un'altra ditta | Chi paga la notifica al terzo voluto dal giudice? | Il giudice vuole in causa anche l'assicurazione | Sono stato chiamato in causa per ordine del giudice | Entro quando devo citare la persona indicata dal giudice? | L'altra parte non chiama il terzo e io ci rimetto
+
+@ ar_entrare_in_causa_di_altri | procedura | entrare in una causa fra altre persone
++ Si può entrare fino a quando il giudice fissa l'udienza per decidere, ma si prende la causa com'è in quel momento. {cpc:268 sino al momento in cui il giudice fissa l'udienza di rimessione della causa in decisione} {cpc:268 non può compiere atti che al momento dell'intervento non sono più consentiti}
++ In appello può entrare solo chi avrebbe diritto di opporsi alla sentenza come terzo. {cpc:344 è ammesso soltanto l'intervento dei terzi, che potrebbero proporre opposizione}
+> Prima entri, più prove puoi portare.
+? causa in corso; tuo interesse; prossima udienza
+~ Due vicini sono in causa per un muro che è anche mio | Voglio partecipare alla causa fra mio fratello e la banca | Posso intervenire in un processo civile già iniziato? | La causa fra l'inquilino e il proprietario riguarda anche me | Sono in appello e un altro vuole entrare | Il mio creditore litiga con un altro e io voglio dire la mia | Ho saputo tardi della causa sul terreno di famiglia | Entro quando si può fare l'intervento volontario? | L'associazione vuole aiutare un socio nella sua causa | Chi entra dopo può ancora portare testimoni?
+
+@ ar_sentenza_sui_giornali | procedura | sentenza pubblicata sui giornali o su internet
++ Se serve a riparare il danno, il giudice può ordinarlo a spese di chi ha perso. {cpc:120 il giudice, su istanza di parte, può ordinarla a cura e spese del soccombente}
++ Anche la vittima di un reato può chiederlo nel processo penale, a spese del condannato. {cpp:543 è ordinata dal giudice su richiesta della parte civile} {cpp:543 a spese del condannato}
++ Nei casi previsti dalla legge la condanna penale è pubblicata anche sul sito del Ministero della giustizia, per non più di trenta giorni. {cp:36 nel sito internet del Ministero della giustizia} {cp:36 in misura non superiore a trenta giorni}
+> Bisogna chiederlo nella causa. Se chi ha perso non lo fa, puoi farlo tu e farti rimborsare.
+? tipo di danno; giornali o siti; richiesta già fatta
+~ Mi hanno diffamato e vorrei che tutti leggessero la sentenza | Il concorrente ha copiato i miei prodotti, può uscire sul giornale? | La sentenza va pubblicata a spese loro? | Il giudice ha ordinato la pubblicazione e loro non la fanno | Voglio che la notizia della condanna esca sul web | Quanto costa pubblicare una sentenza sul quotidiano? | Dopo quello che hanno scritto di me serve una rettifica del tribunale | Si può obbligare una ditta a pubblicare la condanna sul suo sito? | Ho vinto ma nessuno in paese lo sa | Mi hanno condannato a pubblicare la sentenza | Voglio che tutti sappiano che è stato condannato | Mi ha diffamato sul giornale, la condanna viene pubblicata? | Chi paga la pubblicazione della sentenza penale? | Posso mettere io la sentenza sui social? | Il condannato non ha pubblicato la sentenza | L'azienda che mi ha truffato deve pubblicare la condanna | Il giudice ha rifiutato di pubblicare la sentenza | Dopo una falsa accusa voglio una smentita pubblica | La pubblicazione della condanna è obbligatoria? | Voglio che la condanna di chi mi ha diffamato esca sul giornale | La mia condanna è finita sul sito del Ministero, per quanto ci resta? | Il giudice ha ordinato di pubblicare la sentenza a mie spese | Chi mi ha offeso deve far sapere a tutti che è stato condannato | Posso obbligarlo a pubblicare la sentenza sui social? | Mi hanno condannato e hanno messo il mio nome su internet | Quanto costa pubblicare una sentenza di condanna su un quotidiano? | Vorrei che tutti in paese leggessero la sentenza che mi dà ragione | La sentenza va affissa o pubblicata da qualche parte? | Il colpevole non ha pubblicato la sentenza come ordinato dal giudice
+
+@ ar_documento_in_altra_lingua | procedura | documenti in lingua straniera portati in causa
++ Il giudice può nominare un traduttore. {cpc:123 il giudice può nominare un traduttore}
+> Un documento in un'altra lingua non è vietato, ma porta già una traduzione: fai risparmiare tempo e il giudice capisce meglio. Se l'altra parte la contesta, serve quella giurata.
+? lingua; tipo di documento; traduzione già fatta
+~ Il contratto è in inglese, devo tradurlo per il tribunale? | Le email sono in tedesco | Il certificato medico è scritto in arabo | L'altra parte ha depositato carte in francese e non capisco niente | Serve una traduzione giurata per la causa? | Chi paga il traduttore nominato dal giudice? | La traduzione dell'avversario è sbagliata | Ho messaggi in rumeno come prova | Il bilancio della ditta cinese non è tradotto | Il giudice non ha guardato il documento perché era in spagnolo
+
+@ ar_assistere_a_udienza_civile | procedura | assistere a un'udienza civile come pubblico
++ L'udienza in cui si discute la causa è aperta a tutti, ma il giudice può chiudere le porte. {cpc:128 L'udienza in cui si discute la causa è pubblica a pena di nullità}
+> Le altre udienze, quelle dove si preparano le prove, di regola non sono aperte al pubblico. Le parti possono sempre venire con il loro avvocato.
+? tipo di udienza; chi vuole assistere
+~ Mia madre può venire a sentire la mia causa? | Un giornalista vuole entrare all'udienza civile | Posso assistere alla causa di un amico? | Il giudice ha fatto uscire tutti dall'aula | L'udienza della separazione è pubblica? | Voglio che nessuno senta la mia causa | Mi hanno detto di aspettare fuori dalla stanza del giudice | Può entrare il mio nuovo compagno all'udienza? | Uno studente può vedere le cause civili? | L'altra parte ha portato i parenti in aula
+
+@ ar_presenti_ai_testimoni | procedura | essere presenti quando parlano i testimoni
++ Le parti possono assistere di persona alle prove. {cpc:206 Le parti possono assistere personalmente all'assunzione dei mezzi di prova}
+> Non puoi però interrompere o fare domande tu: passale al tuo avvocato, che le chiede tramite il giudice.
+? data dell'udienza; testimoni; domande da fare
+~ Posso essere in aula quando parla il testimone dell'altra parte? | Vorrei sentire cosa dice il mio ex vicino | Devo andare anch'io all'udienza dei testimoni? | Il giudice mi ha fatto uscire mentre parlava il teste | Posso fare io una domanda al testimone? | Il mio avvocato dice che non serve che venga | I testimoni possono stare insieme in aula prima di parlare? | Voglio controllare che non dica bugie
+
+@ ar_testimone_in_altra_citta | procedura | testimone che abita lontano o all'estero
++ Il giudice può farlo sentire dal tribunale del posto dove vive. {cpc:203 il giudice istruttore delega a procedervi il giudice istruttore del luogo}
++ Per gli italiani che vivono all'estero ci pensa il console. {cpc:204 il giudice istruttore delega il console competente}
+> Chiedilo prima dell'udienza. Spesso conviene la testimonianza scritta o il collegamento video, se tutti sono d'accordo.
+? dove vive il testimone; data dell'udienza; accordo dell'altra parte
+~ Il mio testimone abita in Sicilia e la causa è a Trento | Il testimone più importante vive in Argentina | È anziano e non può viaggiare fino al tribunale | Chi paga il viaggio al testimone? | Si può sentire un testimone in videochiamata? | La mia ex collega si è trasferita a Londra | Il teste è in Germania e non vuole tornare | Il giudice ha delegato un altro tribunale | Il testimone è ricoverato in un'altra regione | Come si fa a interrogare uno che sta all'estero?
+
+@ ar_rifiutare_la_notifica | procedura | non voler prendere l'atto dall'ufficiale giudiziario
++ Se il destinatario rifiuta, l'atto vale come consegnato a lui. {cpc:138 la notificazione si considera fatta in mani proprie}
+> Rifiutare non serve: i termini partono lo stesso e tu non sai che cosa c'è scritto. Prendilo e portalo subito a un avvocato.
+? data; tipo di atto; chi ha rifiutato
+~ Non ho voluto prendere le carte dal messo | Ho chiuso la porta all'ufficiale giudiziario | Se non firmo la ricevuta l'atto vale? | Mio marito ha detto che non lo voleva | Mi hanno fermato per strada per darmi un atto | L'ufficiale giudiziario è venuto al lavoro e l'ho mandato via | Che cosa rischio se rifiuto una citazione? | Ho strappato l'atto davanti a lui | L'ex rifiuta tutte le notifiche | Possono lasciarmi l'atto anche se dico di no?
+
+@ ar_notifica_a_chi_sta_fuori | procedura | notificare un atto a una persona che vive all'estero
++ Prima si usano le regole europee e gli accordi fra Stati. {cpc:142 impossibile eseguire la notificazione in uno dei modi consentiti dalle Convenzioni internazionali}
++ Se non si può, si manda una raccomandata e una copia va al pubblico ministero per il Ministero degli esteri. {cpc:142 mediante spedizione al destinatario per mezzo della posta con raccomandata}
+> Metti in conto mesi e una traduzione. Per la prima udienza di chi è all'estero servono almeno centocinquanta giorni.
+? Paese; indirizzo; tipo di atto
+~ Devo citare una persona che vive in Svizzera | Il mio ex si è trasferito in Brasile e voglio il divorzio | Come mando un ricorso a una ditta tedesca? | L'atto per la Cina va tradotto? | Non conosco l'indirizzo esatto del debitore a Dubai | La notifica in Francia quanto ci mette? | Mi è arrivata una citazione dall'estero in un'altra lingua | Il fratello erede vive in Australia | Si può notificare via PEC a una società straniera? | La raccomandata all'estero è tornata indietro
+
+@ ar_notifica_militare | procedura | notificare un atto a un militare in servizio
++ Se non gli viene dato in mano, oltre alla consegna normale una copia va al pubblico ministero, che la manda al suo comandante. {cpc:146 si consegna una copia al pubblico ministero, che ne cura l'invio al comandante del corpo al quale il militare appartiene}
+> Se manca la copia al pubblico ministero la notifica può essere contestata. Scrivi nella richiesta il reparto, se lo conosci.
+? reparto; residenza; tipo di atto
+~ Il mio ex marito è un soldato, dove gli mando il ricorso? | Il debitore è in caserma a Udine | Sono un militare e l'atto è arrivato al mio comandante | Il carabiniere che devo citare è in missione | Mio figlio è in marina e hanno lasciato l'atto a casa nostra | La notifica a un finanziere è diversa? | L'atto per un alpino è stato dato alla madre | Il militare dice che la notifica non vale | Devo far avere un decreto ingiuntivo a un sergente | Il soldato è all'estero in missione e c'è una causa
+
+@ ar_relata_incompleta | procedura | foglio della notifica con dati mancanti o sbagliati
++ Deve dire a chi è stata data la copia, dove, e quali ricerche sono state fatte se non trovano nessuno. {cpc:148 La relazione indica la persona alla quale è consegnata la copia e le sue qualità, nonché il luogo della consegna}
++ Se non si capisce a chi o quando è stata fatta, la notifica è nulla. {cpc:160 se vi è incertezza assoluta sulla persona a cui è fatta o sulla data}
+> Se ti sei difeso lo stesso, di regola il difetto è superato. Controlla che la tua copia e l'originale siano uguali.
+? copia ricevuta; originale; data
+~ Sulla mia copia manca la data della consegna | Il foglio dice che l'ha ritirato un familiare che non esiste | La relata non è firmata | C'è scritto «sconosciuto» ma abito qui da vent'anni | La data sulla mia copia è diversa da quella dell'originale | Non si legge chi ha preso l'atto | Il messo non ha scritto dove mi ha cercato | La firma sulla ricevuta non è di nessuno della famiglia | La notifica ha il timbro ma non la firma
+
+@ ar_notifica_per_posta | procedura | atto giudiziario spedito per posta
++ Per chi lo manda conta il giorno in cui lo consegna per la spedizione; per chi lo riceve, quello in cui ne viene a conoscenza. {cpc:149 al momento della consegna del plico all'ufficiale giudiziario}
+> Per questo un atto può essere in tempo anche se ti arriva dopo la scadenza. Conserva la busta verde con il timbro. Se non eri in casa e non lo ritiri, vale dopo dieci giorni.
+? busta con timbri; data di ritiro; scadenza
+~ È arrivata una busta verde del tribunale dopo la scadenza | L'atto è stato spedito l'ultimo giorno utile, vale? | Da quando partono i giorni se ho ritirato dopo una settimana? | Il postino ha dato la busta verde al vicino | La cartolina verde non è tornata indietro | La raccomandata giudiziaria è rimasta alle poste | Che differenza c'è fra data di spedizione e di ricevimento? | Il termine scadeva venerdì e l'ho ricevuto martedì | La posta ha perso l'avviso di ricevimento | Mi hanno mandato la citazione per posta e non per PEC
+
+@ ar_chiedere_piu_tempo | procedura | chiedere al giudice più tempo per un termine
++ Si può per i termini non a pena di decadenza, ma prima che scadano. {cpc:154 Il giudice, prima della scadenza, può abbreviare o prorogare}
++ La proroga non può essere più lunga del termine di partenza, e una seconda si dà solo per motivi molto gravi. {cpc:154 La proroga non può avere una durata superiore al termine originario}
+> I termini perentori, come quelli per fare appello, non si allungano mai.
+? termine; data di scadenza; motivo
+~ Il perito vuole altri trenta giorni per la perizia | Non riesco a depositare in tempo i documenti chiesti dal giudice | Si può avere una proroga per la memoria? | Il termine è scaduto ieri, posso chiedere più tempo? | Il giudice ha già dato una proroga e me ne serve un'altra | Il CTU chiede sempre nuovi rinvii | Che cos'è un termine ordinatorio? | L'altra parte ha avuto altri venti giorni | Come si chiede di allungare un termine al giudice?
+
+@ ar_un_atto_nullo_e_gli_altri | procedura | se un atto è nullo che cosa succede al resto della causa
++ Cadono solo gli atti che dipendono da quello, non quelli prima né quelli indipendenti. {cpc:159 La nullità di un atto non importa quella degli atti precedenti, né di quelli successivi che ne sono indipendenti}
+> Di regola il giudice fa rifare gli atti nulli quando è possibile.
+? atto nullo; atti fatti dopo; eccezione già proposta
+~ La notifica era nulla, si rifà tutta la causa? | La perizia è nulla, i testimoni valgono ancora? | Un errore nella citazione cancella tutto il processo? | Hanno annullato un'udienza, le altre restano? | Il giudice ha detto che un atto è nullo | Solo una parte della memoria è nulla | Se cade il pignoramento cade anche il precetto? | Che effetti ha la nullità di un atto sugli altri? | Dobbiamo ricominciare da capo per un vizio di forma? | La prova è stata raccolta in modo irregolare
+
+@ ar_sentenza_senza_firma | procedura | sentenza non firmata o con un vizio grave
++ I vizi della sentenza si fanno valere solo con l'appello o con il ricorso in Cassazione. {cpc:161 può essere fatta valere soltanto nei limiti e secondo le regole proprie di questi mezzi di impugnazione}
++ Fa eccezione la sentenza senza la firma del giudice. {cpc:161 Questa disposizione non si applica quando la sentenza manca della sottoscrizione del giudice}
+> Non aspettare: se i termini per impugnare passano, gli altri vizi non contano più.
+? copia della sentenza; data; vizio trovato
+~ La sentenza non ha la firma del giudice | Il giudice è andato in pensione prima di firmare | Nella sentenza manca tutta la motivazione | La sentenza è nulla, posso ignorarla? | Ha deciso un giudice diverso da quello che ha sentito la causa | I termini sono passati ma la sentenza aveva un vizio | Come si fa valere la nullità di una sentenza? | La firma digitale del giudice non si vede | La sentenza parla di un'altra causa | Mi hanno dato una sentenza incompleta
+
+@ ar_atti_solo_all_avvocato | procedura | comunicazioni della causa mandate solo all'avvocato
++ Dopo che ti sei costituito, tutto viene mandato al tuo avvocato. {cpc:170 tutte le notificazioni e le comunicazioni si fanno al procuratore costituito}
+> Per questo devi sentirlo spesso: se lui riceve una sentenza, i termini partono anche se tu non lo sai. Puoi vedere la tua causa anche con l'app Giustizia Civile o in cancelleria.
+? nome dell'avvocato; ultima comunicazione; stato della causa
+~ Non mi è mai arrivato niente dal tribunale sulla mia causa | Perché l'atto è andato all'avvocato e non a me? | La sentenza è stata notificata al mio legale | Voglio ricevere io gli avvisi del giudice | Ho revocato l'avvocato e continuano a scrivere a lui | Come faccio a sapere quando c'è l'udienza? | L'altra parte ha scritto solo al mio avvocato | Mi difendo da solo, dove mi mandano le carte? | Il termine è partito dalla PEC al mio difensore
+
+@ ar_giudice_sostituito | procedura | cambia il giudice durante la causa
++ Il giudice può essere sostituito solo per un impedimento o per gravi esigenze di servizio. {cpc:174 Soltanto in caso di assoluto impedimento o di gravi esigenze di servizio può essere sostituito}
+> La causa va avanti da dove era: le prove già raccolte restano valide. Non puoi scegliere tu il giudice; se è di parte puoi chiedere la ricusazione.
+? stato della causa; motivo del cambio
+~ Il mio giudice è andato in maternità | È il terzo giudice in quattro anni | Con il nuovo giudice bisogna risentire i testimoni? | Hanno trasferito il giudice e la causa è ferma | Posso chiedere di cambiare giudice perché è lento? | Il giudice nuovo non conosce la causa | Il presidente del tribunale ha assegnato la causa a un altro | Il giudice onorario ha preso il posto di quello di prima | Il giudice è andato in pensione prima della sentenza | Perché cambiano sempre il giudice?
+
+@ ar_multa_dal_giudice_civile | procedura | multa data dal giudice durante una causa civile
++ Se l'hai saputa per notifica puoi fare reclamo entro tre giorni allo stesso giudice. {cpc:179 nel termine perentorio di tre giorni}
++ Se eri in udienza e te l'hanno contestata, non si può impugnare. {cpc:179 L'ordinanza pronunciata in udienza in presenza dell'interessato e previa contestazione dell'addebito non è impugnabile}
+> Porta un certificato o una prova del motivo: un impedimento vero la fa togliere.
+? ordinanza; data di notifica; motivo dell'assenza
+~ Non sono andato a testimoniare e mi hanno multato | Il giudice civile mi ha condannato a una pena pecuniaria | Sono il custode e ho preso una multa dal tribunale | Ero in ospedale il giorno in cui dovevo fare il testimone | La banca è stata multata perché non ha dato i documenti | Mi hanno fatto portare dai carabinieri a testimoniare | L'ordinanza di condanna alla multa è arrivata per posta | Testimone assente e sanzione | Il consulente non è venuto e il giudice l'ha sanzionato
+
+@ ar_perito_sui_conti | procedura | perito che controlla conti e registri nella causa
++ Il giudice può chiedergli anche di provare a mettervi d'accordo. {cpc:198 affidandogli il compito di tentare la conciliazione delle parti}
++ Può guardare carte che non sono nella causa solo se tutti sono d'accordo. {cpc:198 previo consenso di tutte, può esaminare anche documenti e registri non prodotti in causa}
+> Vale per cause con la banca, fra soci o su contabilità. Porta tutti gli estratti conto fin dall'inizio.
+? tipo di conti; documenti già depositati; proposta del perito
+~ Il commercialista nominato dal giudice vuole vedere altri registri | Causa con la banca e perizia sugli estratti conto | Il perito ci ha proposto un accordo sui conti | L'altro socio ha portato i libri solo al perito | Il CTU contabile chiede fatture che non sono agli atti | Devo dare al consulente la contabilità degli ultimi dieci anni? | Il consulente ha usato documenti che io non avevo mai visto | Posso oppormi a che il perito guardi altri conti? | Chi convoca le riunioni del perito contabile? | La perizia sui conti della società è sbagliata
+
+@ ar_chi_fa_causa_e_non_viene | procedura | chi ha iniziato la causa poi non si presenta
++ Se tu lo chiedi nella tua risposta, la causa va avanti; altrimenti si chiude. {cpc:290 ordina che sia proseguito il giudizio} {cpc:290 altrimenti dispone che la causa sia cancellata dal ruolo, e il processo si estingue}
+> Conviene chiedere di andare avanti se hai una domanda tua o se vuoi una sentenza che chiuda la lite, e le spese.
+? citazione ricevuta; tua costituzione; prossima udienza
+~ Mi ha fatto causa e poi non si è costituito | Chi mi ha citato non è venuto in tribunale | L'attore è sparito, la causa finisce? | Ho speso soldi per difendermi e lui ha lasciato perdere | Voglio che la causa continui anche se lui non viene | Posso avere le spese se chi mi ha citato rinuncia di fatto? | Ha notificato la citazione ma non l'ha depositata | L'attore è contumace | Dopo la citazione non è successo più niente | Se non si presenta può rifarmi la stessa causa?
+
+@ ar_firma_falsa_giudice_pace | procedura | documento falso in una causa dal giudice di pace
++ Se fai querela di falso e il documento conta, il giudice di pace ferma la causa e vi manda in tribunale. {cpc:313 sospende il giudizio e rimette le parti davanti al tribunale per il relativo procedimento}
+> Per una semplice scrittura privata spesso basta dire subito «non è la mia firma»: allora tocca all'altro dimostrare che è vera.
+? documento; prossima udienza; firma contestata
+~ Dal giudice di pace hanno portato una ricevuta con la firma falsa | Causa da duemila euro e contratto contraffatto | Il giudice di pace ha sospeso per la querela di falso | Chi decide se il documento è falso, il giudice di pace? | Hanno falsificato la mia firma sul preventivo | Il verbale della multa dice il falso, posso contestarlo dal giudice di pace? | L'avviso di ricevimento ha una firma che non è mia | Devo andare in tribunale per dimostrare che è falso? | Non ho mai firmato quel modulo e sono davanti al giudice di pace | La causa è ferma perché ho contestato un documento
+
+@ ar_mandare_un_altro_dal_giudice_pace | procedura | farsi rappresentare da un parente o un amico dal giudice di pace
++ Puoi farti rappresentare da una persona con un incarico scritto. {cpc:317 farsi rappresentare da persona munita di mandato scritto}
++ L'incarico comprende anche il potere di fare un accordo. {cpc:317 comprende sempre quello a transigere e a conciliare}
+> Senza avvocato si può stare in causa solo fino a millecento euro, o con il permesso del giudice. Scegli una persona di cui ti fidi: può chiudere la lite al posto tuo.
+? valore della causa; persona scelta; data dell'udienza
+~ Posso mandare mio figlio dal giudice di pace al posto mio? | Sono malata e domani ho l'udienza per una multa | Mia moglie può parlare per me davanti al giudice di pace? | Il commercialista può rappresentarmi dal giudice di pace? | Lavoro e non posso andare all'udienza | Che delega serve per andare dal giudice di pace? | Mio padre è anziano, vado io in udienza per lui | Un amico ha fatto un accordo a nome mio dal giudice di pace | Chi può sostituirmi in una piccola causa? | Il giudice di pace vuole che venga io di persona
+
+@ ar_dove_mandare_l_appello | procedura | a chi va notificato l'appello
++ Si manda all'indirizzo scritto quando è stata notificata la sentenza; altrimenti all'avvocato che ha seguito la causa. {cpc:330 l'impugnazione deve essere notificata nel luogo o all'indirizzo indicato} {cpc:330 presso il procuratore costituito}
++ Se la parte è morta, si può mandare agli eredi tutti insieme. {cpc:330 agli eredi collettivamente e impersonalmente}
+> Controlla la PEC dell'avvocato negli elenchi pubblici il giorno stesso. Se la notifica è nulla si può rifare; se è inesistente no.
+? sentenza notificata o no; avvocato avversario; data
+~ L'avvocato avversario è stato cancellato dall'albo, a chi notifico l'appello? | La controparte è morta dopo la sentenza | Ho mandato l'appello alla parte e non al suo legale | L'indirizzo PEC del collega è cambiato | L'appello va al vecchio domicilio o a quello nuovo? | Hanno notificato l'appello a me invece che al mio avvocato | L'altra parte era contumace, dove notifico l'appello? | La notifica dell'appello è stata fatta nel posto sbagliato | Devo notificare l'impugnazione a tutti gli eredi | La sentenza ci è stata notificata con un altro domicilio
+
+@ ar_due_appelli_stessa_sentenza | procedura | più appelli contro la stessa sentenza
++ Devono essere trattati insieme in un solo processo. {cpc:335 debbono essere riunite, anche d'ufficio, in un solo processo}
++ Se ha fatto appello solo uno, il giudice può ordinare di avvisare gli altri. {cpc:332 il giudice ne ordina la notificazione alle altre}
+> Segnala subito l'altro appello alla corte, con il suo numero.
+? numeri di ruolo; parti; date
+~ Io e l'altra parte abbiamo fatto appello tutti e due | Due giudici diversi hanno lo stesso appello | Il coimputato civile ha impugnato la stessa sentenza | Ci sono due cause d'appello sulla stessa decisione | Il condominio ha fatto appello e anche due condomini | Come si uniscono due impugnazioni? | Uno dei fratelli ha appellato e io no | Ho ricevuto un appello mentre ne avevo già fatto uno | La corte non sa che c'è un altro ricorso | Riunione degli appelli contro la stessa sentenza
+
+@ ar_rifare_appello_respinto | procedura | rifare un appello o un ricorso dichiarato inammissibile
++ Non si può, neanche se il termine non è ancora scaduto. {cpc:358 non può essere riproposto, anche se non è decorso il termine fissato dalla legge}
++ Vale anche in Cassazione. {cpc:387 non può essere riproposto, anche se non è scaduto il termine fissato dalla legge}
+> Finché non c'è stata la decisione, invece, un appello fatto male si può sostituire con uno nuovo, se si è ancora in tempo.
+? decisione; data; motivo
+~ L'appello è stato dichiarato inammissibile, ne faccio un altro? | Il mio avvocato ha sbagliato l'appello e siamo ancora nei termini | La Cassazione ha detto che il ricorso è inammissibile | Posso ripresentare il ricorso corretto? | L'appello è improcedibile perché depositato tardi | Mancano dieci giorni alla scadenza e il primo appello era sbagliato | Dopo un'inammissibilità c'è ancora qualcosa da fare? | Ho dimenticato la firma sull'appello | Si può fare due volte ricorso in Cassazione? | L'appello è stato respinto per un errore di forma
+
+@ ar_appello_lasciato_cadere | procedura | appello abbandonato: che fine fa la prima sentenza
++ Se l'appello si estingue, la prima sentenza diventa definitiva. {cpc:338 fa passare in giudicato la sentenza impugnata}
+> Prima di lasciare cadere un appello, metti per iscritto l'accordo con l'altra parte: altrimenti chi ha vinto può eseguire la sentenza.
+? sentenza di primo grado; accordo; stato dell'appello
+~ Abbiamo lasciato perdere l'appello, vale la prima sentenza? | L'appello è stato cancellato perché nessuno è venuto | Ci siamo accordati e l'appello si è estinto | Nessuno ha riassunto l'appello in tempo | Se rinuncio all'appello devo pagare quello che dice la sentenza? | L'estinzione dell'appello che effetti ha? | Dopo l'estinzione l'altro vuole eseguire | Ho rinunciato all'appello ma loro no | L'appello è finito nel nulla dopo tre anni
+
+@ ar_domanda_alla_cassazione | procedura | il giudice chiede un parere alla Cassazione prima di decidere
++ Può farlo se la questione è nuova, difficile, importante per la causa e può ripetersi in tante altre. {cpc:363bis il rinvio pregiudiziale degli atti alla Corte di cassazione per la risoluzione di una questione esclusivamente di diritto}
+> La causa si ferma finché la Cassazione risponde, e la risposta vale per quel giudice. Le parti possono solo suggerirlo.
+? questione; ordinanza; stato della causa
+~ Il giudice ha mandato la mia causa in Cassazione senza sentenza | Che cos'è il rinvio pregiudiziale alla Cassazione? | La causa è ferma in attesa della Cassazione | Il tribunale non sa come interpretare la nuova legge | Possiamo chiedere noi che decida la Cassazione? | Quanto dura il rinvio alla Cassazione? | Nessuno ha ancora deciso un caso come il mio | Il primo presidente ha detto no alla domanda del giudice | La risposta della Cassazione vale per la mia causa? | La questione riguarda migliaia di persone
+
+@ ar_rispondere_in_cassazione | procedura | rispondere a un ricorso in Cassazione
++ Chi riceve il ricorso può rispondere con un controricorso. {cpc:370 deve farlo mediante controricorso da depositare entro quaranta giorni dalla notificazione del ricorso}
++ Se vuole contestare anche lui la sentenza, deve farlo nello stesso atto. {cpc:371 deve proporre con l'atto contenente il controricorso l'eventuale ricorso incidentale}
+> Il termine è di quaranta giorni dalla notifica del ricorso. Serve un avvocato abilitato alla Cassazione e una procura fatta apposta.
+? data di notifica; sentenza; punti da contestare
+~ Mi hanno notificato un ricorso in Cassazione | Ho vinto in appello e lui è andato in Cassazione | Entro quando si deposita il controricorso? | Anch'io voglio contestare una parte della sentenza d'appello | Il mio avvocato non è cassazionista | Che cos'è il ricorso incidentale? | Devo difendermi in Cassazione o posso aspettare? | Quanto costa un controricorso? | Sono passati trenta giorni dal ricorso della controparte
+
+@ ar_carte_nuove_in_cassazione | procedura | portare documenti nuovi in Cassazione
++ Non si può, salvo quelli sulla nullità della sentenza o sull'ammissibilità del ricorso. {cpc:372 Non è ammesso il deposito di atti e documenti non prodotti nei precedenti gradi del processo}
+> La Cassazione controlla solo se la legge è stata applicata bene. Un documento decisivo trovato dopo può servire per la revocazione.
+? documento; quando l'hai trovato; sentenza
+~ Ho trovato una prova dopo l'appello, la porto in Cassazione? | La Cassazione può sentire un nuovo testimone? | Voglio aggiungere una perizia al ricorso in Cassazione | Il contratto originale è spuntato adesso | L'avvocato dice che in Cassazione non si portano carte nuove | Posso dimostrare in Cassazione che la notifica era nulla? | Mi è arrivato un certificato importante dopo la sentenza d'appello | Si può rifare il processo in Cassazione? | L'altra parte ha allegato documenti mai visti al ricorso | Fino a quando si depositano i documenti in Cassazione?
+
+@ ar_soldi_indietro_dopo_cassazione | procedura | riavere i soldi pagati per una sentenza poi annullata
++ Si chiedono al giudice a cui la Cassazione ha rimandato la causa; se non l'ha rimandata, a quello della sentenza annullata. {cpc:389 si propongono al giudice di rinvio e, in caso di cassazione senza rinvio, al giudice che ha pronunciato la sentenza cassata}
+> Chiedi anche gli interessi dal giorno del pagamento. Tieni le ricevute e scrivi nei pagamenti «senza accettare la sentenza».
+? sentenza annullata; somma pagata; data
+~ Ho pagato per la sentenza d'appello e la Cassazione l'ha annullata | Mi devono ridare i soldi versati dopo la condanna | La sentenza è stata cassata, come recupero quello che ho dato? | A chi chiedo la restituzione dopo la Cassazione? | Avevo lasciato la casa per una sentenza poi annullata | L'altra parte deve restituire anche le spese legali? | Mi spettano gli interessi su quello che avevo pagato? | L'appello ha ribaltato la condanna e io avevo già pagato
+
+@ ar_errore_della_cassazione | procedura | errore in una decisione della Cassazione
++ Gli errori di scrittura o di calcolo si correggono in ogni momento. {cpc:391bis La correzione può essere chiesta, e può essere rilevata d'ufficio dalla Corte, in qualsiasi tempo}
++ Per una svista su un fatto c'è la revocazione: sessanta giorni dalla notifica o sei mesi dalla pubblicazione. {cpc:391bis entro il termine perentorio di sessanta giorni dalla notificazione ovvero di sei mesi dalla pubblicazione del provvedimento}
+> Deve essere una svista evidente, non un modo diverso di valutare le cose.
+? decisione; data; errore trovato
+~ La Corte dice che manca un documento che invece c'era | Si può impugnare una sentenza della Cassazione? | Nella decisione della Cassazione i conti sono sbagliati | La Cassazione non ha visto la mia memoria | La Suprema Corte ha confuso la mia causa con un'altra | Il ricorso è stato respinto per un errore di fatto | Dopo la Cassazione è finita davvero? | Hanno detto che la notifica mancava ma l'avevo depositata
+
+@ ar_vinto_a_strasburgo | procedura | sentenza della Corte europea dei diritti dell'uomo a mio favore
++ La sentenza italiana si può far rivedere se ha toccato lo stato della persona e i soldi non bastano a rimediare. {cpc:391quater ha pregiudicato un diritto di stato della persona} {cpc:391quater non è idonea a compensare le conseguenze della violazione}
++ C'è un termine di sessanta giorni dalla sentenza definitiva europea. {cpc:391quater Il ricorso si propone nel termine di sessanta giorni dalla pubblicazione della sentenza definitiva della Corte europea}
+> A Strasburgo si va entro quattro mesi dall'ultima decisione italiana. Per i processi penali c'è un rimedio a parte.
+? sentenza europea; data; sentenza italiana
+~ La Corte di Strasburgo mi ha dato ragione, e adesso? | Ho vinto alla Corte europea contro l'Italia | Entro quando si va alla Corte dei diritti dell'uomo? | La sentenza sui miei figli è stata condannata dall'Europa | Posso riaprire la causa dopo Strasburgo? | L'Europa ha detto che il processo era ingiusto | Mi hanno dato un indennizzo a Strasburgo ma voglio riavere il cognome | Come si fa un ricorso alla CEDU? | La Cassazione mi ha dato torto, vado in Europa? | L'Italia non rispetta la sentenza europea
+
+@ ar_arbitri_nel_lavoro | lavoro | far decidere una lite di lavoro a un arbitro
++ La commissione di conciliazione può decidere lei la lite, se tutti e due lo volete. {cpc:412 affidando alla commissione di conciliazione il mandato a risolvere in via arbitrale la controversia}
++ La decisione deve arrivare entro sessanta giorni. {cpc:412 non può comunque superare i sessanta giorni dal conferimento del mandato}
+> È più veloce della causa, ma poi si può contestare solo per pochi motivi. Fatti assistere dal sindacato o da un avvocato prima di accettare.
+? oggetto della lite; proposta di arbitrato; contratto collettivo
+~ L'azienda propone un arbitro invece del giudice del lavoro | La conciliazione all'Ispettorato non è riuscita | Conviene l'arbitrato per gli straordinari non pagati? | Nel contratto c'è una clausola che obbliga all'arbitrato | Quanto costa l'arbitrato nel lavoro? | Il sindacato mi consiglia il collegio arbitrale | Vorrei una decisione in due mesi sulla mia busta paga | La commissione può decidere lei al posto del giudice? | Ho accettato un arbitro e mi ha dato torto
+
+@ ar_causa_lavoro_da_soli | lavoro | andare dal giudice del lavoro senza avvocato
++ Si può solo in primo grado e per cause di valore molto basso. {cpc:417 In primo grado la parte può stare in giudizio personalmente}
+> Il limite è circa centotrenta euro, quindi in pratica serve quasi sempre un avvocato. Con un reddito basso può pagarlo lo Stato; anche il sindacato può aiutarti.
+? somma richiesta; reddito; sindacato
+~ Posso fare causa al datore senza avvocato? | Mi mancano cento euro in busta paga, vado da solo dal giudice? | Come si scrive da soli un ricorso di lavoro? | L'avvocato per una causa di lavoro è obbligatorio? | Il sindacato può difendermi in tribunale? | Voglio presentarmi da sola all'udienza di lavoro | Il giudice del lavoro ha detto che mi serve un difensore | Causa di lavoro per una piccola somma | Fino a che cifra mi posso difendere da solo nel lavoro?
+
+@ ar_giudice_lavoro_cerca_prove | lavoro | prove chieste dal giudice del lavoro
++ Il giudice del lavoro può cercare prove da solo, in ogni momento. {cpc:421 disporre d'ufficio in qualsiasi momento l'ammissione di ogni mezzo di prova}
++ Può andare sul posto di lavoro, se una parte lo chiede. {cpc:421 Dispone, su istanza di parte, l'accesso sul luogo di lavoro}
++ Può chiedere informazioni anche al sindacato. {cpc:425 informazioni e osservazioni orali o scritte}
+> Non contarci troppo: indica tu testimoni e documenti già nel primo atto.
+? prove che hai; testimoni; luogo di lavoro
+~ Il giudice del lavoro ha chiamato un testimone che nessuno aveva indicato | Ho dimenticato di indicare un collega come testimone nella causa di lavoro | Il giudice può venire a vedere il reparto? | Nella causa di lavoro posso portare prove dopo? | L'azienda nega e io non ho documenti | Il giudice ha chiesto i registri delle presenze all'azienda | Il sindacato può dire la sua in causa? | Il giudice vuole sentire anche mia moglie | Causa di lavoro senza testimoni | Il tribunale ha ordinato un sopralluogo in fabbrica
+
+@ ar_rito_sbagliato | procedura | causa iniziata con la procedura sbagliata
++ Se è una causa di lavoro o di affitto iniziata nel modo ordinario, il giudice cambia rito e dà un termine per completare gli atti. {cpc:426 fissa con ordinanza l'udienza di cui all'articolo 420 e il termine perentorio}
+> La causa non si perde. Attenzione però: il termine dato dal giudice non si allunga.
+? tipo di causa; atto iniziale; ordinanza
+~ L'avvocato ha fatto una citazione invece del ricorso | La causa di sfratto è stata iniziata con l'atto sbagliato | Il giudice ha cambiato il rito | Che cos'è il mutamento di rito? | Dovevo fare ricorso al giudice del lavoro e ho fatto citazione | La mia causa passa dal rito ordinario a quello del lavoro | Entro quando devo integrare gli atti dopo il cambio di rito? | Procedura sbagliata, devo ricominciare? | Il giudice dice che serve il rito semplificato | Ho usato il modulo sbagliato per la causa
+
+@ ar_prove_appello_lavoro | lavoro | prove nuove nell'appello di lavoro
++ Di regola non si possono portare domande o prove nuove. {cpc:437 Non sono ammesse nuove domande ed eccezioni}
++ La corte può ammetterle se sono indispensabili. {cpc:437 li ritenga indispensabili ai fini della decisione della causa}
+> Spiega nell'appello perché quella prova è decisiva e perché non l'hai portata prima.
+? prova nuova; quando è stata trovata; sentenza
+~ Nell'appello di lavoro posso sentire un altro collega? | Ho trovato le email dopo la sentenza del giudice del lavoro | La corte d'appello lavoro non vuole il mio documento | In appello posso chiedere anche le ferie non pagate? | L'azienda porta in appello carte nuove | Il giudice d'appello ha chiamato un testimone | Ho perso la causa di lavoro per mancanza di prove | Posso cambiare domanda nell'appello di lavoro? | Il foglio presenze è saltato fuori adesso | Nuovi motivi di licenziamento in appello
+
+@ ar_somma_decisa_a_occhio | lavoro | il giudice decide la somma quando non si può calcolare
++ Se il diritto è sicuro ma non si può calcolare quanto, la decide il giudice in modo equo. {cpc:432 Quando sia certo il diritto ma non sia possibile determinare la somma dovuta, il giudice la liquida con valutazione equitativa}
++ Vale anche per i danni in generale. {cc:1226 è liquidato dal giudice con valutazione equitativa}
+> Devi comunque provare che il diritto o il danno c'è, e dare tutti gli elementi che hai.
+? che cosa è certo; elementi per il calcolo
+~ Ho fatto straordinari per anni ma non so quante ore | Il danno c'è ma non riesco a dire quanto vale | Il giudice ha deciso una cifra senza fare i conti | Come si calcola il danno se mancano i documenti? | Lavoravo in nero e non ho orari scritti | Il tribunale ha dato una somma equa e mi sembra poca | Che cosa vuol dire liquidazione equitativa? | Il cliente perso quanto vale davanti al giudice? | Il giudice può inventare la cifra? | La sentenza parla di valutazione equitativa
+
+@ ar_socio_coop_licenziato | lavoro | socio di cooperativa escluso e licenziato
++ Decide il giudice del lavoro, sia sul licenziamento sia sull'esclusione da socio. {cpc:441ter il giudice decide anche sulle questioni relative al rapporto associativo eventualmente proposte}
+> Impugna tutte e due le decisioni e fallo presto: sessanta giorni sia per il licenziamento sia per l'esclusione.
+? lettera di licenziamento; delibera di esclusione; date
+~ La cooperativa mi ha escluso da socio e licenziato lo stesso giorno | Sono socio lavoratore e mi hanno mandato via | L'assemblea della coop ha votato la mia esclusione | Quale giudice decide sul socio licenziato? | Mi hanno tolto da socio e quindi anche dal lavoro | La coop dice che non è un licenziamento ma un'esclusione | Facevo le pulizie per una cooperativa e mi hanno cancellato | Devo impugnare l'esclusione o il licenziamento? | Il consiglio della cooperativa mi ha espulso | Ex socio di cooperativa senza lavoro e senza quota

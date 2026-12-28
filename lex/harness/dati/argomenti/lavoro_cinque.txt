@@ -35,12 +35,13 @@
 ? contratto collettivo; pezzi prodotti; buste paga
 ~ Mi pagano a pezzo cucito | Alla catena di montaggio hanno aumentato i ritmi | Con il cottimo guadagno meno del minimo | In campagna mi pagano a cassetta di pomodori | Il capo cronometra ogni mio gesto | Il cottimo è legale? | Lavoro da casa e mi pagano a numero di pezzi | Mi hanno abbassato la tariffa per ogni consegna | A quanto ho diritto se produco poco un giorno?
 
-@ ar_colf_prova_ferie | lavoro | prova e ferie di colf e badanti
+@ ar_colf_prova_ferie | lavoro | prova, ferie e riposo di colf e badanti
 + I primi otto giorni si considerano di prova anche se non l'avete scritto. {cc:2241 Il patto di prova si presume per i primi otto giorni}
-+ Oltre al riposo settimanale spettano le ferie pagate. {cc:2243 oltre al riposo settimanale secondo gli usi, ha diritto}
++ Dopo il primo anno ha diritto alle ferie pagate; se il rapporto finisce prima, i giorni si contano in proporzione ai mesi. {l339_1958:10 spetta un periodo di ferie annuali con corresponsione della retribuzione} {l339_1958:10 in proporzione al numero dei mesi di anzianita'}
++ Ogni settimana le spetta un giorno intero di riposo, di regola la domenica, o due mezze giornate. {l339_1958:7 Il lavoratore ha diritto ad un riposo settimanale di una giornata intera}
 > Il contratto collettivo del lavoro domestico prevede ventisei giorni lavorativi di ferie e, per chi convive, una prova più lunga: scrivi sempre la lettera di assunzione.
 ? data di inizio; contratto; giorni di ferie
-~ Ho provato una badante per cinque giorni e non va bene | La colf dopo una settimana chiede il preavviso | Quante ferie spettano alla donna delle pulizie? | La badante va in ferie ad agosto, la devo pagare? | Posso mandare via la colf in prova senza motivo? | La signora che assisto non mi dà mai un giorno libero | La baby sitter vuole le ferie pagate | Periodo di prova della badante mai scritto | Se le ferie non le faccio me le pagano? | La domestica lavora anche la domenica
+~ Ho provato una badante per cinque giorni e non va bene | La colf dopo una settimana chiede il preavviso | Quante ferie spettano alla donna delle pulizie? | La badante va in ferie ad agosto, la devo pagare? | Posso mandare via la colf in prova senza motivo? | La signora che assisto non mi dà mai un giorno libero | La baby sitter vuole le ferie pagate | Periodo di prova della badante mai scritto | Se le ferie non le faccio me le pagano? | La domestica lavora anche la domenica | Quanti giorni di ferie spettano alla donna delle pulizie? | La badante vuole andare al suo Paese per un mese, è pagata? | La domestica ha diritto alla domenica libera? | Devo pagare la colf a Ferragosto se non viene? | Mando via la badante, le ferie non godute vanno pagate? | A Natale la mia colf sta a casa, la pago lo stesso? | La signora mi fa lavorare anche la domenica | Io vado in vacanza ad agosto, posso far fare le ferie alla colf? | La baby sitter assunta ha diritto alle ferie?
 
 @ ar_committente_ferma_lavoro | impresa | fermare un artigiano a metà lavoro
 + Puoi fermare il lavoro quando vuoi, ma devi pagare spese, lavoro fatto e guadagno perso. {cc:2227 Il committente può recedere dal contratto, ancorché sia iniziata l'esecuzione dell'opera, tenendo indenne il prestatore d'opera delle spese, del lavoro eseguito e del mancato guadagno}

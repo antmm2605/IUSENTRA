@@ -1,0 +1,33 @@
+# Casi emersi dal banco 37 e dalle duecento frasi del 28/12/2026.
+
+@ ar_fattura_negata | fisco e tributi | artigiano o negozio che non vuole fare la fattura
++ Chi vende o lavora per mestiere deve fare la fattura per ogni operazione. {dpr633:21 Per ciascuna operazione imponibile il soggetto che effettua la cessione del bene o la prestazione del servizio emette fattura}
++ In un negozio, al bar o in albergo va chiesta subito, quando si paga. {dpr633:22 L'emissione della fattura non è obbligatoria, se non è richiesta dal cliente non oltre il momento di effettuazione dell'operazione}
++ Chi riceve i soldi deve comunque lasciare una ricevuta, se gliela chiedi. {cc:1199 Il creditore che riceve il pagamento deve, a richiesta e a spese del debitore, rilasciare quietanza}
+> Paga con bonifico e chiedi la fattura per iscritto. Senza fattura è più difficile far valere i difetti del lavoro e chiedere le detrazioni. Si può segnalare alla Guardia di Finanza.
+? somma e modo di pagamento; preventivo o messaggi; lavoro o acquisto fatto
+~ L'idraulico dice che con la fattura costa di più | Il falegname vuole i soldi in nero | Mi ha chiesto se mi serve proprio la fattura | Ho pagato i lavori del bagno e non arriva nessuna fattura | Il muratore mi fa lo sconto se non chiedo niente di scritto | L'impresa si rifiuta di fatturare i lavori | Mi serve la fattura per la detrazione e il tecnico non me la manda | Il gommista non mi ha fatto né scontrino né fattura | Senza fattura ho ancora la garanzia? | Ho pagato in contanti l'imbianchino e adesso la fattura non la vuole fare | Chi mi ha montato la cucina sparisce quando gli chiedo la fattura
+
+@ ar_svantaggio_eta | lavoro | essere sfavoriti sul lavoro per l'età, la religione o la disabilità
++ Nessuno può essere trattato peggio di un altro per l'età, la religione, le idee, la disabilità, la nazionalità o l'orientamento sessuale. {dlgs216_2003:2 una persona è trattata meno favorevolmente di quanto sia, sia stata o sarebbe trattata un'altra in una situazione analoga}
++ Vale per l'assunzione, la carriera, la paga, il licenziamento e anche per i corsi di formazione. {dlgs216_2003:3 accesso a tutti i tipi e livelli di orientamento e formazione professionale}
++ Se porti fatti che fanno pensare a una discriminazione, è l'azienda che deve provare il contrario. {dlgs150:28 spetta al convenuto l'onere di provare l'insussistenza della discriminazione}
+> Raccogli messaggi, criteri di scelta e nomi di chi è stato preferito. Un limite di età può essere lecito se c'è una ragione vera legata al lavoro: va valutato caso per caso.
+? che cosa è stato negato; motivo detto o scritto; età e ruolo di chi è stato scelto
+~ La promozione l'hanno data a uno di trent'anni perché io sono anziano | Mandano ai corsi soltanto i giovani | Mi tengono fuori dai progetti perché vado in pensione fra poco | Prendo meno dei colleghi perché ho ventidue anni | Da quando porto il velo mi hanno tolta dal banco | A cinquantacinque anni nessuno mi fa più fare formazione | Il capo dice che alla mia età non imparo più | Hanno mandato via tutti quelli sopra i sessanta | Mi hanno escluso dall'aggiornamento con la scusa dell'età | Dicono che per quel turno vogliono gente giovane
+
+@ ar_genitore_minorenne | famiglia | ragazzo o ragazza minorenne che ha avuto un figlio
++ Prima dei sedici anni non si può riconoscere un figlio, salvo che il giudice lo permetta nell'interesse del bambino. {cc:250 Il riconoscimento non può essere fatto dai genitori che non abbiano compiuto il sedicesimo anno di età, salvo che il giudice li autorizzi}
++ Se il genitore è troppo giovane, la procedura di adozione si ferma fino ai suoi sedici anni, purché il bambino sia seguito da lui o dai parenti. {l184:11 Nel caso di non riconoscibilità per difetto di età del genitore, la procedura è rinviata anche d'ufficio sino al compimento del sedicesimo anno di età del genitore}
++ Intanto il tribunale può nominare un tutore per il bambino. {l184:11 nomina al minore, se necessario, un tutore provvisorio}
+> Conviene rivolgersi subito al consultorio o ai servizi sociali: aiutano anche con la richiesta al giudice. Dopo i sedici anni il figlio si riconosce senza permesso.
+? età dei due genitori; età del bambino; chi si occupa del bambino
+~ Mia figlia di quindici anni aspetta un bambino | Mio figlio ha quattordici anni e la sua ragazza ha partorito | Due ragazzini hanno avuto una bambina, chi decide per lei? | La mamma del neonato ha quindici anni | Si può dare il cognome al bambino se il padre ha quindici anni? | Mia nipote è minorenne e incinta, che cosa succede al bambino? | Una compagna di classe di mia figlia ha avuto un figlio, glielo tolgono? | I genitori del piccolo vanno ancora al liceo | Ho avuto un bambino a quindici anni e vogliono darlo in adozione
+
+@ ar_genitore_isolato | famiglia | parente che impedisce di vedere il genitore anziano o malato
++ Costringere qualcuno a non vedere i figli o cacciarli con minacce può essere reato. {cp:610 con violenza o minaccia, costringe altri a fare, tollerare od omettere qualche cosa}
++ Se il genitore non riesce più a difendere i propri interessi, il giudice può nominare un amministratore di sostegno. {cc:404 può essere assistita da un amministratore di sostegno, nominato dal giudice tutelare}
++ Possono chiederlo i figli e gli altri parenti fino al quarto grado. {cc:417 dai parenti entro il quarto grado}
+> Se il genitore è lucido decide lui chi vedere: prova a parlargli da solo. Se temi che sia maltrattato o raggirato, avvisa i servizi sociali e chiedi al giudice di sentirlo.
+? salute del genitore; chi vive con lui; messaggi o testimoni dei rifiuti
+~ La badante risponde sempre lei e non mi passa mia madre | Non riesco più a parlare con mio padre perché mio fratello glielo impedisce | La compagna di papà ci tiene lontani da lui | Hanno messo la nonna in una struttura e non mi dicono quale | Il figlio che vive con la mamma stacca il telefono quando chiamo | Vorrei vedere mia madre malata ma mio cognato mi caccia | Mio zio è isolato in casa e nessuno di noi può andare a trovarlo | Gli altri fratelli decidono tutto e mi tengono fuori da mio padre malato

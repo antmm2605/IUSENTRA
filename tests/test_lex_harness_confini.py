@@ -100,3 +100,41 @@ def test_un_saluto_non_e_una_domanda_di_diritto():
 def test_mai_una_scelta_sola():
     r = rispondi("il vicino ha alzato un muro sul confine e mi toglie la luce")
     assert r is not None and (r.regola != "chiarimento_strumento" or len(r.registro["scelte"]) >= 2)
+
+
+@pytest.mark.parametrize("domanda", [
+    "Il datore non mi ha dato la busta paga",
+    "Il mio capo non mi consegna mai le buste paga",
+    "Non ho mai ricevuto il cedolino dal datore di lavoro",
+])
+def test_la_busta_paga_mai_consegnata_non_e_uno_stipendio_non_pagato(domanda):
+    """Il prospetto che manca (l. 4/1953) è un'altra cosa dalle differenze retributive da chiedere in giudizio."""
+    risposta = rispondi(domanda)
+    assert risposta is None or risposta.regola not in {"crediti_lavoro", "lav_crediti"}
+
+
+def test_lo_stipendio_non_pagato_resta_un_credito_di_lavoro():
+    risposta = rispondi("Il datore non mi ha dato la busta paga e non mi paga lo stipendio da tre mesi: preparo il ricorso?")
+    assert risposta is not None and risposta.regola in {"crediti_lavoro", "lav_crediti", "lav_stipendio_non_pagato", "lav_ricorso_414"}
+
+
+@pytest.mark.parametrize("domanda, sbagliata", [
+    ("Ho perso il lavoro perché l'azienda si è trasferita in Polonia", "lav_mansioni_trasferimento"),
+    ("La signora di sotto dice che i miei tacchi la fanno impazzire e minaccia di denunciarmi", "vr_minaccia"),
+    ("Mio suocero vuole fare causa a mio marito per dei soldi prestati", "wa_nonni_mantenimento"),
+    ("Ho bucato il tubo dell'acqua del vicino facendo un foro", "wa_tubi_nel_terreno"),
+    ("Il concorso di colpa del danneggiato riduce il risarcimento?", "con_risarcimento_inadempimento"),
+    ("La responsabilità per cose in custodia ammette la prova contraria?", "vw_caduta_scale"),
+    ("Ho pagato due volte la stessa bolletta della luce", "cons_bolletta"),
+    ("Hanno messo all'asta la casa dei miei genitori", "ese_prima_casa"),
+    ("Il patteggiamento compare nel certificato penale?", "pen_patteggiamento"),
+    ("Se non pago l'università a mio figlio posso smettere di mantenerlo?", "fam_mantenimento"),
+])
+def test_una_parola_in_comune_non_basta_per_rispondere(domanda, sbagliata):
+    """Banchi 33 e 37 (28/12/2026): l'azienda trasferita non è un cambio di sede, chi minaccia una causa non commette minaccia."""
+    risposta = rispondi(domanda)
+    assert risposta is None or risposta.regola != sbagliata
+
+
+def test_chi_minaccia_un_male_resta_una_minaccia():
+    assert rispondi("Il vicino mi minaccia di spaccarmi la faccia: è reato?").regola in {"vr_minaccia", "vq_minacciato"}

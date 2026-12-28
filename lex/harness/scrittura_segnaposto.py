@@ -11,13 +11,14 @@ from __future__ import annotations
 import re
 import time
 
+from lex.voce_giuridica.suffissi import ALTERNATIVE
+
 from .controllo import _CITAZIONE
 from .scrittura import Stesura, _chiama, _pulisci, _sezioni, elementi_persi
 
 _DATA = re.compile(r"\b(?:(?:lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica)\s+)?\d{1,2}/\d{1,2}/\d{4}\b")
 _IMPORTO = re.compile(r"€\s?\d{1,3}(?:\.\d{3})*(?:,\d{2})?")
-_NUMERO = re.compile(r"\b\d[\d.,]*(?:-(?:bis|ter|quater|quinquies|sexies|septies|octies|novies|decies|undecies|duodecies|"
-                     r"terdecies))?(?:\.\d+)?\b")
+_NUMERO = re.compile(r"\b\d[\d.,]*(?:-(?:" + ALTERNATIVE + r"))?(?:\.\d+)?\b")
 _SEGNAPOSTO = re.compile(r"\{\{([A-Z]+_\d+)\}\}")
 
 ISTRUZIONI = (

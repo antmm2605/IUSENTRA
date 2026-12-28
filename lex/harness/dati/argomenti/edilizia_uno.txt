@@ -1,0 +1,177 @@
+# Edilizia: titoli, difformità, oneri, agibilità, zone sismiche (28/12/2026)
+
+@ ar_casa_in_regola_prova | edilizia | provare che una casa è in regola con i permessi
++ Una casa è in regola se corrisponde al permesso con cui è stata costruita o a quello dell'ultimo lavoro che l'ha riguardata tutta. {dpr380:9bis è quello stabilito dal titolo abilitativo che ne ha previsto la costruzione}
++ Per le case costruite quando il permesso non serviva bastano le vecchie carte del catasto, le foto e i documenti d'archivio. {dpr380:9bis è quello desumibile dalle informazioni catastali di primo impianto, o da altri documenti probanti, quali le riprese fotografiche}
+> Chiedi l'accesso agli atti in Comune e confronta il progetto con la casa com'è oggi, prima di vendere o di fare lavori.
+? anno di costruzione; permessi trovati; planimetria catastale
+~ Il geometra dice che manca lo stato legittimo dell'immobile | Il Comune non trova più il progetto della mia casa | La casa è degli anni trenta e non ha nessun permesso | La planimetria è diversa da com'è la casa | Come faccio a sapere se il mio appartamento è in regola? | Il notaio vuole la prova che la casa è conforme | L'archivio comunale è andato a fuoco e le licenze non ci sono più | Il compratore chiede la conformità urbanistica | Ho solo delle vecchie fotografie della casa di campagna, valgono? | Per aprire un cantiere mi chiedono i permessi del 1965
+
+@ ar_permesso_vicino_danneggiato | edilizia | permesso del Comune e diritti del vicino
++ Il permesso di costruire non toglie i diritti degli altri: chi costruisce troppo vicino o chiude un passaggio risponde lo stesso davanti al giudice. {dpr380:11 Il rilascio del permesso di costruire non comporta limitazione dei diritti dei terzi}
++ Avere il permesso non vuol dire nemmeno essere proprietari. {dpr380:11 Esso non incide sulla titolarità della proprietà o di altri diritti reali}
+> Le strade sono due: il giudice civile per le distanze e i danni, il TAR contro il permesso, ma entro sessanta giorni.
+? permesso e data; distanza misurata; lavori già fatti
+~ Il vicino dice che ha il permesso e quindi può costruire attaccato a me | Il Comune ha autorizzato un muro che mi chiude il passaggio | Hanno il permesso ma mi tolgono la luce | Se il Comune ha detto sì io non posso più fare niente? | Il mio confinante costruisce su un pezzo di terreno mio con la licenza | L'ufficio tecnico dice di rivolgermi al giudice per le distanze | Ho il permesso di costruire ma il vicino mi fa causa | Hanno autorizzato una casa a due metri dalla mia finestra | Il permesso vale anche contro la mia servitù? | Il Comune non ha controllato che il terreno era in comune
+
+@ ar_permesso_compratore | edilizia | permesso di costruire che passa a chi compra
++ Il permesso di costruire passa insieme al terreno o alla casa a chi compra o eredita. {dpr380:11 Il permesso di costruire è trasferibile, insieme all'immobile, ai successori o aventi causa}
++ Lo può chiedere il proprietario o chi ha un titolo per farlo. {dpr380:11 è rilasciato al proprietario dell'immobile o a chi abbia titolo per richiederlo}
+> Chiedi la voltura in Comune e controlla le scadenze: l'inizio e la fine dei lavori continuano a correre da quando il permesso è stato dato.
+? permesso e date; atto di acquisto; oneri già pagati
+~ Compro un terreno con il progetto già approvato | Il permesso di costruire è intestato al vecchio proprietario | Mio padre aveva la licenza per costruire ed è morto | Posso vendere il terreno insieme al permesso? | Serve rifare la domanda se cambia il proprietario del cantiere? | L'impresa mi cede il lotto con la concessione | Ho comprato una casa a metà lavori, il permesso vale ancora? | Il promissario acquirente può chiedere il permesso di costruire? | L'inquilino vuole chiedere lui il permesso per i lavori | Gli oneri li ha già pagati chi mi ha venduto il terreno
+
+@ ar_oneri_costruzione | edilizia | contributo da pagare al Comune per costruire
++ Per costruire si paga al Comune un contributo fatto di due parti: oneri di urbanizzazione e costo di costruzione. {dpr380:16 un contributo commisurato all'incidenza degli oneri di urbanizzazione nonché al costo di costruzione}
++ La prima parte si paga al rilascio, anche a rate; la seconda durante i lavori, entro sessanta giorni dalla fine. {dpr380:16 e, su richiesta dell'interessato, può essere rateizzata} {dpr380:16 non oltre sessanta giorni dalla ultimazione della costruzione}
++ Non si paga, per esempio, per ristrutturare o ampliare fino al venti per cento una casa per una sola famiglia. {dpr380:17 in misura non superiore al 20%, di edifici unifamiliari}
+> Fai controllare il conteggio al tuo tecnico: se il Comune ha chiesto troppo, si può domandare la restituzione.
+? permesso; conteggio del Comune; tipo di lavoro
+~ Il Comune mi chiede dodicimila euro di oneri | Quanto si paga per avere il permesso di costruire? | Devo pagare gli oneri anche per ampliare la villetta? | Posso pagare a rate gli oneri di urbanizzazione? | Ho pagato gli oneri e poi non ho costruito, me li ridanno? | Il conteggio del costo di costruzione mi sembra sbagliato | Sono agricoltore e costruisco sul mio fondo, pago il contributo? | Il Comune chiede altri soldi dopo anni per i lavori della casa | Al posto degli oneri posso fare io la strada e le fogne? | Che cosa sono gli oneri di urbanizzazione?
+
+@ ar_oneri_in_ritardo | edilizia | contributo di costruzione pagato in ritardo
++ Se paghi tardi il contributo aumenta: dieci per cento entro centoventi giorni, poi venti, poi quaranta. {dpr380:42 in misura pari al 10 per cento qualora il versamento del contributo sia effettuato nei successivi centoventi giorni} {dpr380:42 in misura pari al 40 per cento}
++ Gli aumenti non si sommano fra loro e valgono anche per ogni singola rata. {dpr380:42 Le misure di cui alle lettere precedenti non si cumulano} {dpr380:42 si applicano ai ritardi nei pagamenti delle singole rate}
++ Dopo l'ultimo termine il Comune passa alla riscossione forzata. {dpr380:42 il comune provvede alla riscossione coattiva del complessivo credito}
+> La Regione può aver fissato aumenti più alti, fino al doppio: controlla la legge regionale.
+? rate e scadenze; data del pagamento; richiesta del Comune
+~ Ho pagato in ritardo una rata degli oneri del Comune | Il Comune vuole il quaranta per cento in più sul contributo | Ho dimenticato la terza rata del costo di costruzione | La ditta non ha versato gli oneri e ora li chiedono a me | Mi è arrivata l'ingiunzione per gli oneri della casa | Quanto aumenta il contributo se lo pago dopo quattro mesi? | L'aumento va calcolato su tutto o solo sulla rata? | Il Comune non mi ha mai avvisato della scadenza degli oneri | Se non pago il contributo mi fermano il cantiere? | Hanno sommato tutte le penali del contributo di costruzione
+
+@ ar_comune_muto_permesso | edilizia | Comune che non risponde alla domanda di permesso di costruire
++ Se il tempo passa senza un no motivato, la domanda si considera accolta. {dpr380:20 sulla domanda di permesso di costruire si intende formato il silenzio-assenso}
++ Il conto normale è sessanta giorni per l'esame più trenta per la decisione; le carte mancanti si possono chiedere una volta sola. {dpr380:20 entro il termine di trenta giorni dalla proposta} {dpr380:20 può essere interrotto una sola volta dal responsabile del procedimento}
++ Puoi chiedere l'attestazione che i termini sono passati: va data entro quindici giorni. {dpr380:20 rilascia anche in via telematica, entro quindici giorni dalla richiesta dell'interessato}
+> Se c'è un vincolo di paesaggio, storico o idrogeologico serve prima il sì di chi tutela il vincolo. Non cominciare i lavori senza l'attestazione.
+? data della domanda; richieste di documenti; vincoli
+~ Ho chiesto il permesso di costruire sei mesi fa e nessuno risponde | Il Comune tace sulla mia domanda per la casa nuova | Posso iniziare i lavori se l'ufficio tecnico non si è fatto vivo? | Mi chiedono documenti nuovi ogni mese per il permesso | Quanto tempo ha il Comune per darmi il permesso di costruire? | Come dimostro che il permesso si è formato da solo? | Dopo tre mesi l'ufficio dice che manca ancora un parere | Il terreno è in zona vincolata e il Comune non risponde | La banca vuole il permesso ma il Comune è fermo
+
+@ ar_variante_in_corso | edilizia | cambiare il progetto a lavori iniziati
++ Le modifiche che non toccano volumi, destinazione e parametri del permesso si fanno con una segnalazione, anche prima della fine dei lavori. {dpr380:22 le varianti a permessi di costruire che non incidono sui parametri urbanistici e sulle volumetrie} {dpr380:22 possono essere presentate prima della dichiarazione di ultimazione dei lavori}
++ Le altre varianti non essenziali si comunicano a fine lavori con l'attestazione del tecnico. {dpr380:22 comunicate a fine lavori con attestazione del professionista}
+> Se cambi volume, sagoma o uso serve un nuovo permesso prima di fare il lavoro: chiedi per iscritto al direttore dei lavori quale caso è il tuo.
+? permesso; modifica voluta; vincoli
+~ Voglio spostare una finestra rispetto al progetto approvato | Durante i lavori ho deciso di fare un bagno in più | Il direttore dei lavori ha cambiato la scala senza dirlo al Comune | Serve un nuovo permesso per modificare il progetto? | L'impresa ha fatto il portico più grande del disegno | Posso regolarizzare le modifiche alla fine del cantiere? | Ho cambiato idea sulla disposizione delle stanze a cantiere aperto | La variante la presento prima o dopo? | Il muro è venuto spostato rispetto al progetto depositato | Abbiamo alzato il tetto di trenta centimetri durante i lavori
+
+@ ar_uso_temporaneo_edificio | edilizia | usare per un periodo un edificio per uno scopo diverso
++ Il Comune può permettere di usare per un certo tempo edifici e aree per scopi diversi da quelli del piano. {dpr380:23quater il comune può consentire l'utilizzazione temporanea di edifici ed aree per usi diversi da quelli previsti dal vigente strumento urbanistico}
++ Serve una convenzione che fissi durata, costi e ripristino, e l'uso previsto dal piano non cambia. {dpr380:23quater L'uso temporaneo è disciplinato da un'apposita convenzione} {dpr380:23quater non comporta il mutamento della destinazione d'uso}
+> Vale per iniziative di interesse pubblico o generale: presenta al Comune un progetto con tempi, attività e garanzie.
+? edificio; attività; durata voluta
+~ Vorremmo usare un capannone vuoto per una mostra di sei mesi | L'associazione vuole un mercato temporaneo nella vecchia fabbrica | Si può fare un teatro provvisorio in un magazzino? | Il Comune ci dà un'area abbandonata per un anno | Apriamo un laboratorio di quartiere in un ex cinema per l'estate | Serve il cambio d'uso se lo spazio lo usiamo solo per pochi mesi? | L'ex caserma può ospitare botteghe artigiane per un periodo? | Come si chiede al Comune l'uso temporaneo di un edificio dismesso? | Finito il periodo dobbiamo rimettere tutto com'era? | Vogliamo fare eventi culturali in un deposito che non è destinato a quello
+
+@ ar_monolocale_piccolo | edilizia | casa troppo piccola o con i soffitti bassi
++ Con certe condizioni il tecnico può dichiarare abitabili locali alti almeno due metri e quaranta invece di due e settanta. {dpr380:24 locali con un'altezza minima interna inferiore a 2,70 metri fino al limite massimo di 2,40 metri}
++ Il monolocale può scendere a venti metri quadrati per una persona e a ventotto per due. {dpr380:24 fino al limite massimo di 20 metri quadrati, per una persona}
++ Serve almeno il recupero dell'edificio o un progetto che garantisca aria e luce. {dpr380:24 i locali siano situati in edifici sottoposti a interventi di recupero edilizio e di miglioramento delle caratteristiche igienico-sanitarie}
+> Controlla anche il regolamento del Comune: soffitte, taverne e seminterrati hanno spesso regole regionali diverse.
+? altezza e metri quadrati; zona; lavori previsti
+~ Il monolocale che compro è di ventidue metri quadrati | I soffitti sono alti due metri e quarantacinque, è abitabile? | Vogliono affittarmi una stanza unica di diciotto metri | La mansarda è bassa, posso viverci? | Quanto deve essere grande al minimo un appartamento? | L'agenzia dice che con il salva casa il monolocale va bene | Il Comune nega l'agibilità perché il soffitto è basso | Posso dividere la casa in due miniappartamenti? | Il sottotetto è due metri e mezzo, lo posso affittare? | In due in venticinque metri quadrati è permesso?
+
+@ ar_agibilita_in_ritardo | edilizia | agibilità mai presentata dopo i lavori
++ Finiti i lavori di una casa nuova o rifatta, l'agibilità si segnala al Comune entro quindici giorni. {dpr380:24 entro quindici giorni dall'ultimazione dei lavori di finitura dell'intervento}
++ Chi non lo fa rischia una sanzione da settantasette a quattrocentosessantaquattro euro. {dpr380:24 la sanzione amministrativa pecuniaria da euro 77 a euro 464}
++ La casa si può usare dal giorno in cui la segnalazione completa è presentata. {dpr380:24 può essere iniziato dalla data di presentazione allo sportello unico della segnalazione}
+> Servono collaudo, conformità degli impianti e catasto aggiornato: chiedili all'impresa prima di saldare l'ultimo conto.
+? fine dei lavori; documenti degli impianti; collaudo
+~ Ho finito la casa e non ho mai chiesto l'agibilità | L'impresa non mi dà le carte per l'agibilità | Posso andare ad abitare nella casa nuova prima dell'agibilità? | Il costruttore non ha presentato la segnalazione al Comune | Mi hanno multato perché manca la pratica di agibilità | Che documenti servono per l'agibilità della casa ristrutturata? | Il palazzo è finito ma mancano le parti comuni, posso avere l'agibilità del mio appartamento? | Il direttore dei lavori non firma l'attestazione finale | Abito da due anni in una casa senza pratica finale | Chi deve presentare l'agibilità, io o l'impresa?
+
+@ ar_multa_invece_demolizione | edilizia | pagare una sanzione invece di demolire
++ Se una ristrutturazione senza permesso non si può riportare com'era, il Comune applica una sanzione pari al doppio dell'aumento di valore. {dpr380:33 il ripristino dello stato dei luoghi non sia possibile} {dpr380:33 pari al doppio dell'aumento di valore dell'immobile}
++ Se l'opera è solo in parte diversa dal permesso e demolire danneggia la parte regolare, per la casa si paga il triplo del costo di quella parte. {dpr380:34 Quando la demolizione non può avvenire senza pregiudizio della parte eseguita in conformità} {dpr380:34 triplo del costo di produzione}
+> Serve una relazione tecnica che dimostri il danno alla parte buona: presentala prima che scada l'ordine di demolizione.
+? ordinanza; relazione del tecnico; parte irregolare
+~ Se demolisco la parte abusiva cade anche il resto della casa | Posso pagare una multa invece di buttare giù la stanza? | Il Comune mi chiede il triplo del costo della terrazza | L'ampliamento non si può togliere senza rovinare il palazzo | Che cos'è la fiscalizzazione dell'abuso? | L'ingegnere dice che demolire è pericoloso | Preferisco pagare e tenere il pezzo costruito in più | La sanzione al posto della demolizione mi sembra enorme | Ho rifatto la casa senza permesso e non si può tornare indietro | Il secondo piano è un po' più grande del permesso, devo abbatterlo?
+
+@ ar_misure_diverse_progetto | edilizia | casa un po' diversa dalle misure del progetto
++ Una differenza entro il due per cento delle misure del permesso non è una violazione. {dpr380:34bis non costituisce violazione edilizia se contenuto entro il limite del 2 per cento delle misure previste nel titolo abilitativo}
++ Per i lavori fatti entro il ventiquattro maggio duemilaventiquattro il margine cresce per le case piccole: cinque per cento sotto i cento metri quadrati, sei sotto i sessanta. {dpr380:34bis Per gli interventi realizzati entro il 24 maggio 2024} {dpr380:34bis del 5 per cento delle misure previste nel titolo abilitativo per le unità immobiliari con superficie utile inferiore ai 100 metri quadrati} {dpr380:34bis del 6 per cento delle misure previste nel titolo abilitativo}
+> Fai dichiarare la tolleranza dal tecnico e allega la dichiarazione all'atto di vendita.
+? misure del permesso; misure reali; anno dei lavori
+~ La stanza è dieci centimetri più larga del progetto | Il soffitto è un po' più basso di quanto c'è scritto nelle carte | Le misure della casa non tornano con quelle del Comune | Per tre centimetri il compratore non vuole firmare | C'è una tolleranza per le differenze di costruzione? | L'appartamento di cinquanta metri è venuto un po' più grande | La finestra è spostata di poco rispetto al disegno | Il perito dice che la casa è fuori misura del quattro per cento | Che cosa sono le tolleranze costruttive? | Il tramezzo è in un punto diverso dalla planimetria approvata
+
+@ ar_difformita_prima_1977 | edilizia | vecchia casa costruita diversa dalla licenza
++ Le modifiche fatte durante lavori autorizzati prima della legge del gennaio millenovecentosettantasette si possono regolarizzare con una segnalazione e una somma da pagare. {dpr380:34ter costituiscono parziale difformità dal titolo rilasciato prima della data di entrata in vigore della legge 28 gennaio 1977, n. 10} {dpr380:34ter mediante presentazione di una segnalazione certificata di inizio attività e il pagamento, a titolo di oblazione, di una somma}
++ Se manca la prova dell'epoca, la dichiara il tecnico sotto la sua responsabilità. {dpr380:34ter il tecnico incaricato attesta la data di realizzazione con propria dichiarazione e sotto la propria responsabilità}
+> Cerca foto aeree, catasto e bollette dell'epoca: valgono più di qualsiasi dichiarazione.
+? licenza e anno; differenze trovate; prove dell'epoca
+~ La casa del 1970 ha un balcone che nella licenza non c'è | Il palazzo degli anni sessanta è diverso dal progetto | Mio nonno costruì una stanza in più rispetto alla licenza | Vendo una casa del 1974 e il tecnico ha trovato differenze | Il costruttore di cinquant'anni fa ha cambiato la pianta | Si può mettere a posto una difformità di prima del 1977? | Il piano terra è più alto della vecchia licenza edilizia | Nessuno sa quando è stata fatta la modifica della casa vecchia | Tutto il condominio è stato costruito diverso dalla licenza del 1968 | La variante del 1972 non è mai stata presentata
+
+@ ar_lavori_senza_scia | edilizia | lavori fatti senza la segnalazione al Comune
++ Chi fa senza SCIA lavori che la richiedono paga il triplo dell'aumento di valore, e almeno milletrentadue euro. {dpr380:37 dell'aumento del valore venale dell'immobile conseguente alla realizzazione degli interventi stessi}
++ Se la presenti da solo mentre i lavori sono in corso, paghi cinquecentosedici euro. {dpr380:37 spontaneamente effettuata quando l'intervento è in corso di esecuzione, comporta il pagamento, a titolo di sanzione, della somma di 516 euro}
++ Non è reato. {dpr380:37 non comporta l'applicazione delle sanzioni previste dall'articolo 44}
+> Se i lavori sono ancora aperti, fai presentare subito la segnalazione al tecnico: costa molto meno.
+? lavori fatti; data di inizio; verbale
+~ Ho aperto una porta nel muro portante senza SCIA | I vigili hanno trovato lavori senza segnalazione | L'impresa ha cominciato prima di presentare la SCIA | Mi sono accorto a metà lavori che serviva la SCIA | È reato fare lavori senza SCIA? | Quanto si paga per una SCIA mai presentata? | Ho rifatto la facciata senza dire niente al Comune | La multa per la SCIA mancante è di migliaia di euro | Posso presentare la SCIA in ritardo? | Il geometra si è dimenticato di mandare la SCIA
+
+@ ar_permesso_annullato | edilizia | permesso di costruire annullato dopo aver costruito
++ Se il permesso viene annullato e il difetto non si può correggere, né si può demolire, il Comune applica una sanzione pari al valore di quanto costruito. {dpr380:38 In caso di annullamento del permesso di costruire} {dpr380:38 una sanzione pecuniaria pari al valore venale delle opere}
++ Quando la paghi tutta, la casa torna in regola. {dpr380:38 produce i medesimi effetti del permesso di costruire in sanatoria}
+> Chiedi prima al Comune di correggere il vizio della procedura e valuta la richiesta di danni: ti eri fidato di un suo permesso.
+? provvedimento di annullamento; motivo; lavori fatti
+~ Il TAR ha annullato il permesso quando la casa era già finita | Il Comune ha ritirato il permesso dopo due anni | Il vicino ha vinto e la mia casa è senza permesso | Ho costruito con il permesso e ora dicono che era illegittimo | L'errore era del Comune ma la sanzione la pago io | Il permesso annullato mi rovina la vendita | Che cosa succede alla casa se il permesso viene annullato? | L'ufficio tecnico si è accorto adesso di aver sbagliato a darmi la licenza | Dopo l'annullamento vogliono soldi pari al valore dell'edificio
+
+@ ar_demolizione_mai_fatta | edilizia | abuso del vicino mai demolito dal Comune
++ Se il Comune non comincia la demolizione entro centottanta giorni dall'accertamento, se ne occupa il prefetto. {dpr380:41 entro il termine di centottanta giorni dall'accertamento dell'abuso, la competenza è trasferita all'ufficio del prefetto}
++ Il Comune deve dare al prefetto tutte le informazioni. {dpr380:41 hanno l'obbligo di trasferire all'ufficio del prefetto tutte le informazioni relative agli abusi edilizi}
+> Scrivi al Comune e alla prefettura con una PEC e allega l'ordinanza: se nessuno risponde si può andare al TAR contro il silenzio.
+? ordinanza di demolizione; data dell'accertamento; lettere mandate
+~ L'ordine di demolizione del vicino è di tre anni fa e non succede niente | Il Comune ha trovato l'abuso ma non demolisce | Nessuno abbatte la villa abusiva davanti a casa mia | A chi mi rivolgo se il Comune non fa demolire? | Il prefetto può far abbattere un abuso edilizio? | Il sindaco è amico di chi ha costruito e la demolizione è ferma | Dicono che non ci sono i soldi per demolire | La casa abusiva è ancora lì dopo l'ordinanza | Posso obbligare il Comune a eseguire l'ordine di abbattimento? | L'ufficio tecnico ha accertato l'abuso a gennaio e non si muove
+
+@ ar_demolire_piu_tempo | edilizia | più tempo per demolire per malattia o bisogno
++ Il termine per demolire è di novanta giorni, ma il Comune può allungarlo fino a duecentoquaranta. {dpr380:31 nel termine di novanta giorni dall'ingiunzione} {dpr380:31 può essere prorogato con atto motivato del comune fino a un massimo di duecentoquaranta giorni}
++ Serve una seria esigenza di salute di chi ci abita, un bisogno assoluto o un grave disagio economico. {dpr380:31 di serie e comprovate esigenze di salute dei soggetti residenti nell'immobile}
+> Chiedi la proroga prima che scadano i novanta giorni, con certificati e ISEE: dopo, il bene passa al Comune.
+? ordinanza e data; certificati medici; situazione economica
+~ Devo demolire ma mia madre è malata e vive lì | Novanta giorni non bastano per trovare un'altra casa | Posso chiedere una proroga per l'abbattimento? | Non ho i soldi per demolire entro la data | In casa c'è un disabile grave e ci ordinano di buttare giù tutto | Il Comune può darmi più tempo per demolire? | L'ordinanza scade fra dieci giorni e non so dove andare | Abbiamo due bambini piccoli e la casa va abbattuta | La ditta per la demolizione è libera solo fra quattro mesi | Se non demolisco in tempo la casa la prende il Comune?
+
+@ ar_rogito_senza_permesso | edilizia | atto di vendita senza gli estremi del permesso di costruire
++ La vendita di un edificio iniziato dopo il diciassette marzo millenovecentottantacinque è nulla se nell'atto non è scritto il permesso di costruire o la sanatoria. {dpr380:46 sono nulli e non possono essere stipulati ove da essi non risultino, per dichiarazione dell'alienante, gli estremi del permesso di costruire}
++ Se il permesso c'era e ci si è solo dimenticati di scriverlo, basta un secondo atto che lo aggiunge, anche di una sola parte. {dpr380:46 possono essere confermati anche da una sola delle parti mediante atto successivo}
+> Rileggi il rogito: cerca la frase con numero e data del permesso. Se manca, vai dal notaio prima di rivendere.
+? rogito; permesso di costruire; anno di costruzione
+~ Nel rogito non c'è scritto il numero del permesso di costruire | Il mio atto di acquisto è nullo per la licenza mancante? | Il venditore ha dichiarato un permesso che non esiste | Rivendo casa e scoprono che l'atto vecchio non cita la concessione | Si può correggere il rogito senza il venditore? | L'atto di vendita del garage non parla del permesso | Abbiamo diviso la casa fra fratelli e l'atto non cita la licenza | Il compratore vuole annullare perché manca la dichiarazione urbanistica | Casa del 1990 venduta senza indicare il titolo edilizio
+
+@ ar_allaccio_casa_abusiva | edilizia | luce, acqua o gas per una casa senza permesso
++ Le società di luce, acqua e gas non possono dare la fornitura a opere senza permesso di costruire. {dpr380:48 È vietato a tutte le aziende erogatrici di servizi pubblici somministrare le loro forniture per l'esecuzione di opere prive di permesso di costruire}
++ Chi chiede l'allaccio deve dichiarare gli estremi del permesso o della sanatoria: senza, il contratto è nullo. {dpr380:48 Il contratto stipulato in difetto di tali dichiarazioni è nullo}
++ Se la casa ha già un servizio pubblico basta una vecchia bolletta. {dpr380:48 può essere prodotta copia di una fattura, emessa dall'azienda erogante il servizio}
+> Non dichiarare permessi che non ci sono: è un falso. Per una casa iniziata prima del trenta gennaio millenovecentosettantasette si può dichiarare la data.
+? permesso o sanatoria; anno di costruzione; vecchie bollette
+~ L'Enel non mi allaccia la luce perché manca il permesso | Voglio l'acqua nel casotto in campagna | La società del gas chiede il numero della concessione edilizia | Il capanno non ha licenza, posso avere l'elettricità? | Hanno rifiutato il contratto della luce per la casa del nonno | Ho comprato una casa con un condono in corso, mi danno il contatore? | L'acquedotto vuole una dichiarazione sul permesso di costruire | La casa ha sempre avuto la corrente e ora me la negano | Si può allacciare il gas a una casa abusiva? | Per il contatore nuovo mi chiedono i documenti urbanistici
+
+@ ar_asta_casa_abusiva | edilizia | casa con abusi comprata all'asta
++ All'asta si può vendere anche una casa abusiva: la nullità prevista per le vendite normali non vale. {dpr380:46 non si applicano agli atti derivanti da procedure esecutive immobiliari, individuali o concorsuali}
++ Se l'abuso si può sanare, chi compra deve chiedere la sanatoria entro centoventi giorni. {dpr380:46 dovrà presentare domanda di permesso in sanatoria entro centoventi giorni dalla notifica del decreto emesso dalla autorità giudiziaria}
+> Leggi la parte urbanistica della perizia prima di fare l'offerta: se l'abuso non si può sanare resta il rischio della demolizione.
+? perizia; decreto di trasferimento e data; tipo di abuso
+~ La casa all'asta ha una stanza abusiva | Entro quanto devo fare la sanatoria della casa presa all'asta? | La perizia del tribunale parla di difformità sanabili | Conviene comprare all'asta una villa senza permesso? | Il decreto di trasferimento è di tre mesi fa e non ho fatto la sanatoria | All'asta il giudice vende anche le case non in regola? | Ho comprato in tribunale e il Comune mi ordina di demolire | La veranda della casa all'asta non è autorizzata, che faccio? | Chi compra all'asta risponde degli abusi del vecchio proprietario?
+
+@ ar_lavori_zona_sismica | edilizia | lavori in zona sismica
++ In zona sismica bisogna avvisare per iscritto lo sportello unico prima di costruire, riparare o sopraelevare, con il progetto firmato. {dpr380:93 chiunque intenda procedere a costruzioni, riparazioni e sopraelevazioni, è tenuto a darne preavviso scritto allo sportello unico}
++ Dove il rischio non è basso serve anche l'autorizzazione della Regione, che arriva entro trenta giorni. {dpr380:94 non si possono iniziare lavori senza preventiva autorizzazione}
++ Se la Regione non risponde, la domanda si considera accolta. {dpr380:94 sulla domanda di autorizzazione si intende formato il silenzio assenso}
+> Chiedi al tecnico la zona del tuo Comune e la ricevuta del deposito: senza, oltre alle sanzioni, la vendita e i bonus diventano un problema.
+? Comune e zona sismica; lavori previsti; deposito del progetto
+~ Abito in zona sismica e voglio togliere un muro | Serve l'autorizzazione del genio civile per i lavori? | L'ingegnere non ha depositato il progetto antisismico | Ho rifatto il tetto senza avvisare la Regione | Il genio civile non risponde sulla mia pratica | Quanto ci mette l'autorizzazione sismica? | Per alzare di un piano la casa che cosa devo depositare? | Ho comprato una casa e manca il deposito al genio civile | Devo chiedere l'autorizzazione sismica per una scala nuova? | Ci hanno bloccato il cantiere per le norme antisismiche
+
+@ ar_ricostruire_stesso_posto | edilizia | demolire e ricostruire una casa troppo vicina ad altre
++ Chi demolisce e ricostruisce può tenere le distanze che c'erano prima, se erano legittime. {dpr380:2bis la ricostruzione è comunque consentita nei limiti delle distanze legittimamente preesistenti}
++ Anche l'aumento di volume dato come premio può stare entro quelle distanze. {dpr380:2bis Gli incentivi volumetrici eventualmente riconosciuti per l'intervento possono essere realizzati anche con ampliamenti fuori sagoma}
+> Prima di abbattere fai fotografare e misurare tutto da un tecnico: dopo sarà difficile provare dov'era la vecchia casa. Nei centri storici ci sono limiti in più.
+? misure della vecchia casa; distanza dai vicini; zona
+~ Voglio abbattere la vecchia casa e rifarla nello stesso punto | La casa è a tre metri dal vicino, posso ricostruirla lì? | Il vicino dice che ricostruendo devo spostarmi a dieci metri | Demolizione e ricostruzione, che distanze valgono? | Ricostruisco un rudere sul confine | Con il bonus volume la casa nuova è più grande della vecchia | Il lotto è stretto e non ci sto con le distanze nuove | Il palazzo di fronte lo rifanno attaccato come prima, è legale? | Posso rifare la stalla come abitazione dove stava prima? | Ho già demolito e ora mi contestano la distanza
+
+@ ar_vetrate_balcone | edilizia | vetrate trasparenti e pergole senza permesso
++ Le vetrate panoramiche che si aprono e sono del tutto trasparenti si montano senza permesso su balconi e logge, se non creano una stanza chiusa. {dpr380:6 vetrate panoramiche amovibili e totalmente trasparenti} {dpr380:6 purché tali elementi non configurino spazi stabilmente chiusi}
++ Sono libere anche tende e pergole con telo che si ritira. {dpr380:6 tende a pergola, anche bioclimatiche, con telo retrattile, anche impermeabile}
+> Controlla prima il regolamento di condominio e i vincoli: per il Comune sono libere, ma l'aspetto del palazzo si può comunque contestare.
+? tipo di vetrata o pergola; piano e palazzo; vincoli
+~ Vorrei mettere delle vetrate scorrevoli sul balcone | Le VEPA hanno bisogno del permesso? | Posso montare una pergola bioclimatica in terrazza? | L'amministratore dice che per le vetrate trasparenti serve il Comune | Il vicino ha messo i vetri sul balcone, è un abuso? | Chiudo la loggia con vetri che si aprono, che cosa devo chiedere? | La pergola con il telo impermeabile è edilizia libera? | Il Comune considera veranda le mie vetrate pieghevoli | Tenda da sole grande in giardino, serve un permesso? | Mi hanno multato per le vetrate amovibili del terrazzo
+
+@ ar_negozio_accessibile | edilizia | negozio o locale non accessibile ai disabili
++ Chi fa lavori in un locale aperto al pubblico deve rispettare le regole sull'accesso delle persone disabili. {dpr380:82 sono eseguite in conformità alle disposizioni di cui alla legge 30 marzo 1971, n. 118}
++ Negli edifici storici, se manca il nulla osta, si può rimediare con opere provvisorie. {dpr380:82 può essere realizzata con opere provvisionali}
+> Se un locale ti lascia fuori puoi chiedere al giudice di far cessare la discriminazione. Se il locale è tuo, fai verificare il progetto prima di aprire.
+? locale; ostacolo; lavori fatti e anno
+~ Il ristorante non ha la rampa e con la carrozzina non entro | Apro un bar, il bagno deve essere per disabili? | Il cinema del paese ha solo scale | Rifaccio il negozio, devo mettere lo scivolo? | L'ambulatorio privato è al primo piano senza ascensore | Il Comune mi blocca l'apertura perché il gradino è troppo alto | Il palazzo è storico e non mi fanno mettere la rampa | L'albergo dice che è accessibile e invece non lo è | La banca del quartiere non è accessibile a mia madre in carrozzina | Serve una pedana per i disabili all'ingresso della mia palestra?

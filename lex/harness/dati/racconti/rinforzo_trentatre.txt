@@ -1,0 +1,47 @@
+# Situazioni di tutti i giorni che non arrivavano al loro argomento (28/12/2026).
+ar_coniuge_dilapida: Mio marito ha speso i risparmi di famiglia per una moto senza dirmi niente | Mia moglie prende i soldi dal conto comune per comprarsi borse firmate | Il conto cointestato è vuoto perché lui ha comprato una barca di nascosto | Ha usato i soldi messi da parte per i figli per un orologio
+wa_condizionatore_tende: L'unità esterna del palazzo di fronte gocciola sul mio balcone | Il motore del condizionatore del vicino butta acqua sulla mia finestra
+wa_fumi_odori: I bidoni della spazzatura sono proprio sotto le mie finestre e puzzano | Hanno spostato i contenitori dell'immondizia davanti alla mia cucina
+ar_neopatentato: Mia figlia ha la patente da tre mesi e ha preso la mia macchina potente | Mio figlio ha appena preso la patente e ha tamponato con la mia auto
+vs_auto_rimossa: Al deposito mi hanno ridato l'auto con un graffio sulla portiera | Il gancio del soccorso stradale ha ammaccato il paraurti durante la rimozione
+vs_targa_clonata: Girano con una copia della mia targa e mi arrivano i verbali | Ricevo multe di una macchina uguale alla mia che non sono io a guidare
+ar_acquisto_mai_arrivato: Nella scatola ordinata su internet non c'era il prodotto
+cons_prodotto_difettoso: I mobili della cucina sono arrivati con le misure sbagliate | L'armadio su misura non entra nella parete perché hanno sbagliato a tagliarlo
+wc_bullismo: A scuola mia figlia viene spinta e colpita da tre ragazzine | Picchiano mio figlio all'uscita della scuola media
+ar_disabile_scuola: La maestra si rifiuta di dare l'insulina a mio figlio | Mia figlia ha l'epilessia e la scuola non accetta il farmaco salvavita
+vw_scelte_figli: Io voglio la scuola pubblica e la mia ex quella privata | Siamo divorziati e non ci accordiamo sul liceo di nostra figlia
+ar_rito_civile: Che cosa si paga per sposarsi in municipio? | Quanto chiede il Comune per la sala del matrimonio civile?
+ar_mutuo_ex: Conviviamo, ci stiamo lasciando e la casa è comprata insieme con il mutuo | Ci siamo lasciati ma il mutuo è intestato a tutti e due
+ar_genitore_assistito: Mia sorella pretende uno stipendio per badare a papà
+ar_cose_in_ospedale_o_bagno: Nella casa di riposo hanno smarrito l'apparecchio acustico della nonna | In reparto è sparita la protesi dentaria di mio zio
+lav_mobbing: Mi hanno tolto ogni incarico e passo la giornata a guardare il muro | Da quando ho protestato mi hanno messo da solo in uno sgabuzzino senza computer
+ar_foglio_dimissioni_bianco: Per assumermi vuole una lettera di dimissioni senza data
+vl_straordinario: Faccio dodici ore ma in busta ne risultano otto | Ogni sera resto due ore in più e non me le contano
+vq_pausa_lavoro: Alla cassa non mi lasciano andare in bagno | In catena di montaggio devo chiedere il permesso per la toilette e spesso dicono di no
+vs_dipendente_sparito: Ho assunto un cuoco e dalla seconda settimana non risponde più al telefono | Il magazziniere non viene da dieci giorni e non dà notizie
+vs_conto_bloccato: Vado a prelevare e il conto risulta congelato
+ar_rogito_rinviato: L'atto di vendita è stato annullato la mattina stessa
+vy_confini_muri: Il confinante ha alzato una parete di tre metri e mezzo fra i nostri giardini
+prop_servitu: Il confinante attraversa il mio campo con la macchina tutti i giorni | Uno passa sul mio terreno dicendo che si è sempre fatto così
+ar_passaggio_consegne: L'amministratore di prima si tiene i registri del condominio
+ar_fuochi_artificio: I vigili hanno trovato mio figlio con uno zaino di botti | Mio figlio minorenne è stato preso mentre faceva esplodere petardi
+vr_rissa: C'è stata una zuffa fuori dal bar e uno è finito in ospedale con il naso rotto | Eravamo in otto a picchiarci e ora siamo tutti denunciati
+proc_contributo_unificato: Quante marche servono per iscrivere la causa a ruolo? | Oltre al contributo devo mettere la marca da 27 euro?
+ar_notaio_errore: Ho comprato e dopo un mese scopro che la casa era già pignorata: il notaio che cosa ha guardato?
+ar_verbale_invalidita: La commissione medica dice che sono abile al lavoro ma non sto in piedi | L'INPS ha scritto che posso lavorare e io ho tre ernie | Mi hanno dato una percentuale bassissima nonostante la chemioterapia
+ar_maturita_non_superata: Mia figlia non è stata promossa all'ultimo esame delle superiori | Il ragazzo è stato respinto agli orali del diploma | Hanno fermato mio nipote all'esame di quinta superiore
+rc_buca_stradale: Sono scivolato con lo scooter sul gasolio perso da un camion | C'era una chiazza oleosa in curva e la moto è andata giù
+vz_datore_fallito: La fabbrica è in liquidazione giudiziale e mi mancano tre mensilità | Il ristorante dove lavoravo è fallito e nessuno mi paga | Chi mi dà gli stipendi arretrati se l'azienda non esiste più?
+ar_busta_paga_mai_data: Chiedo i cedolini da mesi e il titolare fa finta di niente | Il principale paga ma senza darmi nessun prospetto dello stipendio
+ar_dipendente_rompe: La ragazza che tiene i bambini ha fatto cadere il televisore | La donna delle pulizie mi ha rotto un vaso prezioso
+civ_citazione: Un ufficiale giudiziario mi ha lasciato una causa e non capisco che cosa vogliono | Mi è arrivata una citazione in tribunale da uno che non conosco
+pen_sono_denunciato: La mia ex moglie è andata dai carabinieri contro di me | Una vicina mi ha denunciato per cose che non ho fatto
+pen_truffa_online: Mi scrivono che ho vinto un telefono e devo pagare solo la spedizione | Un messaggio dice che ho vinto un buono e chiede i dati della carta
+ar_animali_testamento: Lascio la casa a mia nipote a patto che tenga il gatto
+vs_lascito_associazione: Vorrei lasciare i risparmi alla chiesa del paese
+ar_motivo_economico: Ho meno commesse e devo ridurre il personale | Il negozio incassa la metà e devo mandare via un commesso
+vw_assegno_inclusione: Sono disoccupata con due bambini e non ho entrate | Non lavora nessuno in casa e abbiamo tre figli piccoli
+vr_danneggiamento: Con il trattore il confinante ha buttato giù la mia recinzione
+ar_testimone_reticente: Ho visto tutto l'incidente ma temo ritorsioni se parlo
+vf_conviventi: Aspettiamo un figlio e non siamo sposati, che diritti ha lei? | Viviamo insieme senza matrimonio e nasce un bambino
+vq_controllo_malattia: Il datore ha mandato un investigatore mentre ero in malattia

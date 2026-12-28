@@ -1,0 +1,180 @@
+# Società di capitali: articoli del codice civile mai citati prima (28/12/2026), testo vigente dopo il d.lgs. 47/2026.
+
+@ ar_utili_spa_quando | impresa e crisi | quando una società può dare i dividendi
++ Si possono distribuire solo utili veri, che risultano da un bilancio approvato. {cc:2433 Non possono essere pagati dividendi sulle azioni, se non per utili realmente conseguiti e risultanti dal bilancio regolarmente approvato}
++ Se il capitale è stato intaccato dalle perdite, prima va ricostituito o ridotto. {cc:2433 non può farsi luogo a ripartizione di utili fino a che il capitale non sia reintegrato o ridotto in misura corrispondente}
++ Il socio in buona fede non deve restituire i dividendi già presi. {cc:2433 non sono ripetibili, se i soci li hanno riscossi in buona fede in base a bilancio regolarmente approvato}
+> Gli amministratori che distribuiscono utili inesistenti rischiano di risponderne di persona.
+? ultimo bilancio approvato; verbale dell'assemblea; perdite degli anni prima
+~ La società può dare i dividendi anche se è in perdita? | Vorremmo distribuire gli utili prima del bilancio | Mi chiedono di ridare i dividendi presi due anni fa | La spa ha pagato dividendi ma i conti erano in rosso | Quando si possono dividere i guadagni della società per azioni? | Ho incassato utili che poi si è scoperto non esistevano | Prima di dare gli utili dobbiamo coprire le perdite? | Il commercialista dice che non si può distribuire nulla quest'anno | Chi decide se distribuire gli utili di una spa? | Abbiamo riserve ma quest'anno siamo in perdita, si può dare qualcosa ai soci?
+
+@ ar_riserva_legale | impresa e crisi | riserva legale della società
++ Ogni anno almeno un ventesimo degli utili va messo da parte, finché la riserva arriva a un quinto del capitale. {cc:2430 una somma corrispondente almeno alla ventesima parte di essi per costituire una riserva, fino a che questa non abbia raggiunto il quinto del capitale sociale}
++ Se poi la riserva diminuisce, va ricostruita. {cc:2430 La riserva deve essere reintegrata a norma del comma precedente se viene diminuita per qualsiasi ragione}
+> La riserva legale non si può dividere fra i soci: serve a proteggere chi ha crediti verso la società.
+? ultimo bilancio; capitale sociale; riserve già accantonate
+~ Quanto dobbiamo accantonare ogni anno di utili? | Che cos'è la riserva legale? | Possiamo dividerci la riserva legale? | Fino a quando dobbiamo mettere da parte il cinque per cento? | Abbiamo usato la riserva per le perdite, va rifatta? | Il bilancio prevede un accantonamento obbligatorio che non capisco | I soci vogliono prendere anche la riserva obbligatoria | La nostra srl deve accantonare una parte degli utili? | Perché non possiamo distribuire tutto il guadagno? | A quanto deve arrivare la riserva rispetto al capitale?
+
+@ ar_spa_in_perdita | impresa e crisi | società per azioni che ha perso molto capitale
++ Se le perdite superano un terzo del capitale, gli amministratori devono convocare subito l'assemblea. {cc:2446 Quando risulta che il capitale è diminuito di oltre un terzo in conseguenza di perdite} {cc:2446 devono senza indugio convocare l'assemblea per gli opportuni provvedimenti}
++ I soci hanno diritto di leggere la relazione nella sede negli otto giorni prima. {cc:2446 durante gli otto giorni che precedono l'assemblea, perché i soci possano prenderne visione}
++ Se il capitale scende sotto il minimo di legge, bisogna ricapitalizzare o trasformare la società. {cc:2447 la riduzione del capitale ed il contemporaneo aumento del medesimo ad una cifra non inferiore al detto minimo, o la trasformazione della società}
+> Chi amministra e tace rischia di pagare di persona i danni. Se i soldi non ci sono, valuta presto gli strumenti contro la crisi.
+? situazione patrimoniale aggiornata; capitale sociale; verbali
+~ La spa ha perso metà del capitale, che cosa dobbiamo fare? | Il collegio sindacale dice che il capitale è sotto un terzo | Il capitale della società per azioni è finito sotto il minimo | Gli amministratori non ci hanno detto che la spa era in grave perdita | Dobbiamo rimettere soldi o chiudere la società per azioni? | Quanto tempo ha il consiglio per convocare i soci dopo le perdite? | Si può trasformare la spa in srl se il capitale non basta? | Sono socio e nessuno ha convocato l'assemblea per le perdite | Bilancio in rosso per tre anni di fila nella nostra spa | Che cosa rischia l'amministratore se nasconde le perdite del capitale?
+
+@ ar_uscire_da_spa | impresa e crisi | uscire da una società per azioni
++ Puoi uscire se non eri d'accordo con decisioni importanti, come il cambio dell'attività o la trasformazione. {cc:2437 i soci che non hanno concorso alle deliberazioni riguardanti} {cc:2437 la modifica della clausola dell'oggetto sociale, quando consente un cambiamento significativo dell'attività della società}
++ Le tue azioni vengono offerte prima agli altri soci, che hanno almeno trenta giorni per comprarle. {cc:2437quater Gli amministratori offrono in opzione le azioni del socio recedente agli altri soci in proporzione al numero delle azioni possedute} {cc:2437quater deve essere concesso un termine non inferiore a trenta giorni dal deposito dell'offerta}
++ Se nessuno le vuole, possono essere vendute ad altri. {cc:2437quater gli amministratori possono collocarle presso terzi}
+> Il termine per dichiarare che vuoi uscire è breve: quindici giorni dall'iscrizione della decisione. Guarda anche lo statuto, che può prevedere altri casi.
+? delibera contestata; statuto; numero di azioni
+~ Ho delle azioni di una società di famiglia e voglio uscire | La spa cambia attività e io non sono d'accordo | Come faccio a farmi liquidare le azioni? | Hanno trasformato la società e io ho votato contro | Nessuno vuole comprare le mie azioni, posso recedere? | Sono piccolo azionista e vorrei riavere i miei soldi | Quanto valgono le mie azioni se lascio la società? | Gli altri soci devono comprarmi le azioni? | La società per azioni non è in borsa e non so a chi vendere | In quanto tempo devo dire che esco dalla spa?
+
+@ ar_vendita_azioni_bloccata | impresa e crisi | statuto che impedisce di vendere le azioni
++ Lo statuto può vietare di vendere le azioni, ma al massimo per cinque anni. {cc:2355bis per un periodo non superiore a cinque anni dalla costituzione della società o dal momento in cui il divieto viene introdotto, vietarne il trasferimento}
++ Se serve il gradimento degli altri, la clausola vale solo se la società o i soci devono comprarle loro, oppure se tu puoi uscire. {cc:2355bis sono inefficaci se non prevedono, a carico della società o degli altri soci, un obbligo di acquisto oppure il diritto di recesso}
+> Leggi lo statuto aggiornato al registro delle imprese prima di firmare con un compratore.
+? statuto aggiornato; proposta di acquisto; risposta della società
+~ Non mi fanno vendere le azioni a un amico | Lo statuto dice che serve il gradimento del consiglio per vendere | Ho trovato un compratore per le azioni ma i soci rifiutano | Per quanto tempo possono vietarmi di cedere le azioni? | Gli altri azionisti hanno la prelazione? | Vorrei cedere le mie azioni a mia figlia e il consiglio dice no | La clausola di gradimento è valida? | Siamo una spa di famiglia e nessuno può vendere a estranei | Il divieto di vendere le azioni dura da otto anni | Posso vendere le azioni se lo statuto lo vieta?
+
+@ ar_aumento_capitale_escluso | impresa e crisi | aumento di capitale e diritto dei vecchi soci
++ Le nuove azioni vanno offerte prima ai soci, in proporzione a quelle che hanno. {cc:2441 devono essere offerte in opzione ai soci in proporzione al numero delle azioni possedute}
++ Hai almeno quattordici giorni per decidere. {cc:2441 deve essere concesso un termine non inferiore a quattordici giorni dalla pubblicazione dell'offerta}
+> Se non partecipi, la tua percentuale scende. Se ti hanno escluso senza una buona ragione, la decisione si può impugnare: fatti dare subito il verbale.
+? verbale dell'aumento; numero di azioni; avviso ricevuto
+~ Hanno aumentato il capitale e la mia quota è scesa | Non mi hanno avvisato dell'aumento di capitale | Ho diritto di comprare le nuove azioni prima degli estranei? | Fanno entrare un nuovo socio con un aumento di capitale | Non ho i soldi per l'aumento, che cosa succede alla mia parte? | Da dieci per cento sono passato al due senza fare niente | Quanto tempo ho per aderire all'aumento di capitale? | Vogliono togliermi il diritto di opzione | Mio zio ha sottoscritto tutto l'aumento e ora comanda lui | L'aumento di capitale serviva solo a schiacciare i soci piccoli
+
+@ ar_spa_unico_socio | impresa e crisi | società per azioni con un solo proprietario
++ Quando tutte le azioni finiscono a una sola persona, il nome va comunicato al registro delle imprese entro trenta giorni. {cc:2362 devono depositare per l'iscrizione del registro delle imprese una dichiarazione} {cc:2362 devono essere depositate entro trenta giorni dall'iscrizione nel libro dei soci}
++ Se gli amministratori non lo fanno, può farlo il socio. {cc:2362 L'unico socio o colui che cessa di essere tale può provvedere alla pubblicità}
++ In quel periodo il capitale va versato tutto, entro novanta giorni. {cc:2342 Se viene meno la pluralità dei soci, i versamenti ancora dovuti devono essere effettuati entro novanta giorni}
+> Senza la comunicazione e i versamenti, l'unico socio rischia di pagare di persona i debiti della società.
+? libro dei soci; data dell'acquisto; versamenti ancora dovuti
+~ Ho comprato tutte le azioni e sono rimasto solo | Sono l'unico azionista, che cosa devo comunicare? | Mio fratello mi ha ceduto le sue azioni e ora la spa è tutta mia | La società per azioni può avere un solo socio? | Rischio con i miei beni se ho il cento per cento della spa? | Entro quando si comunica che c'è un unico azionista? | Il consiglio non ha depositato la dichiarazione di socio unico | Da ieri possiedo l'intera società per azioni | Adesso entra un nuovo socio, va comunicato che non sono più solo? | Devo versare subito il capitale che mancava?
+
+@ ar_nominare_amministratore_vietato | impresa e crisi | chi non può fare l'amministratore di una società
++ Non può amministrare una società chi è interdetto o inabilitato, chi è fallito e chi è stato condannato a una pena che vieta i pubblici uffici o gli incarichi direttivi. {cc:2382 Non può essere nominato amministratore, e se nominato decade dal suo ufficio, l'interdetto, l'inabilitato, il fallito, o chi è stato condannato ad una pena che importa l'interdizione}
++ Prima della nomina la persona deve dichiarare che non ha questi impedimenti. {cc:2383 di una dichiarazione circa l'inesistenza, a suo carico, delle cause di ineleggibilità previste dall'articolo 2382}
+> Se l'impedimento arriva dopo, l'incarico cade da solo: va nominato subito un altro.
+? dichiarazione firmata; certificato penale; visura della società
+~ Mio cognato è fallito, può amministrare la nostra società? | Con una condanna penale posso fare l'amministratore di una spa? | Abbiamo scoperto che l'amministratore era interdetto dai pubblici uffici | Chi non può essere nominato nel consiglio di amministrazione? | Ho avuto una liquidazione giudiziale, posso amministrare di nuovo? | L'amministratore è stato condannato mentre era in carica | Serve una dichiarazione prima di accettare la nomina? | Un inabilitato può amministrare? | Posso mettere mio padre malato come amministratore? | Per bancarotta si perde l'incarico in società?
+
+@ ar_amministratore_mandato_via | impresa e crisi | amministratore tolto prima della scadenza
++ L'amministratore può essere tolto in qualunque momento, ma se non c'è un motivo serio ha diritto ai danni. {cc:2383 salvo il diritto dell'amministratore al risarcimento dei danni, se la revoca avviene senza giusta causa}
++ L'incarico dura al massimo tre esercizi e si può rinnovare. {cc:2383 Gli amministratori non possono essere nominati per un periodo superiore a tre esercizi}
+> Di solito il danno sono i compensi che mancavano fino alla scadenza. Nella srl molto dipende dallo statuto e da come era stato dato l'incarico.
+? delibera di nomina e di revoca; compenso pattuito; motivi scritti
+~ Ero amministratore della società e mi hanno tolto l'incarico | I soci mi hanno revocato senza dire perché | Mi spettano i compensi fino alla fine del mandato? | Vogliamo togliere l'amministratore delegato, rischiamo di pagare? | Sono stato sostituito due anni prima della scadenza | Quanto dura l'incarico di amministratore di una spa? | Hanno votato contro di me e ora non sono più presidente | Basta la perdita di fiducia per mandare via un amministratore? | Posso chiedere i danni alla società che mi ha revocato? | L'assemblea ha cambiato il consiglio da un giorno all'altro
+
+@ ar_amministratore_si_dimette | impresa e crisi | dimettersi da amministratore di società
++ Le dimissioni si comunicano per iscritto al consiglio e al presidente del collegio sindacale. {cc:2385 deve darne comunicazione scritta al consiglio d'amministrazione e al presidente del collegio sindacale}
++ Valgono subito se resta in carica la maggioranza del consiglio; altrimenti da quando entrano i nuovi. {cc:2385 La rinunzia ha effetto immediato, se rimane in carica la maggioranza del consiglio di amministrazione}
++ L'uscita va iscritta nel registro delle imprese entro trenta giorni. {cc:2385 deve essere iscritta entro trenta giorni nel registro delle imprese}
+> Controlla la visura dopo qualche settimana: finché risulti amministratore, banche e Fisco continueranno a cercare te. Manda le dimissioni con la PEC.
+? lettera o PEC di dimissioni; visura camerale; chi resta in carica
+~ Voglio dimettermi da amministratore della srl | Sono amministratore unico e me ne voglio andare | A chi mando le dimissioni da consigliere? | Mi sono dimesso e la società non lo comunica alla Camera di commercio | Dopo le dimissioni rispondo ancora dei debiti? | Nessuno vuole prendere il mio posto di amministratore | Posso lasciare l'incarico da un giorno all'altro? | Le mie dimissioni dal consiglio quando hanno effetto? | Sono anni che non amministro più ma il mio nome è ancora lì
+
+@ ar_compenso_amministratore | impresa e crisi | compenso di chi amministra la società
++ Il compenso si stabilisce al momento della nomina, salvo che lo statuto dica altro. {cc:2389 i compensi sono stabiliti all'atto della nomina dall'organo per essa competente}
++ Può essere anche una parte degli utili o il diritto di comprare azioni a un prezzo fissato. {cc:2389 Essi possono essere costituiti in tutto o in parte da partecipazioni agli utili}
+> Fatti approvare il compenso con un verbale prima di prenderlo: senza delibera la società può chiedertelo indietro e il Fisco non lo accetta come costo.
+? verbale di nomina; statuto; somme già prese
+~ Amministro la società da anni senza prendere un euro | Mio fratello si è dato da solo uno stipendio da amministratore | Il compenso dell'amministratore va deciso dai soci? | Ho diritto a essere pagato se faccio l'amministratore? | Si è aumentato il compenso senza dircelo | La società mi chiede indietro i compensi non deliberati | Posso farmi pagare con una percentuale sugli utili? | Nel verbale di nomina non si parla di soldi | Il Fisco contesta il compenso dell'amministratore
+
+@ ar_amministratore_interesse | impresa e crisi | amministratore che fa affari propri con la società
++ Se l'amministratore ha un interesse suo in un affare, deve dirlo agli altri e a chi controlla. {cc:2391 deve dare notizia agli altri amministratori e all'organo di controllo di ogni interesse che, per conto proprio o di terzi, abbia in una determinata operazione della società}
++ L'amministratore delegato non può decidere da solo quell'affare; se è unico deve dirlo alla prima assemblea. {cc:2391 deve altresì astenersi dal compiere l'operazione, investendo della stessa l'organo collegiale} {cc:2391 deve darne notizia anche alla prima assemblea utile}
+> Cerca i contratti fra la società e le altre ditte dell'amministratore o dei parenti: se il prezzo è fuori mercato, i danni si possono chiedere.
+? contratto sospetto; visure delle ditte coinvolte; verbali
+~ L'amministratore ha affittato alla società un capannone suo | Compra la merce dalla ditta della moglie | Il direttore fa lavorare solo l'impresa di suo figlio | Ha venduto alla società la sua macchina a un prezzo assurdo | L'amministratore ha interessi in un fornitore, doveva dircelo? | Ha firmato un contratto fra la nostra srl e la sua altra società | Si può annullare un affare fatto dall'amministratore con sé stesso? | Il presidente ha votato su un contratto che riguardava lui | Conflitto d'interessi dell'amministratore, che cosa possiamo fare? | Ha preso una consulenza d'oro dal cognato con i soldi della società
+
+@ ar_amministratore_danno_diretto | impresa e crisi | danno subito da un socio o da un creditore per colpa dell'amministratore
++ Se l'amministratore ha danneggiato proprio te, puoi chiedergli i danni in prima persona, che tu sia socio o estraneo. {cc:2395 il diritto al risarcimento del danno spettante al singolo socio o al terzo che sono stati direttamente danneggiati da atti colposi o dolosi degli amministratori}
++ Hai cinque anni da quando l'atto è stato fatto. {cc:2395 entro cinque anni dal compimento dell'atto che ha pregiudicato il socio o il terzo}
+> Deve essere un danno tuo, non solo quello della società. Un esempio è averti fatto investire o consegnare merce mostrando un bilancio falso.
+? bilanci o documenti mostrati; soldi versati; data dei fatti
+~ L'amministratore mi ha convinto a investire con un bilancio truccato | Ho fornito merce a una società già rovinata e lui lo sapeva | Posso fare causa di persona all'amministratore? | Mi ha fatto comprare quote dicendo che i conti andavano bene | Sono un creditore e l'amministratore mi ha mentito sulla situazione | Il danno l'ho avuto io, non la società | Entro quando posso chiedere i danni all'amministratore che mi ha ingannato? | Ha nascosto i debiti e io ho messo i risparmi | La banca mi ha dato fido fidandosi dei suoi conti falsi e ora se la prende con me | L'amministratore ha promesso pagamenti che sapeva impossibili
+
+@ ar_minoranza_causa_amministratori | impresa e crisi | piccoli soci che fanno causa agli amministratori
++ Nella spa anche una minoranza può fare causa agli amministratori: serve almeno un quinto del capitale, o la misura scritta nello statuto. {cc:2393bis può essere esercitata anche dai soci che rappresentino almeno un quinto del capitale sociale o la diversa misura prevista nello statuto}
++ La società deve partecipare alla causa. {cc:2393bis La società deve essere chiamata in giudizio}
++ Se vincete, la società vi rimborsa le spese. {cc:2393bis la società rimborsa agli attori le spese del giudizio}
+> Nella srl è più facile: può agire anche un solo socio.
+? percentuale posseduta; statuto; fatti contestati agli amministratori
+~ Siamo soci di minoranza e l'amministratore sta rovinando la spa | Ho il venti per cento, posso fare causa al consiglio? | La maggioranza protegge gli amministratori e noi piccoli soci perdiamo soldi | Quante azioni servono per agire contro gli amministratori? | Chi paga l'avvocato se noi soci facciamo causa per la società? | Gli azionisti piccoli possono chiedere i danni a chi amministra? | L'assemblea non vuole agire contro il presidente | Con il cinque per cento posso fare qualcosa contro chi gestisce? | Vogliamo unirci fra soci per una causa agli amministratori | I soldi del risarcimento vanno a noi o alla società?
+
+@ ar_convocare_assemblea_minoranza | impresa e crisi | soci che vogliono far convocare l'assemblea
++ Nella spa i soci con almeno il dieci per cento possono chiedere l'assemblea, scrivendo gli argomenti. {cc:2367 e nella domanda sono indicati gli argomenti da trattare} {cc:2367 il decimo del capitale sociale nelle altre}
++ Se gli amministratori rifiutano senza motivo, la fa convocare il tribunale. {cc:2367 ove il rifiuto di provvedere risulti ingiustificato, ordina con decreto la convocazione dell'assemblea}
+> Manda la richiesta con la PEC e aspetta qualche settimana prima di andare in tribunale. Nella srl la soglia è un terzo del capitale.
+? richiesta scritta; percentuale posseduta; risposta degli amministratori
+~ Abbiamo chiesto una riunione dei soci e ci ignorano | Quanti soci servono per far convocare l'assemblea? | Da due anni nella spa non si fa un'assemblea | Posso rivolgermi al giudice per far riunire i soci? | Vogliamo discutere la revoca del presidente e non mettono il punto all'ordine del giorno | Come si chiede la convocazione dell'assemblea? | Il consiglio rimanda sempre l'assemblea | Ho il quindici per cento e voglio un'assemblea | Chi convoca i soci se gli amministratori non lo fanno?
+
+@ ar_delega_assemblea_societa | impresa e crisi | mandare un altro a votare in assemblea della società
++ Puoi farti rappresentare, se lo statuto non lo vieta. {cc:2372 possono farsi rappresentare nell'assemblea salvo che}
++ La delega va scritta, non può avere il nome in bianco e puoi sempre ritirarla. {cc:2372 La rappresentanza deve essere conferita per iscritto} {cc:2372 La delega non può essere rilasciata con il nome del rappresentante in bianco ed è sempre revocabile}
+> Chi hai delegato non può mandare un altro, se non lo hai scritto tu nella delega.
+? statuto; delega firmata; avviso di convocazione
+~ Non posso andare all'assemblea dei soci, mando mio figlio? | Posso delegare il commercialista a votare in società? | La delega per l'assemblea deve essere scritta? | Ho lasciato il nome in bianco sulla delega | Voglio ritirare la delega che ho dato a un socio | Il mio delegato ha mandato un'altra persona a votare | Lo statuto vieta le deleghe, è regolare? | Il presidente non ha accettato la mia delega | Un socio ha votato per me senza che lo avessi autorizzato | Si può partecipare all'assemblea dei soci in videochiamata o con una delega?
+
+@ ar_socio_voto_conflitto | impresa e crisi | socio che vota per il proprio interesse contro la società
++ Se una decisione passa grazie al voto di chi ha un interesse contrario alla società, e può farle danno, si può impugnare. {cc:2373 un interesse in conflitto con quello della società è impugnabile a norma dell'articolo 2377 qualora possa recarle danno}
++ Vale anche nella srl. {cc:2479ter le decisioni assunte con la partecipazione determinante di soci che hanno, per conto proprio o di terzi, un interesse in conflitto con quello della società}
++ Chi amministra non può votare sulla propria responsabilità. {cc:2373 Gli amministratori non possono votare nelle deliberazioni riguardanti la loro responsabilità}
+> Fai mettere a verbale il tuo voto contrario e il motivo: il termine per impugnare è di novanta giorni.
+? verbale; percentuali di voto; prova dell'interesse personale
+~ Il socio di maggioranza ha votato per vendere un immobile a sé stesso | Ha deciso lui con il suo voto un affare che gli conviene | Mio cugino ha votato sul contratto della sua altra ditta | L'amministratore socio può votare per salvare sé stesso? | Il voto di chi ci guadagna di persona è valido? | Con il suo sessanta per cento ha approvato l'affitto della sua casa alla società | Come si annulla una delibera presa in conflitto d'interessi? | La maggioranza vota solo cose che convengono a loro | Il socio fornitore ha votato l'aumento dei suoi prezzi | Può votare chi è interessato all'operazione?
+
+@ ar_sindaco_societa_responsabile | impresa e crisi | responsabilità dei sindaci di una società
++ I sindaci devono controllare con serietà e tenere il segreto; se sbagliano pagano i danni. {cc:2407 I sindaci devono adempiere i loro doveri con la professionalità e la diligenza richieste dalla natura dell'incarico} {cc:2407 devono conservare il segreto sui fatti e sui documenti di cui hanno conoscenza per ragione del loro ufficio}
++ Se non c'è dolo, pagano fino a un multiplo del loro compenso annuo: per esempio quindici volte fino a diecimila euro. {cc:2407 nei limiti di un multiplo del compenso annuo percepito} {cc:2407 per i compensi fino a 10.000 euro, quindici volte il compenso}
++ Si possono togliere solo per un motivo serio e con l'approvazione del tribunale. {cc:2400 I sindaci possono essere revocati solo per giusta causa}
+> Il limite di importo non vale per chi ha agito apposta.
+? verbali dei sindaci; compenso annuo; danno subito
+~ I sindaci non si sono accorti del buco nei conti | Possiamo chiedere i danni al collegio sindacale? | Sono sindaco di una società e rischio di pagare io? | Quanto rischia un sindaco di spa con seimila euro di compenso? | Il sindaco ha raccontato in giro gli affari della società | Vogliamo mandare via un sindaco, si può? | Il collegio sindacale ha firmato bilanci falsi | Il revisore e i sindaci hanno taciuto sulle perdite | Fino a che cifra risponde un sindaco? | Il giudice deve approvare la revoca del sindaco?
+
+@ ar_direttore_generale | impresa e crisi | responsabilità del direttore generale
++ Il direttore generale nominato dall'assemblea o previsto dallo statuto risponde come gli amministratori, per i compiti che ha. {cc:2396 si applicano anche ai direttori generali nominati dall'assemblea o per disposizione dello statuto, in relazione ai compiti loro affidati}
++ Resta comunque un lavoratore, con le regole del suo contratto. {cc:2396 salve le azioni esercitabili in base al rapporto di lavoro con la società}
+> Guarda la nomina: se è solo un titolo sul biglietto da visita, risponde come un normale dirigente.
+? atto di nomina; statuto; contratto di lavoro
+~ Sono direttore generale, rispondo dei danni della società? | Il direttore generale ha fatto perdere milioni all'azienda | Possiamo fare causa al direttore oltre che agli amministratori? | Mi vogliono nominare direttore generale, che rischi ho? | Il direttore ha firmato contratti assurdi, chi paga? | Il direttore generale è come un amministratore? | Hanno licenziato il direttore e ora gli chiedono i danni | Che responsabilità ha chi dirige l'azienda senza essere nel consiglio? | Ho solo eseguito gli ordini del consiglio come direttore | Il direttore generale della spa può essere tolto quando si vuole?
+
+@ ar_liquidatore_poteri | impresa e crisi | che cosa può fare il liquidatore di una società
++ Il liquidatore può fare tutto ciò che serve per chiudere la società, salvo limiti scritti nello statuto o nella nomina. {cc:2489 i liquidatori hanno il potere di compiere tutti gli atti utili per la liquidazione della società}
++ Se i soldi non bastano, può chiedere ai soci solo i versamenti che dovevano ancora fare. {cc:2491 i liquidatori possono chiedere proporzionalmente ai soci i versamenti ancora dovuti}
++ Non può dividere acconti fra i soci se i creditori rischiano di restare senza. {cc:2491 non possono ripartire tra i soci acconti sul risultato della liquidazione, salvo che}
+> Chi viola questa regola paga i creditori con i propri soldi.
+? atto di nomina; elenco dei debiti; beni da vendere
+~ Mi hanno nominato liquidatore, che cosa devo fare? | Il liquidatore vuole altri soldi da noi soci | Può il liquidatore vendere il capannone da solo? | Vorremmo un acconto prima di chiudere la società | Il liquidatore non risponde e la chiusura non va avanti | Quali poteri ha chi liquida una srl? | Il liquidatore può continuare l'attività? | Dopo la messa in liquidazione chi firma i contratti? | Rischio di persona se faccio il liquidatore? | La società è in liquidazione da anni senza bilanci
+
+@ ar_gruppo_societa_madre | impresa e crisi | società capogruppo che danneggia una controllata
++ Chi dirige altre società e lo fa in modo scorretto, nel proprio interesse, paga i soci e i creditori di quelle danneggiate. {cc:2497 sono direttamente responsabili nei confronti dei soci di queste per il pregiudizio arrecato alla redditività ed al valore della partecipazione sociale, nonché nei confronti dei creditori sociali}
++ Risponde anche chi ha partecipato e chi ne ha approfittato sapendolo. {cc:2497 Risponde in solido chi abbia comunque preso parte al fatto lesivo}
++ Non c'è danno se nel complesso la controllata è stata compensata. {cc:2497 Non vi è responsabilità quando il danno risulta mancante alla luce del risultato complessivo dell'attività di direzione e coordinamento}
+> Servono i contratti fra le società del gruppo e i movimenti di denaro fra loro.
+? visure del gruppo; contratti fra le società; bilanci
+~ La capogruppo ha svuotato la nostra società | La società madre prende tutti i guadagni della controllata | Sono creditore di una srl che appartiene a un gruppo grande | La holding ci ha obbligati a vendere sotto costo a un'altra sua ditta | Posso chiedere i soldi alla società che comanda le altre? | Sono socio di minoranza di una controllata rovinata dal gruppo | Il gruppo ha spostato i clienti a un'altra società | La multinazionale ha chiuso la filiale piena di debiti | Chi risponde se la casa madre decide tutto? | Hanno tolto i soldi dalla nostra azienda per salvarne un'altra del gruppo
+
+@ ar_opposizione_fusione | impresa e crisi | creditore che si oppone a una fusione
++ Di regola la fusione si può fare solo sessanta giorni dopo l'iscrizione della decisione, salvo che i creditori siano d'accordo o vengano pagati. {cc:2503 La fusione può essere attuata solo dopo sessanta giorni dall'ultima delle iscrizioni previste dall'articolo 2502-bis}
++ In quel tempo chi era già creditore può opporsi. {cc:2503 anteriori all'iscrizione}
+> Il tempo è poco: controlla la visura della società che ti deve i soldi. Il tribunale può lasciare andare avanti la fusione se viene data una garanzia.
+? credito e data; visura; progetto di fusione
+~ La ditta che mi deve soldi si fonde con un'altra | Posso bloccare la fusione se devo ancora essere pagato? | Il mio debitore sparisce in un'altra società | Quanto tempo ho per oppormi alla fusione? | Dopo la fusione chi mi paga le fatture? | La società cliente viene incorporata e ho paura per il mio credito | Vogliono unire due società e una è piena di debiti | Mi hanno detto che il mio fornitore si è fuso con un concorrente | Un creditore può fermare la nostra fusione? | La fusione serve a non pagare noi fornitori
+
+@ ar_trasformare_societa | impresa e crisi | trasformare una snc o una sas in srl
++ Di regola decide la maggioranza dei soci, contata sulla parte di utili; chi non è d'accordo può uscire. {cc:2500ter è decisa con il consenso della maggioranza dei soci determinata secondo la parte attribuita a ciascuno negli utili} {cc:2500ter al socio che non ha concorso alla decisione spetta il diritto di recesso}
++ Per i debiti di prima i soci restano responsabili, salvo che i creditori accettino. {cc:2500quinquies La trasformazione non libera i soci a responsabilità illimitata dalla responsabilità per le obbligazioni sociali sorte prima}
++ Il creditore avvisato che non dice di no entro sessanta giorni si considera d'accordo. {cc:2500quinquies non lo hanno espressamente negato nel termine di sessanta giorni dal ricevimento della comunicazione}
+> Serve l'atto del notaio con la stima dei beni. Manda la raccomandata a tutti i creditori: è il modo per liberarsi dai vecchi debiti.
+? contratto sociale; elenco dei debiti; stima dei beni
+~ Vorremmo passare da snc a srl | Se trasformiamo la sas in srl non rispondiamo più dei debiti? | Un socio non vuole trasformare la società | Dopo la trasformazione la banca può ancora prendersela con me? | Quanto costa e come si fa a diventare srl? | Abbiamo una snc di famiglia e vogliamo proteggere le case | Serve l'accordo di tutti per cambiare tipo di società? | I vecchi fornitori possono chiedere i soldi a me anche se ora siamo srl? | Si può tornare da srl a società di persone? | Che cosa devo scrivere ai creditori quando trasformo la ditta?
+
+@ ar_srl_compra_sue_quote | impresa e crisi | srl che vuole comprare le proprie quote
++ La srl non può mai comprare le proprie quote, né prenderle in garanzia o prestare soldi a chi le compra. {cc:2474 In nessun caso la società può acquistare o accettare in garanzia partecipazioni proprie, ovvero accordare prestiti o fornire garanzia per il loro acquisto}
++ La spa può farlo, ma solo con gli utili e le riserve disponibili e con il voto dell'assemblea. {cc:2357 se non nei limiti degli utili distribuibili e delle riserve disponibili risultanti dall'ultimo bilancio regolarmente approvato} {cc:2357 L'acquisto deve essere autorizzato dall'assemblea}
+> Se un socio vuole uscire dalla srl, le quote le comprano gli altri soci o un estraneo, oppure si segue la strada del recesso.
+? tipo di società; ultimo bilancio; quota da comprare
+~ La srl può comprare la quota di un socio che esce? | Vorrei che la società rilevasse le mie quote | La società mi presta i soldi per comprare le quote di mio fratello? | Usiamo i soldi dell'azienda per liquidare un socio | La spa può riacquistare le sue azioni? | Un socio vuole vendere e nessuno di noi ha i soldi, compra la srl? | Posso dare le mie quote in garanzia alla stessa società? | Quante azioni proprie può tenere una società per azioni? | Il commercialista dice che la srl non può prendersi le quote, è vero? | L'azienda ha garantito il mutuo di chi l'ha comprata

@@ -1,0 +1,223 @@
+# Vuoti trovati il 28/12/2026 con i banchi e con le norme nuove dell'archivio (lotto 36).
+
+@ ar_maturita_non_superata | scuola | esame di maturità non superato o voto contestato
++ Per superare l'esame servono almeno sessanta punti su cento, sommando prove, colloquio e credito degli anni prima. {dlgs62_2017:18 Il punteggio minimo complessivo per superare l'esame e' di sessanta centesimi} {dlgs62_2017:18 dei punti acquisiti per il credito scolastico}
++ Puoi chiedere alla scuola di vedere e copiare le tue prove corrette e i verbali della commissione. {l241:22 il diritto degli interessati di prendere visione e di estrarre copia di documenti amministrativi}
++ Se c'è un errore nei conti o una regola violata si fa ricorso al TAR entro sessanta giorni; il giudice però non rifà il giudizio dei professori. {cpa:29 si propone nel termine di decadenza di sessanta giorni}
+> Chiedi subito la copia delle prove, con una domanda scritta motivata: i sessanta giorni corrono comunque.
+? data di pubblicazione dei risultati; prove e verbali; credito scolastico
+~ Mia figlia non ha preso il diploma per due punti | All'orale mi hanno dato pochissimo e non ho passato la maturità | Ho finito il liceo con un punteggio più basso di quello che mi spettava | La commissione ha contato male i crediti | Non sono stato ammesso alla maturità | Voglio vedere il mio tema corretto dell'esame finale | Mi hanno fermato all'ultimo anno del tecnico, che cosa faccio? | Il colloquio dell'esame finale non è stato regolare | Come faccio ricorso contro il voto della maturità? | Quanti punti ci vogliono per avere il diploma?
+
+@ ar_casa_popolare_subentro | casa | subentrare nella casa popolare di un parente morto
++ Le regole le scrive ogni Regione: di solito può restare chi viveva stabilmente con l'assegnatario e ha i requisiti di reddito. {cost:117 in riferimento ad ogni materia non espressamente riservata alla legislazione dello Stato}
++ La casa non passa in eredità: serve una domanda all'ente, che deve rispondere con un atto scritto e motivato. {l241:2 hanno il dovere di concluderlo mediante l'adozione di un provvedimento espresso} {l241:3 Ogni provvedimento amministrativo}
++ Prima di dirti di no l'ente deve comunicarti i motivi e darti dieci giorni per rispondere. {l241:10bis comunica tempestivamente agli istanti i motivi che ostano all'accoglimento della domanda}
+> Presenta subito la domanda di subentro con il certificato storico di residenza: chi resta senza titolo rischia lo sgombero.
+? residenza storica; certificato di morte; ISEE della famiglia; contratto di assegnazione
+~ È morta mia nonna e vogliono farmi lasciare l'alloggio popolare | La casa del Comune di mia madre passa a me? | Papà aveva la casa popolare ed è mancato, posso restare io? | Posso subentrare nella casa popolare del nonno? | Vivevo con mia zia nell'alloggio dell'ente e lei è morta | L'assegnatario è deceduto e l'ente mi chiede di uscire | Io e mia madre stavamo insieme nella casa dell'ATER, ora sono solo | Come si fa la domanda di subentro nell'alloggio popolare? | L'ente dice che non risultavo nel nucleo familiare della casa popolare
+
+@ ar_accusato_davanti_a_tutti | danni | accusato di furto davanti ad altre persone
++ Chi ti accusa di un fatto non vero davanti ad altre persone può commettere diffamazione, punita di più se attribuisce un fatto preciso. {cp:595 comunicando con più persone, offende l'altrui reputazione} {cp:595 Se l'offesa consiste nell'attribuzione di un fatto determinato}
++ Puoi chiedere anche i danni, se provi quello che hai subito. {cc:2043 obbliga colui che ha commesso il fatto a risarcire il danno}
+> Segna subito nomi e telefoni di chi era presente e chiedi per iscritto di conservare le riprese delle telecamere. La querela va fatta entro tre mesi.
+? testimoni; riprese del negozio; giorno e ora
+~ Il titolare mi ha dato della ladra davanti ai clienti | In palestra dicono in giro che ho rubato un portafoglio | Hanno suonato gli allarmi e mi hanno trattato da ladro davanti a mio figlio | La vicina ha detto a tutto il palazzo che le ho rubato i gioielli | Vorrei i danni per essere stato accusato ingiustamente alle casse | Mi incolpano davanti agli altri genitori di aver preso dei soldi | Una commessa mi ha urlato che ero una ladra e poi si è scusata | L'allarme ha suonato e mi hanno insultato davanti alla fila | Un condomino racconta a tutti che gli ho preso la bicicletta
+
+@ ar_vigilante_borsa | penale | borsa controllata o cliente trattenuto dalla guardia del negozio
++ La guardia del negozio non può perquisirti: nessuno può controllare una persona addosso senza un ordine del giudice, salvo i casi previsti dalla legge per la polizia. {cost:13 Non è ammessa forma alcuna di detenzione, di ispezione o perquisizione personale}
++ Un privato può fermare qualcuno solo se lo coglie sul fatto in reati gravi, e deve consegnarlo subito alla polizia. {cpp:383 ogni persona è autorizzata a procedere all'arresto in flagranza, quando si tratta di delitti perseguibili di ufficio} {cpp:383 deve senza ritardo consegnare l'arrestato}
+> Puoi rifiutare di aprire la borsa e chiedere che arrivi la polizia. Resta calmo: chi reagisce con la forza dopo un furto rischia un'accusa più grave.
+? nome del negozio; testimoni; durata del fermo
+~ L'addetto alla sicurezza vuole guardare nella mia borsa | Mi hanno chiuso in uno stanzino del centro commerciale per un'ora | Possono controllarmi lo zaino all'uscita del negozio? | La guardia giurata mi ha messo le mani addosso | Sono obbligato ad aprire la borsa alla cassa? | Il vigilante mi ha bloccato all'uscita senza motivo | Mi hanno fatto svuotare le tasche nel supermercato | Il buttafuori mi ha trattenuto con la forza | Quelli del negozio possono perquisirmi? | Hanno trattenuto mia figlia minorenne in un ufficio del negozio
+
+@ ar_badante_notte | lavoro | badante o colf che lavora di notte
++ Chi lavora in casa ha diritto ad almeno otto ore di riposo di fila ogni notte. {l339_1958:8 non meno di 8 ore, consecutive di riposo notturno}
++ Se deve alzarsi e lavorare di notte ha diritto a un riposo in più durante il giorno. {l339_1958:8 In caso di necessarie prestazioni notturne spetta un adeguato riposo compensativo durante il giorno}
++ Il lavoro di notte va pagato più di quello di giorno: quanto, lo dice il contratto collettivo. {cc:2108 il lavoro notturno non compreso in regolari turni periodici deve essere parimenti retribuito con una maggiorazione}
+> Scrivi ogni notte lavorata, con gli orari. Il contratto delle colf e badanti distingue l'assistenza notturna dalla semplice presenza: la paga è diversa.
+? contratto e ore dichiarate; appunti sulle notti; buste paga
+~ La badante di mamma si alza tre volte a notte e chiede più soldi | Assisto un anziano anche di notte e mi pagano solo il giorno | Dormo a casa del signore che curo, mi spetta qualcosa? | La signora che cura papà dice che le notti vanno pagate a parte | Faccio la badante giorno e notte senza riposo | Quanto si paga la presenza notturna di una badante? | La colf dorme da noi ma di notte non lavora, devo pagarla di più? | Mia madre ha bisogno di assistenza la notte, che contratto faccio? | Da mesi veglio un malato tutta la notte per ottocento euro | L'assistente familiare vuole gli arretrati delle notti
+
+@ ar_pagato_due_volte | tributi | multa, tassa o bolletta pagata due volte
++ Chi paga una cosa non dovuta ha diritto a riavere i soldi, con gli interessi dal giorno della domanda. {cc:2033 Chi ha eseguito un pagamento non dovuto ha diritto di ripetere ciò che ha pagato}
++ Per le tasse la domanda di rimborso ha una scadenza: di regola due anni dal pagamento, quando la legge della singola tassa non dà un termine diverso. {dlgs546:21 dopo due anni dal pagamento}
+> Manda all'ente una domanda scritta con le due ricevute. Se non risponde, si può fare ricorso.
+? le due ricevute; avviso o verbale; data dei pagamenti
+~ Io e mio marito abbiamo pagato tutti e due la TARI | La banca ha fatto partire due volte il bonifico della tassa | Mi sono accorto di aver versato l'IMU doppia | Ho pagato il bollo dell'auto e poi l'ha pagato anche il concessionario | Avevo già pagato la cartella e l'ho ripagata | Come chiedo indietro un pagamento fatto due volte al Comune? | L'F24 è partito due volte | Mia madre ha ripagato un bollettino già saldato | Ho trovato la ricevuta di una tassa che avevo pagato due volte
+
+@ ar_contanti_frontiera | dogana | contanti portati all'estero o in aeroporto
++ Chi entra o esce dall'Italia con diecimila euro o più in contanti deve dichiararli alla dogana. {dlgs195_2008:3 trasporta denaro contante di importo pari o superiore a 10.000 euro deve dichiarare tale somma}
++ Se non lo fa, una parte dei soldi oltre la soglia viene sequestrata: la metà, il settanta per cento o tutta, secondo quanto è alta. {dlgs195_2008:6 il denaro contante trasferito o che si tenta di trasferire}
++ In più c'è una sanzione, che parte da novecento euro. {dlgs195_2008:9 con un minimo di 900 euro}
+> La dichiarazione si fa anche in rete prima di partire. Portare soldi propri è lecito: tieni con te una prova di dove vengono.
+? somma trasportata; verbale della dogana; prova dell'origine dei soldi
+~ Posso partire con quindicimila euro in contanti? | Torno al mio Paese e porto i risparmi in banconote | Quanti contanti posso portare in aereo? | Mi hanno fermato alla frontiera con la Svizzera con ventimila euro | Mia madre viaggia con i soldi della vendita della casa | Non sapevo di dover dichiarare il denaro alla dogana | Mi hanno fatto un verbale per i contanti in valigia | Come riprendo i soldi presi dalla dogana? | Rientro dall'estero con denaro contante, che cosa devo fare?
+
+@ ar_cambiare_medico | salute | cambiare il medico di famiglia o il pediatra
++ Hai diritto di scegliere il medico, fra quelli della tua zona che hanno posto. {l833:19 il diritto alla libera scelta del medico e del luogo di cura nei limiti oggettivi dell'organizzazione dei servizi sanitari}
++ Puoi cambiarlo in ogni momento, senza spiegare perché. Il medico che non vuole più seguirti deve invece dire il motivo. {l833:25 Il rapporto fiduciario puo' cessare in ogni momento a richiesta dell'assistito o del medico; in quest'ultimo caso la richiesta deve essere motivata}
+> Il cambio si fa allo sportello dell'azienda sanitaria o in rete, con tessera sanitaria e documento; poi chiedi al vecchio medico la tua scheda.
+? tessera sanitaria; residenza o domicilio; medico scelto
+~ Non mi trovo bene con il mio dottore, posso averne un altro? | Il medico mi ha tolto dalla sua lista | Mi sono trasferito, come scelgo il nuovo dottore? | Il mio medico è andato in pensione e non ne trovo uno | Voglio cambiare pediatra a mio figlio | La dottoressa ha troppi pazienti e non mi prende | Vivo in un'altra città per lavoro, posso avere lì il medico? | Il dottore può rifiutarmi come paziente? | Devo spiegare perché cambio medico curante? | Come si fa a scegliere il medico della mutua?
+
+@ ar_presa_auto_elettrica | condominio | presa o colonnina per l'auto elettrica in condominio
++ Il condominio decide a maggioranza sulle colonnine comuni. {dl83_2012:17quinquies sono approvate dall'assemblea di condominio, in prima o in seconda convocazione, con le maggioranze previste dall'articolo 1136}
++ Se dice di no, o non risponde entro tre mesi dalla richiesta scritta, puoi installarla a spese tue. {dl83_2012:17quinquies non assuma entro tre mesi dalla richiesta fatta per iscritto} {dl83_2012:17quinquies puo' installare, a proprie spese, i dispositivi}
+> Manda all'amministratore una richiesta scritta con il progetto di un elettricista abilitato: da lì partono i tre mesi. Dopo i lavori fatti dare il certificato dell'impianto.
+? richiesta all'amministratore con la data; progetto; posto auto di proprietà o comune
+~ Posso installare la colonnina per l'auto elettrica nel garage comune? | un vicino ha messo la wallbox senza chiedere | Vorrei mettere la ricarica della macchina nel mio garage | L'assemblea non vuole la colonnina nel cortile | L'amministratore dice che per la wallbox serve il permesso di tutti | Ho comprato un'auto elettrica e non so dove caricarla nel palazzo | I vicini hanno paura che la ricarica prenda fuoco | Posso tirare un cavo dal mio contatore al posto auto? | Il condominio non risponde sulla mia richiesta di ricarica | Chi paga la colonnina se la usiamo in tre? | Possono vietarmi di caricare la macchina in garage? | Voglio installare un punto di ricarica nel box interrato
+
+@ ar_autobus_saltato | trasporti | autobus o metro che non passa o arriva molto tardi
++ Se in città il mezzo parte con oltre mezz'ora di ritardo o la corsa salta, hai diritto al rimborso del biglietto, salvo sciopero, calamità o altri casi di legge. {dl50_2017:48 i passeggeri hanno comunque diritto al rimborso del prezzo del biglietto da parte del vettore}
++ Con l'abbonamento ti spetta la quota di un giorno. {dl50_2017:48 Per i titolari di abbonamento, il pagamento e' pari alla quota giornaliera del costo completo dell'abbonamento}
++ Il rimborso è in denaro, se non accetti altro. {dl50_2017:48 Il rimborso e' corrisposto in denaro}
+> Fotografa la palina o l'app con l'orario e fai il reclamo all'azienda. Per danni più grandi, come una visita persa, servono le prove.
+? biglietto o abbonamento; foto dell'orario; reclamo
+~ L'autobus non è passato e sono arrivato tardi al lavoro | La metro era ferma e ho perso l'esame | Ho l'abbonamento e le corse saltano tutti i giorni | Il tram non arriva mai, mi rimborsano? | Ho aspettato cinquanta minuti alla fermata | Il pullman per l'aeroporto non si è presentato | Hanno soppresso la corsa senza avvisare | Per colpa del bus ho preso un taxi, chi mi ridà i soldi? | L'azienda dei trasporti non risponde al reclamo | La corriera della scuola salta e mio figlio resta a terra
+
+@ ar_delega_ritiro | contratti | delega per ritirare o firmare al posto di un altro
++ Puoi incaricare un altro di agire per te: basta che risulti dalla tua volontà. {cc:1387 Il potere di rappresentanza è conferito dalla legge ovvero dall'interessato}
++ Chi riceve la delega può chiederne la prova e una copia firmata. {cc:1393 può sempre esigere che questi giustifichi i suoi poteri}
++ Per gli atti che chiedono una forma speciale, come vendere una casa, anche la procura deve avere quella forma. {cc:1392 non ha effetto se non è conferita con le forme prescritte per il contratto che il rappresentante deve concludere}
+> Scrivi chi delega, chi è delegato, per quale cosa e la data; firma e allega copia dei due documenti. Alcuni uffici vogliono il loro modulo.
+? documenti dei due; oggetto della delega; ufficio a cui serve
+~ Mia moglie può ritirare la raccomandata al posto mio? | Come scrivo una delega per la posta? | Devo mandare mio fratello a prendere i referti | Non posso muovermi, chi può firmare per me? | Serve il notaio per delegare una persona a ritirare un documento? | L'ufficio non accetta la delega che ho scritto a mano | Mando mia figlia al Comune con una delega | Posso far ritirare il pacco da un vicino? | Vivo all'estero e mia sorella deve vendere la mia macchina | Che cosa scrivo in una delega per prendere i figli a scuola?
+
+@ ar_curriculum_bugie | lavoro | bugie nel curriculum o titolo di studio inventato
++ Se il datore ti ha assunto solo perché ingannato, può far annullare il contratto. {cc:1439 quando i raggiri usati da uno dei contraenti sono stati tali che, senza di essi, l'altra parte non avrebbe contrattato}
++ Se la bugia tradisce la fiducia può licenziare senza preavviso. {cc:2119 una causa che non consenta la prosecuzione, anche provvisoria, del rapporto}
++ Nelle domande a un ente pubblico dichiarare il falso è un reato e fa perdere il posto ottenuto. {dpr445_2000:76 Chiunque rilascia dichiarazioni mendaci} {dpr445_2000:75 decade dai benefici}
+> Il lavoro già fatto va comunque pagato. Prima di firmare una lettera di dimissioni falla leggere a un avvocato o al sindacato.
+? curriculum inviato; lettera di assunzione; contestazione ricevuta
+~ Ho scritto una laurea che non ho e mi hanno assunto | Ho scoperto che un mio impiegato ha inventato le esperienze | Nel concorso ho dichiarato un titolo che non possiedo | Ho gonfiato il curriculum, che cosa rischio? | L'azienda ha verificato e il diploma non risulta | Il candidato ha mentito sulle lingue che parla | Una dipendente ha presentato un attestato falso | Possono mandarmi via per una bugia al colloquio? | Ho detto di aver lavorato in una ditta che non esiste | Dopo tre anni hanno scoperto che non ero laureato
+
+@ ar_dipendente_denigra | lavoro | dipendente che parla male dell'azienda o ne svela i segreti
++ Il lavoratore può criticare, ma non può passare notizie riservate né fare concorrenza al datore. {cc:2105 né divulgare notizie attinenti all'organizzazione e ai metodi di produzione dell'impresa} {l300:1 di manifestare liberamente il proprio pensiero}
++ Chi viola questi doveri rischia una sanzione adatta alla gravità del fatto. {cc:2106 può dar luogo all'applicazione di sanzioni disciplinari, secondo la gravità dell'infrazione}
++ Prima della sanzione il datore deve contestare il fatto e ascoltare la difesa. {l300:7 senza avergli preventivamente contestato l'addebito e senza averlo sentito a sua difesa}
+> Raccogli messaggi e testimoni e contesta entro pochi giorni. Se la critica è vera, sobria e riguarda il lavoro, la sanzione può essere annullata.
+? messaggi o testimoni; codice disciplinare; contratto
+~ Un commesso parla male del negozio con i clienti | La mia impiegata racconta in giro gli affari della ditta | Un operaio dice a tutti che siamo degli sfruttatori | Un dipendente ha passato il listino a un concorrente | Ho criticato il titolare con i colleghi e mi ha richiamato | Il cameriere sconsiglia i piatti ai clienti per dispetto | La segretaria svela i dati dei nostri fornitori | Posso punire chi scredita l'azienda? | Il magazziniere manda le foto dei prodotti nuovi a un'altra ditta | Un mio collaboratore insulta l'azienda nelle chat
+
+@ ar_sospensiva_respinta | amministrativo | sospensiva respinta dal TAR
++ Contro l'ordinanza che nega la sospensiva si fa appello al Consiglio di Stato: trenta giorni da quando viene notificata, sessanta dalla pubblicazione. {cpa:62 trenta giorni dalla notificazione dell'ordinanza, ovvero di sessanta giorni dalla sua pubblicazione}
++ La causa davanti al TAR va comunque avanti, ma l'udienza va chiesta: l'istanza si presenta entro un anno dal deposito del ricorso. {cpa:71 da presentare entro il termine massimo di un anno dal deposito del ricorso}
++ Se cambiano i fatti si può chiedere di nuovo la sospensiva allo stesso TAR. {cpa:58 se si verificano mutamenti nelle circostanze}
+> Leggi bene perché è stata respinta: per mancanza di urgenza o perché il ricorso sembra debole. Le strade sono diverse.
+? ordinanza e data di notifica; ricorso; fatti nuovi
+~ Il TAR non ha sospeso l'ordinanza di demolizione | Ci hanno negato la sospensiva, è finita? | Il tribunale amministrativo ha detto no all'urgenza | Quanto tempo ho contro l'ordinanza cautelare del TAR? | Hanno rigettato la richiesta di sospendere il bando | Posso andare al Consiglio di Stato dopo il no della sospensiva? | La cautelare è stata respinta e il Comune vuole procedere | Il giudice amministrativo dice che non c'è pericolo | Si può ripresentare la domanda di sospensione al TAR? | Mi hanno condannato alle spese della fase cautelare
+
+@ ar_miei_dati_a_un_altro | privacy | i miei dati o documenti finiti a un'altra persona
++ Chi ha sbagliato deve dirtelo subito, se per te il rischio è alto: per esempio se sono dati di salute o bancari. {gdpr:34 comunica la violazione all'interessato senza ingiustificato ritardo}
++ Deve anche avvisare il Garante entro settantadue ore, se c'è un rischio per le persone. {gdpr:33 entro 72 ore dal momento in cui ne è venuto a conoscenza}
++ Se hai avuto un danno puoi chiederne il risarcimento. {gdpr:82 ha il diritto di ottenere il risarcimento del danno}
+> Scrivi a chi ha sbagliato chiedendo quali dati, a chi e quando; se non risponde entro un mese fai reclamo al Garante, che è gratuito. Il solo fastidio di regola non basta: il danno va provato.
+? messaggio o lettera arrivata a un altro; risposta dell'azienda; danni subiti
+~ La clinica ha dato il mio referto a uno sconosciuto | Il commercialista ha spedito la mia dichiarazione a un altro cliente | La banca ha mandato il mio estratto conto a un vicino | L'assicurazione ha girato i miei documenti a terzi | Sul sito del gestore altri vedevano i miei dati | Il farmacista ha dato la mia ricetta a un'altra persona | La scuola ha inviato la pagella di mia figlia a tutti i genitori | Hanno mandato la mia busta paga a un collega | L'avvocato di prima ha spedito le mie carte alla persona sbagliata | Mi avvisano che i miei dati sono stati rubati a un negozio in rete
+
+@ ar_cane_in_canile | animali | cane smarrito finito in canile
++ Il cane con il microchip va restituito al proprietario. {l281_1991:2 I cani vaganti catturati, regolarmente tatuati, sono restituiti al proprietario o al detentore}
++ Se nessuno lo reclama entro sessanta giorni può essere dato in adozione. {l281_1991:2 se non reclamati entro il termine di sessanta giorni possono essere ceduti a privati}
++ In canile non può essere soppresso, salvo malattie gravi o pericolosità accertata. {l281_1991:2 non possono essere soppressi}
+> Denuncia subito lo smarrimento all'anagrafe canina, al Comune e alla ASL. Di solito si pagano le spese di cattura e mantenimento.
+? numero del microchip; denuncia di smarrimento; documento
+~ Il mio cane è scappato e l'hanno portato al canile | Il canile vuole trecento euro per ridarmi il cane | Hanno dato in adozione il mio cane mentre lo cercavo | L'accalappiacani ha preso il mio setter | Ho ritrovato il cane in un rifugio ma non me lo ridanno | Non avevo messo il microchip e adesso non mi credono | Quanto tempo ho per riprendere il cane dal canile? | Il gatto è finito al gattile comunale | Ho visto la foto del mio cane sul sito di un canile | Possono sopprimere un cane al canile?
+
+@ ar_luogo_preghiera | amministrativo | aprire un luogo di culto o di preghiera in un locale
++ Tutti possono praticare la propria religione, anche insieme e in pubblico. {cost:19 Tutti hanno diritto di professare liberamente la propria fede religiosa in qualsiasi forma, individuale o associata}
++ Usare un negozio o un magazzino in modo diverso può però richiedere un permesso del Comune per il cambio d'uso. {dpr380:23ter costituisce mutamento rilevante della destinazione d'uso ogni forma di utilizzo dell'immobile}
++ Contro un divieto si fa ricorso al TAR entro sessanta giorni. {cpa:29 si propone nel termine di decadenza di sessanta giorni}
+> Prima di firmare l'affitto controlla il piano del Comune e la legge della Regione sui luoghi di culto; servono uscite di sicurezza e bagni a norma.
+? visura e destinazione del locale; contratto di affitto; lettere del Comune
+~ Il Comune ci vieta di pregare nel nostro magazzino | Vogliamo aprire una sala di preghiera in un ex negozio | La nostra associazione usa un garage per le funzioni religiose | Hanno chiuso la moschea del quartiere | Possiamo riunirci a pregare in un appartamento? | Il sindaco dice che il locale non può essere usato come chiesa | Serve un permesso per aprire una chiesa evangelica? | I vicini protestano per il centro di preghiera sotto casa | Abbiamo affittato un capannone per il culto e ci hanno multato | Che regole ci sono per aprire un tempio?
+
+@ ar_visto_conformita | tributi | visto di conformità sulla dichiarazione
++ È la firma con cui un professionista abilitato o un CAF conferma che i dati della dichiarazione corrispondono ai documenti. {dlgs241_1997:35 rilascia, su richiesta del contribuente, un visto di conformita' dei dati delle dichiarazioni unificate alla relativa documentazione}
++ Lo possono mettere anche i professionisti abilitati a inviare le dichiarazioni, se lo chiedi. {dlgs241_1997:35 rilasciano, su richiesta dei contribuenti, il visto di conformita'}
+> Serve per esempio per usare in compensazione crediti alti e per cedere alcuni bonus. Se il visto è sbagliato chi l'ha messo può dover pagare la sanzione: controlla che sia assicurato.
+? dichiarazione; documenti di spesa; polizza del professionista
+~ Il commercialista dice che per il credito serve il visto | Che cos'è il visto di conformità? | Il CAF ha messo il visto sbagliato sul mio 730 | Chi risponde se il visto era falso? | Devo pagare a parte il visto sulla dichiarazione IVA? | L'Agenzia contesta un bonus con il visto del professionista | Posso compensare senza far controllare la dichiarazione? | Il mio consulente non è abilitato a mettere il visto | Quando è obbligatorio il visto per i crediti? | Il visto pesante e quello leggero sono la stessa cosa?
+
+@ ar_registratore_cassa | tributi | registratore di cassa telematico per negozi e artigiani
++ Chi vende al pubblico deve registrare gli incassi in modo elettronico e mandarli ogni giorno all'Agenzia delle Entrate. {dlgs127_2015:2 memorizzano elettronicamente e trasmettono telematicamente all'Agenzia delle entrate i dati relativi ai corrispettivi giornalieri}
++ Alcune attività sono esonerate con un decreto. {dlgs127_2015:2 possono essere previsti specifici esoneri dagli adempimenti}
+> Se l'apparecchio si guasta chiama subito il tecnico e segna gli incassi su un registro. Chi incassa poco può usare la procedura gratuita sul sito dell'Agenzia.
+? tipo di attività; data del guasto; registro degli incassi
+~ Si è rotta la cassa del negozio, come faccio gli scontrini? | Apro una bancarella, devo avere la cassa telematica? | Ho dimenticato di inviare gli incassi di ieri | Il registratore non trasmette da una settimana | Faccio pochi incassi, posso evitare di comprare la cassa? | L'Agenzia dice che mancano i miei corrispettivi | Sono parrucchiera, serve il registratore telematico? | Che sanzione c'è se non mando gli incassi? | Il collegamento fra POS e cassa è obbligatorio? | Posso fare lo scontrino dal telefono?
+
+@ ar_ricongiunzione_contributi | previdenza | ricongiunzione dei contributi in una sola cassa
++ Puoi chiedere di spostare tutti i contributi in un'unica gestione per avere una sola pensione. {l29_1979:1 di chiedere, in qualsiasi momento, la ricongiunzione di tutti i periodi di contribuzione obbligatoria, volontaria e figurativa}
++ Di solito si paga: chi la chiede versa la metà del costo calcolato dall'ente. {l29_1979:2 pone a carico del richiedente il cinquanta per cento della somma}
++ Vale anche per i professionisti iscritti a una cassa, come avvocati o ingegneri. {l45_1990:1 al libero professionista che sia stato iscritto a forme obbligatorie di previdenza per lavoratori dipendenti}
+> Prima di pagare fai calcolare il cumulo, che è gratuito: ogni ente paga la sua parte. La ricongiunzione conviene solo in certi casi.
+? estratti dei contributi di ogni cassa; preventivo dell'INPS; età e anni versati
+~ Ho contributi all'INPS e alla cassa forense | Prima ero dipendente e adesso ho la partita IVA, posso unire tutto? | Conviene la ricongiunzione o il cumulo? | L'INPS mi chiede quarantamila euro per la ricongiunzione | Ho lavorato in banca e poi nello Stato, come metto insieme gli anni? | Ho cinque anni nella cassa degli ingegneri che rischio di perdere | Quanto costa riunire i contributi? | I miei anni da artigiano contano con quelli da operaio? | Ho versato in tre gestioni diverse | Posso portare all'INPS i contributi della cassa dei geometri?
+
+@ ar_riscatto_laurea | previdenza | riscatto degli anni di università
++ Puoi far contare per la pensione gli anni del corso di laurea, tutti o in parte, se hai preso il titolo e in quegli anni non versavi già contributi. {dlgs184_1997:2 Sono riscattabili, in tutto o in parte, a domanda dell'assicurato} {dlgs184_1997:2 i periodi corrispondenti alla durata dei corsi legali di studio universitario}
++ Contano solo gli anni previsti dal corso: quelli fuori corso no. {dlgs184_1997:2 alla durata dei corsi legali di studio universitario a seguito dei quali siano stati conseguiti i diplomi}
+> Si paga una somma, che di regola si può scaricare dalle tasse. Prima di firmare chiedi all'INPS due conti: quanto costa e di quanto anticipa o aumenta la pensione.
+? titolo di studio e anni del corso; estratto contributivo; stipendio attuale
+~ Conviene riscattare la laurea? | Voglio recuperare gli anni di studio per andare in pensione prima | Quanto costa far valere gli anni di università per la pensione? | Ho trentacinque anni e una laurea, posso recuperare quei cinque anni? | Gli anni fuori corso si possono riscattare? | Ho studiato e lavorato insieme, posso riscattare lo stesso? | Ho riscattato la laurea e mi sono pentito | Il riscatto agevolato vale anche per me? | Posso riscattare solo due anni di studi? | Il dottorato si riscatta per la pensione?
+
+@ ar_cambiare_gestore_luce | consumatori | cambiare il fornitore di luce o gas
++ Puoi scegliere liberamente chi ti vende l'energia. {dlgs210_2021:5 hanno il diritto di acquistare energia elettrica dal produttore o dal fornitore di loro scelta}
++ Il cambio deve avvenire entro tre settimane dalla richiesta, senza costi che ti ostacolino. {dlgs210_2021:7 entro un termine massimo di tre settimane dalla data di ricevimento della richiesta}
++ Se hai firmato per telefono, in rete o in casa, puoi ripensarci entro quattordici giorni. {dlgs206:52 un periodo di quattordici giorni per recedere}
+> Il vecchio fornitore lo avvisa quello nuovo: non serve la disdetta. Confronta le offerte sul portale pubblico e guarda il prezzo fisso, quanto dura e che cosa succede dopo.
+? ultima bolletta con il codice POD o PDR; offerta nuova; data della richiesta
+~ Voglio passare a un'altra compagnia della luce | Il mercato libero è obbligatorio? | Il nuovo fornitore del gas non mi ha ancora attivato | Mi chiedono una penale per cambiare gestore dell'energia | Il vecchio gestore continua a mandarmi bollette della luce | Se cambio fornitore resto senza corrente? | Devo dare la disdetta alla vecchia società del gas? | L'offerta della luce è finita e il prezzo è raddoppiato | Come faccio a intestarmi la luce nella casa nuova? | Sono anziana, posso tornare al mercato tutelato?
+
+@ ar_conciliazione_telefono | consumatori | conciliazione obbligatoria con la compagnia telefonica
++ Prima di fare causa a una compagnia telefonica, internet o TV a pagamento devi tentare un accordo gratuito: senza, la causa non può andare avanti. {l249_1997:1 non puo' proporsi ricorso in sede giurisdizionale fino a che non sia stato esperito un tentativo obbligatorio di conciliazione}
++ Mentre dura il tentativo i termini per la causa si fermano. {l249_1997:1 i termini per agire in sede giurisdizionale sono sospesi fino alla scadenza del termine}
+> Prima fai reclamo scritto; dopo quarantacinque giorni senza risposta buona presenti la domanda in rete al Corecom della tua Regione, sul portale ConciliaWeb.
+? reclamo e risposta; bollette; numero di contratto
+~ Come faccio la domanda al Corecom? | La compagnia del telefono non mi rimborsa i mesi senza linea | Devo per forza fare la conciliazione con il gestore del cellulare? | Il call center chiude i miei reclami senza risolvere | Che cos'è ConciliaWeb? | Il gestore non si è presentato alla conciliazione | Ho perso il mio numero di telefono nel passaggio | Quanto dura la conciliazione con l'operatore telefonico?
+
+@ ar_cure_palliative | salute | cure contro il dolore per un malato grave
++ Il malato ha diritto alle cure contro il dolore e a quelle di accompagnamento, anche a casa o in un hospice. {l38_2010:1 tutela il diritto del cittadino ad accedere alle cure palliative e alla terapia del dolore}
++ Chi lo cura deve fare un programma per il malato e per la famiglia. {l38_2010:1 assicurano un programma di cura individuale per il malato e per la sua famiglia}
++ In ospedale il dolore va misurato e scritto nella cartella clinica. {l38_2010:7 devono essere riportati le caratteristiche del dolore rilevato}
+> Le chiede il medico di famiglia o il reparto alla rete delle cure palliative dell'azienda sanitaria. Se non rispondono, scrivi alla direzione sanitaria.
+? diagnosi e terapia; richiesta del medico; risposta della ASL
+~ Mio padre ha un tumore e soffre tanto, a che cosa ha diritto? | L'ospedale ha dimesso mamma senza darle niente per il dolore | Come si entra in un hospice? | Vorremmo curare il nonno a casa negli ultimi mesi | Il medico non vuole prescrivere la morfina | La ASL non manda gli infermieri per la terapia del dolore | Quanto costa l'hospice? | Mio marito è malato terminale e lo lasciano soffrire | Chi attiva le cure palliative a domicilio? | In reparto non ascoltano il dolore di mia sorella
+
+@ ar_militare_vicino_familiare | militari | trasferimento di un militare per assistere un familiare
++ Anche i militari possono chiedere la sede più vicina al familiare disabile grave che assistono. {com:981 articolo 33, comma 5, della legge 5 febbraio 1992, n. 104} {l104:33 ha diritto a scegliere, ove possibile, la sede di lavoro più vicina al domicilio della persona da assistere}
++ Il diritto vale solo se in quella sede c'è un posto libero per il tuo ruolo e il tuo grado. {com:981 delle posizioni organiche previste per il ruolo e il grado, vacanti nella sede di richiesta destinazione}
++ Contro il rifiuto si va al TAR entro sessanta giorni. {cpa:29 si propone nel termine di decadenza di sessanta giorni}
+> Allega il verbale della commissione medica con la gravità e spiega perché gli altri parenti non possono assistere.
+? verbale della legge 104; stato di famiglia; diniego con la data
+~ Sono un maresciallo e mia madre è disabile, posso avvicinarmi? | Faccio il carabiniere e chiedo il trasferimento per la 104 | L'esercito mi nega l'avvicinamento a casa | Mio marito è in Marina e nostro figlio è disabile grave | Sono in Aeronautica, vogliono mandarmi in missione ma assisto mio padre | Il comando dice che non c'è posto nella sede vicino a casa | Mi trasferiscono a mille chilometri dal mio familiare malato | Un militare ha diritto a stare vicino a un genitore invalido? | Hanno respinto la mia domanda di trasferimento per assistenza | Da volontario dell'esercito posso usare la legge 104?
+
+@ ar_militare_disciplina | militari | sanzione disciplinare a un militare o carabiniere
++ Nessuna punizione è valida senza una contestazione scritta e senza ascoltare le tue spiegazioni. {com:1370 Nessuna sanzione disciplinare può essere inflitta senza contestazione degli addebiti}
++ Nel procedimento sei assistito da un difensore, che scegli fra i militari in servizio. {com:1370 è assistito da un difensore da lui scelto fra militari in servizio}
++ Contro la sanzione definitiva si va al TAR entro sessanta giorni. {cpa:29 si propone nel termine di decadenza di sessanta giorni}
+> Rispondi per iscritto entro il termine indicato nella contestazione. Per le punizioni di corpo prima del TAR serve di regola il ricorso al superiore.
+? contestazione e data; giustificazioni; provvedimento finale
+~ Il comandante mi ha dato la consegna di rigore | Sono un finanziere e mi hanno aperto un procedimento disciplinare | Rischio la rimozione dal grado | Mi contestano di aver lasciato il posto di servizio | Ho preso un rimprovero scritto in caserma | Un carabiniere può farsi difendere da un avvocato? | Mi puniscono per una frase detta fuori servizio | Vogliono sospendermi dal servizio per un processo penale | Come faccio ricorso contro una punizione militare? | Mio figlio soldato è stato punito ingiustamente
+
+@ ar_giornalista_fonti | informazione | giornalista a cui chiedono la fonte
++ Il giornalista deve tenere segreto il nome di chi gli ha dato una notizia in confidenza. {l69_1963:2 sono tenuti a rispettare il segreto professionale sulla fonte delle notizie}
++ Il giornalista professionista può rifiutarsi di fare quel nome al giudice. {cpp:200 si applicano ai giornalisti professionisti iscritti nell'albo professionale}
++ Il giudice può ordinargli di dirlo solo se la notizia è indispensabile per provare il reato e non c'è altro modo di verificarla. {cpp:200 il giudice ordina al giornalista di indicare la fonte delle sue informazioni}
+> Se arriva una perquisizione o un sequestro del telefono chiama subito l'avvocato e fai scrivere nel verbale che opponi il segreto.
+? tesserino e albo; invito o decreto ricevuto; articolo
+~ La procura vuole sapere chi mi ha passato i documenti | Sono un cronista e mi chiedono il nome dell'informatore | Mi hanno sequestrato il computer per scoprire una fonte | Sono pubblicista, posso tenere segreta la fonte? | Un giornalista può rifiutarsi di rispondere al giudice? | Mi hanno convocato per un articolo con notizie riservate | Che cosa rischio se non dico chi mi ha dato la notizia? | Scrivo su un blog, vale il segreto sulle fonti? | Il direttore mi obbliga a rivelare chi mi ha parlato | La polizia vuole vedere le chat con le mie fonti
+
+@ ar_contributi_partita_chiusa | previdenza | contributi INPS chiesti dopo aver chiuso l'attività
++ I contributi si pagano fino a quando l'attività esiste: quelli vecchi si prescrivono in cinque anni, se nel frattempo l'INPS non ha scritto. {l335:3 cinque anni per tutte le altre contribuzioni di previdenza e di assistenza sociale obbligatoria}
++ Contro la cartella o l'avviso dell'INPS si fa causa al giudice del lavoro entro quaranta giorni. {dlgs46:24 entro il termine di quaranta giorni dalla notifica della cartella di pagamento}
+> Verifica la data di cancellazione dalla Camera di commercio e alla gestione artigiani o commercianti: se manca, chiedi subito all'INPS di cancellarti dalla data vera, con le prove.
+? visura con la data di chiusura; avviso dell'INPS; ultimi versamenti
+~ Ho chiuso il negozio nel 2021 e l'INPS vuole ancora soldi | Mi chiedono i contributi da artigiano ma non lavoro più | Avevo chiuso la partita IVA ma non mi ero cancellato dall'INPS | Mi è arrivato un avviso per contributi di quando avevo la ditta | L'INPS mi considera ancora commerciante | Ho cessato l'attività e continuano ad arrivare le rate fisse | Quanto indietro può andare l'INPS con un ex artigiano? | Mia moglie risulta coadiuvante di un'attività che non esiste più
+
+@ ar_addebito_sbagliato_carta | banca | negozio, albergo o noleggio che addebita sulla carta più del dovuto
++ Se quando hai dato la carta non sapevi la cifra, e ti hanno preso molto più di quanto potevi aspettarti, puoi chiedere il rimborso alla banca. {dlgs11:13 l'autorizzazione non specificava l'importo dell'operazione di pagamento} {dlgs11:13 supera quello che il pagatore avrebbe potuto ragionevolmente aspettarsi}
++ Hai otto settimane dall'addebito, e la banca deve rispondere entro dieci giorni lavorativi. {dlgs11:14 entro otto settimane dalla data in cui i fondi sono stati addebitati} {dlgs11:14 entro dieci giornate operative dalla ricezione della richiesta}
++ Al negozio o all'albergo puoi chiedere indietro quello che non dovevi. {cc:2033 Chi ha eseguito un pagamento non dovuto ha diritto di ripetere ciò che ha pagato}
+> Contesta per iscritto sia all'esercente sia alla banca, con la conferma di prenotazione e l'estratto conto.
+? estratto conto della carta; conferma di prenotazione o contratto; reclamo
+~ L'hotel mi ha preso dalla carta una notte in più | L'autonoleggio mi ha scalato quattrocento euro per un graffio che non ho fatto | Il ristorante ha battuto due volte lo stesso conto | Mi hanno addebitato una penale che non conoscevo | Ho annullato la prenotazione in tempo e mi hanno preso i soldi lo stesso | Il sito continua a scalarmi soldi dalla carta | Il distributore mi ha bloccato cento euro sulla carta | Sulla carta trovo un importo più alto di quello pattuito | L'albergo mi fa pagare il frigobar che non ho toccato

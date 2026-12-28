@@ -1,0 +1,123 @@
+# Licenze e regole di pubblica sicurezza (28/12/2026)
+
+@ ar_festa_pubblica_organizzare | impresa | organizzare una festa, un concerto o uno spettacolo aperto a tutti
++ Fino a duecento persone, e se finisce entro mezzanotte, basta una segnalazione allo sportello del Comune. {tulps:68 Per eventi fino ad un massimo di 200 partecipanti} {tulps:68 la licenza è sostituita dalla segnalazione certificata di inizio attività}
++ Oltre quel numero o quell'ora serve la licenza. {tulps:68 non si possono dare in luogo pubblico o aperto o esposto al pubblico, accademie, feste da ballo, corse di cavalli, né altri simili spettacoli o trattenimenti}
+> Servono anche l'occupazione del suolo, il permesso per il rumore, la SIAE per la musica e un piano di sicurezza. Chiedi al Comune con almeno un mese di anticipo.
+? luogo e data; numero di persone; orario; biglietto o ingresso libero
+~ Vogliamo fare una sagra in paese | Che permessi servono per un concerto in piazza? | Organizzo una serata danzante con cento persone | La nostra associazione vuole fare una festa di beneficenza | Il Comune mi ha negato la licenza per lo spettacolo | Per un mercatino con musica serve la licenza? | Faccio una festa di Capodanno con i biglietti | Lo spettacolo finisce all'una di notte, che cosa cambia? | Un artista di strada ha bisogno del permesso? | Quanto prima devo chiedere i permessi per un evento?
+
+@ ar_corteo_sciolto | penale | manifestazione sciolta dalla polizia
++ Se la gente non se ne va dopo le tre intimazioni, la polizia può sciogliere la riunione con la forza. {tulps:24 ordinano che la riunione o l'assembramento siano disciolti con la forza}
++ Chi non obbedisce all'ordine riceve una sanzione da duemila a ventimila euro. {tulps:24 da euro 2.000 a euro 20.000}
+> Il verbale si può contestare. Conta se le intimazioni sono state fatte e se si sentivano: raccogli video e testimoni.
+? verbale; orario e luogo; video e testimoni
+~ Mi è arrivata una multa di duemila euro per il corteo | La polizia ha caricato i manifestanti | Ero al sit-in e non ho sentito l'ordine di andare via | Ci hanno sgomberato mentre protestavamo seduti | Posso fare ricorso contro la sanzione per la manifestazione? | Ci hanno detto di sciogliere la riunione in piazza | Mi hanno identificato alla protesta, che cosa rischio? | Sono rimasto in strada dopo le intimazioni | Una multa per avere bloccato la strada durante il corteo | Gli agenti possono usare la forza contro chi protesta?
+
+@ ar_processione_avviso | amministrativo | processione o cerimonia religiosa in strada
++ Chi la organizza deve avvisare il Questore almeno tre giorni prima. {tulps:25 processioni ecclesiastiche o civili nelle pubbliche vie, deve darne avviso almeno tre giorni prima, al questore}
+> Senti anche il Comune per il traffico e i vigili urbani. Il Questore può cambiare percorso o orario per la sicurezza.
+? data e percorso; organizzatore; numero di persone
+~ La parrocchia vuole fare la processione del patrono | La nostra comunità vuole pregare in piazza | Serve il permesso per una fiaccolata? | Hanno vietato la processione in centro | Vogliamo fare una via crucis per strada | Un funerale con corteo ha bisogno di autorizzazione? | Il Questore ci ha cambiato il percorso della processione | Una cerimonia buddista al parco si può fare? | Con quanto anticipo si avvisa per la processione? | La banda del paese sfila per la festa del santo
+
+@ ar_armi_ritirate | amministrativo | divieto di tenere armi e fucili ritirati
++ Il Prefetto può vietare di tenere armi a chi potrebbe abusarne. {tulps:39 Il prefetto ha facoltà di vietare la detenzione delle armi, munizioni e materie esplodenti} {tulps:39 alle persone ritenute capaci di abusarne}
++ Nei casi urgenti polizia e carabinieri le ritirano subito. {tulps:39 provvedono all'immediato ritiro cautelare}
++ Hai centocinquanta giorni per cederle a qualcuno; dopo vengono confiscate. {tulps:39 un termine di 150 giorni per l'eventuale cessione a terzi}
+> Fai ricorso al TAR entro sessanta giorni, o al Ministero entro trenta. Porta le prove che la lite è finita o che la denuncia è stata archiviata.
+? provvedimento e data; motivo; armi possedute
+~ I carabinieri mi hanno portato via i fucili dopo una lite con mia moglie | Il Prefetto mi vieta di tenere armi | Mi hanno denunciato e hanno ritirato le armi | La denuncia è stata archiviata, riavrò i fucili? | A chi posso cedere le mie armi dopo il divieto? | Sono cacciatore e mi hanno tolto tutto per una querela del vicino | Quanto tempo ho per vendere le armi? | Mio marito mi minaccia e ha una pistola, possono togliergliela? | Mi hanno sequestrato la collezione di armi | Il divieto delle armi dura per sempre?
+
+@ ar_arma_persa_o_custodita_male | penale | arma rubata, persa o custodita male
++ Le armi vanno tenute con ogni attenzione, in un posto sicuro. {l110:20 deve essere assicurata con ogni diligenza nell'interesse della sicurezza pubblica} {tulps:38 deve assicurare che il luogo di custodia offra adeguate garanzie di sicurezza}
++ Il furto o la perdita vanno denunciati subito. {l110:20 deve essere fatta immediata denunzia}
++ Se cambi casa e porti le armi con te devi rifare la denuncia. {tulps:38 deve essere ripresentata ogni qual volta il possessore trasferisca l'arma in un luogo diverso}
+> Tieni arma e munizioni separate e chiuse, lontano da bambini e malati. L'armadio blindato non è sempre obbligatorio, ma aiuta a provare la tua cura.
+? tipo di arma; dove era; data della scoperta; denuncia fatta
+~ Ho perso una cartuccia durante la caccia | Ho cambiato casa e ho i fucili denunciati al vecchio indirizzo | Mi accusano di non avere custodito bene il fucile | Mio figlio ha preso la mia pistola | L'armadio per le armi è obbligatorio? | Tenevo la pistola nel comodino e i carabinieri mi hanno denunciato | Ho dimenticato il fucile in macchina | Non trovo più un'arma che avevo denunciato anni fa | Come devo tenere le munizioni in casa?
+
+@ ar_certificato_medico_armi | amministrativo | certificato medico per chi tiene armi in casa
++ Chi tiene armi senza porto d'armi deve presentare un certificato medico ogni cinque anni. {tulps:38 è tenuto a presentare ogni cinque anni la certificazione medica}
++ Se ha il porto d'armi, i cinque anni partono dalla scadenza. {tulps:38 l'obbligo di presentazione del certificato decorre dalla scadenza della stessa, se non rinnovata}
++ Senza certificato il Prefetto può vietargli di tenerle. {tulps:38 il prefetto può vietare la detenzione delle armi denunciate}
+> Il certificato lo fa la ASL o un medico militare o della polizia, con il foglio del medico di base. Portalo dove hai fatto la denuncia.
+? data della denuncia; ultimo certificato; licenze scadute
+~ Ho un vecchio fucile in casa, devo fare una visita medica? | I carabinieri mi chiedono il certificato per la pistola di mio padre | Ogni quanto si rinnova il certificato per le armi? | Non vado più a caccia ma tengo il fucile | Ho dimenticato di portare il certificato medico per le armi | Che medico fa il certificato per detenere un'arma? | Il porto d'armi è scaduto da anni e ho ancora i fucili | Ho solo una carabina ad aria compressa, serve il certificato? | Il medico non mi vuole firmare il foglio per le armi | Che cosa rischio senza il certificato per le armi in casa?
+
+@ ar_perquisizione_per_armi | penale | casa perquisita in cerca di armi
++ Se c'è anche solo un indizio di armi non denunciate, la polizia può perquisire subito, senza aspettare il giudice. {tulps:41 che abbiano notizia, anche se per indizio, della esistenza} {tulps:41 procedono immediatamente a perquisizione e sequestro}
++ La Costituzione vuole che poi il magistrato la confermi. {cost:14 Non vi si possono eseguire ispezioni o perquisizioni o sequestri, se non nei casi e modi stabiliti dalla legge}
+> Puoi chiamare l'avvocato, che ha diritto di assistere, ma non devono aspettarlo. Chiedi copia del verbale e segna l'ora. Una denuncia anonima da sola di regola non basta.
+? verbale; ora e motivo; cose sequestrate
+~ La polizia è entrata in casa cercando armi | I carabinieri hanno perquisito senza un foglio del giudice | Cercavano una pistola e hanno trovato altro | Una soffiata del vicino e mi hanno messo sottosopra la casa | Possono entrare di notte per cercare armi? | Hanno perquisito anche la macchina e il garage | Non hanno trovato niente, posso chiedere i danni? | Hanno sequestrato un coltello da collezione | Possono perquisire la casa dei miei genitori per colpa mia? | Il verbale di perquisizione non mi è stato dato
+
+@ ar_girare_con_volto_coperto | penale | girare in maschera o con il volto coperto
++ Una vecchia legge vieta di girare in maschera in luogo pubblico, salvo i periodi permessi, come il carnevale. {tulps:85 È vietato comparire mascherato in luogo pubblico} {tulps:85 tranne nelle epoche e con l'osservanza delle condizioni che possono essere stabilite}
+> Un'altra legge punisce chi usa caschi o altro per non farsi riconoscere senza un motivo valido, soprattutto alle manifestazioni. Malattia, freddo e religione possono essere motivi validi: se te lo chiedono, scopri il viso per farti riconoscere.
+? luogo e occasione; motivo; verbale ricevuto
+~ Posso andare in giro mascherato a Halloween? | Mi hanno fermato perché avevo il passamontagna | È vietato entrare in banca con il casco? | Una donna con il velo integrale può andare in un ufficio pubblico? | Alla manifestazione avevo una sciarpa sul viso | Mi hanno multato perché ero in costume | Al corteo portavo una maschera antigas | La scuola vieta il velo che copre il viso | Entrare in un negozio con il viso coperto è reato? | Travestirsi a carnevale è sempre permesso?
+
+@ ar_circolo_privato_bar | associazioni | bar dentro un circolo o un'associazione
++ Per dare alcolici ai soci di un circolo privato serve una comunicazione al Questore. {tulps:86 Per la somministrazione di bevande alcooliche presso enti collettivi o circoli privati di qualunque specie, anche se la vendita o il consumo siano limitati ai soli soci, è necessaria la comunicazione al questore}
++ La polizia può controllare il circolo come un bar. {tulps:86 si applicano i medesimi poteri di controllo}
+> Se entra chiunque o la tessera si fa alla porta, per la legge è un bar: tasse, licenza e sanzioni. Tieni l'elenco dei soci e lo statuto aggiornati.
+? statuto; elenco dei soci; che cosa si vende
+~ Vogliamo aprire il bar nella nostra associazione | Il circolo può vendere birra ai soci? | I vigili ci contestano che il circolo è un bar mascherato | Il bar sotto casa mia dice di essere un circolo privato | Facciamo la tessera all'ingresso, è regolare? | La polizia può entrare in un circolo privato? | Il nostro oratorio vuole vendere bibite e panini | Il circolo sportivo deve pagare le tasse sul bar? | Un non socio ha comprato da bere nel nostro circolo | Aprire un club privato con cena e musica
+
+@ ar_slot_nel_bar | impresa | slot machine e scommesse in un locale
++ Le macchine da gioco si possono mettere solo in locali autorizzati. {tulps:110 è consentita esclusivamente negli esercizi commerciali o pubblici o nelle aree aperte al pubblico ovvero nei circoli privati ed associazioni autorizzati}
++ Le scommesse si possono raccogliere solo con una concessione dello Stato. {tulps:88 La licenza per l'esercizio delle scommesse può essere concessa esclusivamente a soggetti concessionari o autorizzati}
++ Va esposta la tabella dei giochi vietati. {tulps:110 è esposta in luogo visibile una tabella}
+> Regioni e Comuni fissano distanze da scuole e chiese e orari di spegnimento: chiedi al Comune prima di firmare con il gestore.
+? tipo di locale; macchine o scommesse; regolamento comunale; verbale
+~ Voglio mettere le slot nel mio bar | Aprire un centro scommesse, che licenza serve? | La sala slot è troppo vicina alla scuola | Il Comune mi fa spegnere le slot a certe ore | Raccoglievo scommesse per un sito estero | Il gestore delle macchinette non mi paga la percentuale | La macchinetta non mi ha pagato la vincita | Hanno trovato minorenni a giocare nella mia sala | Posso togliere le slot prima che scada il contratto?
+
+@ ar_bar_chiuso_a_lungo | impresa | bar o locale chiuso per molto tempo
++ Se chiudi per più di trenta giorni senza avvisare, puoi perdere la licenza. {tulps:99 Nel caso di chiusura dell'esercizio per un tempo superiore} {tulps:99 la licenza è revocata}
++ Avvisando puoi restare chiuso al massimo tre mesi, salvo casi di forza maggiore. {tulps:99 Tale termine non può essere superiore a tre mesi, salvo il caso di forza maggiore}
+> Per bar e ristoranti le regole regionali spesso danno più tempo, fino a un anno. Scrivi al Comune prima di chiudere e tieni la ricevuta.
+? data di chiusura; avviso mandato; motivo
+~ Devo chiudere il bar due mesi per lavori | Ho tenuto chiuso il ristorante per malattia e mi tolgono la licenza | Quanto può stare chiuso un locale senza perdere la licenza? | Il Comune dice che la mia licenza è decaduta | Chiudo l'albergo d'inverno, devo avvisare? | Il bar è rimasto chiuso perché non trovo personale | Ho sospeso l'attività per la maternità | Il locale è chiuso per una causa con il proprietario | Riapro dopo quattro mesi, serve una licenza nuova? | Ho avvisato tardi della chiusura del pub
+
+@ ar_controllo_nel_locale | impresa | polizia che entra a controllare un locale
++ Nei locali con licenza la polizia può entrare a qualunque ora per controllare le regole. {tulps:16 di accedere in qualunque ora nei locali destinati all'esercizio di attività soggette ad autorizzazioni di polizia}
++ Serve un ordine o un reato in corso, invece, per frugare nelle parti private o nelle borse. {cpp:247 Quando vi è fondato motivo di ritenere che taluno occulti sulla persona il corpo del reato o cose pertinenti al reato, è disposta perquisizione personale}
+> Collabora, fai leggere le licenze e chiedi copia del verbale. Scrivi subito nel verbale quello che non è vero.
+? tipo di licenza; ora e motivo; verbale
+~ I carabinieri sono entrati nel mio bar a mezzanotte | La polizia può controllare il retro del negozio? | Fanno controlli ogni sera nel mio locale e scappano i clienti | Il vigile vuole vedere la cucina del ristorante | Posso rifiutare di fare entrare la polizia nel locale? | Hanno chiesto i documenti a tutti i clienti | Un controllo in discoteca e mi hanno fatto dieci verbali | Hanno guardato nei cassetti dell'ufficio del mio pub | Che licenze devo mostrare durante un controllo?
+
+@ ar_aprire_agenzia_affari | impresa | aprire un'agenzia d'affari o di recupero crediti
++ Per un'agenzia di affari basta una comunicazione al Questore. {tulps:115 senza darne comunicazione al Questore}
++ Per recuperare crediti per conto di altri serve proprio la licenza del Questore. {tulps:115 Le attività di recupero stragiudiziale dei crediti per conto di terzi sono soggette alla licenza del Questore}
++ In agenzia va tenuto un registro e vanno esposte le tariffe, che non si possono superare. {tulps:120 un registro giornale degli affari} {tulps:120 né compiere operazioni o accettare commissioni da persone non munite della carta di identità}
+> Molte agenzie dipendono oggi dal Comune: disbrigo pratiche, vendita di auto o di oggetti usati per conto di altri. Chiedi allo sportello delle imprese a chi va la domanda.
+? attività; sede; precedenti penali
+~ Voglio aprire un'agenzia di pratiche auto | Come si apre una società di recupero crediti? | Vendo mobili usati per conto di altri, che licenza serve? | L'agenzia di pratiche mi ha chiesto più della tariffa | Chi mi chiama per un debito ha la licenza? | Apro un negozio in conto vendita | Organizzo mostre e fiere, devo avvisare la Questura? | Mi hanno negato la licenza per il recupero crediti | Posso fare l'intermediario senza licenza? | L'agenzia d'affari non mi ha dato la ricevuta
+
+@ ar_vendere_oro_usato | impresa | vendere o comprare oro e gioielli usati
++ Chi commercia preziosi deve avere la licenza del Questore. {tulps:127 hanno l'obbligo di munirsi di licenza del questore}
++ Il negozio deve chiedere un documento e scrivere tutto in un registro. {tulps:128 Essi devono tenere un registro delle operazioni}
++ Non può rivendere né fondere quello che ha comprato prima di dieci giorni. {tulps:128 non può alterarle o alienarle se non dieci giorni dopo l'acquisto}
+> Se ti hanno rubato dei gioielli, fai subito la denuncia con le foto e portala ai compro oro della zona: nei dieci giorni si possono ritrovare.
+? oggetti e foto; negozio e data; ricevuta
+~ Ho venduto i gioielli di mia nonna a un compro oro | Mio figlio ha venduto il mio oro senza dirmelo | Ho trovato la mia collana rubata in un compro oro | Il compro oro mi ha pagato troppo poco | Voglio aprire un negozio che compra oro usato | Il negozio non mi ha chiesto il documento | Mi sono pentito, posso riavere l'anello venduto ieri? | Ho comprato un orologio usato che risulta rubato | La badante ha venduto i gioielli di mia madre | Che ricevuta deve darmi chi compra il mio oro?
+
+@ ar_investigatore_privato | privacy | investigatore privato: chi può farlo e che cosa può fare
++ Per fare indagini per conto di privati serve la licenza del Prefetto. {tulps:134 Senza licenza del prefetto è vietato} {tulps:134 di eseguire investigazioni o ricerche o di raccogliere informazioni per conto di privati}
++ La licenza non dà poteri di polizia: niente perquisizioni, niente intercettazioni. {tulps:134 La licenza non può essere conceduta per operazioni che importano un esercizio di pubbliche funzioni o una menomazione della libertà individuale}
+> Può seguire e fotografare in luoghi pubblici. Non può mettere microspie, entrare in casa o leggere il telefono. Chiedi licenza, preventivo e incarico scritto: la relazione serve in causa e lui può fare da testimone.
+? incarico scritto; licenza; prove raccolte
+~ Voglio assumere un investigatore per il tradimento di mio marito | Un investigatore mi segue, può farlo? | Il datore mi ha fatto pedinare durante la malattia | Le foto dell'investigatore valgono in tribunale? | L'investigatore mi ha chiesto tremila euro e non ha fatto niente | Può mettere un GPS sulla macchina di mia moglie? | Come si diventa investigatore privato? | L'agenzia investigativa ha interrogato i miei vicini | Un detective ha registrato una mia telefonata | Quanto costa e chi paga l'investigatore se vinco la causa?
+
+@ ar_diventare_guardia_giurata | lavoro | guardia giurata: requisiti e porto d'armi
++ Serve la nomina approvata dal Prefetto, senza condanne e con un lavoro presso un istituto autorizzato. {tulps:138 La nomina delle guardie particolari giurate deve essere approvata dal prefetto} {tulps:138 non avere riportato condanna per delitto}
++ L'approvazione dura due anni e con quella si può avere il porto d'armi. {tulps:138 ha validità biennale} {tulps:138 la licenza per il porto d'armi, a tassa ridotta, con validità di pari durata}
+> Se il decreto non viene rinnovato rischi il posto: fai ricorso al TAR entro sessanta giorni e avvisa il datore.
+? decreto e scadenza; precedenti; istituto di vigilanza
+~ Voglio fare la guardia giurata | Mi hanno negato il decreto di guardia giurata | Il decreto è scaduto e l'istituto mi ha sospeso | Ho una vecchia condanna, posso fare il vigilante? | Mi hanno tolto il porto d'armi e perdo il lavoro da guardia | Sono rumeno, posso fare la guardia giurata? | Una denuncia della mia ex mi blocca il rinnovo del decreto | La guardia giurata può arrestare un ladro? | Lavoro come portiere di notte, serve il decreto? | Quanto dura il decreto del Prefetto per i vigilanti?
+
+@ ar_minorenne_al_bar_lavoro | lavoro | minorenne che lavora in un bar
++ Dove si vendono alcolici al banco non si possono far lavorare i minori di diciotto anni, tranne i familiari del titolare. {tulps:101 non possono essere impiegati minori degli anni 18, fatta eccezione per le persone di famiglia dell'esercente}
+> Un ragazzo di almeno sedici anni, finita la scuola dell'obbligo, può fare altri lavori con contratto e visita medica. Mai di notte.
+? età del ragazzo; mansione; contratto; parentela con il titolare
+~ Mio figlio di sedici anni vuole fare il barista d'estate | Posso far lavorare mia figlia nel mio bar? | Ho preso un diciassettenne in pizzeria per servire ai tavoli | Una ragazza di sedici anni può servire vino? | L'ispettorato mi multa per un minorenne al banco | Mia nipote mi aiuta al pub il sabato | A quanti anni si può lavorare in un bar? | Il locale fa lavorare mio figlio di sera fino alle due | Stage scolastico in un'enoteca a diciassette anni | Assumere un minorenne come cameriere: che cosa serve?

@@ -1,0 +1,134 @@
+# Scuola: assemblee, organi, assenze, istruzione a casa, docenti (d.lgs. 297/1994, d.lgs. 62/2017, l. 107/2015)
+
+@ ar_assemblea_studenti | scuola | assemblea degli studenti a scuola
++ Alle superiori gli studenti possono riunirsi a scuola. {dlgs297_1994:12 hanno diritto di riunirsi in assemblea nei locali della scuola}
++ In orario di lezione ne spettano una d'istituto e una di classe al mese. {dlgs297_1994:13 lo svolgimento di una assemblea di istituto ed una di classe al mese nel limite, la prima, delle ore di lezione di una giornata e, la seconda, di due ore}
++ Nell'ultimo mese di lezione non si fanno. {dlgs297_1994:13 Non possono aver luogo assemblee nel mese conclusivo delle lezioni}
+> Fate la richiesta per iscritto con ordine del giorno e data. Se il preside dice no senza motivo, rivolgetevi al consiglio d'istituto.
+? tipo di assemblea; data; risposta del preside
+~ Il preside ci nega l'assemblea d'istituto | Quante assemblee di classe possiamo fare al mese? | Sono rappresentante d'istituto, come chiedo l'assemblea? | Si può fare l'assemblea a maggio? | Vogliamo invitare un esperto all'assemblea studentesca | Il professore non vuole lasciarci l'ora per l'assemblea di classe | L'assemblea d'istituto può durare tutta la mattina? | Fare assemblea con l'occupazione della scuola | Il giorno dell'assemblea mio figlio può restare a casa? | L'assemblea di classe cade sempre nella stessa ora
+
+@ ar_assemblea_genitori | scuola | riunione dei genitori nei locali della scuola
++ I genitori possono riunirsi a scuola, per classe o tutti insieme, fuori dall'orario di lezione. {dlgs297_1994:12 i genitori degli alunni delle scuole di ogni ordine e grado hanno diritto di riunirsi in assemblea nei locali della scuola} {dlgs297_1994:15 si svolge fuori dell'orario delle lezioni}
++ Data e ora si concordano con il preside. {dlgs297_1994:15 debbono essere concordate di volta in volta con il direttore didattico o preside}
++ Per quella di classe la richiesta la fanno i genitori eletti. {dlgs297_1994:15 è convocata su richiesta dei genitori eletti nei consigli di intersezione, di interclasse o di classe}
+> Se la scuola non dà l'aula potete vedervi altrove, ma fate mettere a verbale la richiesta e il rifiuto.
+? classe o istituto; chi chiede; data
+~ Vogliamo fare una riunione di genitori a scuola | La preside non ci dà l'aula per l'assemblea dei genitori | Come si convoca un'assemblea di classe dei genitori? | Noi mamme vogliamo parlare di un maestro, possiamo riunirci a scuola? | Quanti genitori servono per chiedere l'assemblea d'istituto? | Gli insegnanti possono partecipare alla riunione dei genitori? | Creare un comitato dei genitori | L'assemblea dei genitori può essere di mattina? | Il rappresentante di classe non vuole convocare i genitori | Verbale della riunione dei genitori, a chi si manda?
+
+@ ar_rappresentante_classe | scuola | che cosa può fare il rappresentante di classe
++ Partecipa al consiglio di classe con i professori e porta proposte e problemi. {dlgs297_1994:5 col compito di formulare al collegio dei docenti proposte in ordine all'azione educativa e didattica} {dlgs297_1994:5 quello di agevolare ed estendere i rapporti reciproci tra docenti, genitori ed alunni}
++ Quando si decidono voti e promozioni ci sono solo i professori. {dlgs297_1994:5 le competenze relative alla valutazione periodica e finale degli alunni spettano al consiglio di classe con la sola presenza dei docenti}
++ Alle medie se ne eleggono quattro, alle superiori due genitori e due studenti. {dlgs297_1994:5 quattro rappresentanti eletti dai genitori degli alunni iscritti alla classe} {dlgs297_1994:5 due rappresentanti eletti dai genitori degli alunni iscritti alla classe}
+> Non raccoglie soldi per obbligo e non parla dei voti dei singoli ragazzi: quelli riguardano solo la famiglia.
+? classe; problema; elezione
+~ Sono rappresentante di classe, che cosa devo fare? | Il rappresentante dei genitori può assistere agli scrutini? | Quanti rappresentanti si eleggono in una prima media? | Il rappresentante di classe può chiedere soldi? | Mi hanno eletta rappresentante e non volevo | Nel consiglio di classe hanno parlato male di mio figlio davanti ai rappresentanti | Possiamo cambiare il rappresentante durante l'anno? | I rappresentanti degli studenti votano sulle sospensioni? | Non ci hanno convocati al consiglio di classe | Il rappresentante decide la gita al posto nostro
+
+@ ar_consiglio_istituto | scuola | decisioni del consiglio d'istituto
++ Decide su bilancio, regolamento interno, calendario, gite e attività. {dlgs297_1994:10 delibera il bilancio preventivo e il conto consuntivo} {dlgs297_1994:10 adozione del regolamento interno del circolo} {dlgs297_1994:10 alle visite guidate e ai viaggi di istruzione}
++ Ci siedono professori, genitori, personale e preside. {dlgs297_1994:8 6 dei genitori degli alunni, il direttore didattico o il preside}
++ Stabilisce anche i criteri per formare le classi. {dlgs297_1994:10 i criteri generali relativi alla formazione delle classi}
+> Le delibere sono atti pubblici: puoi chiederne copia. Contro una delibera illegittima si ricorre al TAR entro sessanta giorni.
+? delibera; data; che cosa contesti
+~ Il consiglio d'istituto ha cambiato l'orario della scuola | Hanno deciso la settimana corta senza chiederci niente | Chi decide il regolamento della scuola? | Mio figlio è finito in una classe diversa dagli amici, chi decide? | Voglio leggere il verbale del consiglio d'istituto | La scuola ha chiuso il giorno del ponte, può farlo? | Come si diventa membro del consiglio d'istituto? | Il consiglio ha vietato i pantaloncini a scuola | Hanno approvato una gita troppo cara | Il preside decide tutto senza passare dal consiglio
+
+@ ar_esonero_ginnastica | scuola | esonero dalle ore di ginnastica
++ Lo dà il preside su richiesta della famiglia, dopo un controllo medico. {dlgs297_1994:303 su richiesta delle famiglie degli alunni e previ gli opportuni controlli medici}
++ Può essere per poco tempo o per sempre, e valere solo per alcuni esercizi. {dlgs297_1994:303 concede esoneri temporanei o permanenti, parziali o totali, dalle esercitazioni pratiche incompatibili con lo stato di salute}
+> L'esonero riguarda gli esercizi, non la materia: il ragazzo resta in palestra e può avere un voto sulla teoria.
+? problema di salute; certificato; durata
+~ Mia figlia ha la scoliosi, può saltare educazione fisica? | Come si chiede l'esonero da ginnastica? | Il professore di ginnastica non accetta il certificato | Mio figlio si è rotto il braccio, è esonerato da motoria? | Con l'esonero mia figlia prende lo stesso il voto? | Esonero da educazione fisica per asma | La scuola vuole che l'alunno esonerato resti in palestra | Certificato per non fare corsa a scuola | Per quanto tempo vale l'esonero da scienze motorie? | Non vuole fare ginnastica perché si vergogna
+
+@ ar_studiare_a_casa | scuola | far studiare i figli a casa
++ Si può. Ogni anno devi avvisare il preside della scuola della zona prima che inizi. {dlgs62_2017:23 sono tenuti a presentare annualmente la comunicazione preventiva al dirigente scolastico del territorio di residenza}
++ Ogni anno il bambino deve superare un esame per passare alla classe dopo. {dlgs62_2017:23 sostengono annualmente l'esame di idoneità per il passaggio alla classe successiva}
+> Se non avvisi, per la legge tuo figlio non va a scuola: il sindaco ti ammonisce e può partire una denuncia.
+? classe; residenza; chi insegna
+~ Voglio fare scuola a casa a mio figlio | Come funziona l'homeschooling in Italia? | Che cosa devo comunicare per l'istruzione parentale? | Mia figlia non sta bene a scuola, posso ritirarla e insegnarle io? | L'esame di idoneità è obbligatorio ogni anno? | Mio figlio ha fallito l'esame da privatista, e ora? | Una scuola parentale nel bosco è legale? | Il mio ex vuole fare scuola a casa e io no | Serve una laurea per insegnare a casa ai propri figli? | Ritirare il bambino da scuola a metà anno per farlo studiare a casa
+
+@ ar_troppe_assenze_scuola | scuola | anno perso per troppe assenze a scuola
++ Alle medie bisogna frequentare almeno tre quarti delle ore, altrimenti l'anno non vale. {dlgs62_2017:5 è richiesta la frequenza di almeno tre quarti del monte ore annuale personalizzato}
++ La scuola può fare eccezioni per casi documentati, come una malattia, se ci sono abbastanza voti. {dlgs62_2017:5 motivate deroghe al suddetto limite per i casi eccezionali, congruamente documentati}
++ Dopo più di quindici giorni di assenza senza motivo in tre mesi il preside deve avvisare la famiglia. {dlgs297_1994:114 sono assenti per più di quindici giorni, anche non consecutivi, nel corso di tre mesi, senza giustificati motivi}
+> Consegna subito i certificati medici: servono per l'eccezione. La stessa soglia dei tre quarti si applica alle superiori.
+? ore di assenza; motivo; certificati
+~ Mio figlio ha fatto troppe assenze, perde l'anno? | Quante assenze si possono fare alle medie? | È stato in ospedale due mesi, lo bocciano per le assenze? | La scuola dice che l'anno non è valido per le assenze | I ritardi contano come assenze? | Lettera del preside per le assenze di mia figlia | Assenze per gare sportive, si giustificano? | Mi hanno bocciato all'ultimo anno per le assenze | Portare i bambini in vacanza durante la scuola | Mio figlio salta la scuola perché ha l'ansia
+
+@ ar_bocciato_elementari | scuola | bocciatura alle elementari o alle medie
++ Alle elementari è possibile solo in casi eccezionali, con il voto di tutti i maestri e una spiegazione. {dlgs62_2017:3 con decisione assunta all'unanimità} {dlgs62_2017:3 solo in casi eccezionali e comprovati da specifica motivazione}
++ Alle medie il consiglio di classe può bocciare se le materie non sono sufficienti, ma deve spiegare perché. {dlgs62_2017:6 può deliberare, con adeguata motivazione, la non ammissione alla classe successiva}
++ Sotto il sei in condotta si viene bocciati. {dlgs62_2017:6 Se la valutazione del comportamento è inferiore a sei decimi, il consiglio di classe delibera la non ammissione}
++ La scuola deve prima aiutare chi resta indietro. {dlgs62_2017:3 attiva specifiche strategie per il miglioramento dei livelli di apprendimento}
+> Chiedi subito il verbale dello scrutinio: se manca la spiegazione o non hanno fatto recuperi, il ricorso al TAR ha più possibilità. Hai sessanta giorni.
+? classe; motivazione; recuperi fatti; verbale
+~ Vogliono bocciare mia figlia in seconda elementare | Possono fermare un bambino di sei anni? | Bocciato in prima media con quattro insufficienze | Mio figlio ha cinque in condotta alle medie | Le maestre non sono tutte d'accordo sulla bocciatura | Non ci hanno mai avvisato che andava male e lo bocciano | Preferirei che ripetesse la prima elementare, posso chiederlo? | Bocciatura in terza media prima dell'esame | Mio figlio straniero bocciato alle elementari perché non sa l'italiano | Verbale di scrutinio senza motivazione della bocciatura
+
+@ ar_dislessia_strumenti | scuola | strumenti per la dislessia non dati a scuola
++ Con la diagnosi lo studente ha diritto a computer, calcolatrice, tempi più lunghi e prove adatte. {l170_2010:5 l'introduzione di strumenti compensativi, compresi i mezzi di apprendimento alternativi e le tecnologie informatiche, nonché misure dispensative}
++ Valgono anche agli esami e all'università. {l170_2010:5 anche per quanto concerne gli esami di Stato e di ammissione all'università nonché gli esami universitari}
++ I genitori che aiutano nei compiti alle elementari e alle medie possono chiedere orari di lavoro flessibili. {l170_2010:6 hanno diritto di usufruire di orari di lavoro flessibili}
+> Consegna la diagnosi con protocollo e chiedi il piano didattico personalizzato. Se un professore non lo rispetta, scrivi al preside con le date.
+? diagnosi; piano; che cosa viene negato
+~ La professoressa non fa usare la calcolatrice a mio figlio dislessico | Mia figlia è discalculica e la scuola fa finta di niente | Il piano per la dislessia non viene rispettato | Ho la dislessia, ho più tempo all'esame universitario? | La scuola dice che la diagnosi privata non vale | Il ragazzo disortografico prende quattro per gli errori | Posso cambiare orario di lavoro per aiutare mio figlio con DSA? | Chi scrive il PDP per la dislessia? | Test di medicina con DSA, che aiuti ho? | Esonero dall'inglese scritto per un dislessico
+
+@ ar_titolo_scuola_estera | scuola | licenza elementare o media presa in un altro Paese
++ Chi è cittadino europeo o svizzero può far valere in Italia la scuola fatta fuori superando una prova di lingua e cultura italiana. {dlgs297_1994:379 possono ottenere l'equipollenza a tutti gli effetti di legge con i titoli di studio italiani a condizione che sostengano una prova integrativa di lingua e cultura generale italiana}
+> Servono il titolo originale, la traduzione ufficiale e la dichiarazione di valore del consolato. Chi viene da altri Paesi può fare l'esame di terza media nei centri per adulti.
+? Paese; titolo; cittadinanza
+~ Ho fatto le medie in Germania, valgono in Italia? | Mia moglie rumena ha solo la licenza media del suo Paese | Serve la terza media per un corso, l'ho fatta in Svizzera | Equipollenza della licenza media estera | Come faccio valere la scuola fatta in Francia? | Sono tornato dal Belgio con mio figlio che ha finito le elementari lì | Che prova si fa per riconoscere il titolo di scuola media straniero? | A chi porto il diploma di scuola media preso all'estero? | Mi chiedono la licenza media per il concorso da bidello e l'ho presa fuori | Dichiarazione di valore per la scuola dell'obbligo
+
+@ ar_docente_anno_prova | lavoro | anno di prova di un insegnante
++ Servono almeno centottanta giorni di servizio, di cui centoventi di lezione. {l107_2015:1 servizio effettivamente prestato per almeno centottanta giorni, dei quali almeno centoventi per le attività didattiche}
++ Decide il preside, sentito il comitato della scuola. {l107_2015:1 è sottoposto a valutazione da parte del dirigente scolastico, sentito il comitato per la valutazione}
++ Se va male l'anno si può ripetere una volta sola. {l107_2015:1 è sottoposto ad un secondo periodo di formazione e di prova, non rinnovabile}
+> Conserva registro, relazioni e osservazioni in classe: se la valutazione è ingiusta servono per la causa davanti al giudice del lavoro.
+? giorni di servizio; valutazione; tutor
+~ Sono neoassunta a scuola, quanti giorni devo fare per la prova? | Non ho superato l'anno di prova da insegnante | Sono in maternità durante l'anno di prova a scuola | Il preside mi ha dato un giudizio negativo sul periodo di prova | Ho fatto solo centocinquanta giorni di servizio, che succede? | Il tutor scrive cose false sulla mia prova da docente | Lavoro part time a scuola, come si contano i giorni di prova? | Quali giorni valgono per i centottanta giorni? | Immesso in ruolo e poi licenziato alla fine dell'anno di prova
+
+@ ar_docente_lezioni_private | lavoro | insegnante che dà lezioni private
++ Un professore non può dare ripetizioni agli alunni della sua scuola. {dlgs297_1994:508 non è consentito impartire lezioni private ad alunni del proprio istituto}
++ Per gli altri alunni deve avvisare il preside e dire chi sono. {dlgs297_1994:508 è tenuto ad informare il direttore didattico o il preside, al quale deve altresì comunicare il nome degli alunni e la loro provenienza}
++ Un esame o uno scrutinio fatto da chi ha dato ripetizioni a quell'alunno è nullo. {dlgs297_1994:508 sono nulli gli scrutini o le prove di esame svoltisi in contravvenzione a tale divieto}
+> Le lezioni vanno dichiarate al Fisco. Se un professore fa capire che senza ripetizioni si viene bocciati, scrivi al preside e valuta la denuncia.
+? scuola; alunno; compensi; avviso al preside
+~ Il professore di mio figlio fa ripetizioni ai suoi alunni | Insegno alle medie, posso dare lezioni private? | Devo dire al preside che faccio ripetizioni? | La prof ci ha consigliato di andare a ripetizione da lei | Le ripetizioni si pagano in nero, che cosa rischio? | Il commissario d'esame aveva dato lezioni a un candidato | Il preside mi vieta di fare ripetizioni | Sono supplente, posso fare lezioni private a pagamento? | Una maestra fa doposcuola a pagamento agli alunni della sua scuola | Quanto tasse si pagano sulle ripetizioni di un professore?
+
+@ ar_docente_altra_attivita | lavoro | insegnante con partita IVA o un'altra attività
++ Un docente può fare la libera professione, come avvocato o ingegnere, con il permesso del preside. {dlgs297_1994:508 è consentito, previa autorizzazione del direttore didattico o del preside, l'esercizio di libere professioni}
++ Non può fare il commerciante, l'imprenditore o il dipendente di un privato. {dlgs297_1994:508 non può esercitare attività commerciale, industriale e professionale, né può assumere o mantenere impieghi alle dipendenze di privati}
++ Se viene diffidato ha quindici giorni per smettere, altrimenti perde il posto. {dlgs297_1994:508 Decorsi quindici giorni dalla diffida senza che l'incompatibilità sia cessata, viene disposta la decadenza}
+> Chiedi il permesso ogni anno e prima di cominciare. Con un part time fino a metà orario le regole sono più larghe.
+? attività; ore a scuola; autorizzazione
+~ Insegno e vorrei aprire la partita IVA | Sono professore e avvocato, che permesso serve? | Un'insegnante può avere un negozio online? | Mi hanno diffidato perché ho un'altra attività oltre alla scuola | Docente e amministratore di una società, si può? | Il preside mi ha negato l'autorizzazione alla libera professione | Insegno part time e lavoro in un bar | Posso scrivere libri e venderli se sono di ruolo a scuola? | Ingegnere e insegnante, devo chiedere ogni anno? | Rischio il posto a scuola per un secondo lavoro?
+
+@ ar_docente_disciplina | lavoro | sanzione disciplinare a un insegnante
++ Le sanzioni vanno dall'avvertimento scritto alla perdita del posto, passando per censura e sospensione. {dlgs297_1994:492 il primo grado di sanzione disciplinare è costituito dall'avvertimento scritto} {dlgs297_1994:492 la sospensione dall'insegnamento o dall'ufficio fino a un mese} {dlgs297_1994:492 la destituzione}
++ La contestazione deve essere scritta e hai venti giorni prima di essere ascoltato. {dlgs165:55bis provvede alla contestazione scritta dell'addebito e convoca l'interessato, con un preavviso di almeno venti giorni}
++ Puoi farti assistere da un avvocato o dal sindacato e vedere tutte le carte. {dlgs165:55bis può farsi assistere da un procuratore ovvero da un rappresentante dell'associazione sindacale} {dlgs165:55bis ha diritto di accesso agli atti istruttori del procedimento}
++ Il procedimento deve chiudersi entro centoventi giorni. {dlgs165:55bis entro centoventi giorni dalla contestazione dell'addebito}
+> Rispondi per iscritto e punto per punto. Se la sanzione è ingiusta si va dal giudice del lavoro.
+? contestazione; data; sanzione; testimoni
+~ Sono un'insegnante e ho ricevuto una contestazione disciplinare | Il preside mi ha dato una censura | Mi hanno sospesa dall'insegnamento per dieci giorni | Un genitore mi ha denunciata alla scuola e ora ho il procedimento | Possono licenziare un professore di ruolo? | Che cosa rischia un docente che usa parolacce in classe? | Convocazione all'ufficio procedimenti disciplinari, vado da sola? | La sanzione a un docente resta per sempre? | Avvertimento scritto del preside, posso impugnarlo?
+
+@ ar_docente_sospeso_soldi | lavoro | insegnante sospeso: soldi e cancellazione della sanzione
++ Durante la sospensione spetta metà dello stipendio, più gli assegni per la famiglia. {dlgs297_1994:500 un assegno alimentare in misura pari alla metà dello stipendio, oltre agli assegni per carichi di famiglia}
++ Dopo due anni di buona condotta puoi chiedere di cancellare gli effetti della sanzione. {dlgs297_1994:501 Trascorsi due anni dalla data dell'atto con cui fu inflitta la sanzione disciplinare} {dlgs297_1994:501 può chiedere che siano resi nulli gli effetti della sanzione}
++ Per la sanzione più pesante prima della destituzione servono cinque anni. {dlgs297_1994:501 è fissato in cinque anni}
+> Se la sanzione viene annullata dal giudice hai diritto agli arretrati.
+? durata; stipendio ricevuto; data della sanzione
+~ Sono un docente sospeso, prendo qualcosa? | Mi hanno tolto tutto lo stipendio durante la sospensione da scuola | Come si cancella una sanzione disciplinare da insegnante? | Ho avuto una censura quattro anni fa, conta ancora per i trasferimenti? | Assegno alimentare per un professore sospeso | Sospeso per sei mesi dalla scuola, come campo? | La vecchia sanzione mi toglie punteggio in graduatoria | Riabilitazione di un docente punito | Sono stata sospesa e poi assolta, mi ridanno i soldi? | Quando sparisce la sospensione dal mio fascicolo di insegnante?
+
+@ ar_docente_trasferito_urgenza | lavoro | insegnante allontanato dalla scuola per conflitti
++ Si può trasferire un docente anche durante l'anno se la sua presenza crea una situazione insostenibile. {dlgs297_1994:468 il trasferimento d'ufficio per accertata situazione di incompatibilità di permanenza nella scuola o nella sede può essere disposto anche durante l'anno scolastico}
++ Nei casi più urgenti il preside può sospenderlo subito, sentiti i professori. {dlgs297_1994:468 può essere nel frattempo disposta la sola sospensione dal servizio da parte del dirigente scolastico, sentito il collegio dei docenti}
++ Se l'ufficio scolastico regionale non conferma, la sospensione cade: la richiesta va fatta entro dieci giorni. {dlgs297_1994:468 nel termine di dieci giorni dall'adozione, il provvedimento di sospensione è revocato di diritto}
+> Non è una punizione, ma si può contestare: chiedi gli atti e controlla se i fatti sono provati.
+? provvedimento; motivi; data; conferma
+~ Mi trasferiscono di scuola perché litigo con i colleghi | I genitori non vogliono più il maestro e lo mandano via | Trasferimento per incompatibilità ambientale di una professoressa | Il preside mi ha sospesa subito senza ascoltarmi | Posso essere spostata a metà anno in un'altra scuola? | Raccolta firme dei genitori contro di me che insegno | La sospensione urgente non è stata confermata | Mi allontanano dalla classe per una lite con il dirigente | Vogliamo far cambiare scuola a un insegnante | Trasferita d'ufficio dopo le proteste delle famiglie
+
+@ ar_docente_inidoneo | lavoro | insegnante che non può più insegnare per salute
++ Se sei dichiarato non idoneo all'insegnamento puoi chiedere di fare altri lavori, per esempio in biblioteca o in segreteria. {dlgs297_1994:514 può a domanda essere collocato fuori ruolo ed utilizzato in altri compiti tenuto conto della sua preparazione culturale e professionale}
++ Se non è possibile, si può arrivare alla fine del rapporto per inidoneità. {dlgs297_1994:512 è dispensato dal servizio per inidoneità fisica o incapacità}
+> Decide la commissione medica: porta le tue cartelle e un medico di fiducia. Controlla se ti spetta una pensione di inabilità o la causa di servizio.
+? verbale medico; patologia; domanda presentata
+~ Ho perso la voce e non posso più insegnare | Sono una maestra con una malattia grave, posso fare altro a scuola? | Docente dichiarato inidoneo, che cosa succede? | Non riesco più a stare in classe per la depressione | La commissione medica dice che non sono adatta all'insegnamento | Insegnante inidoneo e utilizzato in biblioteca | Mi vogliono dispensare dal servizio per malattia a scuola | Passare da professore a impiegato di segreteria per salute | Ho finito i giorni di malattia, sono di ruolo a scuola | Posso rifiutare il lavoro in segreteria se sono docente malata?

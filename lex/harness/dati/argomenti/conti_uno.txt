@@ -1,0 +1,130 @@
+# Corte dei conti: d.lgs. 174/2016 (codice di giustizia contabile) e l. 20/1994
+
+@ ar_invito_a_dedurre | Corte dei conti | lettera della Procura della Corte dei conti (invito a dedurre)
++ Prima della causa la Procura deve mandarti un invito che spiega il fatto e il danno, con almeno quarantacinque giorni per rispondere. {dlgs174_2016:67 notifica al presunto responsabile un atto di invito a dedurre} {dlgs174_2016:67 un termine non inferiore a quarantacinque giorni}
++ Puoi scrivere le tue difese anche senza avvocato. {dlgs174_2016:72 può presentare, anche senza l'assistenza di un difensore, deduzioni scritte}
++ Hai diritto di vedere e copiare tutto il fascicolo. {dlgs174_2016:71 il diritto di visionare e di estrarre copia di tutti documenti inseriti nel fascicolo istruttorio}
+> Puoi chiedere più tempo, almeno quindici giorni prima della scadenza. Avvisa subito la tua assicurazione. Anche se si può rispondere da soli, è il momento in cui l'avvocato serve di più.
+? data di notifica; fatto contestato; somma; assicurazione
+~ Mi è arrivato un invito a dedurre dalla Corte dei conti | Sono un sindaco e la Procura contabile mi chiede spiegazioni | Ho quarantacinque giorni per rispondere alla Corte dei conti | Posso vedere le carte dell'indagine contabile? | Il geometra del Comune ha ricevuto una lettera per danno allo Stato | Devo prendere un avvocato per l'invito a dedurre? | Sono dirigente scolastica e la procura contabile mi scrive | Mi serve più tempo per rispondere alla Procura regionale | Se rispondo bene all'invito archiviano?
+
+@ ar_quanto_paga_dipendente_pubblico | Corte dei conti | quanto può pagare chi ha causato un danno allo Stato
++ Se non c'è dolo né guadagno, si paga al massimo il 30 per cento del danno e mai più del doppio dello stipendio lordo di un anno. {l20:1 per un importo non superiore al 30 per cento del pregiudizio accertato} {l20:1 non superiore al doppio della retribuzione lorda}
++ Ognuno paga solo la sua parte, salvo chi ha agito con dolo. {l20:1 condanna ciascuno per la parte che vi ha preso}
++ Pagato tutto, finisce ogni altro effetto della condanna. {l20:1 determina la cessazione di ogni altro effetto della condanna medesima}
+> La colpa lieve non basta mai: serve il dolo o la colpa grave. Seguire un parere dell'autorità competente esclude la colpa grave.
+? somma contestata; stipendio dell'anno; dolo o colpa grave
+~ Quanto rischio di pagare se la Corte dei conti mi condanna? | Il danno è di duecentomila euro e io guadagno trentamila | Siamo in quattro ad aver firmato, chi paga? | Esiste un limite a quello che può chiedermi lo Stato? | Il giudice contabile può ridurre la somma? | Ho sbagliato in buona fede seguendo il parere dell'ufficio legale | Che cosa vuol dire colpa grave per un impiegato pubblico? | Dopo aver pagato posso tornare a fare il dirigente? | Mi hanno condannato per tutto il danno e non solo per la mia parte | Il danno all'immagine quanto costa?
+
+@ ar_prescrizione_danno_erariale | Corte dei conti | tempo massimo per chiedere un danno allo Stato
++ Il danno si può chiedere entro cinque anni dal fatto, anche se l'ente lo scopre dopo. {l20:1 si prescrive in ogni caso in cinque anni, decorrenti dalla data in cui si è verificato}
++ Se è stato nascosto apposta, i cinque anni partono dalla scoperta. {l20:1 in caso di occultamento doloso del danno}
++ Una lettera formale può allungare il tempo una sola volta, fino a sette anni in tutto. {dlgs174_2016:66 può essere interrotto per una sola volta} {dlgs174_2016:66 non può comunque eccedere i sette anni}
+> Durante la causa il tempo si ferma. La prescrizione va scritta nella prima difesa.
+? data del pagamento o del fatto; lettere ricevute; data dell'invito
+~ Mi contestano un danno di otto anni fa | Dopo quanti anni la Corte dei conti non può più chiedermi niente? | Il Comune mi ha scritto dopo sei anni per una spesa sbagliata | Quando si prescrive il danno all'erario? | L'ente ha scoperto l'errore solo adesso | Ho ricevuto una messa in mora dall'amministrazione, allunga i tempi? | Il fatto è del 2018, possono ancora citarmi? | Mi accusano di aver nascosto il danno | La prescrizione contabile parte dal pagamento o dalla delibera? | Sono in pensione da dieci anni e mi cercano
+
+@ ar_segnalare_spreco_pubblico | Corte dei conti | segnalare sprechi e danni di un ente pubblico
++ Il dirigente che scopre un danno deve denunciarlo alla Procura della Corte dei conti. {dlgs174_2016:52 devono presentarne tempestiva denuncia alla procura della Corte dei conti}
++ Può segnalarlo anche un cittadino, e il suo nome resta riservato. {dlgs174_2016:52 sono comunque riservate le generalità dei soggetti pubblici o privati che segnalano al procuratore regionale eventi di danno}
++ Servono fatti precisi, non sospetti generici. {dlgs174_2016:51 informazioni circostanziate e non riferibili a fatti ipotetici o indifferenziati}
+> Indica atti, date, importi e allega i documenti. La Procura non è obbligata a dirti come va a finire.
+? ente; fatti e date; documenti
+~ Voglio denunciare gli sprechi del mio Comune | Hanno pagato lavori mai fatti con soldi pubblici | A chi segnalo una consulenza inutile dell'ASL? | Sono impiegato e ho scoperto pagamenti doppi | Se segnalo alla Corte dei conti il mio nome si sa? | Il sindaco usa l'auto del Comune per le vacanze | L'ospedale ha comprato macchinari mai usati | Posso fare un esposto alla Corte dei conti senza avvocato? | Il mio capo mi ha detto di non denunciare il danno | Hanno assunto un parente per un incarico finto pagato dalla Regione
+
+@ ar_corte_conti_archivia | Corte dei conti | archiviazione della Procura contabile
++ Se il danno non c'è o mancano le prove la Procura archivia. {dlgs174_2016:69 il pubblico ministero dispone l'archiviazione del fascicolo istruttorio}
++ Il caso si riapre solo con elementi nuovi o nascosti apposta. {dlgs174_2016:70 dopo l'emanazione del formale provvedimento di archiviazione emergono elementi nuovi}
+> Se hai ricevuto l'invito a dedurre, l'archiviazione ti viene comunicata: conservala, serve anche per il lavoro e per l'assicurazione.
+? invito ricevuto; comunicazione di archiviazione; fatti nuovi
+~ La Corte dei conti ha archiviato la mia posizione | Possono riaprire il caso contabile dopo l'archiviazione? | Ho risposto all'invito e non so più nulla | Come so se la Procura contabile ha archiviato? | Mi hanno riaperto un fascicolo chiuso due anni fa | L'archiviazione della Corte dei conti vale anche per il penale? | Sono stato assolto nel penale, quella contabile va avanti? | Il mio Comune vuole i soldi anche se la Procura ha archiviato | Quanto dura l'indagine della Corte dei conti? | Dopo l'archiviazione mi rimborsano l'avvocato?
+
+@ ar_sequestro_corte_conti | Corte dei conti | casa e conti bloccati dalla Corte dei conti
++ La Procura contabile può far bloccare i beni prima della causa. {dlgs174_2016:74 il sequestro conservativo di beni mobili e immobili del presunto responsabile}
++ Contro la decisione si fa reclamo entro venti giorni. {dlgs174_2016:76 nel termine perentorio di venti giorni}
++ Per liberare i beni puoi offrire una cauzione o la garanzia di una banca. {dlgs174_2016:81 di versare una cauzione in denaro, ovvero offrire una fideiussione bancaria}
+> Può reclamare anche il familiare o l'estraneo a cui hanno bloccato un bene suo.
+? beni bloccati; data del decreto; somma contestata
+~ Hanno bloccato il mio conto per un danno al Comune | Come libero i beni bloccati dalla Procura contabile? | La casa sequestrata è anche di mia moglie | Quanti giorni ho per il reclamo contro il sequestro contabile? | Posso dare una fideiussione al posto della casa? | L'ex assessore ha venduto tutto prima della causa | Mio padre dirigente ASL ha i beni bloccati | Il conto cointestato è fermo per la causa contabile di mio marito | Mi hanno congelato la liquidazione in attesa della Corte dei conti | Vorrei vendere il terreno ma c'è un vincolo della Procura regionale
+
+@ ar_processo_corte_conti | Corte dei conti | causa davanti alla Corte dei conti
++ Per difendersi in causa serve l'avvocato. {dlgs174_2016:28 è obbligatorio il patrocinio di un avvocato}
++ Ci si costituisce almeno venti giorni prima dell'udienza. {dlgs174_2016:90 almeno venti giorni prima dell'udienza fissata}
++ Se vieni assolto nel merito, le spese le paga il tuo ente. {dlgs174_2016:31 il giudice non può disporre la compensazione delle spese del giudizio}
+> Porta delibere, pareri e ordini ricevuti: dimostrano come sono andate le cose e chi altro ha deciso.
+? citazione e data dell'udienza; ruolo che avevi; documenti
+~ Mi hanno citato in giudizio alla Corte dei conti | Sono un ex assessore e ho un'udienza contabile | Come mi difendo da un processo per danno erariale? | Chi paga il mio avvocato se vengo assolto dalla Corte dei conti? | Non mi sono presentato alla causa contabile | Il segretario comunale è citato insieme a me | In quale città si fa la causa della Corte dei conti? | Posso chiamare testimoni nel giudizio contabile? | Mi citano per una multa pagata dall'ente per colpa mia | La sentenza penale conta nella causa contabile?
+
+@ ar_chiudere_danno_erariale_meta | Corte dei conti | chiudere la causa contabile pagando una parte
++ Nella prima difesa puoi chiedere di chiudere pagando non più della metà della somma chiesta. {dlgs174_2016:130 mediante il pagamento di una somma non superiore al 50 per cento della pretesa risarcitoria azionata in citazione}
++ In appello si paga almeno il 70 per cento. {dlgs174_2016:130 non inferiore al 70 per cento del danno contestato in citazione}
++ Non si può se ti sei arricchito apposta. {dlgs174_2016:130 inammissibile nei casi di doloso arricchimento del danneggiante}
+> Serve il parere favorevole della Procura: parlane prima di depositare. Per danni fino a 10.000 euro il giudice può proporre lui una somma più bassa.
+? somma chiesta; fase della causa; guadagno personale
+~ Posso patteggiare con la Corte dei conti? | Vorrei pagare la metà e chiudere il danno erariale | C'è il rito abbreviato anche nella causa contabile? | Mi chiedono ottomila euro per una spesa del Comune | Sono stato condannato, posso chiudere in appello con uno sconto? | La Procura non è d'accordo sul rito abbreviato | Quando si chiede di pagare meno alla Corte dei conti? | Il giudice contabile mi propone di pagare una cifra ridotta | Conviene accordarsi per un danno piccolo all'ente? | Posso pagare a rate il danno al Comune?
+
+@ ar_appello_corte_conti | Corte dei conti | appello contro una sentenza della Corte dei conti
++ L'appello si fa entro sessanta giorni dalla notifica della sentenza. {dlgs174_2016:178 è di sessanta giorni}
++ Serve un avvocato abilitato alle giurisdizioni superiori. {dlgs174_2016:28 è obbligatorio il ministero di avvocato ammesso al patrocinio innanzi alle giurisdizioni superiori}
+> Se la sentenza non è stata notificata c'è un termine più lungo, un anno dalla pubblicazione. Nelle cause sulle pensioni si discutono solo le questioni di diritto.
+? data della notifica; tipo di causa; motivi
+~ Ho perso alla Corte dei conti, posso fare appello? | La sentenza di condanna per danno al Comune è ingiusta | Il mio avvocato non può andare in appello alla Corte dei conti | Mentre faccio appello devo pagare lo Stato? | La Corte dei conti mi ha negato la pensione privilegiata | Si va in Cassazione contro la Corte dei conti? | Sentenza contabile mai notificata, da quando parte il termine? | La Procura ha fatto appello contro la mia assoluzione | Ho trovato un documento nuovo dopo la condanna contabile
+
+@ ar_causa_pensione_pubblica | previdenza | causa per la pensione di un dipendente pubblico o militare
++ Per le pensioni pubbliche, militari e di guerra si va alla Corte dei conti della regione. {dlgs174_2016:151 In materia di ricorsi pensionistici civili, militari e di guerra}
++ Prima bisogna aver chiesto all'ente e aspettato la risposta, altrimenti il ricorso è respinto subito. {dlgs174_2016:153 si propongano domande sulle quali non si sia provveduto in sede amministrativa}
++ Se vinci, la sentenza vale subito. {dlgs174_2016:169 sono provvisoriamente esecutive}
+> Il ricorso si può spedire anche per raccomandata. Per i dipendenti privati invece si va dal giudice del lavoro.
+? decreto di pensione; domanda all'ente; differenza chiesta
+~ Sono un'insegnante in pensione e il calcolo è sbagliato | Ex militare, mi hanno negato la pensione privilegiata | A quale giudice vado per la pensione di un dipendente comunale? | L'INPS ha riliquidato la mia pensione da statale | Mio padre maresciallo ha una pensione più bassa dei colleghi | Hanno respinto la mia domanda di causa di servizio per la pensione | Devo fare ricorso all'INPS prima della Corte dei conti? | La vedova di un ferroviere fa causa per la pensione | Quanto costa la causa per la pensione alla Corte dei conti? | Mi trattengono soldi dalla pensione pubblica per un errore loro
+
+@ ar_pensione_ridotta_sospendere | previdenza | bloccare subito il taglio della pensione pubblica
++ Nel ricorso puoi chiedere al giudice di fermare la trattenuta, se il danno è grave. {dlgs174_2016:161 allegando un pregiudizio grave e irreparabile derivante dall'esecuzione dell'atto impugnato}
+> Allega spese fisse, affitto e cure: il danno va provato con i numeri. Se è l'INPS a chiedere indietro soldi presi in buona fede, spesso non deve essere restituito nulla.
+? lettera dell'ente; importo della trattenuta; spese mensili
+~ Mi tagliano la pensione da statale di trecento euro al mese | Vogliono indietro quindicimila euro di pensione pubblica | Si può sospendere la trattenuta sulla pensione dell'ex insegnante? | Mia madre vedova di un poliziotto ha la pensione dimezzata | L'ente ha sbagliato i conti e ora recupera sulla pensione | Come fermo il recupero prima della sentenza? | Con la trattenuta non arrivo a fine mese, sono ex infermiera ASL | Mi hanno revocato la pensione di guerra | L'INPS gestione pubblica ha ridotto l'assegno senza avvisare
+
+@ ar_maneggiare_soldi_pubblici | Corte dei conti | chi tiene soldi pubblici e deve fare il conto
++ Chi incassa o custodisce soldi pubblici deve presentare il conto entro sessanta giorni dalla fine dell'anno. {dlgs174_2016:139 entro il termine di sessanta giorni} {dlgs174_2016:139 presentano il conto giudiziale all'amministrazione di appartenenza}
++ Se non lo fa la Procura può farlo condannare. {dlgs174_2016:141 promuove il giudizio per la resa del conto}
++ Dopo cinque anni senza contestazioni il giudizio si chiude. {dlgs174_2016:150 Il giudizio sul conto si estingue decorsi cinque anni dal deposito del conto}
+> Vale anche per economi, tabaccai che incassano il bollo e albergatori che incassano la tassa di soggiorno, secondo le regole del settore.
+? ruolo; somme gestite; ultimo conto presentato
+~ Sono economo del Comune e non ho fatto il conto | La Corte dei conti mi chiede il conto giudiziale | Gestisco un albergo e verso l'imposta di soggiorno | Mancano dei soldi dalla cassa dell'ufficio | Il tesoriere è morto senza presentare il conto | Che cos'è un agente contabile? | Sono un consegnatario di beni della scuola | Ho lasciato l'incarico di cassiere e mi cercano dopo quattro anni | Mi multano perché ho presentato tardi il conto | Il concessionario dei parcheggi non dà i soldi al Comune
+
+@ ar_assicurazione_incarico_pubblico | Corte dei conti | assicurazione di chi amministra soldi pubblici
++ Chi prende un incarico in cui gestisce soldi pubblici deve prima assicurarsi per la colpa grave. {l20:1 è tenuto a stipulare, prima dell'assunzione dell'incarico, una polizza assicurativa}
++ La compagnia deve essere chiamata nella causa. {l20:1 l'impresa di assicurazione è litisconsorte necessario}
+> Il premio per la colpa grave lo paga di tasca sua il funzionario, non l'ente. Denuncia il caso appena arriva la prima lettera, non quando arriva la citazione.
+? incarico; polizza e data; prima richiesta ricevuta
+~ Sono stato nominato dirigente, devo assicurarmi? | L'assicurazione per colpa grave la paga il Comune? | Il sindaco deve avere una polizza? | La compagnia non copre il danno erariale | Ho un'assicurazione e la Corte dei conti mi ha citato | Quale polizza serve a un responsabile di procedimento? | Faccio il RUP e non sono assicurato | La polizza copre anche i fatti di prima? | Ho avvisato tardi la compagnia dell'invito a dedurre | Un insegnante ha bisogno di assicurazione per colpa grave?
+
+@ ar_politico_firma_tecnico | Corte dei conti | sindaco o assessore che si è fidato degli uffici
++ Il politico non risponde se in buona fede ha approvato atti preparati dagli uffici tecnici. {l20:1 la responsabilità non si estende ai titolari degli organi politici che in buona fede li abbiano approvati}
++ La buona fede si presume. {l20:1 si presume, fino a prova contraria, fatti salvi i casi di dolo}
++ Nelle votazioni paga solo chi ha votato a favore. {l20:1 si imputa esclusivamente a coloro che hanno espresso voto favorevole}
+> Se sei contrario fallo mettere a verbale. I pareri negativi degli uffici fanno cadere la protezione.
+? delibera; pareri degli uffici; come hai votato
+~ Sono consigliere e ho votato una delibera sbagliata | L'assessore firma quello che preparano gli uffici, risponde? | Il dirigente aveva dato parere favorevole | Mi sono astenuto, rischio lo stesso alla Corte dei conti? | Ero assente al voto della giunta contestata | Il sindaco dà la colpa al ragioniere | Abbiamo approvato una transazione e ci accusano di danno | Votai contro ma non risulta dal verbale | La giunta ha deciso contro il parere del tecnico | Un consigliere comunale può pagare per una delibera?
+
+@ ar_eredi_danno_erariale | Corte dei conti | eredi di chi ha causato un danno allo Stato
++ Il debito passa agli eredi solo se chi è morto si era arricchito e gli eredi ne hanno avuto un guadagno. {l20:1 nei casi di illecito arricchimento del dante causa e di conseguente indebito arricchimento degli eredi stessi}
+> Se ricevi una citazione al posto di un parente morto, chiedi quale guadagno ti attribuiscono: tocca alla Procura provarlo. Valuta l'eredità con beneficio di inventario.
+? chi è morto; somma; eredità accettata o no
+~ Mio padre era direttore ASL ed è morto durante la causa contabile | La Corte dei conti cerca me al posto di mio marito | Ereditiamo il danno erariale della mamma? | Il Comune chiede agli eredi i soldi dell'ex economo | Ho rinunciato all'eredità, la Procura contabile può cercarmi? | Mio nonno sindaco è morto, i nipoti pagano? | La condanna contabile era già definitiva quando è morto | Chiedono la casa di famiglia per un debito con lo Stato di papà | L'assicurazione copre anche gli eredi del dirigente? | Gli eredi devono comparire davanti alla Corte dei conti?
+
+@ ar_condanna_contabile_riscossione | Corte dei conti | condanna della Corte dei conti: come viene riscossa
++ La sentenza definitiva vale per il pignoramento. {dlgs174_2016:212 valgono come titolo per l'esecuzione forzata}
++ I soldi li chiede l'ente danneggiato. {dlgs174_2016:214 provvede l'amministrazione o l'ente titolare del credito}
++ L'ente può bloccare altre somme che ti deve un ufficio pubblico, come la buonuscita. {dlgs174_2016:82 possono richiedere la sospensione del pagamento}
+> Puoi chiedere le rate all'ente. Stipendio e pensione si possono prendere solo in parte.
+? sentenza definitiva; somma; stipendio o pensione
+~ Sono stato condannato dalla Corte dei conti e non ho i soldi | Il Comune mi pignora lo stipendio per il danno erariale | Mi hanno bloccato la liquidazione per una condanna contabile | Posso pagare a rate la condanna della Corte dei conti? | Chi incassa i soldi del danno erariale? | L'ente non ha mai chiesto i soldi all'ex dirigente condannato | Mi trattengono un quinto della pensione per il danno all'ASL | Dopo quanti anni scade la condanna contabile? | Arriva una cartella per la sentenza della Corte dei conti | Fermano il mio TFS dopo la condanna
+
+@ ar_interrogato_procura_contabile | Corte dei conti | chiamato a parlare dalla Procura contabile o dalla Guardia di Finanza
++ La Procura può sentire chi conosce i fatti, che può farsi accompagnare da un avvocato. {dlgs174_2016:60 l'audizione di soggetti informati} {dlgs174_2016:60 con l'avvertenza della facoltà di farsi assistere da un difensore di fiducia}
++ La Procura deve cercare anche le prove a tuo favore. {dlgs174_2016:55 svolge, altresì, accertamenti su fatti e circostanze a favore della persona individuata quale presunto responsabile}
++ Le indagini sono riservate fino all'invito a rispondere. {dlgs174_2016:57 sono riservate fino alla notificazione dell'invito a dedurre}
+> Prima di parlare chiedi se sei sentito come testimone o se rischi una contestazione. Rileggi il verbale prima di firmarlo.
+? invito ricevuto; argomento; ruolo nei fatti
+~ La Guardia di Finanza mi convoca per la Corte dei conti | Devo testimoniare davanti al procuratore contabile | Posso rifiutarmi di rispondere alla Procura della Corte dei conti? | Mi interrogano sulle spese del mio ufficio | Sono solo un impiegato e mi convocano per il dirigente | Posso farmi accompagnare dall'avvocato all'audizione contabile? | Vogliono i documenti della mia ditta per un contributo pubblico | Non mi dicono perché mi convoca la Corte dei conti | Hanno preso le carte nel mio ufficio in Comune | Ho parlato troppo con i finanzieri, posso correggere il verbale?

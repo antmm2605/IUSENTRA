@@ -16,10 +16,12 @@ from __future__ import annotations
 
 import re
 
+from lex.voce_giuridica.suffissi import ALTERNATIVE
+
 BLOCCO = 620
 _ORDINALI = {"primo": 1, "secondo": 2, "terzo": 3, "quarto": 4, "quinto": 5, "sesto": 6, "settimo": 7, "ottavo": 8,
              "nono": 9, "decimo": 10, "undicesimo": 11, "dodicesimo": 12, "ultimo": -1}
-_SUFFISSI = "bis|ter|quater|quinquies|sexies|septies|octies|novies|decies"
+_SUFFISSI = ALTERNATIVE
 _COMMA = re.compile(rf"\b(?:(?:il|al|del) )?(?:(?:comma|co) (\d{{1,2}}|{'|'.join(_ORDINALI)})(?: ({_SUFFISSI}))?"
                     rf"|({'|'.join(_ORDINALI)}) comma)( (?:dell|del|dello)(?= (?:articolo|art)\b))?\b ?")
 _CONTINUA = {"continua", "avanti", "prosegui", "vai avanti", "continua pure", "prosegua", "continui", "si continua", "il seguito"}

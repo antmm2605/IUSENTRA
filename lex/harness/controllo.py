@@ -11,6 +11,8 @@ import re
 from dataclasses import dataclass, field
 from functools import lru_cache
 
+from lex.voce_giuridica.suffissi import ALTERNATIVE, nomi_articolo
+
 from .modello import Analisi, Punto
 from .norme import NORME, contiene, contiene_nel_comma, testo_norma
 
@@ -39,7 +41,7 @@ def _sigle_catalogo(_quante: int) -> dict[str, tuple[str, ...]]:
 
 
 _ATTO = r"(cod\. strada|c\.d\.s\.|cod\. ass\.|st\. lav\.|c\.p\.a\.|c\.p\.c\.|c\.p\.p\.|c\.c\.|c\.p\.|d\.l\. 132/2014|d\.lgs\. 28/2010|l\. \d{2,4}/\d{4}|d\.lgs\. \d+/\d{4}|d\.p\.r\. \d+/\d{4})"
-_NUM = r"\d{1,4}(?:-(?:bis|ter|quater|quinquies|sexies|septies|octies|novies|nonies|decies|undecies|duodecies))?(?:\.\d{1,2})?"
+_NUM = rf"\d{{1,4}}(?:-(?:{ALTERNATIVE}))?(?:\.\d{{1,2}})?"
 _CITAZIONE = re.compile(r"\bartt?\.\s*((?:" + _NUM + r")(?:(?:\s*,\s*|\s+e\s+|\s*-\s*)" + _NUM + r")*)"
                         r"(?:\s*(?:ss\.|e ss\.|seg\w*))?(?:,\s*comm[ai]\s*[\d\s,e-]+(?:,\s*n+\.\s*[\d-]+(?:-bis)?)?)?(?:,)?\s+" + _ATTO,
                         re.IGNORECASE)
@@ -50,7 +52,9 @@ def chiave_da_citazione(numero: str, atto: str) -> str:
     sigle = _sigle_catalogo(len(NORME)).get(atto)
     if not sigle:
         return ""
-    chiavi = [f"{sigla}:{numero.lower().replace('-', '').replace('.', '')}" for sigla in sigle]
+    # «98-octiesdecies» in Gazzetta è «98duodevicies» nell'archivio: lo stesso articolo si cerca con tutti e due i nomi.
+    nomi = nomi_articolo(numero.lower().replace("-", "").replace(".", ""))
+    chiavi = [f"{sigla}:{nome}" for sigla in sigle for nome in nomi]
     return next((c for c in chiavi if c in NORME), chiavi[0])
 
 

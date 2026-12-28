@@ -124,6 +124,60 @@ ATTI = {
     "l21_1992": ("l. 21/1992", "l. 21/1992 (taxi e noleggio con conducente)", "legge:1992-01-15;21"),
     "l447_1995": ("l. 447/1995", "l. 447/1995 (inquinamento acustico)", "legge:1995-10-26;447"),
     "dm37_2008": ("d.m. 37/2008", "d.m. 37/2008 (impianti negli edifici)", "ministero.sviluppo.economico:decreto:2008-01-22;37"),
+    "l339_1958": ("l. 339/1958", "l. 339/1958", "legge:1958-04-02;339"),
+    "dlgs257_2016": ("d.lgs. 257/2016", "d.lgs. 257/2016", "decreto.legislativo:2016-12-16;257"),
+    "dl83_2012": ("d.l. 83/2012", "d.l. 83/2012", "decreto.legge:2012-06-22;83"),
+    "l1159_1929": ("l. 1159/1929", "l. 1159/1929", "legge:1929-06-24;1159"),
+    "l29_1979": ("l. 29/1979", "l. 29/1979", "legge:1979-02-07;29"),
+    "l45_1990": ("l. 45/1990", "l. 45/1990", "legge:1990-03-05;45"),
+    "dlgs184_1997": ("d.lgs. 184/1997", "d.lgs. 184/1997", "decreto.legislativo:1997-04-30;184"),
+    "dlgs195_2008": ("d.lgs. 195/2008", "d.lgs. 195/2008", "decreto.legislativo:2008-11-19;195"),
+    "l232_2016": ("l. 232/2016", "l. 232/2016", "legge:2016-12-11;232"),
+    "l77_1955": ("l. 77/1955", "l. 77/1955", "legge:1955-02-12;77"),
+    "l235_2000": ("l. 235/2000", "l. 235/2000", "legge:2000-08-18;235"),
+    "l249_1997": ("l. 249/1997", "l. 249/1997", "legge:1997-07-31;249"),
+    "dlgs210_2021": ("d.lgs. 210/2021", "d.lgs. 210/2021", "decreto.legislativo:2021-11-08;210"),
+    "l69_1963": ("l. 69/1963", "l. 69/1963", "legge:1963-02-03;69"),
+    "l38_2010": ("l. 38/2010", "l. 38/2010", "legge:2010-03-15;38"),
+    "l342_2000": ("l. 342/2000", "l. 342/2000", "legge:2000-11-21;342"),
+    "l508_1988": ("l. 508/1988", "l. 508/1988", "legge:1988-11-21;508"),
+    "com": ("cod. ord. militare", "cod. ord. militare", "decreto.legislativo:2010-03-15;66"),
+    "dlgs171_2005": ("d.lgs. 171/2005", "d.lgs. 171/2005", "decreto.legislativo:2005-07-18;171"),
+    "l328": ("l. 328/2000", "l. 328/2000", "legge:2000-11-08;328"),
+    "l175_2021": ("l. 175/2021", "l. 175/2021", "legge:2021-11-10;175"),
+    "dlgs4_2012": ("d.lgs. 4/2012", "d.lgs. 4/2012", "decreto.legislativo:2012-01-09;4"),
+    "rd1604": ("r.d. 1604/1931", "r.d. 1604/1931", "regio.decreto:1931-10-08;1604"),
+    "dlgs231_2017": ("d.lgs. 231/2017", "d.lgs. 231/2017", "decreto.legislativo:2017-12-15;231"),
+    "l578_1993": ("l. 578/1993", "l. 578/1993", "legge:1993-12-29;578"),
+    "dlgs286_2005": ("d.lgs. 286/2005", "d.lgs. 286/2005", "decreto.legislativo:2005-11-21;286"),
+    "l298_1974": ("l. 298/1974", "l. 298/1974", "legge:1974-06-06;298"),
+    "l4_2013": ("l. 4/2013", "l. 4/2013", "legge:2013-01-14;4"),
+    "l1_1990": ("l. 1/1990", "l. 1/1990", "legge:1990-01-04;1"),
+    "l174_2005": ("l. 174/2005", "l. 174/2005", "legge:2005-08-17;174"),
+    "dlgs40_2017": ("d.lgs. 40/2017", "d.lgs. 40/2017", "decreto.legislativo:2017-03-06;40"),
+    "l10_2020": ("l. 10/2020", "l. 10/2020", "legge:2020-02-10;10"),
+    "dpr275": ("d.P.R. 275/1999", "d.P.R. 275/1999", "decreto.del.presidente.della.repubblica:1999-03-08;275"),
+    "l107_2015": ("l. 107/2015", "l. 107/2015", "legge:2015-07-13;107"),
+    "l353_2000": ("l. 353/2000", "l. 353/2000", "legge:2000-11-21;353"),
+    "l135_1990": ("l. 135/1990", "l. 135/1990", "legge:1990-06-05;135"),
+    "rd635": ("r.d. 635/1940", "r.d. 635/1940", "regio.decreto:1940-05-06;635"),
+    "l67_2006": ("l. 67/2006", "l. 67/2006 (discriminazione delle persone con disabilità)", "legge:2006-03-01;67"),
+    "rdl652": ("r.d.l. 652/1939", "r.d.l. 652/1939 (catasto edilizio)", "regio.decreto.legge:1939-04-13;652"),
+    "dpr138": ("d.P.R. 138/1998", "d.P.R. 138/1998 (tariffe catastali)", "decreto.del.presidente.della.repubblica:1998-03-23;138"),
+    "dlgs368": ("d.lgs. 368/1999", "d.lgs. 368/1999 (formazione dei medici)", "decreto.legislativo:1999-08-17;368"),
+    "l47_1985": ("l. 47/1985", "l. 47/1985 (condono edilizio)", "legge:1985-02-28;47"),
+    "dpr105_2000": ("d.P.R. 105/2000", "d.P.R. 105/2000", "decreto.del.presidente.della.repubblica:2000-03-09;105"),
+    "dpr104_2000": ("d.P.R. 104/2000", "d.P.R. 104/2000", "decreto.del.presidente.della.repubblica:2000-03-09;104"),
+    "dl35_2005": ("d.l. 35/2005", "d.l. 35/2005", "decreto.legge:2005-03-14;35"),
+    "dl1_2012": ("d.l. 1/2012", "d.l. 1/2012", "decreto.legge:2012-01-24;1"),
+    "l203_2024": ("l. 203/2024", "l. 203/2024", "legge:2024-12-13;203"),
+    "dlgs228_2001": ("d.lgs. 228/2001", "d.lgs. 228/2001", "decreto.legislativo:2001-05-18;228"),
+    "dl148_2017": ("d.l. 148/2017", "d.l. 148/2017", "decreto.legge:2017-10-16;148"),
+    "l233_2012": ("l. 233/2012", "l. 233/2012 (equo compenso dei giornalisti)", "legge:2012-12-31;233"),
+    "dlgs71_2011": ("d.lgs. 71/2011", "d.lgs. 71/2011 (uffici consolari)", "decreto.legislativo:2011-02-03;71"),
+    "rd1775": ("r.d. 1775/1933", "r.d. 1775/1933 (acque e impianti elettrici)", "regio.decreto:1933-12-11;1775"),
+    "l475_1925": ("l. 475/1925", "l. 475/1925", "legge:1925-04-19;475"),
+    "dlgs546": ("d.lgs. 546/1992", "d.lgs. 546/1992 (processo tributario)", "decreto.legislativo:1992-12-31;546"),
     "rdl636": ("r.d.l. 636/1939", "r.d.l. 636/1939", "regio.decreto.legge:1939-04-14;636"),
     "dlgs230": ("d.lgs. 230/2021", "d.lgs. 230/2021", "decreto.legislativo:2021-12-29;230"),
     "l160_2019": ("l. 160/2019", "l. 160/2019", "legge:2019-12-27;160"),
@@ -319,10 +373,24 @@ def _art(numero: str) -> str:
     return numero.replace("-", "")
 
 
+# Il testo elettronico di Normattiva numera in latino classico gli articoli aggiunti oltre il quattordicesimo; negli atti
+# si citano con il nome della Gazzetta (codice del consumo artt. 135-sexiesdecies e seguenti).
+_NOME_IN_GAZZETTA = {"sexdecies": "sexiesdecies", "duodevicies": "octiesdecies", "undevicies": "noviesdecies"}
+
+
+def _citato(numero: str) -> str:
+    """«135-duodevicies» → «135-octiesdecies», «135-viciessemel» → «135-vicies semel»."""
+    base, trattino, suffisso = numero.partition("-")
+    if suffisso.startswith("vicies") and suffisso != "vicies":
+        suffisso = f"vicies {suffisso[len('vicies'):]}"
+    return f"{base}{trattino}{_NOME_IN_GAZZETTA.get(suffisso, suffisso)}"
+
+
 def _v(atto: str, numero: str, rubrica: str) -> tuple[str, str, str, str, str, str]:
     estremi_atto, sigla, urn = ATTI[atto]
     chiave = f"{atto}:{_art(numero).replace('.', '')}"
-    return (chiave, f"art. {numero} {estremi_atto}", f"art. {numero} {sigla}", rubrica, urn, _art(numero))
+    citato = _citato(numero)
+    return (chiave, f"art. {citato} {estremi_atto}", f"art. {citato} {sigla}", rubrica, urn, _art(numero))
 
 
 NORME_MATERIE: tuple[tuple[str, str, str, str, str, str], ...] = (

@@ -20,12 +20,14 @@ import time
 import urllib.request
 from dataclasses import dataclass
 
+from lex.voce_giuridica.suffissi import ALTERNATIVE
+
 from .controllo import citazioni
 
 _DATA = re.compile(r"\b\d{2}/\d{2}/\d{4}\b")
 _IMPORTO = re.compile(r"€\s?\d{1,3}(?:\.\d{3})*(?:,\d{2})?")
 _ARTICOLO = re.compile(
-    r"\bart(?:icolo)?\.?\s*(\d+(?:\s*[-–]?\s*(?:bis|ter|quater|quinquies))?)\b",
+    rf"\bart(?:icolo)?\.?\s{{0,4}}(\d{{1,5}}(?:\s{{0,3}}[-–]?\s{{0,3}}(?:{ALTERNATIVE}))?)\b",
     re.I,
 )
 _SOGLIE_DI_RISCHIO = ("rischio elevato", "rischio basso")

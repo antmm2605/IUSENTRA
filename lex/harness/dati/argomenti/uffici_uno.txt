@@ -1,0 +1,145 @@
+# Cittadini e uffici pubblici: l. 241/1990, d.P.R. 445/2000, codice dell'amministrazione digitale
+
+@ ar_chi_segue_la_pratica | amministrativo | ufficio che non dice chi segue la pratica
++ Ogni pratica ha un responsabile: il nome va dato a te e a chiunque sia interessato, se lo chiede. {l241:5 il nominativo del responsabile del procedimento sono comunicati ai soggetti di cui all'articolo 7 e, a richiesta, a chiunque vi abbia interesse}
++ Se nessuno è stato indicato, risponde il capo dell'ufficio. {l241:5 è considerato responsabile del singolo procedimento il funzionario preposto alla unità organizzativa}
++ Deve far andare avanti la pratica, e può farti correggere una domanda sbagliata o incompleta. {l241:6 adotta ogni misura per l'adeguato e sollecito svolgimento dell'istruttoria} {l241:6 la rettifica di dichiarazioni o istanze erronee o incomplete}
+> Scrivi una PEC con il numero di protocollo e chiedi nome, telefono e data prevista per la risposta.
+? ufficio; numero di protocollo; data della domanda
+~ In Comune mi rimbalzano da un ufficio all'altro | Nessuno sa dirmi chi ha in mano la mia pratica | Come trovo il responsabile del procedimento? | Allo sportello non vogliono darmi il nome del funzionario | La mia domanda è ferma e non so con chi parlare | Il funzionario che seguiva la pratica è andato in pensione | Ho sbagliato un dato nella domanda, posso correggerlo? | Mi hanno chiuso la pratica perché mancava un foglio | Chiamo la Regione e non risponde nessuno | Voglio sapere a che punto è la mia richiesta in Comune
+
+@ ar_ricevuta_domanda | amministrativo | ufficio che non dà la ricevuta della domanda
++ Quando presenti una domanda devono darti subito una ricevuta, anche online, con i tempi della risposta. {l241:18bis è rilasciata immediatamente, anche in via telematica, una ricevuta, che attesta l'avvenuta presentazione dell'istanza}
++ La data di protocollo deve essere quella vera di consegna. {l241:18bis non può comunque essere diversa da quella di effettiva presentazione}
++ La domanda vale anche se la ricevuta non te l'hanno data. {l241:18bis producono effetti anche in caso di mancato rilascio della ricevuta}
+> Se allo sportello rifiutano, manda la stessa domanda per PEC o raccomandata: la prova della data te la dà la spedizione.
+? ufficio; data di consegna; come l'hai consegnata
+~ Ho consegnato la domanda e non mi hanno dato niente in mano | L'ufficio ha protocollato la mia richiesta tre giorni dopo | Senza numero di protocollo la mia domanda vale? | Il Comune dice di non aver mai ricevuto la mia pratica | L'impiegata si è rifiutata di timbrarmi la copia | Per un protocollo in ritardo ho perso il bando | Ho mandato la domanda online e non è arrivata nessuna conferma | Come dimostro di aver presentato la richiesta in tempo? | Mi serve la prova che ho portato i documenti all'ufficio | La ricevuta non dice entro quando rispondono
+
+@ ar_documenti_che_hanno_gia | amministrativo | ufficio che chiede certificati o documenti che ha già
++ Gli uffici pubblici non possono chiederti certificati: basta la tua dichiarazione. {dpr445:40 i certificati e gli atti di notorietà sono sempre sostituiti dalle dichiarazioni di cui agli articoli 46 e 47}
++ I documenti che un ufficio pubblico ha già se li devono procurare loro: tu dici solo dove sono. {l241:18 sono acquisiti d'ufficio quando sono in possesso dell'amministrazione procedente} {l241:18 può richiedere agli interessati i soli elementi necessari per la ricerca dei documenti}
++ L'impiegato che pretende il certificato o rifiuta la dichiarazione viola i suoi doveri. {dpr445:74 la mancata accettazione delle dichiarazioni sostitutive di certificazione}
+> Fai notare per iscritto queste regole e consegna la dichiarazione firmata con la copia del documento. Per i certificati medici le regole sono diverse: servono davvero.
+? ufficio; documento richiesto; chi lo ha già
+~ La scuola vuole il certificato di residenza | Il Comune mi chiede un foglio che ha già in archivio | L'INPS pretende lo stato di famiglia in carta bollata | Mi hanno rifiutato l'autocertificazione allo sportello | Devo portare il certificato di nascita all'università? | La Regione vuole la copia di un atto fatto dal Comune | Mi rimandano indietro perché manca un certificato | L'ASL mi chiede documenti che ho già consegnato l'anno scorso | Devo fare la fila in tre uffici per gli stessi dati | Allo sportello vogliono l'originale del certificato di matrimonio
+
+@ ar_funzionario_di_parte | amministrativo | impiegato pubblico che decide su amici, parenti o nemici
++ Chi segue o firma una pratica deve farsi da parte se ha un interesse personale, anche solo possibile. {l241:6bis devono astenersi in caso di conflitto di interessi, segnalando ogni situazione di conflitto, anche potenziale}
++ L'atto firmato lo stesso si può far annullare. {l241:21octies È annullabile il provvedimento amministrativo adottato in violazione di legge}
+> Segnala subito il fatto per iscritto al dirigente e al responsabile anticorruzione, con le prove del legame. Contro l'atto il ricorso al TAR va fatto entro sessanta giorni.
+? chi ha deciso; legame con l'altra persona; atto e data
+~ Il geometra del Comune è cugino del vicino che mi fa la guerra | Chi ha deciso la mia pratica è il cognato del mio concorrente | L'impiegato che mi ha negato il permesso ce l'ha con me | Il funzionario lavora anche per la ditta che ha vinto | In commissione c'era lo zio di chi ha avuto il posto | Il tecnico comunale ha un interesse nel terreno accanto | Posso chiedere che la mia pratica passi a un altro funzionario? | Il responsabile dell'ufficio è il mio ex marito | La dirigente ha firmato un atto a favore di suo figlio | Il vigile che mi fa i controlli è parente del bar di fronte
+
+@ ar_dire_la_mia_su_pratica_altrui | amministrativo | intervenire nella pratica di un altro che mi danneggia
++ Chi può essere danneggiato da una decisione può entrare nella pratica, anche con un comitato. {l241:9 cui possa derivare un pregiudizio dal provvedimento, hanno facoltà di intervenire nel procedimento}
++ Può vedere le carte e mandare osservazioni scritte: l'ufficio deve tenerne conto. {l241:10 di prendere visione degli atti del procedimento} {l241:10 di presentare memorie scritte e documenti, che l'amministrazione ha l'obbligo di valutare}
+> Fallo prima che l'ufficio decida: dopo resta il ricorso. Spiega in che modo la decisione ti tocca, con foto e mappe.
+? pratica dell'altro; perché ti danneggia; se è già stata decisa
+~ Vogliono aprire una discoteca sotto casa mia, posso oppormi in Comune? | Il vicino ha chiesto un permesso e voglio dire la mia | Con il comitato di quartiere vogliamo fermare l'antenna | Stanno per autorizzare una discarica vicino al paese | Come mando osservazioni su un progetto del Comune? | La ditta accanto ha chiesto di ampliare il capannone | Posso vedere il progetto che presenteranno di fronte a me? | Il Comune sta decidendo senza ascoltare i residenti | Ho mandato una lettera contro il permesso e non mi hanno risposto
+
+@ ar_accordo_con_ente | amministrativo | accordo scritto con il Comune o un altro ente
++ L'ente può mettersi d'accordo con te invece di decidere da solo. {l241:11 accordi con gli interessati al fine di determinare il contenuto discrezionale del provvedimento finale ovvero in sostituzione di questo}
++ L'accordo deve essere scritto, altrimenti è nullo. {l241:11 debbono essere stipulati, a pena di nullità per atto scritto}
++ L'ente può tirarsi indietro per un interesse pubblico nuovo, ma deve pagarti un indennizzo. {l241:11 Per sopravvenuti motivi di pubblico interesse l'amministrazione recede unilateralmente dall'accordo, salvo l'obbligo di provvedere alla liquidazione di un indennizzo}
+> Le promesse a voce dell'assessore non valgono. Le liti su questi accordi vanno al TAR.
+? ente; testo dell'accordo; che cosa non è stato rispettato
+~ Il sindaco mi ha promesso una cosa a voce | Il Comune non rispetta l'accordo firmato con me | Possiamo trovare un'intesa con il Comune invece di fare causa? | L'ente vuole annullare la convenzione che abbiamo firmato | Ho ceduto un pezzo di terreno al Comune in cambio di un permesso | L'assessore mi aveva garantito la concessione | Il nuovo sindaco non riconosce l'accordo del vecchio | Mi propongono un accordo per chiudere la pratica | Ho un patto scritto con la Regione e ora si tirano indietro | Posso chiedere un incontro per trattare con l'ufficio?
+
+@ ar_contributi_dati_a_piacere | amministrativo | contributi del Comune dati senza regole chiare
++ Prima di dare soldi o aiuti l'ente deve stabilire e rendere note le regole per averli. {l241:12 dei criteri e delle modalità cui le amministrazioni stesse devono attenersi}
++ Ogni decisione deve far vedere che le regole sono state seguite. {l241:12 L'effettiva osservanza dei criteri e delle modalità di cui al comma 1 deve risultare dai singoli provvedimenti}
+> Chiedi copia del regolamento, della graduatoria e delle domande degli altri. Il ricorso al TAR va fatto entro sessanta giorni da quando sai della decisione.
+? contributo; graduatoria; motivo dell'esclusione
+~ Il Comune dà i soldi sempre alla stessa associazione | Mi hanno escluso dal contributo senza spiegare | Il sussidio l'hanno dato a chi sta meglio di me | La Pro loco amica del sindaco prende tutto | Non esiste un bando per i contributi alle società sportive | Perché la mia domanda di aiuto economico non è passata? | Hanno cambiato i punteggi del bonus dopo le domande | Il patrocinio con contributo l'ha avuto solo il cugino dell'assessore | Come si contesta la graduatoria di un bonus comunale? | L'aiuto per l'affitto è finito e nessuno sa con che criterio
+
+@ ar_parere_che_manca | amministrativo | pratica ferma perché manca il parere di un altro ufficio
++ Il parere va dato di regola entro venti giorni; se non arriva, l'ufficio va avanti senza. {l241:16 entro venti giorni dal ricevimento della richiesta} {l241:16 l'amministrazione richiedente procede indipendentemente dall'espressione del parere}
++ Il nulla osta di un'altra amministrazione che non risponde entro trenta giorni si considera dato. {l241:17bis entro trenta giorni dal ricevimento dello schema di provvedimento} {l241:17bis lo stesso si intende acquisito}
++ Per ambiente, paesaggio, beni culturali e salute i tempi sono più lunghi o il parere serve sempre. {l241:16 da amministrazioni preposte alla tutela ambientale, paesaggistica, territoriale e della salute dei cittadini}
+> Scrivi al responsabile della pratica chiedendo di concludere e ricorda i termini scaduti. Se non decide, c'è il ricorso contro il silenzio.
+? pratica; ufficio che non risponde; data della richiesta
+~ La mia pratica aspetta il parere della Soprintendenza | Il Comune dice che manca il nulla osta della Provincia | Da sei mesi aspettano la risposta dei vigili del fuoco | L'ASL non manda il parere e io non posso aprire | Un ufficio dà la colpa all'altro | Se l'altro ente tace la pratica può andare avanti? | Tutto fermo perché l'ARPA non risponde | Aspetto il via libera dell'ente parco | Quanto tempo ha un ufficio per dare un parere? | La commissione non si riunisce mai e la mia domanda è bloccata
+
+@ ar_conferenza_di_servizi | amministrativo | pratica con tanti uffici insieme (conferenza di servizi)
++ Se servono più permessi, l'ufficio che segue la pratica deve chiamare tutti gli altri insieme. {l241:14 è sempre indetta dall'amministrazione procedente quando la conclusione positiva del procedimento è subordinata all'acquisizione di più pareri}
++ Puoi chiederlo anche tu. {l241:14 anche su richiesta dell'interessato, da una delle amministrazioni procedenti}
++ Gli altri uffici hanno al massimo trenta giorni, sessanta per ambiente, beni culturali e salute. {l241:14bis il termine perentorio, comunque non superiore a trenta giorni} {l241:14bis il suddetto termine è fissato in sessanta giorni}
+> Chi non risponde nei tempi, di regola, è come se avesse detto sì.
+? progetto; uffici coinvolti; date delle richieste
+~ Per aprire l'agriturismo devo chiedere a cinque uffici | Che cos'è la conferenza di servizi? | Il mio progetto va in conferenza dei servizi | Ho bisogno di permessi da Comune, Provincia e ASL | Nella conferenza un ente ha detto no e si è fermato tutto | Posso partecipare alla riunione degli uffici sul mio impianto? | Quanto dura una conferenza di servizi? | Un ufficio non si è presentato alla conferenza | Devo installare un impianto e servono sette autorizzazioni | Si può chiedere una riunione unica di tutti gli uffici?
+
+@ ar_ordine_mai_comunicato | amministrativo | ordine o divieto dell'ufficio mai comunicato
++ Un ordine o un divieto vale per te solo da quando te lo comunicano. {l241:21bis acquista efficacia nei confronti di ciascun destinatario con la comunicazione allo stesso}
++ Se è urgente vale subito. {l241:21bis aventi carattere cautelare ed urgente sono immediatamente efficaci}
++ Se le persone sono tantissime, può bastare un avviso pubblico. {l241:21bis mediante forme di pubblicità idonee}
+> Il tempo per fare ricorso parte da quando lo ricevi o ne hai piena conoscenza. Conserva la busta con la data.
+? tipo di ordine; come l'hai saputo; data
+~ Mi contestano di non aver rispettato un ordine che non ho mai ricevuto | Il Comune ha spedito l'ordinanza al vecchio indirizzo | Ho saputo del divieto dal vicino | L'ordine era solo appeso in municipio | Mi hanno revocato la licenza senza avvisarmi | Il provvedimento è arrivato dopo la data in cui dovevo obbedire | Non mi hanno mai notificato la decisione | Hanno chiuso il pozzo con un avviso sul sito del Comune | L'ordinanza vale se l'ha ritirata la portinaia? | Mi multano per una regola di cui nessuno mi ha avvertito
+
+@ ar_comune_fa_i_lavori_al_posto_mio | amministrativo | Comune che fa i lavori al posto mio e chiede i soldi
++ Se non obbedisci a un ordine, l'ente può fare eseguire i lavori a tue spese solo nei casi previsti dalla legge. {l241:21ter Nei casi e con le modalità stabiliti dalla legge, le pubbliche amministrazioni possono imporre coattivamente l'adempimento degli obblighi nei loro confronti}
++ Prima deve mandarti un avviso con tempi e modi. {l241:21ter previa diffida} {l241:21ter indica il termine e le modalità dell'esecuzione da parte del soggetto obbligato}
+> Se l'ordine è sbagliato fai ricorso subito e chiedi la sospensione. Se è giusto conviene fare i lavori da soli: di solito costano meno. Contesta le spese non dimostrate.
+? ordine ricevuto; diffida; conto chiesto
+~ Hanno demolito il mio capanno e vogliono i soldi | Mi chiedono dodicimila euro per la messa in sicurezza del palazzo | L'ente ha pulito il mio terreno senza avvisarmi | Se non rifaccio il muro ci pensa il Comune? | Il conto dei lavori fatti dal Comune è esagerato | Mi hanno svuotato il cortile per ordine del sindaco | Non ho soldi per fare i lavori ordinati | Il Comune minaccia di entrare e fare tutto a mie spese | Mi hanno mandato la cartella per la rimozione dell'amianto
+
+@ ar_far_sospendere_un_atto | amministrativo | chiedere all'ufficio di sospendere un suo atto
++ L'ufficio che ha fatto l'atto può sospenderlo per motivi seri e per un tempo preciso. {l241:21quater può essere sospesa, per gravi ragioni e per il tempo strettamente necessario, dallo stesso organo che lo ha emanato}
++ La sospensione si può allungare una volta sola. {l241:21quater può essere prorogato o differito per una sola volta}
+> Attenzione: la richiesta all'ufficio non ferma il tempo per il ricorso. Prepara insieme il ricorso al TAR con la domanda di sospensiva.
+? atto e data in cui l'hai ricevuto; motivo; danno che ti fa
+~ Posso chiedere al Comune di fermare l'ordinanza per qualche mese? | L'ufficio può congelare la sua decisione? | Devo lasciare il locale fra dieci giorni e mi serve tempo | Hanno sospeso la mia autorizzazione senza dire fino a quando | La sospensione della licenza dura da un anno | Come si chiede la sospensione di un provvedimento all'ufficio? | L'ente ha prorogato due volte la sospensione | Il dirigente dice che può bloccare tutto lui | Se chiedo la sospensione posso aspettare a fare ricorso? | Mi hanno sospeso il contributo in attesa di controlli
+
+@ ar_atto_pubblico_nullo | amministrativo | atto di un ufficio pubblico completamente nullo
++ È nullo l'atto senza le parti essenziali, fatto da chi non aveva nessun potere o contro una sentenza definitiva. {l241:21septies È nullo il provvedimento amministrativo che manca degli elementi essenziali, che è viziato da difetto assoluto di attribuzione, che è stato adottato in violazione o elusione del giudicato}
++ Per farlo dichiarare nullo ci sono centottanta giorni. {cpa:31 si propone entro il termine di decadenza di centottanta giorni}
+> Sono casi rari: quasi sempre l'atto è solo annullabile e il tempo per il ricorso è di sessanta giorni. Nel dubbio rispetta il termine più breve.
+? atto; chi l'ha firmato; sentenza precedente
+~ L'ordinanza non è firmata da nessuno | Il Comune ha rifatto lo stesso atto già annullato dal giudice | Che differenza c'è fra atto nullo e annullabile? | Un ente che non c'entra niente mi ha dato un ordine | Il provvedimento non dice nemmeno che cosa devo fare | L'ufficio ignora la sentenza e decide di nuovo contro di me | Entro quando si chiede la nullità di un provvedimento? | La delibera non ha data né firma | Il decreto è di un ente che non esiste più | L'atto amministrativo nullo va rispettato lo stesso?
+
+@ ar_errore_di_forma_ufficio | amministrativo | piccolo errore di forma in un atto dell'ufficio
++ Un errore di forma non basta se è chiaro che la decisione doveva essere proprio quella. {l241:21octies sia palese che il suo contenuto dispositivo non avrebbe potuto essere diverso da quello in concreto adottato}
++ Se non ti hanno avvisato dell'inizio della pratica, tocca all'ufficio dimostrare che non cambiava niente. {l241:21octies qualora l'amministrazione dimostri in giudizio che il contenuto del provvedimento non avrebbe potuto essere diverso}
++ Se era una tua domanda e non ti hanno avvisato prima del no, l'errore conta sempre. {l241:21octies non si applica al provvedimento adottato in violazione dell'articolo 10-bis}
+> Nel ricorso spiega che cosa avresti detto o portato, se ti avessero avvisato: è quello che fa la differenza.
+? atto; errore; che cosa avresti potuto dire
+~ Non mi hanno avvisato dell'inizio del procedimento | L'atto cita una legge sbagliata | Manca la motivazione nel provvedimento | Posso vincere per un vizio di forma? | Il Comune ha scritto un numero civico diverso | Mi hanno detto no senza il preavviso di rigetto | C'è una data sbagliata nel provvedimento del Comune | L'avviso di avvio del procedimento non è mai arrivato | La lettera del Comune non dice entro quando fare ricorso
+
+@ ar_domanda_per_pec_o_email | amministrativo | mandare una domanda a un ufficio per email o PEC
++ Tutte le domande agli uffici pubblici si possono mandare in modo telematico. {dpr445:38 possono essere inviate anche per fax e via telematica}
++ Valgono se firmate digitalmente, se entri con SPID o carta d'identità elettronica, se alleghi la copia del documento o se le mandi dalla tua PEC. {dlgs82:65 sono sottoscritte e presentate unitamente alla copia del documento d'identità} {dlgs82:65 attraverso il sistema pubblico di identità digitale (SPID), la carta di identità elettronica o la carta nazionale dei servizi}
++ Puoi incaricare un'altra persona di presentarle e ritirare gli atti. {dpr445:38 Il potere di rappresentanza per la formazione e la presentazione di istanze}
+> L'email normale può bastare con foglio firmato e documento, ma non prova che è arrivata: per i termini usa la PEC o il portale.
+? ufficio; come vuoi inviarla; scadenza
+~ Posso mandare la domanda al Comune con una email normale? | Non ho la PEC, come scrivo alla Regione? | L'ufficio dice che devo andare di persona | Hanno scartato la mia domanda perché non era firmata digitalmente | Vale la domanda inviata dalla PEC di mio marito? | Devo per forza usare lo SPID per fare richiesta? | Mio padre non sa usare il computer, posso fare io la domanda? | Può ritirare i documenti mia figlia al mio posto? | Ho inviato la richiesta con la foto della carta d'identità | La domanda per il concorso spedita via mail è valida?
+
+@ ar_domicilio_digitale | amministrativo | registrare la propria PEC come domicilio digitale
++ Chiunque può scegliere una PEC dove ricevere tutte le comunicazioni ufficiali. {dlgs82:3bis chiunque ha facoltà di eleggere o modificare il proprio domicilio digitale da iscrivere nell'elenco di cui all'articolo 6-quater}
++ Professionisti e imprese sono obbligati ad averla. {dlgs82:3bis i soggetti tenuti all'iscrizione nel registro delle imprese hanno l'obbligo di dotarsi di un domicilio digitale}
++ Chi la registra deve controllarla e aggiornarla. {dlgs82:3bis hanno l'obbligo di fare un uso diligente del proprio domicilio digitale}
+> Da quel momento multe, cartelle e atti arrivano lì e valgono come consegnati anche se non li apri. Se non la guardi spesso, meglio non registrarla.
+? se sei professionista o impresa; indirizzo PEC; atti già ricevuti
+~ Mi conviene iscrivere la PEC all'INAD? | Che cos'è il domicilio digitale? | Ho registrato la PEC e adesso le multe arrivano lì | Voglio togliere la mia PEC dall'elenco pubblico | Ho chiuso la vecchia PEC, che cosa rischio? | Una ditta individuale deve avere per forza la PEC? | La PEC era scaduta e hanno mandato una cartella | Come cambio l'indirizzo del domicilio digitale? | Il Comune mi scrive solo per PEC | Mio nonno riceve atti su una PEC che non apre nessuno
+
+@ ar_chi_non_puo_firmare | amministrativo | domanda o dichiarazione di chi non può firmare
++ Se una persona non sa o non può firmare, il pubblico ufficiale raccoglie a voce la dichiarazione. {dpr445:4 La dichiarazione di chi non sa o non può firmare è raccolta dal pubblico ufficiale previo accertamento dell'identità del dichiarante}
++ Se è malata solo per un periodo, può dichiarare il coniuge; se manca, i figli o un parente fino al terzo grado. {dpr445:4 resa dal coniuge o, in sua assenza, dai figli o, in mancanza di questi, da altro parente in linea retta o collaterale fino al terzo grado}
++ Non vale per le dichiarazioni al Fisco. {dpr445:4 non si applicano in materia di dichiarazioni fiscali}
+> Non firmare mai al posto suo: è un falso. Se la persona non capisce più, serve l'amministratore di sostegno.
+? perché non può firmare; per quale ufficio; parenti
+~ Mia madre ha il braccio paralizzato e deve firmare una domanda | Mio nonno non sa scrivere | Posso firmare io per mio padre ricoverato? | Mia moglie è in rianimazione e scade una pratica in Comune | Come si fa una dichiarazione con la croce? | Mia zia è cieca e deve fare una domanda all'INPS | L'impiegato non accetta la firma tremolante di mia nonna | Mio fratello è ingessato alle due mani | La persona che assisto non riesce più a tenere la penna | Il Comune può venire a casa a raccogliere la firma?
+
+@ ar_pagare_uffici_online | amministrativo | pagare un ufficio pubblico con carta o online
++ Gli uffici pubblici devono accettare i pagamenti elettronici attraverso la piattaforma pubblica. {dlgs82:5 sono obbligati ad accettare, tramite la piattaforma di cui al comma 2, i pagamenti spettanti a qualsiasi titolo attraverso sistemi di pagamento elettronico}
++ Vale anche per i tributi che paghi di tua iniziativa. {dlgs82:5 anche per il pagamento spontaneo di tributi}
+> Conserva la ricevuta di pagoPA: ti libera. Se hai pagato due volte, chiedi il rimborso all'ente che ha incassato, non alla piattaforma.
+? ente; che cosa dovevi pagare; ricevuta
+~ Il Comune accetta solo contanti per la carta d'identità | Ho pagato con pagoPA ma risulta che non ho pagato | Lo sportello non prende il bancomat | Ho pagato due volte lo stesso avviso pagoPA | Come pago la mensa scolastica senza andare in banca? | La ricevuta di pagoPA vale come prova? | Il sito dell'ente non mi fa pagare | Ho sbagliato avviso e ho pagato quello di un altro | La commissione di pagoPA la devo pagare io? | La multa si può pagare con la carta di credito?
+
+@ ar_servizi_online_non_funzionano | amministrativo | sito di un ufficio pubblico che non funziona
++ Hai diritto a usare online i servizi degli uffici pubblici, in modo semplice. {dlgs82:7 Chiunque ha diritto di fruire dei servizi erogati dai soggetti di cui all'articolo 2, comma 2, in forma digitale e in modo integrato}
++ Se non è possibile ti puoi rivolgere al difensore civico digitale. {dlgs82:7 fermo restando il diritto di rivolgersi al difensore civico digitale}
+> Se il sito si blocca vicino a una scadenza, salva le schermate con data e ora, manda subito la domanda per PEC e chiedi la riapertura dei termini. La segnalazione al difensore civico digitale si fa sul sito dell'AgID ed è gratis.
+? ente e servizio; data e ora; schermate
+~ Il portale del bando si è bloccato all'ultimo minuto | Il sito dell'INPS mi dà errore da giorni | Non riesco a prenotare la carta d'identità online | Per colpa del sito ho perso il termine della domanda | La piattaforma del concorso non mi ha fatto inviare | Nel mio Comune si può fare tutto solo allo sportello | A chi mi lamento se i servizi digitali non vanno? | Sono ipovedente e il sito della Regione non è leggibile | Il click day è andato in tilt | L'app del Comune non mi riconosce lo SPID

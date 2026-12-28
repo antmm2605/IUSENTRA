@@ -1,0 +1,142 @@
+# Contratti di lavoro, part time, mance, prova e sicurezza sul lavoro: punti precisi (28/12/2026).
+
+@ ar_mance | lavoro | mance ai camerieri e tasse
++ Le mance lasciate in alberghi, bar e ristoranti, anche con la carta, spettano ai lavoratori e sono tassate al cinque per cento, entro il trenta per cento del reddito dell'anno. {l197_2022:1 con l'aliquota del 5 per cento, entro il limite del 30 per cento del reddito percepito nell'anno}
++ Su queste somme non si pagano contributi. {l197_2022:1 sono escluse dalla retribuzione imponibile ai fini del calcolo dei contributi di previdenza e assistenza sociale}
++ La regola vale per chi guadagna fino a settantacinquemila euro da lavoro dipendente nel settore privato. {l197_2022:1 per i titolari di reddito di lavoro dipendente di importo non superiore a euro 75.000}
+> Chiedi al datore come divide le mance pagate con la carta: deve comparire in busta paga.
+? come si raccolgono e dividono le mance; buste paga; reddito dell'anno
+~ Il ristorante si tiene le mance dei clienti | Le mance lasciate con la carta non mi arrivano | Devo dichiarare le mance che prendo al bar? | Il capo divide le mance come vuole lui | Faccio la cameriera e prendo molte mance | Le mance dell'hotel vanno anche alle donne delle pulizie? | Quanto si paga di tasse sulle mance? | Il titolare usa le mance per pagarmi lo stipendio | Un cliente mi ha lasciato cento euro di mancia | In busta paga ci sono le mance con le trattenute
+
+@ ar_giorni_di_prova_gratis | lavoro | giorni di prova lavorati e non pagati
++ La prova deve risultare da un contratto scritto e va pagata: non esiste la prova gratuita. {cc:2096 per un periodo di prova deve risultare da atto scritto}
++ Anche se il contratto non è in regola, il lavoro già fatto va pagato. {cc:2126 questi ha in ogni caso diritto alla retribuzione}
++ La paga deve essere proporzionata e sufficiente. {cost:36 ha diritto ad una retribuzione proporzionata alla quantità e qualità del suo lavoro}
+> Senza contratto scritto prima dell'inizio, è lavoro in nero: puoi rivolgerti all'Ispettorato del lavoro.
+? giorni e ore lavorate; messaggi e foto; testimoni; accordi presi
+~ Al bar mi hanno fatto provare una settimana gratis | Dopo la prova non mi hanno più chiamato né pagato | È legale una giornata di prova non pagata? | Mi chiedono di venire due giorni a vedere come lavoro | Ho fatto la prova in cucina e mi hanno mandato via | Prova senza contratto in un negozio | Il parrucchiere mi ha tenuta un mese in prova senza soldi | Mi hanno detto che la prova non si paga | Mio figlio ha fatto quattro turni di prova in pizzeria
+
+@ ar_ore_in_piu_part_time | lavoro | ore in più chieste a chi è part time
++ Se il contratto collettivo non dice nulla, il datore può chiedere ore in più fino a un quarto dell'orario settimanale. {dlgs81:6 in misura non superiore al 25 per cento delle ore di lavoro settimanali concordate}
++ Puoi rifiutare per ragioni di lavoro, salute, famiglia o studio provate. {dlgs81:6 ove giustificato da comprovate esigenze lavorative, di salute, familiari o di formazione professionale}
++ In quel caso le ore in più sono pagate il quindici per cento in più. {dlgs81:6 è retribuito con una maggiorazione del 15 per cento della retribuzione oraria globale di fatto}
+> Se fai sempre molte più ore di quelle scritte puoi chiedere che il contratto venga adeguato.
+? contratto e orario; ore fatte davvero; buste paga; contratto collettivo
+~ Le ore in più del part time come si pagano? | Il supplementare in busta non c'è | Lavoro part time e il capo mi chiama ogni sabato | Ho un altro lavoro e non posso fare ore in più | Mi hanno minacciata perché non resto dopo l'orario | Il contratto dice venti ore, in realtà ne faccio trentacinque | Mi mettono in turno anche nel mio giorno libero e ho poche ore | Se dico no agli straordinari con un contratto ridotto rischio qualcosa? | Quante ore supplementari possono chiedere a una commessa a mezza giornata? | Il lavoro supplementare vale di più in busta?
+
+@ ar_orario_part_time_cambiato | lavoro | orario del part time cambiato dal datore
++ L'orario di un part time si può spostare solo se hai firmato una clausola scritta. {dlgs81:6 possono pattuire, per iscritto, clausole elastiche relative alla variazione della collocazione temporale della prestazione lavorativa}
++ Serve un preavviso di due giorni lavorativi e un compenso. {dlgs81:6 il prestatore di lavoro ha diritto a un preavviso di due giorni lavorativi}
++ Se rifiuti di cambiare orario non possono licenziarti per questo. {dlgs81:6 Il rifiuto del lavoratore di concordare variazioni dell'orario di lavoro non costituisce giustificato motivo di licenziamento}
+> Controlla se nel contratto c'è una «clausola elastica»: in alcuni casi, come figli piccoli o malattie gravi, puoi revocarla.
+? contratto e clausole firmate; orario vecchio e nuovo; preavviso; motivi personali
+~ Ero part time la mattina e mi spostano al pomeriggio | Il datore mi cambia l'orario ogni settimana e ho un part time | Ho firmato una clausola elastica, posso ripensarci? | Se rifiuto il nuovo orario mi licenziano? | Lavoro mezza giornata e mi vogliono far fare i turni | Mi hanno avvisato oggi per domani del cambio di orario | Part time verticale trasformato in orizzontale | Non posso venire il pomeriggio perché ho i bambini | Dal mese prossimo mi tagliano le ore del part time | Vogliono passarmi da tempo pieno a metà orario
+
+@ ar_chiedere_part_time | lavoro | chiedere il part time per malattia o per la famiglia
++ Chi ha un tumore o una malattia cronica grave ha diritto a passare al part time. {dlgs81:8 patologie oncologiche nonché da gravi patologie cronico-degenerative ingravescenti}
++ Chi assiste un familiare gravemente malato o ha un figlio fino a tredici anni ha la precedenza. {dlgs81:8 con figlio convivente di età non superiore a tredici anni}
++ Per averlo chiesto non puoi essere punito, trasferito o licenziato. {dlgs81:8 non può essere sanzionato, demansionato, licenziato, trasferito}
++ Una sola volta puoi chiederlo al posto del congedo parentale. {dlgs81:8 in luogo del congedo parentale}
+> La precedenza non obbliga il datore a dire sempre sì: fai la domanda scritta e chiedi una risposta scritta.
+? motivo; documenti medici; età dei figli; domanda e risposta
+~ Ho un tumore e vorrei lavorare mezza giornata | Mia mamma è malata, posso avere il part time? | L'azienda mi rifiuta il part time dopo la maternità | Ho un figlio di cinque anni e chiedo di ridurre l'orario | Posso passare al part time al posto del congedo? | Mi hanno trasferita perché ho chiesto il part time | Vorrei tornare a tempo pieno | Il part time per malati oncologici è un diritto? | Mio marito è invalido e devo ridurre le ore
+
+@ ar_part_time_trattato_peggio | lavoro | part time pagato o trattato peggio degli altri
++ Chi lavora part time ha gli stessi diritti di chi lavora a tempo pieno, in proporzione alle ore. {dlgs81:7 non deve ricevere un trattamento meno favorevole rispetto al lavoratore a tempo pieno di pari inquadramento}
++ Ferie, malattia e premi si calcolano in proporzione. {dlgs81:7 è riproporzionato in ragione della ridotta entità della prestazione lavorativa}
+> Confronta la paga oraria, non quella mensile, con quella dei colleghi a tempo pieno.
+? contratti a confronto; livello; buste paga; differenze
+~ Sono part time e non mi danno i buoni pasto | Ai part time negano il premio | Ho meno ferie perché lavoro mezza giornata | Il part time conta meno per gli scatti di anzianità? | Escludono i part time dai corsi | La tredicesima di chi fa part time | Faccio lo stesso lavoro ma sono inquadrata sotto perché part time | Per la pensione il part time vale la metà? | Mi negano la promozione perché lavoro part time
+
+@ ar_contratto_scaduto_continuo | lavoro | contratto a termine scaduto e lavoro che continua
++ Se continui a lavorare dopo la scadenza la paga aumenta: venti per cento in più per i primi dieci giorni, poi quaranta. {dlgs81:22 pari al 20 per cento fino al decimo giorno successivo e al 40 per cento per ciascun giorno ulteriore}
++ Dopo trenta giorni, o cinquanta se il contratto era di almeno sei mesi, il contratto diventa a tempo indeterminato. {dlgs81:22 il contratto si trasforma in contratto a tempo indeterminato dalla scadenza dei predetti termini}
+> Conserva le prove dei giorni lavorati dopo la scadenza: turni, messaggi, badge.
+? contratto e scadenza; giorni lavorati dopo; buste paga; comunicazioni
+~ Il mio contratto è scaduto ma continuo ad andare al lavoro | Lavoro da due mesi senza rinnovo | Il contratto è finito e il capo dice di venire lo stesso | Sono scaduto a novembre e sono ancora in turno | Dopo la scadenza divento fisso? | Mi hanno fatto lavorare tre settimane oltre la fine del contratto | La proroga non è mai stata firmata | Continuo a lavorare e il rinnovo non arriva | Contratto scaduto, mi pagano di più? | Hanno dimenticato di rinnovarmi
+
+@ ar_termine_pagato_meno | lavoro | chi ha un contratto a termine pagato meno dei fissi
++ A chi è a termine spetta lo stesso trattamento dei colleghi fissi dello stesso livello, in proporzione al tempo lavorato. {dlgs81:25 spetta il trattamento economico e normativo in atto nell'impresa per i lavoratori con contratto a tempo indeterminato comparabili}
+> Vale anche per premi, ferie e scatti: chiedi il contratto collettivo e confronta le buste paga.
+? livello e mansioni; buste paga; colleghi confrontabili; premi negati
+~ I colleghi fissi hanno il premio e noi a termine no | Ho un contratto di sei mesi e mi pagano meno | Agli stagionali non danno i buoni pasto | Sono precario e faccio lo stesso lavoro dei fissi | Gli anni a termine contano per l'anzianità? | Mi negano i permessi perché sono a tempo determinato | Chi ha il contratto a termine non riceve la divisa | Il welfare aziendale è solo per gli indeterminati | Sono a termine e non mi pagano la quattordicesima | Differenze di stipendio tra precari e assunti
+
+@ ar_sostituire_scioperanti | lavoro | assumere altri al posto di chi sciopera
++ È vietato assumere a termine, a chiamata o tramite agenzia per sostituire chi sciopera. {dlgs81:20 per la sostituzione di lavoratori che esercitano il diritto di sciopero}
++ Il contratto a termine fatto contro questo divieto diventa a tempo indeterminato. {dlgs81:20 il contratto si trasforma in contratto a tempo indeterminato}
+> Il sindacato può fare un ricorso urgente per comportamento antisindacale.
+? sciopero e date; persone chiamate; contratti; sindacato
+~ Durante lo sciopero hanno chiamato gente dall'agenzia | L'azienda ha preso dei precari al posto nostro mentre scioperavamo | Mi hanno assunto per sostituire chi sciopera | Il capo minaccia di rimpiazzarci se scioperiamo | Possono assumere al posto degli scioperanti? | Hanno fatto venire lavoratori da un'altra sede per lo sciopero | Contratto di due giorni durante lo sciopero | Chi prende il posto degli scioperanti è in regola? | Vogliono farmi lavorare a chiamata il giorno dello sciopero | In magazzino hanno messo interinali contro lo sciopero
+
+@ ar_notte_problemi_salute | lavoro | non poter più lavorare di notte per motivi di salute
++ Se il medico accerta che non puoi fare la notte, devono spostarti di giorno in mansioni equivalenti se ci sono. {dlgs66:15 il lavoratore verrà assegnato al lavoro diurno, in altre mansioni equivalenti, se esistenti e disponibili}
++ Chi lavora di notte ha diritto a visite pagate dal datore, almeno ogni due anni. {dlgs66:14 attraverso controlli preventivi e periodici, almeno ogni due anni}
+> Chiedi tu la visita al medico competente, con i certificati del tuo medico.
+? certificati; giudizio del medico competente; turni; mansioni disponibili
+~ Il cuore non mi permette più i turni di notte | Soffro di insonnia da quando faccio le notti | Il medico dice basta turno notturno ma l'azienda non mi sposta | Sono diabetico e lavoro di notte | Ho cinquantotto anni e non reggo più la notte | Mi hanno tolto dalla notte e guadagno meno | Chi mi visita se lavoro di notte? | Epilessia e turni notturni | L'azienda dice che di giorno non c'è posto | Prendo farmaci per dormire e faccio il turno di notte
+
+@ ar_malattia_collaboratore | lavoro | malattia di chi ha una collaborazione o la partita IVA senza cassa
++ Chi è iscritto alla gestione separata dell'INPS ha l'indennità di malattia e di ricovero se negli ultimi dodici mesi ha almeno un mese di contributi. {dlgs81:2bis una mensilità della contribuzione dovuta alla predetta gestione separata nei dodici mesi precedenti}
+> Fatti fare il certificato telematico anche se non sei dipendente e presenta la domanda all'INPS.
+? contributi versati; certificati; periodo di malattia o ricovero; reddito
+~ Ho una collaborazione e mi sono ammalato | Partita IVA e ricovero in ospedale, prendo qualcosa? | Sono un cococo con la gamba rotta | Consulente autonoma con una malattia lunga | L'INPS paga la malattia alle partite IVA? | Dottorando ricoverato, che indennità ho? | Mi sono operato e non ho dipendenti né stipendio | Faccio la guida turistica con partita IVA e sto male | Che contributi servono per la malattia nella gestione separata?
+
+@ ar_apprendistato_a_scuola | lavoro | lavorare come apprendista mentre si studia
++ Dai quindici ai venticinque anni si può essere apprendisti mentre si prende una qualifica o un diploma. {dlgs81:43 i giovani che hanno compiuto i 15 anni di età e fino al compimento dei 25}
++ Dai diciotto ai ventinove anni c'è l'apprendistato per la laurea, il dottorato o il praticantato. {dlgs81:45 i soggetti di età compresa tra i 18 e i 29 anni in possesso di diploma}
++ Il contratto va fatto per iscritto e deve contenere il piano di formazione. {dlgs81:42 il piano formativo individuale}
+> Scuola o università firmano un protocollo con l'azienda: chiedi a loro quali posti ci sono.
+? età e titolo di studio; scuola o università; contratto; piano formativo
+~ Posso laurearmi lavorando come apprendista? | Studente assunto in officina durante il diploma | Il praticantato si può fare con l'apprendistato? | Quanto prende un apprendista che va ancora a scuola? | L'azienda vuole assumere uno studente dell'istituto tecnico | A quindici anni si può firmare un contratto? | Apprendista e dottorando insieme | La scuola mi propone un contratto di apprendistato | Lavoro in azienda ma non mi mandano alle lezioni
+
+@ ar_infortunio_ditta_esterna | lavoro | infortunio di chi lavora per una ditta in appalto
++ Chi si fa male lavorando per una ditta esterna può chiedere i danni non coperti dall'INAIL anche all'azienda che ha dato l'appalto. {dlgs81_2008:26 l'imprenditore committente risponde in solido con l'appaltatore, nonché con ciascuno degli eventuali subappaltatori}
++ L'azienda deve controllare che la ditta sia idonea e coordinare la sicurezza. {dlgs81_2008:26 Il datore di lavoro committente promuove la cooperazione e il coordinamento}
+> Fai foto del posto subito e chiedi copia del documento sui rischi dell'appalto.
+? datore e committente; luogo; denuncia INAIL; referti; testimoni
+~ Faccio le pulizie per una cooperativa e sono caduta nell'azienda | Addetta alle pulizie del condominio scivolata sulle scale | Il manutentore esterno si è fulminato nella nostra fabbrica | Sono un facchino di una ditta esterna, chi mi risarcisce? | La mia ditta è fallita dopo il mio infortunio in un appalto | Operaio di un subappalto schiacciato da un muletto | L'azienda dice che risponde solo la ditta esterna | Mi sono fatto male nel magazzino di un supermercato ma non sono loro dipendente | Guardia giurata ferita nel posto che sorvegliava
+
+@ ar_schermo_occhi | lavoro | lavorare molte ore al computer
++ Chi lavora al computer almeno venti ore a settimana ha diritto a una pausa di quindici minuti ogni due ore. {dlgs81_2008:175 ha diritto ad una pausa di quindici minuti ogni centoventi minuti di applicazione continuativa al videoterminale}
++ Ha diritto anche alle visite per occhi e schiena. {dlgs81_2008:176 ai rischi per la vista e per gli occhi}
++ Se servono occhiali speciali per lo schermo li paga il datore. {dlgs81_2008:176 fornisce a sue spese ai lavoratori i dispositivi speciali di correzione visiva}
+> Le pause non si possono accumulare per uscire prima.
+? ore al computer; pause concesse; visite fatte; disturbi
+~ Sto otto ore davanti al computer senza pause | Mi bruciano gli occhi per lo schermo in ufficio | Gli occhiali per il computer li paga l'azienda? | Al call center non ci fanno alzare | La sedia dell'ufficio mi ha rovinato la schiena | Quanto dura la pausa per chi usa il videoterminale? | Mi scalano la pausa dal computer | Lavoro da casa al computer, ho diritto alle pause? | Il mal di collo viene dalla postazione di lavoro | Nessuno mi ha mai fatto la visita agli occhi
+
+@ ar_pesi_al_lavoro | lavoro | sollevare pesi al lavoro ed ernia
++ Il datore deve evitare che si sollevino pesi a mano, usando mezzi meccanici. {dlgs81_2008:168 per evitare la necessità di una movimentazione manuale dei carichi da parte dei lavoratori}
++ Se non è possibile deve ridurre il rischio, formare e far visitare i lavoratori. {dlgs81_2008:168 allo scopo di ridurre il rischio che comporta la movimentazione manuale di detti carichi}
+> L'ernia da pesi può essere malattia professionale: chiedi al medico il certificato per l'INAIL.
+? mansione e pesi; anni di lavoro; visite e referti; mezzi disponibili
+~ Mi è venuta l'ernia a forza di spostare casse | Lavoro in magazzino e sollevo trenta chili da solo | Faccio la badante e alzo una persona di ottanta chili | L'ernia del disco è malattia professionale? | Non ci danno il muletto e carichiamo a mano | Operatrice sanitaria con la schiena rotta | Quanto peso può sollevare una donna al lavoro? | Il medico mi vieta i pesi e il capo se ne frega | Corriere con problemi alla schiena | Il facchino ha diritto al sollevatore?
+
+@ ar_visita_dopo_malattia | lavoro | visita medica del lavoro e rientro dopo una lunga malattia
++ Dopo più di sessanta giorni di malattia il medico competente può chiederti una visita prima del rientro. {dlgs81_2008:41 a seguito di assenza per motivi di salute di durata superiore ai sessanta giorni continuativi}
++ Le visite sono a spese del datore. {dlgs81_2008:41 a cura e spese del datore di lavoro}
++ Non possono servire per scoprire una gravidanza. {dlgs81_2008:41 per accertare stati di gravidanza}
++ Contro il giudizio puoi fare ricorso all'ASL entro trenta giorni. {dlgs81_2008:41 è ammesso ricorso, entro trenta giorni dalla data di comunicazione del giudizio medesimo}
+> Il medico comunica al datore solo se sei idoneo, non la tua malattia.
+? giorni di assenza; giudizio ricevuto e data; mansione; certificati
+~ Torno dopo tre mesi di malattia e vogliono visitarmi | La visita del lavoro la devo pagare io? | Mi hanno fatto un test di gravidanza alla visita medica | Il medico aziendale ha detto al capo che malattia ho | Il medico competente mi ha giudicato idoneo e io sto male | Posso rifiutare la visita medica del lavoro? | Mi tengono a casa in attesa della visita | Dopo l'operazione devo rifare la visita di idoneità? | La visita medica prima di essere assunti è legale? | Come faccio ricorso contro il giudizio di idoneità?
+
+@ ar_rappresentante_sicurezza | lavoro | rappresentante dei lavoratori per la sicurezza
++ Può entrare nei luoghi di lavoro ed essere ascoltato sui rischi. {dlgs81_2008:50 accede ai luoghi di lavoro in cui si svolgono le lavorazioni}
++ Ha il tempo necessario senza perdere la paga e non può essere punito per questo. {dlgs81_2008:50 deve disporre del tempo necessario allo svolgimento dell'incarico senza perdita di retribuzione}
+> Se l'azienda non ascolta può rivolgersi all'ASL o all'Ispettorato del lavoro.
+? nomina; richieste fatte; risposte; conseguenze subite
+~ Mi hanno eletto rappresentante per la sicurezza, che cosa posso fare? | L'azienda non mi fa vedere il documento sui rischi | Sono RLS e mi hanno cambiato reparto per ritorsione | In ditta non c'è nessuno che si occupi della sicurezza dei lavoratori | Le ore da rappresentante per la sicurezza sono pagate? | Chi elegge il rappresentante per la sicurezza? | Il capo mi vieta di fare foto ai macchinari come RLS | Ho segnalato un pericolo e mi hanno richiamato | Posso chiamare l'ispettorato come rappresentante dei lavoratori? | Quanti corsi deve fare un RLS?
+
+@ ar_dispositivi_protezione | lavoro | guanti, scarpe e protezioni non dati dal datore
++ I dispositivi di protezione li deve dare e mantenere in ordine il datore, anche gli indumenti che servono da protezione. {dlgs81_2008:77 mantiene in efficienza i DPI e ne assicura le condizioni d'igiene, mediante la manutenzione, le riparazioni e le sostituzioni necessarie}
++ Il lavoratore deve usarli e segnalare i difetti. {dlgs81_2008:78 utilizzano i DPI messi a loro disposizione}
+> Se non te li danno puoi rifiutare la lavorazione pericolosa: dillo per iscritto.
+? mansione; protezioni mancanti; richieste; infortuni
+~ Ci fanno comprare le scarpe antinfortunistiche | Lavoro con gli acidi senza guanti | La tuta da lavoro sporca di vernice la lavo a casa mia | Il casco è rotto e non lo cambiano | In officina non ci danno le cuffie per il rumore | Non metto gli occhiali di protezione e mi vogliono punire | Mancano le mascherine per la polvere | Chi paga le protezioni sul lavoro? | L'imbracatura è vecchia e ho paura | Mi hanno ferito le schegge perché non avevo protezioni
+
+@ ar_primo_soccorso_azienda | lavoro | cassetta del pronto soccorso e malore al lavoro
++ Il datore deve organizzare il primo soccorso e il trasporto di chi si fa male. {dlgs81_2008:45 prende i provvedimenti necessari in materia di primo soccorso e di assistenza medica di emergenza}
++ Deve dire a tutti chi sono gli addetti alle emergenze. {dlgs81_2008:36 sulle procedure che riguardano il primo soccorso, la lotta antincendio, l'evacuazione dei luoghi di lavoro}
+> Se ti senti male al lavoro fatti dare un referto lo stesso giorno: serve se poi risulta un infortunio.
+? che cosa è successo; soccorsi e tempi; addetti presenti; referti
+~ Un collega si è sentito male e nessuno sapeva cosa fare | In azienda non c'è la cassetta del pronto soccorso | Mi hanno lasciato a terra mezz'ora prima di chiamare l'ambulanza | Ho avuto un infarto in ufficio | Chi mi porta in ospedale se mi faccio male al lavoro? | Devo fare io l'addetto al primo soccorso? | Il defibrillatore è obbligatorio in ditta? | Un operaio è svenuto per il caldo | Mi sono tagliato e mi hanno detto di andare in ospedale da solo | Non abbiamo mai fatto una prova di evacuazione

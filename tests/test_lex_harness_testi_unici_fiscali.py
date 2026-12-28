@@ -2,23 +2,30 @@
 2027 (d.lgs. 173/2024, 174/2024, 175/2024, 33/2025, 123/2025, 10/2026, 117/2026). Fonte: Normattiva, 26/12/2026."""
 from __future__ import annotations
 
+import re
 from datetime import date
 
 import pytest
 
 from lex.harness import rispondi
+from lex.harness.argomenti import _NORMA, CARTELLA
+from lex.harness.modello import Rif
 from lex.harness.norme import ISTANTANEA, NORME, contiene
-from lex.harness.vigenza_differita import CORRISPONDENZE, PAROLE_NUOVE, PARZIALI, _DECORRENZE
+from lex.harness.norme_materie import ATTI as TUTTI
+from lex.harness.vigenza_differita import _DECORRENZE, CORRISPONDENZE, PAROLE_NUOVE, PARZIALI, _nuovo
 from lex.harness.vigenza_tributaria import TAVOLA
+from lex.harness.vigenza_tributaria import nuovo as nel_testo_unico
 from lex.normativa.abrogazioni_differite import _indice, chiave, nota
 
 pytestmark = pytest.mark.skipif(not ISTANTANEA.is_file(), reason="istantanea delle norme non generata")
 PRIMA, DOPO = date(2026, 12, 28), date(2027, 1, 4)
-ATTI = {"dpr602": ("1973-09-29", "602"), "dlgs46": ("1999-02-26", "46"), "dlgs346": ("1990-10-31", "346"),
-        "dpr131": ("1986-04-26", "131"), "dlgs28": ("2010-03-04", "28"), "dlgs472": ("1997-12-18", "472"),
-        "dlgs74": ("2000-03-10", "74"), "dlgs23_11": ("2011-03-14", "23"),
-        "dpr917": ("1986-12-22", "917"), "dpr633": ("1972-10-26", "633"), "dlgs471": ("1997-12-18", "471"),
-        "l160_2019": ("2019-12-27", "160")}
+# Articoli che il testo unico riscrive senza che l'indice ufficiale ne indichi il nuovo: lo dice la sua intestazione.
+DALL_INTESTAZIONE = {"dpr602:48bis": "articolo 48-bis"}
+
+
+def _atto(sigla: str) -> tuple[str, str]:
+    """Data e numero dell'atto («1973-09-29», «602») dalla sua URN."""
+    return re.search(r":(\d{4}-\d{2}-\d{2});(\d+)", TUTTI[sigla][2]).groups()
 
 
 def _chiedi(domanda: str, giorno: date):
@@ -30,13 +37,18 @@ def _chiedi(domanda: str, giorno: date):
 @pytest.mark.parametrize("vecchia", sorted(CORRISPONDENZE))
 def test_le_corrispondenze_sono_quelle_dell_indice_ufficiale(vecchia):
     sigla, articolo = vecchia.split(":")
-    voce = nota(*ATTI[sigla], articolo, oggi=PRIMA)
+    atto, articolo = _atto(sigla), re.sub(r"^(\d+)([a-z]+)", r"\1-\2", articolo)
+    voce = nota(*atto, articolo, oggi=PRIMA)
     assert voce and voce["dal"] == "2027-01-01"
     # Un articolo con commi abrogati da testi unici diversi («altre») tiene le corrispondenze di ciascuno.
-    ufficiale = _indice()["voci"][chiave(*ATTI[sigla], articolo)]
+    voci = _indice()["voci"]
+    ufficiale = voci.get(chiave(*atto, articolo)) or voci[chiave(*atto, "*")]
     corrispondenti = {x for v in (ufficiale, *ufficiale.get("altre", ())) for x in v["corrispondenti"]}
     for nuova in CORRISPONDENZE[vecchia]:
-        assert f"art. {nuova.split(':')[1]}" in corrispondenti, (vecchia, corrispondenti)
+        if vecchia in DALL_INTESTAZIONE:
+            assert contiene(nuova, DALL_INTESTAZIONE[vecchia])
+        else:
+            assert f"art. {nuova.split(':')[1]}" in corrispondenti, (vecchia, corrispondenti)
         assert nuova in NORME
         assert contiene(f"{nuova.split(':')[0]}:{_DECORRENZE[nuova.split(':')[0]]}", "1° gennaio 2027")
     assert bool(voce["parziale"]) == (vecchia in PARZIALI)
@@ -77,3 +89,29 @@ def test_dal_2027_cita_il_testo_unico(domanda, vecchia, nuova):
 def test_decreto_74_abrogato_salvo_gli_articoli_21bis_e_21ter():
     assert nota("2000-03-10", "74", "2", oggi=DOPO)["corrispondenti"] == ["art. 74"]
     assert "d.lgs. 14 novembre 2024, n. 175" in nota("2000-03-10", "74", "21-bis", oggi=DOPO)["testo"]
+
+
+def _citati_dagli_argomenti():
+    """Ogni frase di legge degli argomenti: (file, articolo, parole citate)."""
+    for lotto in sorted(CARTELLA.glob("*.txt")):
+        for articolo, parole in _NORMA.findall(lotto.read_text(encoding="utf-8")):
+            yield lotto.stem, articolo, parole.strip()
+
+
+def test_nessun_argomento_cita_nel_2027_un_articolo_abrogato():
+    """Caso del 28/12/2026: dal 1° gennaio gli argomenti su fisco e cartelle avrebbero citato articoli abrogati."""
+    manca = []
+    for lotto, articolo, parole in _citati_dagli_argomenti():
+        sigla, numero = articolo.split(":")
+        if ";" not in TUTTI.get(sigla, ("", "", ""))[2]:
+            continue
+        voce = nota(*_atto(sigla), re.sub(r"^(\d+)([a-z]+)", r"\1-\2", numero), oggi=PRIMA)
+        if not voce or voce["parziale"]:
+            continue
+        if sigla == "dlgs546":
+            nuovo = nel_testo_unico(numero, parole)
+        else:
+            nuovo = articolo in CORRISPONDENZE and _nuovo(Rif(articolo, parole))
+        if not nuovo:
+            manca.append((lotto, articolo, parole))
+    assert not manca, manca

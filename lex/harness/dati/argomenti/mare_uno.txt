@@ -1,0 +1,150 @@
+# Navi, barche, lavoro a bordo, concessioni sul mare, volo (28/12/2026)
+
+@ ar_traghetto_cancellato | trasporti | traghetto cancellato o partito in ritardo
++ Se la corsa salta puoi prendere la nave successiva o avere indietro i soldi, con i danni. {codnav:403 il passeggero ha facoltà di compiere il viaggio su una di dette navi, ove ciò sia possibile, ovvero di risolvere il contratto} {codnav:403 il passeggero ha diritto al risarcimento dei danni}
++ Se la nave non parte per una causa esterna, come una tempesta, il biglietto va comunque rimborsato. {codnav:402 il vettore deve restituire il prezzo versatogli}
++ Nei viaggi brevi, dopo dodici ore di ritardo puoi rinunciare. {codnav:404 dopo dodici ore di ritardo il passeggero può chiedere la risoluzione del contratto}
+> Le regole europee sui viaggi in nave danno diritti in più, come pasti, albergo e indennizzi per il ritardo: chiedili alla compagnia per iscritto e subito.
+? biglietto; orario previsto e reale; motivo dato; spese
+~ Il traghetto per la Sardegna è stato annullato | L'aliscafo è partito con cinque ore di ritardo | La nave non è partita per il mare mosso | La compagnia di navigazione non mi rimborsa il biglietto | Ho perso l'albergo perché il traghetto è arrivato tardi | Ci hanno lasciati tutta la notte al porto senza cibo | Hanno cambiato il porto di arrivo del traghetto | Che rimborso spetta per un traghetto in ritardo? | La corsa per l'isola è stata soppressa senza avviso | Hanno annullato la nave e il nuovo biglietto costa di più
+
+@ ar_traghetto_rinuncia | trasporti | passeggero che non può più prendere la nave
++ Se non puoi partire per un motivo serio e avvisi prima, paghi solo un quarto del prezzo. {codnav:400 è dovuto il quarto del prezzo di passaggio} {codnav:400 deve essere data notizia dell'impedimento prima della partenza}
++ Vale anche per i familiari che dovevano viaggiare insieme. {codnav:400 Se l'evento riguarda uno dei congiunti o degli addetti alla famiglia}
++ Chi non si presenta e non avvisa paga tutto. {codnav:401 se non si presenta a bordo nel tempo stabilito, deve il prezzo di passaggio}
+> Manda subito una mail con il certificato medico o il motivo. Controlla la tariffa: alcune compagnie danno condizioni migliori.
+? biglietto; motivo e documento; ora dell'avviso
+~ Mi sono ammalato prima del traghetto, perdo il biglietto? | Mia moglie è in ospedale e avevamo la nave domani | Ho perso la nave per un incidente in autostrada | Posso dare il mio biglietto del traghetto a mio fratello? | Ho sbagliato la data della nave | Il biglietto del traghetto non è rimborsabile, è giusto? | È morto mio padre e dovevamo imbarcarci | Sono arrivato al porto dopo la chiusura dell'imbarco | Che penale si paga per annullare un traghetto? | Il cane è malato e non possiamo più partire in nave
+
+@ ar_ferito_sul_traghetto | trasporti | ferito o bagaglio perso su una nave
++ La compagnia risponde dal momento dell'imbarco fino allo sbarco, se non prova di non averne colpa. {codnav:409 dall'inizio dell'imbarco sino al compimento dello sbarco}
++ Per il bagaglio consegnato, il danno nascosto va segnalato entro tre giorni. {codnav:412 entro tre giorni, se trattasi di perdita o di avarie non apparenti}
++ Il tempo per agire è molto breve: sei mesi. {codnav:418 si prescrivono col decorso di sei mesi dall'arrivo a destinazione del passeggero}
+> Fai scrivere il fatto al comandante, tieni biglietto e referto e manda subito una raccomandata o una PEC che interrompe il termine. Per i viaggi coperti dalle regole europee i termini possono essere più lunghi.
+? biglietto; rapporto di bordo; referto; data di arrivo
+~ Mia madre è caduta durante lo sbarco | La porta della nave mi ha schiacciato un dito | Il bagaglio consegnato sulla nave non si trova | Un'onda ha fatto cadere un televisore su un passeggero | Mi sono intossicato a bordo della nave | Entro quando chiedo i danni alla compagnia di navigazione? | Bambino ferito nell'area giochi del traghetto | Sulla nave è caduta una cassa e mi ha preso la spalla | L'equipaggio ha aperto il portellone troppo presto e sono finito a terra
+
+@ ar_ferito_barca_amico | trasporti | ferito sulla barca di un amico
++ Per le barche da diporto valgono le stesse regole degli incidenti stradali: paga chi la guidava, e di regola anche il proprietario. {dlgs171_2005:40 è regolata dall'articolo 2054 del codice civile}
++ Se la barca è affittata risponde anche chi l'ha presa in affitto. {dlgs171_2005:40 il locatario dell'unità da diporto è responsabile in solido con il proprietario}
+> Le barche a motore devono essere assicurate e la polizza copre di solito anche i trasportati. Hai due anni: avvisa subito l'assicurazione.
+? nome della barca e proprietario; polizza; referto; testimoni
+~ Un amico guidava la barca e ho battuto la testa | L'elica mi ha ferito mentre risalivo in barca | Lo skipper ha preso uno scoglio e ci siamo feriti | La barca del vicino di ormeggio è esplosa e mi ha ustionato | Chi risarcisce un ospite caduto in mare? | Il proprietario della barca dice che ero un ospite e non paga | Gita in barca a pagamento finita con un ferito | Un ospite si è tagliato con l'ancora della nostra barca | Il timoniere ha accelerato all'improvviso e sono volato fuori
+
+@ ar_barca_noleggiata_problemi | consumatori | barca noleggiata con problemi
++ Con la locazione guidi tu e rispondi tu della guida; con il noleggio l'equipaggio è del proprietario. {dlgs171_2005:42 assume la temporanea detenzione della stessa e con essa i rischi derivanti dalla sua condotta} {dlgs171_2005:47 alle cui dipendenze resta anche l'equipaggio}
++ In ogni caso la barca deve essere in perfetta efficienza, sicura e assicurata. {dlgs171_2005:45 in perfetta efficienza, completa di tutte le dotazioni di sicurezza}
++ Chi la riporta tardi paga il doppio per il tempo in più. {dlgs171_2005:43 è dovuto un corrispettivo in misura doppia di quella stabilita nel contratto stesso}
++ Per le liti sulla locazione c'è solo un anno. {dlgs171_2005:44 si prescrivono col decorso di un anno}
+> Fotografa la barca alla consegna e alla riconsegna. Se si rompe, avvisa subito per iscritto e chiedi indietro i giorni persi.
+? contratto; foto; messaggi; cauzione
+~ Il gommone affittato si è rotto in mezzo al mare | Il noleggiatore trattiene la cauzione per un graffio | La barca a vela noleggiata aveva le vele strappate | Abbiamo riportato il motoscafo con due ore di ritardo | Lo skipper era ubriaco e abbiamo interrotto la vacanza | Ho annullato il noleggio della barca per maltempo | La barca non era quella delle foto | Mancavano i giubbotti di salvataggio per i bambini | Mi chiedono l'elica nuova dopo il noleggio | Il contratto di noleggio della barca deve essere scritto?
+
+@ ar_affittare_mia_barca | impresa | affittare la propria barca ogni tanto
++ Un privato può noleggiare la sua barca in modo occasionale, senza aprire un'impresa. {dlgs171_2005:49bis può effettuare, in forma occasionale, attività di noleggio della predetta unità}
++ Prima deve comunicarlo all'Agenzia delle entrate e alla Capitaneria e mettere il cartello sulla barca. {dlgs171_2005:49bis è subordinata esclusivamente alla previa comunicazione} {dlgs171_2005:49bis un contrassegno riportante la scritta "noleggio occasionale"}
++ La guida chi ha la patente nautica da almeno tre anni. {dlgs171_2005:49bis con il solo requisito del possesso da almeno tre anni della patente nautica}
+> La barca deve essere iscritta nei registri. Avvisa l'assicurazione: serve la copertura per chi la noleggia. I guadagni vanno dichiarati.
+? tipo di barca e iscrizione; giorni di noleggio; polizza
+~ Voglio dare a noleggio la mia barca per qualche settimana | Posso guadagnare con la mia barca a vela senza partita IVA? | Porto i turisti in gita con il mio gozzo, che cosa serve? | La Capitaneria mi ha multato per noleggio abusivo | Metto la barca su un sito di affitti tra privati | Che tasse si pagano sul noleggio occasionale della barca? | Posso far dormire ospiti paganti sulla mia barca in porto? | Un amico skipper può guidare la mia barca noleggiata? | Il mio gommone non è immatricolato, posso noleggiarlo? | Affittare la barca per una festa
+
+@ ar_comprare_barca_usata | contratti | comprare o vendere una barca usata
++ Il passaggio di proprietà delle barche iscritte va registrato entro sessanta giorni. {dlgs171_2005:17 entro sessanta giorni o, se l'interessato è residente all'estero, entro centoventi giorni dalla data dell'atto}
++ Se non lo fai possono ritirarti la licenza di navigazione. {dlgs171_2005:17 dispone il ritiro della licenza di navigazione}
++ Gommoni e piccoli natanti non devono essere iscritti. {dlgs171_2005:27 sono esclusi dall'obbligo dell'iscrizione}
+> Prima di pagare chiedi allo sportello telematico se ci sono ipoteche o un leasing. Per i difetti nascosti avvisa il venditore entro otto giorni da quando li scopri.
+? contratto; licenza di navigazione; numero dello scafo; difetti
+~ Il venditore non fa il passaggio di proprietà della barca | La barca che ho comprato ha un'ipoteca | Come si vende un motoscafo a un privato? | Ho venduto la barca ma risulta ancora mia | Lo scafo ha l'osmosi e il venditore non me l'ha detto | Serve il notaio per comprare una barca? | Il gommone usato non ha documenti | Il mediatore nautico vuole la provvigione ma ho trovato io il compratore | Ho dato l'acconto per una barca e il venditore l'ha data a un altro
+
+@ ar_ormeggio_di_passaggio | mare | fermarsi in un porto turistico di passaggio
++ I porti turistici devono tenere posti liberi per chi è di passaggio, fino a 72 ore. {dlgs171_2005:49nonies devono permanentemente riservare alle unità da diporto, a vela o a motore, tratti di banchina per gli accosti in transito} {dlgs171_2005:49nonies per la durata massima di 72 ore}
++ Per almeno quattro ore di giorno non si paga, fino a tre volte al mese. {dlgs171_2005:49nonies è gratuito per un tempo non inferiore alle 4 ore giornaliere}
++ Alcuni posti sono riservati a chi ha una disabilità. {dlgs171_2005:49nonies condotte da persone con disabilità o con persone con disabilità a bordo}
+> Prezzi e orari devono essere esposti. Se ti rifiutano il posto con mare pericoloso chiama la guardia costiera, al 1530.
+? porto e data; risposta del gestore; tariffa chiesta
+~ Il marina mi ha rifiutato l'attracco con il mare grosso | Mi hanno chiesto duecento euro per una notte in porto | Si può attraccare gratis per fare la spesa? | Sono entrato in porto per un guasto e vogliono mandarmi via | Quanto tempo può restare una barca di passaggio? | Ho una disabilità e il porto non ha un posto per me | Il porto turistico dice che è tutto pieno ma i posti sono vuoti | Tariffe del pontile non esposte | Ho preso una boa libera e mi hanno multato | Ci hanno cacciati dal molo di notte
+
+@ ar_stabilimento_balneare_eredi | concessioni | stabilimento balneare: eredità, vendita e gestione ad altri
++ Se muore chi ha la concessione gli eredi continuano, ma devono chiedere la conferma entro sei mesi. {codnav:46 gli eredi subentrano nel godimento della concessione, ma devono chiederne la conferma entro sei mesi, sotto pena di decadenza}
++ Per venderla o darla in gestione serve l'autorizzazione. {codnav:46 deve chiedere l'autorizzazione dell'autorità concedente} {codnav:45bis può affidare ad altri soggetti la gestione delle attività oggetto della concessione}
++ Alla fine le costruzioni fisse passano allo Stato, che può anche farle demolire. {codnav:49 le opere non amovibili, costruite sulla zona demaniale}
+> Le regole sulle gare per le spiagge cambiano spesso: prima di comprare o investire controlla la scadenza della concessione.
+? concessione e scadenza; canoni pagati; atto di vendita o successione
+~ Mio padre aveva un lido ed è morto | Voglio comprare uno stabilimento balneare | Posso affittare il bar della spiaggia a un altro? | La concessione del bagno scade e che fine fanno le cabine in muratura? | Il Comune mette a gara la mia spiaggia | Subentrare in una concessione demaniale | Ho gestito un lido senza autorizzazione del Comune | Mi hanno tolto la concessione balneare | Il canone della spiaggia è aumentato troppo | Il chiosco sulla spiaggia va smontato in inverno?
+
+@ ar_concessione_mare_revocata | concessioni | concessione sul mare revocata o ridotta
++ Le concessioni brevi si possono revocare sempre; quelle oltre quattro anni solo per ragioni precise di interesse pubblico. {codnav:42 Le concessioni di durata non superiore al} {codnav:42 sono revocabili per specifici motivi inerenti al pubblico uso del mare}
++ La revoca di regola non dà diritto a soldi, salvo un rimborso per le opere stabili costruite. {codnav:42 La revoca non dà diritto a indennizzo} {codnav:42 è tenuta a corrispondere un indennizzo pari al rimborso}
+> L'ufficio deve avvisarti prima e spiegare il motivo. Il ricorso va al TAR entro sessanta giorni.
+? atto di revoca e data; durata della concessione; opere costruite
+~ L'autorità portuale mi toglie il pontile | Il Comune ha revocato la concessione per il campo boe | Mi riducono lo spazio della spiaggia in concessione | Devo smontare il cantiere navale sul demanio | Revoca di una concessione demaniale senza rimborso | Vogliono fare una strada dove ho il rimessaggio | Allevamento di cozze fermato dalla revoca | Il porto mi chiede di liberare la banchina | Ho speso centomila euro per una concessione revocata | Come mi oppongo alla fine della concessione marittima?
+
+@ ar_costruire_vicino_demanio_mare | edilizia | costruire a pochi metri dal mare
++ Entro trenta metri dal demanio marittimo ogni opera nuova va autorizzata. {codnav:55 L'esecuzione di nuove opere entro una zona di trenta metri dal demanio marittimo}
++ Se dopo novanta giorni non rispondono, la domanda è respinta. {codnav:55 L'autorizzazione si intende negata se entro novanta giorni}
++ Chi occupa o costruisce sul demanio deve rimettere tutto com'era. {codnav:54 ingiunge al contravventore di rimettere le cose in pristino}
+> È un permesso in più, oltre a quello edilizio e a quello per il paesaggio. Se il confine con la spiaggia non è chiaro, chiedi la delimitazione.
+? distanza dalla spiaggia; mappa; permessi avuti; ordine ricevuto
+~ Voglio fare un muretto davanti alla spiaggia | La Capitaneria mi ordina di demolire la terrazza sul mare | La mia casa è a venti metri dalla spiaggia e devo ampliarla | Il giardino della villa occupa una parte di spiaggia | Dicono che il mio terreno è demanio marittimo | Come si stabilisce il confine tra spiaggia e proprietà privata? | Ho messo una scala per scendere al mare | La Capitaneria non risponde alla mia domanda per la tettoia | Una mareggiata ha portato la spiaggia fin dentro il mio terreno
+
+@ ar_aiutare_chi_e_in_mare | mare | soccorso a chi è in pericolo in mare
++ Chi comanda una barca deve aiutare le persone in pericolo, se può farlo senza grave rischio. {codnav:489 in quanto possibile senza grave rischio della nave soccorritrice, del suo equipaggio e dei suoi passeggeri} {codnav:490 il tentativo di salvare persone che siano in mare}
++ Chi non lo fa rischia fino a due anni di reclusione, molto di più se qualcuno si ferisce o muore. {codnav:1158 è punito con la reclusione fino a due anni}
++ Chi soccorre una barca ha diritto alle spese e, se il soccorso riesce, a un compenso. {codnav:491 danno diritto, entro i limiti del valore dei beni assistiti o salvati}
+> Chiama il 1530 o il canale 16 della radio. Il compenso si chiede entro due anni.
+? luogo e ora; chiamate fatte; danni e spese
+~ Ho visto un gommone affondare e ho avuto paura di avvicinarmi | Il motoscafo di passaggio non si è fermato ad aiutarci | Mi chiedono tremila euro per avermi trainato in porto | Ho salvato due naufraghi e ho rovinato la barca | Devo per forza soccorrere un windsurfista in difficoltà? | Ho recuperato una barca alla deriva | Un pescatore ha soccorso dei migranti in mare | Il rimorchio dopo il guasto lo pago io o l'assicurazione? | Che cosa rischia chi non soccorre in mare? | Il comandante ha rifiutato di tornare indietro per un uomo in acqua
+
+@ ar_barca_affondata_in_porto | mare | barca affondata o abbandonata da rimuovere
++ Se il relitto è un pericolo la Capitaneria ordina al proprietario di toglierlo a sue spese. {codnav:73 di provvedere a proprie spese alla rimozione del relitto}
++ Se non lo fa, lo toglie lei e chiede i soldi. {codnav:73 l'autorità provvede d'ufficio}
+> Avvisa subito l'assicurazione: molte polizze coprono il recupero. Se perde carburante va fermato subito, per evitare altre sanzioni.
+? ordine e termine; polizza; preventivo del recupero
+~ La mia barca è affondata all'ormeggio | La Capitaneria mi ordina di recuperare lo scafo | Dopo la mareggiata la barca è finita sugli scogli | Accanto al mio posto c'è una barca abbandonata che affonda | Quanto costa il recupero di un relitto e chi lo paga? | Ho venduto la barca ma chiedono a me la rimozione | Il proprietario del relitto è morto | Posso lasciare la barca affondata sul fondo? | Ho trovato un gommone spiaggiato senza targa | Il porto mi manda il conto per la gru
+
+@ ar_marittimo_malato_a_bordo | lavoro | marittimo malato o ferito a bordo
++ Chi si ammala o si ferisce a bordo continua a essere pagato ed è curato a spese della nave. {codnav:336 continua a percepire la retribuzione ed ha diritto all'assistenza sanitaria a spese della nave}
++ Se il comandante nega cure o cibo, o lascia fare abusi, si può chiedere lo sbarco immediato. {codnav:346 può ordinare lo sbarco immediato}
++ In quel caso la colpa della fine del contratto è dell'armatore. {codnav:346 il contratto si considera risolto per colpa dell'armatore}
+> Fai scrivere l'infortunio sul giornale di bordo e chiedi copia. A terra vai subito al medico dei marittimi e apri la pratica con l'INAIL.
+? data e luogo; giornale di bordo; certificati; contratto di arruolamento
+~ Mi sono rotto un braccio a bordo della nave | Mi hanno sbarcato perché avevo la febbre | Sulla nave non c'era un medico e sono peggiorato | Il comandante ci insulta e ci lascia senza mangiare | La compagnia non paga la malattia dopo lo sbarco | Un collega mi ha picchiato in navigazione | Le mie spese mediche in un porto straniero | Imbarcato con ernia, chi paga la cura? | Il nostromo mi tormenta e nessuno interviene
+
+@ ar_marittimo_ritorno_a_casa | lavoro | marittimo sbarcato lontano da casa
++ Se il contratto finisce in un altro porto, l'armatore deve pagare il ritorno a casa. {codnav:363 l'armatore è tenuto a provvedere al rimpatrio dell'arruolato}
++ Sono compresi viaggio, alloggio e pasti, con una paga giornaliera. {codnav:364 le spese necessarie per il viaggio, l'alloggio e il mantenimento, fino all'arrivo a destinazione}
++ Chi non è stato pagato può restare a bordo finché riceve tutto. {codnav:350 finchè siano interamente soddisfatti delle somme loro dovute}
+> Se l'armatore sparisce rivolgiti al consolato o alla Capitaneria: organizzano loro il ritorno e poi si fanno rimborsare.
+? contratto; porto di imbarco e di sbarco; paga dovuta
+~ La nave mi ha lasciato in Turchia senza biglietto | L'armatore è fallito e siamo fermi in un porto straniero | Chi paga l'aereo per tornare a casa dopo l'imbarco? | Mi hanno sbarcato prima della fine del contratto | Siamo sulla nave sequestrata da due mesi | Mi vogliono far scendere senza pagarmi gli stipendi | Mi trattengono dalla paga il viaggio di ritorno | Dopo il naufragio non abbiamo più niente | Il comandante ha tenuto i nostri passaporti | Imbarcato a Genova e sbarcato in Brasile
+
+@ ar_marittimo_fine_contratto | lavoro | marittimo licenziato o che vuole lasciare la nave
++ Il contratto a tempo indeterminato si chiude con il preavviso. {codnav:342 purché ne sia dato preavviso nei termini stabiliti}
++ Se lo chiude l'armatore spetta un'indennità per ogni anno di servizio. {codnav:351 una indennità pari al numero di giornate di retribuzione}
++ Chi abbandona la nave creando pericolo commette un reato; se crea solo difficoltà paga una sanzione. {codnav:1091 cagionando un pericolo per la vita o per l'incolumità fisica delle persone} {codnav:1091 con la sanzione amministrativa pecuniaria da 3.000 a 10.000 euro}
+> Anche per i marittimi il licenziamento deve avere un motivo: contestalo per iscritto entro sessanta giorni.
+? contratto; lettera; date degli imbarchi
+~ La compagnia non mi richiama più per l'imbarco | Sono un ufficiale di macchina licenziato per lettera | Posso scendere dalla nave prima della fine del contratto? | Quanto preavviso deve dare un marinaio? | Non mi sono presentato alla partenza della nave | L'armatore ha venduto la nave, che fine fa l'equipaggio? | Indennità di fine rapporto del marittimo | Sono rimasto a terra e la nave è partita senza di me | Mi accusano di avere abbandonato il servizio a bordo
+
+@ ar_volo_non_posso_partire | trasporti | biglietto aereo di chi si ammala e non può volare
++ Se l'impedimento non dipende da te e avvisi in tempo, il prezzo va restituito. {codnav:945 il contratto è risolto e il vettore restituisce il prezzo di passaggio già pagato}
++ Vale anche per i familiari che dovevano viaggiare insieme. {codnav:945 Se l'impedimento riguarda uno dei congiunti o degli addetti alla famiglia}
++ Chi non si presenta e non avvisa perde tutto. {codnav:946 paga l'intero prezzo di passaggio}
+> Avvisa subito la compagnia per iscritto e allega il certificato. Molte compagnie offrono solo le tasse: rispondi citando questa regola del codice della navigazione.
+? biglietto; certificato; ora dell'avviso; risposta della compagnia
+~ Ho il covid e non posso prendere l'aereo | Mio figlio si è rotto una gamba prima del volo | La compagnia aerea mi rimborsa solo le tasse | Biglietto non rimborsabile e ricovero in ospedale | È morta mia nonna il giorno prima della partenza | Sono incinta e il medico mi vieta di volare | Il mio compagno è malato, posso annullare anche il mio volo? | Ho avvisato la compagnia dopo la partenza | Mi hanno negato il visto e non posso usare il biglietto aereo | Mi offrono un voucher invece dei soldi per la malattia
+
+@ ar_volo_altra_compagnia | trasporti | volo fatto da una compagnia diversa da quella del biglietto
++ Devono dirtelo prima di emettere il biglietto. {codnav:943 il passeggero deve essere adeguatamente informato della circostanza prima dell'emissione del biglietto}
++ Se non lo fanno puoi annullare, avere il rimborso e i danni. {codnav:943 il passeggero può chiedere la risoluzione del contratto, il rimborso del biglietto e il risarcimento dei danni}
+> Per ritardi e cancellazioni scrivi alla compagnia che ha fatto davvero il volo; se non risponde puoi rivolgerti all'ENAC o alla conciliazione.
+? biglietto e carta d'imbarco; nome delle due compagnie; danni
+~ Ho comprato un volo e l'aereo era di un'altra compagnia | A chi chiedo il rimborso se il volo era in codeshare? | Mi hanno messo su un aereo di una low cost | Le due compagnie si danno la colpa del ritardo | Il bagaglio era compreso ma l'altra compagnia lo fa pagare | Non sapevo che il volo fosse operato da un vettore straniero | Chi risponde se il volo è venduto da una compagnia e fatto da un'altra? | Il nome della compagnia non era scritto nella prenotazione | Volo charter con un aereo mai sentito | Si può rifiutare di volare con una compagnia diversa?
+
+@ ar_casa_vicino_aeroporto | edilizia | casa o terreno vicino a un aeroporto
++ Vicino agli aeroporti ci sono limiti a costruzioni, alberi e attività, segnati su mappe depositate in Comune. {codnav:707 sono indicate dall'ENAC su apposite mappe pubblicate mediante deposito nell'ufficio del comune interessato}
++ Per ostacoli alti serve l'autorizzazione dell'ENAC. {codnav:709 La costituzione di ostacoli fissi o mobili alla navigazione aerea è subordinata all'autorizzazione dell'ENAC}
++ L'ENAC può ordinare di abbattere ciò che è pericoloso; se c'era già prima del piano dell'aeroporto spetta un'indennità. {codnav:714 siano abbattuti gli ostacoli non compatibili con la sicurezza della navigazione aerea} {codnav:714 è corrisposta un'indennità all'interessato}
+> Il rumore degli aerei ha regole a parte: chiedi al Comune la mappa del rumore. Se è insopportabile si possono chiedere i danni al giudice.
+? distanza; mappa dei vincoli; ordine ricevuto; permesso negato
+~ Mi ordinano di tagliare gli alberi vicino alla pista | Non posso alzare la casa perché c'è l'aeroporto | Gli aerei passano sopra il tetto ogni cinque minuti | Voglio installare una gru vicino all'aeroporto | Il mio terreno è in una zona di rischio dell'aeroporto | Hanno allungato la pista e la mia casa vale meno | Mi hanno negato la piscina per gli uccelli vicino alla pista | L'antenna sul tetto è un ostacolo per gli elicotteri | Il vincolo aeroportuale non era nel rogito | Un pezzo di aereo è caduto nel mio giardino

@@ -1,0 +1,144 @@
+# Imprese e professionisti che lavorano con gli enti pubblici: codice dei contratti pubblici, d.lgs. 36/2023
+
+@ ar_gara_documento_mancante | appalti pubblici | documento dimenticato nella domanda di gara
++ L'ente deve darti da cinque a dieci giorni per aggiungere quello che manca. {dlgs36:101 assegna un termine non inferiore a cinque giorni e non superiore a dieci giorni}
++ Se non rispondi in tempo sei fuori. {dlgs36:101 nel termine stabilito è escluso dalla procedura di gara}
++ Non si possono sistemare l'offerta tecnica e quella economica. {dlgs36:101 con esclusione della documentazione che compone l'offerta tecnica e l'offerta economica}
+> Se ti hanno escluso senza chiederti il documento, il ricorso al TAR va fatto entro trenta giorni.
+? documento mancante; richiesta dell'ente; data
+~ Ho scordato di allegare la carta d'identità alla gara | L'ente mi chiede di integrare la domanda entro sette giorni | Ho dimenticato la cauzione nella busta amministrativa | Si può correggere il DGUE dopo la scadenza? | Mancava una dichiarazione e ci hanno buttati fuori dall'appalto | La PEC con la richiesta di integrazione è finita nello spam | Nell'offerta tecnica manca un allegato, posso mandarlo adesso? | Il contratto con l'impresa che ci presta i requisiti non era allegato | Che cos'è il soccorso istruttorio?
+
+@ ar_errore_offerta_gara | appalti pubblici | errore nel prezzo scritto nell'offerta di gara
++ Puoi chiedere di correggere uno sbaglio evidente fino al giorno in cui aprono le offerte. {dlgs36:101 Fino al giorno fissato per la loro apertura} {dlgs36:101 può richiedere la rettifica di un errore materiale}
++ La correzione non può diventare un'offerta nuova. {dlgs36:101 a condizione che la rettifica non comporti la presentazione di una nuova offerta}
+> Scrivi appena te ne accorgi, dalla stessa piattaforma. Dopo l'apertura puoi solo spiegare, non cambiare.
+? prezzo scritto e prezzo giusto; giorno di apertura; bando
+~ Ho scritto uno zero in meno nel ribasso della gara | Mi sono accorto di aver sbagliato il prezzo dopo l'invio | Posso ritirare l'offerta e rifarla? | Il ribasso in cifre e in lettere è diverso | Abbiamo offerto trenta per cento invece di tre | L'ente dice che la mia offerta è ambigua | Ho caricato il file economico sbagliato sulla piattaforma | La gara è chiusa ma non hanno ancora aperto le buste, posso correggere? | Ci chiedono chiarimenti sull'offerta tecnica | Ho vinto con un prezzo sbagliato e ci rimetto
+
+@ ar_offerta_troppo_bassa | appalti pubblici | offerta di gara giudicata troppo bassa
++ L'ente deve chiederti per iscritto le spiegazioni, con non più di quindici giorni di tempo. {dlgs36:110 richiedono per iscritto all'operatore economico le spiegazioni sul prezzo o sui costi proposti} {dlgs36:110 un termine non superiore a quindici giorni}
++ Non puoi giustificarti pagando meno del minimo i lavoratori o risparmiando sulla sicurezza. {dlgs36:110 trattamenti salariali minimi inderogabili} {dlgs36:110 di sicurezza di cui alla normativa vigente}
+> Prepara subito il conto di ore, materiali e utile. In alcune gare al prezzo più basso, con almeno cinque offerte, l'esclusione è automatica.
+? ribasso; costi del personale; lettera dell'ente
+~ Dicono che la mia offerta è anomala | Mi chiedono di giustificare il prezzo della gara | Mi hanno escluso perché ho fatto un ribasso alto | Il vincitore ha offerto un prezzo impossibile | Come si spiega un ribasso del quaranta per cento? | L'ente non accetta le mie giustificazioni sul costo del lavoro | Quanti giorni ho per le spiegazioni sull'anomalia? | Una ditta vince sempre sottocosto | Il costo della manodopera che ho scritto è sotto le tabelle | Offerta scartata automaticamente senza chiedermi niente
+
+@ ar_gara_debiti_fisco | appalti pubblici | partecipare a una gara con debiti di tasse o contributi
++ Debiti gravi e definitivi con Fisco o INPS ti lasciano fuori. {dlgs36:94 violazioni gravi, definitivamente accertate, degli obblighi relativi al pagamento delle imposte e tasse o dei contributi previdenziali}
++ Resti dentro se hai pagato, o ti sei impegnato a pagare, prima della scadenza della gara. {dlgs36:94 pagando o impegnandosi in modo vincolante a pagare}
++ Anche un debito ancora contestato può pesare, se è grave. {dlgs36:95 gravi violazioni non definitivamente accertate}
+> Chiedi le rate e ottienile prima di presentare l'offerta, e controlla il DURC. Il debito va dichiarato: tacerlo è peggio.
+? cartelle; rate concesse e data; DURC
+~ Ho una cartella esattoriale, posso partecipare all'appalto? | Il DURC non è regolare e la gara scade domani | Mi hanno escluso per un debito con l'Agenzia delle entrate | Sto pagando le cartelle a rate, posso fare gare? | Ho dichiarato di essere in regola ma avevo un debito INPS | L'azienda ha un accertamento fiscale impugnato e vuole partecipare a un bando | Ho perso l'appalto per il DURC irregolare | Quanto deve essere alto il debito per essere esclusi dalla gara? | L'INPS ha sbagliato il DURC e ho perso la gara | La rateizzazione è arrivata dopo la scadenza del bando
+
+@ ar_gara_condanna_titolare | appalti pubblici | impresa esclusa dalle gare per condanne o errori passati
++ Alcune condanne definitive escludono sempre dalla gara, come corruzione e mafia. {dlgs36:94 la condanna con sentenza definitiva o decreto penale di condanna divenuto irrevocabile per uno dei seguenti reati}
++ Un vecchio contratto finito male può pesare, ma va motivato. {dlgs36:98 significative o persistenti carenze nell'esecuzione di un precedente contratto}
++ Puoi mostrare che hai rimediato e che sei di nuovo affidabile. {dlgs36:96 può fornire prova del fatto che le misure da lui adottate sono sufficienti a dimostrare la sua affidabilità}
+> In molti casi l'episodio conta solo per tre anni. Dichiaralo sempre: nasconderlo è un motivo in più per escluderti.
+? condanna o contestazione; data; rimedi già presi
+~ Il titolare ha una condanna, possiamo fare gare pubbliche? | Un Comune ci ha tolto un appalto e ora ci escludono ovunque | Il direttore tecnico è indagato e abbiamo vinto la gara | Illecito professionale grave: che vuol dire? | Un ex socio è stato condannato per corruzione | Per quanti anni non posso partecipare agli appalti? | Non abbiamo dichiarato una vecchia risoluzione | Ho patteggiato e voglio lavorare con il Comune | Abbiamo cambiato amministratore, possiamo rientrare nelle gare? | L'antitrust ci ha multati e l'ente vuole escluderci
+
+@ ar_requisiti_prestati | appalti pubblici | usare i requisiti di un'altra impresa per una gara
++ Si può: serve un contratto scritto che dica che cosa ti mettono a disposizione. {dlgs36:104 è concluso in forma scritta a pena di nullità con indicazione specifica delle risorse messe a disposizione}
++ Di quel lavoro rispondete tutti e due. {dlgs36:104 sono responsabili in solido nei confronti della stazione appaltante}
+> Un contratto generico, che ripete solo il bando, fa perdere la gara. L'altra via è presentarsi insieme come raggruppamento.
+? requisito mancante; impresa che lo presta; bando
+~ Non ho il fatturato richiesto dal bando | Un'altra ditta mi presta la SOA | Avvalimento: come si fa il contratto? | Hanno escluso la mia impresa perché l'avvalimento era generico | Posso partecipare alla gara con un'azienda amica? | Mi manca un'esperienza richiesta dal capitolato | L'impresa che ci aiutava si è ritirata dopo la vittoria | Vogliono usare il nome della mia ditta per una gara | Siamo troppo piccoli per l'appalto, possiamo unirci? | La ditta che presta i requisiti risponde dei danni?
+
+@ ar_atti_di_gara | appalti pubblici | vedere l'offerta di chi ha vinto la gara
++ Insieme alla comunicazione di chi ha vinto devono metterti a disposizione offerta e verbali. {dlgs36:36 sono resi disponibili, attraverso la piattaforma di approvvigionamento digitale}
++ I primi cinque in graduatoria vedono anche le offerte fra loro. {dlgs36:36 Agli operatori economici collocatisi nei primi cinque posti in graduatoria sono resi reciprocamente disponibili}
++ Contro le parti oscurate hai solo dieci giorni per il ricorso. {dlgs36:36 con ricorso notificato e depositato entro dieci giorni dalla comunicazione digitale della aggiudicazione}
+> I trenta giorni per contestare la gara corrono intanto: non aspettare la risposta dell'ente per andare dall'avvocato.
+? comunicazione e data; posto in graduatoria; parti oscurate
+~ Voglio leggere il progetto della ditta che ha vinto | L'ente ha cancellato metà dell'offerta del vincitore | Sono arrivato secondo nella gara, che documenti posso avere? | Mi negano i verbali della commissione | Non voglio che i concorrenti vedano il mio progetto tecnico | Dicono che c'è un segreto commerciale nell'offerta vincente | Quanto tempo ho per chiedere gli atti della gara? | Sono decimo in graduatoria e voglio l'offerta del primo | Il Comune non risponde alla richiesta di accesso sulla gara | Come proteggo i miei segreti in un appalto?
+
+@ ar_vinto_ma_non_firmano | appalti pubblici | appalto vinto e contratto mai firmato
++ Di regola si firma entro sessanta giorni; nei contratti più piccoli entro trenta. {dlgs36:18 la stipula del contratto ha luogo entro i successivi sessanta giorni} {dlgs36:55 La stipulazione del contratto avviene entro trenta giorni dall'aggiudicazione}
+> Se passano i giorni manda una diffida: puoi scegliere di liberarti dall'offerta oppure andare dal giudice. Non cominciare i lavori senza un ordine scritto.
+? data dell'aggiudicazione; importo; lettere dell'ente
+~ Ho vinto la gara da cinque mesi e non mi fanno firmare | Il Comune mi fa lavorare senza contratto | Posso ritirarmi se l'ente non firma? | Il secondo ha fatto ricorso e il contratto è fermo | I prezzi sono saliti prima della firma dell'appalto | L'ente ha annullato la gara che avevo vinto | Quando si firma dopo l'aggiudicazione? | Ho già assunto gli operai e il contratto non arriva | Mi chiedono di iniziare i lavori in urgenza | Hanno cambiato le condizioni prima della firma
+
+@ ar_cauzione_gara | appalti pubblici | cauzione da versare o persa in una gara
++ Di regola è il due per cento del valore, e l'ente può abbassarla o alzarla. {dlgs36:106 pari al 2 per cento del valore complessivo della procedura}
++ La perdi se vinci e poi, per colpa tua, non firmi. {dlgs36:106 la mancata sottoscrizione del contratto imputabili a ogni fatto riconducibile all'affidatario}
++ Micro, piccole e medie imprese la pagano la metà. {dlgs36:106 Si applica la riduzione del 50 per cento} {dlgs36:106 nei confronti delle micro, delle piccole e delle medie imprese}
+> Nei contratti sotto le soglie europee di solito non la possono chiedere. Se hai firmato il contratto la cauzione si libera da sola.
+? bando; importo; motivo per cui la trattengono
+~ L'ente vuole incassare la mia fideiussione | Quanto è la garanzia provvisoria? | Ho rinunciato all'appalto e perdo la cauzione | La cauzione della gara si può dimezzare? | L'assicurazione mi chiede indietro i soldi della polizza della gara | Mi hanno escluso e trattengono la cauzione | Quando mi ridanno la garanzia della gara? | Per un affidamento diretto mi chiedono la cauzione | La polizza era falsa e non lo sapevo | La garanzia definitiva quanto costa?
+
+@ ar_subappaltatore_non_pagato | appalti pubblici | subappaltatore non pagato in un lavoro pubblico
++ Se la ditta principale non ti paga, puoi chiedere i soldi direttamente all'ente. {dlgs36:119 La stazione appaltante corrisponde direttamente al subappaltatore} {dlgs36:119 in caso di inadempimento da parte dell'appaltatore}
++ Se sei una piccola impresa l'ente deve pagarti direttamente in ogni caso. {dlgs36:119 quando il subcontraente è una microimpresa o piccola impresa}
+> Scrivi subito via PEC all'ente e alla ditta, con fatture e lavori fatti. Serve che il subappalto sia stato comunicato e autorizzato.
+? contratto di subappalto; autorizzazione; fatture
+~ Ho lavorato per una scuola in subappalto e non mi pagano | La ditta che ha vinto l'appalto è sparita con i soldi | Posso chiedere i soldi al Comune se l'appaltatore non paga? | Faccio l'elettricista in un cantiere pubblico e aspetto da sei mesi | L'impresa principale dice che paga quando paga l'ente | Il Comune ha già pagato tutto all'appaltatore | L'appaltatrice è fallita e io ero in subappalto | Ho fornito il cemento per la strada provinciale e non vedo un euro | Trattengono le mie fatture per presunti difetti | Lavoro pubblico, tre ditte una sotto l'altra e nessuno mi paga
+
+@ ar_dare_in_subappalto | appalti pubblici | far fare a un'altra ditta parte di un lavoro pubblico
++ Si può per una parte, mai per tutto. {dlgs36:119 È altresì nullo l'accordo con cui a terzi sia affidata l'integrale esecuzione delle prestazioni}
++ Il contratto va mandato all'ente almeno venti giorni prima. {dlgs36:119 almeno venti giorni prima della data di effettivo inizio dell'esecuzione}
++ Rispondi anche tu di paghe e contributi dei suoi operai. {dlgs36:119 è responsabile in solido con il subappaltatore per gli obblighi retributivi e contributivi}
+> L'idea di subappaltare va scritta già nell'offerta. Farlo di nascosto è reato e fa perdere l'appalto.
+? offerta; parte da affidare; autorizzazione dell'ente
+~ Ho vinto l'appalto ma non ho abbastanza operai | Posso far fare gli scavi a un'altra ditta? | Quanto si può subappaltare? | Il subappaltatore non paga i suoi dipendenti | Devo chiedere il permesso al Comune per il subappalto? | Abbiamo fatto lavorare una ditta senza dirlo all'ente | Cedere un appalto pubblico a un'altra impresa | Il noleggio con operatore è subappalto? | Non ho scritto nell'offerta che volevo subappaltare | Il mio subappaltatore vuole a sua volta affidare i lavori
+
+@ ar_prezzi_saliti_appalto | appalti pubblici | materiali rincarati durante un appalto pubblico
++ La clausola che adegua i prezzi è obbligatoria nei bandi. {dlgs36:60 è obbligatorio l'inserimento delle clausole di revisione prezzi}
++ Nei lavori scatta quando il costo cambia più del tre per cento; per servizi e forniture più del cinque. {dlgs36:60 superiore al 3 per cento dell'importo complessivo} {dlgs36:60 superiore al 5 per cento dell'importo complessivo}
++ Se succede qualcosa di straordinario puoi chiedere di rinegoziare. {dlgs36:9 ha diritto alla rinegoziazione secondo buona fede delle condizioni contrattuali}
+> Chiedilo subito per iscritto, e iscrivi la riserva nei documenti di cantiere. Non fermare i lavori da solo.
+? contratto e data; clausola prezzi; aumento
+~ Il ferro è raddoppiato e l'appalto pubblico è in perdita | Il Comune non vuole adeguare i prezzi | Il gasolio è aumentato e trasporto i bambini a scuola per il Comune | Revisione prezzi nell'appalto delle pulizie | L'ente mi offre solo una parte dell'aumento | Il contratto pubblico non prevede l'adeguamento | Posso lasciare un appalto che mi fa perdere soldi? | Quanto mi riconoscono sull'aumento dei materiali? | Il servizio mensa costa di più per l'inflazione | L'energia è alle stelle e gestisco la piscina comunale
+
+@ ar_anticipo_appalto_pubblico | appalti pubblici | anticipo e rate di pagamento in un lavoro pubblico
++ Hai diritto a un anticipo del venti per cento, entro quindici giorni dall'inizio. {dlgs36:125 l'importo dell'anticipazione del prezzo pari al 20 per cento} {dlgs36:125 entro quindici giorni dall'effettivo inizio della prestazione}
++ Prima devi dare una garanzia di banca o assicurazione. {dlgs36:125 è subordinata alla costituzione di garanzia fideiussoria bancaria o assicurativa}
++ Le rate dei lavori vanno pagate in trenta giorni, al massimo sessanta. {dlgs36:125 nel termine di trenta giorni decorrenti dall'adozione di ogni stato di avanzamento} {dlgs36:125 comunque non superiore a sessanta giorni}
+> Se l'ente ritarda spettano gli interessi di mora senza bisogno di sollecito. Per alcuni servizi e forniture l'anticipo non c'è.
+? contratto; inizio dei lavori; stati di avanzamento
+~ Il Comune non mi dà l'anticipo dell'appalto | Ho finito metà lavori e non mi pagano | Quando paga l'ente dopo lo stato di avanzamento? | Il direttore dei lavori non firma lo stato di avanzamento | Quanto anticipo spetta in un appalto pubblico? | L'ASL paga le fatture dopo otto mesi | Devo restituire l'anticipo se i lavori ritardano? | La banca non mi fa la fideiussione per l'anticipazione | L'ente dice che non ha i soldi per pagare l'impresa | Posso fermare i lavori pubblici se non mi pagano?
+
+@ ar_penale_ritardo_appalto | appalti pubblici | penale per ritardo in un appalto pubblico
++ Si calcola ogni giorno e in tutto non può passare il dieci per cento del contratto. {dlgs36:126 compresa tra lo 0,5 per mille e l'1,5 per mille dell'ammontare netto contrattuale} {dlgs36:126 non possono comunque superare, complessivamente, il 10 per cento}
++ Se finisci prima, nei lavori spetta un premio. {dlgs36:126 sia riconosciuto un premio di accelerazione per ogni giorno di anticipo}
+> Se il ritardo non è colpa tua chiedi la proroga prima della scadenza e scrivilo nei verbali.
+? contratto; giorni di ritardo; causa del ritardo
+~ Il Comune mi toglie i soldi per dieci giorni di ritardo | La penale dell'appalto è più alta del guadagno | Ho finito tardi perché l'ente non mi ha dato i disegni | Quanto può essere la penale in un lavoro pubblico? | Pioveva da un mese e mi applicano la penale | Abbiamo finito prima, c'è un premio? | Mi hanno negato la proroga dei lavori pubblici | Applicano la penale anche se ho consegnato la merce | L'ospedale trattiene i soldi per una consegna in ritardo | La penale si può ridurre?
+
+@ ar_appalto_tolto | appalti pubblici | ente pubblico che toglie l'appalto all'impresa
++ Per ritardi colpevoli prima deve darti almeno dieci giorni per rimediare. {dlgs36:122 non può essere inferiore a dieci giorni}
++ In ogni caso ti pagano il lavoro fatto bene. {dlgs36:122 l'appaltatore ha diritto soltanto al pagamento delle prestazioni relative ai lavori, servizi o forniture regolarmente eseguiti}
++ Se l'ente ci ripensa senza tua colpa, paga anche un decimo di quello che resta. {dlgs36:123 può recedere dal contratto in qualunque momento} {dlgs36:123 oltre al decimo dell'importo delle opere}
+> Rispondi subito alle contestazioni: una risoluzione per colpa pesa sulle gare dei tre anni dopo. Qui decide il tribunale, non il TAR.
+? contestazioni ricevute; lavori fatti; motivo dell'ente
+~ Il Comune ha rescisso il contratto con la mia ditta | Ci hanno contestato gravi inadempienze nel cantiere pubblico | L'ente non vuole più il servizio a metà contratto | Mi hanno cacciato dal cantiere della scuola | Risoluzione dell'appalto: mi pagano quello che ho fatto? | Quanti giorni ho per rispondere alla contestazione dell'ente? | Hanno dato i miei lavori alla seconda ditta | Il recesso della ASL mi lascia con la merce in magazzino | Ci tolgono l'appalto delle pulizie per qualche lamentela | Si può fare causa al Comune che scioglie il contratto?
+
+@ ar_cantiere_pubblico_fermo | appalti pubblici | lavori pubblici sospesi dall'ente
++ Si possono fermare solo per il tempo necessario. {dlgs36:121 la sospensione è disposta per il tempo strettamente necessario}
++ Dopo sei mesi in tutto, o un quarto della durata prevista, puoi chiedere di sciogliere il contratto. {dlgs36:121 l'esecutore può chiedere la risoluzione del contratto senza indennità}
++ Le tue contestazioni vanno scritte nei verbali, se no le perdi. {dlgs36:121 sono iscritte, a pena di decadenza, nei verbali di sospensione e di ripresa dei lavori}
+> Se l'ente rifiuta di sciogliere, hai diritto ai costi in più del fermo troppo lungo. Conserva le spese di operai, ponteggi e mezzi fermi.
+? verbale di sospensione; giorni di fermo; costi
+~ Il cantiere del Comune è fermo da otto mesi | Hanno trovato reperti archeologici e i lavori sono bloccati | Pago gli operai ma l'ente ha sospeso i lavori | Il direttore dei lavori ha fermato tutto | Ho i ponteggi montati e l'appalto è sospeso | Posso uscire da un appalto pubblico bloccato? | L'ente non ordina la ripresa dei lavori | Chi paga i macchinari fermi per la sospensione? | Non ho scritto niente nel verbale di sospensione
+
+@ ar_collaudo_lavori_pubblici | appalti pubblici | collaudo di un lavoro pubblico e saldo finale
++ Va finito entro sei mesi, un anno nei casi complessi. {dlgs36:116 non oltre sei mesi dall'ultimazione dei lavori o delle prestazioni}
++ Diventa definitivo dopo due anni: fino ad allora l'ente può segnalarti difetti. {dlgs36:116 assume carattere definitivo dopo due anni dalla sua emissione}
+> Per i difetti gravi che minacciano l'edificio si risponde per dieci anni. Se il collaudo non parte manda una diffida e chiedi lo svincolo delle garanzie.
+? fine dei lavori; certificato; difetti contestati
+~ Il Comune non fa il collaudo e non mi paga il saldo | Dopo un anno e mezzo l'ente dice che ci sono difetti | Quando si libera la fideiussione definitiva? | Il collaudatore ha bocciato i lavori | L'opera è già usata ma manca il collaudo | Quanto tempo ha l'ente per collaudare? | Mi trattengono il saldo dell'appalto pubblico | Il certificato di regolare esecuzione non arriva | Dopo il collaudo rispondo ancora dei difetti? | La scuola che ho costruito ha crepe dopo tre anni
+
+@ ar_ditta_uscente | appalti pubblici | non essere richiamati dall'ente dopo il primo contratto
++ Negli appalti piccoli vale il giro: chi ha già avuto due incarichi uguali di fila si ferma. {dlgs36:49 è vietato l'affidamento o l'aggiudicazione di un appalto al contraente uscente}
++ Non vale sotto cinquemila euro. {dlgs36:49 per gli affidamenti diretti di importo inferiore a 5.000 euro}
++ L'ente può richiamarti, spiegando perché, se mancano alternative e hai lavorato bene. {dlgs36:49 il contraente uscente può essere reinvitato}
+> Se la gara è aperta a tutti puoi partecipare sempre.
+? contratti già avuti; importo; tipo di procedura
+~ Il Comune non mi invita più perché ho già lavorato per lui | Principio di rotazione: che significa? | Sono fornitore uscente e mi hanno escluso dall'invito | Danno sempre i lavori alla stessa ditta senza girare | Posso avere un secondo affidamento diretto? | La scuola dice che devono cambiare fornitore | Dopo quanto tempo posso riavere l'incarico dal Comune? | Faccio la manutenzione del verde da anni e ora tocca ad altri | L'uscente ha vinto di nuovo, posso fare ricorso? | Non mi rinnovano il servizio per la rotazione
+
+@ ar_clausola_sociale | appalti pubblici | posto di lavoro quando cambia la ditta che lavora per un ente
++ Il bando deve chiedere alla nuova ditta misure per mantenere stabili i lavoratori già impiegati. {dlgs36:57 specifiche clausole sociali} {dlgs36:57 la stabilità occupazionale del personale impiegato}
++ Ti spetta il contratto collettivo giusto per quel lavoro. {dlgs36:11 è applicato il contratto collettivo nazionale e territoriale in vigore per il settore}
+> Non è una garanzia assoluta: la nuova ditta può organizzarsi con meno persone. Guarda che cosa ha promesso nell'offerta e chiedi aiuto al sindacato.
+? bando; vecchio e nuovo datore; contratto collettivo
+~ Pulisco gli uffici del Comune e cambia l'appalto | La nuova cooperativa della mensa scolastica non mi vuole | Cambia la ditta della vigilanza dell'ospedale, mi assumono? | Mi riassumono con meno ore dopo il cambio di appalto pubblico | La nuova impresa applica un contratto peggiore | Il bando dice che devono prendere noi | Che cos'è la clausola sociale? | Perdo l'anzianità se passo alla nuova ditta del servizio pubblico? | Siamo in venti e la nuova ditta ne prende dodici | Lavoro al call center dell'INPS e l'appalto scade

@@ -1,0 +1,81 @@
+# Diritti sindacali in azienda (28/12/2026)
+
+@ ar_assemblea_sul_lavoro | lavoro | assemblea sindacale in azienda
++ I lavoratori hanno diritto di riunirsi in azienda, anche in orario, per dieci ore pagate all'anno. {l300:20 I lavoratori hanno diritto di riunirsi, nella unità produttiva in cui prestano la loro opera} {l300:20 nei limiti di dieci ore annue, per le quali verrà corrisposta la normale retribuzione}
++ La riunione la convocano i rappresentanti sindacali, avvisando il datore. {l300:20 dalle rappresentanze sindacali aziendali nell'unità produttiva, con ordine del giorno su materie di interesse sindacale e del lavoro}
+> Controlla nel contratto collettivo le ore e il preavviso. Chi partecipa non può essere punito.
+? contratto collettivo; numero di dipendenti; avviso mandato
+~ Il capo non ci fa fare l'assemblea in fabbrica | Le ore di assemblea sindacale sono pagate? | Mi hanno trattenuto lo stipendio per l'assemblea in ditta | Quante ore di assemblea abbiamo all'anno? | Vogliamo riunirci in azienda con il sindacalista | Il direttore vuole assistere alla nostra riunione sindacale | L'assemblea in orario di lavoro è permessa? | Siamo in dieci in negozio, possiamo fare l'assemblea sindacale? | Il sindacalista esterno può entrare in azienda? | Mi hanno detto che se vado all'assemblea mi segnano assente
+
+@ ar_rappresentanza_in_azienda | lavoro | creare la rappresentanza sindacale in azienda
++ I lavoratori possono costituire una rappresentanza sindacale in ogni sede, con i sindacati che hanno firmato il contratto applicato. {l300:19 Rappresentanze sindacali aziendali possono essere costituite ad iniziativa dei lavoratori in ogni unità produttiva} {l300:19 firmatarie di contratti collettivi di lavoro applicati nell'unità produttiva}
++ I diritti in azienda, come assemblea e bacheca, valgono di regola sopra i quindici dipendenti. {l300:35 che occupa più di quindici dipendenti}
+> La Corte costituzionale ha aperto anche ai sindacati che hanno trattato senza firmare e, dal 2025, a quelli più rappresentativi a livello nazionale. Fatti aiutare dal sindacato di zona: bastano una lettera e la nomina.
+? numero di dipendenti; contratto applicato; sindacato scelto
+~ Vogliamo far entrare il sindacato in azienda | Come si nomina un rappresentante sindacale? | In ditta siamo venti e nessuno ci rappresenta | L'azienda non riconosce il nostro sindacato | Che differenza c'è fra RSA e RSU? | Il datore dice che siamo troppo pochi per il sindacato | Il nostro sindacato non ha firmato il contratto, può entrare lo stesso? | Vorrei fare il delegato sindacale | Ci sono le elezioni della RSU e non mi hanno messo in lista | Quanti dipendenti servono per avere un delegato?
+
+@ ar_delegato_permessi | lavoro | ore e permessi del delegato sindacale
++ Il delegato ha diritto a permessi pagati per il suo incarico. {l300:23 hanno diritto, per l'espletamento del loro mandato, a permessi retribuiti}
++ Nelle aziende più grandi sono almeno otto ore al mese, con avviso scritto di regola un giorno prima. {l300:23 non potranno essere inferiori a otto ore mensili} {l300:23 deve darne comunicazione scritta al datore di lavoro di regola 24 ore prima}
++ Per trattative e congressi ci sono anche almeno otto giorni l'anno non pagati. {l300:24 in misura non inferiore a otto giorni all'anno}
+> I permessi vanno usati davvero per il sindacato: usarli per altro può costare il posto. Il contratto collettivo spesso dà più ore.
+? contratto collettivo; numero di dipendenti; ore usate
+~ Sono delegato e mi negano i permessi sindacali | Quante ore ha un rappresentante sindacale al mese? | L'azienda vuole sapere che cosa faccio nei permessi sindacali | Mi contestano l'uso dei permessi sindacali | Devo andare al congresso del sindacato, mi pagano? | Con quanto anticipo chiedo il permesso sindacale? | Ho usato un permesso sindacale per una visita medica | Il capo dice che i permessi sindacali sono finiti | Sono nella RSU, quante ore mi spettano? | Mi hanno tolto dallo stipendio le ore da delegato
+
+@ ar_delegato_trasferito | lavoro | delegato sindacale trasferito
++ Il rappresentante sindacale non può essere trasferito in un'altra sede senza il sì del suo sindacato. {l300:22 può essere disposto solo previo nulla osta delle associazioni sindacali di appartenenza}
++ La protezione dura fino alla fine dell'anno dopo la fine dell'incarico. {l300:22 sino alla fine dell'anno successivo a quello in cui è cessato l'incarico}
+> Contesta subito la lettera per iscritto e avvisa il sindacato: può andare dal giudice in pochi giorni.
+? lettera di trasferimento; incarico e date; risposta del sindacato
+~ Sono delegato e mi mandano in un'altra sede | Mi trasferiscono perché do fastidio con il sindacato | Ho finito il mandato da due mesi e mi spostano | L'azienda può trasferire un rappresentante della RSU? | Serve il permesso del sindacato per spostarmi? | Ero candidato alle elezioni sindacali e mi hanno trasferito | Mi cambiano reparto da quando sono delegata | Il mio sindacato non ha dato il nulla osta ma mi trasferiscono lo stesso | Licenziano il rappresentante sindacale | Dopo lo sciopero hanno spostato il nostro delegato a cento chilometri
+
+@ ar_bacheca_sindacale | lavoro | bacheca, volantini e stanza del sindacato in azienda
++ L'azienda deve mettere uno spazio per i comunicati sindacali, dove passano tutti. {l300:25 di affiggere, su appositi spazi, che il datore di lavoro ha l'obbligo di predisporre in luoghi accessibili a tutti i lavoratori}
++ Si possono distribuire volantini e raccogliere iscrizioni, senza fermare il lavoro. {l300:26 di svolgere opera di proselitismo per le loro organizzazioni sindacali all'interno dei luoghi di lavoro, senza pregiudizio del normale svolgimento dell'attività aziendale}
++ Con almeno duecento dipendenti serve anche una stanza fissa. {l300:27 con almeno 200 dipendenti pone permanentemente a disposizione delle rappresentanze sindacali aziendali}
+> Oggi vale anche la bacheca elettronica, se l'azienda comunica così. Fotografa i fogli prima che spariscano.
+? spazio esistente; numero di dipendenti; che cosa è stato tolto
+~ Hanno strappato il comunicato del sindacato dalla bacheca | Il direttore vieta i volantini sindacali | Possiamo distribuire volantini in mensa? | L'azienda non ci dà una stanza per il sindacato | Posso mandare una mail sindacale ai colleghi? | Mi hanno richiamato per avere raccolto le tessere del sindacato | La bacheca sindacale è in un corridoio dove non passa nessuno | In ditta non c'è la bacheca del sindacato | Hanno tolto un avviso che criticava il capo | Posso parlare del sindacato durante la pausa?
+
+@ ar_sindacato_del_padrone | lavoro | sindacato creato o aiutato dal datore di lavoro
++ Il datore non può creare né finanziare un sindacato. {l300:17 È fatto divieto ai datori di lavoro e alle associazioni di datori di lavoro di costituire o sostenere, con mezzi finanziari o altrimenti, associazioni sindacali di lavoratori}
++ Il sindacato vero può chiedere al giudice di far smettere subito. {l300:28 la cessazione del comportamento illegittimo}
+> Raccogli le prove: chi paga la sede, chi raccoglie le iscrizioni, favori a chi si iscrive. L'azione la fa il sindacato, non il singolo.
+? fatti e date; contratto applicato; altri sindacati presenti
+~ Il capo ha creato un sindacato suo | Ci obbligano a iscriverci al sindacato dell'azienda | Chi si iscrive al sindacato amico del padrone riceve premi | L'ufficio del personale raccoglie le deleghe per un sindacato | Il delegato è il cugino del titolare | Hanno firmato un contratto con un sindacato che non conosce nessuno | L'azienda paga la sede a un sindacato | Il padrone decide chi votare nella RSU | Un sindacato finto ha firmato un accordo che ci abbassa la paga | Mi hanno detto di cambiare sindacato per avere il rinnovo
+
+@ ar_premio_a_chi_non_sciopera | lavoro | premio dato solo a chi non sciopera o non è iscritto
++ Sono vietati i premi dati a gruppi di lavoratori per motivi sindacali, politici o religiosi. {l300:16 È vietata la concessione di trattamenti economici di maggior favore aventi carattere discriminatorio}
++ Il giudice può condannare l'azienda a versare la stessa somma al fondo pensioni. {l300:16 di una somma pari all'importo dei trattamenti economici di maggior favore illegittimamente corrisposti nel periodo massimo di un anno}
+> Un premio di presenza uguale per tutti è diverso. Confronta le buste paga: conta chi è stato escluso e perché.
+? premio dato e a chi; giorni di sciopero; buste paga
+~ Hanno dato un bonus solo a chi non ha scioperato | Chi è iscritto al sindacato non ha avuto il premio | Il capo regala buoni ai colleghi che lavorano durante lo sciopero | L'aumento è andato a tutti tranne che a noi del sindacato | Mi hanno tolto il premio di presenza perché ho scioperato | Hanno promesso soldi a chi non va all'assemblea | Premio solo per gli italiani del reparto | L'azienda paga di più chi firma contro il sindacato | Gratifica di Natale negata a chi ha protestato | Possono premiare chi non sciopera?
+
+@ ar_consigliere_comunale_lavoro | lavoro | lavoratore eletto in Comune
++ Il consigliere comunale che lavora ha diritto di assentarsi per le sedute e per il viaggio. {tuel:79 hanno diritto di assentarsi dal servizio per il tempo strettamente necessario per la partecipazione a ciascuna seduta dei rispettivi consigli}
++ Dopo una seduta serale non rientra prima delle otto; dopo una finita oltre mezzanotte ha libero il giorno intero. {tuel:79 di non riprendere il lavoro prima delle ore 8 del giorno successivo} {tuel:79 hanno diritto di assentarsi dal servizio per l'intera giornata successiva}
++ Il sindaco e gli assessori possono chiedere l'aspettativa senza paga. {tuel:81 possono essere collocati a richiesta in aspettativa non retribuita per tutto il periodo di espletamento del mandato}
+> Porta al datore l'attestato con l'orario della seduta. Le ore pagate le rimborsa il Comune all'azienda privata.
+? incarico; orari delle sedute; risposta del datore
+~ Sono stato eletto consigliere comunale e lavoro in fabbrica | Il datore non mi lascia andare in consiglio comunale | Sono assessore, posso chiedere l'aspettativa? | Le ore per il consiglio comunale me le pagano? | La seduta è finita alle due di notte e devo lavorare alle sei | Mi licenziano perché faccio il sindaco | Quante ore di permesso ha un assessore? | Lavoro a turni e ho il consiglio la sera | Il capo vuole la prova che ero in consiglio | Sono candidato alle elezioni, ho diritto a dei permessi?
+
+@ ar_eletto_parlamento_o_sindacato | lavoro | aspettativa per una carica politica o sindacale
++ Chi è eletto in Parlamento, in Regione o ha un incarico sindacale provinciale o nazionale può chiedere l'aspettativa senza paga. {l300:31 possono, a richiesta, essere collocati in aspettativa non retribuita, per tutta la durata del loro mandato} {l300:31 ai lavoratori chiamati a ricoprire cariche sindacali provinciali e nazionali}
++ Quel periodo può contare per la pensione, se lo chiede. {l300:31 sono considerati utili, a richiesta dell'interessato, ai fini del riconoscimento del diritto e della determinazione della misura della pensione}
+> La domanda per i contributi va all'INPS ogni anno, con una scadenza precisa: chiedila al patronato.
+? carica e date; datore; domanda per i contributi
+~ Mi hanno eletto in Regione e ho un posto fisso | Il sindacato mi vuole come segretario provinciale a tempo pieno | Quando finisce il mandato riavrò il mio lavoro? | L'aspettativa sindacale vale per la pensione? | L'azienda può negarmi l'aspettativa se vengo eletto deputato? | Sono in aspettativa sindacale da dieci anni | Durante il mandato mi licenziano per chiusura del reparto | Dipendente eletto al Parlamento europeo | Posso lavorare part time e fare il sindacalista? | Devo ancora chiedere i contributi per gli anni da consigliere regionale
+
+@ ar_mensa_aziendale_cattiva | lavoro | qualità della mensa e controllo sulla salute in azienda
++ I rappresentanti sindacali possono controllare la qualità della mensa. {l300:11 hanno diritto di controllare la qualità del servizio di mensa}
++ I lavoratori, con i loro rappresentanti, possono controllare anche la prevenzione degli infortuni e delle malattie. {l300:9 hanno diritto di controllare l'applicazione delle norme per la prevenzione degli infortuni e delle malattie professionali}
+> Segnala subito alla ASL se il cibo è avariato o sporco. Conserva foto, scontrino e certificati se qualcuno sta male.
+? fatti e foto; chi gestisce la mensa; rappresentante sindacale
+~ Il cibo della mensa aziendale è pessimo | Mi sono sentito male dopo la mensa in ditta | Chi controlla la mensa dell'azienda? | In mensa abbiamo trovato un insetto nel piatto | L'azienda ha chiuso la mensa e non dà niente | La mensa non ha pasti per celiaci | Il gestore della mensa ha ridotto le porzioni | Vogliamo controllare la cucina con il delegato | In fabbrica manca l'acqua potabile | Chi decide sul dopolavoro aziendale?
+
+@ ar_referendum_aziendale | lavoro | votazione o referendum fra i lavoratori
++ Il datore deve permettere il referendum sindacale in azienda, fuori orario. {l300:21 Il datore di lavoro deve consentire nell'ambito aziendale lo svolgimento, fuori dell'orario di lavoro, di referendum}
++ Lo indicono insieme tutte le rappresentanze sindacali e votano tutti i lavoratori interessati. {l300:21 indetti da tutte le rappresentanze sindacali aziendali tra i lavoratori}
+> Chiedi il verbale e il testo dell'accordo votato. Se l'accordo ti toglie diritti già maturati, il voto della maggioranza non basta.
+? accordo votato; verbale; quando si è votato
+~ In fabbrica si vota un accordo che ci abbassa lo stipendio | L'azienda non fa fare il referendum | Ho votato no all'accordo, mi vale lo stesso? | Il voto non era segreto | Non mi hanno fatto votare perché sono a termine | Il capo guardava chi votava | Hanno firmato l'accordo aziendale senza farci votare | Chi può chiedere un referendum fra i dipendenti? | L'accordo è passato per tre voti, posso contestarlo? | Il referendum sull'orario è valido se hanno votato in pochi?

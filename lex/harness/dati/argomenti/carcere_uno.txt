@@ -1,0 +1,163 @@
+# Vita in carcere e diritti dei detenuti e delle famiglie: l. 354/1975 (28/12/2026).
+
+@ ar_cella_sovraffollata | carcere | cella troppo piccola o condizioni disumane
++ Chi ha vissuto almeno quindici giorni in condizioni disumane ottiene uno sconto di un giorno di pena ogni dieci. {l354:35ter una riduzione della pena detentiva ancora da espiare pari, nella durata, a un giorno per ogni dieci}
++ Se la pena che resta non basta, spettano otto euro per ogni giornata. {l354:35ter una somma di denaro pari a euro 8,00 per ciascuna giornata}
++ Le celle devono essere ampie, illuminate, areate, riscaldate e con servizi igienici riservati. {l354:6 dotati di servizi igienici riservati, decenti e di tipo razionale}
+> Chi è già uscito fa la domanda al tribunale civile entro sei mesi dalla fine della pena.
+? periodi e carceri; misure della cella e numero di persone; pena residua; data di uscita
+~ In cella siamo in cinque e non c'è spazio per muoversi | Mio figlio in carcere dorme per terra | In carcere non c'è il riscaldamento | Mio marito è stato in una cella minuscola per due anni | Ho diritto a uno sconto di pena per il sovraffollamento? | Il bagno della cella è senza porta | Sono uscito dal carcere e voglio il risarcimento per le condizioni | In galera avevamo meno di tre metri a testa | Le celle sono piene di muffa e topi | Come si chiede il rimborso di otto euro al giorno
+
+@ ar_detenuto_malato_cure | carcere | cure mediche per chi è in carcere
++ In carcere le cure le garantisce il Servizio sanitario nazionale. {l354:11 Garantisce a ogni istituto un servizio sanitario rispondente alle esigenze profilattiche e di cura della salute dei detenuti e degli internati}
++ Se la cura non si può fare dentro, il detenuto va portato in ospedale. {l354:11 sono trasferiti in strutture sanitarie esterne di diagnosi o di cura}
+> Chiedi copia del diario clinico e fai mettere per iscritto le richieste di visita: sono la prova del ritardo.
+> Se la malattia è incompatibile con il carcere si può chiedere il rinvio della pena o i domiciliari.
+? malattia e referti; richieste di visita; risposte; posizione giuridica
+~ Mio padre è in carcere e non lo curano | Un detenuto aspetta da mesi una visita specialistica | In carcere non danno le medicine a mio fratello | Mio marito detenuto deve essere operato | Il dentista del carcere non arriva mai | Posso mandare un medico di fiducia in carcere? | Mio figlio è epilettico e sta in cella | In prigione è dimagrito venti chili e nessuno lo visita | Il carcere non mi dice come sta mio padre malato | Detenuto con un tumore senza terapia
+
+@ ar_reclamo_detenuto | carcere | a chi si rivolge un detenuto per protestare
++ Il detenuto può scrivere, anche in busta chiusa, al direttore, al garante dei detenuti e al magistrato di sorveglianza. {l354:35 possono rivolgere istanze o reclami orali o scritti, anche in busta chiusa}
++ Se un suo diritto è violato il magistrato può ordinare all'amministrazione di rimediare. {l354:35bis ordina all'amministrazione di porre rimedio entro il termine indicato dal giudice}
++ Contro una punizione il reclamo va fatto entro dieci giorni. {l354:35bis è proposto nel termine di dieci giorni dalla comunicazione del provvedimento}
+> Il garante dei detenuti può entrare in carcere: è gratuito e può contattarlo anche la famiglia.
+? fatto e data; provvedimento ricevuto; richieste già fatte; istituto
+~ A chi si lamenta un detenuto? | Il direttore del carcere non risponde alle domandine | Come si contatta il garante dei detenuti? | In carcere mi hanno negato un diritto | Che cos'è il reclamo al magistrato di sorveglianza? | Gli agenti lo trattano male e ha paura di protestare | Si può fare ricorso contro una decisione del carcere? | Mio figlio vuole scrivere al giudice dalla cella | Hanno buttato via la sua richiesta
+
+@ ar_punizione_in_carcere | carcere | sanzione disciplinare a un detenuto
++ Si può punire solo un fatto previsto dal regolamento, dopo averlo contestato e aver sentito il detenuto. {l354:38 dopo la contestazione dell'addebito all'interessato, il quale è ammesso ad esporre le proprie discolpe}
++ La punizione più grave è l'esclusione dalle attività in comune, per non più di quindici giorni e con il certificato del medico. {l354:39 esclusione dalle attività in comune per non più di quindici giorni}
++ Il reclamo al magistrato di sorveglianza va fatto entro dieci giorni. {l354:35bis nel termine di dieci giorni dalla comunicazione del provvedimento}
+> Una punizione pesa anche sulla liberazione anticipata: conviene contestarla se è ingiusta.
+? fatto contestato; data della comunicazione; sanzione; testimoni
+~ Mio figlio è stato punito in carcere per una lite | Lo hanno messo in isolamento per punizione | Un detenuto ha preso un rapporto disciplinare | Gli hanno tolto la palestra e l'aria | Per una punizione in carcere perde lo sconto di pena? | Lo accusano di una rissa in cella che non ha fatto | Quanto può durare la punizione in carcere? | Il consiglio di disciplina non lo ha ascoltato | È stato ammonito dal direttore del carcere | Vorrei contestare una sanzione presa in galera
+
+@ ar_isolamento_carcere | carcere | detenuto tenuto in isolamento
++ L'isolamento è ammesso solo per motivi sanitari, per punizione o per ordine del giudice durante le indagini. {l354:33 quando è prescritto per ragioni sanitarie} {l354:33 se vi sono ragioni di cautela processuale}
++ Il provvedimento del giudice deve dire quanto dura e perché. {l354:33 indica la durata e le ragioni dell'isolamento}
++ Anche in isolamento si possono fare i colloqui con le persone autorizzate. {l354:33 non preclude l'esercizio del diritto di effettuare colloqui visivi con i soggetti autorizzati}
+> Il divieto di parlare con l'avvocato è un'altra cosa: lo decide il giudice, solo per pochi giorni e per casi eccezionali.
+? da quando; motivo indicato; provvedimento; colloqui negati
+~ Mio marito è in isolamento da una settimana | Perché un detenuto viene messo da solo? | È in isolamento e non ci fanno il colloquio | Lo tengono isolato dopo l'arresto | Mio figlio è stato isolato perché malato | Quanto tempo può stare in isolamento? | È chiuso da solo tutto il giorno | Hanno messo mia sorella detenuta in una cella separata | Isolato senza che nessuno spieghi il motivo | L'isolamento deve ordinarlo un giudice?
+
+@ ar_detenuto_lontano | carcere | detenuto in un carcere lontano dalla famiglia
++ Il detenuto ha diritto a stare nel carcere più vicino possibile alla famiglia, salvo motivi contrari. {l354:14 hanno diritto di essere assegnati a un istituto quanto più vicino possibile alla stabile dimora della famiglia}
++ Alla domanda di trasferimento per famiglia, salute, studio o lavoro devono rispondere con motivi entro sessanta giorni. {l354:42 provvede, con atto motivato, entro sessanta giorni}
+> Alla domanda allega i documenti della famiglia: figli piccoli, malattie, distanza, spese di viaggio.
+? carcere attuale; residenza della famiglia; motivi; domande già fatte
+~ Mio marito è in carcere a seicento chilometri da casa | Hanno trasferito mio figlio in un'altra regione | Come si chiede l'avvicinamento di un detenuto? | Non riesco a visitarlo perché il carcere è troppo lontano | Il trasferimento del detenuto è stato rifiutato | I bambini non vedono il papà detenuto lontano | Lo hanno spostato di carcere senza avvisarci | Mia madre anziana non può viaggiare fino al carcere | Vuole studiare e chiede un altro istituto | Il ministero non risponde alla domanda di trasferimento
+
+@ ar_posta_detenuto | carcere | lettere e posta di un detenuto controllate
++ La posta può essere limitata o controllata solo per indagini o sicurezza, per non più di sei mesi, con proroghe di tre. {l354:18ter per un periodo non superiore a sei mesi, prorogabile per periodi non superiori a tre mesi}
++ Le lettere all'avvocato, al giudice e al garante non si possono controllare. {l354:18ter Le disposizioni del comma 1 non si applicano qualora la corrispondenza epistolare o telegrafica sia indirizzata ai soggetti indicati nel comma 5 dell'articolo 103 del codice di procedura penale}
+> Sulla busta per l'avvocato vanno scritti la qualità di chi scrive e di chi riceve e il riferimento alla causa.
+? provvedimento; lettere fermate; destinatari; durata
+~ Le lettere che scrivo a mio figlio in carcere arrivano aperte | Il carcere legge la nostra corrispondenza | Una lettera al detenuto non gli è stata consegnata | Possono controllare la posta con l'avvocato? | Hanno bloccato i miei messaggi a mio marito detenuto | La posta in carcere ha il visto di censura | Per quanto tempo possono controllare le lettere? | Mio fratello non riceve i libri e le lettere | Scrivere a un detenuto: chi legge? | Gli hanno sequestrato una lettera d'amore
+
+@ ar_lavoro_in_carcere | carcere | lavorare in carcere e quanto si guadagna
++ Il lavoro in carcere è pagato, non è una punizione. {l354:20 Il lavoro penitenziario non ha carattere afflittivo ed è remunerato}
++ La paga è due terzi di quella dei contratti collettivi. {l354:22 in misura pari ai due terzi del trattamento economico previsto dai contratti collettivi}
++ Almeno tre quinti della paga restano al condannato e non si possono pignorare, salvo che per gli alimenti. {l354:24 una quota pari a tre quinti}
+> Conserva le buste paga: servono per contributi, ferie e differenze di stipendio.
+? periodo e mansione; buste paga; trattenute; contributi
+~ Mio marito lavora in cucina in carcere, quanto prende? | In carcere mi pagavano pochissimo | Posso chiedere le differenze di paga per il lavoro in prigione? | Mio figlio vorrebbe lavorare in carcere e non lo chiamano | I detenuti hanno diritto alle ferie pagate? | Mi trattengono quasi tutto lo stipendio del carcere | Il lavoro in galera conta per la pensione? | Faceva lo scopino in carcere senza essere pagato | Possono pignorare la paga di un detenuto? | Lavorare in carcere è obbligatorio?
+
+@ ar_lavoro_fuori_dal_carcere | carcere | detenuto che esce per lavorare
++ Il detenuto può essere ammesso a lavorare fuori, di regola senza scorta. {l354:21 sono avviati a prestare la loro opera senza scorta, salvo che essa sia ritenuta necessaria per motivi di sicurezza}
++ Per i reati più gravi serve prima un terzo della pena, al massimo cinque anni. {l354:21 può essere disposta dopo l'espiazione di almeno un terzo della pena e, comunque, di non oltre cinque anni}
++ Si può chiedere anche un'attività gratuita di pubblica utilità. {l354:20ter a titolo volontario e gratuito nell'ambito di progetti di pubblica utilità}
+> Un'offerta di lavoro scritta di un'azienda o di una cooperativa aiuta molto.
+? reato e pena; pena già scontata; offerta di lavoro; relazione del carcere
+~ Vorrei assumere un detenuto nella mia ditta | Mio figlio può uscire dal carcere per lavorare? | Che cos'è l'articolo ventuno? | Una cooperativa vuole far lavorare fuori mio marito | Quando un detenuto può lavorare all'esterno? | Il direttore non lo propone per il lavoro esterno | È in custodia cautelare, può lavorare fuori? | Lavora di giorno e torna in carcere la sera | Fa volontariato per il Comune mentre sconta la pena | Che agevolazioni ha chi assume detenuti?
+
+@ ar_semiliberta | carcere | semilibertà
++ Con la semilibertà si passa parte della giornata fuori per lavorare o studiare e si torna in istituto. {l354:48 di trascorrere parte del giorno fuori dell'istituto per partecipare ad attività lavorative, istruttive o comunque utili al reinserimento sociale}
++ Di regola serve avere scontato almeno metà della pena, due terzi per i reati più gravi. {l354:50 soltanto dopo l'espiazione di almeno metà della pena}
++ Chi rientra con più di dodici ore di ritardo rischia una condanna per evasione. {l354:51 per non più di dodici ore, è punito in via disciplinare}
+> Decide il tribunale di sorveglianza: prepara un lavoro, un corso o un programma concreto.
+? pena totale e scontata; reato; lavoro o corso; relazioni del carcere
+~ Mio marito ha scontato metà della pena, può uscire di giorno? | Mi spiega come funziona la semilibertà? | Quando si può chiedere la semilibertà? | È in semilibertà ed è rientrato tardi | Ha perso il lavoro ed è in semilibertà | Gli hanno revocato la semilibertà | Il semilibero può dormire a casa? | In semilibertà si hanno giorni di licenza? | La semilibertà è stata respinta dal tribunale | Un ergastolano può avere la semilibertà?
+
+@ ar_mamma_in_carcere | carcere | mamma o papà detenuto con figli piccoli
++ Una mamma condannata con figli fino a dieci anni può scontare la pena a casa o in una struttura, dopo un terzo della pena. {l354:47quinquies al fine di provvedere alla cura e alla assistenza dei figli, dopo l'espiazione di almeno un terzo della pena}
++ Può anche uscire per occuparsi dei figli piccoli. {l354:21bis possono essere ammesse alla cura e all'assistenza all'esterno dei figli di età non superiore agli anni dieci}
++ Vale anche per il papà se la mamma è morta o non può. {l354:21bis anche al padre detenuto, se la madre è deceduta o impossibilitata}
+> La Corte costituzionale ha ampliato più volte queste regole: chiedi al difensore una verifica aggiornata.
+? età dei figli; pena e reato; chi si occupa dei bambini; domicilio disponibile
+~ Mia sorella è in carcere e ha due bambini piccoli | Una mamma con un neonato può stare in carcere? | Posso scontare la pena a casa per i miei figli? | Mia figlia è detenuta con il bambino di un anno | I bambini sono rimasti soli dopo l'arresto della madre | Mamma condannata con un figlio di sette anni | Il papà detenuto è l'unico genitore | Esistono case protette per mamme detenute? | La nonna non riesce più a tenere i nipoti, la madre è in prigione
+
+@ ar_visita_figlio_malato_detenuto | carcere | detenuto che vuole vedere un figlio gravemente malato
++ Il genitore detenuto può essere autorizzato a visitare il figlio minorenne in pericolo di vita o grave, o con disabilità grave. {l354:21ter In caso di imminente pericolo di vita o di gravi condizioni di salute del figlio minore, anche non convivente}
++ Decide il magistrato di sorveglianza, e nei casi urgentissimi il direttore. {l354:21ter in caso di assoluta urgenza, del direttore dell'istituto}
+> Manda subito il certificato medico al carcere e all'avvocato: la risposta può arrivare in giornata.
+? certificati medici; età del figlio; carcere; posizione del genitore
+~ Il bambino è in rianimazione e il padre è in carcere | Nostra figlia deve essere operata e il papà è in prigione | Il figlio disabile chiede del padre detenuto | Mamma in carcere e bimbo ricoverato | Quanto ci mette il permesso per vedere un figlio grave? | Può assistere alla visita del bambino malato? | Il direttore ha rifiutato la visita al figlio in ospedale | Mio nipote sta morendo e suo padre è detenuto | Serve la scorta per andare dal figlio malato?
+
+@ ar_famiglia_non_avvisata | carcere | famiglia non avvisata dell'arresto, del trasferimento o della malattia
++ Il detenuto deve poter avvisare subito la famiglia dell'ingresso in carcere e dei trasferimenti. {l354:29 sono posti in grado d'informare immediatamente i congiunti e le altre persone da essi eventualmente indicate}
++ In caso di grave malattia o morte la famiglia va avvisata tempestivamente. {l354:29 deve essere data tempestiva notizia ai congiunti}
+> Se non sai dove si trova una persona arrestata chiama il suo avvocato o l'ufficio matricola del carcere.
+? data dell'arresto o del trasferimento; carcere; chi ha dato notizie; danni subiti
+~ Mio figlio è stato trasferito e nessuno ce lo ha detto | Ho saputo dai giornali che mio marito è in ospedale | Come scopro in quale carcere si trova una persona? | Mio padre detenuto è morto e ci hanno avvisati dopo due giorni | Il carcere non risponde al telefono | Un detenuto può telefonare appena arrestato? | Lo hanno portato via e non ho notizie | Mio cugino è in coma e il carcere ha taciuto | Chi avvisa la famiglia dopo un arresto?
+
+@ ar_morto_in_carcere | carcere | morte o suicidio in carcere
++ La direzione deve avvisare subito il giudice e mettere la salma a disposizione della famiglia. {l354:44 deve dare immediata notizia del decesso di un detenuto o di un internato all'autorità giudiziaria del luogo} {l354:44 La salma è messa immediatamente a disposizione dei congiunti}
++ Lo Stato risponde se non ha curato o sorvegliato chi era a rischio. {cc:2043 Qualunque fatto doloso o colposo, che cagiona ad altri un danno ingiusto}
+> Nomina subito un avvocato e un medico di fiducia: possono assistere all'autopsia.
+> Chiedi la cartella clinica e il diario del carcere prima possibile.
+? data e circostanze; segnali di rischio già noti; cure; atti della procura
+~ Mio figlio si è ucciso in carcere | Mio marito è morto in cella e vogliono archiviare | Il carcere sapeva che era depresso | Posso avere un medico di fiducia all'autopsia di mio fratello? | È morto in prigione per una malattia non curata | Ci hanno restituito il corpo senza spiegazioni | Chi paga per la morte di un detenuto? | Aveva già tentato il suicidio in carcere | Sospetto che lo abbiano picchiato e poi è morto in cella | Vorrei vedere i video del carcere dopo la sua morte
+
+@ ar_detenuto_studia | carcere | studiare o frequentare l'università in carcere
++ In carcere ci sono corsi di scuola e di formazione, e gli studi universitari vanno agevolati. {l354:19 Sono agevolati la frequenza e il compimento degli studi universitari e tecnici superiori}
++ Si può chiedere il trasferimento per motivi di studio: rispondono entro sessanta giorni. {l354:42 per ragioni di studio, di formazione, di lavoro, di salute o familiari l'amministrazione penitenziaria provvede, con atto motivato, entro sessanta giorni}
+> Molte università hanno un polo per detenuti: chiedi all'educatore.
+? titolo di studio; corso scelto; carcere; domanda fatta
+~ Mio figlio vuole finire le superiori in carcere | Un detenuto può iscriversi all'università? | Non gli fanno sostenere gli esami in carcere | In quel carcere non c'è la scuola | Studiare in prigione fa diminuire la pena? | Serve un computer per studiare in cella | Vuole prendere il diploma mentre è detenuto | Gli hanno negato i libri per l'esame | Corsi di italiano per detenuti stranieri | Come si iscrive all'università chi è in galera?
+
+@ ar_religione_in_carcere | carcere | religione e alimentazione in carcere
++ Ogni detenuto può praticare la sua religione e chiedere un ministro del suo culto. {l354:26 hanno libertà di professare la propria fede religiosa, di istruirsi in essa e di praticarne il culto}
++ Su richiesta, dove è possibile, c'è un'alimentazione rispettosa della religione. {l354:9 un'alimentazione rispettosa del loro credo religioso}
++ Il cibo deve essere sano, sufficiente e adatto alla salute. {l354:9 un'alimentazione sana e sufficiente, adeguata all'età, al sesso, allo stato di salute}
+> La richiesta va scritta: se non rispondono si può fare reclamo al magistrato di sorveglianza.
+? religione; richiesta fatta; risposta; motivi di salute
+~ Mio marito è musulmano e in carcere gli danno maiale | Un detenuto può pregare con un imam? | In carcere non rispettano il digiuno del Ramadan | Mio figlio è celiaco e non ha pasti adatti in carcere | Il cibo del carcere è immangiabile | Può venire un pastore evangelico a trovarlo? | Gli hanno tolto il rosario in cella | Un detenuto vegetariano ha diritto a un menu diverso? | Testimone di Geova in carcere, può ricevere i ministri? | Quanto si può comprare da mangiare in carcere?
+
+@ ar_soldi_del_detenuto | carcere | soldi e conto di un detenuto
++ I soldi del detenuto, compresi quelli mandati dalla famiglia, sono tenuti in deposito dal carcere. {l354:25 Il peculio è tenuto in deposito dalla direzione dell'istituto}
++ Producono interessi e una parte si riceve all'uscita. {l354:25 producono a favore dei titolari interessi legali}
+> Per mandare denaro si usa di regola il vaglia o il bonifico al carcere, con nome e data di nascita del detenuto: ci sono limiti mensili di spesa.
+? somme mandate; ricevute; carcere; trattenute
+~ Come mando soldi a mio figlio in carcere? | Il carcere ha trattenuto i soldi che gli ho spedito | Quanto può spendere un detenuto al mese? | È uscito e non gli hanno ridato i suoi soldi | Che cos'è il peculio? | Un detenuto può mandare soldi alla famiglia? | Aveva mille euro quando è entrato in prigione | Possono pignorare i soldi che un detenuto ha in deposito? | Il vaglia per il detenuto è tornato indietro | Cambiando carcere i suoi soldi si sono persi
+
+@ ar_perquisito_in_carcere | carcere | perquisizioni e uso della forza in carcere
++ Le perquisizioni sono ammesse per sicurezza ma nel pieno rispetto della persona. {l354:34 deve essere effettuata nel pieno rispetto della personalità}
++ È vietata ogni violenza fisica e morale sui detenuti. {l354:1 è vietata ogni violenza fisica e morale in suo danno}
++ La forza si può usare solo se indispensabile per fermare violenze, fughe o resistenze. {l354:41 indispensabile per prevenire o impedire atti di violenza}
+> In caso di botte chiedi subito una visita medica e fotografa i segni al primo colloquio con l'avvocato.
+? data; agenti presenti; segni e referti; testimoni
+~ Mio figlio è stato picchiato dagli agenti in carcere | Lo spogliano a ogni colloquio | Le perquisizioni in cella distruggono tutto | A mia moglie hanno fatto una perquisizione umiliante | Un agente lo ha preso a schiaffi | Possono perquisire i familiari che vanno a trovarlo? | Ha i lividi e dice di essere caduto | In carcere usano i manganelli | Hanno buttato le sue cose durante la perquisizione | Denunciare un agente penitenziario è possibile?
+
+@ ar_ora_d_aria | carcere | ora d'aria e vita quotidiana in cella
++ Chi non lavora all'aperto ha diritto ad almeno quattro ore all'aria al giorno, riducibili a due per motivi giustificati. {l354:10 per un tempo non inferiore alle quattro ore al giorno}
++ Devono esserci docce con acqua calda. {l354:8 docce fornite di acqua calda}
++ L'acqua da bere deve essere sempre a disposizione. {l354:9 devono avere sempre a disposizione acqua potabile}
+> Se le regole non sono rispettate si può fare reclamo al direttore, al garante e al magistrato di sorveglianza.
+? carcere; ore concesse; da quando; richieste fatte
+~ In carcere li fanno uscire solo un'ora | Quante ore d'aria spettano a un detenuto? | In cella non c'è acqua calda da un mese | Mio fratello sta chiuso ventidue ore al giorno | Può avere un ventilatore in cella? | Le docce del carcere sono rotte | D'estate in cella si soffoca | Un detenuto può avere il rasoio elettrico? | Gli hanno tagliato i capelli per forza | Non li fanno uscire quando piove
+
+@ ar_sconto_quarantacinque_giorni | carcere | sconto di quarantacinque giorni negato o da chiedere
++ Chi partecipa alla rieducazione ha uno sconto di quarantacinque giorni ogni sei mesi di pena. {l354:54 una detrazione di quarantacinque giorni per ogni singolo semestre di pena scontata}
++ Conta anche il periodo in custodia cautelare o ai domiciliari. {l354:54 è valutato anche il periodo trascorso in stato di custodia cautelare o di detenzione domiciliare}
++ Un nuovo delitto non colposo durante la pena può farlo revocare. {l354:54 La condanna per delitto non colposo commesso nel corso dell'esecuzione successivamente alla concessione del beneficio ne comporta la revoca}
+> Oggi il magistrato lo valuta di regola quando si chiede una misura alternativa o vicino alla fine della pena.
+? pena e data di inizio; semestri; punizioni; provvedimento
+~ Gli hanno negato i quarantacinque giorni | Quanti giorni si tolgono per buona condotta? | Mio marito non ha avuto lo sconto per una punizione | Valgono anche i mesi passati ai domiciliari? | Chi calcola lo sconto di pena ogni sei mesi? | Ha perso i giorni di liberazione anticipata | Il fine pena non tiene conto della buona condotta | Con la buona condotta quando esce? | Un semestre non è stato riconosciuto | Ha commesso un reato in permesso, perde gli sconti?
+
+@ ar_vittima_avvisata_uscita | penale | vittima avvisata quando il condannato esce dal carcere
++ Per i reati di violenza domestica, sessuale e persecuzione il giudice avvisa la vittima quando il condannato ottiene misure che lo fanno uscire. {l354:58sexies misure alternative alla detenzione o altri benefici analoghi che comportano l'uscita dall'istituto}
++ L'avviso arriva solo se la vittima lo ha chiesto e ha indicato dove riceverlo. {l354:58sexies qualora la stessa ne abbia fatto richiesta indicando il recapito, anche telematico}
+> Fai subito la richiesta scritta con un recapito aggiornato, anche quello del tuo avvocato.
+> Se hai paura chiama il 1522 o i carabinieri: si possono chiedere nuove protezioni.
+? reato e sentenza; recapiti dati; notizie ricevute; pericolo attuale
+~ Il mio ex sta per uscire dal carcere e nessuno mi avvisa | Ho visto in paese l'uomo che mi ha violentata | Posso sapere quando esce chi mi ha perseguitata? | È stato messo ai domiciliari vicino a casa mia | Mio marito violento ha avuto un permesso | Quando finisce la pena di chi mi ha aggredita, chi me lo dice? | Il mio stalker è già libero | L'avviso di scarcerazione non mi è arrivato | Ho paura che torni a cercarmi quando esce | La vittima può opporsi all'uscita dal carcere?

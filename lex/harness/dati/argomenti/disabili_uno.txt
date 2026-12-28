@@ -1,0 +1,120 @@
+# Diritti delle persone con disabilità (28/12/2026)
+
+@ ar_adattamento_ragionevole | persone | adattamento su misura chiesto da una persona con disabilità
++ Quando le regole normali non bastano si può chiedere un adattamento adatto al caso, che non sia un peso eccessivo per chi deve darlo. {l104:5bis individua le misure e gli adattamenti necessari, pertinenti, appropriati e adeguati, che non impongano un onere sproporzionato o eccessivo}
++ Si chiede per iscritto a un ufficio pubblico, a chi gestisce un servizio pubblico o a un privato, anche con una proposta propria. {l104:5bis ha la facoltà di richiedere, con apposita istanza scritta, alla pubblica amministrazione, ai concessionari di pubblici servizi e ai soggetti privati}
++ L'ufficio pubblico che dice di no deve spiegare perché. {l104:5bis conclude il procedimento con diniego motivato}
+> Contro il rifiuto si può andare dal giudice con la causa contro le discriminazioni. Descrivi l'ostacolo, che cosa chiedi e quanto costa.
+? verbale di disabilità; ostacolo; richiesta e risposta
+~ Chiedo un orario diverso allo sportello perché sono autistico | La banca non vuole darmi i documenti in un formato che posso leggere | Mio figlio in carrozzina non può fare la gita con la classe | Che cosa sono gli accomodamenti ragionevoli? | Ho chiesto una sedia adatta e mi hanno risposto di no | Il Comune dice che costa troppo adattare il servizio | Sono ipovedente e il sito dell'ufficio non funziona con il mio lettore | La piscina non mi fa entrare con l'assistente | Devo stare in fila in piedi e non posso | Mi serve un posto tranquillo per l'esame clinico
+
+@ ar_concorso_con_disabilita | persone | concorso o esame di abilitazione con una disabilità
++ Hai diritto agli ausili e a più tempo, se li chiedi nella domanda. {l104:20 con l'uso degli ausili necessari e nei tempi aggiuntivi eventualmente necessari} {l104:20 il candidato specifica l'ausilio necessario in relazione al proprio handicap}
++ Con invalidità dall'ottanta per cento non devi fare la prova preselettiva. {l104:20 affetta da invalidità uguale o superiore all'80% non è tenuta a sostenere la prova preselettiva}
+> Allega il certificato e spiega di quanto tempo hai bisogno. Se rifiutano, il ricorso al TAR va fatto entro sessanta giorni, meglio subito con richiesta urgente.
+? bando; verbale di invalidità; domanda inviata
+~ Faccio un concorso e ho bisogno di più tempo | Sono cieco e devo sostenere una prova scritta di concorso | Ho l'invalidità all'85%, devo fare la preselezione? | Ho dimenticato di chiedere gli ausili nella domanda di concorso | Mi hanno negato il tempo aggiuntivo all'esame da avvocato | Sono dislessico e faccio un concorso pubblico | La commissione non ha preparato il computer che avevo chiesto | Esame di abilitazione con una malattia cronica | Mi serve una persona che scriva per me al concorso | Hanno escluso mia figlia sorda dalla prova orale
+
+@ ar_esami_scuola_disabile | scuola | esami e voti di uno studente con disabilità
++ Alle superiori può fare prove di pari valore, con più tempo e con un assistente. {l104:16 sono consentite prove equipollenti e tempi più lunghi per l'effettuazione delle prove scritte o grafiche}
++ All'università serve l'accordo con il docente e l'aiuto del tutor. {l104:16 previa intesa con il docente della materia e con l'ausilio del servizio di tutorato}
++ Si possono usare gli ausili necessari. {l104:16 con l'uso degli ausili loro necessari}
+> Controlla che cosa dice il piano educativo: se prevede prove diverse e non di pari valore, alla fine arriva un attestato e non il diploma. I genitori possono opporsi.
+? piano educativo; verbale; che cosa è stato negato
+~ Mio figlio con la sindrome di Down può prendere il diploma? | Il professore non vuole darmi più tempo all'esame universitario | La scuola dà a mia figlia solo l'attestato | Alla maturità non gli hanno permesso la calcolatrice | L'assistente alla comunicazione non può entrare all'esame | Il programma differenziato vale come diploma? | Sono in carrozzina e l'aula d'esame è al terzo piano | L'università non mi ha dato il tutor | Hanno bocciato un alunno con il sostegno | Le prove equipollenti che cosa sono?
+
+@ ar_sede_vicina_invalido_pubblico | pubblico impiego | scelta della sede per il dipendente pubblico invalido
++ Chi entra in un ente pubblico con più dei due terzi di invalidità sceglie per primo fra le sedi libere. {l104:21 con un grado di invalidità superiore ai due terzi} {l104:21 ha diritto di scelta prioritaria tra le sedi disponibili}
++ Ha la precedenza anche quando chiede il trasferimento. {l104:21 hanno la precedenza in sede di trasferimento a domanda}
+> Il posto deve essere libero. Manda subito il verbale con la domanda: chi lo presenta tardi perde la precedenza per quel giro.
+? verbale con la percentuale; ente e sedi; domanda di trasferimento
+~ Ho vinto il concorso e ho il 75% di invalidità | Sono insegnante invalida e voglio avvicinarmi a casa | Mi hanno dato una sede lontana nonostante l'invalidità | La precedenza della 104 nei trasferimenti come funziona? | Sono un infermiere con il settanta per cento, posso scegliere l'ospedale? | Hanno trasferito un collega sano prima di me che sono invalido | Il Ministero dice che la sede vicina non è disponibile | Assunto come categoria protetta, posso scegliere la città? | Docente con patologia grave e mobilità
+
+@ ar_certificato_sana_costituzione | lavoro | datore che chiede un certificato di buona salute
++ Per essere assunti non serve il certificato di sana e robusta costituzione. {l104:22 non è richiesta la certificazione di sana e robusta costituzione fisica}
++ Il datore non può fare da sé accertamenti sulla tua salute. {l300:5 Sono vietati accertamenti da parte del datore di lavoro sulla idoneità e sulla infermità per malattia}
+> La visita del medico competente, quando il lavoro ha dei rischi, è un'altra cosa: il medico dice al datore solo se sei idoneo, non che malattia hai.
+? che cosa hanno chiesto; mansione; chi fa la visita
+~ Mi chiedono un certificato di sana e robusta costituzione | Per assumermi vogliono le analisi del sangue | Il ristorante vuole un certificato medico prima del contratto | Devo dire al nuovo capo che sono diabetico? | Mi hanno chiesto il test di gravidanza per lavorare | Il medico del lavoro ha detto al titolare che malattia ho | L'azienda vuole sapere se prendo farmaci | Serve un certificato di buona salute per fare la badante? | Non mi hanno assunto dopo la visita medica | Il datore vuole il certificato di un medico scelto da lui
+
+@ ar_spiaggia_palestra_disabile | persone | spiaggia, piscina o impianto sportivo senza accesso per disabili
++ Gli stabilimenti balneari devono avere locali visitabili e permettere di arrivare al mare. {l104:23 all'effettiva possibilità di accesso al mare delle persone handicappate}
++ Il locale che discrimina una persona con disabilità può essere multato e chiuso da uno a sei mesi. {l104:23 con la chiusura dell'esercizio da uno a sei mesi}
++ Lo sport va aperto a tutti senza limiti. {l104:23 L'attività e la pratica delle discipline sportive sono favorite senza limitazione alcuna}
+> Segnala al Comune o alla Capitaneria con le foto della passerella che manca. Puoi chiedere anche i danni per la discriminazione.
+? luogo e data; foto; risposta del gestore
+~ In spiaggia non c'è la passerella per la carrozzina | Lo stabilimento non ha il bagno per disabili | L'albergo ha detto che non accetta persone con handicap | La palestra non prende mio figlio autistico | Non possiamo arrivare al mare con la sedia a rotelle | Il bagnino ha allontanato un ragazzo con la sindrome di Down | La società di nuoto rifiuta un bambino con disabilità | Il cinema non ha posti per chi è in carrozzina | Il villaggio turistico ci ha chiesto di andare via per mio fratello disabile | Lo stadio non dà il posto all'accompagnatore
+
+@ ar_trasporto_comune_disabile | persone | trasporto per chi non può usare autobus e metro
++ Il Comune deve organizzare un trasporto individuale per chi non può usare i mezzi pubblici, nei limiti dei suoi fondi. {l104:26 modalità di trasporto individuali per le persone handicappate non in grado di servirsi dei mezzi pubblici} {l104:26 nell'ambito delle proprie ordinarie risorse di bilancio}
+> Fai domanda scritta ai servizi sociali con il verbale. Per andare a scuola o alle terapie esistono servizi a parte: chiedi anche alla ASL e alla Regione. Un rifiuto senza motivo si può contestare.
+? verbale; tragitto e orari; risposta del Comune
+~ Il Comune ha tolto il pulmino per i disabili | Mia madre non può prendere l'autobus per la dialisi | Chi paga il trasporto di mio figlio al centro diurno? | L'autobus non ha la pedana per la carrozzina | Il servizio taxi per invalidi è finito | Il Comune chiede troppi soldi per il trasporto disabili | La scuola è lontana e mia figlia non cammina | Non ci sono più fondi per l'accompagnamento alle terapie | L'ascensore della metro è rotto da mesi | Chi porta mio padre invalido alle visite?
+
+@ ar_auto_comandi_adattati | persone | auto con comandi di guida adattati
++ La ASL paga il venti per cento della modifica dei comandi a chi ha la patente speciale e difficoltà motorie permanenti. {l104:27 A favore dei titolari di patente di guida delle categorie A, B o C speciali, con incapacità motorie permanenti} {l104:27 nella misura del 20 per cento}
+> Chiedi prima il modulo alla ASL e conserva fatture e carta di circolazione aggiornata. Restano le altre agevolazioni: IVA ridotta, bollo e detrazione.
+? patente speciale; preventivo; verbale
+~ Devo mettere l'acceleratore al volante, c'è un contributo? | La ASL non rimborsa la modifica dell'auto | Ho perso una gamba e voglio tornare a guidare | Che patente serve per guidare con i comandi manuali? | Il cambio automatico rientra nei contributi per disabili? | Quanto rimborsano per adattare la macchina? | Mio marito guida solo con le mani | L'officina ha montato male i comandi per disabili | La commissione patenti mi ha messo l'obbligo di adattamenti | Contributo per la pedana dell'auto
+
+@ ar_voto_persona_disabile | persone | votare con una disabilità o accompagnati in cabina
++ Chi non può votare da solo entra in cabina con una persona di fiducia. {l104:29 Un accompagnatore di fiducia segue in cabina i cittadini handicappati impossibilitati ad esercitare autonomamente il diritto di voto}
++ L'accompagnatore deve essere un elettore e può aiutare una sola persona. {l104:29 L'accompagnatore deve essere iscritto nelle liste elettorali} {l104:29 Nessun elettore può esercitare la funzione di accompagnatore per più di un handicappato}
++ Il Comune organizza il trasporto al seggio e la ASL i medici per i certificati nei tre giorni prima. {l104:29 i comuni organizzano i servizi di trasporto pubblico} {l104:29 nei tre giorni precedenti la consultazione elettorale}
+> Si può anche far mettere un timbro fisso sulla tessera elettorale. Chi non può uscire di casa per gravi motivi può chiedere di votare a domicilio, qualche settimana prima.
+? tessera elettorale; certificato; tipo di difficoltà
+~ Mia madre è cieca, come fa a votare? | Posso entrare in cabina con mio padre malato? | Il presidente del seggio non mi ha fatto accompagnare mio zio | Il seggio è al primo piano senza ascensore | Mio nonno non può muoversi dal letto e vuole votare | Quante persone può accompagnare un figlio al seggio? | Chi porta i disabili a votare? | Serve un certificato per il voto assistito? | Mio fratello con ritardo mentale può votare? | Ho il Parkinson e la mano mi trema quando faccio la croce
+
+@ ar_carrozzina_protesi_asl | sanità | carrozzina, protesi o ausili negati dalla ASL
++ Protesi e riabilitazione sono garantite dal Servizio sanitario secondo elenchi stabiliti. {l833:26 Sono altresì garantite le prestazioni protesiche nei limiti e nelle forme stabilite}
++ Se la ASL non riesce a dare la riabilitazione da sola deve mandarti in un centro convenzionato, anche in un'altra regione. {l833:26 vi provvede mediante convenzioni con istituti esistenti nella regione in cui abita l'utente o anche in altre regioni}
+> Serve la prescrizione dello specialista. Se l'ausilio adatto non è in elenco chiedi quello più simile e paga solo la differenza. Contro il no: reclamo scritto e poi giudice, anche con urgenza.
+? prescrizione; risposta della ASL; preventivo; verbale
+~ La ASL non mi dà la carrozzina elettrica | La protesi che serve a mio figlio non è rimborsata | Aspetto da un anno il letto ortopedico | Gli apparecchi acustici li paga il Servizio sanitario? | Mi hanno dato una sedia a rotelle sbagliata | Chi ripara la carrozzina della ASL? | La fisioterapia è finita dopo dieci sedute | Mi hanno rifiutato il montascale | I pannoloni per mia nonna sono stati ridotti | Il centro di riabilitazione non ha posto
+
+@ ar_reato_contro_disabile | penale | reato commesso contro una persona con disabilità
++ Per molti reati contro la persona e il patrimonio la pena aumenta da un terzo alla metà. {l104:36 sono commessi in danno di persona portatrice di minorazione fisica, psichica o sensoriale, la pena è aumentata da un terzo alla metà}
++ Nel processo può costituirsi anche l'associazione a cui la persona è iscritta. {l104:36 dell'associazione alla quale risulti iscritta la persona handicappata o un suo familiare}
+> Fai la denuncia e allega il verbale di disabilità. Se la persona fa fatica a raccontare chiedi che sia sentita una sola volta, con l'aiuto di uno psicologo.
+? fatti e date; verbale; testimoni
+~ Hanno picchiato mio fratello disabile | Hanno rubato la borsa a una ragazza in carrozzina | I compagni umiliano mio figlio autistico | L'operatore del centro ha schiaffeggiato mia sorella | Hanno truffato un uomo con ritardo mentale | L'autista ha insultato mio figlio down | Un'associazione può partecipare al processo per il mio caso? | Hanno approfittato di mia cugina che ha una disabilità | Molestie a una donna sorda | La pena è più alta se la vittima è invalida?
+
+@ ar_nuova_visita_disabilita | previdenza | nuove regole per il riconoscimento della disabilità
++ Un'unica visita accerta invalidità, legge 104 e disabilità ai fini del lavoro e della scuola. {dlgs62_2024:5 comprende ogni accertamento dell'invalidità civile previsto dalla normativa vigente} {dlgs62_2024:6 si svolge in un'unica visita collegiale}
++ La domanda parte con il certificato che il medico manda all'INPS. {dlgs62_2024:8 la trasmissione telematica all'INPS di un certificato medico}
++ Il certificato finale non scade. {dlgs62_2024:6 un certificato con validità non limitata nel tempo}
++ Le regole valgono in tutta Italia dal primo gennaio 2027; in alcune province erano già partite. {dlgs62_2024:40 sul restante territorio nazionale, a decorrere dal}
+> Puoi aggiungere documenti medici fino a sette giorni prima della visita. I verbali già avuti restano validi. Contro l'esito il ricorso al giudice va fatto entro sei mesi.
+? certificato medico; data della visita; verbali precedenti
+~ Come si chiede l'invalidità con le nuove regole? | Che cos'è la valutazione di base della disabilità? | Dal 2027 cambia la visita per la 104? | Devo rifare la visita se ho già il verbale? | Chi manda il certificato all'INPS per l'invalidità? | Posso portare altri documenti alla commissione medica? | Bisogna ancora fare due visite per invalidità e 104? | Il mio verbale scade l'anno prossimo, con la riforma che succede? | Il questionario WHODAS che cos'è? | Si può evitare la visita e mandare solo le carte?
+
+@ ar_progetto_di_vita | persone | progetto di vita per una persona con disabilità
++ Mette insieme servizi, aiuti e soldi secondo i desideri della persona: casa, lavoro, scuola, salute. {dlgs62_2024:18 individua, per qualità, quantità ed intensità, gli strumenti, le risorse, gli interventi, i benefici, le prestazioni, i servizi}
++ Lo può chiedere la persona, o chi la rappresenta, in ogni momento e senza moduli obbligati. {dlgs62_2024:23 in forma libera e in qualsiasi momento}
++ L'avvio va comunicato entro quindici giorni. {dlgs62_2024:23 entro quindici giorni dalla presentazione dell'istanza}
++ La persona fa parte del gruppo che lo scrive. {dlgs62_2024:24 l'unità di valutazione multidimensionale elabora il progetto di vita} {dlgs62_2024:24 secondo la volontà della persona con disabilità}
+> Presenta la domanda all'ambito sociale o al Comune, allegando se vuoi una tua proposta. In tutta Italia le regole nuove partono dal primo gennaio 2027. Se non rispondono, si può andare dal giudice.
+? verbale; bisogni e desideri; servizi già attivi; domanda e data
+~ Come si chiede il progetto di vita per mio figlio? | Il Comune non risponde sulla domanda del progetto individuale | Mia sorella disabile vuole vivere da sola | Che cos'è il budget di progetto? | Chi decide che cosa mettere nel progetto di vita? | I servizi sociali hanno scritto il progetto senza sentirci | Mio figlio ha finito la scuola e ora non ha più niente | Il progetto di vita è rimasto sulla carta | Posso proporre io gli aiuti che servono? | Un amico può aiutare mio fratello a spiegare che cosa vuole?
+
+@ ar_disabile_cambia_regione | persone | persona con disabilità che cambia casa o regione
++ Il progetto di vita la segue e gli aiuti non devono peggiorare. {dlgs62_2024:27 è garantito anche in caso di variazione, temporanea o definitiva, del contesto territoriale} {dlgs62_2024:27 livelli di organizzazione e di prestazioni non inferiori a quelli precedenti}
++ La persona ha diritto di scegliere dove e con chi vivere. {dlgs62_2024:20 scegliere dove vivere e con chi vivere}
++ Il progetto non finisce quando si diventa anziani. {dlgs62_2024:27 non si interrompe al compimento dell'età che, ai sensi della legislazione vigente, individua le persone anziane}
+> Avvisa i servizi di tutte e due le città prima di partire e fatti dare copia del progetto. Per il resto d'Italia queste regole partono dal primo gennaio 2027.
+? progetto attuale; nuova residenza; servizi da non interrompere
+~ Ci trasferiamo in un'altra regione con nostro figlio disabile | Cambiando città mia madre perde l'assistenza | La nuova ASL vuole ricominciare tutto da capo | Compio sessantacinque anni, perdo gli aiuti per disabili? | Vogliono mettere mio fratello in istituto ma vuole stare a casa | Mia figlia vuole andare a vivere con un'amica e ha una disabilità | Il contributo per l'assistente non vale nella nuova regione | Il Comune paga solo se resta nella struttura | Spostarsi vicino ai parenti senza perdere il centro diurno | Chi segue la pratica quando si cambia residenza e c'è una disabilità?
+
+@ ar_straniero_disabile_diritti | stranieri | cittadino straniero con una disabilità
++ La legge sulla disabilità vale anche per gli stranieri che vivono stabilmente in Italia. {l104:3 si applica anche agli stranieri e agli apolidi, residenti, domiciliati o aventi stabile dimora nel territorio nazionale}
++ Le prestazioni si danno secondo i limiti di legge e gli accordi internazionali. {l104:3 nei limiti ed alle condizioni previste dalla vigente legislazione o da accordi internazionali}
+> Per pensioni e assegni l'INPS chiede spesso un permesso di almeno un anno: più sentenze della Corte costituzionale hanno tolto la richiesta del permesso di lungo periodo. Se rifiutano, fatti aiutare entro sei mesi.
+? permesso di soggiorno; verbale; risposta dell'INPS
+~ Sono marocchino e mio figlio è disabile, ha diritto all'assegno? | L'INPS mi nega l'invalidità perché non ho la carta di soggiorno | Ho il permesso per lavoro e una malattia grave | Una bambina straniera ha diritto al sostegno a scuola? | Mia madre è arrivata con il ricongiungimento ed è invalida | Uno straniero può avere la 104? | Sono rifugiato e in carrozzina | Senza cittadinanza si può avere l'accompagnamento? | Badante ucraina che si è ammalata gravemente | Il permesso scade fra sei mesi, posso chiedere l'invalidità?
+
+@ ar_gravita_104_negata | previdenza | legge 104 riconosciuta senza la gravità
++ La gravità c'è quando serve un aiuto permanente, continuo e globale. {l104:3 in modo da rendere necessario un intervento assistenziale permanente, continuativo e globale}
++ Solo con la gravità si hanno i tre giorni di permesso al mese. {l104:33 ha diritto a fruire di tre giorni di permesso mensile retribuito}
+> Leggi quale casella è segnata nel verbale: articolo 3 comma 1 è senza gravità, comma 3 è con gravità. Il ricorso al giudice si fa entro sei mesi e comincia con una visita di un medico nominato dal tribunale. Se la malattia peggiora si può sempre chiedere una nuova visita.
+? verbale e data; certificati; aiuto necessario ogni giorno
+~ Mi hanno dato la 104 comma 1 e non il comma 3 | Mia madre ha la 104 ma non posso avere i permessi | Che differenza c'è fra comma 1 e comma 3? | La commissione dice che mio padre non è grave | Ho il tumore e non mi hanno riconosciuto la gravità | Alla revisione hanno tolto il comma 3 | Il verbale della 104 è sbagliato, quanto tempo ho? | Mio figlio ha il diabete e ha solo il comma 1 | La malattia è peggiorata dopo il verbale della 104 | Voglio contestare il verbale della legge 104

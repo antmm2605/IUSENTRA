@@ -1,0 +1,126 @@
+# Regole del codice civile su debiti e contratti che non avevano una risposta (28/12/2026).
+
+@ ar_merce_scadente | contratti | merce ordinata senza marca e arrivata di qualità scadente
++ Se nell'ordine non è scritta la qualità, la merce deve essere almeno di qualità media. {cc:1178 il debitore deve prestare cose di qualità non inferiore alla media}
+> Fai le foto e scrivi subito al fornitore: per i difetti visibili ci sono otto giorni. La prossima volta scrivi nell'ordine tipo, misura e qualità.
+? ordine; documento di consegna; foto della merce
+~ Ho ordinato dieci quintali di legna ed è tutta marcia | Le mele che mi hanno portato sono buone solo per i maiali | Avevo chiesto del vino da tavola e sembra aceto | Il fornitore dice che non avevo precisato la qualità | La ghiaia per il cortile è piena di terra | Ci hanno mandato la farina più scadente che c'era | Le piastrelle non erano di prima scelta | Ho comprato all'ingrosso delle maglie e si scuciono subito | Il fieno per gli animali era ammuffito | Nell'ordine c'era scritto solo «tonno in scatola»
+
+@ ar_pagato_incapace_non_torna | contratti | debito vero pagato da una persona che non capiva
++ Se il debito c'era davvero, il pagamento resta valido anche se chi ha pagato non capiva che cosa faceva. {cc:1191 non può impugnare il pagamento a causa della propria incapacità}
+> È diverso se il debito non esisteva, o se il contratto si può annullare: allora i soldi si possono chiedere indietro.
+? prova del debito; data del pagamento; certificati medici
+~ Mia madre con la demenza ha pagato una vecchia fattura, possiamo riaverla? | Mio fratello interdetto ha saldato un debito da solo | Il nonno ha pagato due volte perché non ricorda | Papà malato ha restituito un prestito che aveva dimenticato | Una persona sotto tutela mi ha pagato, devo ridare i soldi? | La zia ha saldato il conto della pasticceria senza dirlo all'amministratore di sostegno | Il pagamento fatto da chi non capisce vale? | Mio figlio di quindici anni ha pagato il debito con l'amico | L'amministratore di sostegno rivuole i soldi che il signore mi ha pagato | Ero ricoverato in psichiatria quando ho pagato
+
+@ ar_credito_al_posto_dei_soldi | contratti | essere pagati con un credito invece che con i soldi
++ Se il debitore ti cede un suo credito, il debito si chiude solo quando incassi davvero. {cc:1198 l'obbligazione si estingue con la riscossione del credito, se non risulta una diversa volontà delle parti}
++ Chi cede un credito, di regola, non garantisce che l'altro pagherà. {cc:1267 Il cedente non risponde della solvenza del debitore, salvo che ne abbia assunto la garanzia}
+> Scrivi nell'accordo che il vecchio debito resta finché non hai incassato, e avvisa subito chi deve pagare.
+? accordo di cessione; fatture cedute; prova dell'avviso
+~ Il cliente mi vuole pagare con una fattura che deve incassare lui | Mi hanno dato un credito verso il Comune invece dei soldi | L'impresa mi paga cedendomi un bonus edilizio | Ho accettato il credito di un altro e quello non paga | Il mio debitore mi gira quello che gli deve suo cugino | Se il credito ceduto non lo incasso, il debito resta? | La ditta mi ha ceduto le rate di un suo cliente | Posso rifiutare un credito al posto del pagamento? | Mi hanno saldato con una cambiale di un'altra persona | Ho preso in pagamento un credito ed è fallito il debitore
+
+@ ar_cliente_non_fa_entrare | contratti | artigiano che non può lavorare perché il cliente non collabora
++ Chi ti impedisce di lavorare è in ritardo lui: devi invitarlo per iscritto a farti entrare o a fare la sua parte. {cc:1217 il creditore è costituito in mora mediante l'intimazione di ricevere la prestazione o di compiere gli atti che sono da parte sua necessari per renderla possibile}
++ Da quel momento paga lui i danni del ritardo. {cc:1207 Il creditore è pure tenuto a risarcire i danni derivati dalla sua mora}
+> Manda un messaggio con tre date possibili e tieni il conto delle giornate perse.
+? contratto; messaggi; giornate perse
+~ Devo finire l'impianto ma il cliente non apre la porta | Ho gli operai fermi perché il committente non sceglie le piastrelle | La signora rimanda i lavori da quattro mesi | Il cliente non mi dà le chiavi del cantiere | Mi contesta il ritardo ma non mi faceva entrare | Aspetto i documenti dal cliente e il termine scade | L'azienda non mi manda i testi per fare il sito | Ho il mobile pronto e non mi dicono quando montarlo | Non mi fanno lavorare e poi non vogliono pagare
+
+@ ar_scadenza_spostata_garanzie | contratti | debito prorogato o riscritto: che cosa succede alle garanzie
++ Cambiare la scadenza o rifare il documento non crea un debito nuovo: quello vecchio resta, con le sue garanzie. {cc:1231 non producono novazione}
++ Si crea un debito nuovo solo se cambia davvero l'oggetto o il titolo e tutti lo vogliono in modo chiaro. {cc:1230 La volontà di estinguere l'obbligazione precedente deve risultare in modo non equivoco}
+> Se sei garante leggi bene le proroghe: possono allungare anche la tua garanzia. Chi concede tempo può scrivere «senza novazione».
+? contratto originale; proroga firmata; garanzie date
+~ La banca mi ha allungato il prestito, il garante resta? | Abbiamo riscritto la scrittura privata del debito | Ho firmato un nuovo piano di rate per lo stesso debito | Con la proroga l'ipoteca vale ancora? | Mio padre garantiva fino al 2025 e hanno spostato la scadenza | Abbiamo cambiato la data del pagamento, il vecchio contratto è annullato? | Rinnovando la cambiale il debito vecchio sparisce? | L'accordo nuovo cancella gli interessi già maturati? | Il creditore dice che la mia firma ha creato un altro debito | Ho rinegoziato il mutuo, che fine fa la fideiussione dei miei?
+
+@ ar_perdono_e_garanti | contratti | debito perdonato e posizione dei garanti
++ Se il creditore perdona chi doveva pagare, sono liberi anche i garanti. {cc:1239 La remissione accordata al debitore principale libera i fideiussori}
++ Se perdona solo un garante, gli altri restano obbligati, meno la sua parte. {cc:1239 non libera gli altri che per la parte del fideiussore liberato}
+> Fatti dare una lettera di liberatoria firmata. Le regole cambiano se il debito è stato ridotto in un concordato o nel sovraindebitamento.
+? lettera del creditore; contratto di garanzia; altri garanti
+~ La banca ha chiuso il debito di mio fratello, io che ero garante sono libero? | Hanno liberato un garante e adesso chiedono tutto a me | Il creditore ha rinunciato ai soldi, il fideiussore deve pagare? | Eravamo in tre a garantire e uno è stato lasciato andare | Mio cugino ha fatto un saldo e stralcio, io resto garante? | La società è stata perdonata ma cercano mio padre che aveva firmato | Se il creditore strappa la cambiale del debitore io sono a posto? | Il debito è stato condonato a parole, il garante rischia ancora? | Ho garantito per un amico e il creditore gli ha tolto il debito | La finanziaria ha liberato mia moglie dalla garanzia ma non me
+
+@ ar_debito_verso_chi_eredito | successioni | erede di chi mi doveva dei soldi, o a cui li dovevo
++ Se diventi creditore e debitore di te stesso, il debito si cancella e i garanti sono liberi. {cc:1253 l'obbligazione si estingue, e i terzi che hanno prestato garanzia per il debitore sono liberati}
+> Con più eredi si cancella solo la tua parte. Se accetti con il beneficio d'inventario, invece, i patrimoni restano separati e il debito resta.
+? prova del debito; quote degli eredi; tipo di accettazione
+~ Dovevo cinquemila euro a mio padre e adesso è morto | Ho ereditato da mia zia che mi doveva dei soldi | Mio fratello doveva un prestito alla mamma, deve restituirlo ora che è morta? | Sono l'unico erede del mio creditore | Il debito verso il nonno si cancella con la sua morte? | Avevo un credito verso lo zio e sono il suo erede | Mia sorella dice che devo rimettere in eredità il prestito di papà | Ero garante del debito che mio marito aveva con suo padre, ora lui eredita | Ho accettato con inventario e il defunto mi doveva dei soldi
+
+@ ar_sentenza_altro_debitore | procedura | sentenza contro uno solo dei debitori
++ La sentenza contro uno non vale contro gli altri, che però possono usarla se è a loro favore. {cc:1306 non ha effetto contro gli altri debitori} {cc:1306 Gli altri debitori possono opporla al creditore, salvo che sia fondata sopra ragioni personali al condebitore}
++ Il sollecito mandato a uno solo non mette in ritardo gli altri. {cc:1308 non ha effetto riguardo agli altri}
+> Attenzione: il sollecito a uno solo però interrompe la prescrizione per tutti. Se ti arriva un atto basato su una causa a cui non hai partecipato, fallo vedere subito.
+? sentenza; contratto firmato da tutti; atti ricevuti
+~ Hanno condannato il mio socio e ora vengono da me | Il giudice ha dato ragione al mio coobbligato, vale anche per me? | Non ho partecipato alla causa e mi chiedono di pagare lo stesso | Eravamo due a dover pagare e hanno fatto causa solo a lui | L'altro garante ha vinto la causa contro la banca | Il decreto ingiuntivo è contro mio fratello ma il debito era di tutti e due | L'altro debitore ha perso perché non si è difeso, io che faccio? | Il condomino ha vinto contro la ditta, posso usare la sua sentenza? | Mi arriva un precetto per una causa di cui non sapevo niente
+
+@ ar_offerta_di_chi_e_morto | contratti | offerta o proposta di una persona che poi è morta
++ Se la proposta era valida per un certo tempo, resta ferma anche se chi l'ha fatta muore. {cc:1329 non toglie efficacia alla proposta}
++ Vale lo stesso per la proposta di un imprenditore, ma non di un piccolo imprenditore. {cc:1330 non perde efficacia se l'imprenditore muore o diviene incapace prima della conclusione del contratto} {cc:1330 salvo che si tratti di piccoli imprenditori}
+> Negli altri casi la proposta cade. Accetta per iscritto prima della scadenza e manda la risposta agli eredi.
+? proposta firmata; scadenza; data della morte
+~ Il signore mi aveva offerto la casa ma è morto prima del contratto | Il titolare della ditta è deceduto e io avevo già accettato il preventivo | L'offerta valeva fino a fine mese, ma il venditore è mancato | Gli eredi devono rispettare la proposta del padre? | Mio marito aveva firmato una proposta d'acquisto e poi è morto | L'artigiano che mi aveva fatto il prezzo non c'è più | Ho mandato l'accettazione dopo il funerale | Il proponente è finito in coma, l'offerta vale? | Mia madre aveva fatto un'offerta per un appartamento, siamo obbligati? | L'azienda dice che con la morte del capo l'offerta è saltata
+
+@ ar_condizione_effetti | contratti | che cosa succede quando si avvera la condizione del contratto
++ Quando la condizione si avvera, il contratto vale come se fosse stato definitivo dal primo giorno. {cc:1360 Gli effetti dell'avveramento della condizione retroagiscono al tempo in cui è stato concluso il contratto}
++ Intanto si può già vendere quel diritto, ma anche il nuovo acquisto dipende dalla stessa condizione. {cc:1357 può disporne in pendenza di questa; ma gli effetti di ogni atto di disposizione sono subordinati alla stessa condizione}
+> Metti sempre una data finale: passata quella, il contratto non vale più. Per i contratti che durano nel tempo contano anche le prestazioni già fatte.
+? contratto con la condizione; data finale; prova che si è avverata
+~ Il mutuo è stato approvato, da quando vale il compromesso? | Il permesso di costruire è arrivato e il venditore ci ripensa | Posso rivendere il terreno se la condizione non si è ancora avverata? | L'acquisto dipendeva dal rogito di un'altra casa, ora è fatto | Se la condizione si avvera dopo due anni che cosa succede? | Il contratto era legato alla licenza del Comune | Chi si tiene gli affitti presi nel frattempo? | La clausola diceva «salvo buon fine» | La condizione non si è verificata e rivoglio l'acconto | Fino a quando devo aspettare che la condizione si avveri?
+
+@ ar_rappresentante_ingannato | contratti | contratto firmato da un incaricato ingannato o in errore
++ Conta la testa di chi ha firmato: se lui è stato ingannato o ha sbagliato, il contratto si può annullare. {cc:1390 Il contratto è annullabile se è viziata la volontà del rappresentante}
++ Se però lo sbaglio era nelle tue istruzioni, conta la tua volontà. {cc:1390 il contratto è annullabile solo se era viziata la volontà di questo}
++ L'incaricato può essere anche un minorenne che capisce quello che fa, se tu sei maggiorenne. {cc:1389 basta che questi abbia la capacità di intendere e di volere}
+> Hai cinque anni per chiedere l'annullamento, da quando si scopre l'inganno. Tieni la procura e i messaggi con le istruzioni.
+? procura; istruzioni date; che cosa ha detto l'altra parte
+~ Mio figlio ha firmato per me e lo hanno imbrogliato | Avevo dato la procura a mia nipote e le hanno mentito | Il mio incaricato ha capito male il prezzo | Ho mandato un ragazzo di sedici anni a firmare, vale? | Il procuratore è stato minacciato per firmare | Ho dato io le informazioni sbagliate al mio rappresentante | Il venditore ha nascosto i difetti a chi comprava per me | Il geometra ha firmato al posto mio senza capire il contratto | Se il mio delegato sbaglia, il contratto è valido?
+
+@ ar_altro_non_solvibile | contratti | fermare la consegna se l'altro rischia di non pagare
++ Se l'altro è messo così male che rischi di non essere pagato, puoi sospendere la tua parte finché non ti dà una garanzia. {cc:1461 può sospendere l'esecuzione della prestazione da lui dovuta, se le condizioni patrimoniali dell'altro sono divenute tali da porre in evidente pericolo il conseguimento della controprestazione, salvo che sia prestata idonea garanzia}
++ Se la garanzia non è stata precisata, l'altro può scegliere quale dare. {cc:1179 può prestare a sua scelta un'idonea garanzia reale o personale}
+> Servono fatti: protesti, pignoramenti, altri fornitori non pagati. Scrivi prima di fermarti e spiega che cosa chiedi per ripartire.
+? visura protesti; ordini in corso; solleciti
+~ Un mio cliente sta fallendo e aspetta ancora la merce | Devo consegnare i mobili ma so che ha debiti con tutti | Ho saputo che la ditta è piena di protesti | Posso bloccare i lavori se ho paura che non mi paghi? | Il cliente ha chiuso due negozi e mi chiede un'altra fornitura | L'azienda è in concordato, devo continuare a fornire? | Voglio una garanzia prima di spedire il macchinario | Mi hanno chiesto una fideiussione perché dicono che sono a rischio | L'assegno di un altro fornitore è tornato indietro | Se fermo la consegna mi possono fare causa?
+
+@ ar_distrutta_prima_di_averla | contratti | cosa comprata e distrutta prima della consegna
++ Per una cosa precisa sei proprietario dal momento dell'accordo: se si distrugge senza colpa del venditore, il prezzo va pagato lo stesso. {cc:1465 non libera l'acquirente dall'obbligo di eseguire la controprestazione, ancorché la cosa non gli sia stata consegnata}
++ Se invece hai comprato merce generica, il rischio passa a te solo quando viene messa da parte per te o consegnata al trasportatore. {cc:1378 la proprietà si trasmette con l'individuazione fatta d'accordo tra le parti o nei modi da esse stabiliti}
+> Per gli acquisti di un privato in un negozio o in rete è diverso: il rischio è del venditore fino alla consegna.
+? contratto e data; come si è distrutta; assicurazione
+~ Ho comprato una barca e la tempesta l'ha affondata prima che la ritirassi | La casa che ho comprato è bruciata una settimana dopo il rogito | L'auto usata era ancora dal venditore quando è stata rubata | Il quadro che avevo comprato si è rovinato nell'alluvione della galleria | La merce si è persa durante il viaggio, devo pagarla? | Il cavallo che ho acquistato è morto prima della consegna | Ho già firmato e il capannone è crollato | Chi paga se la cosa si distrugge prima che me la portino? | Il trattore era pronto e il deposito ha preso fuoco | Il vino comprato in cantina è andato perso per un guasto
+
+@ ar_compro_da_un_altro | contratti | fornitore che non consegna e merce comprata altrove
++ Se la merce ha un prezzo di mercato puoi comprarla da un altro a spese del fornitore. {cc:1516 il compratore può fare acquistare senza ritardo le cose, a spese del venditore}
++ Il danno, di regola, è la differenza fra il prezzo concordato e quello del giorno della consegna. {cc:1518 dalla differenza tra il prezzo convenuto e quello corrente nel luogo e nel giorno in cui si doveva fare la consegna}
+> Avvisa subito il fornitore e usa una persona autorizzata a questi acquisti, altrimenti ti può contestare il prezzo.
+? ordine e data di consegna; solleciti; fattura del nuovo acquisto
+~ Il fornitore non mi ha portato il grano e l'ho pagato di più altrove | Mi hanno lasciato senza gasolio e ho dovuto comprarlo al volo | L'azienda non consegna il ferro perché il prezzo è salito | Posso far pagare a lui la differenza di prezzo? | Avevamo fissato il prezzo dell'olio e adesso si rifiuta | Senza la merce ho perso una commessa | Il venditore vuole più soldi per consegnare il mais | Ho dovuto comprare i pannelli da un concorrente | Come calcolo il danno se non mi consegnano la merce? | Il grossista ha venduto ad altri la frutta che era per me
+
+@ ar_rate_e_creditori_del_compratore | contratti | cosa venduta a rate e pignorata a chi l'ha comprata
++ Chi vende a rate tenendosi la proprietà può riprendersi la cosa solo se c'è un documento con una data certa, precedente al pignoramento. {cc:1524 è opponibile ai creditori del compratore, solo se risulta da atto scritto avente data certa anteriore al pignoramento}
+> Fai registrare il contratto o mandalo via PEC lo stesso giorno. Per i macchinari serve anche la trascrizione in tribunale.
+? contratto con riserva; prova della data; verbale di pignoramento
+~ Ho venduto un trattore a rate e l'ufficiale giudiziario lo ha preso | Il cliente non ha finito di pagare i mobili e glieli pignorano | Il macchinario è ancora mio ma lo mettono all'asta | Il negozio che mi ha venduto la TV a rate la rivuole dai creditori | Il compratore è fallito e io non ho avuto tutte le rate | Come proteggo una cosa venduta con riserva di proprietà? | Ha rivenduto il furgone che non aveva finito di pagarmi | Il forno del ristorante è mio fino all'ultima rata | La data della scrittura privata vale contro i creditori? | Il giudice dice che la mia riserva di proprietà non è opponibile
+
+@ ar_vendita_immobile_misura_diversa | proprietà | terreno o casa risultati più grandi del previsto
++ Se il prezzo era per l'immobile intero, si paga di più solo se la differenza supera un ventesimo. {cc:1538 salvo che la misura reale sia inferiore o superiore di un ventesimo rispetto a quella indicata nel contratto}
++ Se non vuoi pagare il di più puoi tirarti indietro e riavere prezzo e spese. {cc:1539 il venditore è tenuto a restituire il prezzo e a rimborsare le spese del contratto}
++ Se hai comprato più immobili insieme, il di più dell'uno compensa il di meno dell'altro. {cc:1540 se ne fa la compensazione fino alla debita concorrenza}
+> C'è poco tempo: questi diritti si perdono in un anno dalla consegna. Fai misurare subito da un tecnico.
+? atto di vendita; misura del tecnico; data di consegna
+~ Il terreno che ho comprato è più grande e il venditore vuole altri soldi | Ho venduto un campo e ho scoperto che era di più | Mi chiedono un supplemento perché la casa ha dieci metri in più | Due terreni venduti insieme, uno più piccolo e uno più grande | Il geometra ha misurato e la vigna è maggiore di quanto scritto | Entro quando il venditore può chiedere la differenza sui metri? | Posso rinunciare all'acquisto se devo pagare di più per la superficie? | Il prezzo era a corpo, i metri in più contano? | Il box risulta più largo e vogliono un aumento | Ho comprato un lotto a misura e le misure non tornano
+
+@ ar_esclusiva_fornitura | impresa | esclusiva con un fornitore o con un rivenditore
++ Se hai promesso l'esclusiva al fornitore, non puoi comprare le stesse cose da altri né produrle da solo. {cc:1567 l'altra parte non può ricevere da terzi prestazioni della stessa natura}
++ Se è il fornitore ad averla promessa a te, non può vendere ad altri nella tua zona. {cc:1568 il somministrante non può compiere nella zona per cui l'esclusiva è concessa e per la durata del contratto}
++ L'obbligo di preferire il vecchio fornitore dura al massimo cinque anni. {cc:1566 purché la durata dell'obbligo non ecceda il termine di cinque anni}
+> Guarda se il contratto fissa quantità minime e una penale. Un'esclusiva troppo lunga può violare le regole sulla concorrenza.
+? contratto; zona; prove delle vendite ad altri
+~ Il marchio che rivendo ha dato la stessa zona a un altro negozio | Il mio bar può comprare il caffè solo da una torrefazione | Voglio cambiare birra ma ho firmato l'esclusiva | Il fornitore vende direttamente ai miei clienti | Mi chiedono una penale perché ho preso gelati da un'altra marca | Quanto può durare un patto di esclusiva? | Avevo l'esclusiva per la provincia e hanno aperto un sito | Il distributore dice che devo comprare almeno mille pezzi l'anno | Alla fine del contratto devo preferire ancora loro? | Posso produrre da solo quello che compravo in esclusiva?
+
+@ ar_provare_anni_possesso | proprietà | provare per quanti anni si è usato un terreno o una casa
++ Se provi di averlo usato all'inizio e lo usi adesso, si presume anche per gli anni in mezzo. {cc:1142 si presume che abbia posseduto anche nel tempo intermedio}
++ Usarlo oggi non prova gli anni passati, a meno che tu abbia un atto: allora si parte dalla data dell'atto. {cc:1143 Il possesso attuale non fa presumere il possesso anteriore} {cc:1143 si presume che egli abbia posseduto dalla data del titolo}
+> Servono testimoni anziani, foto con la data, bollette, ricevute dei lavori e immagini aeree degli anni passati.
+? foto e bollette; testimoni; vecchi atti o scritture
+~ Come dimostro che coltivo il campo da ventidue anni? | Ho solo le bollette degli ultimi cinque anni | I testimoni che sapevano sono morti | Mio nonno usava già quella cantina, vale anche per me? | Ho una scrittura privata del 1998, basta per l'usucapione? | Il vicino dice che ho iniziato a usare il cortile da poco | Che prove servono in una causa di usucapione? | Le foto dal satellite valgono come prova? | Per alcuni anni il terreno è rimasto incolto | Ho le ricevute delle piante che ho messo nel 2001

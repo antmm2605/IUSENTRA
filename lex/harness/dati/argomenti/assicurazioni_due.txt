@@ -1,0 +1,168 @@
+# Assicurazioni: auto, danni e regole delle polizze (28/12/2026)
+
+@ ar_assicurazione_rifiuta_auto | assicurazioni | compagnia che non vuole assicurare l'auto
++ Per l'assicurazione obbligatoria la compagnia deve accettare la proposta, alle sue tariffe pubbliche. {dlgs209:132 sono tenute ad accettare le proposte che sono loro presentate}
++ Può dire di no solo se i dati che hai dato non sono veri; allora ti manda un nuovo preventivo. {dlgs209:132 risulti che le informazioni fornite dal contraente non siano corrette o veritiere}
+> Un prezzo altissimo per scoraggiarti è un rifiuto mascherato: segnalalo all'IVASS, che per questi casi risponde in tempi dimezzati.
+? compagnia; motivo del rifiuto; attestato di rischio
+~ Nessuna compagnia vuole assicurarmi la macchina | Mi rifiutano la polizza perché ho avuto tre incidenti | L'agenzia dice che nella mia città non fanno assicurazioni auto | Mi hanno chiesto quattromila euro per l'assicurazione obbligatoria | Ho vent'anni e non mi assicurano il motorino | Possono rifiutarsi di assicurare un'auto vecchia? | L'assicurazione mi manda via dopo un sinistro | Non mi fanno il preventivo perché sono straniero | Ho un'auto sportiva e nessuno me la assicura
+
+@ ar_polizza_auto_altri_prodotti | assicurazioni | polizza auto venduta solo insieme ad altro
++ La compagnia non può costringerti a comprare altre polizze o prodotti per avere l'assicurazione obbligatoria. {dlgs209:170 non possono subordinare la conclusione di un contratto per l'assicurazione obbligatoria della responsabilità civile alla conclusione di ulteriori contratti assicurativi, bancari o finanziari}
++ Può proporre un pacchetto solo se non è l'unica offerta. {dlgs209:170 a condizione che tali proposte non costituiscano l'unica offerta dell'impresa}
+> Chiedi il preventivo della sola responsabilità civile, scritto. Controlla nella polizza le voci aggiunte senza chiedertelo.
+? preventivo; garanzie aggiunte; costo di ognuna
+~ Per la polizza auto devo prendere anche quella infortuni | Mi hanno messo l'assistenza stradale senza dirmelo | L'agente dice che senza furto e incendio non fanno l'assicurazione | Mi obbligano ad assicurare anche la casa | Nella polizza della macchina ho trovato la tutela legale mai chiesta | Posso fare solo l'assicurazione obbligatoria? | Il prezzo in rete raddoppia con le garanzie già spuntate | Vogliono che apra un conto per avere la polizza auto | Come tolgo le garanzie accessorie dalla polizza dell'auto? | L'assicurazione mi vende il pacchetto o niente
+
+@ ar_auto_venduta_polizza | assicurazioni | auto venduta e assicurazione ancora pagata
++ Se vendi l'auto scegli tu: chiudi la polizza con il rimborso del periodo non usato, la passi al compratore o la sposti su un'altra tua auto. {dlgs209:171 con diritto al rimborso del rateo di premio relativo al residuo periodo di assicurazione} {dlgs209:171 la sostituzione del contratto per l'assicurazione di altro veicolo}
++ Appena venduta devi avvisare la compagnia e il compratore. {dlgs209:171 l'alienante informa contestualmente l'impresa di assicurazione e l'acquirente}
+> Manda l'atto di vendita alla compagnia lo stesso giorno. La scelta non si può cambiare dopo.
+? data della vendita; scadenza della polizza; nuova auto
+~ Ho venduto la macchina, mi ridanno i soldi dell'assicurazione? | Posso passare la polizza sulla macchina nuova? | Ho rottamato l'auto a metà anno e l'assicurazione è pagata | Il compratore può usare la mia assicurazione? | La compagnia non mi rimborsa i mesi dopo la vendita dello scooter | Chi compra la mia auto gira ancora con la mia polizza | Ho dato indietro l'auto alla concessionaria e pago ancora | Cambio macchina, che cosa faccio con l'assicurazione? | Ho regalato la moto a mio figlio, la polizza vale? | L'auto venduta ha fatto un incidente con la mia assicurazione
+
+@ ar_auto_ferma_assicurazione | assicurazioni | auto ferma e obbligo di assicurazione
++ L'auto va assicurata anche se sta ferma e anche in un posto privato. {dlgs209:122 dalle caratteristiche del veicolo, dal terreno su cui è utilizzato e dal fatto che sia fermo o in movimento} {dlgs209:122 utilizzati esclusivamente in zone il cui accesso è soggetto a restrizioni}
++ Non serve se è stata ritirata dalla circolazione o le mancano parti essenziali. {dlgs209:122bis i veicoli formalmente ritirati dalla circolazione} {dlgs209:122bis il veicolo sia privo di parti essenziali}
++ Puoi sospendere la polizza con una comunicazione formale alla compagnia: finché è sospesa non puoi usarla. {dlgs209:122bis l'utilizzo del veicolo è stato volontariamente sospeso}
+> Guidare con la polizza sospesa costa una multa più alta del normale. Fatti confermare la sospensione per iscritto.
+? dove si trova l'auto; stato del veicolo; polizza
+~ Ho un'auto nel garage che non uso, devo assicurarla? | Multa per l'auto parcheggiata senza polizza | Posso sospendere l'assicurazione della moto d'inverno? | L'auto è senza motore, serve l'assicurazione? | Tengo una macchina d'epoca in capannone | L'auto di mio padre morto è ferma da un anno senza assicurazione | Il muletto dell'azienda deve essere assicurato? | Ho sospeso la polizza e mi hanno fermato mentre guidavo | Il trattore che uso solo nel mio campo va assicurato?
+
+@ ar_incidente_molti_feriti | incidenti | tanti feriti e soldi dell'assicurazione che non bastano
++ Se il danno totale supera la somma assicurata, ciascuno prende una parte in proporzione. {dlgs209:140 sono proporzionalmente ridotti fino alla concorrenza delle somme assicurate}
++ Chi resta senza può chiedere la differenza a chi ha avuto troppo. {dlgs209:140 hanno diritto di ripetere, da chi abbia ricevuto il risarcimento dall'impresa di assicurazione}
++ La polizza obbligatoria copre almeno 6.450.000 euro per le persone e 1.300.000 euro per le cose, somme che vengono aggiornate ogni cinque anni. {dlgs209:128 un importo di euro 6.450.000 per sinistro} {dlgs209:128 euro 1.300.000 per sinistro}
+> Per la parte che manca risponde il responsabile con i suoi beni. Fatti avanti subito: dopo trenta giorni la compagnia può pagare chi conosce.
+? numero dei feriti; massimale della polizza; pagamenti già fatti
+~ Nell'incidente del pullman siamo in trenta feriti | L'assicurazione dice che il massimale è finito | Hanno pagato gli altri feriti e per me non ci sono più soldi | Quanto copre al massimo l'assicurazione dell'auto? | Il danno è più alto della polizza del responsabile | Tamponamento a catena con dieci macchine, come si dividono i soldi? | Chi paga la parte che supera il massimale? | Due morti e tre feriti gravi, la somma assicurata non basta | L'altro ferito ha preso tutto il risarcimento | La compagnia vuole depositare il massimale in tribunale
+
+@ ar_incidente_inps_inail | incidenti | INPS o INAIL e risarcimento dell'incidente
++ Prima di pagarti la compagnia ti chiede di dichiarare se prendi prestazioni da INPS o INAIL. {dlgs209:142 una dichiarazione attestante che lo stesso non ha diritto ad alcuna prestazione}
++ Se ne hai diritto deve mettere da parte la somma per l'ente. {dlgs209:142 previo accantonamento di una somma idonea a coprire il credito dell'ente}
++ L'ente non può togliere nulla dal risarcimento del danno alla persona che nessuno ti ha ancora pagato. {dlgs209:142 non può esercitare l'azione surrogatoria con pregiudizio del diritto dell'assistito al risarcimento dei danni alla persona}
+> Dichiara sempre la verità: se dici di no e poi ricevi la rendita, l'ente può chiederti indietro i soldi.
+? infortunio sul lavoro o no; prestazioni ricevute; offerta della compagnia
+~ L'assicurazione vuole sapere se prendo soldi dall'INAIL | Ho avuto l'incidente andando al lavoro e pagano sia INAIL sia assicurazione? | La compagnia trattiene una parte per l'INPS | L'INPS mi chiede indietro la malattia dopo l'incidente | L'INAIL si è presa una parte del mio risarcimento | Che cosa firmo nella dichiarazione dell'articolo 142? | Prendo una rendita INAIL, mi abbassano il danno? | Posso avere il danno biologico due volte? | La pratica dell'incidente è ferma perché aspettano l'INAIL | Ho dichiarato di non prendere niente ma poi è arrivata la rendita
+
+@ ar_scoprire_assicurazione_targa | incidenti | sapere con chi è assicurato chi mi ha urtato
++ Chi ha subìto il danno può sapere compagnia, numero e scadenza della polizza dell'altro. {dlgs209:142bis il numero di polizza e la data di scadenza della stessa}
++ La richiesta va al Centro di informazione, presso la CONSAP, che ha le targhe e le polizze. {dlgs209:154 la targa di immatricolazione di ogni veicolo che staziona abitualmente nel territorio della Repubblica}
+> Basta la targa. Per un primo controllo c'è anche il servizio in rete del Portale dell'automobilista. Se risulta senza polizza si va al Fondo vittime della strada.
+? targa; data e luogo; rapporto degli agenti
+~ Ho solo la targa di chi mi ha tamponato | L'altro non mi ha dato i dati dell'assicurazione | Come scopro la compagnia dalla targa? | Chi mi ha urtato dice che è assicurato ma non so con chi | L'altro conducente non risponde più al telefono | Mi ha dato una polizza scaduta | Ho fotografato la targa e basta, che cosa faccio? | Sul modulo non c'è scritta l'assicurazione dell'altro | La targa è straniera, come trovo la sua assicurazione? | Voglio controllare se la macchina che mi ha colpito era assicurata
+
+@ ar_scatola_nera_prova | incidenti | dati della scatola nera usati contro di me
++ In causa i dati della scatola nera fanno prova piena. {dlgs209:145bis le risultanze del dispositivo formano piena prova, nei procedimenti civili}
++ Per superarli devi dimostrare che l'apparecchio non funzionava o era manomesso. {dlgs209:145bis dimostri il mancato funzionamento o la manomissione del predetto dispositivo}
++ Hai diritto di vedere quei dati. {dlgs209:145bis Le medesime risultanze sono rese fruibili alle parti}
+> Chiedi i dati grezzi, non solo il riassunto: orari, posizione, urti. Foto, testimoni e danni sull'auto possono dimostrare che qualcosa non torna.
+? relazione della scatola nera; foto dei danni; testimoni
+~ L'assicurazione dice che secondo la scatola nera andavo a novanta | La scatola nera dell'altro dice che era fermo | Secondo il dispositivo non ero in quella strada | Il giudice si è fidato solo del localizzatore dell'auto | Come contesto i dati del dispositivo satellitare? | La compagnia non mi fa vedere i dati della scatola | Ho dieci testimoni ma la scatola nera dice il contrario | Il dispositivo era guasto il giorno dello scontro | La scatola nera segna l'urto un'ora dopo | Vale di più il testimone o la scatola nera?
+
+@ ar_documenti_dell_assicurazione | incidenti | vedere la pratica dell'assicurazione
++ Finita la valutazione, assicurato e danneggiato possono vedere gli atti e farne copia. {dlgs209:146 il diritto di accesso agli atti a conclusione dei procedimenti di valutazione, constatazione e liquidazione dei danni}
++ Se dopo sessanta giorni non te li fanno vedere puoi reclamare all'IVASS. {dlgs209:146 entro sessanta giorni dalla richiesta scritta}
++ L'accesso non c'è se si sospetta una frode, ed è fermo durante la causa. {dlgs209:146 indizi o prove di comportamenti fraudolenti} {dlgs209:146 sospeso in pendenza di controversia giudiziaria}
+> Scrivi alla compagnia con raccomandata o PEC indicando il numero del sinistro e chiedendo perizia, foto e dichiarazioni.
+? numero del sinistro; data della richiesta; causa in corso
+~ L'assicurazione non mi fa vedere la perizia | Voglio la copia delle foto fatte dal perito all'auto | Mi hanno negato il risarcimento e non mi dicono perché | Posso leggere che cosa ha dichiarato l'altro conducente? | La compagnia ha pagato l'altro senza dirmi niente | Ho chiesto gli atti del sinistro tre mesi fa | L'assicurazione dice che i documenti sono riservati | Come ottengo il fascicolo del mio incidente? | Mi hanno dato torto e voglio vedere le carte | Il medico dell'assicurazione non mi dà la sua relazione
+
+@ ar_anticipo_risarcimento | incidenti | avere subito una parte del risarcimento
++ Chi per l'incidente si trova in stato di bisogno può chiedere al giudice, durante la causa, una somma subito. {dlgs209:147 a causa del sinistro, vengano a trovarsi in stato di bisogno}
++ Si può arrivare a quattro quinti di quanto probabilmente sarà deciso. {dlgs209:147 nei limiti dei quattro quinti della presumibile entità del risarcimento}
++ Servono seri elementi di colpa del conducente. {dlgs209:147 risultino gravi elementi di responsabilità a carico del conducente}
+> Prova il bisogno: stipendio perso, affitto, cure, figli. La domanda si può ripetere se la situazione peggiora.
+? causa in corso; reddito perso; spese urgenti
+~ Non lavoro più dopo l'incidente e la causa dura anni | Mi serve un anticipo del risarcimento per pagare le cure | Il giudice può farmi avere dei soldi prima della sentenza? | La compagnia non paga e io non arrivo a fine mese | Quanto posso avere subito del risarcimento? | Sono in carrozzina e aspetto la sentenza da tre anni | Ho perso la casa perché non mi pagano i danni dell'incidente | Ho chiesto un acconto all'assicurazione e dice di no
+
+@ ar_polizza_finta | assicurazioni | polizza falsa comprata in rete
++ La polizza di una compagnia non autorizzata è nulla e i soldi vanno restituiti; solo tu puoi farlo valere. {dlgs209:167 È nullo il contratto di assicurazione stipulato con un'impresa non autorizzata} {dlgs209:167 obbliga alla restituzione dei premi pagati}
++ Vendere polizze senza essere iscritti è reato: da sei mesi a due anni. {dlgs209:305 in difetto di iscrizione al registro di cui all'articolo 109 è punito con la reclusione da sei mesi a due anni}
+> Se l'auto è scoperta smetti subito di usarla. Denuncia, avvisa la banca del pagamento e controlla sul sito dell'IVASS l'elenco degli autorizzati e dei siti falsi.
+? sito o venditore; pagamento fatto; documenti ricevuti
+~ Ho comprato la polizza auto su un sito che non esiste | La polizia dice che la mia assicurazione è falsa | Mi hanno venduto un'assicurazione temporanea su WhatsApp | Ho pagato la polizza su una carta ricaricabile | Il finto agente mi ha dato un certificato falso | Ho fatto un incidente e la polizza risulta inesistente | L'assicurazione costava la metà ed era una truffa | Come controllo se un sito di assicurazioni è vero? | Rischio la multa se la polizza era falsa e non lo sapevo? | La compagnia estera della mia polizza non è autorizzata
+
+@ ar_tutela_legale | assicurazioni | polizza di tutela legale e scelta dell'avvocato
++ La tutela legale paga avvocato e periti per difenderti o per chiedere i danni. {dlgs209:173 si obbliga a prendere a carico le spese legali peritali}
++ L'avvocato lo scegli tu, quando c'è una causa o sei in conflitto con la compagnia. {dlgs209:174 abbia la facoltà di scelta del professionista}
++ Se non siete d'accordo su come gestire il caso puoi andare dal giudice o da un arbitro. {dlgs209:174 demandare la decisione sul comportamento da tenere ad un arbitro}
+> Apri la pratica prima di dare l'incarico e controlla massimale e casi esclusi, come le liti già nate prima della polizza.
+? polizza; fatto e data; avvocato già scelto
+~ Ho la tutela legale nella polizza, chi paga l'avvocato? | L'assicurazione vuole darmi il suo avvocato | Posso scegliere io l'avvocato con la tutela legale? | La compagnia dice che la mia causa non conviene | La tutela legale non mi rimborsa la parcella | Quanto copre la tutela legale? | Ho già l'avvocato e poi ho scoperto di avere la tutela legale | La tutela legale vale per una causa di lavoro? | La mia assicurazione è la stessa dell'altro e difende tutti e due | Hanno rifiutato l'apertura del caso di tutela legale
+
+@ ar_polizza_assistenza | assicurazioni | assistenza stradale o in viaggio che non arriva
++ Con l'assistenza la compagnia deve dare un aiuto immediato, in denaro o con mezzi e persone. {dlgs209:175 una prestazione di immediato aiuto entro i limiti convenuti nel contratto} {dlgs209:175 L'aiuto può essere in denaro o in natura}
++ Le clausole che limitano la garanzia devono essere scritte in modo ben visibile. {dlgs209:166 mediante caratteri di particolare evidenza}
+> Chiama sempre prima la centrale operativa e segna l'ora. Se non arrivano paga tu, tieni le fatture e chiedi il rimborso.
+? polizza; ora della chiamata; spese pagate
+~ Il soccorso stradale della polizza non è mai arrivato | Ho pagato io il carro attrezzi e non mi rimborsano | In ferie mi sono ammalato e l'assistenza non risponde | La compagnia dice che ero troppo lontano da casa per il soccorso | L'assistenza mi ha lasciato di notte in autostrada | La polizza viaggio non ha pagato l'ospedale all'estero | Dovevo chiamare prima la centrale operativa? | L'auto sostitutiva della polizza non c'era | La polizza dell'idraulico urgente non manda nessuno | L'assistenza copre anche la gomma bucata?
+
+@ ar_clausole_piccole_polizza | assicurazioni | clausole della polizza scritte in piccolo
++ Il contratto deve essere chiaro e completo. {dlgs209:166 va redatto in modo chiaro ed esauriente}
++ Le clausole che tolgono o limitano la copertura vanno messe in evidenza. {dlgs209:166 Le clausole che indicano decadenze, nullità o limitazione delle garanzie}
++ Prima della firma devono darti un documento breve che riassume la polizza. {dlgs209:185 il documento informativo precontrattuale per i prodotti assicurativi danni}
+> Se la clausola non si capisce, nel dubbio si legge a tuo favore. Chiedi la copia firmata, non il modello di oggi.
+? clausola usata contro di te; copia della polizza; che cosa ti avevano detto
+~ L'esclusione era scritta in piccolo in fondo alla polizza | L'agente mi aveva detto che ero coperto e la polizza dice di no | Nessuno mi ha spiegato la franchigia | Non mi hanno dato le condizioni della polizza | La polizza malattia ha una clausola che non avevo capito | Il testo della polizza è incomprensibile | Mi rifiutano il rimborso per una riga nascosta | Lo scoperto del venti per cento non me lo aveva detto nessuno | Posso contestare una clausola poco chiara dell'assicurazione? | La polizza furto vale solo con due antifurti e non lo sapevo
+
+@ ar_incidente_auto_straniera | incidenti | auto straniera che mi ha urtato in Italia
++ Se chi ti ha urtato in Italia ha la targa straniera paga l'Ufficio centrale italiano. {dlgs209:125 l'Ufficio centrale italiano provvede alla liquidazione dei danni cagionati in Italia}
++ Deve rispondere entro tre mesi con un'offerta o con i motivi del no. {dlgs209:125 entro tre mesi dalla ricezione della richiesta di risarcimento comunica agli aventi diritto un'offerta di risarcimento motivata}
++ Se serve la causa si fa contro lo stesso Ufficio, con termini più lunghi. {dlgs209:126 è aumentato a duecentodieci giorni}
+> Servono targa, Stato, compagnia e carta verde. Manda la richiesta con raccomandata o PEC all'Ufficio centrale italiano di Milano.
+? targa e Stato; dati della polizza straniera; verbale
+~ Un camion rumeno mi ha tamponato vicino a Bologna | Un turista tedesco mi ha rotto la macchina in Italia | L'auto con targa svizzera mi ha urtato e se n'è andata | A chi chiedo i danni se l'altro ha la targa polacca? | Un furgone bulgaro mi è venuto addosso in autostrada | L'assicurazione straniera non mi risponde | L'altro aveva solo la carta verde | La mia compagnia dice che per la targa estera non può fare niente | Uno straniero in vacanza mi ha investito sulle strisce | Il pullman francese ha rovinato il mio cancello
+
+@ ar_incidente_estero_senza_risposta | incidenti | compagnia straniera che non risponde dopo un incidente all'estero
++ La compagnia straniera o il suo incaricato in Italia devono rispondere entro tre mesi. {dlgs209:152 entro tre mesi dalla ricezione della richiesta di risarcimento}
++ Se tacciono, o non hanno un incaricato in Italia, puoi rivolgerti all'Organismo di indennizzo, presso la CONSAP. {dlgs209:298 non abbiano fornito una risposta motivata} {dlgs209:296 è riconosciuta la funzione di Organismo di indennizzo italiano}
+> L'incaricato deve scriverti in italiano. Conserva la prova della data in cui ha ricevuto la richiesta.
+? Stato dell'incidente; data della richiesta; risposta ricevuta
+~ Sono passati quattro mesi e la compagnia spagnola tace | L'incaricato italiano dell'assicurazione francese non risponde | Ho scritto in Austria per i danni e nessuno mi risponde | La compagnia straniera non ha nessuno in Italia | L'assicurazione croata mi scrive solo nella sua lingua | Incidente in Grecia un anno fa e ancora niente soldi | Che cos'è l'Organismo di indennizzo italiano? | La compagnia estera è fallita dopo lo scontro in vacanza | Il mandatario dice che la colpa è mia e non spiega | Chi mi paga se all'estero mi ha investito uno senza assicurazione?
+
+@ ar_polizza_auto_aumentata | assicurazioni | assicurazione auto aumentata
++ Se il prezzo sale più dell'inflazione programmata puoi andartene fino al giorno della scadenza. {dlgs209:172 superiori al tasso programmato di inflazione, il contraente può recedere dall'assicurazione}
++ Il premio può salire o scendere ogni anno in base agli incidenti. {dlgs209:133 la variazione in aumento od in diminuzione del premio}
++ Le compagnie non possono trattare peggio chi arriva da un'altra. {dlgs209:133 le condizioni di premio assegnate agli assicurati aventi identiche caratteristiche di rischio}
+> Oggi la polizza auto finisce da sola alla scadenza: basta fare il preventivo altrove. Il preventivatore pubblico dell'IVASS confronta tutte le compagnie.
+? premio vecchio e nuovo; incidenti; classe di merito
+~ L'assicurazione è aumentata di duecento euro senza incidenti | Mi hanno alzato il premio dopo un sinistro non mio | Perché pago di più se la mia classe è migliorata? | La polizza della moto è raddoppiata | Ho sempre guidato bene e il premio sale | Mi hanno aumentato l'assicurazione perché ho cambiato casa | Posso lasciare la compagnia se aumenta il prezzo? | I nuovi clienti pagano meno di me che sono qui da dieci anni | La rata dell'assicurazione è salita a metà anno | Come trovo un'assicurazione che costa meno?
+
+@ ar_polizza_comprata_online | assicurazioni | ripensarci su una polizza comprata a distanza
++ La polizza comprata in rete o al telefono si può annullare, ma non se intanto hai chiesto tu il pagamento di un danno. {dlgs209:167bis richiede all'impresa di assicurazione o all'intermediario assicurativo}
++ Per le polizze obbligatorie non si può più se l'incidente è già avvenuto. {dlgs209:167bis il sinistro si verifica entro il termine previsto}
+> Di regola ci sono quattordici giorni; per polizze vita e pensioni trenta. Manda la comunicazione per iscritto o con il pulsante di recesso del sito.
+? data dell'acquisto; tipo di polizza; danni già denunciati
+~ Ho comprato l'assicurazione in rete e ne ho trovata una migliore | Posso annullare la polizza fatta al telefono? | Ho sbagliato i dati nella polizza online | La compagnia online non mi rimborsa il recesso | Ho preso la polizza viaggio per sbaglio con il volo | Quanti giorni ho per ripensarci sull'assicurazione comprata dal sito? | Ho fatto l'assicurazione ieri e oggi ho avuto un incidente, posso recedere? | Mi trattengono una parte del premio anche se ho cambiato idea | La polizza del telefono comprata in negozio si può annullare? | Un operatore mi ha attivato una polizza al telefono
+
+@ ar_perito_assicurazione | assicurazioni | perito mandato dall'assicurazione
++ I periti dei danni alle auto devono essere iscritti in un ruolo, ma la compagnia può valutare anche da sola. {dlgs209:156 non può essere esercitata da chi non sia iscritto nel ruolo} {dlgs209:156 Le imprese di assicurazione possono effettuare direttamente l'accertamento}
++ Devono comportarsi con diligenza e correttezza. {dlgs209:156 devono comportarsi con diligenza, correttezza e trasparenza}
++ L'auto va tenuta a disposizione almeno cinque giorni feriali, prima di ripararla. {dlgs209:148 per non meno di cinque giorni non festivi}
+> Fai foto e preventivo prima della visita. Se non sei d'accordo con la stima, scrivilo e chiedi una perizia tua.
+? data della visita; stima del perito; preventivo
+~ Il perito ha valutato il danno la metà del carrozziere | Il perito dell'assicurazione non è mai venuto | Posso riparare la macchina prima della perizia? | Il perito dice che i danni non sono dello scontro | Devo accettare la stima del perito? | L'assicurazione mi manda a fare le foto con il telefono | Il perito è venuto quando non c'ero | Il perito vuole che ripari dal suo carrozziere | Ho riparato l'auto prima della visita e ora non pagano | Come contesto la perizia della compagnia?
+
+@ ar_ferito_da_cacciatore | penale | ferito o danneggiato da un cacciatore
++ Chi caccia deve avere una polizza per i danni agli altri. {l157:12 di polizza assicurativa per la responsabilita' civile verso terzi derivante dall'uso delle armi}
++ Puoi chiedere i danni direttamente alla sua assicurazione. {l157:12 puo' procedere ad azione diretta nei confronti della compagnia di assicurazione}
++ Se il cacciatore non si trova o non è assicurato c'è un Fondo di garanzia; se è ignoto paga solo i casi più gravi. {dlgs209:302 l'esercente l'attività venatoria non sia identificato} {dlgs209:302 la morte od un'invalidità permanente superiore al venti per cento}
+> Chiama i carabinieri, conserva i pallini e i vestiti e fatti visitare subito. Per le lesioni si valuta anche la denuncia.
+? data e luogo; chi ha sparato; ferite
+~ Un cacciatore mi ha colpito con i pallini | I pallini sono arrivati sul tetto di casa | Mio padre è stato ferito in una battuta al cinghiale | Il cacciatore è scappato dopo avermi colpito | L'assicurazione del cacciatore non mi paga | Cercavo funghi e mi hanno sparato | Il cacciatore mi ha preso per un animale | Chi paga se il cacciatore non è assicurato? | Una fucilata ha rotto il vetro della mia macchina
+
+@ ar_gara_motori | assicurazioni | danni durante una gara di auto o moto
++ La gara si autorizza solo se l'organizzatore è assicurato. {dlgs209:124 non possono essere autorizzate, anche se in circuiti chiusi}
++ La polizza copre spettatori e cose, ma non chi corre né il suo mezzo. {dlgs209:124 esclusi i danni prodotti ai partecipanti stessi e ai veicoli da essi adoperati}
+> Chi corre controlli la polizza infortuni della licenza sportiva. Lo spettatore ferito scriva all'organizzatore e alla sua compagnia.
+? ruolo nella gara; organizzatore; ferite o danni
+~ Sono stato ferito guardando un rally | Mi sono fatto male correndo in pista con la moto | Un'auto da corsa è finita sul mio campo | L'organizzatore della gara non era assicurato | Nella gara di kart mio figlio si è rotto un braccio | La mia polizza vale nelle giornate in pista? | Ho distrutto la moto in una gara amatoriale | Uno spettatore mi chiede i danni della corsa | L'autoraduno è finito con un incidente | Chi paga il commissario di gara investito?
+
+@ ar_barca_assicurazione | assicurazioni | barca, gommone o moto d'acqua da assicurare
++ Le barche a motore non possono navigare senza assicurazione per i danni alle persone. {dlgs209:123 se non siano coperte dall'assicurazione della responsabilità civile verso terzi} {dlgs209:123 per danni alla persona}
++ Vale anche per il motore fuoribordo, di qualsiasi potenza. {dlgs209:123 L'obbligo assicurativo è esteso ai motori amovibili, di qualsiasi potenza}
++ Per i risarcimenti valgono le regole dell'assicurazione auto, dove sono compatibili. {dlgs209:123 si applicano, in quanto compatibili, le norme previste per l'assicurazione obbligatoria}
+> Tieni la polizza a bordo. I danni ad altre barche non sono compresi in quella obbligatoria: chiedi un'estensione.
+? tipo di barca e motore; danni; polizza
+~ Il gommone con il motore piccolo va assicurato? | Una moto d'acqua mi ha ferito mentre nuotavo | La barca a vela senza motore deve avere la polizza? | Multa perché il motoscafo era senza assicurazione | Ho noleggiato un gommone e ho fatto un danno | Una barca mi è venuta addosso in porto e il proprietario è sparito | L'assicurazione della barca non paga il danno all'altra barca | Mio figlio è stato colpito dall'elica di un motoscafo | Posso spostare il fuoribordo assicurato su un'altra barca?

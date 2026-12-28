@@ -1,0 +1,216 @@
+# Successioni, testamento, esecutore e divisione: punti precisi del codice civile non ancora spiegati (28/12/2026).
+
+@ ar_esecutore_piu_persone | successioni | due esecutori testamentari che non vanno d'accordo
++ Se il testamento nomina più esecutori, devono agire insieme, salvo che i compiti siano stati divisi o che ci sia un'urgenza. {cc:700 essi devono agire congiuntamente, salvo che il testatore abbia diviso tra loro le attribuzioni, o si tratti di provvedimento urgente}
++ Se non sono d'accordo su un atto decide il giudice, che può sentire anche gli eredi. {cc:708 provvede l'autorità giudiziaria, sentiti, se occorre, gli eredi}
++ Alla fine rispondono tutti insieme della gestione. {cc:709 Gli esecutori testamentari, quando sono più, rispondono solidalmente per la gestione comune}
+> Leggi bene il testamento: spesso dice chi si occupa di che cosa.
+? testamento; che cosa blocca i due esecutori; urgenza dell'atto
+~ Il testamento nomina due esecutori e litigano su tutto | Mio zio e il commercialista sono tutti e due esecutori e non decidono | Uno dei due esecutori testamentari agisce da solo | Gli esecutori del testamento non sono d'accordo sulla vendita | Siamo bloccati perché i due esecutori testamentari hanno idee opposte | Chi decide se gli esecutori non trovano un accordo? | Un esecutore ha firmato senza l'altro | La nonna ha messo tre persone a eseguire il testamento | Posso fare da solo se sono esecutore insieme a un altro? | Il secondo esecutore non risponde e io non posso muovermi
+
+@ ar_esecutore_da_togliere | successioni | esecutore testamentario che si comporta male
++ Il giudice può togliere l'esecutore che commette gravi irregolarità, che non è adatto o che ha perso la fiducia per quello che ha fatto. {cc:710 può esonerare l'esecutore testamentario dal suo ufficio per gravi irregolarità nell'adempimento dei suoi obblighi, per inidoneità all'ufficio o per aver commesso azione che ne menomi la fiducia}
++ Lo può chiedere chiunque ha un interesse; il giudice prima deve sentire l'esecutore. {cc:710 Su istanza di ogni interessato} {cc:710 deve sentire l'esecutore}
++ L'esecutore deve comunque rendere il conto e paga i danni se è in colpa. {cc:709 Egli è tenuto, in caso di colpa, al risarcimento dei danni verso gli eredi e verso i legatari}
+> Raccogli le prove dei ritardi, delle spese non spiegate e delle richieste rimaste senza risposta.
+? testamento; che cosa ha fatto o non ha fatto l'esecutore; conti chiesti; altri eredi
+~ L'esecutore testamentario non fa niente da due anni | Vorrei far togliere l'esecutore nominato da mio padre | L'esecutore del testamento si è preso dei soldi | Chi controlla l'esecutore testamentario? | L'esecutore favorisce solo mia sorella | Non mi fido dell'amico di papà che esegue il testamento | L'esecutore testamentario non ci fa vedere i conti | Si può sostituire l'esecutore di un testamento? | L'esecutore ha venduto un quadro senza dirci nulla | L'uomo che deve eseguire il testamento è malato e confuso
+
+@ ar_spese_esecutore | successioni | chi paga l'esecutore testamentario
++ L'incarico è gratuito, ma chi ha fatto testamento può prevedere un compenso a carico dell'eredità. {cc:711 L'ufficio dell'esecutore testamentario è gratuito}
++ Le spese per svolgere l'incarico le paga l'eredità. {cc:712 Le spese fatte dall'esecutore testamentario per l'esercizio del suo ufficio sono a carico dell'eredità}
+> Chiedi l'elenco delle spese con le ricevute: devono servire davvero all'incarico.
+? testamento e compenso previsto; elenco delle spese; ricevute
+~ L'esecutore testamentario vuole essere pagato | Chi paga le spese di chi esegue il testamento? | L'esecutore ci presenta una parcella di cinquemila euro | Sono esecutore testamentario e ho anticipato dei soldi | Mi spetta un compenso se eseguo il testamento di un amico? | L'esecutore ha tolto le sue spese dal conto del defunto | Ho fatto viaggi e pratiche per il testamento, chi mi rimborsa? | Dobbiamo pagare noi eredi l'esecutore? | L'avvocato esecutore del testamento chiede una percentuale | Il testamento non dice niente sul compenso di chi lo esegue
+
+@ ar_testamento_a_voce | successioni | ultime volontà dette solo a voce
++ Un testamento detto solo a voce non vale: quello fatto a mano deve essere scritto per intero, con la data e la firma. {cc:602 deve essere scritto per intero, datato e sottoscritto di mano del testatore}
++ Senza un testo scritto il testamento è nullo. {cc:606 Il testamento è nullo quando manca l'autografia o la sottoscrizione}
++ Se però gli eredi, sapendolo, hanno rispettato quella volontà dopo la morte, poi non possono più tirarsi indietro. {cc:590 non può essere fatta valere da chi, conoscendo la causa della nullità, ha, dopo la morte del testatore, confermato la disposizione o dato ad essa volontaria esecuzione}
+> Anche un video o un messaggio vocale non è un testamento.
+> Se tutti gli eredi sono d'accordo si possono rispettare lo stesso i desideri del defunto, con un atto fatto bene.
+? parole dette e a chi; testimoni, video o messaggi; eredi; che cosa è già stato consegnato
+~ Il nonno ha promesso la casa a voce | Prima di morire mia madre ha detto che l'oro era per me | Papà ha registrato un video con le sue volontà | Un messaggio vocale vale come testamento? | Mio padre in ospedale ha detto a chi voleva lasciare i soldi | Ho i testimoni che la nonna voleva dare il terreno a me | Vale quello che ha detto il defunto sul letto di morte? | Lo zio aveva promesso il trattore a mio marito ma non ha scritto niente | I miei fratelli non rispettano quello che papà ci aveva chiesto a voce
+
+@ ar_testamento_motivo_illecito | successioni | testamento fatto per un motivo vietato o sbagliato
++ Se dal testamento risulta che il solo motivo era illecito, quella disposizione è nulla. {cc:626 Il motivo illecito rende nulla la disposizione testamentaria, quando risulta dal testamento ed è il solo che ha determinato il testatore a disporre}
++ Se il solo motivo, scritto nel testamento, era un fatto falso, la disposizione si può annullare. {cc:624 quando il motivo risulta dal testamento ed è il solo che ha determinato il testatore a disporre}
++ Per l'errore c'è tempo cinque anni da quando lo si è scoperto. {cc:624 L'azione si prescrive in cinque anni dal giorno in cui si è avuta notizia della violenza, del dolo o dell'errore}
+> Serve che il motivo sia scritto nel testamento: se è solo raccontato da qualcuno, di regola non basta.
+? parole esatte del testamento; prova che il fatto era falso; data della scoperta
+~ Nel testamento papà mi esclude perché dice che ho rubato e non è vero | Mia nonna ha lasciato tutto a lui credendo che fosse suo nipote | Il testamento dice che mi toglie tutto perché ho cambiato religione | Lo zio ha scritto che mi lascia la casa perché l'ho curato, ma non ero io | Nel testamento c'è scritto un motivo falso | Mio padre credeva che mia sorella fosse povera e le ha lasciato tutto | Si può annullare un testamento basato su una bugia? | Il testamento premia chi ha fatto una cosa illegale | Mamma ha scritto che non mi lascia niente perché l'ho abbandonata, ma non è vero | La ragione scritta nel testamento è inventata
+
+@ ar_lascito_per_ringraziare | successioni | lascito per ringraziare chi ha aiutato
++ Vale il lascito fatto per ricompensare i servizi ricevuti, anche se non dice quale cosa o quanto. {cc:632 Sono validi i legati fatti a titolo di rimunerazione per i servizi prestati al testatore, anche se non ne sia indicato l'oggetto o la quantità}
++ Non vale invece se lascia del tutto alla fantasia di un altro decidere che cosa dare. {cc:632 È nulla la disposizione che lascia al mero arbitrio dell'onerato o di un terzo di determinare l'oggetto o la quantità del legato}
+> La somma si stabilisce guardando il lavoro fatto: raccogli le prove di quanto tempo e di che cosa ti sei occupato.
+? parole del testamento; servizi prestati e per quanto tempo; pagamenti già ricevuti
+~ Nel testamento c'è scritto di ricompensare la vicina che l'ha aiutato | Papà ha scritto di dare un giusto premio alla badante | Il testamento dice di ringraziare l'infermiere senza dire quanto | Ho accompagnato lo zio per anni e mi ha nominato nel testamento senza una cifra | Quanto spetta a chi ha assistito il defunto se la somma non è scritta? | Gli eredi dicono che il lascito per me è troppo vago | Mia zia vuole che i figli decidano quanto dare al giardiniere | Il testamento parla di una ricompensa a chi l'ha curato | Il defunto ha lasciato un pensiero alla donna delle pulizie
+
+@ ar_tutto_quello_nella_cassaforte | successioni | lascito di tutto quello che si trova in un posto
++ Il lascito di cose che stanno in un certo luogo vale solo per quello che si trova lì alla morte. {cc:655 ha effetto soltanto se le cose vi si trovano, e per la parte che vi si trova}
++ Se le cose erano state spostate solo per un po', il lascito vale per tutto. {cc:655 perché erano state rimosse temporaneamente dal luogo in cui di solito erano custodite}
+> Fai subito un inventario o fotografie di che cosa c'è in cassaforte, nella cassetta o in cantina.
+? parole del testamento; che cosa c'era e dove; chi ha spostato le cose e quando
+~ La nonna mi ha lasciato tutto quello che c'è nella cassaforte e l'ho trovata vuota | Il testamento mi dà i mobili della casa al mare | Lo zio mi ha lasciato i vini della cantina ma molti non ci sono più | I gioielli lasciati a me erano dal gioielliere per una riparazione | Mio padre mi ha lasciato il contenuto della cassetta di sicurezza | Qualcuno ha svuotato l'armadio che il testamento dava a me | Mi spettano anche i quadri che erano in prestito a una mostra? | Il testamento dice che i libri dello studio sono miei | I soldi nel cassetto erano per me ma mio fratello li ha spostati | Che cosa succede se le cose non sono più nella stanza indicata?
+
+@ ar_testamento_se_non_fai | successioni | lascito che si perde se si fa una certa cosa
++ Se il testamento ti lascia un bene a patto di non fare o non dare una cosa, il lascito è subito tuo, ma lo perdi se la fai. {cc:638 la disposizione si considera fatta sotto condizione risolutiva}
++ Il giudice può chiederti una garanzia a favore di chi avrebbe il bene al posto tuo. {cc:639 può imporre all'erede o al legatario di prestare idonea garanzia}
++ Se perdi il bene, di regola non devi restituire i guadagni avuti prima. {cc:646 non è tenuto a restituire i frutti se non dal giorno in cui la condizione si è verificata}
++ Le condizioni impossibili o vietate si considerano come non scritte. {cc:634 si considerano non apposte le condizioni impossibili e quelle contrarie a norme imperative, all'ordine pubblico o al buon costume}
+> Un divieto di sposarsi di regola non vale.
+? parole del testamento; che cosa è vietato; chi avrebbe il bene al posto tuo
+~ Il testamento mi lascia la casa a patto che non la venda mai | Perdo l'eredità se torno a fumare, l'ha scritto mio padre | Lo zio mi lascia i soldi solo se non lavoro con mio fratello | Nel testamento c'è un divieto e ho paura di violarlo | Mia madre mi ha lasciato il negozio purché non cambi l'insegna | Che cosa succede se non rispetto il divieto scritto nel testamento? | Il lascito vale finché non lascio il paese | Mio cugino ha fatto quello che il testamento gli vietava | Mi chiedono una garanzia per avere la casa ereditata | Il nonno ha scritto che perdo il campo se smetto di coltivarlo
+
+@ ar_erede_se_si_laurea | successioni | eredità che arriva solo se succede una cosa
++ Finché non si sa se la condizione si avvera, all'eredità si dà un amministratore. {cc:641 finchè questa condizione non si verifica o non è certo che non si può più verificare, è dato all'eredità un amministratore}
++ Di solito amministra chi prenderebbe i beni al posto dell'erede. {cc:642 L'amministrazione spetta alla persona a cui favore è stata disposta la sostituzione, ovvero al coerede o ai coeredi}
++ Quando la condizione si avvera, l'effetto torna indietro al giorno della morte. {cc:646 L'adempimento della condizione ha effetto retroattivo}
+> Chi aspetta un lascito con una data o una condizione può chiedere una garanzia a chi lo deve consegnare.
+? parole del testamento; condizione e quando può avverarsi; chi tiene ora i beni
+~ Il nonno mi lascia la casa solo se mi laureo | Il testamento dice che eredito quando avrò trent'anni | Chi gestisce i beni finché non si avvera la condizione? | Mia figlia avrà i soldi della zia se si sposa | Erediterò solo se torno a vivere in Italia | La condizione del testamento non si è ancora avverata | Mio cugino amministra i beni finché non mi diplomo | L'eredità resta ferma fino al mio diploma | Ho appena superato l'esame e ora l'eredità è mia? | Lo zio ha lasciato l'azienda a chi fra noi la porterà avanti per cinque anni
+
+@ ar_tagliare_i_lasciti | successioni | legittima lesa: quali lasciti si riducono per primi
++ Se i lasciti superano quello che si poteva lasciare, si riducono tutti in proporzione, senza distinguere fra eredi e chi riceve un singolo bene. {cc:558 La riduzione delle disposizioni testamentarie avviene proporzionalmente, senza distinguere tra eredi e legatari}
++ Il testamento può però dire che un certo lascito va salvato per ultimo. {cc:558 ha dichiarato che una sua disposizione deve avere effetto a preferenza delle altre}
++ Le donazioni si toccano solo dopo aver esaurito quello che è stato lasciato per testamento. {cc:555 Le donazioni non si riducono se non dopo esaurito il valore dei beni di cui è stato disposto per testamento}
+> Serve prima il conto di tutto il patrimonio: beni alla morte, meno debiti, più donazioni fatte in vita.
+? testamento; valore di ogni lascito; donazioni fatte in vita; chi sono i familiari con diritto alla quota
+~ Il testamento lascia troppo agli amici e poco a noi figli, chi ci rimette? | Papà ha fatto dieci lasciti e la mia quota non c'è più | Si riducono prima i lasciti o le donazioni? | Mi devo far restituire qualcosa anche dalla parrocchia? | Ho ricevuto un quadro per testamento e i figli dicono che devo ridarne il valore | Il testamento dice che il lascito alla nipote va salvato prima degli altri | Come si divide la perdita fra chi ha ricevuto qualcosa? | La legittima è stata superata e ci sono quattro beneficiari | Il defunto ha lasciato soldi a tutti e niente alla moglie | Mio fratello erede e la cugina devono restituire nella stessa misura?
+
+@ ar_figlio_dell_indegno | successioni | figli di chi non può ereditare
++ I figli di chi è escluso perché indegno possono prendere il suo posto. {cc:467 nel luogo e nel grado del loro ascendente}
++ Il genitore escluso non può però usare o amministrare quei beni al posto dei figli. {cc:465 non ha sui beni della medesima, che siano devoluti ai suoi figli, i diritti di usufrutto o di amministrazione che la legge accorda ai genitori}
++ Chi è indegno deve anche restituire quello che i beni hanno reso dopo la morte. {cc:464 L'indegno è obbligato a restituire i frutti che gli sono pervenuti dopo l'apertura della successione}
+> Per i figli minorenni può servire un curatore nominato dal giudice.
+? motivo dell'esclusione; sentenza; figli e loro età; beni e chi li gestisce
+~ Mio fratello è stato escluso dall'eredità, i suoi figli prendono qualcosa? | Il padre dei miei nipoti è indegno, chi gestisce i loro beni? | L'uomo che ha ucciso mia sorella può amministrare quello che ereditano i figli? | I nipoti ereditano al posto del genitore indegno? | Mio cognato indegno incassa gli affitti dei beni dei bambini | Chi è indegno deve ridare gli affitti già presi? | La condanna di mio zio toglie l'eredità anche ai miei cugini? | I figli di chi ha falsificato il testamento hanno diritto alla quota? | Mio padre è stato dichiarato indegno e io ho sedici anni | L'erede indegno continua a vivere nella casa del nonno
+
+@ ar_nipoti_al_posto_del_padre | successioni | nipoti che ereditano al posto del genitore morto
++ I figli prendono il posto del genitore che non può o non vuole ereditare. {cc:467 nel luogo e nel grado del loro ascendente, in tutti i casi in cui questi non può o non vuole accettare l'eredità o il legato}
++ La parte si divide per famiglie: tre nipoti figli dello stesso padre si dividono la sola quota del padre. {cc:469 Quando vi è rappresentazione, la divisione si fa per stirpi}
++ La regola continua anche per i pronipoti. {cc:469 La rappresentazione ha luogo in infinito}
+> Vale solo per i discendenti dei figli e dei fratelli di chi è morto: un marito o una moglie non prende il posto del coniuge morto prima.
+? chi è morto e quando; genitore morto prima o che ha rinunciato; numero dei nipoti; testamento
+~ Mio padre è morto prima del nonno, eredito io? | Siamo tre nipoti e uno zio, come si divide? | Mia madre ha rinunciato all'eredità, tocca a noi figli? | I figli di mio fratello morto hanno la stessa parte di noi? | Mio marito è morto prima di suo padre, io ho diritto a qualcosa? | I miei cugini sono in cinque e io sono solo, prendiamo parti uguali? | Il pronipote può ereditare dal bisnonno? | Mia sorella è morta e i suoi figli vogliono la quota della nonna | Il testamento nominava mio padre, che è morto prima
+
+@ ar_minore_inventario_dopo | successioni | eredità accettata per un minorenne senza fare l'inventario
++ Un minorenne non perde la protezione dell'inventario prima di un anno dalla maggiore età. {cc:489 non s'intendono decaduti dal beneficio d'inventario, se non al compimento di un anno dalla maggiore età}
++ Quindi fino a diciannove anni può ancora mettersi in regola e non pagare i debiti con i suoi soldi. {cc:489 qualora entro tale termine non si siano conformati alle norme della presente sezione}
+> Se i creditori ti cercano per i debiti di un genitore morto quando eri piccolo, controlla subito la tua età e se l'inventario è mai stato fatto.
+? data di nascita; data della morte; accettazione e inventario; richieste dei creditori
+~ Ho diciotto anni e scopro i debiti di papà morto quando ero piccolo | Mia madre ha accettato l'eredità per me ma non ha fatto l'inventario | La banca mi chiede i soldi di mio padre morto dieci anni fa | Mio figlio compie diciotto anni e ha un'eredità con debiti | Posso ancora fare l'inventario a diciotto anni compiuti? | Il fisco cerca mia figlia di vent'anni per i debiti del padre morto | Nessuno ha fatto l'inventario per i miei figli minorenni | Da bambina ho ereditato una casa ipotecata | Che cosa devo fare entro un anno dalla maggiore età per l'eredità?
+
+@ ar_garanzia_dall_erede | successioni | creditori che vogliono una garanzia dall'erede
++ Se i creditori lo chiedono, l'erede con beneficio d'inventario deve dare una garanzia per i mobili, per i guadagni degli immobili e per il prezzo che avanza dalla vendita. {cc:492 l'erede deve dare idonea garanzia per il valore dei beni mobili compresi nell'inventario, per i frutti degli immobili e per il prezzo dei medesimi che sopravanzi al pagamento dei creditori ipotecari}
+> La garanzia può essere una fideiussione o un deposito: se non riesci a darla, valuta con l'avvocato di far liquidare tutto a un curatore.
+? inventario; elenco dei creditori; beni e affitti; richiesta ricevuta
+~ I creditori di papà vogliono una garanzia da me | Ho accettato con inventario e la banca chiede una cauzione | L'erede sta vendendo i mobili e io non sono stato pagato | Il defunto mi doveva dei soldi e temo che l'erede sparisca con tutto | Posso chiedere all'erede di garantire il pagamento? | Mi chiedono una fideiussione per i beni ereditati | L'erede incassa gli affitti ma non paga i debiti del morto | Sono fornitore di un negoziante morto e l'erede fa l'inventario | Che garanzie devo dare ai creditori se ho il beneficio d'inventario? | Il creditore di mio nonno vuole una garanzia sui soldi della casa venduta
+
+@ ar_liquidare_eredita | successioni | eredità con tanti debiti da liquidare con il notaio
++ Se un creditore si oppone, l'erede non può più pagare chi vuole: deve liquidare tutto nell'interesse di tutti. {cc:498 l'erede non può eseguire pagamenti, ma deve provvedere alla liquidazione dell'eredità nell'interesse di tutti i creditori e legatari}
++ Entro un mese un notaio invita i creditori a dire quanto devono avere, con almeno trenta giorni di tempo. {cc:498 invitare i creditori e i legatari a presentare, entro un termine stabilito dal notaio stesso e non inferiore a giorni trenta, le dichiarazioni di credito}
++ Poi si vendono i beni e si forma la graduatoria dei pagamenti. {cc:499 a liquidare le attività ereditarie facendosi autorizzare alle alienazioni necessarie}
++ Dopo la pubblicazione dell'invito i creditori non possono iniziare pignoramenti. {cc:506 non possono essere promosse procedure esecutive a istanza dei creditori}
++ Chi sbaglia la procedura perde il beneficio d'inventario. {cc:505 decade dal beneficio d'inventario}
+> L'erede può scegliere questa strada anche da solo, senza aspettare un'opposizione: è la più sicura quando i debiti sono tanti.
+? inventario e data; opposizioni ricevute; elenco dei creditori; beni da vendere
+~ Papà ha lasciato una casa e dieci creditori, come li paghiamo? | Un creditore si è opposto e non so se posso pagare gli altri | Dobbiamo vendere i beni del nonno per pagare i debiti | Il notaio ha scritto ai creditori di mia madre morta | Ho pagato un solo creditore dell'eredità e gli altri protestano | La ditta di mio marito morto ha debiti con tutti i fornitori | In che ordine si pagano i debiti di una persona morta? | Non ho saputo in tempo che si pagavano i debiti del defunto e sono rimasto fuori
+
+@ ar_lasciare_tutto_ai_creditori | successioni | consegnare i beni dell'eredità ai creditori
++ L'erede con beneficio d'inventario che non ha ancora iniziato a liquidare può lasciare tutti i beni ai creditori. {cc:507 può rilasciare tutti i beni ereditari a favore dei creditori e dei legatari}
++ Deve farlo entro un mese dalla fine del termine per le dichiarazioni dei creditori. {cc:507 non oltre un mese dalla scadenza del termine stabilito per presentare le dichiarazioni di credito}
++ Da quel momento il tribunale nomina un curatore che vende e paga. {cc:508 nomina un curatore, perché provveda alla liquidazione}
++ Quello che avanza torna all'erede. {cc:508 spettano all'erede}
+> È la via per chi non vuole occuparsi di vendite, creditori e scadenze: serve però aver fatto bene l'inventario e gli avvisi.
+? inventario; termine dato ai creditori; beni ancora da vendere; pagamenti già fatti
+~ Voglio dare tutto ai creditori di mio padre e non pensarci più | Non riesco a gestire l'eredità con tutti questi debiti | Posso consegnare la casa del nonno alla banca e chiudere? | Ho accettato con inventario e ora vorrei lasciare i beni ai creditori | Il tribunale può nominare qualcuno che venda i beni al posto mio? | Se avanza qualcosa dopo i debiti torna a me? | Entro quando posso rinunciare a gestire i beni ereditati con inventario? | Siamo eredi stanchi di discutere con i fornitori di papà | L'eredità ha più debiti che beni e ho già fatto l'inventario | Vorrei affidare a un curatore l'eredità di mia zia
+
+@ ar_venduta_cosa_ereditata_per_errore | successioni | chi credeva di essere erede e ha venduto un bene
++ Chi in buona fede ha venduto una cosa dell'eredità deve dare al vero erede solo il prezzo ricevuto. {cc:535 è solo obbligato a restituire all'erede il prezzo o il corrispettivo ricevuto}
++ È in buona fede chi per errore credeva davvero di essere erede. {cc:535 colui che ha acquistato il possesso dei beni ereditari, ritenendo per errore di essere erede}
++ Se il prezzo non è stato ancora pagato, lo incassa il vero erede. {cc:535 Se il prezzo o il corrispettivo è ancora dovuto, l'erede subentra nel diritto di conseguirlo}
+> La buona fede non aiuta se l'errore dipende da una colpa grave: per esempio non aver controllato se c'era un testamento.
+? quando si è scoperto il vero erede; cosa venduta e prezzo; testamento; spese fatte sui beni
+~ Ho venduto la macchina di zio e poi è spuntato un testamento | Pensavo di essere erede e ho già speso i soldi | È comparso un figlio che non conoscevamo dopo che avevamo venduto i mobili | Il vero erede vuole indietro la barca che ho venduto | Mio cugino ha venduto il terreno dicendo di essere l'erede | Devo restituire il ricavato di quello che ho venduto in buona fede? | Avevo ristrutturato la casa del nonno e ora l'eredità è di un altro | Dopo due anni un testamento dà tutto a un'associazione | Ho incassato gli affitti credendo che la casa fosse mia per eredità | Il cugino ha venduto i gioielli prima di sapere del testamento
+
+@ ar_divisione_dal_notaio | successioni | dividere l'eredità con l'aiuto di un notaio
++ Se siete tutti d'accordo, le operazioni della divisione si possono affidare a un notaio. {cc:730 possono essere, col consenso di tutti i coeredi, deferite a un notaio}
++ Se non vi accordate su quale notaio, lo sceglie il tribunale. {cc:730 La nomina di questo, in mancanza di accordo, è fatta con decreto}
++ Si stimano i beni al valore di mercato e poi si formano le parti. {cc:726 secondo il valore venale dei singoli oggetti}
++ Ogni parte deve avere, per quanto possibile, un po' di tutto: mobili, immobili e crediti. {cc:727 comprendendo una quantità di mobili, immobili e crediti di eguale natura e qualità}
+> Prima dell'atto servono la successione presentata, gli atti di provenienza e la conformità catastale delle case.
+> Se c'è un minorenne serve l'autorizzazione del giudice.
+? eredi e loro accordo; elenco dei beni e valori; successione presentata; minorenni fra gli eredi
+~ Siamo d'accordo su come dividere, che cosa dobbiamo fare? | Vogliamo dividerci le case di papà senza andare in causa | Come si stima il valore di ogni bene nell'eredità? | Il notaio può fare la divisione al posto del giudice? | Io prendo la casa e mio fratello il terreno, va bene così? | Quanto costa fare la divisione dal notaio? | Vorremmo formare tre parti uguali dei beni della nonna | Un fratello non si fida del notaio scelto dagli altri | Ci serve un atto per dividere l'eredità in pace | Come si fanno le quote se ci sono una casa, soldi e un campo?
+
+@ ar_fratello_usa_da_vent_anni | successioni | fratello che usa da anni un bene ereditato da tutti
++ La divisione si può chiedere anche se uno degli eredi ha usato da solo una parte dei beni, salvo che l'abbia ormai usucapita con un possesso esclusivo. {cc:714 anche quando uno o più coeredi hanno goduto separatamente parte dei beni ereditari, salvo che si sia verificata l'usucapione per effetto di possesso esclusivo}
++ Per usucapire un immobile servono vent'anni. {cc:1158 possesso continuato per venti anni}
+> Abitare la casa e pagare le tasse di solito non basta: il fratello deve essersi comportato da unico padrone, escludendo chiaramente gli altri.
+> Per non rischiare fai valere la tua quota con un atto vero: una causa di divisione o un riconoscimento scritto. Una semplice lettera può non bastare.
+? data della morte; chi ha usato il bene e come; lettere o accordi fra fratelli; lavori fatti
+~ Il campo del nonno lo coltiva solo mio cugino da sempre | Posso chiedere la divisione dopo trent'anni? | Mia sorella ha cambiato la serratura della casa ereditata quindici anni fa | Lo zio dice di avere usucapito la casa dei nonni | Io non ho mai usato la casa ereditata, perdo la mia parte? | Mio fratello ha ristrutturato la casa comune e ora la vuole tutta | Non abbiamo mai diviso e adesso uno solo fa da padrone | Paga lui l'IMU da vent'anni, la casa diventa sua? | Come evito che mio cugino usucapisca il terreno di famiglia?
+
+@ ar_mutuo_erede_che_non_paga | successioni | casa ereditata con ipoteca e un erede che non paga
++ Verso i creditori ogni erede risponde per la sua quota, ma chi ha l'immobile ipotecato può perderlo per tutto il debito. {cc:754 personalmente in proporzione della loro quota ereditaria e ipotecariamente per l'intero}
++ Se uno degli eredi non ha soldi, la sua parte di debito garantito da ipoteca si divide fra gli altri. {cc:755 la sua quota di debito ipotecario è ripartita in proporzione tra tutti gli altri coeredi}
++ Chi ha pagato di più può farsi ridare dagli altri solo la parte di ciascuno. {cc:754 può ripetere dagli altri coeredi soltanto la parte per cui essi devono contribuire}
+> Controlla se il mutuo aveva un'assicurazione sulla vita: potrebbe averlo già estinto.
+? contratto di mutuo e polizza; quote degli eredi; rate pagate e da chi; lettere della banca
+~ La banca vuole da me tutte le rate del mutuo di papà | Un erede è senza soldi e il mutuo lo stiamo pagando noi | Se mia sorella non paga ci portano via la casa? | Ho pagato io tutto il mutuo del genitore morto | La casa ereditata ha un'ipoteca e siamo in quattro | Il fratello fallito non può pagare la sua quota di mutuo | Chi paga le rate dopo la morte di mia madre? | La banca minaccia l'asta per la parte di mio cugino | Mio padre è morto con il mutuo e un figlio si rifiuta di versare
+
+@ ar_credito_diviso_inesigibile | successioni | credito avuto nella divisione che non si riesce a incassare
++ Se ti è stato assegnato un credito e il debitore diventa insolvente dopo la divisione, gli altri eredi non te lo devono garantire. {cc:760 Non è dovuta garanzia per l'insolvenza del debitore di un credito assegnato a uno dei coeredi, se l'insolvenza è sopravvenuta soltanto dopo che è stata fatta la divisione}
++ Se era già insolvente prima, invece, puoi chiedere agli altri di dividere la perdita. {cc:758 I coeredi si devono vicendevole garanzia per le sole molestie ed evizioni derivanti da causa anteriore alla divisione}
+> Controlla protesti, pignoramenti e bilanci del debitore alla data della divisione.
+? atto di divisione; credito e debitore; data in cui è diventato insolvente
+~ Nella divisione mi è toccato un credito che non riesco a incassare | Il debitore di papà è fallito dopo che abbiamo diviso | I miei fratelli hanno preso le case e io un credito che non vale niente | Posso chiedere agli altri eredi di rimborsarmi il credito perso? | Il cliente di mio padre era già in fallimento quando abbiamo diviso | L'inquilino moroso è finito nella mia quota | Il credito assegnato a me nella divisione è inesigibile | Chi sopporta la perdita se il debitore dell'eredità sparisce?
+
+@ ar_vendita_fra_eredi_troppo_bassa | successioni | quota ceduta ai fratelli per molto meno del valore
++ Si può contestare la divisione se hai ricevuto oltre un quarto in meno di quello che ti spettava. {cc:763 quando taluno dei coeredi prova di essere stato leso oltre il quarto}
++ Lo stesso vale per ogni altro atto che serve a chiudere la comunione fra eredi, anche se si chiama vendita. {cc:764 L'azione di rescissione è anche ammessa contro ogni altro atto che abbia per effetto di far cessare tra i coeredi la comunione dei beni ereditari}
++ Non vale contro un accordo fatto per chiudere una lite sulla divisione. {cc:764 L'azione non è ammessa contro la transazione con la quale si è posta fine alle questioni insorte a causa della divisione}
++ Hai due anni di tempo, e i beni si stimano al valore che avevano allora. {cc:763 L'azione si prescrive in due anni dalla divisione} {cc:766 secondo il loro stato e valore al tempo della divisione}
+> Prima di partire fai fare una stima da un tecnico: senza il superamento del quarto la causa è persa.
+? atto firmato e data; valore dei beni allora; somma ricevuta; se c'era una lite in corso
+~ Ho venduto la mia quota ai fratelli per pochi soldi | Mi hanno convinta a cedere la mia parte per un terzo del valore | Nella divisione ho preso molto meno di mia sorella | Ho scoperto che la casa valeva il doppio di quello che mi hanno detto | Ho firmato la cessione della quota di eredità senza una stima | Posso annullare la divisione se ho avuto troppo poco? | I miei cugini mi hanno dato diecimila euro per la quota di una villa | Quanto tempo ho per contestare la divisione ingiusta con i fratelli? | Mio fratello si è tenuto l'immobile migliore dandomi una miseria | La divisione di tre anni fa era sbilanciata
+
+@ ar_regali_al_coniuge_conteggio | successioni | regali fatti al marito o alla moglie e divisione dell'eredità
++ I piccoli regali fatti al coniuge non si contano nella divisione. {cc:738 Non sono soggetti a collazione le donazioni di modico valore fatte al coniuge}
++ Le donazioni importanti ricevute dal coniuge invece si contano, salvo che chi le ha fatte lo abbia dispensato. {cc:737 devono conferire ai coeredi tutto ciò che hanno ricevuto dal defunto per donazione}
+> Conta il valore rispetto al patrimonio di chi ha donato: un gioiello può essere modico per una famiglia ricca e importante per un'altra.
+? regali e valore; patrimonio del defunto; atti di donazione; eventuale dispensa
+~ Mio padre aveva regalato gioielli alla seconda moglie, si contano? | I figli di mio marito vogliono dividere anche i regali che mi ha fatto | Mio marito mi aveva comprato la macchina, la devo mettere nell'eredità? | La moglie di papà ha avuto un appartamento in dono | Le pellicce di mamma regalate da papà vanno divise? | Devo restituire i regali di compleanno del mio marito morto? | La vedova dice che i quadri erano un regalo per lei | Mio marito mi ha donato metà della casa prima di morire | I soldi dati da papà a sua moglie rientrano nell'eredità? | Quali doni al coniuge non si contano nella divisione?
+
+@ ar_prendere_beni_prima | successioni | eredi che prelevano beni perché un fratello ha già avuto un dono
++ Se il fratello che ha avuto una donazione non riporta il bene, gli altri prendono prima dalla massa beni in proporzione. {cc:725 gli altri eredi prelevano dalla massa ereditaria beni in proporzione delle loro rispettive quote}
++ I beni presi devono essere, se possibile, dello stesso tipo. {cc:725 si formano con oggetti della stessa natura e qualità di quelli che non sono stati conferiti in natura}
++ Dopo si stima quello che resta e si fanno le parti. {cc:726 si provvede alla stima di ciò che rimane nella massa}
+> Per una casa donata il fratello può scegliere se riportarla o contarne il valore.
+? donazioni ricevute dai fratelli; beni rimasti; valore alla morte; eventuale dispensa
+~ Mia sorella ha già avuto una casa, noi possiamo scegliere prima? | Mio fratello non vuole riportare il terreno ricevuto in dono | Come si pareggia se uno ha avuto un appartamento in vita? | Papà ha già dato centomila euro a uno solo di noi | Possiamo prendere la casa al mare perché lui ha avuto quella in città? | Chi non ha avuto donazioni prende qualcosa in più dalla massa? | Il fratello con la casa donata vuole anche la sua parte intera | Gli altri tre eredi possono prelevare beni prima di dividere? | Mia cugina deve ancora dei soldi al nonno, si tolgono dalla sua quota? | Come si calcolano le parti se uno ha già ricevuto un negozio?
+
+@ ar_acquisto_eredita_quando | successioni | da quando si è davvero eredi
++ L'eredità si acquista con l'accettazione, ma l'effetto torna indietro al giorno della morte. {cc:459 L'eredità si acquista con l'accettazione. L'effetto dell'accettazione risale al momento nel quale si è aperta la successione}
++ Si può accettare con un atto scritto oppure con i fatti. {cc:474 L'accettazione può essere espressa o tacita}
++ Dopo la divisione è come se i beni avuti fossero stati sempre tuoi. {cc:757 Ogni coerede è reputato solo e immediato successore in tutti i beni componenti la sua quota}
+> La dichiarazione di successione al Fisco non è un'accettazione: serve per le tasse.
+> Per accettare hai di regola dieci anni; se vivi già nella casa del defunto i tempi per l'inventario sono molto più brevi.
+? data della morte; atti fatti finora; beni che già si usano; testamento
+~ Quando divento erede, alla morte o quando firmo? | Ho fatto la dichiarazione di successione, sono già erede? | Gli affitti maturati prima della mia accettazione di chi sono? | Mio padre è morto a gennaio e io ho accettato a giugno, da quando sono proprietario? | Basta andare all'Agenzia delle Entrate per accettare l'eredità? | Sono erede anche se non ho firmato niente? | Da che giorno la casa di mamma è mia? | Il notaio dice che manca l'accettazione dell'eredità | Dopo la divisione la casa è mia da oggi o dal giorno della morte?
+
+@ ar_causa_contro_chiamato | successioni | causa contro chi non ha ancora accettato l'eredità
++ Mentre fa l'inventario e decide, chi è chiamato all'eredità può essere citato in causa per rappresentarla. {cc:486 può stare in giudizio come convenuto per rappresentare l'eredità}
++ Se non si presenta, il giudice nomina un curatore. {cc:486 Se non compare, l'autorità giudiziaria nomina un curatore all'eredità affinchè la rappresenti in giudizio}
+> Presentarsi in causa in questa veste non vuol dire accettare: ma attenzione a non fare atti da erede, come incassare o vendere.
+? atto ricevuto; data della morte; inventario in corso; beni già usati
+~ Mi hanno citato in causa per mio padre morto ma non ho ancora accettato | Il creditore fa causa a me e io sto ancora facendo l'inventario | Devo presentarmi in tribunale per una causa di mio nonno morto? | Se vado all'udienza per mia madre morta divento erede? | Voglio fare causa a una persona morta e gli eredi non decidono | Il mio debitore è morto, chi cito in giudizio? | La causa di papà continua contro di noi figli? | Ho ricevuto un atto intestato agli eredi di mio zio | Non so se accettare e intanto è arrivata una citazione | Chi rappresenta l'eredità in causa se nessuno ha accettato?
+
+@ ar_testamento_segreto_ritirato | successioni | testamento segreto ripreso dal notaio
++ Se riprendi il testamento segreto dal notaio non lo hai per forza annullato: vale ancora se può valere come testamento scritto a mano. {cc:685 non importa revocazione del testamento quando la scheda testamentaria può valere come testamento olografo}
++ Per valere così deve essere scritto tutto a mano, con data e firma. {cc:602 deve essere scritto per intero, datato e sottoscritto di mano del testatore}
+> Se vuoi davvero annullarlo, distruggilo o fai un testamento nuovo che lo dica chiaramente.
+? come era scritto il testamento; verbale del notaio; testamenti successivi
+~ Ho ripreso la busta chiusa che avevo lasciato dal notaio | Il testamento segreto della zia è stato restituito prima della morte | Se ritiro il testamento dal notaio lo annullo? | Abbiamo trovato in casa la busta che il nonno aveva depositato | Il notaio ha ridato il testamento a mia madre e poi lei è morta | Vorrei riprendermi il testamento lasciato in busta chiusa | La busta del testamento è stata aperta dopo il ritiro | Che valore ha un testamento segreto ritirato?

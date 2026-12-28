@@ -1,0 +1,115 @@
+# Contenuti e servizi digitali (codice del consumo artt. 135-octies e seguenti) e contratti di telefonia (d.lgs. 259/2003, art. 98-septies decies e seguenti). 28/12/2026
+
+@ ar_app_non_funziona | consumatori | app, programma o gioco comprato che non funziona
++ Se un programma, un'app o un servizio digitale non funziona hai diritto a farlo sistemare gratis e in tempi ragionevoli. {dlgs206:135duodevicies entro un congruo termine a partire dal momento in cui è stato informato dal consumatore}
++ Se non lo sistemano puoi avere uno sconto o sciogliere il contratto. {dlgs206:135duodevicies Il consumatore ha diritto a una riduzione proporzionale del prezzo}
++ Chi vende risponde dei difetti che escono entro due anni. {dlgs206:135quaterdecies che si manifestano entro due anni a decorrere dal momento della fornitura}
++ Nel primo anno deve provare lui che tutto era a posto. {dlgs206:135sexdecies per un difetto di conformità che risulti evidente entro il termine di un anno}
+> Fai foto o video dell'errore e segnalalo per iscritto all'assistenza.
+? nome del programma e venditore; data di acquisto; errore; risposte dell'assistenza
+~ Ho comprato un gioco e si blocca sempre | Il programma di contabilità pagato non si apre | L'app a pagamento non fa quello che promette | Il corso online comprato non si carica | Ho pagato un antivirus che non funziona | Il videogioco appena uscito è pieno di errori | Il programma non va sul mio computer | L'assistenza dell'app non risolve niente | Il libro elettronico comprato non si legge | Il navigatore a pagamento dà strade sbagliate
+
+@ ar_digitale_mai_ricevuto | consumatori | codice, corso o programma pagato e mai ricevuto
++ Devi prima sollecitare la consegna; se non arriva in un tempo ragionevole puoi sciogliere il contratto. {dlgs206:135septiesdecies il consumatore invita il professionista a fornire il contenuto digitale o il servizio digitale}
++ Puoi scioglierlo subito se il venditore dice che non consegnerà, o se la data era essenziale. {dlgs206:135septiesdecies ha il diritto di risolvere immediatamente il contratto}
++ I soldi tornano entro quattordici giorni, con lo stesso mezzo di pagamento. {dlgs206:135vicies entro quattordici giorni dal giorno in cui il professionista è informato della decisione del consumatore}
+> Se il sito è falso si tratta di una truffa: blocca la carta e fai denuncia.
+? ordine e pagamento; messaggi; data promessa; nome del venditore
+~ Ho pagato un codice per un gioco e non è arrivato | Non mi hanno mai dato l'accesso al corso online | Ho comprato una licenza e la chiave non esiste | Il servizio in abbonamento non si è mai attivato | Ho acquistato un film e non lo vedo nella mia libreria | Aspetto da un mese le credenziali della piattaforma | Ho pagato il webinar e il collegamento non è mai arrivato | La carta regalo digitale non mi è stata mandata | Comprato un programma e nessuna mail di attivazione | Mi serviva il software per l'esame e non l'hanno consegnato in tempo
+
+@ ar_servizio_digitale_cambiato | consumatori | piattaforma o abbonamento che cambia le condizioni
++ Chi fornisce un servizio digitale può cambiarlo solo se il contratto lo prevede con un motivo valido, senza costi in più e avvisandoti. {dlgs206:135viciessemel il contratto consente tale modifica e ne fornisce una motivazione valida} {dlgs206:135viciessemel senza costi aggiuntivi per il consumatore}
++ Se il cambiamento ti danneggia puoi uscire gratis entro trenta giorni. {dlgs206:135viciessemel gratuitamente entro un termine di trenta giorni dalla data di ricevimento dell'informazione}
+> Salva l'avviso ricevuto e le condizioni di prima.
+? avviso e data; condizioni vecchie e nuove; prezzo; funzioni tolte
+~ La piattaforma dei film ha messo la pubblicità | Hanno tolto funzioni all'app per cui pago | Il servizio in abbonamento ha ridotto lo spazio per i file | Mi hanno cambiato le condizioni dell'abbonamento digitale | L'app che avevo comprato ora chiede una quota mensile | Il gioco online ha eliminato gli oggetti che avevo pagato | Posso uscire se cambiano il servizio in rete? | La piattaforma ha tolto metà del catalogo | Hanno limitato gli schermi del mio abbonamento | Hanno chiuso i server del gioco che avevo comprato
+
+@ ar_rimborso_digitale | consumatori | riavere i soldi di un servizio digitale
++ Per sciogliere il contratto basta una dichiarazione al venditore. {dlgs206:135undevicies mediante una dichiarazione al venditore in cui manifesta la volontà di risolvere il contratto}
++ Se il servizio ha funzionato per un periodo ti rimborsano la parte in cui non andava e quella pagata in anticipo. {dlgs206:135undevicies solo la parte dell'importo pagato corrispondente al periodo in cui il contenuto digitale o il servizio digitale non è stato conforme}
++ Il rimborso arriva entro quattordici giorni e senza commissioni. {dlgs206:135vicies entro quattordici giorni} {dlgs206:135vicies non impone al consumatore alcuna commissione in relazione al rimborso}
+> Un buono o un credito nel negozio non basta, se non lo accetti.
+? contratto e pagamenti; periodo in cui non ha funzionato; richiesta di rimborso; risposta
+~ L'app non funzionava, come riavere i soldi? | Mi offrono solo un credito e non il rimborso | Ho disdetto l'abbonamento annuale perché il servizio non andava | Quanto tempo hanno per rimborsarmi un gioco difettoso? | Mi vogliono trattenere una commissione sul rimborso | Il negozio online di app rifiuta il rimborso | Ho pagato un anno di servizio e dopo due mesi non va più | Mi rimborsano su un'altra carta | L'abbonamento al programma non serve a niente e voglio i soldi
+
+@ ar_recuperare_file | consumatori | recuperare foto e file quando finisce un servizio
++ Quando sciogli il contratto puoi riavere gratis i contenuti che hai creato o caricato, in un formato leggibile. {dlgs206:135undevicies di recuperare dal professionista tali contenuti digitali gratuitamente e senza impedimenti, entro un congruo lasso di tempo}
++ Per i dati personali puoi anche chiedere di riceverli o di passarli a un altro servizio. {gdpr:20 in un formato strutturato, di uso comune e leggibile da dispositivo automatico}
+> Fai la richiesta prima che scada il servizio: dopo, molti gestori cancellano tutto.
+? servizio e data di chiusura; file da recuperare; richieste fatte; copie di sicurezza
+~ Il servizio dove tenevo le foto chiude | Ho disdetto lo spazio in rete e non mi ridanno i file | La piattaforma mi ha cancellato i documenti | Come recupero i miei video da un sito che chiude? | Ho cambiato programma e i vecchi dati sono prigionieri | Voglio portare i miei dati su un'altra piattaforma | L'app della salute non mi fa esportare i dati | Il gestore del sito non mi consegna i contenuti | Ho perso l'accesso allo spazio dove salvavo tutto
+
+@ ar_programma_installato_male | consumatori | programma installato o configurato male
++ Se il venditore installa male il programma, il difetto è suo. {dlgs206:135duodecies è stato integrato dal professionista o sotto la sua responsabilità}
++ Vale lo stesso se l'hai installato tu seguendo istruzioni sbagliate o incomplete. {dlgs206:135duodecies l'errata integrazione è dovuta a una carenza delle istruzioni}
+> Conserva le istruzioni ricevute e scrivi subito che cosa non funziona.
+? chi ha fatto l'installazione; istruzioni; errori; costi già pagati
+~ Il tecnico ha installato male il gestionale di casa | Le istruzioni dell'app erano sbagliate e ho perso i dati | Hanno configurato male la mia casa intelligente | Il negozio mi ha installato un programma che blocca il computer | Ho seguito la guida e il software non va | L'allarme collegato al telefono è stato impostato male | Il tecnico del computer ha sbagliato a trasferire i dati | L'installazione da remoto ha rovinato tutto | La stampante non dialoga con il programma venduto insieme | Il venditore dice che ho installato male io
+
+@ ar_app_gratis_dati | consumatori | servizio gratis pagato con i propri dati
++ Le regole sui difetti valgono anche quando non paghi in denaro ma dai i tuoi dati personali. {dlgs206:135octies nel caso in cui il professionista fornisce o si obbliga a fornire un contenuto digitale o un servizio digitale al consumatore}
++ Il consenso ai dati si può ritirare in ogni momento. {gdpr:7 L'interessato ha il diritto di revocare il proprio consenso in qualsiasi momento}
+> Controlla nelle impostazioni a chi vanno i dati e per che cosa vengono usati.
+? app o sito; dati forniti; consensi dati; problema avuto
+~ L'app è gratis ma vuole tutti i miei contatti | Un servizio gratuito ha perso i miei file, ho diritti? | Mi chiedono i dati per scaricare un gioco gratis | Il sito dice o accetti la pubblicità o paghi | Uso un programma gratuito che non funziona più | Voglio togliere il consenso che ho dato a un'app | Ho dato la mia mail per un buono e ora mi scrivono tutti | L'app gratuita raccoglie la mia posizione | Pago con i miei dati, posso lamentarmi? | Un gioco gratis per bambini chiede troppi dati
+
+@ ar_sito_legge_straniera | consumatori | sito o app che dice che vale la legge di un altro Paese
++ Le clausole che ti tolgono i diritti sui servizi digitali sono nulle. {dlgs206:135viciesbis è nullo ogni patto}
++ È nulla anche la clausola che applica la legge di un Paese fuori dall'Europa e ti toglie la protezione, se il contratto è legato all'Italia o a un altro Paese europeo. {dlgs206:135viciesbis prevedendo l'applicabilità al contratto di una legislazione di uno Stato non appartenente all'Unione europea}
++ La causa contro il venditore si fa nel tribunale dove abiti. {dlgs206:66bis la competenza territoriale inderogabile è del giudice del luogo di residenza o di domicilio del consumatore}
+> Prima di una causa prova il reclamo e la conciliazione: per importi piccoli conviene.
+? condizioni del sito; sede del venditore; importo; reclami fatti
+~ Il sito americano dice che devo fargli causa in California | Nelle condizioni dell'app c'è scritto che vale la legge straniera | Ho firmato che rinuncio a ogni rimborso | Il gioco è di una società asiatica, posso fare reclamo? | L'assistenza dice che per loro valgono altre regole | Il contratto online esclude ogni responsabilità | Dove faccio causa a una piattaforma estera? | La clausola dice che il servizio è fornito così com'è | Il venditore digitale sta fuori dall'Europa | Ho accettato senza leggere condizioni assurde
+
+@ ar_telefonia_vincolo | consumatori | contratto del telefono o di internet che vincola troppo a lungo
++ Il vincolo iniziale non può superare ventiquattro mesi. {dlgs259_2003:98septiesdecies non impongano un periodo di impegno superiore a 24 mesi}
++ Almeno un'offerta deve durare al massimo dodici mesi. {dlgs259_2003:98septiesdecies almeno una abbia una durata massima iniziale di 12 mesi}
++ Aggiungere un telefono o un servizio non allunga il contratto, se non lo accetti in modo espresso. {dlgs259_2003:98undevicies non prolunga la durata originaria del contratto}
+> Le rate del telefono o del modem possono continuare a parte: guarda bene che cosa stai pagando.
+? contratto e data; durata; offerte aggiunte dopo; costi chiesti per uscire
+~ Mi hanno vincolato per tre anni con internet | Ho preso un telefono a rate e il contratto è ripartito da capo | Quanto può durare il vincolo della fibra? | L'operatore dice che non posso andarmene prima di trenta mesi | Ho aggiunto una sim e mi hanno allungato il contratto | Vorrei cambiare operatore ma ho ancora il vincolo | Mi hanno fatto firmare quarantotto mesi per il modem | Il contratto del telefono non finisce mai | Mi chiedono le rate rimaste del telefono se cambio | Esiste un'offerta senza vincolo di due anni?
+
+@ ar_telefonia_rinnovo | consumatori | contratto del telefono rinnovato da solo
++ Dopo il rinnovo automatico puoi uscire quando vuoi, con al massimo un mese di preavviso e senza penali. {dlgs259_2003:98septiesdecies in qualsiasi momento con un preavviso di massimo un mese e senza incorrere in alcuna penale}
++ L'operatore deve avvisarti almeno due mesi prima del rinnovo e dirti quali sono le tariffe migliori. {dlgs259_2003:98septiesdecies Con almeno due mesi di anticipo rispetto alla proroga automatica del contratto}
+> Se ti chiedono una penale dopo il rinnovo contestala per iscritto.
+? contratto e scadenza; avvisi ricevuti; disdetta; fatture dopo la disdetta
+~ Il contratto di internet si è rinnovato senza dirmi niente | Mi chiedono una penale e il vincolo era finito | L'operatore non mi ha avvisato che scadeva l'offerta | Quanto preavviso devo dare dopo i due anni? | Ho disdetto dopo il rinnovo e continuano a fatturare | Finita la promozione pago il doppio | Nessuno mi ha detto che c'era una tariffa migliore | Il contratto telefonico è ripartito da solo per due anni | Sono fuori vincolo ma mi trattengono | Costi di disattivazione dopo il rinnovo automatico
+
+@ ar_telefonia_aumento | consumatori | operatore che aumenta la tariffa del telefono o di internet
++ L'operatore deve avvisarti almeno trenta giorni prima di ogni modifica. {dlgs259_2003:98septiesdecies con preavviso non inferiore a trenta giorni}
++ Se non accetti puoi uscire senza penali né costi, entro sessanta giorni dall'avviso. {dlgs259_2003:98septiesdecies può essere esercitato entro sessanta giorni dall'avvenuta comunicazione di modifica delle condizioni contrattuali}
+> Nella disdetta scrivi «modifica delle condizioni contrattuali»: evita che ti addebitino costi di uscita.
+? avviso ricevuto e data; vecchia e nuova tariffa; disdetta; fatture
+~ Il gestore del telefono mi ha aumentato la tariffa di tre euro | Ho ricevuto un messaggio che la mia offerta costa di più | Posso andare via gratis se aumentano il prezzo di internet? | Aumento della bolletta telefonica senza avviso | Mi hanno cambiato piano tariffario da soli | L'offerta era per sempre e adesso costa di più | Ho disdetto dopo l'aumento e mi hanno messo la penale | L'operatore ha tolto i giga che avevo | Il messaggio dell'aumento era scritto in modo confuso | Entro quando posso rifiutare l'aumento del telefono?
+
+@ ar_cambio_operatore | consumatori | passaggio a un altro operatore e numero di telefono
++ Hai sempre diritto di tenere il tuo numero. {dlgs259_2003:98duodevicies abbiano il diritto di conservare i propri numeri}
++ Durante il passaggio il servizio non può fermarsi per più di un giorno lavorativo. {dlgs259_2003:98duodevicies non può superare un giorno lavorativo}
++ Puoi riprendere il numero anche per un mese dopo aver chiuso il contratto. {dlgs259_2003:98duodevicies per almeno un mese dalla data della risoluzione}
++ Il trasferimento del numero non si paga. {dlgs259_2003:98duodevicies non siano applicati oneri diretti agli utenti finali}
+> Non disdire tu la vecchia linea prima del passaggio: rischi di perdere il numero.
+? date della richiesta; operatori; giorni senza linea; numero
+~ Ho cambiato gestore e sono rimasto senza linea dieci giorni | Nel passaggio ho perso il mio vecchio numero | Il vecchio operatore non lascia andare il numero | Quanto ci mettono a trasferire la linea? | Il numero di casa non funziona dopo il cambio | Il codice di migrazione è sbagliato | Cambio operatore bloccato da un mese | Ho disdetto e voglio ancora usare il mio numero | Mi fanno pagare per tenere il numero | Il negozio è rimasto senza telefono durante il passaggio
+
+@ ar_pacchetto_telefono_tv | consumatori | pacchetto con internet, telefono, televisione e apparecchi
++ Se un servizio del pacchetto non funziona e puoi scioglierlo, puoi sciogliere tutto il pacchetto. {dlgs259_2003:98undevicies ha il diritto di risolvere il contratto in relazione a tutti gli elementi del pacchetto}
++ Le regole su durata e uscita valgono per tutto il pacchetto. {dlgs259_2003:98undevicies a tutti gli elementi del pacchetto}
+> Restituisci gli apparecchi in comodato e fatti dare la ricevuta.
+? contratto; servizi compresi; quale non funziona; apparecchi ricevuti
+~ Ho internet e tv insieme e la televisione non si vede | Se disdico la linea perdo anche i canali? | Il pacchetto comprende un servizio che non uso | Internet non va ma pago lo stesso il calcio | Vogliono i soldi del decoder che ho restituito | Posso togliere solo la tv dal contratto? | Un'offerta unica con luce, telefono e internet | Il modem del pacchetto è rotto e non lo cambiano | Mi hanno attivato un pacchetto che non volevo | Disdico tutto se la fibra non arriva?
+
+@ ar_telefonia_prestazioni | consumatori | servizio telefonico molto peggiore di quello promesso
++ Se il servizio telefonico è spesso molto diverso da quello del contratto puoi scioglierlo senza costi. {dlgs259_2003:98septiesdecies il consumatore ha il diritto di risolvere il contratto senza incorrere in alcun costo}
++ Restano anche gli indennizzi per i disservizi. {dlgs259_2003:98septiesdecies fatto salvo il diritto agli indennizzi previsti dal contratto o dalla regolamentazione di settore}
+> Per la velocità di internet fai più misurazioni con il programma ufficiale dell'Autorità per le comunicazioni: valgono come prova.
+> Prima della causa serve la conciliazione.
+? contratto; prove dei disservizi; segnalazioni con data; misure di velocità
+~ La fibra va lentissima rispetto a quello che pago | In casa il cellulare non prende mai | La linea cade ogni sera | Mi avevano promesso una velocità che non c'è | Il telefono fisso gracchia da mesi | Ho fatto le prove e internet va a un decimo | Lavoro da casa e la connessione salta di continuo | L'operatore dice che la copertura è buona ma non è vero | Posso andarmene se il servizio è pessimo? | Le chiamate si interrompono sempre
+
+@ ar_chiudere_telefono_costi | consumatori | costi chiesti per chiudere il telefono o internet
++ Se hai diritto di uscire prima, non devi pagare niente oltre agli apparecchi che scegli di tenere. {dlgs259_2003:98septiesdecies non è dovuto alcun corrispettivo, a qualsiasi titolo, a eccezione di quanto previsto per le apparecchiature terminali abbinate al contratto}
++ Le spese di chiusura devono comunque corrispondere a costi reali dell'operatore. {dl7_2007:1 spese non giustificate da costi dell'operatore}
+> Chiedi il dettaglio di ogni voce e paga solo la parte che non contesti.
+? fattura finale; contratto; data della disdetta; apparecchi restituiti o tenuti
+~ Mi chiedono duecento euro per chiudere internet | L'ultima fattura del telefono è altissima | Costi di disattivazione che nessuno mi aveva detto | Ho restituito il modem e me lo fanno pagare | Devo ridare gli sconti ricevuti se disdico? | Penale per chiusura anticipata della fibra | L'operatore mi ha mandato il recupero crediti per la disdetta | Quanto possono chiedermi per cambiare gestore telefonico? | Mi addebitano le rate del modem dopo la chiusura | È legale il contributo di disattivazione?

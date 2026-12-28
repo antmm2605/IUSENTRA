@@ -133,6 +133,8 @@ class _Repository:
 
 @pytest.fixture()
 def ambiente(monkeypatch, tmp_path):
+    # Prima dei sostituti: un modulo letto per la prima volta qui dentro terrebbe l'archivio finto anche per i test dopo.
+    from web.blueprints import template_atti  # noqa: F401
     from web.services import bozze_passi_runtime as runtime
 
     repository = _Repository(tmp_path)

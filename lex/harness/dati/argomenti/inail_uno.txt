@@ -1,0 +1,113 @@
+# Infortuni e malattie professionali: d.P.R. 1124/1965
+
+@ ar_inail_quanto_paga | lavoro | quanto si prende mentre si è fermi per infortunio
++ Dal quarto giorno l'INAIL paga il 60 per cento della paga, e il 75 per cento dal novantunesimo. {dpr1124:68 A decorrere dal quarto giorno successivo a quello in cui è avvenuto l'infortunio} {dpr1124:68 nella misura del sessanta per cento della retribuzione giornaliera} {dpr1124:68 al settantacinque per cento della retribuzione}
++ Il giorno dell'infortunio lo paga per intero il datore, poi il 60 per cento per i primi tre giorni. {dpr1124:73 l'intera retribuzione per la giornata nella quale è avvenuto l'infortunio e il sessanta per cento della retribuzione stessa}
+> Molti contratti di lavoro obbligano il datore ad aggiungere la differenza fino al cento per cento: controlla il tuo.
+? contratto collettivo; giorni di assenza; busta paga
+~ Sono in infortunio e in busta paga ho preso meno | Chi mi paga i primi tre giorni dopo l'infortunio? | L'INAIL quanto paga al giorno? | Sono a casa da quattro mesi per una frattura sul lavoro | Il datore dice che deve pagare tutto l'INAIL | Dopo novanta giorni di infortunio la paga cambia? | Non ho ancora ricevuto i soldi dell'infortunio | Il giorno che mi sono fatto male me lo hanno segnato come ferie | Prendo lo stipendio intero durante l'infortunio? | L'infortunio conta nel periodo di comporto?
+
+@ ar_infortunio_non_denunciato_datore | lavoro | datore che non denuncia l'infortunio
++ Deve denunciarlo entro due giorni da quando lo sa, se la guarigione richiede più di tre giorni. {dpr1124:53 La denuncia dell'infortunio deve essere fatta entro due giorni} {dpr1124:53 prognosticati non guaribili entro tre giorni}
++ In caso di morte o pericolo di morte, entro ventiquattro ore. {dpr1124:53 entro ventiquattro ore dall'infortunio}
+> Se non lo fa, porta tu all'INAIL il certificato del pronto soccorso e scrivi come è andata, con i testimoni. Non accettare di dire che ti sei fatto male a casa.
+? certificato del pronto soccorso; testimoni; messaggi del datore
+~ Il capo mi ha chiesto di dire che sono caduto a casa | L'azienda non vuole denunciare il mio infortunio | Mi hanno messo in malattia invece che in infortunio | Il datore dice che non era presente quando mi sono fatto male | Posso denunciare io l'infortunio all'INAIL? | Quanti giorni ha il datore per la denuncia di infortunio? | Mi promettono soldi in nero se non denuncio l'incidente | Sono passati dieci giorni e l'INAIL non sa niente | Al pronto soccorso ho detto una bugia per paura del capo | La cooperativa si rifiuta di fare la denuncia INAIL
+
+@ ar_detto_tardi_infortunio | lavoro | infortunio detto in ritardo al datore
++ Devi avvisare subito il datore, anche se sembra una cosa da poco. {dpr1124:52 di qualsiasi infortunio che gli accada, anche se di lieve entità}
++ Se tardi e lui non lo sapeva, perdi l'indennità dei giorni prima. {dpr1124:52 non è corrisposta l'indennità per i giorni antecedenti a quello in cui il datore di lavoro ha avuto notizia dell'infortunio}
+> Non perdi tutto: vai comunque dal medico e fai scrivere giorno, ora e luogo. Trova chi ti ha visto.
+? giorno dell'infortunio; giorno dell'avviso; testimoni
+~ Mi sono fatto male venerdì e l'ho detto lunedì | Pensavo fosse una botta e invece è rotto | Ho avvisato il capo dopo una settimana | Il ginocchio si è gonfiato due giorni dopo la caduta al lavoro | L'INAIL rifiuta perché ho detto tardi dell'infortunio | Ho continuato a lavorare con la mano rotta | Basta un messaggio per avvisare dell'infortunio? | Il collega mi ha visto cadere ma non ho avvisato nessuno | Sono andato dal medico tre giorni dopo l'incidente in magazzino | La schiena mi fa male da quando ho alzato quel sacco
+
+@ ar_inail_rifiuta | lavoro | INAIL che non riconosce l'infortunio o chiude troppo presto
++ Hai sessanta giorni per scrivere perché non sei d'accordo, con un certificato medico. {dpr1124:104 entro sessanta giorni dal ricevimento della comunicazione fattagli} {dpr1124:104 allegando in ogni caso alla domanda un certificato medico}
++ Se in altri sessanta giorni non rispondono, o rispondono no, si va dal giudice. {dpr1124:104 l'infortunato può convenire in giudizio l'Istituto assicuratore}
+> Fatti seguire da un patronato e da un medico legale. Se stai ancora male, chiedi al medico un certificato di continuazione prima della chiusura.
+? lettera e data; certificati; attività di lavoro al momento del fatto
+~ L'INAIL dice che non è infortunio ma malattia | Mi hanno chiuso l'infortunio e non cammino ancora | L'INAIL non riconosce il mal di schiena da lavoro | Mi hanno rimandato al lavoro con la spalla bloccata | Come faccio opposizione all'INAIL? | L'infarto in cantiere non è stato riconosciuto | L'INAIL non risponde da tre mesi | La lettera dice che manca il nesso con il lavoro | Mi hanno negato l'infortunio perché ero in pausa caffè | Il patronato ha sbagliato la data del ricorso INAIL
+
+@ ar_inail_troppo_tempo | lavoro | quanto tempo c'è per chiedere all'INAIL
++ Il diritto si perde dopo tre anni dall'infortunio o da quando la malattia si manifesta. {dpr1124:112 si prescrive nel termine di tre anni dal giorno dell'infortunio}
++ Il tempo si ferma mentre l'INAIL esamina la domanda. {dpr1124:111 rimane sospesa durante la liquidazione in via amministrativa dell'indennità}
+> Per una malattia i tre anni partono di regola da quando hai saputo che dipende dal lavoro. Manda una lettera prima che scada il termine.
+? data dell'infortunio o della diagnosi; domande già fatte; risposte
+~ Mi sono fatto male quattro anni fa, posso ancora chiedere? | Quando si prescrive l'infortunio sul lavoro? | Ho scoperto adesso che il tumore viene dalla fabbrica | Sono in pensione da dieci anni e ho perso l'udito per il lavoro | L'INAIL dice che è tutto prescritto | Ho fatto la domanda due anni fa e poi più niente | Mio padre è morto per l'amianto cinque anni fa | La prescrizione parte dalla diagnosi o dal lavoro? | Il giudizio è ancora possibile dopo tre anni dall'incidente? | Ho perso tempo dietro al patronato e ora è tardi
+
+@ ar_rendita_inail_rivista | lavoro | rendita INAIL che cambia o viene tolta
++ La rendita può salire o scendere se cambia la salute. {dpr1124:83 in caso di diminuzione o di aumento dell'attitudine al lavoro}
++ Se peggiori fai domanda con un certificato medico. {dpr1124:83 purché, quando si tratti di peggioramento, questo sia derivato dall'infortunio}
++ Nei primi quattro anni si può rivedere ogni anno, dopo solo due volte, ogni tre anni. {dpr1124:83 la revisione può essere richiesta o disposta solo due volte}
+> Alla visita di controllo bisogna andare, altrimenti sospendono la rendita. Dopo dieci anni dall'infortunio di regola non cambia più.
+? data della rendita; ultime visite; peggioramento
+~ L'INAIL mi ha tolto la rendita dopo la visita | La gamba è peggiorata, posso avere una rendita più alta? | Mi richiamano a visita dopo cinque anni | Non mi sono presentato alla visita INAIL e hanno sospeso i soldi | Mi hanno abbassato la percentuale | Da quando la rendita diventa definitiva? | Ero al cinque per cento e adesso sto molto peggio | La rendita mi è stata ridotta senza spiegazioni | Ogni quanto l'INAIL può controllarmi? | Dopo dodici anni il dito si è bloccato del tutto
+
+@ ar_morto_sul_lavoro_famiglia | lavoro | soldi alla famiglia di chi muore sul lavoro
++ Al coniuge spetta metà della retribuzione, a ogni figlio il venti per cento. {dpr1124:85 il cinquanta per cento al coniuge superstite} {dpr1124:85 il venti per cento a ciascun figlio}
++ Per i figli dura fino a 18 anni, 21 o 26 se studiano. {dpr1124:85 fino al raggiungimento del diciottesimo anno di età} {dpr1124:85 non oltre il ventiseiesimo anno di età, se studenti universitari}
++ Senza coniuge né figli possono averla genitori o fratelli a carico. {dpr1124:85 il venti per cento a ciascuno degli ascendenti e dei genitori adottanti se viventi a carico del defunto}
+> Vale anche per chi è unito civilmente. C'è anche un assegno per il funerale. Il risarcimento dal datore si chiede a parte.
+? chi resta in famiglia; età dei figli; denuncia dell'infortunio
+~ Quanto prende la vedova di un operaio morto sul lavoro? | Mio figlio è morto in fabbrica e viveva con noi | Convivevamo senza essere sposati ed è morto sul lavoro | La rendita ai figli finisce a diciotto anni? | Se mi risposo perdo la rendita INAIL di mio marito? | Ci danno qualcosa per il funerale? | È morto anni dopo per una malattia presa in miniera | Mio genero è rimasto schiacciato dal muletto e lascia due gemelli | Mio fratello scapolo è morto sul ponteggio, spetta qualcosa a mamma? | Sono vedova di un camionista morto mentre scaricava
+
+@ ar_risarcimento_oltre_inail | lavoro | risarcimento dal datore oltre ai soldi dell'INAIL
++ Se il datore ha colpa paga la parte di danno che l'INAIL non copre. {dpr1124:10 questo è dovuto solo per la parte che eccede le indennità liquidate}
++ L'INAIL può poi chiedere a lui i soldi che ha pagato. {dpr1124:11 salvo il diritto di regresso per le somme pagate a titolo d'indennità}
+> L'INAIL non paga tutto: restano fuori parte del danno alla salute e la sofferenza. Raccogli foto, macchine senza protezioni, corsi mai fatti.
+? causa dell'infortunio; protezioni mancanti; percentuale INAIL
+~ La macchina era senza protezione e ho perso un dito | L'INAIL ha pagato, posso chiedere altro all'azienda? | Il ponteggio non era a norma e sono caduto | L'INAIL vuole dal mio datore i soldi che mi ha dato | Sono il titolare e l'INAIL mi chiede ottantamila euro | Mi hanno fatto lavorare senza corso di sicurezza | Che cos'è il danno differenziale? | La colpa era di un collega distratto | L'assicurazione dell'azienda copre quello che chiede l'INAIL?
+
+@ ar_accordo_privato_infortunio | lavoro | accordo in privato dopo un infortunio
++ Un patto per non pagare o pagare meno di quanto spetta non vale. {dpr1124:114 nullo qualsiasi patto inteso ad eludere il pagamento delle indennità}
++ Anche un accordo sull'indennità serve approvato dal Tribunale. {dpr1124:114 non sono valide senza l'omologazione del Tribunale}
+> Non firmare fogli in ospedale o in ufficio. Se hai già firmato, fallo vedere a un avvocato entro sei mesi.
+? foglio firmato e data; somma ricevuta; denuncia INAIL
+~ Mi hanno dato mille euro per non denunciare l'infortunio | Ho firmato che non pretendo altro dopo l'incidente | Il capo vuole un accordo tra noi per il dito rotto | L'assicurazione dell'azienda mi fa firmare una quietanza | Mi pagano le cure in nero se sto zitto | Posso annullare un accordo firmato in ospedale? | Il titolare mi ha dato un assegno e una lettera da firmare | Mi hanno detto che denunciare all'INAIL mi conviene meno | Ho accettato una somma e adesso sto peggio | Il padrone della ditta mi paga lo stipendio senza INAIL
+
+@ ar_cure_protesi_inail | lavoro | cure e protesi pagate dall'INAIL
++ L'INAIL deve dare le cure necessarie, anche dopo la guarigione se servono a tornare a lavorare. {dpr1124:86 le cure mediche e chirurgiche necessarie per tutta la durata dell'inabilità temporanea ed anche dopo la guarigione clinica}
++ Dà protesi e apparecchi e li rinnova. {dpr1124:90 è tenuto a provvedere alla prima fornitura degli apparecchi di protesi}
+> Chiedi prima l'autorizzazione: le spese fatte da solo vengono rimborsate solo in certi casi. Conserva ricette e fatture.
+? cura o apparecchio; prescrizione; fatture
+~ Ho perso una mano sul lavoro, chi paga la protesi? | L'INAIL non mi rimborsa la fisioterapia | La protesi è vecchia e me ne serve una nuova | Mi serve una carrozzina dopo l'infortunio | Le medicine per il dolore le paga l'INAIL? | Voglio operarmi in una clinica privata dopo l'infortunio | L'INAIL adatta la casa a chi è in carrozzina? | Mi hanno rubato la protesi | Il tutore si è rotto e non lo cambiano | Gli occhiali rotti nell'incidente di lavoro li rimborsano?
+
+@ ar_rifiutare_cure_inail | lavoro | rifiutare un'operazione voluta dall'INAIL
++ Non si può rifiutare una cura necessaria senza un motivo serio. {dpr1124:87 non può, senza giustificato motivo, rifiutare di sottoporsi alle cure mediche e chirurgiche}
++ Se c'è contrasto decidono tre medici, uno scelto da te. {dpr1124:87 di un collegio arbitrale composto di un medico designato dall'istituto assicuratore, di un medico designato dall'infortunato}
+> Nessuno può operarti con la forza, ma un rifiuto senza motivo può ridurre i soldi. Fatti scrivere da uno specialista i rischi dell'operazione.
+? cura proposta; motivo del rifiuto; parere di un altro medico
+~ L'INAIL vuole che mi operi alla schiena ma ho paura | Se non faccio la fisioterapia mi tolgono la rendita? | Posso scegliere io il chirurgo dopo l'infortunio? | Ho rifiutato l'intervento e l'INAIL ha ridotto i pagamenti | Un altro medico mi sconsiglia l'operazione dell'INAIL | Sono testimone di Geova e l'operazione richiede sangue, l'INAIL insiste | Mi obbligano al ricovero dopo l'infortunio | Chi decide se la cura INAIL è necessaria? | Ho interrotto le cure perché lontane da casa | La visita dell'INAIL è a cento chilometri
+
+@ ar_finto_infortunio | lavoro | infortunio inventato o aggravato apposta
++ Chi finge un infortunio o lo peggiora apposta perde tutto. {dpr1124:65 L'assicurato, il quale abbia simulato un infortunio o abbia dolosamente aggravato le conseguenze di esso, perde il diritto ad ogni prestazione}
+> È anche un reato di truffa e porta di solito al licenziamento. Se ti accusano ingiustamente raccogli certificati, chiamate ai soccorsi e testimoni.
+? accusa ricevuta; certificati; testimoni
+~ Mi accusano di aver finto l'incidente al lavoro | Un mio operaio ha inventato l'infortunio | L'INAIL dice che ho aggravato la ferita apposta | Il dipendente in infortunio lavora da un altro | Mi hanno filmato mentre portavo la spesa durante l'infortunio | Si è fatto male giocando a calcio e dice che è successo qui | Rischio il penale per un falso infortunio? | Ho detto che era successo in ditta ma era in casa | L'investigatore mi ha seguito durante l'infortunio | Il collega si toglie i punti per restare a casa
+
+@ ar_assistenza_continua_inail | lavoro | aiuto economico a chi ha bisogno di assistenza dopo un infortunio
++ Chi ha lesioni gravissime e ha bisogno di qualcuno ogni giorno prende un assegno in più. {dpr1124:76 nei quali sia indispensabile un'assistenza personale continuativa, la rendita è integrata da un assegno mensile}
++ Vale anche se ad assisterlo è un familiare. {dpr1124:76 anche nel caso in cui l'assistenza personale sia effettuata da un familiare}
+> Non si somma con l'indennità di accompagnamento: bisogna scegliere quella più alta.
+? lesioni; chi assiste; altri assegni ricevuti
+~ Mio marito è paralizzato dopo l'incidente in cantiere | Ho lasciato il lavoro per assistere mio figlio infortunato | L'INAIL paga la badante? | Posso avere accompagnamento e assegno INAIL insieme? | È cieco dopo l'esplosione in fabbrica e non può stare solo | Mi spetta qualcosa se assisto io mio padre invalido del lavoro? | Hanno negato l'assegno per l'assistenza dopo l'infortunio | È in coma dopo una caduta dal tetto in servizio | L'assegno si perde se va in istituto? | Ha perso tutte e due le gambe lavorando
+
+@ ar_secondo_infortunio | lavoro | nuovo infortunio di chi ha già una rendita
++ Le conseguenze si sommano in un'unica rendita. {dpr1124:80 si procede alla costituzione di un'unica rendita in base al grado di riduzione complessiva dell'attitudine al lavoro}
+> Dichiara i vecchi infortuni alla visita. Una lesione piccola può farti superare la soglia per la rendita se sommata alle altre.
+? vecchie percentuali; nuovo infortunio; rendita in corso
+~ Avevo già il dieci per cento e mi sono rifatto male | Due infortuni diversi si sommano? | Prendo una rendita INAIL per l'occhio e ora mi sono rotto il braccio | L'INAIL non ha contato il vecchio infortunio | Ho avuto tre incidenti piccoli in fabbrica | Alla visita non hanno chiesto del dito perso anni fa | Con il secondo infortunio la rendita aumenta? | Ero invalido civile prima di farmi male al lavoro | Ho una malattia professionale e adesso anche un infortunio | Mi hanno dato due percentuali separate
+
+@ ar_artigiano_socio_infortunio | lavoro | infortunio di un artigiano, un socio o un familiare che aiuta
++ Sono assicurati anche artigiani, soci che lavorano e familiari che aiutano. {dpr1124:4 gli artigiani, che prestano abitualmente opera manuale nelle rispettive imprese} {dpr1124:4 i soci delle cooperative e di ogni altro tipo di società} {dpr1124:4 il coniuge, i figli}
++ Anche studenti e insegnanti durante laboratori ed esercitazioni. {dpr1124:4 gli insegnanti e gli alunni delle scuole o istituti di istruzione di qualsiasi ordine e grado}
+> L'artigiano deve denunciare da sé. Se i premi non sono pagati, i soldi possono arrivare solo dopo aver pagato.
+? posizione INAIL; tipo di attività; premi pagati
+~ Sono un idraulico in proprio e sono caduto da una scala | Mio figlio mi aiuta in officina e si è fatto male | Socio lavoratore di una srl infortunato | Il barista autonomo ha diritto all'INAIL? | Mia moglie dà una mano nel negozio e si è bruciata | Non ho pagato i premi INAIL e mi sono infortunato | Lo studente si è ferito nel laboratorio della scuola | Sono in tirocinio e mi sono tagliato | Il volontario è coperto dall'INAIL? | Un detenuto che lavora in carcere si è fatto male
+
+@ ar_ernia_dal_lavoro | lavoro | ernia venuta sul lavoro
++ Per l'ernia alla pancia l'INAIL paga operazione, cure e giorni a casa. {dpr1124:91 è tenuto solo alle prestazioni mediche e chirurgiche e al pagamento dell'indennità per l'inabilità temporanea}
++ Se non si può operare spetta una rendita. {dpr1124:91 Nel caso in cui si tratti di ernia non operabile è dovuta la rendita di inabilità}
+> L'ernia alla schiena segue altre regole: si guarda se dipende da anni di pesi, cioè come malattia professionale.
+? tipo di ernia; sforzo e giorno; certificato
+~ Mi è uscita l'ernia sollevando un motore | L'ernia inguinale è infortunio sul lavoro? | Ho alzato una lavatrice e ho sentito uno strappo alla pancia | Il medico dice che l'ernia non si può operare | L'INAIL non riconosce l'ernia al disco | Faccio il traslocatore e ho due ernie | Ernia dopo anni a scaricare casse, è malattia professionale? | Mi operano di ernia, chi mi paga i giorni? | L'ernia è tornata dopo l'intervento pagato dall'INAIL | Lavoro in magazzino e ho l'ernia lombare

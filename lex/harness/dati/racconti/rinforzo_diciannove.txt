@@ -28,7 +28,7 @@ ar_acqua_strada: Il suo tetto butta l'acqua sul mio muro | Quando diluvia la str
 ar_costruzione_su_confine: Sta tirando su una stanza a un metro dalla mia finestra | Il garage nuovo è quasi appoggiato alla mia casa | Il vicino costruisce e credo sia troppo vicino | Hanno alzato una tettoia attaccata al mio muro
 ar_recinto_animali: Il gallo canta alle quattro e non dormo | Accanto tengono quindici galline e puzzano | Due cani abbaiano tutto il giorno quando il padrone esce
 ar_chiave_portone: Hanno cambiato il lucchetto della cantina comune | Non mi danno il telecomando del garage | Il terrazzo di tutti è chiuso e la chiave ce l'ha uno | Mi serve la chiave del locale contatori e me la negano
-ar_fibra_condominio: Vorrei mettere i pannelli sul tetto comune | Compro un'auto elettrica, posso ricaricarla nel box? | Il palazzo non fa entrare i tecnici di internet | Voglio i pannelli sul balcone, chiedo il permesso?
+ar_fibra_condominio: Vorrei mettere i pannelli sul tetto comune | Il palazzo non fa entrare i tecnici di internet | Voglio i pannelli sul balcone, chiedo il permesso?
 ar_locazione_box: Affitto un garage e non mi pagano | Il posto auto preso in affitto è occupato da un altro | Quanto preavviso per lasciare il box? | Nel garage che affitto ci entra l'acqua
 ar_abitazione_disabitata: La villa accanto è vuota e piena di topi | Nel terreno a fianco l'erba è alta due metri | La casa abbandonata è un pericolo per i miei bambini | Non si sa chi è il padrone di quella rovina
 ar_successione_affitto: Il contratto è a nome del mio ex e io sono rimasta in casa | Ci separiamo e l'affitto lo pagava lui | Convivevamo e lui se n'è andato, posso tenere la casa in affitto? | Il giudice mi ha lasciato la casa che prendevamo in affitto
@@ -127,7 +127,7 @@ ar_regali_fisco: Mio padre mi fa un bonifico di trentamila euro, che succede? | 
 ar_redditometro: Ho comprato una barca e mi hanno mandato un questionario | Dicono che spendo più di quello che guadagno | La macchina me l'ha pagata mio suocero e il fisco non ci crede | Mi convocano per il mio tenore di vita
 ar_soldi_estero: Ho un conto in Svizzera dimenticato | Possiedo una casa a Parigi, la devo dichiarare? | Lavoravo in Germania e lì ho dei risparmi | Che rischio se non ho detto del conto all'estero?
 ar_lavoro_estero_tasse: Lavoro sei mesi in Olanda, dove pago le tasse? | Sono residente in Italia e assunto da una ditta svizzera | Mi trasferisco a Dubai, il fisco italiano mi cerca ancora? | Faccio il frontaliere
-ar_detrazione_figli: Mio figlio lavora d'estate, è ancora a mio carico? | Io e la mia ex, chi scarica i bambini? | Mia moglie non ha reddito, che sconto ho?
+ar_familiare_a_carico: Mio figlio lavora d'estate, è ancora a mio carico? | Io e la mia ex, chi scarica i bambini? | Mia moglie non ha reddito, che sconto ho?
 ar_eredi_debiti_fisco: Arrivano le multe di mio padre morto | Le tasse di mamma le dobbiamo pagare noi figli? | Il fisco scrive a un defunto | Il nonno aveva delle cartelle e ora le chiedono a noi
 ar_ditta_individuale_debiti: Ho una bottega e se va male perdo la casa? | La mia impresa è solo mia e ho debiti con i fornitori | Possono pignorare i miei beni per i debiti del negozio? | Chiudo la ditta, i debiti restano?
 ar_morte_socio: È morto il mio socio e la moglie vuole entrare | Eravamo in due nella snc e lui non c'è più | I figli del socio defunto chiedono la quota | Che succede alla nostra srl se muore uno di noi?

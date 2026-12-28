@@ -1,0 +1,162 @@
+# Lavori in casa e permessi: d.P.R. 380/2001, l. 448/1998 (case in convenzione)
+
+@ ar_lavori_interni_cila | edilizia | spostare muri interni o rifare gli impianti di casa
++ Per i lavori interni che non toccano la struttura basta una comunicazione al Comune firmata da un tecnico, prima di iniziare. {dpr380:6bis l'elaborato progettuale e la comunicazione di inizio dei lavori asseverata da un tecnico abilitato} {dpr380:6bis che non vi è interessamento delle parti strutturali dell'edificio}
++ Se non la mandi c'è una sanzione di 1.000 euro, ridotta di due terzi se la mandi da solo a lavori in corso. {dpr380:6bis comporta la sanzione pecuniaria pari a 1.000 euro} {dpr380:6bis è ridotta di due terzi se la comunicazione è effettuata spontaneamente quando l'intervento è in corso di esecuzione}
++ Se tocchi le parti che reggono la casa serve la SCIA. {dpr380:22 qualora riguardino le parti strutturali dell'edificio}
+> Alla fine aggiorna la piantina al catasto. In condominio avvisa anche l'amministratore.
+? lavori da fare; se si toccano muri portanti; se sono già iniziati
+~ Voglio buttare giù un tramezzo fra cucina e soggiorno | Devo rifare il bagno e spostare la doccia, serve un permesso? | Ho spostato una porta senza dire niente al Comune | Che cos'è la CILA? | Mi hanno chiesto mille euro per una comunicazione non fatta | Voglio ricavare una cabina armadio | Il muratore dice che per i lavori interni non serve nulla | Ho già iniziato i lavori e manca la comunicazione | Voglio aprire un arco nel muro del corridoio | Mi serve un geometra per rifare le stanze?
+
+@ ar_soppalco | edilizia | costruire un soppalco in casa
++ Se il soppalco si appoggia alla struttura della casa serve almeno la SCIA. {dpr380:22 qualora riguardino le parti strutturali dell'edificio}
++ Se crea nuovo volume o cambia la casa in modo importante serve il permesso di costruire. {dpr380:10 modifiche della volumetria complessiva degli edifici}
+> Un ripiano basso, solo per mettere scatole, di solito non è un problema. Una stanza in più con letto e scala sì: serve il titolo e contano altezza minima e regole del Comune. Fatti fare prima una verifica da un tecnico.
+? altezza sopra e sotto; uso; se è già costruito
+~ Posso fare un soppalco per dormirci sopra? | Ho un soppalco in legno fatto dal vecchio proprietario | Il Comune mi ha ordinato di togliere il soppalco | Voglio sfruttare i soffitti alti con un piano in più | Il soppalco del negozio serve solo da deposito | Sto comprando una casa con un soppalco non dichiarato | Che permesso ci vuole per una zona letto rialzata? | Il soppalco non risulta nella piantina | Affitto un loft con la camera sopraelevata non in regola | L'inquilino ha montato un soppalco senza chiedermi niente
+
+@ ar_dividere_unire_appartamenti | edilizia | dividere un appartamento in due o unirne due
++ Dividere o unire appartamenti con dei lavori è manutenzione straordinaria, se il volume e l'uso restano uguali. {dpr380:3 frazionamento o accorpamento delle unità immobiliari con esecuzione di opere} {dpr380:3 purché non sia modificata la volumetria complessiva degli edifici e si mantenga l'originaria destinazione}
++ Se si toccano le parti strutturali serve la SCIA. {dpr380:22 qualora riguardino le parti strutturali dell'edificio}
+> Ogni nuova casa deve rispettare le misure minime e avere bagno e impianti suoi. Poi vanno aggiornati catasto e tabelle millesimali se cambia molto il valore. Leggi prima il regolamento di condominio.
+? metratura; numero di bagni; piano e condominio
+~ Voglio ricavare due monolocali dal mio appartamento | Ho comprato la casa accanto e vorrei unirle | Mio figlio si sposa e divido la casa in due | Posso aprire una porta fra due appartamenti miei? | Il condominio non vuole che faccia due case da una | Quanto costa in Comune il frazionamento? | Per dividere la villa in due serve il permesso? | Ho unito due case ma al catasto sono ancora separate | Dopo la divisione devo pagare due quote di condominio? | Voglio fare un appartamento per la badante dentro casa mia
+
+@ ar_lavori_senza_permesso_liberi | edilizia | lavori in casa che non hanno bisogno di permessi
++ Riparare, rinnovare e sostituire le finiture è manutenzione ordinaria: si fa senza chiedere niente. {dpr380:3 opere di riparazione, rinnovamento e sostituzione delle finiture degli edifici} {dpr380:6 gli interventi di manutenzione ordinaria}
++ Valgono sempre le regole del Comune, della sicurezza e dei beni vincolati. {dpr380:6 delle norme antisismiche, di sicurezza, antincendio, igienicosanitarie}
+> Rientrano di solito pittura, pavimenti, piastrelle, sanitari e infissi uguali ai vecchi. Per la facciata in condominio decide l'assemblea. In zona con vincolo chiedi prima.
+? lavoro; se la casa è vincolata; se tocca l'esterno
+~ Devo chiedere il permesso per imbiancare la facciata? | Cambio le finestre, avviso il Comune? | Voglio rifare i pavimenti di casa | Posso sostituire le piastrelle del bagno da solo? | Per cambiare la caldaia ci vuole una pratica? | Il vicino dice che devo avere un'autorizzazione per rifare l'intonaco | Quali lavori si possono fare liberamente? | Riparo il tetto con le stesse tegole | Metto una porta blindata al posto della vecchia | I vigili mi hanno chiesto i permessi per lavori di pittura
+
+@ ar_struttura_temporanea | edilizia | gazebo, tendone o struttura montata per poco tempo
++ Le strutture per un bisogno temporaneo si montano senza permesso, ma vanno tolte appena il bisogno finisce e al massimo entro centottanta giorni. {dpr380:6 destinate ad essere immediatamente rimosse al cessare della temporanea necessità e, comunque, entro un termine non superiore a centottanta giorni}
++ Prima bisogna avvisare il Comune. {dpr380:6 previa comunicazione di avvio dei lavori all'amministrazione comunale}
+> Nei centottanta giorni contano anche montaggio e smontaggio. Se resta tutto l'anno diventa una costruzione senza permesso. Su strada o piazza serve anche il permesso per il suolo pubblico.
+? struttura e misure; per quanto tempo; dove
+~ Voglio montare un tendone per l'estate davanti al ristorante | Il gazebo in giardino può restare anche d'inverno? | Per la festa del paese montiamo un palco | Ho una tensostruttura che dovevo togliere mesi fa | Quanto può restare una struttura provvisoria? | Il Comune dice che il mio gazebo è abusivo | Metto una casetta per i mercatini di Natale | Il bar vicino ha un dehors fisso da due anni | Mi serve un capanno di cantiere per i lavori | Posso coprire il cortile per la stagione estiva?
+
+@ ar_pavimentare_cortile | edilizia | pavimentare il cortile o fare un posto auto
++ Pavimentare spazi esterni, anche per parcheggiare, è libero se resta abbastanza terreno che assorbe l'acqua. {dpr380:6 le opere di pavimentazione e di finitura di spazi esterni, anche per aree di sosta, che siano contenute entro l'indice di permeabilità}
++ Sono liberi anche i giochi per bambini e gli arredi del giardino. {dpr380:6 le aree ludiche senza fini di lucro e gli elementi di arredo delle aree pertinenziali degli edifici}
+> Una tettoia per l'auto è un'altra cosa e può volere un permesso. Per aprire un nuovo passaggio sulla strada serve l'autorizzazione di chi gestisce la strada. Se il cortile è comune decide il condominio.
+? superficie; cortile tuo o comune; se c'è una copertura
+~ Voglio mettere il cemento nel giardino per la macchina | Posso piastrellare il cortile senza permesso? | Faccio un posto auto davanti a casa | Voglio mettere uno scivolo e un'altalena per i bimbi | Per la ghiaia in giardino serve una pratica? | Da quando il vicino ha cementato tutto mi arriva l'acqua | Metto un barbecue in muratura | Quanta terra devo lasciare libera nel cortile? | Vorrei installare una fontana e delle panchine
+
+@ ar_casa_mobile_sul_terreno | edilizia | casetta di legno, roulotte o casa mobile sul proprio terreno
++ Se la usi per viverci, lavorarci o come magazzino è una nuova costruzione, anche se ha le ruote o si smonta. {dpr380:3 l'installazione di manufatti leggeri, anche prefabbricati, e di strutture di qualsiasi genere, quali roulotte, camper, case mobili, imbarcazioni, che siano utilizzati come abitazioni, ambienti di lavoro, oppure come depositi}
++ Fa eccezione solo l'uso davvero temporaneo e i campeggi autorizzati. {dpr380:3 ad eccezione di quelli che siano diretti a soddisfare esigenze meramente temporanee}
++ Per una nuova costruzione serve il permesso di costruire. {dpr380:10 gli interventi di nuova costruzione}
+> Non fidarti di chi vende la casetta dicendo che non serve niente: senza permesso c'è l'ordine di demolizione e il processo penale. Su terreno agricolo le regole sono ancora più strette.
+? uso; dimensioni; tipo di terreno
+~ Ho comprato un terreno agricolo e ci metto una casetta di legno | Vivo in una roulotte sul mio campo | Chi vende prefabbricati dice che senza fondamenta non serve permesso | Posso tenere una casa mobile in giardino per mio figlio? | Il Comune mi ha ordinato di togliere il container | Voglio usare un vecchio camper come ufficio | Ho montato un box in lamiera per gli attrezzi | Una tiny house ha bisogno del permesso? | Il vicino abita in una baracca sul terreno | Metto due bungalow da affittare ai turisti
+
+@ ar_prezzo_massimo_convenzionata | casa | casa in edilizia convenzionata venduta a prezzo libero
++ Nelle case in convenzione il prezzo e l'affitto hanno un massimo: il di più è nullo. {dpr380:18 Ogni pattuizione stipulata in violazione dei prezzi di cessione e dei canoni di locazione è nulla per la parte eccedente}
++ Dopo cinque anni dalla prima vendita il vincolo si può togliere pagando il Comune. {l448_1998:31 possono essere rimossi, dopo che siano trascorsi almeno cinque anni dalla data del primo trasferimento}
++ Può chiederlo anche chi ha già venduto e il Comune deve rispondere entro novanta giorni. {l448_1998:31 anche se non piu' titolari di diritti reali sul bene immobile} {l448_1998:31 Il comune deve rispondere entro novanta giorni dalla data di ricezione dell'istanza}
++ Quando il vincolo viene tolto, la richiesta di riavere la differenza si estingue. {l448_1998:31 si estingue con la rimozione dei vincoli}
+> Prima di comprare o vendere fatti dare dal Comune la convenzione e il conteggio per togliere il vincolo. Se hai pagato di più, chiedi la differenza prima che il vincolo venga tolto.
+? data della convenzione; prezzo pagato; se il vincolo è stato tolto
+~ Ho venduto la casa in edilizia convenzionata e il compratore rivuole i soldi | Il notaio dice che c'è un prezzo massimo di cessione | Come tolgo il vincolo del prezzo dalla mia casa? | Ho comprato in cooperativa e ora voglio vendere | Ho pagato la casa più del prezzo stabilito dal Comune | Il Comune non mi dice quanto pagare per l'affrancazione | Posso affittare a prezzo libero una casa in zona 167? | Ho scoperto dopo il rogito che la casa era in convenzione | Quanto dura il vincolo di una casa popolare comprata? | L'agenzia non mi aveva detto del prezzo imposto
+
+@ ar_riscattare_terreno_comune | casa | comprare dal Comune il terreno sotto la propria casa
++ Il Comune può vendere ai proprietari delle case il terreno dato solo in diritto di superficie. {l448_1998:31 I comuni possono cedere in proprieta' le aree comprese nei piani approvati} {l448_1998:31 gia' concesse in diritto di superficie}
++ Si può fare anche da soli, per la propria quota di millesimi. {l448_1998:31 di accettazione da parte dei singoli proprietari degli alloggi, e loro pertinenze, per la quota}
++ Il prezzo lo calcola il Comune e serve un atto davanti al notaio, da trascrivere. {l448_1998:31 è determinato dal comune, su parere del proprio ufficio tecnico} {l448_1998:31 è stipulata con atto pubblico o con scrittura privata autenticata}
+> Conviene: la casa vale di più e non torna al Comune alla scadenza. Chiedi se si può pagare a rate e se nello stesso atto si toglie anche il vincolo sul prezzo.
+? anno della convenzione; durata del diritto; millesimi
+~ La mia casa è costruita su terreno del Comune | Mi è arrivata la proposta di comprare il terreno del palazzo | Conviene riscattare l'area della cooperativa? | Gli altri condomini non vogliono comprare il terreno, posso farlo da solo? | Il Comune mi chiede ottomila euro per il terreno sotto casa | La banca non dà il mutuo perché la casa è in diritto di superficie | Fra trent'anni il palazzo passa al Comune? | Come trasformo il diritto di superficie in piena proprietà? | Vendo casa ma il terreno non è mio | Il prezzo del riscatto chiesto dal Comune mi sembra troppo alto
+
+@ ar_direttore_lavori_colpa | edilizia | direttore dei lavori e responsabilità per opere fuori regola
++ Rispondono delle opere fuori regola chi ha il permesso, chi ha ordinato i lavori e il costruttore, insieme al direttore dei lavori. {dpr380:29 Il titolare del permesso di costruire, il committente e il costruttore sono responsabili} {dpr380:29 unitamente al direttore dei lavori}
++ Il direttore si salva solo se ha contestato la violazione e avvisato subito il Comune; nei casi gravi deve lasciare l'incarico. {dpr380:29 Il direttore dei lavori non è responsabile qualora abbia contestato agli altri soggetti la violazione} {dpr380:29 deve inoltre rinunziare all'incarico}
+> Se i lavori sono stati fatti male o diversi dal progetto, manda subito una contestazione scritta a impresa e tecnico. I danni si chiedono a entrambi.
+? incarico scritto; che cosa è diverso dal progetto; data di fine lavori
+~ Il direttore dei lavori si è visto in cantiere una volta sola | L'impresa ha costruito più alto del progetto e il geometra taceva | Chi paga la multa se la casa è diversa dal progetto? | Sono architetto e il cliente fa lavori che non ho approvato | Il tecnico ha firmato che era tutto a posto e non è vero | Devo dimettermi da direttore dei lavori? | Il Comune chiede i soldi della demolizione a me che ho solo costruito | Il mio ingegnere ha sbagliato a controllare i lavori | L'impresa dice che la colpa è del direttore dei lavori | Ho comprato da poco e l'abuso lo ha fatto il costruttore
+
+@ ar_tecnico_attesta_falso | edilizia | geometra o architetto che dichiara il falso in una pratica
++ Chi attesta il falso nella domanda di permesso rischia da uno a tre anni di reclusione. {dpr380:20 dichiara o attesta falsamente l'esistenza dei requisiti o dei presupposti di cui al medesimo comma è punito con la reclusione da uno a tre anni}
++ Lo stesso vale per la SCIA. {l241:19 è punito con la reclusione da uno a tre anni}
++ Il Comune avvisa anche l'ordine professionale. {dpr380:29 l'amministrazione ne dà comunicazione al competente ordine professionale per l'irrogazione delle sanzioni disciplinari}
+> Se hai firmato anche tu senza sapere, porta subito all'avvocato messaggi ed email con il tecnico. Al tecnico puoi chiedere i danni.
+? documento firmato; che cosa è falso; chi lo sapeva
+~ Il geometra ha dichiarato lavori mai fatti | L'architetto ha scritto che la casa era in regola e non lo era | Mi accusano di falso per una pratica preparata dal tecnico | Il tecnico ha messo misure inventate nel progetto | Sono geometra e ho sbagliato una dichiarazione nella SCIA | La relazione dice che il muro c'era già, ma l'ho costruito ora | L'ingegnere ha firmato il collaudo senza venire a vedere | Posso denunciare all'albo il mio geometra? | Ho firmato la domanda preparata dal tecnico senza leggerla | Nella pratica del bonus il tecnico ha gonfiato i lavori
+
+@ ar_modifica_importante_progetto | edilizia | costruzione molto diversa dal progetto approvato
++ Sono modifiche essenziali, per esempio, un forte aumento di cubatura, uno spostamento della casa o un uso diverso. {dpr380:32 aumento consistente della cubatura o della superficie di solaio} {dpr380:32 della localizzazione dell'edificio sull'area di pertinenza}
++ Non lo sono quelle sulla distribuzione delle stanze e sui volumi tecnici. {dpr380:32 sui volumi tecnici e sulla distribuzione interna delle singole unità abitative}
++ Per le modifiche essenziali il Comune ordina la demolizione entro novanta giorni, poi la casa può passare al Comune. {dpr380:31 ovvero con variazioni essenziali} {dpr380:31 nel termine di novanta giorni dall'ingiunzione}
+> Le percentuali precise cambiano da regione a regione. Fai misurare la casa da un tecnico e valuta la sanatoria prima che scadano i novanta giorni.
+? misure reali e di progetto; regione; ordine ricevuto
+~ Ho costruito la casa tre metri più in là del progetto | La villa è venuta più grande di quanto approvato | Ho fatto un piano in più rispetto al permesso | Il Comune parla di variazione essenziale | Ho cambiato solo la posizione delle stanze, è grave? | Il garage è diventato una taverna più grande | La casa è girata diversamente dal disegno approvato | Quanto posso discostarmi dal progetto? | Il costruttore ha alzato il tetto di un metro | Ho aumentato la cubatura senza chiedere una variante
+
+@ ar_costruito_su_suolo_pubblico | edilizia | costruzione su un terreno del Comune o dello Stato
++ Il Comune ordina di demolire e rimettere tutto a posto, dopo un solo avviso. {dpr380:35 previa diffida non rinnovabile, ordina al responsabile dell'abuso la demolizione ed il ripristino dello stato dei luoghi}
++ La demolizione la fa il Comune e la paga chi ha costruito. {dpr380:35 La demolizione è eseguita a cura del comune ed a spese del responsabile dell'abuso}
+> Il terreno pubblico destinato a tutti non si diventa proprietari con gli anni. Controlla però le mappe: a volte il confine segnato dal Comune è sbagliato.
+? mappa catastale; da quanto tempo; ordine ricevuto
+~ Il mio muretto è finito sul terreno del Comune | Ho un capanno sulla spiaggia da quarant'anni | Il Comune dice che il mio garage è su suolo pubblico | La casa di mio nonno è costruita sul demanio | Ho fatto una scala che occupa il marciapiede | Lo Stato vuole buttare giù il mio pontile | Coltivo da anni un pezzo di terra del Comune e ci ho messo una baracca | Il chiosco è su terreno demaniale senza concessione
+
+@ ar_permesso_in_deroga | edilizia | permesso di costruire fuori dalle regole del piano (deroga)
++ La deroga vale solo per edifici pubblici o di interesse pubblico e la decide il consiglio comunale. {dpr380:14 è rilasciato esclusivamente per edifici ed impianti pubblici o di interesse pubblico, previa deliberazione del consiglio comunale}
++ Per ristrutturare si può chiedere se il consiglio riconosce un interesse pubblico. {dpr380:14 la richiesta di permesso di costruire in deroga è ammessa previa deliberazione del consiglio comunale che ne attesta l'interesse pubblico}
++ Tocca solo densità, altezza, distanze e uso, mai la sicurezza e l'igiene. {dpr380:14 può riguardare esclusivamente i limiti di densità edilizia, di altezza e di distanza tra i fabbricati}
+> Per una casa privata normale la deroga non si può avere. Se la danno al vicino e ti danneggia, il ricorso al TAR va fatto entro sessanta giorni.
+? edificio e uso; delibera del consiglio; quale regola viene superata
+~ Posso chiedere una deroga per costruire più alto? | Il Comune ha dato una deroga al centro commerciale | Accanto a me fanno una clinica più alta delle altre case | Voglio trasformare un vecchio capannone con una deroga | Il consiglio comunale ha votato una deroga al piano regolatore | La palestra privata ha avuto un permesso speciale | Che cos'è il permesso in deroga? | L'albergo ha superato l'altezza massima con il sì del Comune | Mi dicono che con l'interesse pubblico si può fare tutto | La nuova scuola è troppo vicina alla mia casa
+
+@ ar_sconto_oneri_edilizi | edilizia | sconto o esenzione dal contributo per costruire
++ Non si paga per ampliare fino al 20% una casa di una sola famiglia, né per la casa dell'agricoltore legata al suo lavoro. {dpr380:17 per gli interventi di ristrutturazione e di ampliamento, in misura non superiore al 20%, di edifici unifamiliari} {dpr380:17 in funzione della conduzione del fondo e delle esigenze dell'imprenditore agricolo a titolo principale}
++ Non si paga nemmeno dopo una calamità o per impianti da fonti rinnovabili. {dpr380:17 emanati a seguito di pubbliche calamità} {dpr380:17 relativi alle fonti rinnovabili di energia}
++ Per la prima casa il contributo è più basso, se hai i requisiti. {dpr380:17 Il contributo per la realizzazione della prima abitazione è pari a quanto stabilito per la corrispondente edilizia residenziale pubblica}
+> Se hai già pagato senza doverlo, chiedi il rimborso al Comune per iscritto: hai dieci anni.
+? tipo di lavoro; superficie prima e dopo; somma chiesta
+~ Allargo di poco la mia villetta, devo pagare gli oneri? | Sono coltivatore e costruisco casa nel podere | Il Comune mi chiede il contributo anche per i pannelli solari | Ho pagato gli oneri e non dovevo | C'è uno sconto per la prima casa che costruisco? | Rifaccio la casa crollata per il terremoto | Quanto si risparmia con l'esenzione dagli oneri? | Mio figlio costruisce la sua prima abitazione | Il geometra dice che per ristrutturare non si paga niente | Aggiungo una stanza alla casa singola
+
+@ ar_certificato_urbanistico | edilizia | certificato di destinazione urbanistica del terreno
++ Per vendere, donare o dividere un terreno serve questo certificato, altrimenti l'atto è nullo. {dpr380:30 sono nulli e non possono essere stipulati né trascritti nei pubblici registri immobiliari ove agli atti stessi non sia allegato il certificato di destinazione urbanistica}
++ Il Comune deve darlo entro trenta giorni e vale un anno. {dpr380:30 entro il termine perentorio di trenta giorni dalla presentazione della relativa domanda} {dpr380:30 conserva validità per un anno dalla data di rilascio}
++ Se tarda, basta una dichiarazione di chi vende. {dpr380:30 può essere sostituito da una dichiarazione dell'alienante}
++ Non serve per il giardino di una casa sotto i 5.000 metri quadrati. {dpr380:30 purché la superficie complessiva dell'area di pertinenza medesima sia inferiore a 5.000 metri quadrati}
+> Leggilo prima di comprare: ti dice se sul terreno si può costruire e quanto.
+? comune e particella; data della richiesta; atto da fare
+~ Come faccio a sapere se il terreno è edificabile? | Il notaio mi chiede il certificato di destinazione urbanistica | Il Comune non mi dà il CDU da due mesi | Vendo un campo, che documento serve? | Ho donato un terreno a mia figlia senza certificato | Il certificato è vecchio di un anno e mezzo | Per vendere la casa con giardino serve il CDU? | Ho comprato un terreno e poi era agricolo | Dividiamo fra fratelli i terreni del nonno, quali carte? | Il certificato del Comune era sbagliato
+
+@ ar_piano_nuovo_blocca | edilizia | nuovo piano regolatore che blocca il permesso
++ Se il progetto contrasta con un piano appena adottato, il Comune sospende la decisione. {dpr380:12 In caso di contrasto dell'intervento oggetto della domanda di permesso di costruire con le previsioni di strumenti urbanistici adottati, è sospesa ogni determinazione}
++ Il blocco dura al massimo tre anni dall'adozione, cinque in certi casi. {dpr380:12 non ha efficacia decorsi tre anni dalla data di adozione dello strumento urbanistico, ovvero cinque anni}
+> Durante la pubblicazione puoi mandare osservazioni per far cambiare il piano sul tuo terreno. Se hai già il permesso, verifica con l'avvocato i tempi per iniziare i lavori.
+? data di adozione del piano; data della tua domanda; terreno
+~ Il Comune ha cambiato il piano regolatore e il mio terreno non è più edificabile | La mia domanda è ferma per il nuovo piano urbanistico | Che cosa sono le misure di salvaguardia? | Quanto dura il blocco dei permessi per il piano adottato? | Ho pagato l'IMU da edificabile e ora diventa verde | Con il nuovo piano la mia casa è in zona parco | Come faccio osservazioni al piano regolatore? | Il piano è stato adottato quattro anni fa e mai approvato | Avevo il permesso e il piano nuovo lo vieta | Il mio lotto è diventato area per un parcheggio pubblico
+
+@ ar_bonus_casa_abusiva | fisco | bonus e agevolazioni persi per lavori abusivi
++ Le opere abusive non hanno diritto a sconti fiscali né a contributi pubblici. {dpr380:49 non beneficiano delle agevolazioni fiscali previste dalle norme vigenti, né di contributi o altre provvidenze dello Stato o di enti pubblici}
++ Conta la violazione oltre il due per cento delle misure per ogni casa. {dpr380:49 che eccedano per singola unità immobiliare il due per cento delle misure prescritte}
++ Il Comune avvisa il Fisco, che ha tre anni per chiedere indietro le imposte. {dpr380:49 si prescrive col decorso di tre anni dalla data di ricezione della segnalazione del comune}
+> Prima di usare un bonus fai controllare da un tecnico che la casa sia in regola. Per alcuni bonus ci sono regole speciali, da verificare anno per anno.
+? bonus usato; irregolarità; lettera del Fisco
+~ Ho usato il bonus ristrutturazione su una casa con un abuso | L'Agenzia delle Entrate vuole indietro la detrazione per la veranda | Posso chiedere il bonus se la casa ha una finestra non dichiarata? | Il Comune ha segnalato i miei lavori al Fisco | Ho perso il contributo regionale per una difformità | Per una stanza in più rischio tutto il superbonus? | Dopo la sanatoria posso avere le agevolazioni? | Il permesso è stato annullato e mi chiedono le tasse | Compro casa con agevolazione prima casa ma c'è un abuso | Quanto tempo ha il Fisco per riprendersi il bonus?
+
+@ ar_cemento_armato_non_denunciato | edilizia | lavori in cemento armato senza progetto o senza denuncia
++ Per le strutture in cemento armato o metallo servono il progetto e la direzione di un tecnico. {dpr380:64 in base ad un progetto esecutivo redatto da un tecnico abilitato} {dpr380:64 sotto la direzione di un tecnico abilitato}
++ Prima di iniziare il costruttore deve denunciare i lavori, e alla fine serve il collaudo. {dpr380:65 prima del loro inizio, devono essere denunciate dal costruttore allo sportello unico} {dpr380:67 devono essere sottoposte a collaudo statico}
++ Chi costruisce senza progetto o senza tecnico commette un reato. {dpr380:71 è punito con l'arresto fino a tre mesi o con l'ammenda da 103 a 1032 euro}
+> Senza collaudo la casa non può avere l'agibilità. Se manca, un ingegnere può fare le prove sulle strutture e preparare la pratica per mettersi in regola.
+? anno dei lavori; opera; documenti trovati
+~ Manca il collaudo statico della mia casa | L'impresa ha fatto il solaio senza progetto | Ho costruito un muro in cemento armato senza ingegnere | Il deposito al genio civile non è mai stato fatto | Compro una casa senza certificato di collaudo | Il garage in cemento l'abbiamo fatto noi in famiglia | Ho messo delle travi di ferro per aprire un muro | Chi doveva denunciare il cemento armato, io o la ditta? | Il collaudatore è lo stesso che ha fatto il progetto | Il pilastro della tettoia non è stato calcolato da nessuno
+
+@ ar_palazzo_nuovo_senza_ascensore | edilizia | casa o palazzo nuovo non accessibile a chi è disabile
++ I nuovi edifici privati e quelli ristrutturati per intero devono essere accessibili. {dpr380:77 I progetti relativi alla costruzione di nuovi edifici privati, ovvero alla ristrutturazione di interi edifici} {dpr380:77 le prescrizioni tecniche necessarie a garantire l'accessibilità, l'adattabilità e la visitabilità}
++ Sopra i tre piani serve l'ascensore. {dpr380:77 nel caso di immobili con più di tre livelli fuori terra, di un ascensore per ogni scala principale}
++ Ci vuole almeno un ingresso senza gradini o con rampa. {dpr380:77 almeno un accesso in piano, rampe prive di gradini o idonei mezzi di sollevamento}
+> Se hai comprato da poco, contesta il difetto al costruttore per iscritto. Per un palazzo vecchio valgono le regole sul montascale e sull'ascensore in condominio.
+? anno di costruzione o ristrutturazione; numero di piani; ostacolo
+~ Ho comprato in un palazzo nuovo di cinque piani senza ascensore | Il costruttore ha fatto tre gradini all'ingresso | Mia madre in carrozzina non entra nella casa nuova | L'ascensore del condominio appena costruito è troppo stretto | Hanno ristrutturato tutto il palazzo ma non c'è la rampa | Il progetto deve prevedere l'accesso per i disabili? | Quanti piani servono perché l'ascensore sia obbligatorio? | Il bagno del nuovo appartamento non è adatto a una sedia a rotelle | Il box nuovo si raggiunge solo con le scale | Chi controlla che un edificio nuovo sia accessibile?
+
+@ ar_cantiere_fermato_comune | edilizia | Comune che ordina di fermare i lavori
++ Se trova irregolarità il Comune ordina di fermare subito i lavori, anche su segnalazione di un cittadino. {dpr380:27 d'ufficio o su denuncia dei cittadini} {dpr380:27 ordina l'immediata sospensione dei lavori}
++ Entro quarantacinque giorni deve decidere che cosa fare. {dpr380:27 da adottare e notificare entro quarantacinque giorni dall'ordine di sospensione dei lavori}
+> Passati i quarantacinque giorni senza decisione, l'ordine di regola non vale più: prima di ripartire chiedi conferma scritta al Comune. Continuare i lavori mentre l'ordine vale è pericoloso. Metti solo in sicurezza il cantiere e porta progetto e permesso al tecnico e all'avvocato.
+? data dell'ordine; motivo; permesso che hai
+~ I vigili hanno fermato il mio cantiere | È arrivato l'ordine di sospensione dei lavori | Il vicino ha segnalato i miei lavori e li hanno fermati | Quanto può durare il blocco del cantiere? | Posso almeno coprire il tetto se i lavori sono sospesi? | Sono passati tre mesi dallo stop e nessuno decide | L'impresa mi chiede i danni per il cantiere fermo | Mi hanno fermato perché non c'era il cartello dei lavori | Ho continuato a lavorare dopo lo stop del Comune

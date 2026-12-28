@@ -1,0 +1,141 @@
+# Stranieri: permessi speciali, salute, scuola, famiglia (testo unico immigrazione, 28/12/2026).
+
+@ ar_straniera_maltrattata_permesso | stranieri | permesso di soggiorno per chi subisce violenza in casa
++ La vittima di violenza domestica che rischia allontanandosi può avere un permesso proprio. {dlgs286:18bis rilascia un permesso di soggiorno per consentire alla vittima di sottrarsi alla violenza}
++ Dura un anno e permette servizi, studio e lavoro. {dlgs286:18bis ha la durata di un anno e consente l'accesso ai servizi assistenziali e allo studio}
+> Non dipende dal marito né dal suo permesso: il primo passo è la denuncia o un centro antiviolenza.
+> Il numero 1522 risponde gratis anche in altre lingue.
+? denuncia o referti; permesso attuale; figli; dove si trova ora
+~ Se denuncio mio marito perdo il permesso di soggiorno? | Il mio permesso dipende dal coniuge violento | Sono senza documenti e il mio compagno mi maltratta | Una mia amica marocchina è chiusa in casa dal marito | Ho paura di denunciare perché sono irregolare | Mio marito dice che mi fa rimandare al mio Paese | Posso avere un permesso mio se scappo dalla violenza? | Vittima di violenza senza permesso di soggiorno | Mi ha tolto il passaporto e mi minaccia
+
+@ ar_tratta_permesso | stranieri | permesso di soggiorno per vittime di tratta o sfruttamento
++ Chi è vittima di tratta, violenza o grave sfruttamento ed è in pericolo può avere un permesso speciale. {dlgs286:18 rilascia uno speciale permesso di soggiorno per consentire allo straniero di sottrarsi alla violenza e ai condizionamenti dell'organizzazione criminale}
++ C'è anche un programma di protezione con alloggio e assistenza. {dlgs286:18 programma unico di emersione, assistenza e integrazione sociale}
+> Il numero verde antitratta 800 290 290 è gratuito e anonimo.
+? fatti e persone coinvolte; pericoli attuali; denunce; servizi già contattati
+~ Una ragazza nigeriana è costretta a prostituirsi | Mi hanno portata in Italia con l'inganno e devo pagare un debito | Conosco una persona obbligata a chiedere l'elemosina | Mi hanno tolto i documenti e mi fanno lavorare senza paga | Voglio uscire da un giro di prostituzione e non ho documenti | Minacciano la mia famiglia al Paese se non pago il viaggio | Come aiutare una vittima di tratta? | Se denuncio i trafficanti mi danno un permesso? | Mia cugina è nelle mani di una banda | Dormiamo in dieci in una baracca e il caporale ci minaccia
+
+@ ar_permesso_calamita | stranieri | permesso di soggiorno per calamità nel proprio Paese
++ Se nel tuo Paese c'è una calamità eccezionale che impedisce il ritorno sicuro puoi avere un permesso di sei mesi, rinnovabile per altri sei. {dlgs286:20bis ha la durata di sei mesi, ed è rinnovabile}
++ Permette di lavorare ma non si può trasformare in permesso di lavoro. {dlgs286:20bis consente di svolgere attività lavorativa} {dlgs286:20bis ma non può essere convertito in permesso di soggiorno per motivi di lavoro}
+> Se il pericolo è una guerra o una persecuzione la strada è la protezione internazionale.
+? Paese e calamità; data di arrivo; permesso attuale; prove
+~ Nel mio Paese c'è stato un terremoto e non posso tornare | Un'alluvione ha distrutto il mio villaggio | Il visto scade ma a casa mia c'è un'epidemia grave | Permesso per calamità naturale come funziona? | Dopo l'uragano non abbiamo più casa al Paese | Posso lavorare con il permesso per calamità? | Il permesso per calamità sta per finire | La siccità ha reso impossibile vivere nella mia zona | Mio cugino è bloccato qui per l'eruzione del vulcano | Posso trasformare il permesso di calamità in lavoro?
+
+@ ar_stagionale_straniero | stranieri | lavoratore straniero stagionale
++ L'azienda agricola o turistica chiede il nulla osta allo sportello immigrazione, che risponde entro venti giorni dall'assegnazione della quota. {dlgs286:24 non oltre venti giorni dalla data di imputazione della richiesta alle quote di ingresso}
++ Se l'alloggio lo dà il datore, l'affitto non può superare un terzo della paga. {dlgs286:24 non è superiore ad un terzo di tale retribuzione}
+> Le domande si presentano in giorni precisi, stabiliti ogni anno dal decreto flussi.
+? settore; periodo; domanda e nulla osta; alloggio
+~ Voglio assumere un raccoglitore dall'estero per la stagione | Mio cugino ha un'offerta per lavorare in albergo d'estate | Mi trattengono metà paga per l'alloggio nei campi | Ho il permesso stagionale, posso restare in Italia? | Sono arrivato con il decreto flussi e il datore è sparito | Quanti mesi dura il permesso stagionale? | Un ristorante mi vuole per la stagione ma sono in Tunisia | Il nulla osta stagionale non arriva | Posso cambiare datore con un permesso stagionale? | Bracciante straniero assunto per la vendemmia
+
+@ ar_straniero_partita_iva | stranieri | straniero che vuole aprire un'attività in Italia
++ Chi viene da fuori dall'Unione europea deve avere risorse adeguate, i requisiti della professione e un'attestazione che non ci sono ostacoli. {dlgs286:26 deve altresì dimostrare di disporre di risorse adeguate per l'esercizio dell'attività che intende intraprendere in Italia}
++ Servono anche un alloggio idoneo e un reddito lecito minimo. {dlgs286:26 deve comunque dimostrare di disporre di idonea sistemazione alloggiativa e di un reddito annuo, proveniente da fonti lecite}
+> Chi è già in Italia con un permesso che consente di lavorare può di regola aprire la partita IVA: controlla il tuo tipo di permesso.
+? nazionalità e permesso; attività; capitali; requisiti professionali
+~ Sono egiziano e voglio aprire una pizzeria in Italia | Con il permesso per lavoro dipendente posso aprire la partita IVA? | Un investitore cinese vuole comprare un bar | Mio cognato vuole venire in Italia a fare il parrucchiere in proprio | Visto per lavoro autonomo, che cosa serve? | Sono studente straniero e vorrei lavorare in proprio | Il consolato ha respinto il visto per lavoro autonomo | Un artigiano extracomunitario può iscriversi alla Camera di commercio? | Voglio fare una società in Italia ma vivo in America | Aprire un negozio etnico con il permesso di soggiorno
+
+@ ar_carta_blu | stranieri | carta blu per stranieri molto qualificati
++ Chi ha una laurea o una qualifica alta può entrare fuori dalle quote dei flussi. {dlgs286:27quater è consentito, al di fuori delle quote di cui all'articolo 3, comma 4}
++ Basta un titolo di almeno tre anni, oppure un'esperienza professionale di almeno cinque anni paragonabile. {dlgs286:27quater almeno cinque anni di esperienza professionale di livello paragonabile ai titoli d'istruzione superiori}
+> Serve un'offerta di lavoro con uno stipendio minimo: verifica la soglia dell'anno.
+? titolo di studio; offerta di lavoro e stipendio; Paese; esperienza
+~ Vogliamo assumere un ingegnere indiano | Sono un informatico brasiliano con un'offerta a Milano | Che cos'è la carta blu europea? | Un medico extracomunitario può entrare senza i flussi? | La mia azienda cerca un tecnico dall'estero | Ho una carta blu tedesca e vorrei lavorare in Italia | Laureato straniero assunto da un'azienda italiana | Quanto deve essere lo stipendio per la carta blu? | Un cuoco esperto può entrare come lavoratore qualificato? | Il nulla osta per un programmatore straniero è fermo
+
+@ ar_familiare_minore_malato | stranieri | restare in Italia per un figlio minorenne che ne ha bisogno
++ Il tribunale per i minorenni può autorizzare un genitore a restare, anche senza permesso, per gravi motivi legati allo sviluppo del figlio. {dlgs286:31 può autorizzare l'ingresso o la permanenza del familiare, per un periodo di tempo determinato, anche in deroga alle altre disposizioni della presente legge}
++ L'autorizzazione finisce quando i motivi vengono meno. {dlgs286:31 L'autorizzazione è revocata quando vengono a cessare i gravi motivi che ne giustificavano il rilascio}
+> Servono prove concrete: relazioni della scuola, dei medici, degli psicologi e dei servizi sociali.
+? età e situazione del figlio; permesso dei genitori; documenti medici e scolastici
+~ Sono senza permesso ma mia figlia va a scuola qui | Mio figlio è malato e io rischio l'espulsione | Il papà deve lasciare l'Italia e il bimbo soffre | Il tribunale dei minorenni può darmi il permesso? | Ho un figlio disabile e nessun documento | Mi hanno negato il permesso ma ho due bambini piccoli | La mamma è stata espulsa e il figlio è qui | Permesso per assistere un minore, come si chiede? | Scade l'autorizzazione del tribunale per i minorenni
+
+@ ar_figlio_straniero_diciottenne | stranieri | permesso di un ragazzo straniero che compie diciotto anni
++ Il minore convivente ha un permesso per famiglia valido fino ai diciotto anni. {dlgs286:31 un permesso di soggiorno per motivi familiari valido fino al compimento della maggiore età}
++ A diciotto anni può avere un permesso per studio, lavoro o cure. {dlgs286:32 può essere rilasciato un permesso di soggiorno per motivi di studio di accesso al lavoro, di lavoro subordinato o autonomo}
++ Per i ragazzi arrivati da soli il permesso dura al massimo un anno e serve un parere favorevole. {dlgs286:32 per il periodo massimo di un anno}
+> Muoviti qualche mese prima del compleanno: dopo, ogni ritardo pesa.
+? data di nascita; permesso attuale; con chi vive; scuola o lavoro
+~ Mio figlio straniero compie diciotto anni | Il ragazzo della comunità diventa maggiorenne e ha il permesso per minore età | Mia figlia ha il permesso per famiglia e fra poco è maggiorenne | Compio diciotto anni e ho paura di diventare irregolare | Il tutore non ha chiesto la conversione del permesso | Un minore non accompagnato quasi maggiorenne può lavorare? | Che permesso prende uno studente straniero a diciotto anni? | Mi hanno rifiutato il permesso appena maggiorenne | Sono arrivato da solo a sedici anni e ora ne ho diciotto | Il rinnovo per mia figlia maggiorenne che studia
+
+@ ar_rifugiato_famiglia | stranieri | rifugiato che vuole far venire la famiglia
++ Il rifugiato può chiedere il ricongiungimento senza dimostrare casa e reddito. {dlgs286:29bis Non si applicano, in tal caso, le disposizioni di cui all'articolo 29, comma 3}
++ Se mancano i documenti di parentela si possono usare altre prove, e la domanda non può essere respinta solo per questo. {dlgs286:29bis Il rigetto della domanda non può essere motivato unicamente dall'assenza di documenti probatori}
++ Un rifugiato minorenne solo può far venire i genitori. {dlgs286:29bis degli ascendenti diretti di primo grado}
+> L'ambasciata può proporre il test del DNA quando mancano i documenti.
+? tipo di protezione; familiari e Paese; documenti di parentela; risposta dell'ambasciata
+~ Sono rifugiato e voglio portare mia moglie dall'Eritrea | Ho lo status di rifugiato, serve il reddito per i miei figli? | L'ambasciata non crede che siano i miei bambini | I miei documenti sono andati persi durante la fuga | Un ragazzo afghano rifugiato può chiamare i genitori? | Il ricongiungimento da rifugiato è stato respinto | Mia moglie è in un campo profughi in un altro Paese | Non abbiamo il certificato di matrimonio perché siamo scappati | Quanto tempo ci vuole per far venire i figli di un rifugiato? | Il test del DNA per il visto dei miei figli
+
+@ ar_due_anni_ricongiungimento | stranieri | quanto bisogna aspettare per far venire la famiglia
++ Oggi serve avere vissuto regolarmente in Italia da almeno due anni senza interruzioni, prima di chiedere il ricongiungimento. {dlgs286:28 un periodo ininterrotto di soggiorno legale di almeno due anni nel territorio nazionale}
++ La regola non vale per chi ha la protezione internazionale e per i figli minorenni. {dlgs286:28 ad esclusione dei titolari di permesso di soggiorno conseguente al riconoscimento della protezione internazionale} {dlgs286:28 per i familiari di cui all'articolo 29, comma 1, lettere a), c) e d)}
++ Nelle decisioni sui bambini conta per primo il loro interesse. {dlgs286:28 il superiore interesse del fanciullo}
+> Conserva le prove della presenza regolare: permessi, contratti, buste paga.
+? data del primo permesso; assenze dall'Italia; familiari; reddito e casa
+~ Sono in Italia da un anno, posso far venire mia moglie? | Quanto devo aspettare per il ricongiungimento? | Mi hanno detto che servono due anni di residenza | Sono arrivato da poco con un lavoro e ho i figli al Paese | Ho interrotto il soggiorno per sei mesi, ricomincio da capo? | Il ricongiungimento con i genitori anziani quando si può chiedere? | Il nulla osta mi è stato negato perché sono qui da poco | I bambini possono venire subito? | Ho il permesso da diciotto mesi e mia moglie aspetta | Da quando contano i due anni per la famiglia?
+
+@ ar_irregolare_ospedale | stranieri | cure mediche per chi non ha il permesso di soggiorno
++ Chi non ha documenti ha comunque diritto alle cure urgenti e a quelle essenziali. {dlgs286:35 le cure ambulatoriali ed ospedaliere urgenti o comunque essenziali, ancorché continuative, per malattia ed infortunio}
++ Sono garantiti gravidanza, minori e vaccini. {dlgs286:35 la tutela sociale della gravidanza e della maternità, a parità di trattamento con le cittadine italiane} {dlgs286:35 la tutela della salute del minore}
++ L'ospedale di regola non può segnalarti alla polizia. {dlgs286:35 non può comportare alcun tipo di segnalazione all'autorità}
+> Chiedi all'ASL il tesserino per stranieri temporaneamente presenti.
+? malattia; cure rifiutate; documenti; gravidanza o figli
+~ Sono senza documenti e sto male, posso andare in ospedale? | Se vado al pronto soccorso mi denunciano? | Clandestina incinta, chi mi segue? | Mi hanno mandato il conto dell'ospedale e non ho il permesso | Il mio bambino non ha documenti e ha bisogno del pediatra | Un irregolare può fare la chemioterapia? | Il medico mi ha chiesto il permesso di soggiorno | Mio fratello senza permesso si è rotto una gamba | Che cos'è il tesserino STP? | Le vaccinazioni per chi non ha il permesso
+
+@ ar_straniero_medico_base | stranieri | iscrizione al Servizio sanitario per gli stranieri in regola
++ Chi lavora, è disoccupato iscritto, o ha un permesso per famiglia, asilo o protezione si iscrive al Servizio sanitario come un italiano. {dlgs286:34 hanno parità di trattamento e piena uguaglianza di diritti e doveri rispetto ai cittadini italiani}
++ Vale anche mentre aspetti il rinnovo e per i familiari a carico. {dlgs286:34 o che abbiano chiesto il rinnovo del titolo di soggiorno} {dlgs286:34 L'assistenza sanitaria spetta altresì ai familiari a carico regolarmente soggiornanti}
++ Gli altri devono avere un'assicurazione o iscriversi a pagamento. {dlgs286:34 è tenuto ad assicurarsi contro il rischio di malattie}
+> Porta la ricevuta della domanda di rinnovo: l'ASL non può cancellarti solo perché il permesso è in rinnovo.
+? tipo di permesso e scadenza; lavoro; ricevuta del rinnovo; risposta dell'ASL
+~ Ho il permesso in rinnovo e l'ASL mi ha tolto il medico | Sono straniera, come prendo il medico di base? | Mio padre è venuto con il ricongiungimento, ha la tessera sanitaria? | Studente straniero, devo pagare per il medico? | Mia moglie straniera è a mio carico, è coperta? | Richiedente asilo senza medico | L'ASL vuole duemila euro per l'iscrizione | Ho perso il lavoro, resto iscritto al Servizio sanitario? | Il neonato di genitori stranieri ha il pediatra?
+
+@ ar_venire_per_cure | stranieri | venire in Italia per farsi curare
++ Per curarsi in Italia servono un visto, la dichiarazione dell'ospedale con cura, inizio e durata, e una cauzione. {dlgs286:36 una dichiarazione della struttura sanitaria italiana prescelta che indichi il tipo di cura, la data di inizio della stessa e la durata presunta del trattamento terapeutico}
++ Può venire anche un accompagnatore, con vitto e alloggio dimostrati. {dlgs286:36 l'eventuale accompagnatore possono ottenere uno specifico visto di ingresso}
++ Il permesso dura quanto la cura e si può rinnovare. {dlgs286:36 ha una durata pari alla durata presunta del trattamento terapeutico}
+> Chiedi all'ospedale un preventivo scritto: la cauzione dipende dal costo previsto.
+? ospedale e cura; preventivo; Paese; accompagnatore
+~ Mia madre vive in Perù e deve operarsi in Italia | Visto per cure mediche, che documenti servono? | Un bambino albanese deve essere curato a Roma | Posso accompagnare mio fratello che viene a curarsi? | L'ambasciata ha negato il visto per motivi di salute | Mio zio è in Italia per la chemioterapia e il permesso scade | Quanto bisogna versare per il visto per cure? | Un ospedale italiano ha accettato mio cugino marocchino | Durante le cure può lavorare? | Le cure durano di più del previsto e il permesso finisce
+
+@ ar_scuola_bambino_straniero | stranieri | bambino straniero a scuola
++ Ogni bambino straniero presente in Italia ha diritto e obbligo di andare a scuola, anche senza permesso. {dlgs286:38 I minori stranieri presenti sul territorio sono soggetti all'obbligo scolastico}
++ La scuola deve aiutarlo a imparare l'italiano. {dlgs286:38 mediante l'attivazione di appositi corsi ed iniziative per l'apprendimento della lingua italiana}
+> L'iscrizione si può fare in qualunque momento dell'anno, anche se mancano documenti.
+? età; scuola; documenti; motivo del rifiuto
+~ Siamo arrivati a febbraio, mia figlia può andare a scuola? | Mio figlio non parla italiano e lo mettono con i più piccoli | Chiedono il codice fiscale per iscrivere il bambino | I miei nipoti sono appena arrivati dall'Ucraina e devono studiare | La preside dice che la classe è piena di stranieri | Un ragazzo senza documenti può fare le superiori? | Mia figlia straniera non è ammessa all'esame | Serve la traduzione della pagella estera?
+
+@ ar_professione_straniero | stranieri | straniero che vuole iscriversi a un albo professionale
++ Lo straniero in regola con il titolo riconosciuto può iscriversi all'albo. {dlgs286:37 in possesso dei titoli professionali legalmente riconosciuti in Italia abilitanti all'esercizio delle professioni}
++ L'iscrizione serve anche per lavorare come dipendente. {dlgs286:37 è condizione necessaria per l'esercizio delle professioni anche con rapporto di lavoro subordinato}
+> Prima si chiede il riconoscimento del titolo al ministero competente: prepara traduzioni e legalizzazioni.
+? professione e titolo; Paese; riconoscimento; permesso di soggiorno
+~ Sono infermiera romena e voglio lavorare in Italia | Medico siriano, come mi iscrivo all'Ordine? | Mio marito è ingegnere in Argentina | L'albo ha rifiutato la mia iscrizione perché straniera | Dentista albanese con laurea all'estero | Avvocato straniero, posso esercitare qui? | Fisioterapista venezuelana senza riconoscimento del titolo | Serve la cittadinanza italiana per l'albo? | Psicologa ucraina rifugiata vuole lavorare | Quanto dura il riconoscimento del titolo di infermiere?
+
+@ ar_rimpatrio_volontario | stranieri | tornare nel proprio Paese con un aiuto
++ Lo Stato ha programmi di rimpatrio volontario e assistito verso il Paese di origine. {dlgs286:14ter programmi di rimpatrio volontario ed assistito verso il Paese di origine o di provenienza di cittadini di Paesi terzi}
++ Mentre partecipi al programma l'espulsione è sospesa. {dlgs286:14ter è sospesa l'esecuzione dei provvedimenti emessi}
+> Rivolgiti alla prefettura, al Comune o all'Organizzazione internazionale per le migrazioni.
+? Paese; documenti; provvedimenti già ricevuti; famiglia
+~ Voglio tornare al mio Paese ma non ho soldi per il biglietto | Che cos'è il rimpatrio volontario assistito? | Ho un'espulsione, posso partire da solo con un aiuto? | Mio fratello sta male qui e vuole tornare in Senegal | Se torno a casa con il programma posso rientrare in Italia? | Pagano il viaggio di ritorno agli immigrati? | Ho perso tutto e vorrei tornare in Marocco con la famiglia | A chi chiedo il rimpatrio volontario? | Sono anziano e voglio finire i miei giorni al mio Paese | Mi danno qualcosa per ricominciare al mio Paese?
+
+@ ar_reato_clandestinita | stranieri | processo per ingresso o soggiorno irregolare
++ Entrare o restare senza permesso è un reato punito con una multa da cinquemila a diecimila euro. {dlgs286:10bis è punito con l'ammenda da 5.000 a 10.000 euro}
++ Se nel frattempo avviene l'espulsione il giudice chiude il processo. {dlgs286:10bis pronuncia sentenza di non luogo a procedere}
+> Decide il giudice di pace. Se hai chiesto protezione internazionale dillo subito al difensore: il processo si ferma.
+? atto ricevuto; data di ingresso; domande di permesso o protezione; difensore
+~ Sono stato denunciato perché non ho il permesso | Che cosa rischio se sono clandestino? | Mi è arrivato un processo davanti al giudice di pace per soggiorno irregolare | Essere irregolari è un reato? | Ho ricevuto una multa di cinquemila euro perché sono senza documenti | Mio cugino è entrato senza visto e lo processano | Il reato di clandestinità esiste ancora? | Condanna per ingresso illegale e richiesta di asilo | Posso avere il permesso se ho quella condanna?
+
+@ ar_pena_sostituita_espulsione | stranieri | condanna sostituita con l'espulsione
++ Il giudice può sostituire una pena fino a due anni con l'espulsione, per almeno cinque anni. {dlgs286:16 può essere disposta per un periodo non inferiore a cinque anni}
++ Chi sta scontando una pena può essere espulso al posto del carcere quando ne restano non più di due anni, salvo reati gravi. {dlgs286:16 che deve scontare una pena detentiva, anche residua, non superiore a due anni}
+> Chi ha figli, coniuge italiano o rischia persecuzioni può opporsi: prepara subito le prove.
+? pena e reato; famiglia in Italia; permesso; termini del provvedimento
+~ Mio marito è in carcere e lo vogliono espellere | Il giudice ha trasformato la condanna in espulsione | Preferisco tornare al mio Paese che stare in prigione | Straniero detenuto a cui manca un anno di pena | Dopo l'espulsione dal carcere quando posso rientrare? | Ho moglie e figli qui e mi espellono dopo la condanna | Si può rifiutare l'espulsione al posto della pena? | Il magistrato di sorveglianza ha deciso l'espulsione | Condannato a un anno e senza permesso | È rientrato in Italia dopo essere stato espulso dal carcere
+
+@ ar_diritti_senza_permesso | stranieri | diritti di chi è in Italia senza permesso
++ Anche chi non ha il permesso ha i diritti fondamentali della persona. {dlgs286:2 sono riconosciuti i diritti fondamentali della persona umana}
++ Ha diritto alle cure urgenti, la scuola per i figli, la paga per il lavoro fatto e un avvocato. {dlgs286:35 cure ambulatoriali ed ospedaliere urgenti} {cc:2126 questi ha in ogni caso diritto alla retribuzione}
+> Prima di andare in un ufficio di polizia parla con un avvocato o con uno sportello per immigrati.
+? problema da risolvere; da quanto tempo in Italia; famiglia; lavoro
+~ Sono irregolare, posso fare causa al padrone che non mi paga? | Un clandestino può denunciare un furto? | Mi hanno picchiato ma non ho i documenti | Posso affittare una stanza senza permesso di soggiorno? | Ho diritto a un avvocato gratis se sono irregolare? | Un irregolare può aprire un conto in banca? | Il datore dice che non ho diritti perché sono clandestino | Vivo in Italia da dieci anni senza permesso

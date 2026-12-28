@@ -1,0 +1,121 @@
+# Fondi pensione (d.lgs. 252/2005), cassa integrazione (d.lgs. 148/2015) e conto di base (testo unico bancario)
+
+@ ar_fondo_morto_iscritto | previdenza | fondo pensione di una persona morta
++ Se muore prima della pensione, tutto quello che ha messo da parte va alle persone che aveva indicato o agli eredi. {dlgs252:14 l'intera posizione individuale maturata è riscattata dagli eredi ovvero dai diversi soggetti dallo stesso designati}
++ Il fondo deve pagare entro sei mesi dalla domanda. {dlgs252:14 devono essere effettuati entro il termine massimo di sei mesi dalla data di esercizio stesso}
+> Chiedi al fondo se c'era un nome scritto: quello conta più della parentela. Guarda anche le vecchie buste paga per scoprire a quale fondo era iscritto.
+? fondo; nome indicato; certificato di morte
+~ È morto mio marito, i soldi della sua pensione integrativa a chi vanno? | Chi prende i soldi del fondo integrativo di mio padre? | Nel fondo pensione aveva indicato la ex moglie | Il fondo non mi paga dopo la morte di mia madre | Mio figlio aveva versato il TFR nel fondo ed è morto | Il fondo pensione entra nell'eredità? | Che documenti servono per riscattare il fondo di un defunto? | Mio fratello non aveva figli, a chi va il suo fondo complementare? | Come scopro se mio padre aveva una pensione integrativa?
+
+@ ar_fondo_riscatto_lavoro | previdenza | riprendersi il fondo pensione dopo aver perso il lavoro
++ Dopo dodici mesi senza lavoro puoi riprendere la metà. {dlgs252:14 il riscatto parziale, nella misura del 50 per cento della posizione individuale maturata} {dlgs252:14 per un periodo di tempo non inferiore a 12 mesi e non superiore a 48 mesi}
++ Dopo quattro anni senza lavoro, o con un'invalidità grave, puoi riprendere tutto. {dlgs252:14 per un periodo di tempo superiore a 48 mesi} {dlgs252:14 la riduzione della capacità di lavoro a meno di un terzo}
++ Se non chiedi niente i soldi restano nel fondo e continuano a essere investiti. {dlgs252:14 il mantenimento della posizione individuale in gestione presso la forma pensionistica complementare anche in assenza di ulteriore contribuzione}
+> Se cambi solo azienda puoi riscattare lo stesso, ma paghi più tasse. Prima confronta con il trasferimento, che non paga niente.
+? data di fine lavoro; anni nel fondo; importo
+~ Mi hanno licenziato, posso riavere i soldi del fondo pensione? | Ho cambiato lavoro e vorrei il riscatto del fondo di categoria | Sono disoccupato da un anno e mezzo e ho un fondo | Quanto riprendo dal fondo se resto senza lavoro? | Sono diventato invalido e ho una pensione integrativa | Il fondo dice che devo aspettare quattro anni | Mi conviene lasciare i soldi nel vecchio fondo? | Sono in cassa integrazione, posso prendere qualcosa dal fondo? | Ho dato le dimissioni, posso svuotare il fondo pensione? | Vado a vivere all'estero, mi ridanno il fondo pensione?
+
+@ ar_fondo_cambiare | previdenza | passare a un altro fondo pensione
++ Dopo due anni puoi spostare tutto in un altro fondo. {dlgs252:14 Decorsi due anni dalla data di partecipazione ad una forma pensionistica complementare l'aderente ha facoltà di trasferire l'intera posizione individuale maturata}
++ Non si pagano tasse. {dlgs252:14 Le operazioni di trasferimento delle posizioni pensionistiche sono esenti da ogni onere fiscale}
++ Le clausole che ostacolano il passaggio non valgono. {dlgs252:14 non possono contenere clausole che risultino, anche di fatto, limitative del suddetto diritto alla portabilità}
++ Puoi portare con te il TFR e il contributo dell'azienda. {dlgs252:14 il lavoratore ha diritto al versamento alla forma pensionistica da lui prescelta del TFR maturando e dell'eventuale contributo a carico del datore di lavoro}
+> Confronta i costi annui sul sito della COVIP: su trent'anni un punto in più di costo mangia molto.
+? fondo attuale; anni; costi
+~ Vorrei cambiare fondo pensione, si può? | Il mio fondo rende poco, lo sposto? | Mi chiedono una penale per trasferire la pensione integrativa | Ho cambiato azienda, che faccio del vecchio fondo? | Unire due fondi pensione in uno solo | Dopo quanto tempo posso passare a un altro fondo? | Il fondo non trasferisce i miei soldi da otto mesi | Se cambio fondo perdo il contributo dell'azienda? | Il PIP della banca costa troppo, posso uscire? | Tasse sul trasferimento da un fondo pensione a un altro
+
+@ ar_fondo_incasso | previdenza | come si prendono i soldi del fondo pensione a fine lavoro
++ Quando vai in pensione e hai almeno cinque anni nel fondo, hai diritto alla prestazione. {dlgs252:11 con almeno cinque anni di partecipazione alle forme pensionistiche complementari}
++ Fino a metà puoi prenderla subito in contanti, il resto a rate. {dlgs252:11 possono essere erogate in capitale, secondo il valore attuale, fino ad un massimo del}
++ Se la rendita sarebbe molto piccola puoi prendere tutto insieme. {dlgs252:11 la prestazione può essere interamente erogata in capitale}
+> Chiedi al fondo il conteggio prima di fare domanda: con importi bassi spesso conviene tutto e subito.
+? anni nel fondo; somma accumulata; data della pensione
+~ Vado in pensione, come prendo il fondo integrativo? | Posso ritirare tutto il fondo pensione in una volta? | Ho ventimila euro nel fondo, me li danno tutti? | Quanti anni devo stare nel fondo per avere la rendita? | La rendita del fondo pensione è troppo bassa, posso avere il capitale? | Che cos'è meglio, rendita o capitale? | Sono in pensione ma il fondo non mi paga | Ho solo tre anni di fondo e vado in pensione | Posso ricevere il fondo pensione un po' alla volta? | Se prendo la rendita e muoio presto i soldi vanno persi?
+
+@ ar_rita_anticipo | previdenza | usare il fondo pensione prima della pensione
++ Se hai smesso di lavorare e ti mancano al massimo cinque anni alla pensione di vecchiaia, il fondo può pagarti una rendita fino a quel giorno. {dlgs252:11 entro i cinque anni successivi} {dlgs252:11 fino al conseguimento dell'età anagrafica prevista per la pensione di vecchiaia}
++ Servono almeno venti anni di contributi. {dlgs252:11 un requisito contributivo complessivo di almeno venti anni nei regimi obbligatori di appartenenza}
++ Se sei senza lavoro da più di due anni basta che ti manchino dieci anni. {dlgs252:11 inoccupati per un periodo di tempo superiore a ventiquattro mesi} {dlgs252:11 entro i dieci anni successivi}
+> Si chiama RITA. Le tasse sono basse e puoi usare anche solo una parte del fondo.
+? età; contributi; data di fine lavoro; somma nel fondo
+~ Ho sessantatré anni e mi hanno licenziato, posso usare il fondo pensione? | Che cos'è la RITA? | Mi mancano quattro anni alla pensione e non lavoro più | Vorrei andare via prima con la pensione integrativa | Sono disoccupato da tre anni a cinquantotto anni, ho un fondo | Il fondo mi ha rifiutato la rendita anticipata | Posso prendere la RITA solo su una parte dei soldi? | Che tasse si pagano sulla rendita anticipata del fondo? | Quanti contributi servono per la rendita temporanea del fondo? | Con la RITA posso lavorare ancora?
+
+@ ar_fondo_sconto_tasse | previdenza | tasse sui versamenti e sui soldi del fondo pensione
++ Quello che versi si toglie dal reddito, fino a cinquemilatrecento euro l'anno. {dlgs252:8 dal reddito complessivo per un importo non superiore ad euro} {dlgs252:8 A decorrere dal periodo d'imposta 2026, il limite di cui al primo periodo è innalzato a euro 5.300}
++ Alla fine paghi il quindici per cento, che scende dopo il quindicesimo anno fino al nove. {dlgs252:11 con l'aliquota del 15 per cento ridotta di una quota pari a 0,30 punti percentuali per ogni anno eccedente il quindicesimo anno} {dlgs252:11 con un limite massimo di riduzione di 6 punti percentuali}
++ I versamenti che non hai scaricato vanno comunicati al fondo entro fine anno, così non paghi due volte. {dlgs252:8 comunica alla forma pensionistica complementare, entro il 31 dicembre dell'anno successivo}
+> Il TFR versato nel fondo non conta nel limite. Controlla nella CU se l'azienda ha già tolto i contributi dal reddito.
+? importo versato; anni nel fondo; dichiarazione dei redditi
+~ I versamenti al fondo pensione si scaricano? | Quanto posso dedurre per la previdenza complementare? | Che tasse pago quando ritiro il fondo pensione? | Verso io il fondo per mio figlio a carico, lo deduco? | Ho dimenticato di mettere il fondo pensione nel 730 | Ho versato più del limite deducibile nel fondo | Il fondo mi ha trattenuto troppe tasse | Dopo vent'anni di iscrizione quanto si paga di imposta sul fondo? | Un versamento extra al fondo a dicembre conviene? | Che cosa sono i contributi non dedotti del fondo pensione?
+
+@ ar_fondo_anticipo_spese | previdenza | anticipo dal fondo pensione
++ Per cure gravi tue, del coniuge o dei figli puoi chiedere fino al settantacinque per cento in ogni momento. {dlgs252:11 in qualsiasi momento, per un importo non superiore al 75 per cento, per spese sanitarie a seguito di gravissime situazioni}
++ Dopo otto anni puoi chiederlo anche per comprare o ristrutturare la prima casa, tua o dei figli. {dlgs252:11 per l'acquisto della prima casa di abitazione per sé o per i figli}
++ Sempre dopo otto anni puoi avere il trenta per cento senza dire perché. {dlgs252:11 per un importo non superiore al 30 per cento, per ulteriori esigenze degli aderenti}
+> Su casa e altre spese le tasse sono più alte che sulle cure. Servono ricevute o rogito: chiedi prima al fondo l'elenco dei documenti.
+? anni nel fondo; motivo; spesa; documenti
+~ Posso prendere soldi dal fondo pensione per ristrutturare casa? | Ho bisogno di soldi e ho un fondo da dieci anni | Anticipo del fondo per un'operazione di mia moglie | Compro casa a mio figlio con il fondo pensione | Il fondo rifiuta l'anticipo perché mancano le fatture | Quante volte posso chiedere un anticipo al fondo? | Dopo quanti anni posso chiedere il trenta per cento dal fondo? | Devo spiegare perché mi servono i soldi del fondo? | Anticipo dal fondo per il dentista | Che tasse ci sono sull'anticipo della pensione integrativa?
+
+@ ar_fondo_datore_non_versa | previdenza | datore che non versa i soldi al fondo pensione
++ Le somme trattenute o promesse per il fondo sono un tuo credito: puoi chiederle davanti al giudice del lavoro. {dlgs252:8 mediante il versamento di contributi a carico del lavoratore, del datore di lavoro o del committente e attraverso il conferimento del TFR maturando}
++ Se l'azienda è fallita, un fondo dell'INPS può versare al suo posto. {dlgs80:5 può richiedere al Fondo di garanzia di integrare presso la gestione di previdenza complementare interessata i contributi risultanti omessi}
+> Scarica dal sito del fondo l'elenco dei versamenti e confrontalo con le buste paga. Manda subito una lettera che interrompe i termini.
+? buste paga; estratto del fondo; mesi mancanti; azienda fallita o no
+~ Il datore non ha versato il TFR al fondo pensione | In busta paga mi trattengono il fondo ma non risulta versato | La ditta è fallita e mancano due anni di fondo | Sull'estratto del fondo pensione mancano dei mesi | L'azienda versa in ritardo al fondo di categoria | Chi mi rimborsa i contributi al fondo non versati? | Come obbligo il datore a pagare la previdenza complementare? | Il fondo pensione non fa niente se la ditta non paga | Ho scoperto dopo le dimissioni che il fondo è vuoto | Il datore dice che verserà il fondo l'anno prossimo
+
+@ ar_cassa_quanto_dura | lavoro | durata della cassa integrazione
++ Quella ordinaria dura tredici settimane e si può allungare fino a un anno. {dlgs148:12 fino a un periodo massimo di 13 settimane continuative, prorogabile trimestralmente fino a un massimo complessivo di 52 settimane}
++ Quella straordinaria per crisi dura al massimo dodici mesi, per riorganizzazione ventiquattro. {dlgs148:22 una durata massima di 12 mesi, anche continuativi} {dlgs148:22 una durata massima di 24 mesi, anche continuativi, in un quinquennio mobile}
++ In tutto non si superano ventiquattro mesi in cinque anni. {dlgs148:4 non possono superare la durata massima complessiva di 24 mesi in un quinquennio mobile}
++ Prima l'azienda deve informare i sindacati. {dlgs148:14 è tenuta a comunicare preventivamente alle rappresentanze sindacali aziendali}
+> Chiedi al sindacato l'accordo firmato: dice quanti siete, per quanto e se fate a turno.
+? tipo di cassa; data di inizio; accordo sindacale
+~ Quanto può durare la cassa integrazione? | Siamo in cassa da un anno, possono continuare? | Differenza fra cassa ordinaria e straordinaria | Mi mettono in cassa sempre a me e mai ai colleghi | L'azienda ha chiesto altre tredici settimane di cassa | Dopo la cassa integrazione mi licenziano? | Non ci hanno detto niente e siamo in cassa a zero ore | Finita la cassa straordinaria che succede? | Quanti mesi di cassa si possono fare in cinque anni? | Il sindacato ha firmato la cassa senza sentirci
+
+@ ar_cassa_non_pagata | lavoro | soldi della cassa integrazione che non arrivano
++ Di regola la anticipa l'azienda a fine mese, insieme alla paga. {dlgs148:7 è effettuato dall'impresa ai dipendenti aventi diritto alla fine di ogni periodo di paga}
++ Se l'azienda è in grave difficoltà può pagare direttamente l'INPS. {dlgs148:7 può autorizzare il pagamento diretto} {dlgs148:7 in presenza di serie e documentate difficoltà finanziarie dell'impresa}
++ Se l'azienda manda tardi i dati all'INPS, deve pagare lei. {dlgs148:7 il pagamento della prestazione e gli oneri ad essa connessi rimangono a carico del datore di lavoro inadempiente}
+> Controlla sul sito dell'INPS, nel fascicolo previdenziale, se la domanda c'è e chi deve pagare.
+? mesi mancanti; chi paga; busta paga
+~ Sono in cassa integrazione e non mi arrivano i soldi | L'INPS non paga la cassa da tre mesi | L'azienda dice che la cassa la deve pagare l'INPS | La ditta non ha anticipato la cassa integrazione | Come vedo se la mia cassa è stata pagata? | Il datore ha mandato tardi i dati e non ho preso la cassa | Mi manca un mese di cassa integrazione | Posso fare causa per la cassa non pagata? | La domanda di cassa è stata respinta e siamo stati a casa | L'importo della cassa è più basso di quello che pensavo
+
+@ ar_cassa_piccola_ditta | lavoro | cassa integrazione per negozi, bar e piccole ditte
++ Dal 2022 la copertura c'è anche per chi ha un solo dipendente. {dlgs148:29 i datori di lavoro che occupano almeno un dipendente}
++ Fino a cinque dipendenti dura al massimo tredici settimane in due anni, oltre cinque ventisei. {dlgs148:29 fino a cinque dipendenti, per una durata massima di tredici settimane in un biennio mobile} {dlgs148:29 più di cinque dipendenti, per una durata massima di ventisei settimane in un biennio mobile}
++ Si chiama assegno di integrazione salariale. {dlgs148:29 l'assegno di integrazione salariale}
+> Se il tuo datore dice «sono piccolo, non posso», non è vero. Per l'artigianato c'è un fondo a parte.
+? numero di dipendenti; settore; motivo della chiusura
+~ Lavoro in un bar che chiude due mesi, c'è la cassa? | Siamo in tre in negozio e non c'è lavoro | Il parrucchiere mi lascia a casa senza stipendio perché non ha clienti | Ho un solo dipendente e un calo di lavoro, che aiuti ho? | Esiste la cassa integrazione per i commessi? | Lo studio medico dove lavoro si ferma, chi mi paga? | Lavoro per un artigiano senza ordini | Quante settimane di assegno spettano in una ditta piccola? | Il ristorante chiude per lavori, prendo qualcosa? | Il mio datore dice che le ditte piccole non hanno cassa integrazione
+
+@ ar_cassa_maltempo | lavoro | cantiere fermo per pioggia, gelo o caldo
++ Il maltempo stagionale è uno dei motivi per la cassa integrazione ordinaria. {dlgs148:11 eventi transitori e non imputabili all'impresa o ai dipendenti, incluse le intemperie stagionali}
++ Ti spetta l'ottanta per cento per le ore non lavorate, entro un tetto. {dlgs148:3 ammonta all'80 per cento della retribuzione globale che sarebbe spettata al lavoratore per le ore di lavoro non prestate}
+> Fermare il lavoro è un obbligo quando c'è pericolo, anche per il troppo caldo. L'azienda deve chiedere la cassa, non toglierti ferie.
+? giorni fermi; lavoro; che cosa dice il datore
+~ Il cantiere è fermo per pioggia, mi pagano? | Fa quaranta gradi e il capo ci fa lavorare sul tetto | Quando piove il datore ci mette in ferie | Neve e gelo, la ditta edile non lavora | Muratore a casa per maltempo senza stipendio | Con l'ondata di caldo possiamo smettere di lavorare? | Quanto prendo per i giorni di pioggia in edilizia? | Il capo cantiere non chiede la cassa per il maltempo | Lavoro nei campi con il caldo forte, che diritti ho? | Allagamento in azienda e siamo stati mandati a casa
+
+@ ar_cassa_malattia_pensione | lavoro | malattia, ferie e pensione durante la cassa integrazione
++ I mesi di cassa contano per la pensione. {dlgs148:6 sono riconosciuti utili ai fini del diritto e della misura alla pensione anticipata o di vecchiaia}
++ Se ti ammali mentre sei in cassa prendi la cassa e non la malattia. {dlgs148:3 sostituisce in caso di malattia l'indennità giornaliera di malattia}
++ Per le festività non pagate la cassa non spetta. {dlgs148:3 L'integrazione non è dovuta per le festività non retribuite}
+> A zero ore di regola non maturano ferie e permessi: controlla il contratto e la busta paga.
+? ore di cassa; periodo di malattia; busta paga
+~ Sono in cassa e mi sono ammalato, che prendo? | La cassa integrazione vale per la pensione? | In cassa a zero ore maturo le ferie? | Ho la tredicesima se sono stato in cassa? | Sono incinta e in cassa integrazione | Devo mandare il certificato medico se sono in cassa? | Il TFR matura durante la cassa integrazione? | Sono in cassa a rotazione e mi ammalo nella settimana di lavoro | Mancano i contributi dei mesi di cassa nell'estratto INPS | Il giorno di Pasquetta in cassa me lo pagano?
+
+@ ar_solidarieta_orario | lavoro | contratto di solidarietà e orario ridotto per tutti
++ L'azienda e i sindacati possono ridurre l'orario a tutti per evitare licenziamenti. {dlgs148:21 stabiliscono una riduzione dell'orario di lavoro al fine di evitare, in tutto o in parte, la riduzione o la dichiarazione di esubero del personale}
++ In media l'orario può scendere al massimo dell'ottanta per cento. {dlgs148:21 la riduzione media oraria non può essere superiore all'80 per cento}
++ Le ore perse le copre in parte l'INPS. {dlgs148:3 ammonta all'80 per cento della retribuzione globale}
+> L'accordo vale anche se non sei iscritto al sindacato. Fatti dare una copia: indica orari e turni.
+? riduzione; durata; accordo
+~ L'azienda ha firmato un contratto di solidarietà | Ci riducono l'orario a tutti per non licenziare | Quanto perdo di stipendio con la solidarietà? | Posso rifiutare il contratto di solidarietà? | Lavoro la metà delle ore per un accordo sindacale | Con la solidarietà mi possono chiedere gli straordinari? | Quanto dura la riduzione di orario per crisi? | Sono part time, vale anche per me la solidarietà? | Dopo la solidarietà l'azienda licenzia lo stesso | Solidarietà e pensione, perdo contributi?
+
+@ ar_conto_di_base | banca | aprire un conto quando la banca dice di no
++ Ogni banca e le Poste devono offrire un conto di base, anche a chi non ha una casa fissa o è richiedente asilo. {tub:126noviesdecies senza fissa dimora} {tub:126noviesdecies richiedenti asilo}
++ Possono rifiutarlo solo in casi precisi, per esempio se hai già un conto in Italia, e devono scriverti il motivo entro dieci giorni lavorativi. {tub:126vicies se il consumatore è già titolare in Italia di un conto di pagamento} {tub:126vicies entro dieci giorni lavorativi}
++ Costa un canone fisso all'anno e non ha scoperto. {tub:126viciessemel canone annuale onnicomprensivo}
++ Per chi è in condizioni economiche disagiate può essere gratis. {tub:126viciesquater fasce di clientela socialmente svantaggiate}
+> Chiedi proprio il «conto di base», per iscritto. Se dicono di no senza motivo, fai reclamo e poi ricorso all'Arbitro bancario.
+? banca; documenti; motivo del rifiuto; ISEE
+~ La banca non mi apre il conto perché sono protestato | Sono straniero e nessuna banca mi vuole dare un conto | Vivo per strada, posso avere un conto corrente? | Le Poste mi hanno rifiutato il conto | Ho bisogno di un IBAN per lo stipendio e la banca dice no | Conto gratis per chi ha un ISEE basso | Che cos'è il conto di base? | Richiedente asilo senza conto in banca | Pensionato con la minima, esiste un conto senza spese?

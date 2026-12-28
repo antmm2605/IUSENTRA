@@ -1,0 +1,211 @@
+# Persone, matrimonio, figli e tutela: articoli del codice civile senza una risposta (28/12/2026).
+
+@ ar_fondatore_ci_ripensa | persone e patrimonio | fondatore che cambia idea sulla fondazione
++ Chi crea una fondazione può ripensarci finché non è riconosciuta o non ha iniziato a lavorare. {cc:15 L'atto di fondazione può essere revocato dal fondatore fino a quando non sia intervenuto il riconoscimento}
++ Questo diritto non passa agli eredi. {cc:15 La facoltà di revoca non si trasmette agli eredi}
+> Se la fondazione è già partita, i beni dati non tornano indietro: si può solo cambiare lo statuto nei modi previsti.
+? atto di fondazione; data del riconoscimento; attività iniziata
+~ Ho creato una fondazione dal notaio e mi sono pentito | La nonna aveva firmato per una fondazione e adesso è morta | Posso riprendermi i soldi messi in una fondazione? | La fondazione non è ancora stata riconosciuta e vorrei annullarla | Mio padre ha lasciato tutto a una fondazione appena nata | Gli eredi possono bloccare la fondazione voluta dallo zio? | Avevo destinato la villa a una fondazione benefica e ora mi serve | La prefettura non ha ancora risposto sulla fondazione | Fondazione costituita ma mai partita | Il fondatore vuole tornare indietro
+
+@ ar_fondazione_gestita_male | persone e patrimonio | fondazione gestita male o senza più uno scopo
++ L'autorità controlla le fondazioni, può sostituire gli amministratori e annullare le decisioni illegali. {cc:25 L'autorità governativa esercita il controllo e la vigilanza sull'amministrazione delle fondazioni}
++ Se lo scopo non si può più raggiungere, invece di chiuderla la può trasformare. {cc:28 può provvedere alla sua trasformazione, allontanandosi il meno possibile dalla volontà del fondatore}
+> Scrivi alla prefettura o alla Regione con fatti e documenti. Per le fondazioni del Terzo settore controlla l'ufficio del registro nazionale.
+? statuto; bilanci; fatti da segnalare
+~ Il presidente della fondazione usa i soldi per sé | La fondazione del paese non fa più niente da anni | Chi controlla i conti di una fondazione? | La casa di riposo è di una fondazione amministrata male | I consiglieri della fondazione si pagano stipendi altissimi | Il lascito del nonno doveva servire a borse di studio e non ne danno | La fondazione è rimasta senza soldi | Voglio denunciare gli amministratori di una fondazione | Lo scopo della fondazione non esiste più | Hanno venduto i beni della fondazione a un amico
+
+@ ar_associazioni_si_uniscono | persone e patrimonio | unire due associazioni o trasformarle
++ Associazioni e fondazioni possono fondersi, dividersi o trasformarsi, se lo statuto non lo vieta. {cc:42bis possono operare reciproche trasformazioni, fusioni o scissioni}
+> Servono l'assemblea con le maggioranze dello statuto e, di regola, il notaio. Chiedi prima un parere sulle tasse e sui contributi ricevuti.
+? statuti; conti delle due associazioni; verbale
+~ La nostra società sportiva vuole unirsi con quella del paese vicino | Due pro loco possono diventare una sola? | Vorremmo trasformare l'associazione in fondazione | L'associazione culturale vuole dividersi in due gruppi | Si può fare la fusione fra due onlus? | Il circolo vuole diventare una cooperativa | Che fine fanno i soci se le associazioni si fondono? | La polisportiva si separa dal calcio | Alcuni soci sono contrari a unire le associazioni | Serve il notaio per unire due associazioni?
+
+@ ar_presidente_oltre_i_poteri | persone e patrimonio | presidente di associazione che firma senza poterlo fare
++ Se il limite ai suoi poteri non è scritto nel registro delle persone giuridiche, l'associazione resta impegnata, salvo che l'altro lo sapesse. {cc:19 non possono essere opposte ai terzi, salvo che si provi che essi ne erano a conoscenza}
+> L'associazione può poi chiedere i danni al presidente. Per le associazioni non riconosciute chi ha firmato risponde anche con i propri soldi.
+? statuto; contratto firmato; registro
+~ Il presidente ha comprato un pulmino senza chiedere al consiglio | Ha firmato un prestito a nome del circolo | Il direttivo non aveva autorizzato quel contratto | Lo statuto dice che servono due firme e ne ha messa una | Dobbiamo pagare un contratto firmato solo dal presidente? | L'ex presidente ha affittato la sede di nascosto | Il fornitore pretende i soldi dall'associazione | Ha promesso un lavoro a un allenatore senza dirlo a nessuno | Il presidente ha venduto la barca del club | Un consigliere ha ordinato le divise a nome di tutti
+
+@ ar_matrimonio_solo_sulla_carta | matrimonio | sposi che si erano messi d'accordo per non vivere da sposati
++ Il matrimonio finto si può annullare se gli sposi avevano deciso di non rispettare gli obblighi. {cc:123 quando gli sposi abbiano convenuto di non adempiere agli obblighi e di non esercitare i diritti da esso discendenti}
++ C'è un anno dalle nozze, e non si può più se avete vissuto insieme come sposi. {cc:123 L'azione non può essere proposta decorso un anno dalla celebrazione del matrimonio}
+> Passato l'anno resta il divorzio, che si può chiedere subito se il matrimonio non è stato consumato.
+? data delle nozze; accordo scritto o messaggi; se avete convissuto
+~ Ci siamo sposati solo per la casa popolare | Era un favore, non abbiamo mai vissuto insieme | Ho sposato un amico per fargli avere la pensione | Dopo le nozze ognuno è tornato a casa sua, come da accordo | Avevamo scritto che era tutto finto | Matrimonio fatto per l'eredità, adesso lui non vuole annullarlo | Sono passati otto mesi da un matrimonio di facciata | Mi sono sposata solo per il mutuo | Come si annulla un matrimonio per finta? | Lei adesso pretende il mantenimento ma era un matrimonio di carta
+
+@ ar_pubblicazioni_matrimonio | matrimonio | pubblicazioni prima di sposarsi
++ Si chiedono nel Comune dove uno dei due ha la residenza, tutti e due o una persona incaricata. {cc:94 dove uno degli sposi ha la residenza} {cc:96 da ambedue gli sposi o da persona che ne ha da essi ricevuto speciale incarico}
++ Per motivi gravi il tribunale può accorciare i tempi o toglierle. {cc:100 può ridurre, per gravi motivi, il termine della pubblicazione}
+> Se uno dei due rischia la vita ci si può sposare subito, senza pubblicazioni. Fatte le pubblicazioni, ci si sposa entro centottanta giorni.
+? residenza degli sposi; data prevista; motivo dell'urgenza
+~ Quanto tempo prima devo andare in Comune per sposarmi? | Il mio fidanzato parte militare e non c'è tempo per le pubblicazioni | Abitiamo in due città diverse, dove facciamo le carte per il matrimonio? | Può andare mia madre a chiedere le pubblicazioni? | Sono incinta e vorremmo sposarci la settimana prossima | Le pubblicazioni sono scadute, dobbiamo rifarle? | Lui è in ospedale molto grave e vogliamo sposarci | Vivo all'estero e mi sposo in Italia | Il Comune ha sbagliato i nomi nelle pubblicazioni | Si può evitare che tutti sappiano che ci sposiamo?
+
+@ ar_sposarsi_in_altro_comune | matrimonio | sposarsi in un Comune diverso dalla residenza
++ Si può: il Comune delle pubblicazioni manda una richiesta scritta a quello dove volete sposarvi. {cc:109 richiede per iscritto l'ufficiale del luogo dove il matrimonio si deve celebrare}
+> Chiama prima l'altro Comune per la data e per i costi della sala: ognuno ha le sue tariffe.
+? Comune scelto; data; pubblicazioni fatte
+~ Vogliamo sposarci in un borgo sul mare ma abitiamo a Torino | Il Comune turistico chiede mille euro per la sala | Posso fare il matrimonio civile dove sono nato? | Abbiamo scelto un castello in un'altra regione | Il nostro Comune non ha mandato le carte all'altro | Mi sposo nel paese dei nonni | Ci si può sposare in Comune senza abitarci? | Il sindaco di un altro paese è un amico e vorremmo che ci sposasse lui | Quanto costa sposarsi fuori residenza? | Le nozze sono sabato e il documento non è arrivato
+
+@ ar_firma_di_tutti_e_due | matrimonio | quando serve la firma di marito e moglie in comunione
++ Le cose di tutti i giorni le può fare uno solo; per quelle importanti serve la firma di tutti e due. {cc:180 spettano disgiuntamente ad entrambi i coniugi} {cc:180 spettano congiuntamente ad entrambi i coniugi}
+> Vendere la casa, dare un'ipoteca o affittare un immobile comune sono cose importanti. Chi compra un'auto comune da uno solo di regola resta tranquillo, ma i coniugi dovranno fare i conti fra loro.
+? regime dei beni; atto da fare; a chi è intestato il bene
+~ Per vendere l'auto serve anche la firma di mia moglie? | Mio marito ha affittato il nostro appartamento da solo | Siamo in comunione, posso firmare io per i lavori in casa? | Devo chiedere a mia moglie per comprare un terreno? | La banca vuole anche la firma del coniuge | Posso disdire da sola il contratto della casa al mare di tutti e due? | Mio marito vuole fare un'ipoteca e serve la mia firma | Chi dei due può andare in causa per i beni comuni? | Ho venduto la roulotte senza dirlo a mio marito | Serve l'accordo di tutti e due per prestare la casa a un parente?
+
+@ ar_coniugi_non_decidono | matrimonio | marito e moglie che non riescono a decidere
++ Chi dei due non riesce a mettersi d'accordo può chiedere aiuto al giudice, senza formalità. {cc:145 In caso di disaccordo ciascuno dei coniugi può chiedere, senza formalità, l'intervento del giudice}
+> Serve per scelte come dove abitare o la scuola dei figli mentre si è ancora insieme. Prima conviene provare con un mediatore familiare.
+? decisione da prendere; posizioni dei due; figli
+~ Mio marito vuole trasferirsi e io no | Non siamo d'accordo su dove vivere ma non vogliamo separarci | Litighiamo su come spendere i soldi di famiglia | Lei vuole iscrivere il bimbo alla scuola privata e io no | Possiamo chiedere a un giudice senza separarci? | Mio marito decide tutto da solo | Io vorrei tornare a lavorare e lui è contrario | Non riusciamo a decidere se tenere mia madre in casa | Ogni scelta in casa diventa una guerra | C'è qualcuno che decide per noi se non troviamo un accordo?
+
+@ ar_paternita_dopo_morte_padre | figli | contestare la paternità quando il presunto padre è morto
++ Se il marito è morto prima della scadenza senza fare causa, possono farla i suoi genitori o i suoi discendenti. {cc:246 sono ammessi ad esercitarla in loro vece i discendenti o gli ascendenti}
+> Il termine nuovo parte dalla morte del padre o dalla nascita del figlio, se è nato dopo. Fate presto: è breve.
+? data della morte; data di nascita; prove
+~ Mio fratello è morto e il figlio non era suo | I nonni possono contestare la paternità del nipote? | Papà è morto prima di fare la causa di disconoscimento | Dopo il funerale abbiamo saputo che il bambino è di un altro | Il figlio nato dopo la morte del marito non gli somiglia | Vogliamo il test del DNA sul defunto | Mio figlio è morto e la nuora ha confessato | L'eredità va a un figlio che non è del morto | Mio marito voleva disconoscere il bambino ma è mancato | Il padre era in coma e non ha potuto fare causa
+
+@ ar_figlio_risulta_di_altro | figli | riconoscere un bambino che risulta figlio di un altro
++ Finché il bambino risulta figlio di un altro, non si può riconoscere. {cc:253 In nessun caso è ammesso un riconoscimento in contrasto con lo stato di figlio}
++ Se la madre è sposata, la legge considera padre il marito. {cc:231 Il marito è padre del figlio concepito o nato durante il matrimonio}
+> Prima bisogna togliere la paternità sbagliata. Il vero padre non può fare quella causa, ma può chiedere al pubblico ministero di far nominare un curatore speciale per il bambino.
+? atto di nascita; età del bambino; test del DNA
+~ Sono il vero padre ma il bimbo porta il cognome del marito di lei | Il Comune non mi fa riconoscere la bambina | L'ex di lei ha riconosciuto mio figlio prima di me | Ho il test del DNA ma risulta un altro padre | Come faccio a dare il cognome a un figlio registrato a un altro? | Suo marito non sa che il bambino è mio | Mia figlia di sei anni per legge è di un altro uomo | Posso obbligarli a dirmi se è mio figlio? | Lei non vuole che si sappia che il padre sono io
+
+@ ar_figlio_tra_parenti | figli | riconoscere un figlio nato fra parenti stretti
++ Si può, ma serve il permesso del giudice, che guarda solo il bene del figlio. {cc:251 può essere riconosciuto previa autorizzazione del giudice avuto riguardo all'interesse del figlio}
+> Vale per genitori, figli, fratelli e affini in linea retta. Fra cugini, o fra zii e nipoti, il permesso non serve.
+? legame fra i genitori; età del figlio; situazione della famiglia
+~ I genitori del bambino sono fratello e sorella | Mia madre mi ha avuto con suo zio | Il padre è il suocero della ragazza | Si può riconoscere un figlio nato da cugini? | Due fratellastri aspettano un bambino | Il Comune rifiuta il riconoscimento perché siamo parenti | Un figlio nato da un incesto può avere il cognome del padre? | Il tribunale deve autorizzare il riconoscimento? | La ragazza ha avuto un figlio dal patrigno
+
+@ ar_tutore_compiti | famiglia | che cosa deve fare un tutore
++ Il tutore si occupa della persona, la rappresenta e gestisce i suoi beni. {cc:357 Il tutore ha la cura della persona del minore, lo rappresenta in tutti gli atti civili e ne amministra i beni}
++ Prima giura davanti al giudice tutelare. {cc:349 giuramento di esercitarlo con fedeltà e diligenza}
++ Poi si fa l'inventario dei beni, con un notaio o con il cancelliere. {cc:363 L'inventario si fa col ministero del cancelliere del tribunale o di un notaio a ciò delegato dal giudice tutelare}
++ L'incarico è gratuito, ma il giudice può dare un'indennità giusta. {cc:379 L'ufficio tutelare è gratuito} {cc:379 può assegnare al tutore un'equa indennità}
+> Tieni un quaderno con entrate, uscite e ricevute: ogni anno devi rendere conto al giudice.
+? decreto di nomina; beni e redditi; spese abituali
+~ Da domani sono la tutrice di mia sorella interdetta | Il giudice tutelare vuole il mio giuramento | Devo fare un inventario delle cose di mio fratello | Come tutore posso firmare per la scuola del ragazzo? | Quali carte devo portare al giudice tutelare ogni anno? | Sono il tutore di un ragazzo straniero solo | Posso usare i suoi soldi per comprargli i vestiti? | Un tutore viene pagato? | Ho paura di sbagliare come tutore
+
+@ ar_tutore_contro_interessi | famiglia | tutore con interessi contrari a quelli di chi assiste
++ In quel caso al suo posto agisce il protutore. {cc:360 Il protutore rappresenta il minore nei casi in cui l'interesse di questo è in opposizione con l'interesse del tutore}
++ Se anche lui ha un conflitto, il giudice nomina un curatore speciale. {cc:360 il giudice tutelare nomina un curatore speciale}
+> Segnala il conflitto al giudice tutelare prima dell'atto: dopo bisogna fare causa per annullarlo.
+? decreto di nomina; atto da fare; motivo del conflitto
+~ Il tutore di mia cugina vuole comprare la sua casa | Mio zio è il mio tutore ed è anche erede con me | Il tutore e il ragazzo sono in causa per la stessa eredità | A che cosa serve il protutore? | La tutrice affitta a sé stessa l'appartamento del minore | Il tutore vuole dividere i beni con chi assiste | Chi firma quando il tutore è dall'altra parte? | Il protutore non fa niente | Il tutore ha prestato a sua moglie i soldi del nipote | C'è un conflitto fra me e la persona che assisto
+
+@ ar_tutore_creditore | famiglia | tutore che ha debiti o crediti con chi assiste
++ Deve dirlo prima che si chiuda l'inventario. {cc:367 deve esattamente dichiararli prima della chiusura dell'inventario}
++ Se gli viene chiesto e non lo dice, perde il suo credito; se nasconde un debito può essere tolto dall'incarico. {cc:368 decade da ogni suo diritto} {cc:368 può essere rimosso dalla tutela}
+> Scrivilo nell'inventario con le prove, anche per somme piccole.
+? inventario; prova del credito o del debito; nomina
+~ Avevo prestato soldi a mio fratello e adesso sono il suo tutore | Il tutore doveva dei soldi a mia madre e non l'ha detto | Posso riprendermi quello che ho anticipato prima di diventare tutore? | Nell'inventario ho dimenticato un mio credito | Il tutore si è pagato un vecchio debito dal conto dell'interdetto | La tutrice non ha detto che viveva nella casa del minore senza pagare | Ho pagato io le spese del nipote prima della nomina | Il notaio mi ha chiesto se avevo crediti verso il ragazzo | Rischio l'incarico se dichiaro un debito in ritardo?
+
+@ ar_soldi_del_minore_investiti | famiglia | come investire i soldi di un minore o di un interdetto
++ Il tutore deve chiedere il permesso del giudice e scegliere investimenti sicuri. {cc:372 devono, previa autorizzazione del giudice tutelare, essere dal tutore investiti}
++ Le decisioni prese senza il permesso si possono annullare. {cc:377 possono essere annullati su istanza del tutore o del minore o dei suoi eredi o aventi causa}
+> Porta al giudice due o tre proposte scritte della banca o della posta, con costi e rischi.
+? somma; proposta della banca; decreto di nomina
+~ Mio nipote ha ereditato centomila euro e io sono il tutore | La banca mi propone un fondo per i soldi dell'interdetto | Posso comprare un appartamento con i soldi del ragazzo che assisto? | Il risarcimento del bambino è fermo sul conto | Il tutore ha comprato azioni e ha perso tutto | Come faccio fruttare i risparmi di mia sorella interdetta? | Il vecchio tutore aveva investito senza chiedere | Posso mettere i soldi del minore in buoni postali? | La posta vuole il permesso del giudice | Vorrei prestare i soldi del pupillo a mio figlio
+
+@ ar_conto_finale_tutore | famiglia | conti del tutore alla fine dell'incarico
++ Il giudice chiama chi era assistito a guardare i conti e a dire se qualcosa non va. {cc:386 a esaminare il conto e a presentare le loro osservazioni}
++ Per un anno dopo l'approvazione, tutore ed ex assistito non possono fare accordi fra loro. {cc:388 Nessuna convenzione tra il tutore e il minore divenuto maggiore può aver luogo}
+> Compiuti i diciotto anni chiedi copia di tutti i rendiconti al tribunale. Le azioni sulla tutela scadono in cinque anni.
+? rendiconti; estratti conto; data dei diciotto anni
+~ Ho compiuto diciotto anni e voglio sapere dove sono finiti i miei soldi | Mio zio era il mio tutore e non mi mostra i conti | Il tutore mi chiede di firmare che è tutto a posto | Posso vendere la casa al mio ex tutore? | Il giudice mi ha chiamato per vedere il rendiconto | Dopo la morte dell'interdetto chi controlla i conti? | Mancano ventimila euro dal conto che gestiva la tutrice | Ho finito di fare il tutore, che cosa devo consegnare? | Quanto tempo ho per contestare i conti della tutela? | L'ex tutore vuole un regalo per il lavoro fatto
+
+@ ar_tutore_dieci_anni | famiglia | smettere di fare il tutore dopo tanti anni
++ Per un interdetto o un inabilitato nessuno è obbligato a continuare oltre dieci anni. {cc:426 Nessuno è tenuto a continuare nella tutela dell'interdetto o nella curatela dell'inabilitato oltre dieci anni}
++ Fanno eccezione il coniuge, il convivente stabile, i genitori, i nonni, i figli e i nipoti. {cc:426 degli ascendenti o dei discendenti}
+> Scrivi al giudice tutelare e resta in carica finché non nomina un altro.
+? data della nomina; legame di parentela; motivo
+~ Sono tutore di un cugino da undici anni e sono stanco | Faccio da curatrice a un vicino dal 2012 | Mio fratello è interdetto e me ne occupo da quindici anni | Posso lasciare la tutela di mia zia? | Il giudice dice che devo continuare | Sono la madre, devo fare la tutrice per sempre? | Dopo tanto tempo voglio che la tutela passi a un altro | Quanto dura l'incarico di tutore? | Ho settant'anni e curo un estraneo da dodici | Vorrei che la tutela dello zio andasse a mio fratello
+
+@ ar_fratelli_stesso_tutore | famiglia | un solo tutore per più fratelli
++ Di regola i fratelli hanno lo stesso tutore, salvo motivi particolari. {cc:347 È nominato un solo tutore a più fratelli e sorelle}
++ Se fra loro ci sono interessi opposti, il giudice nomina un curatore speciale. {cc:347 il giudice tutelare nomina ai minori un curatore speciale}
+> Chiedi che i fratelli restino insieme: il giudice deve tenere conto dei loro legami.
+? età dei fratelli; dove vivono; parenti disponibili
+~ I miei tre nipoti sono orfani, avranno tutori diversi? | Vogliono dividere due fratellini fra gli zii | Posso fare da tutore solo a uno dei fratelli? | Due sorelle litigano per l'eredità e hanno lo stesso tutore | Mia cognata è morta e i bambini sono quattro | Il giudice ha nominato due tutori per i miei cugini | I fratelli maggiori possono occuparsi dei piccoli? | Il tutore preferisce un fratello all'altro | Serve un tutore per ogni bambino? | I gemelli rischiano di essere separati
+
+@ ar_urgenza_prima_del_tutore | famiglia | decisioni urgenti prima che arrivi il tutore
++ Finché il tutore non ha iniziato, decide il giudice tutelare, anche su richiesta di un parente. {cc:361 spetta al giudice tutelare di dare} {cc:361 i provvedimenti urgenti che possono occorrere per la cura del minore}
+> Vai in cancelleria con un foglio che spiega l'urgenza e i documenti: per le cure salvavita i medici non aspettano.
+? urgenza; documenti del minore; nomina in corso
+~ Il bambino deve essere operato e non ha ancora un tutore | Mio nipote è rimasto solo e bisogna pagare la scuola | Il giudice non ha ancora nominato nessuno e la casa va in rovina | Chi firma per il ragazzo mentre aspettiamo la nomina? | La banca ha bloccato il conto e mancano i soldi per mangiare | Bisogna decidere subito dove dorme la bambina | Il tutore è nominato ma non ha ancora giurato | L'ospedale chiede una firma per un orfano | I ladri possono entrare nella casa vuota del minore | Serve un permesso urgente per portarlo all'estero
+
+@ ar_interdizione_visita_giudice | famiglia | il giudice incontra la persona da interdire
++ Nessuno può essere interdetto o inabilitato senza che il giudice lo abbia incontrato. {cc:419 Non si può pronunziare l'interdizione o l'inabilitazione senza che si sia proceduto all'esame dell'interdicendo o dell'inabilitando}
++ Durante la causa si può passare da una misura all'altra. {cc:418 può essere dichiarata anche d'ufficio l'inabilitazione per infermità di mente}
++ La decisione vale dal giorno in cui la sentenza è pubblicata. {cc:421 producono i loro effetti dal giorno della pubblicazione della sentenza}
+> La persona può avere un suo avvocato. Se non può muoversi, il giudice va da lei. Quasi sempre oggi basta l'amministratore di sostegno.
+? certificati; dove si trova la persona; ricorso
+~ Vogliono interdire mia madre, dovrà andare in tribunale? | Il giudice viene a casa a parlare con il nonno | Mio figlio non parla, come fa il giudice a sentirlo? | Mi hanno chiesto di farmi interdire e io sto bene | Che domande fa il giudice per l'interdizione? | Lo zio è in una clinica e non può spostarsi | Da quando vale l'interdizione? | I contratti fatti prima della sentenza restano validi? | Mia sorella ha chiesto la mia inabilitazione per i soldi | Posso difendermi se i figli mi vogliono interdire?
+
+@ ar_attivita_inabilitato | impresa | negozio di una persona inabilitata
++ Può continuare l'attività solo con il permesso del giudice tutelare. {cc:425 L'inabilitato può continuare l'esercizio dell'impresa commerciale soltanto se autorizzato dal giudice tutelare}
++ Il giudice può chiedere che ci sia un'altra persona a dirigere. {cc:425 può essere subordinata alla nomina di un institore}
+> Il permesso va scritto nel registro delle imprese. Può continuare un'attività che c'era già, non aprirne una nuova.
+? sentenza; tipo di attività; chi può dirigerla
+~ Mio marito è stato inabilitato e ha un negozio | Il giudice ha inabilitato papà per il gioco e lui ha un bar | L'inabilitato può aprire una nuova partita IVA? | Chi manda avanti l'officina di mio fratello inabilitato? | La Camera di Commercio chiede l'autorizzazione del giudice | Zio inabilitato con un'azienda agricola | Può firmare le fatture una persona inabilitata? | Vorremmo nominare un direttore per il ristorante della mamma | I fornitori non si fidano più perché è inabilitato | La ditta di un inabilitato può continuare?
+
+@ ar_minore_impresa | impresa | minorenne che vuole avere un'attività
++ Solo il minorenne emancipato può farlo da solo, con il permesso del giudice tutelare. {cc:397 può esercitare un'impresa commerciale senza l'assistenza del curatore se è autorizzato dal giudice tutelare}
++ Il permesso può essere tolto. {cc:397 L'autorizzazione può essere revocata dal giudice tutelare}
+> Gli altri minorenni non possono iniziare un'attività; possono solo continuare, con il permesso del tribunale, quella ricevuta in eredità o in dono.
+? età; se è sposato; tipo di attività
+~ Mio figlio di sedici anni vende online, può aprire la partita IVA? | Ho diciassette anni e voglio aprire un negozio | Mia figlia fa la youtuber e guadagna bene | Il ragazzo ha ereditato la pizzeria del padre | Un minorenne può essere titolare di una ditta? | Sono sposata a diciassette anni e vorrei un salone di bellezza | A che età si può aprire un'impresa? | Mio nipote ripara computer e si fa pagare | Il commercialista dice che a quindici anni non si può | Un ragazzo emancipato può firmare per la sua ditta?
+
+@ ar_genitore_lontano | figli | un genitore è lontano o malato: chi decide
++ Se uno dei due non può occuparsi del figlio, decide l'altro da solo. {cc:317 questa è esercitata in modo esclusivo dall'altro}
++ La separazione da sola non toglie i poteri a nessuno dei due. {cc:317 non cessa a seguito di separazione}
+> Se la lontananza dura, fatti dare un documento che lo prova: scuole e ospedali spesso lo chiedono.
+? motivo dell'assenza; decisione da prendere; provvedimenti del giudice
+~ Il padre lavora su una nave per sei mesi e devo firmare io | Mia moglie è in coma, chi decide per i bambini? | Il papà è in carcere e serve una firma per la scuola | Non riesco a trovare l'altro genitore da un anno | Lui vive in Australia e non risponde | La mamma è ricoverata in psichiatria | Posso firmare da sola il consenso medico se lui è all'estero? | Il mio ex è sparito e devo iscrivere il bambino a scuola | Siamo separati, comando solo io sui figli? | Il padre è malato grave e non può più decidere
+
+@ ar_genitore_compra_dal_figlio | figli | genitore che compra o usa i beni del figlio minorenne
++ Un genitore non può comprare i beni del figlio, nemmeno all'asta o con un prestanome. {cc:323 rendersi acquirenti direttamente o per interposta persona dei beni e dei diritti del minore}
++ Gli atti fatti senza i permessi previsti si possono annullare. {cc:322 possono essere annullati su istanza dei genitori esercenti la}
+> Chiede l'annullamento il figlio stesso, i suoi eredi o l'altro genitore. Se il bene va venduto, serve il permesso del giudice tutelare.
+? atto fatto; età del figlio; eventuale permesso del giudice
+~ Papà si è comprato la casa che mi aveva lasciato la nonna | Mio marito vuole comprare il terreno intestato a nostro figlio | L'ex ha venduto la macchina del bambino a suo fratello | Mia madre ha ceduto la mia quota quando avevo dieci anni | Il padre ha preso all'asta l'appartamento della figlia | Posso comprare io la parte di eredità di mia figlia minorenne? | A diciott'anni ho scoperto che i miei hanno venduto tutto | I genitori hanno rinunciato alla mia eredità senza giudice | Mio fratello piccolo ha una casa e la mamma vuole intestarsela | Ha usato un amico per comprare i beni del figlio
+
+@ ar_creditori_e_beni_del_figlio | figli | creditori del genitore e beni del figlio
++ Il diritto dei genitori di usare i redditi del figlio non si può vendere, ipotecare o pignorare. {cc:326 non può essere oggetto di alienazione, di pegno o di ipoteca né di esecuzione da parte dei creditori}
++ I creditori non possono prendere i frutti per debiti che non riguardano la famiglia, se lo sapevano. {cc:326 L'esecuzione sui frutti dei beni del figlio da parte dei creditori dei genitori}
+> La casa intestata al figlio resta sua. Attenzione però: se gliel'hai donata per sfuggire ai debiti, i creditori possono contestare la donazione.
+? intestazione dei beni; debiti; data della donazione
+~ Ho debiti e la casa è di mio figlio di otto anni | Possono pignorare l'affitto dell'appartamento di mia figlia? | L'Agenzia vuole i soldi del conto del bambino | Il libretto è intestato al minore ma i debiti sono miei | Un creditore di mio marito vuole i beni dei nostri figli | Hanno bloccato il conto di mio figlio per colpa mia | I soldi del risarcimento del bambino sono al sicuro dai creditori? | Il pignoramento ha colpito la rendita del figlio minorenne
+
+@ ar_moglie_dello_scomparso | famiglia | mantenimento per il coniuge di una persona scomparsa
++ Il marito o la moglie di chi è dichiarato assente può chiedere un assegno, se ha bisogno. {cc:51 può ottenere dal tribunale, in caso di bisogno, un assegno alimentare}
+> L'assenza si può chiedere dopo un anno dalle ultime notizie, la morte presunta dopo cinque. Prima si può chiedere un curatore per i beni.
+? data delle ultime notizie; redditi; denuncia di scomparsa
+~ Come vivo se lui non si trova più? | Il marito disperso in mare aveva lui i risparmi | Posso usare i soldi del coniuge scomparso? | È uscito di casa nel 2023 e non è mai tornato | Ho due figli e il padre è introvabile da anni | La banca non mi dà niente perché lui risulta vivo | Posso avere la pensione di un marito scomparso? | Mia sorella è senza soldi perché il marito è disperso
+
+@ ar_anagrafe_distrutta | uffici | atto di nascita o di morte perso o distrutto
++ Se i registri sono andati persi o l'atto non c'è, nascita e morte si provano con ogni mezzo. {cc:452 la prova della nascita o della morte può essere data con ogni mezzo}
++ Quello che il funzionario ha visto di persona fa prova piena; quello che gli è stato detto vale fino a prova contraria. {cc:451 Le dichiarazioni dei comparenti fanno fede fino a prova contraria}
+> Cerca battesimo, pagelle, foglio matricolare e vecchi stati di famiglia, poi chiedi al tribunale di ricostruire l'atto.
+? Comune e anno; documenti che hai; motivo della perdita
+~ L'archivio del Comune è bruciato e non trovo l'atto del nonno | Mio padre è nato in un paese che non esiste più | Durante la guerra i registri sono stati distrutti | L'atto di nascita ha la data sbagliata | Il Comune dice che la nonna non risulta nata | Mi serve l'atto di morte del bisnonno e non c'è | Sono nato in casa e nessuno mi ha registrato | Il terremoto ha distrutto l'anagrafe | Il parroco ha il battesimo ma il Comune non ha la nascita | Come dimostro quando è morto un parente emigrato?
+
+@ ar_adottare_chi_ho_assistito | famiglia | adottare la persona di cui sono stato tutore
++ Si può solo dopo che il giudice ha approvato i conti e i beni sono stati restituiti. {cc:295 se non dopo che sia stato approvato il conto della sua amministrazione}
++ Due persone possono adottare lo stesso adulto solo se sono sposate fra loro. {cc:294 salvo che i due adottanti siano marito e moglie}
+> Prepara il rendiconto finale e chiudi ogni debito prima di chiedere l'adozione.
+? conti della tutela; età; consenso di tutti
+~ Ero il tutore di un ragazzo, adesso è grande e vorrei adottarlo | Posso adottare la ragazza che ho cresciuto come tutrice? | Ho fatto il tutore per dieci anni e voglio dargli il mio cognome | L'adozione è ferma perché mancano i conti della tutela | Due fratelli possono adottare la stessa persona? | Il giudice vuole il rendiconto prima dell'adozione | Mia zia nubile e mio zio possono adottarmi insieme? | Ho cresciuto da tutrice due sorelle e ora vorrei farle diventare mie figlie | L'ex tutore mi propone di diventare suo figlio adottivo | Prima di adottare la mia ex pupilla devo restituirle la casa?
+
+@ ar_cognome_adottato_adulto | famiglia | cognome di chi è adottato da adulto
++ L'adottato prende il cognome di chi lo adotta e lo mette davanti al suo. {cc:299 L'adottato assume il cognome dell'adottante e lo antepone al proprio}
+> La Corte costituzionale nel 2023 ha permesso di metterlo anche dopo il proprio, se tutti sono d'accordo: chiedilo nel ricorso. I tuoi documenti andranno rifatti.
+? cognomi; accordo di tutti; figli dell'adottato
+~ Se mi faccio adottare a quarant'anni cambio cognome? | Vorrei tenere prima il mio cognome dopo l'adozione | Mi adotta lo zio e ho lo studio con il mio nome | Il giudice ha messo il cognome nuovo davanti | Posso farmi adottare senza prendere il cognome? | Dopo l'adozione da grande devo rifare la patente? | Il mio patrigno mi adotta, come mi chiamerò? | Adottata da adulta con due cognomi | Vorrei che il nuovo cognome fosse il secondo
+
+@ ar_giudice_tutelare_a_che_serve | famiglia | che cosa fa il giudice tutelare
++ In ogni tribunale controlla tutele, curatele e amministrazioni di sostegno. {cc:344 soprintende alle tutele e alle curatele}
++ Controlla anche che i genitori rispettino le condizioni decise dal tribunale. {cc:337 deve vigilare sull'osservanza delle condizioni che il tribunale abbia stabilito}
+> A lui si chiedono i permessi per vendere beni di minorenni, incassare capitali o firmare per chi non può. Molte richieste si fanno senza avvocato.
+? persona da proteggere; atto da fare; tribunale di residenza
+~ A chi chiedo il permesso per vendere la casa di mio figlio? | Che differenza c'è fra giudice tutelare e tribunale? | Devo scrivere al giudice tutelare, come si fa? | Serve l'avvocato per andare dal giudice tutelare? | Il giudice tutelare non risponde da mesi | Dove si trova il giudice tutelare della mia zona? | Il giudice tutelare può togliermi l'incarico? | L'ospedale ha avvisato il giudice tutelare | Quanto costa un ricorso al giudice tutelare? | Vorrei lamentarmi di una decisione del giudice tutelare

@@ -1,0 +1,160 @@
+# Fisco: controlli, notifiche, riscossione e pignoramenti dell'Agenzia Riscossione (28/12/2026)
+
+@ ar_fisco_due_volte | tributi | Fisco che controlla due volte lo stesso anno
++ Per ogni tassa e per ogni anno il Fisco può fare l'accertamento una volta sola, salvo i casi previsti da una legge precisa. {l212:9bis l'amministrazione finanziaria eserciti l'azione accertativa relativamente a ciascun tributo una sola volta per ogni periodo d'imposta}
++ Può però rifare l'atto per correggere errori di forma. {l212:9bis ferma l'emendabilità di vizi formali e procedurali}
++ Un primo accertamento parziale, basato su una segnalazione, non chiude sempre il conto. {dpr600:41bis Senza pregiudizio dell'ulteriore azione accertatrice nei termini stabiliti}
+> Metti vicini i due atti e confronta tassa, anno e motivi: se sono gli stessi, la doppia contestazione va scritta nel ricorso.
+? i due avvisi; anno e imposta; date di notifica
+~ Mi è arrivato un secondo accertamento per lo stesso anno | L'Agenzia mi aveva già controllato il 2021 e ora ricomincia | Due avvisi diversi per la stessa dichiarazione | Avevo già chiuso con il Fisco e mi riscrivono sullo stesso anno | Possono rifarmi i conti dopo che ho già pagato? | Hanno annullato l'avviso e me ne hanno mandato uno più alto | Prima mi contestavano gli affitti, adesso anche il resto dello stesso anno | Quante volte può tornare il Fisco sullo stesso periodo? | Mi chiedono di nuovo le tasse che avevo già discusso con l'ufficio | Un altro ufficio controlla la stessa annualità già chiusa
+
+@ ar_notifica_fisco_sbagliata | tributi | atto del Fisco notificato male
++ Se la consegna è fatta contro le regole è nulla, ma il difetto si sana se l'atto ti è arrivato lo stesso e lo contesti nei tempi. {l212:7sexies la notificazione eseguita in violazione delle norme di legge è nulla, ma la nullità può essere sanata dal raggiungimento dello scopo dell'atto}
++ Se manca di elementi essenziali, o è diretta a chi non c'entra o è morto, è come se non esistesse e l'atto non ha effetto. {l212:7sexies priva dei suoi elementi essenziali} {l212:7sexies L'inesistenza della notificazione di un atto recettizio ne comporta l'inefficacia}
++ Di regola l'atto va consegnato a te o nel tuo domicilio fiscale. {dpr600:60 la notificazione deve essere fatta nel domicilio fiscale del destinatario}
+> Non fermarti al difetto di consegna: conserva la busta e la ricevuta e fai comunque il ricorso nei sessanta giorni da quando hai avuto l'atto.
+? busta e relata; data e luogo di consegna; chi ha firmato
+~ L'avviso delle tasse l'ha preso il vicino di casa | La cartella è stata lasciata a un indirizzo dove non abito da anni | L'atto del Fisco è intestato a mio padre che era già morto | Il messo ha scritto che non c'ero ma ero in casa | L'accertamento è arrivato con una posta privata, è valido? | Hanno consegnato la busta aperta al portiere | La PEC dell'Agenzia era vuota, senza allegato | La raccomandata delle imposte l'ha firmata uno sconosciuto | Il Fisco ha spedito tutto al vecchio studio che ho chiuso | Sulla ricevuta la firma non è la mia e dicono che l'atto è notificato
+
+@ ar_motivi_ricorso_fisco | tributi | motivi da scrivere subito nel ricorso contro il Fisco
++ Un atto del Fisco si può far annullare per ogni violazione di legge: competenza, procedura, partecipazione del contribuente. {l212:7bis sono annullabili per violazione di legge, ivi incluse le norme sulla competenza, sul procedimento, sulla partecipazione del contribuente}
++ Tutti i motivi vanno scritti nel primo ricorso: dopo non si possono aggiungere e il giudice non li cerca da solo. {l212:7bis a pena di decadenza, con il ricorso introduttivo del giudizio dinanzi alla Corte di giustizia tributaria di primo grado e non sono rilevabili d'ufficio}
++ Fanno eccezione i difetti più gravi, che rendono l'atto nullo: si possono far valere sempre. {l212:7ter sono rilevabili d'ufficio in ogni stato e grado del giudizio}
+> Prima di depositare fai l'elenco completo dei difetti: forma, firma, motivazione, termini, calcoli e merito.
+? atto impugnato; data di notifica; difetti trovati
+~ Mi sono accorto di un altro errore dell'avviso dopo aver fatto ricorso | Nel ricorso tributario ho dimenticato un motivo importante | Posso aggiungere contestazioni alla causa contro l'Agenzia? | Il giudice tributario può vedere da solo che l'atto è sbagliato? | L'avviso viene da un ufficio che non era competente | Non mi hanno mai ascoltato prima di mandarmi l'accertamento | In appello posso dire una cosa nuova contro il Fisco? | Che differenza c'è fra atto nullo e annullabile delle tasse? | Hanno saltato un passaggio obbligatorio prima dell'avviso | Che cosa devo scrivere nel ricorso contro le imposte?
+
+@ ar_indicazioni_fisco_seguite | tributi | sanzioni a chi ha seguito le indicazioni del Fisco
++ Se hai fatto quello che diceva un atto dell'amministrazione, poi cambiato, non si pagano sanzioni né interessi di mora. {l212:10 Non sono irrogate sanzioni né richiesti interessi moratori al contribuente, qualora egli si sia conformato a indicazioni contenute in atti dell'amministrazione finanziaria}
++ Lo stesso vale se la regola era davvero incerta o se lo sbaglio è solo di forma e non c'è tassa da pagare. {l212:10 obiettive condizioni di incertezza sulla portata e sull'ambito di applicazione della norma tributaria} {l212:10 mera violazione formale senza alcun debito di imposta}
+> La tassa di solito resta dovuta: quello che cade sono sanzioni e interessi. Conserva la circolare, la risposta scritta o la schermata su cui ti sei basato.
+? circolare o risposta seguita; atto ricevuto; date
+~ Ho fatto come diceva la circolare e ora mi multano | L'impiegato dell'Agenzia mi aveva detto di fare così | Hanno cambiato idea sull'agevolazione e vogliono le sanzioni | Sul loro sito c'era scritto che non dovevo pagare | La legge sulle tasse era confusa e ho sbagliato in buona fede | Ho seguito le istruzioni del modello e mi contestano lo stesso | Mi sanzionano per una crocetta sbagliata anche se ho pagato tutto | Prima l'Agenzia rispondeva in un modo, adesso nel modo opposto | Il ritardo è nato da un errore del loro sistema | Posso far togliere le sanzioni se mi avevano dato un'informazione sbagliata?
+
+@ ar_garante_contribuente | tributi | rivolgersi al Garante del contribuente
++ Puoi segnalare per iscritto al Garante nazionale ritardi, scorrettezze o comportamenti assurdi degli uffici fiscali. {l212:13 sulla base di segnalazioni scritte del contribuente o di qualsiasi altro soggetto che lamenti disfunzioni, irregolarità, scorrettezze, prassi amministrative anomale o irragionevoli}
++ Il Garante può richiamare gli uffici, anche per i rimborsi che non arrivano nei tempi. {l212:13 al rispetto dei termini previsti per il rimborso d'imposta}
++ Ci si può rivolgere a lui anche durante una verifica fatta in modo scorretto. {l212:12 può rivolgersi anche al Garante del contribuente}
+> Attenzione: la segnalazione non ferma i termini. Se hai un avviso o una cartella, il ricorso va fatto comunque in tempo.
+? ufficio coinvolto; che cosa è successo; lettere già mandate
+~ L'Agenzia delle Entrate non mi risponde da un anno, a chi mi lamento? | Allo sportello delle tasse mi hanno trattato malissimo | Esiste un difensore civico per il Fisco? | Continuano a mandarmi lettere già annullate | Il rimborso è fermo e nessuno sa dirmi perché | I funzionari che mi controllano si comportano in modo scorretto | Come si fa una segnalazione contro l'ufficio imposte? | L'ufficio perde sempre i miei documenti | Mi rimbalzano da un ufficio all'altro delle Entrate | C'è qualcuno che controlla il lavoro dell'Agenzia delle Entrate?
+
+@ ar_tasse_pagate_da_un_altro | tributi | tasse pagate da un altro al posto di chi le deve
++ Si può accordarsi perché un altro paghi le tasse, ma chi le doveva resta sempre obbligato. {l212:8 È ammesso l'accollo del debito d'imposta altrui senza liberazione del contribuente originario}
+> Tieni la ricevuta: se l'altro non versa, l'Agenzia torna da te. Rifiuta le offerte di chi dice di pagare le tue tasse con crediti d'imposta suoi: la legge lo vieta.
+? accordo scritto; tassa e anno; ricevute
+~ Mio figlio vuole pagare le mie tasse arretrate | Il compratore si è impegnato a saldare le mie imposte e non l'ha fatto | Una società si offre di pagarmi le tasse con i suoi crediti | Posso versare l'F24 di mia madre? | L'ex marito doveva pagare le mie tasse per accordo e non paga | Se un amico paga la mia imposta io sono a posto? | Mi propongono di saldare il debito con il Fisco a metà prezzo tramite un'altra ditta | Il socio aveva promesso di pagare le tasse dell'altro | Chi risponde se chi doveva versare al posto mio non versa? | Si possono usare i crediti d'imposta di un altro per i miei debiti?
+
+@ ar_rata_fisco_saltata | tributi | rata saltata di un avviso bonario o di un accordo con il Fisco
++ Se non paghi la prima rata, o un'altra rata prima che scada la successiva, perdi le rate e ti chiedono tutto con sanzioni piene. {dpr602:15ter comporta la decadenza dal beneficio della rateazione}
++ Non perdi niente se hai pagato poco meno, fino al tre per cento, o la prima rata con non più di sette giorni di ritardo. {dpr602:15ter per una frazione non superiore al 3 per cento} {dpr602:15ter tardivo versamento della prima rata, non superiore a sette giorni}
++ La rata pagata in ritardo ma prima della successiva si sistema con il ravvedimento. {dpr602:15ter entro il termine di pagamento della rata successiva ovvero, in caso di ultima rata}
+> Paga subito la rata dimenticata con la piccola sanzione: ogni giorno conta fino alla scadenza della rata dopo.
+? piano delle rate; rata saltata e data; importo
+~ Ho dimenticato una rata dell'avviso bonario | Ho pagato con tre giorni di ritardo la prima rata alle Entrate | La banca non ha eseguito la rata dell'accertamento con adesione | Ho versato venti euro in meno sulla rata del Fisco | Ho perso la rateizzazione per una sola rata saltata? | Mi chiedono tutto insieme perché ho pagato tardi | Quanto ritardo è permesso sulle rate dell'Agenzia delle Entrate? | Ho saltato la terza rata trimestrale delle tasse | Come rimedio a una rata scaduta la settimana scorsa? | È arrivata la cartella perché avevo sbagliato una rata dell'accordo con il Fisco
+
+@ ar_crediti_comune_cartelle | tributi | pagare le cartelle con i soldi che deve un ente pubblico
++ Chi aspetta soldi da un ente pubblico per lavori, forniture o prestazioni può usarli per pagare le cartelle. {dpr602:28quater possono essere compensati con le somme dovute a seguito di iscrizione a ruolo}
++ Serve che il credito sia certificato sulla piattaforma dei crediti commerciali. {dpr602:28quater L'estinzione del debito a ruolo è condizionata alla verifica dell'esistenza e validità della certificazione}
+> Chiedi prima la certificazione all'ente e poi porta tutto all'Agenzia Riscossione. Controlla la data delle cartelle: valgono solo quelle affidate entro i limiti fissati dalla legge.
+? fatture all'ente; certificazione; elenco delle cartelle
+~ Il Comune mi deve ventimila euro e io ho cartelle | L'ospedale non mi paga le forniture e il Fisco mi pignora | Posso scalare le tasse dai soldi che aspetto dalla Regione? | La mia ditta è creditrice dello Stato ma ha debiti con lo Stato | Lavoro per la scuola che non paga, come faccio con le cartelle? | Si possono compensare i crediti verso l'ente con i ruoli? | Ho la certificazione del credito, a che cosa mi serve? | Avanzo una parcella dal ministero e devo dei soldi al Fisco | Come si chiede di certificare un credito verso il Comune? | Mi bloccano i conti anche se la Provincia mi deve più di quanto devo io
+
+@ ar_cartella_pagata_in_parte | tributi | pagare solo una parte di una cartella
++ L'Agenzia Riscossione non può rifiutare un pagamento parziale di somme già scadute. {dpr602:31 non può rifiutare pagamenti parziali di rate scadute}
++ I soldi vanno prima sul debito più vecchio, e agli interessi e spese solo dopo aver coperto l'imposta e le sanzioni. {dpr602:31 iniziando dalla più remota, al debito d'imposta}
+> Pagare un pezzo non ferma da solo i pignoramenti: per quello serve la rateizzazione. Fatti dare la ricevuta che indica quale cartella hai pagato.
+? cartelle e importi; somma disponibile; atti già ricevuti
+~ Posso pagare solo una parte della cartella? | Ho mille euro e una cartella da cinquemila | Vorrei versare un acconto alla Riscossione | Allo sportello non volevano un pagamento parziale | Pago cento euro al mese per conto mio senza piano, va bene? | Se do un acconto mi tolgono il fermo? | Ho pagato una cartella ma i soldi sono andati su un'altra | In che ordine scalano i pagamenti alle Entrate Riscossione? | Ho più cartelle, quale pago per prima? | Voglio pagare le tasse ma non le sanzioni della cartella
+
+@ ar_pagamento_bloccato_cartelle | tributi | ente pubblico che non paga perché ho cartelle
++ Prima di pagare più di cinquemila euro l'ente pubblico controlla se hai cartelle non pagate almeno per quella cifra e, se ci sono, si ferma e avvisa la Riscossione. {dpr602:48bis prima di effettuare, a qualunque titolo, il pagamento di un importo superiore a cinquemila euro, verificano}
++ Per stipendi e indennità di lavoro il controllo parte da duemilacinquecento euro. {dpr602:48bis si applicano anche al pagamento di importi superiori a duemilacinquecento euro}
++ Per i compensi dei professionisti, dal quindici giugno duemilaventisei, si controllano anche le somme più piccole. {dpr602:48bis a decorrere dal 15 giugno 2026, anche al pagamento di importi fino a 5.000 euro}
++ Se hai già ottenuto le rate, il blocco non si applica. {dpr602:48bis che abbiano ottenuto la dilazione del pagamento ai sensi dell'articolo 19}
+> Chiedi la rateizzazione delle cartelle e manda la prova all'ente: il pagamento può ripartire.
+? importo atteso ed ente; cartelle aperte; piano di rate
+~ Il Comune non mi paga la fattura perché ho una cartella | Mi hanno bloccato il TFR statale per debiti con il Fisco | Il tribunale non mi liquida il gratuito patrocinio per le mie cartelle | L'ente dice che risulto inadempiente | Lo stipendio arretrato da insegnante è fermo per le tasse non pagate | Se chiedo le rate l'ospedale mi paga la fornitura? | Hanno girato alla Riscossione i soldi che mi doveva la Regione | Da quale cifra controllano se ho debiti prima di pagarmi? | Sono un avvocato e lo Stato non mi paga perché ho cartelle | L'università trattiene il mio compenso per vecchie imposte
+
+@ ar_intimazione_pagamento | tributi | intimazione di pagamento prima del pignoramento
++ Se è passato più di un anno dalla cartella, prima di pignorare devono mandarti un avviso che dà cinque giorni per pagare. {dpr602:50 l'espropriazione stessa deve essere preceduta dalla notifica} {dpr602:50 l'intimazione ad adempiere l'obbligo risultante dal ruolo entro cinque giorni}
++ L'avviso vale un anno: poi va rifatto. {dpr602:50 perde efficacia trascorso un anno dalla data della notifica}
+> Hai sessanta giorni per contestarla, per esempio se il debito nel frattempo si è prescritto, ma i pignoramenti possono partire dopo cinque. Se vuoi le rate, chiedile subito.
+? intimazione; cartelle indicate e date; ultimi atti ricevuti
+~ Mi è arrivata un'intimazione di pagamento dalla Riscossione | Dicono che ho cinque giorni per pagare vecchie cartelle | Hanno pignorato senza avvisarmi, la cartella era di quattro anni fa | Che cos'è l'intimazione ad adempiere? | L'avviso dei cinque giorni è di due anni fa, vale ancora? | Nell'intimazione ci sono cartelle del 2009 | Posso fare ricorso contro l'intimazione dell'Agenzia Riscossione? | Dopo la cartella non ho più saputo nulla e ora mi minacciano il pignoramento | Se non pago entro cinque giorni che cosa succede? | L'intimazione parla di una cartella che non conosco
+
+@ ar_opporsi_pignoramento_fisco | tributi | opporsi al pignoramento dell'Agenzia Riscossione
++ Davanti al giudice ordinario si può sempre dire che quel bene non si poteva pignorare. {dpr602:57 fatta eccezione per quelle concernenti la pignorabilità dei beni}
++ I difetti di forma e di consegna della cartella non si discutono lì, ma davanti al giudice tributario. {dpr602:57 relative alla regolarità formale ed alla notificazione del titolo esecutivo}
+> Dal 2018, dopo una sentenza della Corte costituzionale, ci si può opporre anche per fatti successivi alla cartella: per esempio ho già pagato, o il debito si è prescritto dopo. Scegliere il giudice sbagliato fa perdere tempo prezioso: porta subito l'atto a un avvocato.
+? atto di pignoramento; cartelle; prove di pagamento; date
+~ Come mi oppongo al pignoramento delle tasse? | Devo andare dal giudice tributario o dal tribunale? | Mi hanno preso soldi che per legge non si possono toccare | Il debito della cartella ormai è prescritto ma pignorano lo stesso | Hanno pignorato la pensione di invalidità per le imposte | Posso fermare Equitalia con un'opposizione? | Il giudice ha detto che non era lui a dover decidere sulla cartella | Pignorano per una cartella che un giudice aveva annullato | Quale causa si fa contro il pignoramento esattoriale?
+
+@ ar_mobili_di_parente_fisco | tributi | mobili di un parente presi per le tasse di chi vive con lui
++ Il parente deve muoversi prima della data della prima vendita. {dpr602:58 deve essere promossa prima della data fissata per il primo incanto}
++ Coniuge, parenti e affini fino al terzo grado devono provare che le cose sono loro con un atto pubblico o una scrittura con data certa, fatti prima del debito. {dpr602:58 possono dimostrare la proprietà del bene esclusivamente con atti pubblici o scritture private di data certa anteriore}
+> Fatture e testimoni spesso non bastano: cerca contratti registrati, atti del notaio, PEC con data certa.
+? verbale di pignoramento; prove di proprietà; data della vendita
+~ Vogliono portare via i mobili di mia madre per le mie tasse | Vivo con mio figlio e gli hanno pignorato la mia televisione | Il televisore è di mia moglie ma il debito con il Fisco è mio | L'ufficiale della riscossione ha elencato anche le cose del nonno | Come dimostro che l'arredamento è mio e non di mio marito? | Hanno pignorato nell'azienda anche i macchinari di mio cognato | Ho solo gli scontrini, bastano contro Equitalia? | Pignorano a casa per i debiti fiscali di mio fratello che vive da me | La camera l'avevo comprata prima del matrimonio e la pignorano per le imposte di lui | Entro quando posso oppormi se le cose pignorate sono mie?
+
+@ ar_attrezzi_pignorati_fisco | tributi | attrezzi e macchinari di lavoro pignorati per le tasse
++ Gli strumenti del mestiere si possono prendere solo nel limite di un quinto e solo se gli altri beni non bastano. {dpr602:62 possono essere pignorati nei limiti di un quinto}
++ Restano affidati a te e la prima vendita non si può fare prima di trecento giorni. {dpr602:62 la custodia è sempre affidata al debitore ed il primo incanto non può aver luogo prima che siano decorsi trecento giorni dal pignoramento}
+> Nel frattempo puoi lavorare e chiedere le rate. Fai scrivere nel verbale che quei beni servono per l'attività.
+? verbale; elenco dei beni; tipo di attività
+~ Hanno pignorato il furgone e gli attrezzi da idraulico per le tasse | Mi prendono le macchine del laboratorio per cartelle vecchie | Se mi tolgono il forno chiudo la pizzeria | Il Fisco può portarmi via il computer con cui lavoro? | La Riscossione è venuta in officina e ha fatto l'elenco dei macchinari | Posso continuare a usare il tornio pignorato? | Sono un artigiano, quanti attrezzi possono pignorare? | Mi venderanno subito le poltrone del salone? | Hanno messo i sigilli sulle attrezzature del bar per imposte non pagate | Il trattore serve per lavorare, possono pignorarlo per le cartelle?
+
+@ ar_vendere_bene_pignorato_fisco | tributi | vendere da solo la casa ipotecata o pignorata dal Fisco
++ Con il consenso dell'Agenzia Riscossione puoi vendere tu il bene pignorato o ipotecato, al valore fissato dalla legge. {dpr602:52 Il debitore ha facoltà di procedere alla vendita del bene pignorato o ipotecato}
++ Il prezzo va tutto alla Riscossione, che ti restituisce quello che avanza entro dieci giorni lavorativi. {dpr602:52 L'eccedenza del corrispettivo rispetto al debito è rimborsata al debitore entro i dieci giorni lavorativi successivi all'incasso}
++ La vendita va fatta entro i cinque giorni prima della data dell'asta. {dpr602:52 entro i cinque giorni antecedenti la data fissata}
+> Conviene quasi sempre rispetto all'asta: trova il compratore presto e avvisa il notaio che c'è di mezzo la Riscossione.
+? ipoteca o pignoramento; debito totale; compratore e prezzo
+~ Ho trovato un compratore per la casa ipotecata da Equitalia | Posso vendere il terreno pignorato dal Fisco prima dell'asta? | Vorrei vendere io e pagare le cartelle con il ricavato | Il notaio dice che sulla casa c'è l'ipoteca della Riscossione | A quanto devo vendere se la casa è pignorata per le tasse? | Se la casa vale più del debito, il resto chi lo prende? | L'asta delle Entrate è fra due mesi, faccio in tempo a vendere? | Serve il permesso di Agenzia Riscossione per vendere? | Vendo il magazzino con l'ipoteca esattoriale | Un vicino vuole comprare il mio garage pignorato per le imposte
+
+@ ar_ritenuta_condominio | tributi | ritenuta del condominio sulle fatture della ditta
++ Quando paga una ditta per lavori o servizi, il condominio trattiene il quattro per cento e lo versa allo Stato. {dpr600:25ter opera all'atto del pagamento una ritenuta del 4 per cento a titolo di acconto dell'imposta}
++ Il versamento si fa quando si arriva a cinquecento euro e comunque entro il sedici giugno e il sedici dicembre. {dpr600:25ter quando l'ammontare delle ritenute operate raggiunga l'importo di euro 500} {dpr600:25ter Il condominio è comunque tenuto all'obbligo di versamento entro il}
++ I pagamenti vanno fatti in modo tracciabile. {dpr600:25ter deve essere eseguito dai condomini tramite conti correnti bancari o postali a loro intestati}
+> La ditta non perde quei soldi: li scala dalle sue tasse con la certificazione che il condominio le deve dare.
+? fattura; ricevuta del pagamento; certificazione della ritenuta
+~ Il condominio mi ha pagato la fattura con il quattro per cento in meno | Sono una ditta di pulizie e l'amministratore trattiene una parte | L'amministratore non ha versato le ritenute d'acconto | Il condominio deve fare il sostituto d'imposta? | Pago io l'idraulico del palazzo in contanti, si può? | Non ho mai ricevuto la certificazione della ritenuta dal condominio | L'Agenzia multa il condominio per le ritenute non versate | Su quali lavori il condominio trattiene l'acconto? | Quando vanno versate le ritenute condominiali? | Siamo quattro proprietari senza amministratore, dobbiamo fare la ritenuta alla ditta?
+
+@ ar_movimenti_conto_fisco | tributi | Fisco che chiede spiegazioni sui movimenti del conto
++ I versamenti sul conto contano come reddito se non dimostri che li hai già dichiarati o che non c'entrano con il reddito. {dpr600:32 se il contribuente non dimostra che ne ha tenuto conto per la determinazione del reddito soggetto ad imposta o che non hanno rilevanza allo stesso fine}
++ Per le imprese possono contare come ricavi anche i prelievi, oltre mille euro al giorno e cinquemila al mese, se non dici a chi sono andati i soldi. {dpr600:32 per importi superiori a euro 1.000 giornalieri e, comunque, a euro 5.000 mensili}
++ Hai diritto alla copia del verbale con domande e risposte. {dpr600:32 Il contribuente ha diritto ad avere copia del verbale}
+> Prepara una tabella: data, somma, da dove viene, prova. Per i professionisti la Corte costituzionale nel 2014 ha escluso la regola sui prelievi.
+? estratti conto; elenco dei movimenti contestati; prove
+~ L'Agenzia vuole sapere da dove vengono i soldi sul mio conto | Mi chiedono di giustificare tutti i versamenti in contanti | Mio suocero mi ha aiutato con dei bonifici e il Fisco li tassa | Ho prelevato molto e pensano che paghi in nero | Hanno controllato il conto di mia moglie per le mie tasse | Come dimostro che quel versamento era un prestito? | Il Fisco può vedere il mio conto corrente? | Ho venduto la moto e versato i contanti, ora mi fanno domande | Sono un medico e mi contestano i prelievi dal bancomat | Il questionario delle Entrate chiede gli estratti conto di tre anni
+
+@ ar_eredi_piu_tempo_fisco | tributi | più tempo agli eredi per dichiarazioni e ricorsi fiscali
++ I termini aperti quando muore una persona, o che scadono entro quattro mesi, si allungano di sei mesi per gli eredi: vale per la dichiarazione e per il ricorso. {dpr600:65 sono prorogati di sei mesi in favore degli eredi}
++ Gli eredi devono comunicare i loro dati e il domicilio fiscale all'ufficio. {dpr600:65 devono comunicare all'ufficio delle imposte del domicilio fiscale del dante causa le proprie generalità}
++ Se non lo fanno, gli atti possono arrivare intestati agli eredi tutti insieme all'ultima casa del defunto. {dpr600:65 può essere effettuata agli eredi impersonalmente e collettivamente nell'ultimo domicilio dello stesso}
+> Manda subito la comunicazione con una raccomandata: così gli atti arrivano a casa tua e non in una cassetta vuota.
+? data della morte; atti in scadenza; dichiarazioni da fare
+~ Mio padre è morto e scadeva il ricorso contro l'accertamento | Entro quando faccio la dichiarazione dei redditi della mamma defunta? | Gli eredi hanno più tempo con il Fisco? | L'avviso è arrivato due settimane prima che lui morisse | Le lettere delle Entrate arrivano ancora alla casa vuota del nonno | L'atto è intestato agli eredi senza i nostri nomi, è valido? | Come avviso l'Agenzia che il contribuente è deceduto? | Il termine per rispondere al Fisco scadeva un mese dopo il funerale | Devo fare il 730 di mia zia morta in primavera | Abbiamo trovato in un cassetto un accertamento di mio marito appena mancato
+
+@ ar_tasse_sospese_calamita | tributi | tasse sospese dopo un'alluvione o un terremoto
++ Dopo un evento eccezionale il ministro può sospendere o spostare i termini delle tasse per le zone colpite. {l212:9 può sospendere o differire il termine per l'adempimento degli obblighi tributari a favore dei contribuenti interessati da eventi eccezionali ed imprevedibili}
++ Quando si ricomincia a pagare non si aggiungono sanzioni né interessi, e si può arrivare a diciotto rate al mese. {l212:9 senza applicazione di sanzioni, interessi e oneri accessori} {l212:9 fino a un massimo di diciotto rate mensili di pari importo}
++ Può essere sospesa anche la riscossione delle cartelle, fino a dodici mesi. {dpr602:19bis la riscossione può essere sospesa, per non più di dodici mesi}
+> La sospensione non è automatica: cerca il decreto e controlla che il tuo Comune sia nell'elenco e quali tasse riguarda.
+? Comune e data dell'evento; tasse in scadenza; danni
+~ Dopo l'alluvione devo pagare lo stesso le tasse? | C'è stato il terremoto e ho l'F24 in scadenza | Il mio Comune è nella lista delle zone colpite, che cosa cambia per le imposte? | La frana ha distrutto l'ufficio con tutte le carte fiscali | Quando ricomincio a pagare le tasse sospese per la calamità? | Le tasse sospese si pagano tutte insieme? | L'azienda è stata sommersa dal fango e arrivano le cartelle | Nel mio paese è venuto giù tutto, chi ferma l'Agenzia delle Entrate? | Mi chiedono gli interessi sulle tasse rinviate per il sisma | Come faccio a sapere se la sospensione delle imposte vale per me?
+
+@ ar_cartella_fuori_tempo | tributi | cartella arrivata troppo tardi
++ Se nasce dal controllo automatico della dichiarazione, la cartella va notificata entro il trentuno dicembre del terzo anno dopo. {dpr602:25 del terzo anno successivo a quello di presentazione della dichiarazione}
++ Se nasce dal controllo formale c'è un anno in più; se nasce da un accertamento definitivo ce ne sono due. {dpr602:25 del quarto anno successivo a quello di presentazione della dichiarazione} {dpr602:25 del secondo anno successivo a quello in cui l'accertamento è divenuto definitivo}
+> La cartella tardiva non cade da sola: bisogna dirlo nel ricorso entro sessanta giorni. Guarda nella cartella il motivo e l'anno.
+? cartella e data di consegna; anno della dichiarazione; motivo del debito
+~ La cartella riguarda la dichiarazione di otto anni fa | Entro quanto tempo devono mandarmi la cartella? | È arrivata adesso una cartella sul 730 del 2017 | Il controllo automatico è vecchio, la cartella è ancora valida? | Hanno aspettato cinque anni dopo l'accertamento per la cartella | La cartella è datata prima ma consegnata dopo la scadenza | Posso far annullare una cartella arrivata in ritardo? | Pensavo che dopo tre anni non potessero più chiedermi l'IRPEF non versata | L'avviso bonario era del 2018 e la cartella è di oggi | Che differenza c'è fra cartella decaduta e prescritta?
+
+@ ar_pignoramento_fisco_scade | tributi | pignoramento del Fisco che non va avanti
++ Se dopo il pignoramento passano duecento giorni senza la prima asta, il pignoramento non vale più. {dpr602:53 perde efficacia quando dalla sua esecuzione sono trascorsi} {dpr602:53 giorni senza che sia stato effettuato il primo incanto}
++ La Riscossione deve chiedere entro dieci giorni di cancellarlo dai registri. {dpr602:53 richiede entro dieci giorni al conservatore la cancellazione della trascrizione}
++ La procedura finisce anche se paghi prima della vendita. {dpr602:61 il procedimento di espropriazione si estingue se il debitore o un terzo, in qualunque momento anteriore alla vendita, paga}
+> Fai una visura: se il pignoramento scaduto è ancora scritto, chiedi la cancellazione con una PEC.
+? data del pignoramento; date delle aste; visura
+~ Il pignoramento della Riscossione è fermo da un anno | Hanno pignorato il terreno per le tasse e poi più niente | Quanto dura un pignoramento di Equitalia? | L'asta del Fisco non è mai stata fatta | Sulla visura c'è ancora un pignoramento delle Entrate vecchissimo | Se pago prima dell'asta fermo tutto? | Un parente può pagare il mio debito fiscale per bloccare la vendita? | Chi cancella il pignoramento quando il debito con il Fisco è chiuso? | Dopo sette mesi senza vendita il pignoramento esattoriale decade?

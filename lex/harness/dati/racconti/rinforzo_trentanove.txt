@@ -1,0 +1,34 @@
+# Racconti scritti il 28/12/2026 dopo la prova su tutte le raccolte: argomenti che restavano dietro a voci vicine.
+con_diffida: Un legale mi scrive che devo ottomila euro al suo assistito entro quindici giorni | È arrivata una raccomandata di uno studio legale che pretende dei soldi da me | L'avvocato della controparte mi intima di pagare entro dieci giorni, altrimenti va dal giudice
+vq_fuga_incidente: Mi hanno tamponato al semaforo e l'altro è ripartito senza lasciare i dati | Un furgone mi ha fatto cadere dallo scooter e non si è fermato
+ar_coniuge_gioca: Mia moglie butta tutta la busta paga alle slot | Il mio compagno di vita si gioca al lotto i soldi della spesa
+edil_diniego_permesso: L'ufficio tecnico mi ha bocciato la domanda per fare un portico | Il Comune ha respinto la pratica per chiudere il balcone con le vetrate | Mi hanno rifiutato la concessione per allargare la cucina
+prop_rumori_vicino: Il dirimpettaio usa il tagliaerba all'alba nei giorni di festa | Quello di sopra trascina i mobili e cammina con gli zoccoli di notte | Mi accusano di fare chiasso quando cammino in casa con le scarpe | Il vicino batte e trapana la domenica mattina presto
+lav_infortunio: La donna che aiuta mio nonno è scivolata nel nostro bagno e vuole i danni | Mi sono fatto male alla schiena sollevando un pacco in magazzino
+fam_violenza_in_casa: Il mio convivente mi proibisce di lavorare e mi controlla ogni spesa
+lav_stipendio_non_pagato: L'anziano che curavo è mancato e i parenti non mi danno la paga dell'ultimo mese | Il titolare è morto e gli eredi non mi versano le mensilità arretrate | Facevo compagnia a una nonnina, adesso la famiglia sparisce senza saldarmi
+ar_firmato_senza_capire: Mio zio non ci sta più con la testa e gli hanno fatto firmare un acquisto carissimo | Alla nonna confusa hanno venduto una poltrona da quattromila euro | Mio padre malato di demenza ha sottoscritto un abbonamento senza rendersene conto
+vs_porta_a_porta: Un venditore è venuto a casa di mia mamma e le ha fatto comprare un letto ortopedico costosissimo | Alla dimostrazione di pentole mio nonno ha firmato per duemila euro | Un signore ha suonato e mi ha fatto cambiare il gestore del gas
+modifica_condizioni: La mia ex moglie adesso ha un impiego fisso e vorrei abbassare quello che le verso | Il padre dei miei figli vuole ridurre l'assegno perché ora guadagno anch'io | Ho perso clienti e non riesco più a dare la cifra decisa dal giudice al divorzio
+lav_sanzione_disciplinare: Mi sono appisolato in portineria e il capo mi ha consegnato un richiamo scritto | L'azienda mi contesta di avere dormito durante il servizio | Ho ricevuto un addebito dal datore perché ero al telefono in reparto
+suc_primi_passi: Il notaio ci chiama per la successione di un parente mai visto | È mancata una cugina lontana e pare che gli eredi siamo noi | Ci scrivono che siamo eredi di una prozia di cui non sapevamo nulla
+ar_badante_testamento: Il nonno vuole intestare tutto per testamento a chi lo assiste ogni giorno | Posso dare la mia abitazione, dopo di me, all'infermiera che mi segue?
+vz_parenti_testimoni: Mio fratello può fare da testimone nella mia causa? | Il cugino della controparte è stato chiamato a testimoniare, vale?
+rc_errore_medico: Entro quanti anni posso chiedere i danni all'ospedale per un'operazione andata male? | Dopo quanto tempo non posso più fare causa al chirurgo? | Scade il diritto a chiedere i danni per una diagnosi sbagliata?
+ar_debiti_coniuge: La finanziaria cerca me per un finanziamento firmato dall'ex marito | Pretendono da me le rate che aveva preso la mia ex moglie | Il mio ex compagno non paga il suo debito e scrivono a casa mia
+vq_lavori_straordinari: L'assemblea vuole isolare la facciata e la mia quota è troppo alta per me | Hanno approvato il rifacimento del tetto e mi tocca una cifra che non ho | Devo per forza pagare i lavori grossi del palazzo se non ce la faccio?
+vb_adozione_maggiorenne: Il ragazzo che ho cresciuto ha venticinque anni e vorrei dargli il mio cognome | Posso adottare mia nipote che ha già quarant'anni?
+vq_ufficiale_a_casa: Verrà un incaricato del tribunale a segnare la televisione e il divano, posso non aprire? | L'ufficiale giudiziario ha lasciato un avviso che torna a vedere cosa ho in casa | Quando arriva quello che scrive i mobili da vendere, sono obbligato a farlo passare?
+wb_danno_cosa_altrui: Trapanando il muro ho preso il tubo del riscaldamento dell'altro appartamento | Piantando un chiodo ho rovinato l'impianto della signora di fianco
+ar_recinto_animali: Hanno messo delle galline proprio sotto la mia finestra | Le anatre del confinante stanno a un metro dalla nostra stanza e puzzano
+ar_notaio_errore: Il notaio non ha fatto bene le visure e ora il creditore si prende casa mia
+ar_palestra_disdetta: Mi sono iscritto in piscina l'altro ieri e già non voglio più andarci | Ho sottoscritto un corso di fitness annuale e il giorno dopo ho cambiato idea | Posso tirarmi indietro dall'iscrizione al centro sportivo appena fatta?
+ar_autobus_saltato: Hanno cambiato il giro della corriera e la mia fermata non c'è più | Il bus ha fatto un'altra strada e sono arrivato tardi al lavoro | La linea è stata deviata senza avvisare e sono rimasto a piedi
+ar_consulente_abusivo: Ho affidato i miei soldi a uno che diceva di investirli e non risponde più | Il promotore a cui davo i risparmi ha chiuso l'ufficio ed è sparito | Un conoscente gestiva i nostri investimenti e adesso non si trova
+ar_motivo_economico: La fabbrica chiude qui e apre in Romania, ci hanno lasciati tutti a casa | L'impresa ha spostato la produzione all'estero e io sono rimasto senza posto | Hanno delocalizzato e mi hanno mandato via
+ar_soldi_dei_suoceri: I genitori di mia moglie rivogliono i soldi che ci hanno dato per la casa | Mia suocera dice che i soldi del matrimonio erano un prestito
+vq_impugna_testamento: Mia nonna ha fatto testamento a favore della vicina quando non ragionava più | I miei fratelli sostengono che papà non era in sé quando ha scritto le ultime volontà | La prozia mi ha nominato erede e i parenti dicono che era fuori di testa
+cds_multa_contestare: Ho lasciato la macchina in divieto e temo la sanzione | Mi hanno fatto il verbale per la sosta sul marciapiede | Ero in doppia fila cinque minuti e ho trovato il foglietto sul vetro
+ar_eredi_social_gruppo: L'amministratore ha attaccato nell'androne la lista di chi non paga con i nomi | Nella chat del palazzo hanno scritto quanto devo di spese | Sul portone hanno messo un foglio con il mio arretrato
+ar_colf_chiede_arretrati: La signora che accudiva papà pretende anni di ore in più | L'ex colf vuole gli arretrati di tutte le domeniche lavorate | La donna delle pulizie mi scrive tramite il sindacato per le ore non pagate
+trib_prescrizione: Mi chiedono una tassa automobilistica vecchissima, è ancora dovuta? | L'Agenzia vuole un'imposta di dodici anni fa | La cartella riguarda tributi di tanto tempo fa, sono scaduti?

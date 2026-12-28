@@ -1,0 +1,178 @@
+# Parità fra donne e uomini (d.lgs. 198/2006), contratti agrari (l. 203/1982), investimenti (TUF), notai (l. 89/1913), voto (d.P.R. 361/1957)
+
+@ ar_promozione_negata_donna | lavoro | promozione negata o carriera ferma perché donna o madre
++ È vietato discriminare fra uomini e donne nelle qualifiche, nelle mansioni e nella carriera. {dlgs198:29 l'attribuzione delle qualifiche, delle mansioni e la progressione nella carriera}
++ È discriminazione anche cambiare orari o compiti per la gravidanza, la maternità, la paternità o la cura della famiglia. {dlgs198:25 delle esigenze di cura personale o familiare, dello stato di gravidanza nonché di maternità o paternità}
++ Il giudice del lavoro può far cessare subito il comportamento e riconoscere il danno. {dlgs198:38 la cessazione del comportamento illegittimo e la rimozione degli effetti}
+> Scrivi le date: gravidanza, richieste, promozioni degli altri. Una sola email in cui il capo parla dei figli può bastare come indizio.
+? fatti e date; chi è stato promosso; email
+~ Non mi promuovono perché ho due bambini | Il capo dice che una mamma non può fare la responsabile | Promuovono sempre gli uomini | Mi hanno messo turni impossibili da quando sono madre | Ho chiesto il congedo da papà e mi hanno tolto il progetto | Riunioni sempre alle sette di sera e io ho i figli | Mi hanno detto che alla mia età e con un figlio non cresco | Esclusa dal corso di formazione perché incinta | Sono stata scavalcata da un collega meno esperto
+
+@ ar_ritorsione_denuncia_molestie | lavoro | punizione per aver denunciato molestie o discriminazioni
++ Chi denuncia una molestia non può essere punito, spostato, declassato o licenziato per questo. {dlgs198:26 non può essere sanzionato, demansionato, licenziato, trasferito}
++ Il licenziamento per vendetta è nullo. {dlgs198:26 Il licenziamento ritorsivo o discriminatorio del soggetto denunciante è nullo}
++ La protezione vale anche per chi ha aiutato la vittima. {dlgs198:41bis di qualunque altra persona, quale reazione ad una qualsiasi attività diretta ad ottenere il rispetto del principio di parità}
+> La protezione cade se un giudice accerta che la denuncia era falsa. Conserva la denuncia e tutto quello che è successo dopo, in ordine di data.
+? denuncia fatta; data; che cosa è cambiato dopo
+~ Dopo aver segnalato le molestie non mi danno più turni | Ho testimoniato per una collega molestata e mi hanno licenziato | Ho detto di no al direttore e mi ha tolto l'incarico | Mi hanno messa a fare fotocopie dopo il reclamo | Ho parlato con la consigliera di parità e ora mi contestano tutto | Licenziata una settimana dopo la denuncia per molestie | L'azienda protegge chi mi ha molestata e sposta me | Dopo la querela al responsabile ho ricevuto tre richiami | Mi isolano da quando ho difeso una collega
+
+@ ar_consigliera_parita | lavoro | consigliera di parità e causa veloce contro la discriminazione
++ La consigliera di parità aiuta gratis chi è discriminato sul lavoro perché donna o uomo. {dlgs198:15 ogni utile iniziativa}
++ Il lavoratore, il sindacato o la consigliera possono fare un ricorso veloce al giudice del lavoro. {dlgs198:38 su ricorso del lavoratore o, per sua delega, delle organizzazioni sindacali} {dlgs198:38 nei due giorni successivi, convocate le parti}
++ Contro la decisione c'è opposizione entro quindici giorni. {dlgs198:38 entro quindici giorni dalla comunicazione alle parti opposizione davanti al giudice}
+> Prima si può provare una conciliazione. Se la discriminazione riguarda tante persone, la consigliera può agire da sola.
+? azienda; fatti; altre persone coinvolte
+~ Chi è la consigliera di parità? | A chi mi rivolgo se sono discriminata sul lavoro? | Quanto costa la consigliera di parità? | Esiste una causa veloce per la discriminazione sul lavoro? | Il sindacato può fare causa al posto mio per discriminazione? | In azienda siamo in dieci donne con lo stesso problema | Ho vinto la causa per discriminazione e l'azienda non obbedisce | Quanto dura un ricorso per discriminazione di genere? | Posso fermare subito un ordine discriminatorio? | Vorrei risolvere la discriminazione senza andare in tribunale
+
+@ ar_servizio_negato_sesso | diritti | servizio o prezzo diverso perché donna, uomo o incinta
++ Chi vende o offre servizi al pubblico non può trattare peggio una persona per il suo sesso. {dlgs198:55ter È vietata ogni discriminazione diretta e indiretta fondata sul sesso nell'accesso a beni e servizi e loro fornitura}
++ Trattare peggio una donna perché è incinta o madre è discriminazione. {dlgs198:55bis Ogni trattamento meno favorevole della donna in ragione della gravidanza e della maternità costituisce discriminazione diretta}
++ La causa si fa al tribunale di dove vivi, anche senza avvocato in primo grado. {dlgs150:28 È competente il tribunale del luogo in cui il ricorrente ha il domicilio} {dlgs150:28 le parti possono stare in giudizio personalmente}
+> La regola non vale per la scuola, la pubblicità e i rapporti privati. Fatti dare il rifiuto per iscritto o trova testimoni.
+? chi ha rifiutato; motivo detto; testimoni
+~ Non mi affittano la sala perché sono una donna sola | La palestra non mi iscrive perché sono incinta | In discoteca gli uomini pagano e le donne no | La banca mi ha chiesto se voglio figli prima del prestito | Il locale non mi ha fatto entrare perché allattavo | L'assicurazione mi fa pagare di più perché donna | Il meccanico ha detto che parla solo con mio marito | Il noleggio rifiuta l'auto alle donne incinte | Un barbiere può rifiutare una cliente donna? | Mi hanno cacciata dal ristorante perché allattavo
+
+@ ar_affitto_terreno_non_paga | agricoltura | affittuario del terreno che non paga
++ Si può chiudere il contratto quando manca almeno un anno di affitto. {l203_1982:5 nel mancato pagamento del canone per almeno una annualità}
++ Prima devi mandare una raccomandata che spiega il problema: l'affittuario ha tre mesi per rimediare. {l203_1982:5 è tenuto a contestare all'altra parte, mediante lettera raccomandata con avviso di ricevimento, l'inadempimento} {l203_1982:5 entro tre mesi dal ricevimento di tale comunicazione}
++ In causa il giudice dà ancora da trenta a novanta giorni per pagare. {dlgs150:11 un termine, non inferiore a trenta e non superiore a novanta giorni, per il pagamento dei canoni scaduti}
+> Lo sfratto veloce delle case qui non basta: serve il tentativo di accordo in agricoltura e poi la sezione agraria del tribunale.
+? contratto; mesi o anni non pagati; lettere mandate
+~ Il contadino non mi paga l'affitto del campo da due anni | L'affittuario della vigna è in ritardo di sei mesi | Come mando via chi coltiva la mia terra e non paga? | Ho dato in affitto l'uliveto e non vedo un soldo | Non riesco a pagare l'affitto del terreno, che rischio? | Il proprietario del fondo vuole cacciarmi per un canone arretrato | Quanto tempo ha l'affittuario agricolo per mettersi in regola? | Posso fare lo sfratto per morosità di un terreno? | Pago in ritardo il canone del podere per colpa della grandine | Ho mandato la raccomandata al coltivatore, adesso che faccio?
+
+@ ar_causa_agraria | agricoltura | causa su un terreno agricolo: tentativo di accordo e giudice
++ Prima della causa devi mandare una raccomandata all'altra parte e all'ispettorato dell'agricoltura. {dlgs150:11 è tenuto a darne preventiva comunicazione, mediante lettera raccomandata con avviso di ricevimento, all'altra parte e all'ispettorato provinciale dell'agricoltura}
++ L'ispettorato vi chiama entro venti giorni; dopo sessanta giorni sei libero di fare causa. {dlgs150:11 entro venti giorni dalla comunicazione} {dlgs150:11 non si definisca entro sessanta giorni}
++ Decide la sezione agraria del tribunale, con il rito del lavoro. {dlgs150:11 Sono competenti le sezioni specializzate agrarie}
+> Se salti la raccomandata la causa si blocca. L'ispettorato oggi è un ufficio della Regione. Fatti aiutare da un'associazione agricola.
+? contratto; motivo della lite; raccomandata
+~ Devo fare causa a chi affitta il mio terreno agricolo | Che giudice decide sui contratti agrari? | Il giudice ha detto che manca il tentativo di conciliazione agraria | Chi mi convoca per la lite sull'affitto del campo? | Lite con il proprietario del podere | Quanto dura il tentativo di accordo per un fondo rustico? | Serve l'avvocato per una causa agraria? | Ho una lettera dell'ispettorato agrario per un incontro | La regione mi ha convocato per il contratto del vigneto | Dove si deposita il ricorso per un affitto agrario?
+
+@ ar_migliorie_terreno | agricoltura | migliorie fatte su un terreno in affitto
++ Per lavori importanti serve l'accordo del proprietario o il parere dell'ufficio agricoltura. {l203_1982:16 in mancanza di un preventivo accordo, deve comunicare all'altra parte e all'ispettorato provinciale dell'agricoltura}
++ A fine contratto chi ha fatto i lavori ha diritto all'aumento di valore del terreno. {l203_1982:17 una indennità corrispondente all'aumento del valore di mercato conseguito dal fondo}
++ Finché non viene pagato può restare sul terreno. {l203_1982:17 All'affittuario compete la ritenzione del fondo fino a quando non gli sia stata versata dal locatore l'indennità}
++ Per i piccoli lavori basta una raccomandata venti giorni prima. {l203_1982:19 venti giorni prima della esecuzione delle opere}
+> Senza raccomandata e senza accordo rischi di perdere tutto. Conserva fatture, foto e il progetto.
+? lavori fatti; permesso scritto; fatture
+~ Ho piantato una vigna nel terreno in affitto, mi rimborsano? | Ho fatto il pozzo nel campo del proprietario | Il contadino ha costruito una serra senza chiedermelo | A fine affitto il padrone si tiene l'impianto di irrigazione | Voglio mettere il drenaggio nel fondo che affitto | L'affittuario non va via finché non pago le migliorie | Il proprietario rifiuta i lavori sulla stalla | Ho recintato il terreno in affitto a mie spese | Spetta qualcosa per gli alberi da frutto piantati? | Ho sistemato la strada del podere, chi paga?
+
+@ ar_affittuario_terreno_lascia | agricoltura | lasciare prima un terreno agricolo in affitto
++ Chi coltiva può andare via quando vuole, con una raccomandata almeno un anno prima della fine dell'annata agraria. {l203_1982:5 può sempre recedere dal contratto} {l203_1982:5 almeno un anno prima della scadenza dell'annata agraria}
++ Il proprietario invece deve aspettare la scadenza o dimostrare un problema grave. {l203_1982:5 nel caso in cui l'affittuario si sia reso colpevole di grave inadempimento contrattuale}
++ Se il contratto finisce prima senza colpa di chi coltiva, gli spetta un indennizzo. {l203_1982:43 un equo indennizzo}
+> L'annata agraria finisce di solito il 10 novembre: conta l'anno da lì. Con un accordo assistito dalle associazioni agricole si può chiudere prima.
+? data di inizio; annata; motivo
+~ Voglio smettere di coltivare il terreno in affitto | Sono malato e non riesco più a lavorare il campo | Posso disdire l'affitto del podere prima dei quindici anni? | Quanto preavviso devo dare per lasciare la vigna? | Il proprietario rivuole la terra prima della scadenza | Mi offrono dei soldi per liberare il fondo | Il Comune prende il terreno che ho in affitto, ho diritto a qualcosa? | Lascio l'allevamento e il pascolo in affitto | Ho avvisato a voce che lascio il campo | Il padrone vende il terreno e vuole che vada via
+
+@ ar_terreno_affittuario_morto | agricoltura | morte di chi affitta o di chi dà in affitto un terreno agricolo
++ Se muore il proprietario il contratto continua con gli eredi. {l203_1982:49 I contratti agrari non si sciolgono per la morte del concedente}
++ Se muore chi coltiva, il contratto finisce con l'annata agraria, a meno che un erede coltivi già. {l203_1982:49 il contratto si scioglie alla fine dell'annata agraria in corso, salvo che tra gli eredi vi sia persona che abbia esercitato e continui ad esercitare attività agricola}
++ L'erede che coltivava la terra di famiglia può continuare anche sulle quote degli altri, pagando l'affitto. {l203_1982:49 anche per le porzioni ricomprese nelle quote degli altri coeredi e sono considerati affittuari di esse}
+> Chi vende la propria quota perde questo diritto. Mandate subito una lettera con chi continua a coltivare.
+? chi è morto; chi coltiva oggi; contratto
+~ È morto il contadino che aveva in affitto il mio campo | Mio padre coltivava un fondo in affitto ed è morto, continuo io? | Il proprietario della vigna è morto e gli eredi mi vogliono fuori | Mio fratello coltiva tutta la terra ereditata | Lavoravo i campi con papà e i miei fratelli vogliono vendere | Gli eredi del padrone aumentano l'affitto del podere | La vedova dell'affittuario può restare sul terreno? | Eredità di terreni, uno solo di noi fa l'agricoltore | L'affittuario è morto a metà raccolto | Sono coltivatore e mia sorella vuole la sua parte di terra
+
+@ ar_investimento_a_casa | investimenti | investimento firmato a casa o fuori dalla banca
++ Hai sette giorni per ripensarci senza pagare niente. {tuf:30 è sospesa per la durata di sette giorni decorrenti dalla data di sottoscrizione} {tuf:30 può comunicare il proprio recesso senza spese né corrispettivo}
++ Se nel modulo non c'era scritto, il contratto è nullo e puoi dirlo solo tu. {tuf:30 L'omessa indicazione della facoltà di recesso nei moduli o formulari comporta la nullità dei relativi contratti, che può essere fatta valere solo dal cliente}
+> Manda una PEC o una raccomandata subito. Controlla sul sito dell'albo dei consulenti finanziari che la persona sia iscritta.
+? data della firma; modulo; chi ha venduto
+~ Un consulente è venuto a casa e ho firmato un fondo | Ci ho ripensato dopo aver firmato un investimento al bar | Il promotore mi ha fatto firmare in ufficio da me | Quanti giorni ho per annullare un investimento? | Nel modulo non c'era scritto che potevo recedere | Mia madre ha firmato dei fondi in salotto | Ho comprato quote di un fondo a una cena | Il consulente finanziario non mi ha detto dei sette giorni | Recedere da una gestione di portafoglio firmata a casa | Vorrei annullare l'investimento fatto ieri con il promotore
+
+@ ar_contratto_investimento_mancante | investimenti | contratto di investimento mai firmato o mai consegnato
++ Il contratto per investire deve essere scritto e una copia deve andare al cliente. {tuf:23 sono redatti per iscritto} {tuf:23 un esemplare è consegnato ai clienti}
++ Se manca, è nullo e può dirlo solo il cliente. {tuf:23 Nei casi di inosservanza della forma prescritta, il contratto è nullo} {tuf:23 la nullità può essere fatta valere solo dal cliente}
+> Chiedi alla banca copia del contratto quadro e degli ordini. Non puoi scegliere solo le operazioni andate male tacendo quelle buone: il giudice guarda tutto il rapporto.
+? banca; anni; copia del contratto; operazioni
+~ La banca non trova il contratto di investimento | Non ho mai firmato niente per comprare quelle azioni | Chiedo alla banca il contratto quadro e non me lo danno | Il contratto dei titoli ha solo la mia firma | Hanno comprato obbligazioni senza un mio ordine | Il modulo di investimento non ha data | La firma sul contratto titoli non è mia | Ho perso soldi con azioni della banca e non ho documenti | Il contratto di investimento era in bianco | Posso annullare solo l'acquisto andato male?
+
+@ ar_consulenza_sbagliata | investimenti | consigli di investimento sbagliati o troppo rischiosi
++ Chi vende investimenti deve comportarsi con correttezza e conoscere il cliente. {tuf:21 comportarsi con diligenza, correttezza e trasparenza} {tuf:21 acquisire le informazioni necessarie dai clienti}
++ Se fai causa, è la banca a dover provare di avere lavorato bene. {tuf:23 spetta ai soggetti abilitati l'onere della prova di aver agito con la specifica diligenza richiesta}
++ Per i piccoli risparmiatori c'è una strada gratis, senza tribunale: l'Arbitro della Consob. {tuf:32ter aderiscono a sistemi di risoluzione stragiudiziale delle controversie con gli investitori}
+> Prima fai reclamo scritto. Chiedi il questionario sul rischio che ti hanno fatto firmare: spesso è compilato male. Il termine di solito è dieci anni.
+? prodotto; perdita; questionario; età ed esperienza
+~ La banca mi ha fatto comprare un prodotto troppo rischioso | Ho ottant'anni e mi hanno venduto titoli a trent'anni | Avevo detto che non volevo rischiare | Il questionario di rischio l'ha compilato l'impiegato | Ho perso metà dei risparmi seguendo il consulente | Mi hanno detto che era sicuro come un conto deposito | Che cos'è l'arbitro per le controversie finanziarie? | Reclamo per obbligazioni andate a zero | Il consulente mi fa comprare e vendere di continuo | Azioni della banca che non si riescono a vendere
+
+@ ar_intermediario_fallito_titoli | investimenti | la società che tiene i miei titoli è fallita
++ I soldi e i titoli dei clienti sono separati da quelli della società. {tuf:22 costituiscono patrimonio distinto a tutti gli effetti da quello dell'intermediario e da quello degli altri clienti}
++ I creditori della società non possono toccarli. {tuf:22 Su tale patrimonio non sono ammesse azioni dei creditori dell'intermediario}
++ C'è anche un fondo che indennizza gli investitori. {tuf:59 un sistema di indennizzo a tutela degli investitori}
+> Fai subito la domanda nella procedura e scrivi al Fondo nazionale di garanzia. Controlla che la società fosse autorizzata: con un abusivo il fondo non paga.
+? società; estratto dei titoli; comunicazioni ricevute
+~ Il broker è fallito e avevo dei titoli | La SIM è in liquidazione, perdo le azioni? | La mia banca chiude, che fine fanno i miei BTP? | Non riesco a prelevare dal conto di trading | Chi rimborsa se fallisce la società di investimento? | I miei fondi sono al sicuro se fallisce la banca? | Il commissario della società mi chiede una domanda | La piattaforma di trading ha chiuso il sito | Trasferire i titoli da una società in difficoltà | Fondo di garanzia per gli investitori
+
+@ ar_consulente_abusivo | investimenti | chi gestisce soldi senza autorizzazione
++ Chi gestisce o propone investimenti senza autorizzazione commette un reato: da uno a otto anni. {tuf:166 È punito con la reclusione da uno a otto anni}
++ Vale anche per il consulente che non è iscritto all'albo. {tuf:166 senza essere iscritto nell'albo indicato dall'articolo 31}
++ La Consob può ordinare di smettere e avvisare tutti. {tuf:7octies ordinare di porre termine alla violazione}
+> Controlla sul sito della Consob e dell'Organismo dei consulenti finanziari. Fai denuncia e conserva bonifici e chat. Non mandare altri soldi «per sbloccare» i tuoi.
+? nome; bonifici; messaggi; quando è cominciato
+~ Un conoscente gestisce i soldi di tutto il paese | Ho dato diecimila euro a uno che diceva di investire | Il mio consulente non risulta nell'albo | Un amico mi propone di investire con lui al cinque per cento al mese | Gruppo Telegram che consiglia quali azioni comprare | Mi offro di gestire i risparmi dei miei amici, posso? | Il ragioniere investe i soldi dei clienti | Come controllo se un consulente finanziario è vero? | La Consob ha oscurato il sito dove avevo i soldi | Influencer che vende corsi e raccoglie investimenti
+
+@ ar_notaio_copia_atto | notai | avere copia di un atto dal notaio
++ Il notaio conserva gli atti e dà le copie. {l89_1913:67 rilasciare le copie, gli estratti e i certificati degli atti da lui ricevuti}
++ Il testamento di una persona viva lo può vedere solo lei. {l89_1913:67 durante la vita del testatore, se non al testatore medesimo}
++ Se non hai pagato, può rifiutarti la copia. {l89_1913:78 Il notaro può rifiutarsi verso chiunque alla spedizione delle copie}
+> Se il notaio è in pensione o morto, chiedi all'Archivio notarile della zona. Per un rogito vecchio basta la nota trascritta in Conservatoria.
+? nome del notaio; data; tipo di atto
+~ Ho perso il rogito della casa, come ne ho una copia? | Il notaio è andato in pensione, dove sono i miei atti? | Mi serve copia dell'atto di donazione | Quanto costa la copia di un atto notarile? | Il notaio non mi dà la copia perché devo dei soldi | Cerco l'atto di acquisto di mio nonno del 1950 | Posso avere copia di un atto di altre persone? | Il notaio è morto, chi tiene i suoi archivi? | Mi chiedono l'originale dell'atto e il notaio non lo dà
+
+@ ar_notaio_straniero_sordo | notai | firmare dal notaio senza capire l'italiano o senza sentire
++ L'atto si scrive in italiano, ma se non lo conosci può essere fatto nella tua lingua. {l89_1913:54 Quando però le parti dichiarino di non conoscere la lingua italiana, l'atto può essere rogato in lingua straniera}
++ Se il notaio non conosce la lingua, serve un interprete scelto da voi. {l89_1913:55 con l'intervento dell'interprete, che sarà scelto dalle parti}
++ Chi non sente legge l'atto da solo; se non sa leggere serve un interprete. {l89_1913:56 essa deve leggere l'atto e di ciò si farà menzione nel medesimo}
++ Se queste regole non sono seguite, l'atto è nullo. {l89_1913:58 se non furono osservate le disposizioni degli articoli}
+> Avvisa il notaio qualche giorno prima. L'interprete non può essere un testimone dell'atto.
+? lingua; tipo di atto; interprete
+~ Compro casa ma parlo solo inglese | Mio suocero è sordo e deve vendere un garage | Il notaio non ha letto l'atto ad alta voce | Firmo un atto con una traduttrice accanto | Sono sordo, come faccio un atto dal notaio? | Il notaio vuole un interprete e devo pagarlo io | Ho firmato un rogito senza capire la lingua | Un amico può farmi da interprete dal notaio? | Atto notarile in due lingue | Mia zia è muta e vuole fare una procura
+
+@ ar_notaio_quanto_paga | notai | chi paga il notaio e quanto
++ Il notaio va pagato per ogni atto, più tasse e spese. {l89_1913:74 ad essere retribuito dalle parti mediante onorario, oltre al rimborso delle spese}
++ Davanti a lui rispondono tutti quelli che firmano, qualunque sia l'accordo fra voi. {l89_1913:78 le parti sono tenute in solido verso il notaro}
++ Può chiedere i soldi prima. {l89_1913:28 Il notaro può ricusare il suo ministero se le parti non depositino presso di lui l'importo delle tasse, degli onorari e delle spese dell'atto}
+> Le tariffe non sono più fisse: chiedi due o tre preventivi scritti. Nel rogito di solito sceglie e paga chi compra.
+? atto; preventivo; chi ha scelto il notaio
+~ Quanto costa il notaio per comprare casa? | Il venditore non ha pagato la sua parte e il notaio la chiede a me | Il notaio vuole i soldi prima del rogito | Chi sceglie il notaio, chi compra o chi vende? | Il conto del notaio è più alto del preventivo | Posso chiedere uno sconto al notaio? | Il notaio mi chiede soldi per un atto che non ho firmato | La parcella del notaio è separata dalle tasse? | Preventivo del notaio, è obbligatorio? | Non ho pagato il notaio, che cosa può farmi?
+
+@ ar_notaio_parente | notai | notaio parente o interessato all'atto
++ Il notaio non può fare atti per la moglie o il marito e per i parenti stretti. {l89_1913:28 i suoi parenti od affini in linea retta, in qualunque grado, ed in linea collaterale fino al terzo grado}
++ Non può farli nemmeno se l'atto gli porta un vantaggio. {l89_1913:28 se contengano disposizioni che interessino lui stesso}
++ L'atto fatto per i parenti è nullo. {l89_1913:58 se fu ricevuto in contravvenzione agli articoli 28, n. 2 e 29}
+> Se il vantaggio riguarda solo una clausola, cade quella clausola. Puoi segnalare il fatto al Consiglio notarile.
+? parentela; tipo di atto; clausola
+~ Il notaio è il cognato del venditore | Mio zio è notaio, può farmi il rogito? | Il notaio che ha fatto il testamento è parente di un erede | L'atto è stato fatto dal notaio padre del compratore | Il notaio ha comprato lui la casa della vecchietta | Il notaio amico del costruttore mi va bene? | Posso contestare un atto fatto da un notaio parente? | Il notaio consiglia sempre la stessa agenzia | Il notaio è socio della ditta che vende | Un notaio può fare la donazione a suo figlio?
+
+@ ar_voto_nullo_scheda | elezioni | scheda annullata o voto contestato
++ Il voto vale ogni volta che si capisce che cosa voleva l'elettore. {dpr361:69 ogni qualvolta possa desumersi la volontà effettiva dell'elettore}
++ È nullo se ci sono scritte o segni che fanno riconoscere chi ha votato. {dpr361:70 tali da far ritenere, in modo inoppugnabile, che l'elettore abbia voluto}
++ Chi non vota in cabina perde la scheda e non può più votare. {dpr361:62 l'elettore non è più ammesso al voto}
+> Per le elezioni comunali e regionali si fa ricorso al TAR; per il Parlamento decide la Camera stessa. I rappresentanti di lista devono far scrivere la contestazione nel verbale.
+? elezione; motivo; verbale del seggio
+~ Mi hanno annullato la scheda, è giusto? | Ho scritto un commento sulla scheda elettorale | Ho sbagliato a votare, posso avere un'altra scheda? | Al seggio hanno annullato voti validi | Il segno è uscito dal simbolo, il voto vale? | Ho fatto due croci sulla stessa lista | Posso fotografare la scheda in cabina? | Il presidente mi ha tolto la scheda perché ero fuori dalla cabina | Ho votato con la penna e non con la matita | Sono candidato e mancano dei voti
+
+@ ar_votare_in_ospedale | elezioni | votare in ospedale o lontano da casa
++ Chi è ricoverato può votare dove si trova. {dpr361:51 sono ammessi a votare nel luogo di ricovero}
++ Deve chiederlo al Sindaco del suo Comune entro tre giorni prima del voto. {dpr361:51 non oltre il terzo giorno antecedente la data della votazione}
++ Militari e forze dell'ordine votano dove sono in servizio. {dpr361:49 sono ammessi a votare nel comune in cui si trovano per causa di servizio}
++ Non si può votare per posta dall'Italia né mandare un'altra persona. {dpr361:55 Gli elettori non possono farsi rappresentare}
+> Porta la tessera elettorale in ospedale: senza non si vota. La direzione sanitaria ha il modulo.
+? Comune di residenza; ospedale; tessera elettorale
+~ Sono ricoverato, posso votare alle elezioni? | Mia madre è in clinica il giorno del voto | Come si vota in ospedale? | Lavoro in un'altra città, posso votare lì? | Sono un poliziotto in trasferta e vorrei votare | Mio padre non può uscire, voto io per lui? | Si può votare per posta? | Sono imbarcato su una nave nei giorni delle elezioni | In casa di riposo si può votare? | Studente fuori sede e referendum
+
+@ ar_scrutatore_assente | elezioni | nominato scrutatore o presidente che non può andare
++ L'incarico è obbligatorio per chi viene nominato. {dpr361:40 è obbligatorio per le persone designate}
++ Chi rifiuta senza un buon motivo o non si presenta è punito con una multa. {dpr361:108 senza giustificato motivo rifiutano di assumerlo o non si trovano presenti all'atto dell'insediamento del seggio}
++ Non può farlo chi ha più di settantacinque anni. {dpr361:38 coloro che, alla data delle elezioni, abbiano superato il}
+> Avvisa subito il Comune, con il certificato medico o la prova del motivo: si può essere sostituiti. Se lavori, i giorni al seggio sono pagati.
+? nomina; motivo; date
+~ Mi hanno nominato scrutatore ma sono all'estero | Sono malato e devo fare il presidente di seggio | Posso rifiutare la nomina a scrutatore? | Non mi sono presentato al seggio, che rischio? | Il capo non vuole che vada a fare lo scrutatore | Mia nonna di ottant'anni è stata sorteggiata per il seggio | Ho un esame il giorno in cui sono scrutatore | Ho ricevuto la nomina a presidente di seggio troppo tardi | Chi mi sostituisce al seggio se mi ammalo? | Sono incinta e nominata segretaria di seggio
+
+@ ar_voto_comprato | elezioni | soldi, regali o minacce per un voto
++ Chi offre denaro, lavoro o favori per un voto commette un reato. {dpr361:96 offre, promette o somministra denaro, valori, o qualsiasi altra utilità}
++ Sono vietati anche regali e cibo nella settimana prima del voto. {dpr361:95 nella settimana che precede la elezione e nella giornata della elezione effettua elargizioni di denaro, generi commestibili}
++ Chi minaccia per influenzare il voto rischia da due a cinque anni. {dpr361:100 impedisce il libero esercizio del diritto di voto} {dpr361:100 è punito con la reclusione da due a cinque anni}
+> Anche chi accetta i soldi rischia. Racconta il fatto ai carabinieri e conserva i messaggi. Il voto resta segreto: nessuno può sapere che cosa hai votato.
+? chi ha offerto; che cosa; messaggi
+~ Mi hanno offerto cinquanta euro per il voto | Il candidato promette un posto di lavoro se lo votiamo | Un politico regala buste della spesa prima delle elezioni | Il mio datore vuole che voti per suo fratello | Mi hanno chiesto la foto della scheda | Ho preso dei soldi per votare e ora ho paura | Mi minacciano se non voto quella lista | Il sindaco dà contributi alle famiglie prima del voto | Comprare voti che pena ha? | Posso denunciare chi compra voti senza prove?

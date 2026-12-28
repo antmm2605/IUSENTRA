@@ -1,0 +1,142 @@
+# Condominio: assemblea, amministratore, documenti (28/12/2026)
+
+@ ar_condominio_dividere_in_due | condominio | dividere un condominio in due condomìni separati
++ Si può, se le parti che si staccano possono vivere come edifici autonomi. {dispattcc:61 si possa dividere in parti che abbiano le caratteristiche di edifici autonomi, il condominio può essere sciolto}
++ Lo decide l'assemblea; altrimenti possono chiederlo al giudice almeno un terzo dei proprietari di quella parte. {dispattcc:61 su domanda di almeno un terzo dei comproprietari di quella parte dell'edificio}
++ Va bene anche se restano in comune alcune cose, come il cortile. {dispattcc:62 si applica anche se restano in comune con gli originari partecipanti alcune delle cose indicate dall'art. 1117}
+> Se servono lavori per separare i locali la maggioranza è più alta. Fate preparare da un tecnico il progetto e le nuove tabelle.
+? pianta del complesso; scale e impianti; millesimi; spese contestate
+~ La nostra scala vuole staccarsi dal condominio | Siamo due palazzine con un solo amministratore e vogliamo separarci | Come si scioglie un condominio? | Paghiamo le spese anche dell'altro edificio | Vogliamo un amministratore solo per il nostro blocco | L'assemblea ha bocciato la separazione delle due scale | Il cortile resta in comune, possiamo dividerci lo stesso? | Quanti voti servono per fare due condomìni? | Le villette a schiera possono uscire dal condominio | Dividere il condominio in condomini autonomi
+
+@ ar_assemblea_chiesta_da_condomini | condominio | condomini che chiedono di convocare l'assemblea
++ Possono chiederla almeno due condomini che insieme hanno un sesto del valore del palazzo. {dispattcc:66 ne è fatta richiesta da almeno due condomini che rappresentino un sesto del valore dell'edificio}
++ Se in dieci giorni l'amministratore non fa niente, la convocano loro. {dispattcc:66 Decorsi inutilmente dieci giorni dalla richiesta, i detti condomini possono provvedere direttamente alla convocazione}
++ Se l'amministratore non c'è, basta un solo condomino. {dispattcc:66 può essere convocata a iniziativa di ciascun condomino}
+> Fate la richiesta con raccomandata o PEC, scrivendo gli argomenti. Poi avvisate tutti almeno cinque giorni prima, altrimenti la decisione si può annullare.
+? millesimi di chi chiede; lettera e ricevuta; ordine del giorno
+~ Aspettiamo da mesi che l'amministratore ci riunisca | Vogliamo una riunione per cambiare amministratore | In quanti dobbiamo essere per chiedere l'assemblea? | Ho chiesto l'assemblea straordinaria e non risponde | Possiamo convocare noi la riunione di condominio? | È un anno che non si fa l'assemblea | Il condominio non ha amministratore, chi chiama la riunione? | Serve un'assemblea urgente per il tetto | Quanti millesimi servono per fare convocare l'assemblea? | L'amministratore rinvia sempre la riunione
+
+@ ar_assemblea_online | condominio | assemblea di condominio in videochiamata
++ Si può fare se è d'accordo la maggioranza dei condomini, anche quando il regolamento non lo dice. {dispattcc:66 la partecipazione all'assemblea può avvenire in modalità di videoconferenza}
++ L'avviso deve dire su quale piattaforma e a che ora. {dispattcc:66 della piattaforma elettronica sulla quale si terrà la riunione e dell'ora della stessa}
+> Chi non sa usare il computer può dare una delega o andare di persona, se è prevista anche la sala. Se la linea cade mentre si vota, fallo scrivere nel verbale.
+? avviso; regolamento; chi non ha potuto collegarsi
+~ Fanno l'assemblea solo su Zoom e non so usarlo | La riunione di condominio online è valida? | Mi è caduta la linea durante il voto in assemblea | Sono all'estero e voglio partecipare all'assemblea | L'amministratore non vuole fare la riunione a distanza | Non mi hanno mandato il link per l'assemblea | Si può registrare l'assemblea in videochiamata? | Una vicina di novant'anni non può collegarsi | Serve l'accordo di tutti per l'assemblea online? | Assemblea mista, alcuni in sala e altri al computer
+
+@ ar_delega_in_condominio | condominio | delega per l'assemblea di condominio
++ Puoi mandare un altro al posto tuo, ma la delega deve essere scritta. {dispattcc:67 anche a mezzo di rappresentante, munito di delega scritta}
++ Nei condomìni con più di venti proprietari una persona non può rappresentare più di un quinto dei condomini e dei millesimi. {dispattcc:67 il delegato non può rappresentare più di un quinto dei condomini e del valore proporzionale}
++ All'amministratore non si può dare nessuna delega. {dispattcc:67 All'amministratore non possono essere conferite deleghe per la partecipazione a qualunque assemblea}
+> Se una decisione è passata con deleghe irregolari puoi contestarla entro trenta giorni. Chiedi copia delle deleghe: vanno allegate al verbale.
+? verbale; deleghe; numero dei condomini
+~ Un vicino aveva dieci deleghe in assemblea | L'amministratore ha votato con le deleghe dei condomini | Posso mandare mio figlio all'assemblea di condominio? | Serve una delega scritta per la riunione? | Il mio delegato ha votato il contrario di quello che volevo | Può andare il mio inquilino al posto mio? | Quante deleghe può avere una persona? | Mi hanno rifiutato la delega mandata per email | L'avvocato può partecipare all'assemblea per me? | Delega in bianco usata dall'amministratore
+
+@ ar_casa_di_piu_proprietari_assemblea | condominio | casa di più proprietari e voto in assemblea
++ Chi possiede insieme un appartamento ha un solo rappresentante e un solo voto. {dispattcc:67 queste hanno diritto a un solo rappresentante nell'assemblea, che è designato dai comproprietari interessati}
+> Se i proprietari non si mettono d'accordo sul nome, decide la maggioranza delle quote e, se non basta, il giudice. Delle spese però rispondono tutti.
+? quote; chi riceve gli avvisi; accordi scritti
+~ Io e mia sorella abbiamo la casa insieme, chi vota in condominio? | Marito e moglie possono votare tutti e due in assemblea? | Mio fratello vota contro di me per la casa di famiglia | Siamo cinque eredi di un appartamento, chi va alla riunione? | L'avviso dell'assemblea è arrivato solo a mio cugino | Il mio ex ha votato i lavori senza chiedermi niente | Abbiamo metà casa ciascuno, il voto si divide? | I comproprietari non trovano l'accordo sul voto | Le spese condominiali le chiedono tutte a me e non agli altri eredi | Con quote diverse chi decide il voto?
+
+@ ar_voto_usufrutto_condominio | condominio | voto e spese fra usufruttuario e nudo proprietario
++ Chi ha l'usufrutto vota sull'ordinaria amministrazione e sui servizi comuni. {dispattcc:67 L'usufruttuario di un piano o porzione di piano dell'edificio esercita il diritto di voto negli affari che attengono all'ordinaria amministrazione}
++ Per il resto vota il proprietario. {dispattcc:67 Nelle altre deliberazioni, il diritto di voto spetta ai proprietari}
++ Il condominio può chiedere le spese per intero a tutti e due. {dispattcc:67 Il nudo proprietario e l'usufruttuario rispondono solidalmente per il pagamento dei contributi}
+> Fra voi due di regola l'usufruttuario paga le spese di tutti i giorni e il proprietario i lavori straordinari. Chi paga la parte dell'altro può chiederla indietro.
+? atto di usufrutto; tipo di spesa; avvisi ricevuti
+~ Mia madre ha l'usufrutto, chi vota in assemblea? | Ho la nuda proprietà, devo pagare la facciata? | L'avviso dell'assemblea arriva solo a mio padre usufruttuario | Chi decide il rifacimento del tetto se c'è l'usufrutto? | L'usufruttuario non paga il condominio | Sono nudo proprietario e non mi avvisano delle riunioni | Mia nonna usufruttuaria ha votato lavori da ventimila euro | Il riscaldamento lo paga chi abita o il proprietario della nuda proprietà? | Possono farmi il decreto ingiuntivo per la casa in usufrutto a mia zia?
+
+@ ar_chi_puo_amministrare | condominio | requisiti per fare l'amministratore di condominio
++ Servono un diploma, un corso iniziale e un aggiornamento periodico. {dispattcc:71bis che hanno conseguito il diploma di scuola secondaria di secondo grado} {dispattcc:71bis che hanno frequentato un corso di formazione iniziale}
++ Non può farlo chi ha certe condanne o è nell'elenco dei protesti. {dispattcc:71bis il cui nome non risulta annotato nell'elenco dei protesti cambiari}
++ Al condomino che amministra il proprio palazzo diploma e corso non servono. {dispattcc:71bis non sono necessari qualora l'amministratore sia nominato tra i condomini dello stabile}
++ Se perde i requisiti di onestà decade, e ogni condomino può chiamare l'assemblea. {dispattcc:71bis ciascun condomino può convocare senza formalità l'assemblea per la nomina del nuovo amministratore}
+> Non esiste un albo obbligatorio. Prima di votare chiedi attestati, assicurazione e il compenso scritto voce per voce.
+? titolo di studio; corsi fatti; condanne o protesti
+~ Vorrei diventare amministratore di condominio | Posso amministrare il mio palazzo senza corso? | Il nostro amministratore non ha il diploma | L'amministratore ha una condanna per truffa | Serve la partita IVA per amministrare condomìni? | L'amministratore non fa i corsi di aggiornamento | Una società può fare da amministratore? | L'amministratore risulta protestato | Che titoli bisogna avere per gestire un condominio? | Mio figlio vuole fare l'amministratore di stabili
+
+@ ar_compenso_amministratore_condominio | condominio | compenso e spese extra dell'amministratore di condominio
++ Quando accetta l'incarico, e a ogni rinnovo, deve dire voce per voce quanto vuole; se no la nomina è nulla. {cc:1129 deve specificare analiticamente, a pena di nullità della nomina stessa, l'importo dovuto a titolo di compenso}
++ Il compenso lo decide l'assemblea. {cc:1135 alla conferma dell'amministratore e all'eventuale sua retribuzione}
+> Le voci in più mai approvate non sono dovute. Contesta il rendiconto in assemblea e, se passa lo stesso, entro trenta giorni.
+? preventivo accettato; rendiconto; verbale di nomina
+~ L'amministratore si è aumentato lo stipendio da solo | Nel rendiconto ci sono extra per fotocopie e telefonate | L'amministratore vuole una percentuale sui lavori | Quanto prende un amministratore di condominio? | Mi chiede cinquanta euro per una copia | Non ha mai detto il suo compenso, la nomina vale? | Paghiamo a parte ogni assemblea straordinaria | L'amministratore ha messo in conto la pratica del bonus | Il vecchio amministratore pretende soldi mai approvati | Il compenso dell'amministratore è raddoppiato senza votazione
+
+@ ar_assicurazione_amministratore | condominio | assicurazione dell'amministratore di condominio
++ L'assemblea può nominarlo solo se presenta una polizza per i danni che può fare. {cc:1129 L'assemblea può subordinare la nomina dell'amministratore alla presentazione ai condomini di una polizza individuale}
++ Se si votano lavori straordinari la copertura va alzata almeno fino al loro costo. {cc:1129 Tale adeguamento non deve essere inferiore all'importo di spesa deliberato}
+> Chiedi copia della polizza e della quietanza. Se un suo errore vi ha fatto perdere un bonus o una causa, scrivi subito a lui e alla compagnia.
+? polizza; lavori votati; danno e data
+~ L'amministratore deve essere assicurato? | Per colpa dell'amministratore abbiamo perso il bonus | La polizza dell'amministratore copre solo centomila euro | L'amministratore ha dimenticato di pagare l'assicurazione del palazzo | Chi paga l'errore dell'amministratore? | Vogliamo vedere la polizza e non ce la dà | Ha sbagliato la dichiarazione e il condominio ha preso la multa | L'amministratore ha fatto scadere un termine importante | I lavori costano un milione, la polizza basta? | La compagnia non vuole pagare lo sbaglio dell'amministratore
+
+@ ar_dati_chiesti_da_amministratore | condominio | amministratore che chiede i dati dei proprietari e degli inquilini
++ L'amministratore deve tenere un registro con i dati dei proprietari, degli inquilini e degli appartamenti. {cc:1130 curare la tenuta del registro di anagrafe condominiale}
++ I cambiamenti vanno comunicati per iscritto entro sessanta giorni. {cc:1130 Ogni variazione dei dati deve essere comunicata all'amministratore in forma scritta entro sessanta giorni}
++ Se non rispondi entro trenta giorni li cerca lui e ti addebita il costo. {cc:1130 l'amministratore acquisisce le informazioni necessarie, addebitandone il costo ai responsabili}
+> Bastano codice fiscale, residenza e dati catastali. Contratti, stipendi e telefono non sono dovuti.
+? richiesta ricevuta; dati già dati; contratto di affitto
+~ L'amministratore vuole i dati del mio inquilino | Devo dare il codice fiscale al condominio? | Mi hanno addebitato trenta euro per l'anagrafe condominiale | Ho venduto casa, devo avvisare l'amministratore? | L'amministratore chiede copia del contratto di affitto | È obbligatorio il modulo dell'anagrafe del condominio? | Un vicino ha avuto il mio numero dall'amministratore | Ho cambiato inquilino e non l'ho comunicato | Mi chiedono i certificati degli impianti di casa | Non voglio dire al condominio chi abita da me
+
+@ ar_attestato_spese_condominio | condominio | dichiarazione dell'amministratore sulle spese pagate
++ L'amministratore deve dare al condomino che lo chiede un'attestazione sui pagamenti e sulle cause in corso. {cc:1130 fornire al condomino che ne faccia richiesta attestazione relativa allo stato dei pagamenti degli oneri condominiali e delle eventuali liti in corso}
++ Rifiutarla è una grave irregolarità, per cui può essere revocato. {cc:1129 l'inottemperanza agli obblighi di cui all'articolo 1130}
+> Serve quando vendi casa: il notaio e chi compra la chiedono sempre. Domandala con PEC almeno due settimane prima del rogito.
+? data del rogito; richiesta inviata; rate pagate
+~ Il notaio vuole la dichiarazione dell'amministratore per vendere | L'amministratore non mi dà la liberatoria | Compro casa, come so se ci sono debiti con il condominio? | Mi chiede cento euro per l'attestazione delle spese | Devo vendere fra una settimana e manca il foglio del condominio | L'attestazione dice che devo soldi ma ho pagato | Come scopro se il palazzo ha cause in corso? | Il venditore non mi mostra le ricevute del condominio | L'amministratore ha dichiarato il falso sui pagamenti | Ho pagato tutto e il condominio non lo certifica
+
+@ ar_verbale_assemblea_sbagliato | condominio | verbale dell'assemblea sbagliato o incompleto
++ Le decisioni vanno scritte in un registro, insieme alle dichiarazioni di chi chiede di farle mettere. {cc:1130 le deliberazioni nonché le brevi dichiarazioni rese dai condomini che ne hanno fatto richiesta}
++ Di ogni riunione si deve fare un verbale. {cc:1136 si redige processo verbale da trascrivere nel registro tenuto dall'amministratore}
+> Scrivi subito all'amministratore che cosa è sbagliato e chiedi la correzione. Per annullare la decisione hai trenta giorni: dalla riunione se eri presente, da quando ricevi il verbale se mancavi.
+? verbale; che cosa è stato detto; testimoni; data di arrivo
+~ Nel verbale hanno scritto che ho votato sì | Il verbale dell'assemblea non dice quello che ho detto | Non mi hanno mai mandato il verbale | Il verbale è stato cambiato dopo la riunione | Manca il conteggio dei millesimi nel verbale | Il presidente non ha firmato il verbale di condominio | Ho chiesto di mettere una dichiarazione e non l'hanno fatto | Entro quando deve arrivare il verbale dell'assemblea? | Nel verbale risultavo presente ma non c'ero
+
+@ ar_rendiconto_condominio_tardi | condominio | conti del condominio presentati tardi o poco chiari
++ L'amministratore deve preparare il rendiconto e convocare l'assemblea entro centottanta giorni. {cc:1130 redigere il rendiconto condominiale annuale della gestione e convocare l'assemblea per la relativa approvazione entro centottanta giorni}
++ Il rendiconto deve essere chiaro: registro delle entrate e uscite, riepilogo e una nota che spiega. {cc:1130bis Si compone di un registro di contabilità, di un riepilogo finanziario, nonché di una nota sintetica esplicativa della gestione}
++ Se non lo fa si può chiedere al giudice di revocarlo. {cc:1129 l'omessa convocazione dell'assemblea per l'approvazione del rendiconto condominiale}
+> I centottanta giorni partono dalla chiusura dell'anno di gestione. Un rendiconto senza le parti richieste si può contestare entro trenta giorni.
+? ultimo rendiconto; data di chiusura; documenti chiesti
+~ Sono due anni che non vediamo un consuntivo del palazzo | Il bilancio del condominio è incomprensibile | Nel rendiconto mancano le fatture | Entro quando si approva il consuntivo del condominio? | Hanno approvato tre rendiconti tutti insieme | Il rendiconto non ha la nota esplicativa | I saldi del conto non tornano con il rendiconto | Il preventivo del condominio è stato approvato in ritardo | Pago le rate ma non ho mai visto un consuntivo | Posso non pagare se i conti non sono approvati?
+
+@ ar_revisore_consiglieri_condominio | condominio | far controllare i conti da un revisore o dai consiglieri
++ L'assemblea può nominare un revisore, anche per più anni passati. {cc:1130bis nominare un revisore che verifichi la contabilità del condominio}
++ La spesa si divide fra tutti secondo i millesimi. {cc:1130bis la relativa spesa è ripartita fra tutti i condomini sulla base dei millesimi di proprietà}
++ Nei palazzi con almeno dodici appartamenti può esserci anche un consiglio, che controlla ma non decide. {cc:1130bis un consiglio di condominio composto da almeno tre condomini negli edifici di almeno dodici unità immobiliari} {cc:1130bis Il consiglio ha funzioni consultive e di controllo}
+> Se l'assemblea non vuole il revisore puoi sempre guardare da solo fatture e ricevute e farne copia: vanno conservate dieci anni.
+? anni da controllare; anomalie viste; verbali
+~ Vogliamo far controllare i conti da un commercialista | I consiglieri di condominio possono decidere una spesa? | Chi paga il revisore dei conti del condominio? | Il consiglio di condominio ha scelto la ditta da solo | Sospettiamo spese gonfiate negli ultimi cinque anni | Posso fare il consigliere del condominio? | L'assemblea ha bocciato il revisore | I consiglieri si riuniscono senza dire niente a nessuno | Quanti voti servono per nominare un revisore? | Sono consigliere, rispondo io degli errori?
+
+@ ar_supercondominio | condominio | più palazzi con strade, giardino o impianti in comune
++ Quando più palazzi hanno parti in comune valgono le regole del condominio anche fra loro. {cc:1117bis più condominii di unità immobiliari o di edifici abbiano parti comuni}
++ Se i proprietari sono più di sessanta ogni palazzo sceglie un rappresentante per la gestione ordinaria e per l'amministratore. {dispattcc:67 quando i partecipanti sono complessivamente più di sessanta, ciascun condominio deve designare}
++ Se un palazzo non lo nomina lo fa il giudice. {dispattcc:67 l'autorità giudiziaria provvede alla nomina su ricorso anche di uno solo dei rappresentanti già nominati}
+> Per i lavori straordinari sulle parti comuni votano invece tutti i proprietari. Servono millesimi separati per il complesso.
+? palazzi coinvolti; che cosa è in comune; tabelle; rappresentanti
+~ Tre palazzi hanno lo stesso giardino, chi decide? | Che cos'è il supercondominio? | La strada interna è di più condomìni e nessuno la ripara | Il rappresentante del nostro palazzo decide da solo | La centrale termica serve quattro edifici | Devo pagare per la piscina del residence che non uso | Il cancello comune fra due condomìni è rotto | Come si nomina l'amministratore del complesso residenziale? | L'altro condominio non paga la luce dei viali | Il consorzio delle villette chiede le spese
+
+@ ar_dividere_cortile_comune | condominio | dividere o comprare una parte comune del palazzo
++ Le parti comuni si dividono solo se l'uso non diventa più scomodo e se sono d'accordo tutti. {cc:1119 Le parti comuni dell'edificio non sono soggette a divisione} {cc:1119 con il consenso di tutti i partecipanti al condominio}
+> Anche per vendere un pezzo di cortile, il sottotetto o l'alloggio del portiere serve la firma di tutti, davanti al notaio. L'uso esclusivo per anni non basta da solo a diventarne proprietari.
+? parte comune; atti di acquisto; chi non è d'accordo
+~ Voglio comprare un pezzo del cortile condominiale | Possiamo dividere il giardino del palazzo? | Il vicino ha recintato una parte del cortile comune | Il palazzo vuole vendere la vecchia guardiola | Un solo condomino si oppone alla vendita del sottotetto | Mi hanno dato l'uso del pianerottolo da vent'anni, è mio? | Dividere la terrazza comune fra gli ultimi piani | Il condominio può vendermi il locale caldaia? | La soffitta comune è stata venduta a maggioranza | Quanti devono firmare per cedere un'area comune?
+
+@ ar_crediti_non_chiesti_amministratore | condominio | amministratore che non chiede i soldi a chi non paga
++ Deve muoversi contro chi non paga entro sei mesi dalla chiusura dell'anno, salvo dispensa dell'assemblea. {cc:1129 l'amministratore è tenuto ad agire per la riscossione forzosa delle somme dovute dagli obbligati entro sei mesi dalla chiusura dell'esercizio}
++ Trascurare la causa o il pignoramento è una grave irregolarità. {cc:1129 l'aver omesso di curare diligentemente l'azione e la conseguente esecuzione coattiva}
+> Chiedi per iscritto chi non paga e che cosa è stato fatto. Se il credito si perde per colpa sua, i danni si chiedono a lui.
+? elenco delle rate arretrate; lettere e decreti; verbali
+~ L'amministratore non fa niente contro i morosi | Paghiamo noi le spese di chi non versa | L'amministratore è amico del moroso | Il debito del vicino si è prescritto per colpa dell'amministratore | Possono staccarci la luce delle scale perché altri non pagano? | L'assemblea vuole perdonare il debito di un condomino | L'amministratore dice che non conviene fare causa al moroso | Ci chiedono un fondo per coprire chi non paga | Quanto tempo ha l'amministratore per fare il decreto ingiuntivo?
+
+@ ar_causa_a_condominio_senza_guida | condominio | fare causa a un condominio che non ha un amministratore
++ Si chiede al giudice di nominare un curatore speciale che rappresenti il condominio. {dispattcc:65 può richiedere la nomina di un curatore speciale ai sensi dell'art. 80 del codice di procedura civile}
++ Il curatore deve convocare subito i condomini. {dispattcc:65 Il curatore speciale deve senza indugio convocare l'assemblea dei condomini}
+> Nei palazzi con più di otto proprietari puoi anche chiedere al giudice di nominare un amministratore, se sei condomino. Con pochi proprietari si possono citare tutti.
+? numero dei proprietari; danno o credito; indirizzi
+~ A chi mando la citazione se nel palazzo non c'è nessuno che amministra? | L'amministratore si è dimesso e la mia causa è ferma | Sono caduto nell'androne di una palazzina senza amministratore | La ditta deve avere diecimila euro da un condominio abbandonato | L'amministratore è morto, chi riceve gli atti? | Chi rappresenta quattro proprietari senza amministratore? | Infiltrazioni dal tetto di un palazzo che nessuno gestisce | Il postino riporta indietro la raccomandata al condominio | Nessuno vuole fare l'amministratore e ho una causa in corso
+
+@ ar_sito_del_condominio | condominio | sito internet del condominio con i documenti
++ Se l'assemblea lo chiede, l'amministratore deve aprire un sito dove vedere e scaricare i documenti. {dispattcc:71ter l'amministratore è tenuto ad attivare un sito internet del condominio}
++ Le spese le pagano i condomini. {dispattcc:71ter Le spese per l'attivazione e la gestione del sito internet sono poste a carico dei condomini}
+> L'accesso deve essere protetto da una password personale: i nomi di chi non paga non vanno mostrati a estranei.
+? delibera; documenti da pubblicare; costo
+~ Vogliamo vedere i documenti del condominio online | L'amministratore non vuole fare il sito del condominio | Chi paga il portale del condominio? | Sul sito del condominio si vedono i nomi dei morosi | Non mi danno la password per l'area riservata del palazzo | Quanti voti servono per il sito del condominio? | L'app dell'amministratore costa troppo | Posso scaricare le fatture dal portale condominiale? | Il gruppo WhatsApp del palazzo sostituisce gli avvisi? | I miei dati sono finiti sul sito del condominio

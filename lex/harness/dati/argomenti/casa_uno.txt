@@ -88,12 +88,12 @@
 > Chiedi le chiavi per iscritto all'amministratore e segna il giorno in cui ti hanno chiuso fuori.
 ? data; chi ha cambiato la serratura; che cosa è stato chiuso
 ~ Un condomino ha messo il lucchetto alla terrazza comune | Non mi danno le chiavi della cantina condominiale | Il vicino usa il cortile come se fosse suo | Hanno cambiato la serratura del portone e non ho la chiave | Il sottotetto comune se l'è preso l'ultimo piano | Uno parcheggia sempre nel passaggio comune | Mi hanno chiuso l'accesso al giardino del palazzo | Ha recintato un pezzo del cortile condominiale
-@ ar_fibra_condominio | casa | fibra, pannelli solari o colonnina dell'auto elettrica in condominio
+@ ar_fibra_condominio | casa | fibra, antenna o pannelli solari in condominio
 + Ogni condomino può mettere impianti da fonti rinnovabili per la sua casa, anche sul tetto comune, senza danneggiare gli altri. {cc:1122bis È consentita l'installazione di impianti per la produzione di energia da fonti rinnovabili destinati al servizio di singole unità del condominio}
 + Se bisogna modificare le parti comuni si avvisa l'amministratore e l'assemblea può chiedere altre soluzioni o garanzie. {cc:1122bis L'assemblea può prescrivere, con la maggioranza di cui al quinto comma dell'articolo 1136, adeguate modalità alternative di esecuzione}
 > Porta un progetto con il posto e le misure: l'assemblea non può dire di no senza motivo.
 ? progetto; delibera; spazio sul tetto
-~ Voglio mettere i pannelli solari sul tetto del condominio | L'amministratore mi vieta la fibra | Posso installare la colonnina per l'auto elettrica nel garage comune? | Il vicino ha occupato tutto il tetto con i suoi pannelli | L'assemblea ha bocciato il mio impianto fotovoltaico | Serve il permesso di tutti per il fotovoltaico? | Chi paga la colonnina di ricarica in condominio? | I tecnici della fibra devono passare nel mio appartamento?
+~ Voglio mettere i pannelli solari sul tetto del condominio | L'amministratore mi vieta la fibra | Il vicino ha occupato tutto il tetto con i suoi pannelli | L'assemblea ha bocciato il mio impianto fotovoltaico | Serve il permesso di tutti per il fotovoltaico? | I tecnici della fibra devono passare nel mio appartamento? | La parabola sul balcone è vietata dal regolamento? | Vorrei un piccolo impianto solare sul terrazzo di casa | Gli altri condomini dicono che l'antenna rovina la facciata
 @ ar_locazione_box | casa | affitto di un garage o posto auto
 + Per box e posti auto affittati da soli non valgono le durate obbligatorie delle case: si applica quello che c'è scritto nel contratto. {cc:1571 è il contratto col quale una parte si obbliga a far godere all'altra una cosa mobile o immobile per un dato tempo, verso un determinato corrispettivo}
 + Se non è stata fissata una durata, si può disdire con il preavviso d'uso. {cc:1596 non comunica all'altra disdetta nel termine}

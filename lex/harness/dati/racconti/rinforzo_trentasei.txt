@@ -1,0 +1,33 @@
+# Domande comuni in cui la risposta giusta non era sicura (28/12/2026).
+vy_ne_bis_in_idem: Mi hanno condannato due volte per la stessa cosa | Ho già pagato per quel reato e mi processano ancora | Due tribunali hanno giudicato lo stesso furto | Quale delle due pene devo scontare? | Ero stato assolto e ora mi riprocessano | Che cos'è il ne bis in idem? | In Germania mi hanno già condannato per quel fatto | Il decreto penale e la sentenza riguardano lo stesso episodio | La seconda condanna per lo stesso fatto è nulla?
+ar_addebito_sbagliato_carta: Sul conto dell'albergo ci sono extra mai consumati | Mi hanno addebitato il minibar che non ho toccato
+vq_multa_altrui: La contravvenzione è a nome mio ma guidava mio cugino | Al volante c'era mia moglie, i punti a chi li tolgono?
+vw_caduta_scale: Al centro commerciale sono inciampato in un tappeto | Mi sono fatta male nel garage del negozio
+vb_compenso_professionista: La parcella del notaio mi sembra altissima | Il geometra mi ha chiesto il doppio di quello detto | Come contesto l'onorario di un architetto?
+ar_truffa_affitto: Siamo arrivati al mare e l'appartamento prenotato non c'era | Ho pagato l'anticipo per una villa inesistente | L'annuncio della casa al lago era falso
+wa_fumi_odori: Il vicino fa sempre fuochi in giardino e il fumo mi entra in casa | Dal terreno accanto arriva puzza di bruciato tutte le sere | Chi abita sotto affumica le mie finestre
+imm_foto_senza_consenso: Un amico ha messo online un filmato in cui ci sono anch'io | Sono finita nel video di uno sconosciuto senza saperlo | Un locale usa la mia faccia nella pubblicità
+vr_accesso_abusivo: Qualcuno è entrato nella mia mail e ha cambiato la password | Mi hanno preso l'account Instagram | Un hacker controlla il mio Facebook
+vs_disdetta_telefono: Ho lasciato la compagnia telefonica e vogliono la penale | Mi fanno pagare i costi di uscita dalla fibra | Per chiudere internet mi chiedono duecento euro
+ar_cambiare_gestore_luce: Sono passato a un altro fornitore di gas ma il vecchio continua a mandarmi fatture | Pago due compagnie elettriche dopo il passaggio | Il nuovo gestore della luce non è mai partito
+vi_sovraindebitamento: Ho tre finanziamenti e lo stipendio non basta più | Le rate sono più alte di quello che guadagno | Sono pieno di debiti e non vedo via d'uscita
+ese_limiti_stipendio_pensione: Il creditore vuole prendersi il mio stipendio
+vs_beni_presi: Mia sorella ha prelevato tutto dal conto di papà poco prima della morte | Dal conto del nonno sono spariti ventimila euro nell'ultimo mese
+ar_socio_vuole_conti: Nella srl non mi mostrano i bilanci | Ho una quota e l'altro mi nasconde i numeri | Posso guardare le fatture della società di cui faccio parte?
+vl_straordinario: Faccio dieci ore al giorno e in busta ne trovo otto | Le ore in più non compaiono mai nella paga | Il capo vuole che resti dopo l'orario gratis
+ar_residenza_negata: L'anagrafe ha respinto la mia domanda di iscrizione | Vivo qui ma il Comune dice che non posso registrarmi | L'ufficio anagrafe non accetta il mio cambio di casa
+app_lavori_fatti_male: Dopo la ristrutturazione entra acqua dal soffitto nuovo | Ho rifatto la copertura e piove dentro | Il lastrico impermeabilizzato l'anno scorso gocciola
+ar_spese_vecchio_condomino: Ho comprato casa e l'amministratore mi chiede gli arretrati di chi c'era prima | Il proprietario precedente non aveva pagato il condominio | Dopo il rogito ho scoperto debiti condominiali
+ar_gatto_graffia_auto: Un gatto non mio sporca il mio terrazzo | L'animale della vicina entra dalla finestra e mangia in cucina
+vq_fuga_incidente: Ho investito un ciclista e non mi sono accorto di doverlo soccorrere
+ar_figlio_droga: A mio figlio hanno sequestrato una bustina | La polizia ha chiamato perché il ragazzo fumava una canna
+ar_abuso_polizia: Durante il controllo l'agente mi ha dato uno spintone | Un carabiniere mi ha messo le mani addosso senza motivo
+pen_stalking: Il mio ex mi segue e ho il terrore di uscire | Da quando l'ho lasciato mi aspetta ovunque | Ho paura che lui torni sotto casa
+rc_errore_medico: Il dottore mi ha rovinato, voglio portarlo in tribunale | Dopo l'operazione sto peggio e voglio agire contro il chirurgo
+proc_patrocinio_stato: Non ho reddito, come trovo un legale che non pago? | Sono disoccupata e mi serve un difensore gratuito | Lo Stato paga l'avvocato a chi non ha soldi?
+vq_lascito_a_estranei: Posso dare tutto a un amico dopo la morte?
+trib_prescrizione: Mi chiedono un'imposta vecchissima, la devo ancora? | L'Agenzia vuole soldi del 2017 | Dopo quanti anni una cartella non vale più?
+wb_passaggio_non_fatto: La macchina l'ho ceduta tre anni fa e arrivano ancora bolli a me | Chi ha preso il mio furgone non ha mai cambiato l'intestazione
+ar_coniuge_dilapida: Il marito porta via i risparmi e non dice dove li mette | Mia moglie ha un conto segreto con i nostri soldi
+fam_convivente_casa: La compagna è mancata e l'alloggio era intestato a lei
+ar_consegnare_testamento: Riordinando le carte della nonna è spuntato un foglio con le sue volontà | Ho in mano le ultime volontà di papà scritte a penna, che ne faccio?

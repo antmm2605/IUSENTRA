@@ -1,0 +1,142 @@
+# Maternità, paternità, congedi e adozioni: punti precisi del d.lgs. 151/2001 (28/12/2026). Importi in lire della legge volutamente non riportati.
+
+@ ar_neonato_ricoverato | lavoro | neonato ricoverato in ospedale durante la maternità
++ Se il bambino è ricoverato la mamma può sospendere il congedo e riprenderlo quando lui torna a casa. {dlgs151:16bis di godere del congedo, in tutto o in parte, dalla data di dimissione del bambino}
++ Si può fare una sola volta per ogni figlio e serve un certificato medico che dica che puoi lavorare. {dlgs151:16bis può essere esercitato una sola volta per ogni figlio}
+> Avvisa per iscritto datore e INPS e conserva i certificati di ricovero e di dimissione.
+? date di parto e ricovero; certificato medico; comunicazioni a datore e INPS
+~ Il mio bimbo è in terapia intensiva e la maternità corre | Neonato prematuro in incubatrice, posso fermare il congedo? | Mia figlia è nata e resterà due mesi in ospedale | Vorrei tornare al lavoro finché il piccolo è ricoverato | Quando esce dall'ospedale mi restano i mesi di maternità? | Il bambino è stato operato appena nato e sto finendo il congedo | Posso congelare la maternità? | L'azienda dice che la maternità non si interrompe | Mio figlio è ricoverato da quando è nato | Come chiedo la sospensione del congedo per il ricovero
+
+@ ar_parto_prematuro | lavoro | parto prima della data prevista
++ I giorni di congedo non usati prima del parto si aggiungono dopo, anche se in tutto si superano i cinque mesi. {dlgs151:16 Tali giorni si aggiungono al periodo di congedo di maternità dopo il parto}
++ La data presunta scritta nel certificato vale anche se la previsione era sbagliata. {dlgs151:21 La data indicata nel certificato fa stato, nonostante qualsiasi errore di previsione}
+> Consegna il certificato di nascita entro trenta giorni dal parto.
+? data presunta e data vera; congedo già fatto; certificati consegnati
+~ Ho partorito un mese prima, perdo i giorni di maternità? | Mio figlio è nato settimino | Il parto è avvenuto in anticipo e l'INPS conta male i giorni | La bambina è nata prima del termine mentre ancora lavoravo | Quanti mesi ho dopo un parto prematuro? | Il travaglio è cominciato settimane prima del previsto, che succede al congedo? | Il parto è arrivato dopo la data prevista | Il datore calcola cinque mesi e basta | Ho partorito il giorno prima di andare in maternità | La data del certificato era sbagliata
+
+@ ar_maternita_dopo_parto | lavoro | lavorare fino al parto e prendere la maternità dopo
++ Puoi lavorare fino all'ottavo mese e avere quattro mesi dopo il parto. {dlgs151:20 a partire dal mese precedente la data presunta del parto e nei quattro mesi successivi al parto}
++ Puoi anche lavorare fino al parto e prendere tutti e cinque i mesi dopo. {dlgs151:16 esclusivamente dopo l'evento del parto entro i cinque mesi successivi allo stesso}
++ Servono i certificati del ginecologo e del medico dell'azienda. {dlgs151:20 non arrechi pregiudizio alla salute della gestante e del nascituro}
+> Chiedi i certificati nel settimo mese: senza, il congedo parte due mesi prima.
+? data presunta; tipo di lavoro; certificati; scelta fatta
+~ Sto bene e vorrei lavorare fino al nono mese | Posso prendere tutta la maternità dopo la nascita? | Come funziona la maternità flessibile? | Il datore non vuole farmi lavorare all'ottavo mese | Vorrei stare più tempo con il bambino dopo il parto | Quanto prima del parto devo smettere di lavorare? | Lavoro in ufficio e voglio andare avanti fino alla fine | Ho cambiato idea sulla maternità flessibile | Meglio uno e quattro mesi o due e tre di maternità?
+
+@ ar_maternita_soldi | lavoro | quanto si prende durante la maternità
++ Durante la maternità spetta l'ottanta per cento della retribuzione. {dlgs151:22 un'indennità giornaliera pari all'80 per cento della retribuzione per tutto il periodo del congedo di maternità}
++ Il periodo conta per anzianità, tredicesima e ferie. {dlgs151:22 compresi quelli relativi alla tredicesima mensilità o alla gratifica natalizia e alle ferie}
++ Le ferie non si consumano durante il congedo. {dlgs151:22 non vanno godute contemporaneamente ai periodi di congedo di maternità}
+> Molti contratti collettivi portano la paga fino al cento per cento: controlla il tuo.
+? contratto collettivo; buste paga prima e durante il congedo; ferie residue
+~ Quanto mi pagano in maternità? | In maternità lo stipendio è più basso | Maturo le ferie mentre sono in congedo? | La tredicesima mi spetta anche se ero in maternità? | L'azienda non mi ha pagato la maternità | Mi hanno scalato le ferie durante il congedo obbligatorio | Chi paga la maternità, l'INPS o il datore? | Il conto della maternità in busta paga è sbagliato | Il congedo di maternità conta per gli scatti? | Sono in maternità e non ho ricevuto niente
+
+@ ar_maternita_disoccupata | lavoro | maternità di chi ha perso il lavoro
++ Se sei disoccupata da non più di sessanta giorni quando inizia il congedo, l'indennità spetta. {dlgs151:24 non siano decorsi più di sessanta giorni}
++ Spetta anche se il lavoro finisce durante il congedo, per esempio perché scade il contratto. {dlgs151:24 che si verifichino durante i periodi di congedo di maternità previsti dagli articoli 16 e 17}
+> Se prendi la disoccupazione può spettarti la maternità al suo posto: chiedi all'INPS o a un patronato.
+> Se non hai diritto a niente guarda l'assegno del Comune.
+? data di fine del lavoro; data presunta del parto; NASpI; contributi versati
+~ Sono incinta e disoccupata, ho diritto alla maternità? | Ho perso il lavoro al sesto mese di gravidanza | Prendo la NASpI e aspetto un bambino | Il contratto è scaduto mentre ero in congedo di maternità | La ditta ha chiuso e io partorisco fra un mese | L'INPS mi ha negato la maternità perché ero senza lavoro | Cosa mi spetta se resto incinta durante la disoccupazione? | La ditta non mi ha riconfermata e sono al settimo mese | Ho la disoccupazione e fra poco nasce il bambino | Senza stipendio e incinta, chi mi aiuta con la maternità?
+
+@ ar_adozione_congedo | lavoro | congedi per chi adotta o prende un bambino in affidamento
++ Chi adotta ha fino a cinque mesi di congedo dall'ingresso del bambino in famiglia. {dlgs151:26 spetta, per un periodo massimo di cinque mesi, anche alle lavoratrici che abbiano adottato un minore}
++ Per l'adozione all'estero si può usare anche durante il soggiorno nel Paese del bambino. {dlgs151:26 durante il periodo di permanenza all'estero richiesto per l'incontro con il minore}
++ Se la mamma non lo chiede può prenderlo il papà. {dlgs151:31 che non sia stato chiesto dalla lavoratrice spetta, alle medesime condizioni, al lavoratore}
++ Il congedo parentale si può usare qualunque sia l'età del bambino, entro quattordici anni dall'ingresso. {dlgs151:36 qualunque sia l'età del minore}
+> Tieni la certificazione dell'ente che segue l'adozione: serve per il datore e per l'INPS.
+? tipo di adozione o affidamento; data di ingresso; età del bambino; documenti dell'ente
+~ Stiamo adottando, quanti mesi posso stare a casa? | Abbiamo preso una bambina in affido, ho diritto al congedo? | Devo restare un mese all'estero per l'adozione | Adottiamo un ragazzo di dodici anni, ci spettano i permessi? | Il papà può prendere la maternità per l'adozione? | Il datore dice che per l'adozione non c'è congedo | Sono madre affidataria e lavoro | Il bambino adottato arriva la settimana prossima | Permessi per i viaggi dell'adozione internazionale | Il congedo vale anche per l'affidamento temporaneo?
+
+@ ar_padre_al_posto_madre | lavoro | papà che prende la maternità al posto della mamma
++ Il padre prende il congedo di maternità, o quello che resta, se la madre muore, è gravemente malata, abbandona il bambino o se il figlio è affidato solo a lui. {dlgs151:28 in caso di morte o di grave infermità della madre ovvero di abbandono, nonché in caso di affidamento esclusivo del bambino al padre}
++ Vale anche per il padre lavoratore autonomo, con domanda all'INPS. {dlgs151:28 spetta al padre lavoratore autonomo, previa domanda all'INPS}
+> È un diritto diverso dai dieci giorni di congedo obbligatorio che ogni padre ha comunque.
+? situazione della madre; documenti; età del bambino; lavoro del padre
+~ Mia moglie è morta di parto e devo occuparmi del neonato | La mamma è gravemente malata e il bimbo ha un mese | La mia compagna ci ha lasciati e il piccolo è con me | Il giudice ha affidato il neonato solo a me | Posso prendere io i cinque mesi al posto di mia moglie? | Sono un papà artigiano rimasto solo con il bambino | La madre è in coma dopo il parto | La madre non ha riconosciuto il bambino | Mia moglie è ricoverata in psichiatria e abbiamo un neonato | Papà solo con un bimbo di due settimane
+
+@ ar_congedo_parentale_soldi | lavoro | quanto è pagato il congedo parentale
++ A ciascun genitore spettano tre mesi pagati al trenta per cento, che l'altro non può usare. {dlgs151:34 a ciascun genitore lavoratore spetta per tre mesi, non trasferibili, un'indennità pari al 30 per cento della retribuzione}
++ Tre mesi in tutto, da dividere fra i genitori, sono pagati all'ottanta per cento fino ai sei anni del bambino. {dlgs151:34 fino al sesto anno di vita del bambino, alla misura dell'80 per cento della retribuzione}
++ Ci sono poi altri tre mesi al trenta per cento da dividersi. {dlgs151:34 un ulteriore periodo di congedo della durata complessiva di tre mesi, per i quali spetta un'indennità pari al 30 per cento della retribuzione}
++ Il congedo non riduce ferie e tredicesima. {dlgs151:34 non comportano riduzione di ferie, riposi, tredicesima mensilità o gratifica natalizia}
+> I mesi all'ottanta per cento dipendono anche da quando è finita la maternità: controlla sul sito dell'INPS.
+? età del figlio; mesi già usati da ciascun genitore; buste paga
+~ Il congedo parentale è pagato? | Quanti mesi all'ottanta per cento ho? | Ho usato tre mesi di congedo al trenta per cento | Mio marito può prendere i mesi pagati meglio? | Il bambino ha sette anni, mi pagano ancora il congedo? | Durante la facoltativa perdo la tredicesima? | L'azienda mi ha pagato il congedo solo al trenta per cento | Sono mamma sola, quanti mesi pagati mi spettano? | La maternità facoltativa quanto rende? | Ho finito i mesi pagati e vorrei stare ancora a casa
+
+@ ar_congedo_ore | lavoro | congedo parentale a ore e preavviso al datore
++ Il congedo si può prendere anche a ore; se il contratto non dice come, si può usare metà dell'orario medio della giornata. {dlgs151:32 La fruizione su base oraria è consentita in misura pari alla metà dell'orario medio giornaliero}
++ Il preavviso è di almeno cinque giorni, due se si prende a ore. {dlgs151:32 con un termine di preavviso non inferiore a cinque giorni} {dlgs151:32 Il termine di preavviso è pari a 2 giorni nel caso di congedo parentale su base oraria}
++ Spetta anche se l'altro genitore non ne ha diritto. {dlgs151:32 anche qualora l'altro genitore non ne abbia diritto}
+> Il datore non può rifiutarlo: può solo organizzarsi con il preavviso.
+? contratto collettivo; orario; giorni o ore chiesti; risposta del datore
+~ Posso prendere il congedo solo mezza giornata? | Vorrei uscire prima due pomeriggi con la facoltativa | Quanti giorni prima devo chiedere la facoltativa? | Il congedo a ore si può sommare all'allattamento? | Mia moglie non lavora, posso prendere io il congedo parentale? | L'azienda dice che il congedo si prende solo a mesi interi | Devo restare a casa domani per il bambino, posso usare il congedo? | Mi chiedono un mese di preavviso per la facoltativa | Lavoro a turni e vorrei il congedo a ore
+
+@ ar_congedo_figlio_disabile | lavoro | congedo più lungo per un figlio con disabilità grave
++ Il congedo parentale può arrivare a tre anni, fino ai quattordici anni del figlio. {dlgs151:33 al prolungamento del congedo parentale, fruibile in misura continuativa o frazionata, per un periodo massimo, comprensivo dei periodi di cui all'articolo 32, non superiore a tre anni}
++ Per tutto il periodo spetta il trenta per cento della retribuzione. {dlgs151:34 Per tutto il periodo di prolungamento del congedo di cui all'articolo 33 è dovuta alle lavoratrici e ai lavoratori un'indennità pari al 30 per cento della retribuzione}
++ In alternativa ci sono i riposi giornalieri pagati fino ai tre anni. {dlgs151:42 fino al compimento del terzo anno di vita del bambino}
+> Serve il riconoscimento della disabilità grave: avvia subito la domanda.
+? verbale di disabilità; età del figlio; congedi già presi; lavoro dell'altro genitore
+~ Mio figlio ha la 104 grave e il congedo è finito | Bambina con disabilità grave, quanto posso stare a casa? | Il prolungamento del congedo parentale come si chiede? | Ho un figlio autistico di sei anni e lavoro | Meglio due ore al giorno o il congedo lungo? | Il mio bambino è disabile e ha bisogno di terapie ogni giorno | Il datore rifiuta il prolungamento per mio figlio invalido | Per un figlio disabile fino a che età ho il congedo? | Il prolungamento per il figlio con handicap è pagato? | Mia moglie usa i permessi, io posso avere il congedo lungo?
+
+@ ar_gemelli_riposi | lavoro | permessi e congedi per chi ha gemelli
++ Con i gemelli le ore di riposo per l'allattamento raddoppiano e quelle in più può usarle il papà. {dlgs151:41 i periodi di riposo sono raddoppiati e le ore aggiuntive rispetto a quelle previste dall'articolo 39, comma 1, possono essere utilizzate anche dal padre}
++ Il congedo parentale spetta per ciascun bambino. {dlgs151:32 Per ogni bambino}
+> La maternità obbligatoria invece resta di cinque mesi anche con due o più bambini.
+? numero di bambini; orario di lavoro; lavoro dell'altro genitore
+~ Ho avuto due gemelli, quante ore di allattamento ho? | Con i gemelli la maternità dura di più? | Il papà può prendere le ore di riposo per i gemelli? | Aspetto tre bambini e lavoro | Per i gemelli il congedo parentale è doppio? | L'azienda mi dà solo due ore anche se ho due neonati | Sono papà di due gemelle e lavoro a tempo pieno | Permessi per chi partorisce due bimbi | Mia moglie è casalinga e abbiamo i gemelli | Quali diritti in più ho con un parto gemellare?
+
+@ ar_notte_figli_piccoli | lavoro | turni di notte per chi ha figli piccoli
++ Dalla gravidanza fino a un anno del bambino la donna non può lavorare fra mezzanotte e le sei. {dlgs151:53 È vietato adibire le donne al lavoro, dalle ore 24 alle ore 6, dall'accertamento dello stato di gravidanza fino al compimento di un anno di età del bambino}
++ Fino ai tre anni del figlio la mamma, o in alternativa il papà che vive con lei, può rifiutare la notte. {dlgs151:53 la lavoratrice madre di un figlio di età inferiore a tre anni o, in alternativa, il lavoratore padre convivente con la stessa}
++ Chi è l'unico genitore affidatario può rifiutarla fino ai dodici anni. {dlgs151:53 unico genitore affidatario di un figlio convivente di età inferiore a dodici anni}
+> Comunica il rifiuto per iscritto prima del turno.
+? età del figlio; affidamento; turni assegnati; comunicazioni al datore
+~ Ho un bimbo di due anni e mi mettono di notte | Sono incinta e faccio i turni notturni in ospedale | Sono separata con un figlio di otto anni e lavoro di notte | Posso rifiutare il turno di notte se ho una bambina piccola? | Mio marito può evitare le notti al posto mio? | L'azienda vuole farmi fare la notte a sei mesi dal parto | Mamma sola e turni dalle ventidue alle sei | Faccio l'infermiera e ho un neonato | Il papà può essere esonerato dal lavoro notturno? | Mi hanno punito perché non ho fatto la notte per mio figlio
+
+@ ar_maternita_gestione_separata | lavoro | maternità di collaboratrici e partite IVA senza cassa
++ Le iscritte alla gestione separata dell'INPS hanno la maternità per i due mesi prima e i tre dopo il parto, anche se continuano a lavorare. {dlgs151:64 dalla effettiva astensione dall'attività lavorativa}
++ Spetta anche se il committente non ha versato i contributi. {dlgs151:64ter hanno diritto all'indennità di maternità anche in caso di mancato versamento alla gestione dei relativi contributi previdenziali da parte del committente}
++ In caso di adozione l'indennità copre i cinque mesi dall'ingresso del bambino. {dlgs151:64bis un'indennità per i cinque mesi successivi all'effettivo ingresso del minore in famiglia}
+> La domanda si fa all'INPS: controlla di avere i contributi minimi richiesti.
+? contratto o partita IVA; contributi; data presunta; domanda all'INPS
+~ Faccio la grafica con partita IVA e aspetto un bambino | Il committente non mi versa i contributi e sono in gravidanza | Posso lavorare durante la maternità con la gestione separata? | Assegnista di ricerca incinta | Collaboratrice coordinata, chi mi paga la maternità? | L'INPS mi ha respinto la domanda, sono una collaboratrice | Consulente senza cassa professionale in gravidanza | Ho una partita IVA e ho adottato un bambino | Quanto prende di maternità una collaboratrice?
+
+@ ar_maternita_professionista | lavoro | maternità di avvocate, architette e altre professioniste con la cassa
++ La professionista iscritta a una cassa ha un'indennità per i due mesi prima e i tre dopo il parto. {dlgs151:70 è corrisposta un'indennità di maternità per i due mesi antecedenti la data del parto e i tre mesi successivi alla stessa}
++ Si calcola sull'ottanta per cento di cinque dodicesimi del reddito professionale di due anni prima. {dlgs151:70 in misura pari all'80 per cento di cinque dodicesimi del solo reddito professionale percepito e denunciato}
++ Con gravi complicanze copre anche il periodo precedente. {dlgs151:70 Nel caso di gravi complicanze della gravidanza}
+> La domanda si fa alla propria cassa, nei termini del suo regolamento: guarda subito la scadenza.
+? cassa; reddito di due anni prima; data presunta; certificati
+~ Sono avvocata e aspetto un bambino | Quanto mi dà la cassa per la maternità? | Architetta in gravidanza, come chiedo l'indennità? | Psicologa libera professionista incinta | Ho complicanze e non posso lavorare nello studio | La cassa mi ha negato la maternità | Entro quando devo chiedere la maternità alla mia cassa? | Sono veterinaria e ho appena partorito | Due anni fa ho guadagnato poco, cosa mi spetta? | Continuo a lavorare in studio, perdo l'indennità?
+
+@ ar_assegno_maternita_comune | famiglia | assegno di maternità del Comune per chi non lavora
++ La mamma che non ha altra indennità di maternità può avere un assegno dal Comune, se il reddito della famiglia è basso. {dlgs151:74 L'assegno è concesso dai comuni nella misura prevista alla data del parto}
++ Se l'indennità del lavoro è più bassa dell'assegno si può chiedere la differenza. {dlgs151:74 richiesta per la concessione della quota differenziale}
++ L'importo si aggiorna ogni anno e lo paga l'INPS. {dlgs151:74 è rivalutato al 1 gennaio di ogni anno} {dlgs151:74 è erogato dall'INPS sulla base dei dati forniti dai comuni}
+> La domanda va fatta al Comune entro sei mesi dalla nascita: prepara l'ISEE.
+? ISEE; data di nascita; residenza e permesso di soggiorno; altre indennità ricevute
+~ Non lavoro e ho avuto un bambino, ho diritto a qualcosa? | Il Comune dà un aiuto alle mamme casalinghe? | Assegno di maternità per disoccupate | Sono straniera con permesso di soggiorno e ho partorito | Ho preso pochissimo di maternità, posso integrare? | Il Comune mi ha respinto l'assegno per il neonato | Entro quando si chiede l'assegno di maternità in Comune? | Sono una studentessa e ho avuto una figlia | Mai lavorato e sono incinta | Reddito basso e un figlio appena nato
+
+@ ar_avvicinamento_figlio_piccolo | lavoro | dipendente pubblico che vuole avvicinarsi al figlio piccolo
++ Chi lavora nel pubblico con un figlio fino a tre anni può chiedere una sede nella provincia o regione dove lavora l'altro genitore, per tre anni al massimo. {dlgs151:42bis può essere assegnato, a richiesta, anche in modo frazionato e per un periodo complessivamente non superiore a tre anni}
++ Serve un posto libero e il consenso delle due amministrazioni; il no va motivato e solo per casi eccezionali. {dlgs151:42bis L'eventuale dissenso deve essere motivato e limitato a casi o esigenze eccezionali}
++ La risposta deve arrivare entro trenta giorni. {dlgs151:42bis devono essere comunicati all'interessato entro trenta giorni dalla domanda}
+> La Corte costituzionale nel 2024 ha ampliato la regola anche al luogo dove vive la famiglia: fallo presente nella domanda.
+? amministrazione; età del figlio; dove lavora e abita la famiglia; risposta ricevuta
+~ Insegno lontano da casa e ho un bimbo di un anno | Lavoro in un ministero e mio marito è in un'altra regione | Sono un poliziotto con una figlia piccola lontana | Mi hanno negato l'assegnazione temporanea | Dipendente comunale, posso avvicinarmi alla famiglia? | Mia moglie lavora al sud e io in un ente al nord | Il figlio compie tre anni fra poco, posso ancora chiederlo? | L'amministrazione non risponde alla domanda di avvicinamento | Trasferimento temporaneo per stare con il neonato | Infermiera in una ASL lontana dal bambino
+
+@ ar_aborto_spontaneo_lavoro | lavoro | gravidanza persa e assenza dal lavoro
++ L'assenza per una gravidanza interrotta conta come malattia. {dlgs151:19 è considerata a tutti gli effetti come malattia}
++ Se succede dopo sei mesi, o se il bambino muore alla nascita, spetta il congedo di maternità ma la mamma può rientrare prima se lo desidera. {dlgs151:16 hanno facoltà di riprendere in qualunque momento l'attività lavorativa, con un preavviso di dieci giorni al datore di lavoro}
+> Non sei obbligata a raccontare al datore che cosa è successo: basta il certificato di malattia.
+? settimana di gravidanza; certificati; giorni di assenza; richieste del datore
+~ Ho perso il bambino al terzo mese, quanti giorni posso stare a casa? | Aborto spontaneo e lavoro | Il bambino è nato morto, ho diritto alla maternità? | L'azienda mi chiede perché ero assente e ho perso una gravidanza | Ho interrotto la gravidanza, come giustifico l'assenza? | Ho perso mia figlia al settimo mese | Posso tornare al lavoro prima dopo aver perso il bimbo? | Dopo la perdita del bambino mi vogliono licenziare | I giorni per l'aborto contano nella malattia? | Il neonato è morto dopo una settimana e sono in congedo
+
+@ ar_gravidanza_divisa | lavoro | poliziotta, vigilessa o militare incinta
++ Durante la gravidanza le donne della Polizia, della polizia penitenziaria e della polizia locale non possono fare servizio operativo. {dlgs151:9 durante la gravidanza è vietato adibire al lavoro operativo le appartenenti alla Polizia di Stato}
++ La gravidanza va comunicata appena accertata se c'è rischio di radiazioni. {dlgs151:8 di comunicare al datore di lavoro il proprio stato di gravidanza, non appena accertato}
++ È vietato anche il lavoro di notte fino a un anno del bambino. {dlgs151:53 fino al compimento di un anno di età del bambino}
+> Per le Forze armate ci sono regole proprie nel codice dell'ordinamento militare: controlla il tuo corpo.
+? corpo di appartenenza; servizio svolto; certificato; ordini ricevuti
+~ Sono una vigilessa incinta e mi mandano in strada | Poliziotta in gravidanza, posso fare la volante? | Lavoro in carcere e aspetto un bambino | Sono tecnica di radiologia in gravidanza | Una carabiniera incinta può rifiutare i turni? | Agente di polizia locale al quarto mese | Perdo l'indennità di servizio esterno se sono incinta? | Sono in polizia e ho un bimbo di otto mesi, mi danno le notti | Il comandante non mi toglie dal servizio operativo

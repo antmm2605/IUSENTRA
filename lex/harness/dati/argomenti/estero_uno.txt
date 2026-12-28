@@ -1,0 +1,115 @@
+# Cause e rapporti con l'estero (l. 218/1995). Dove vale il diritto dell'Unione europea la risposta lo dice. 28/12/2026.
+
+@ ar_causa_a_chi_vive_fuori | procedura | fare causa in Italia a chi vive all'estero
++ Il giudice italiano decide di regola se chi citi vive in Italia. {l218_1995:3 quando il convenuto è domiciliato o residente in Italia}
++ Può decidere anche se le parti lo hanno accettato per iscritto, o se l'altro si difende senza protestare. {l218_1995:4 il convenuto compaia nel processo senza eccepire il difetto di giurisdizione nel primo atto difensivo}
+> Se l'altro vive in un Paese dell'Unione europea valgono i regolamenti europei: contano soprattutto il luogo del pagamento, della consegna o del danno.
+? Paese dell'altro; contratto; luogo del fatto; clausole sul giudice
+~ Il cliente svizzero non mi paga, posso fargli causa qui? | L'ex socio si è trasferito a Dubai | Il venditore è in Cina, che giudice decide? | Mio cugino vive in Argentina e mi deve dei soldi | Posso citare in Italia una ditta americana? | Il debitore è scappato all'estero | Mi conviene fare causa in Italia o nel suo Paese? | Il locatore vive in Germania | L'altro dice che il giudice italiano non c'entra | Ho prestato soldi a un amico che ora abita a Londra
+
+@ ar_contratto_giudice_straniero | contratti | contratto che prevede un giudice o un arbitro straniero
++ La clausola vale solo se è scritta e riguarda diritti di cui puoi disporre. {l218_1995:4 se la deroga è provata per iscritto e la causa verte su diritti disponibili}
++ Se quel giudice rifiuta la causa puoi tornare in Italia. {l218_1995:4 La deroga è inefficace se il giudice o gli arbitri incaricati declinano la giurisdizione}
+> Per i consumatori e i lavoratori ci sono tutele più forti: spesso la clausola non basta a mandarti all'estero.
+? contratto e clausola; Paese; sei consumatore o impresa; valore della causa
+~ Il contratto dice che decide il tribunale di New York | C'è una clausola di arbitrato a Londra | Ho firmato un contratto in inglese con foro straniero | La piattaforma dice che si fa causa in Irlanda | Posso ignorare la clausola del giudice estero? | Il fornitore turco vuole il tribunale di Istanbul | L'arbitro straniero ha rifiutato il caso | Il franchising americano prevede i giudici della California | Il mio contratto di lavoro indica un tribunale tedesco | Devo pagare un avvocato all'estero per la clausola?
+
+@ ar_casa_estero_lite | casa | lite su una casa che si trova all'estero
++ Sulla proprietà di una casa all'estero non decide il giudice italiano. {l218_1995:5 La giurisdizione italiana non sussiste rispetto ad azioni reali aventi ad oggetto beni immobili situati all'estero}
++ Vale la legge del Paese dove si trova la casa. {l218_1995:51 sono regolati dalla legge dello Stato in cui i beni si trovano}
+> Serve un avvocato del posto; in Italia si può invece discutere dei soldi dovuti fra le persone.
+? Paese; tipo di lite; atti di proprietà; chi sono gli altri proprietari
+~ Ho una casa in Croazia e il vicino ha costruito sul mio terreno | Mio fratello occupa l'appartamento di famiglia in Francia | La casa in Romania è intestata a me ma la usa un altro | Il confine del terreno in Albania è sbagliato | Posso dividere in Italia una casa in Spagna? | Ho comprato una villa in Tunisia e il venditore la rivuole | L'appartamento a Tenerife ha un abuso | Il mio ex vive nella nostra casa in Svizzera | Chi decide sull'usucapione di un terreno in Marocco? | Il costruttore bulgaro non mi intesta la casa
+
+@ ar_causa_aperta_estero | procedura | stessa causa già aperta in un altro Paese
++ Se la causa all'estero è partita prima, il giudice italiano può sospendere quella italiana. {l218_1995:7 se ritiene che il provvedimento straniero possa produrre effetto per l'ordinamento italiano, sospende il giudizio}
++ Se il giudice straniero rifiuta il caso, la causa italiana riprende. {l218_1995:7 il giudizio in Italia prosegue, previa riassunzione ad istanza della parte interessata}
+> Bisogna dirlo subito al giudice italiano, con la prova della data di inizio. Fra Paesi europei la sospensione segue i regolamenti europei.
+? Paese e data di inizio; atti della causa straniera; parti e oggetto; udienza italiana
+~ Mia moglie ha già chiesto il divorzio in Polonia | Ci sono due cause uguali, una qui e una in America | Il mio socio mi ha citato prima in Svizzera | Il giudice straniero ha detto di non essere competente | Mi difendo in due Paesi per la stessa cosa | Posso bloccare la causa italiana perché ce n'è una all'estero? | Il mio ex ha aperto una causa per i figli in Brasile | Che succede se le due sentenze sono diverse? | Hanno iniziato prima loro all'estero | La causa in Inghilterra è ferma da anni
+
+@ ar_giudice_applica_legge_straniera | procedura | giudice italiano che deve usare una legge straniera
++ È il giudice a dover cercare la legge straniera, anche con esperti o tramite il ministero. {l218_1995:14 L'accertamento della legge straniera è compiuto d'ufficio dal giudice}
++ Se non ci riesce applica un'altra legge collegata al caso o quella italiana. {l218_1995:14 In mancanza si applica la legge italiana}
++ Una legge straniera contraria ai nostri principi fondamentali non si applica. {l218_1995:16 La legge straniera non è applicata se i suoi effetti sono contrari all'ordine pubblico}
+> Aiuta il giudice: porta il testo della legge straniera tradotto e un parere di un avvocato di quel Paese.
+? Paese; legge indicata; testo o parere disponibile; tipo di causa
+~ Il contratto è regolato dalla legge inglese ma la causa è a Milano | Chi deve provare che cosa dice la legge tedesca? | Nel mio Paese la donna non eredita, vale anche qui? | Il giudice non conosce la legge del Marocco | La legge del mio Paese non permette il divorzio | Si applica la legge islamica in Italia? | Devo tradurre il codice civile francese per la causa? | Il giudice italiano ha applicato la legge sbagliata | Il contratto indica la legge svizzera | Una legge straniera ingiusta può valere in tribunale qui?
+
+@ ar_due_cittadinanze_legge | persone | quale legge vale per chi ha due cittadinanze
++ Conta la legge del Paese a cui sei più legato, ma se hai anche la cittadinanza italiana vale quella italiana. {l218_1995:19 Se tra le cittadinanze vi è quella italiana, questa prevale}
++ Per rifugiati e apolidi vale la legge del Paese dove vivono. {l218_1995:19 se questa è apolide o rifugiata si applica la legge dello Stato del domicilio}
+> Per eredità, divorzio e figli dentro l'Unione europea conta spesso il luogo dove si vive, non la cittadinanza.
+? cittadinanze; Paese dove vivi; questione da risolvere; familiari
+~ Sono italiano e argentino, che legge vale per me? | Mia figlia ha due passaporti | Ho la cittadinanza albanese e italiana e voglio sposarmi | Sono apolide, quale legge si applica a me? | Mio marito è iraniano e italiano | Doppio passaporto e causa di famiglia | Sono rifugiato, per il matrimonio vale la legge del mio Paese? | Ho perso la cittadinanza e non ne ho un'altra | Con due cittadinanze quale tribunale decide? | Mio padre ha due nazionalità e dobbiamo tutelarlo
+
+@ ar_beni_sposi_stranieri | famiglia | beni in comune fra marito e moglie di Paesi diversi
++ Gli sposi possono scegliere per iscritto la legge di uno dei loro Paesi o di quello dove vivono. {l218_1995:30 I coniugi possono tuttavia convenire per iscritto}
++ Senza scelta vale la legge comune o quella del Paese dove si svolge la vita di coppia. {l218_1995:29 dalla legge dello Stato nel quale la vita matrimoniale è prevalentemente localizzata}
+> Per chi si è sposato dal 29 gennaio 2019 valgono anche le regole europee sui beni della coppia: fatti confermare la data e la scelta dal notaio prima di comprare casa.
+? data e luogo del matrimonio; cittadinanze; accordi scritti; beni acquistati
+~ Mia moglie è russa, abbiamo la comunione dei beni? | Ci siamo sposati in Inghilterra e compriamo casa in Italia | Il notaio chiede quale regime abbiamo con il matrimonio straniero | Possiamo scegliere la legge italiana per i nostri beni? | Mio marito è tedesco e abbiamo beni in due Paesi | Il matrimonio americano prevede la separazione dei beni? | Viviamo in Italia ma siamo tutti e due francesi | La banca vuole sapere il regime patrimoniale con mia moglie straniera | Patto prematrimoniale fatto in America e casa in Italia | Siamo una coppia mista e ci separiamo: di chi è la casa?
+
+@ ar_divorzio_legge_scelta | famiglia | scegliere la legge per la separazione di una coppia mista
++ La legge per separarsi si decide con il regolamento europeo numero 1259 del 2010. {l218_1995:31 sono regolati dalla legge designata dal regolamento n. 2010/1259/UE}
++ I due possono scegliere insieme la legge, anche con una scrittura privata o alla prima udienza. {l218_1995:31 Le parti possono designare di comune accordo la legge applicabile}
++ Il giudice italiano può decidere anche se uno solo è italiano o se vi siete sposati in Italia. {l218_1995:32 quando uno dei coniugi è cittadino italiano o il matrimonio è stato celebrato in Italia}
+> Fra Paesi europei la scelta del giudice dipende soprattutto da dove avete vissuto: verifica prima di muoverti.
+? cittadinanze; ultima residenza comune; luogo del matrimonio; figli
+~ Mio marito è spagnolo e vogliamo separarci | Siamo due stranieri che vivono in Italia, possiamo divorziare qui? | Ci siamo sposati in Italia ma viviamo in Belgio | Con la legge straniera si divorzia subito? | Lei è ucraina e io italiano, che legge si usa per la separazione? | Mia moglie è tornata al suo Paese e voglio il divorzio | Possiamo scegliere insieme la legge per divorziare? | Siamo peruviani e abitiamo a Genova | Il giudice italiano può separare due cittadini cinesi? | Conviene separarsi in Italia o in Francia?
+
+@ ar_matrimonio_stesso_sesso_estero | famiglia | matrimonio fra persone dello stesso sesso fatto all'estero
++ Il matrimonio di italiani con una persona dello stesso sesso vale in Italia come unione civile. {l218_1995:32bis produce gli effetti dell'unione civile regolata dalla legge italiana}
++ Se il Paese dello straniero non dà il nulla osta, basta un'altra prova che è libero. {l218_1995:32ter il nulla osta è sostituito da un certificato o altro atto comunque idoneo ad attestare la libertà di stato}
+> Chiedete al consolato o al Comune di registrarlo: senza registrazione molti uffici non lo riconoscono.
+? Paese e data; cittadinanze; registrazione in Italia; problema con un ufficio
+~ Io e mio marito ci siamo sposati a New York, siamo due uomini | Siamo due donne sposate in Spagna, in Italia valiamo? | Il mio compagno viene da un Paese dove essere gay è reato | Il Comune ha trascritto il nostro matrimonio come unione civile | Mia moglie è olandese e l'INPS non la riconosce | Il consolato del suo Paese rifiuta il nulla osta perché siamo dello stesso sesso | Ci siamo sposati in Portogallo e vogliamo vivere a Roma | Il permesso di soggiorno per mio marito, siamo due uomini | La reversibilità spetta a due donne sposate in Canada? | Sposati in Germania fra uomini, serve rifare tutto?
+
+@ ar_figlio_coppia_mista | famiglia | doveri verso i figli se un genitore è straniero
++ Qualunque sia la legge straniera, tutti e due i genitori hanno la responsabilità e devono mantenere il figlio. {l218_1995:36bis stabiliscono il dovere di entrambi i genitori di provvedere al mantenimento del figlio}
++ Il giudice italiano può decidere se un genitore o il figlio è italiano o vive in Italia. {l218_1995:37 anche quando uno dei genitori o il figlio è cittadino italiano o risiede in Italia}
++ Per stabilire di chi è figlio vale la legge più favorevole fra quella del bambino e quella dei genitori. {l218_1995:33 o, se più favorevole, dalla legge dello Stato di cui uno dei genitori è cittadino}
+> Se il bambino vive in un altro Paese europeo di solito decide il giudice di quel Paese.
+? cittadinanze; dove vive il figlio; accordi o sentenze; mantenimento
+~ Il padre di mio figlio è tunisino e dice che per la sua legge decide lui | Mio marito straniero non vuole mantenere la bambina | Nel suo Paese i figli restano al padre | La madre è brasiliana e il bambino vive con me | Il padre è inglese e non riconosce nostro figlio | Il mio ex dice che la legge italiana non vale per lui | Ho un figlio con un marocchino che vive in Francia | Coppia mista che litiga per i figli | Il giudice italiano può decidere su un bambino straniero che vive qui? | La sua famiglia dice che il figlio appartiene a loro
+
+@ ar_testamento_fatto_estero | successioni | testamento scritto in un altro Paese
++ Vale se rispetta le forme del Paese dove è stato scritto, o quelle del Paese di cittadinanza, domicilio o residenza. {l218_1995:48 se è considerato tale dalla legge dello Stato nel quale il testatore ha disposto}
++ La capacità di fare testamento dipende dalla legge del Paese di chi lo scrive. {l218_1995:47 è regolata dalla legge nazionale del disponente al momento del testamento}
+> Per le eredità aperte dal 17 agosto 2015 il regolamento europeo guarda di regola al Paese dove il defunto viveva, salvo scelta scritta: fallo controllare.
+? Paese e data; tipo di testamento; residenza del defunto; beni e dove si trovano
+~ Mio zio ha fatto testamento in Svizzera | Il testamento è in inglese e fatto davanti a un notaio americano | Mia nonna viveva in Belgio e ha lasciato un testamento là | Un testamento con due testimoni e senza notaio vale in Italia? | Papà ha scritto due testamenti, uno qui e uno in Australia | Come si pubblica in Italia un testamento straniero? | Posso scegliere la legge italiana per la mia eredità anche se vivo all'estero? | Il testamento fatto in Germania taglia fuori mio fratello | Mio marito inglese ha lasciato tutto a un trust | Il notaio non accetta il testamento fatto in Brasile
+
+@ ar_donazione_straniero | successioni | donazione fatta da una persona straniera
++ Vale la legge del Paese di chi dona, ma può scegliere quella del Paese dove vive. {l218_1995:56 Le donazioni sono regolate dalla legge nazionale del donante al momento della donazione}
++ La forma va bene se rispetta quella legge o quella del luogo dove si firma. {l218_1995:56 La donazione è valida, quanto alla forma, se è considerata tale dalla legge che ne regola la sostanza}
+> Per donare una casa in Italia rivolgiti comunque a un notaio italiano: servono atto pubblico e registrazione.
+? cittadinanza e residenza di chi dona; bene e dove si trova; atto già firmato; tasse
+~ Mia suocera americana vuole regalarci dei soldi | Mio nonno svizzero mi dona la casa sul lago | Regalo di un appartamento da un padre francese | Ho ricevuto una donazione firmata in Inghilterra | Un parente dal Canada mi manda centomila euro | Mia madre rumena vuole donarmi il suo terreno in Romania | La donazione fatta all'estero vale senza testimoni? | Mio marito è tedesco e vuole intestarmi metà casa | Si può annullare una donazione fatta in Argentina? | Devo pagare tasse in Italia per un regalo arrivato dall'estero?
+
+@ ar_anziano_straniero_tutela | famiglia | proteggere un parente straniero che non è più capace
++ Le misure di protezione seguono la legge del suo Paese. {l218_1995:43 sono regolati dalla legge nazionale dell'incapace}
++ Se c'è urgenza il giudice italiano può proteggere subito lui e i suoi beni in Italia. {l218_1995:43 il giudice italiano può adottare le misure previste dalla legge italiana}
+> Porta al giudice tutelare i certificati medici e l'eventuale provvedimento già dato all'estero.
+? cittadinanza; dove vive; certificati; beni in Italia; provvedimenti stranieri
+~ Mia suocera ucraina ha l'Alzheimer e vive con noi | Serve un amministratore di sostegno per uno zio argentino | Il tutore nominato in Francia vale anche qui? | Un anziano inglese vive solo in paese e lo imbrogliano | La banca non accetta il tutore straniero | Mia madre italiana vive in Spagna e ha perso la memoria | Mio fratello disabile ha solo la cittadinanza svizzera | Il giudice italiano può nominare chi aiuta uno straniero? | La signora che assisto è polacca e non ha parenti
+
+@ ar_atto_estero_da_eseguire | procedura | atto firmato davanti a un notaio straniero da far valere in Italia
++ Un atto pubblico straniero che nel suo Paese permette il pignoramento può valere anche qui, ma prima serve un controllo del giudice se l'altro non lo rispetta. {l218_1995:68 si applicano anche rispetto all'attuazione e all'esecuzione forzata in Italia di atti pubblici ricevuti in uno Stato estero}
++ Il controllo si chiede alla corte d'appello. {l218_1995:67 l'accertamento dei requisiti del riconoscimento} {dlgs150:30 la corte di appello}
+> Per gli atti fatti in un Paese dell'Unione europea ci sono certificati europei che semplificano: chiedili al notaio straniero.
+? atto e Paese; che cosa va eseguito; traduzione; opposizione dell'altro
+~ Ho un riconoscimento di debito firmato da un notaio svizzero | Il mutuo è stato firmato davanti a un notaio straniero | Posso pignorare in Italia con un atto notarile tedesco? | La procura fatta in America è valida per vendere casa qui? | Un contratto autenticato in Albania vale in Italia? | Il debitore ha i beni in Italia ma l'atto è francese | Atto notarile marocchino e casa in Italia | Come si rende valido un atto spagnolo? | Il notaio inglese ha certificato la firma, basta? | La società straniera ha un titolo contro di me
+
+@ ar_atto_tribunale_straniero | procedura | ricevere una citazione da un tribunale straniero
++ La consegna avviene con le regole italiane e su autorizzazione del pubblico ministero. {l218_1995:71 è autorizzata dal pubblico ministero presso il tribunale nella cui giurisdizione la notificazione si deve eseguire}
++ Puoi anche accettare l'atto direttamente. {l218_1995:71 al destinatario che lo accetti volontariamente}
+> Non buttarlo via: se non ti difendi là, la sentenza può valere anche in Italia. Dentro l'Unione europea puoi rifiutare un atto scritto in una lingua che non capisci, ma entro due settimane.
+? atto e Paese; data di arrivo; lingua; termini scritti
+~ Mi è arrivata una citazione dal tribunale di Monaco | Ho ricevuto un atto giudiziario in inglese | Un tribunale svizzero mi chiama in causa | La busta dal tribunale francese non è tradotta | Devo andare a difendermi in Romania? | Se ignoro la causa in America che cosa rischio? | L'ufficiale giudiziario mi ha portato un atto di un giudice straniero | Il mio ex mi ha fatto causa in Brasile | Quanto tempo ho per rispondere a un tribunale spagnolo? | Posso rifiutare un atto scritto in tedesco?
+
+@ ar_societa_estera_in_italia | societario | società straniera che lavora in Italia
++ Vale la legge del Paese dove è nata, ma quella italiana se si amministra da qui o se il suo lavoro principale è qui. {l218_1995:25 se la sede dell'amministrazione è situata in Italia, ovvero se in Italia si trova l'oggetto principale di tali enti}
+> Aprire una società all'estero restando a lavorare in Italia non fa risparmiare: il Fisco la può considerare italiana.
+? Paese di costituzione; dove si decide e si lavora; soci; tasse pagate
+~ Ho aperto una ltd inglese ma lavoro da Roma | Conviene fare la società in Estonia? | La società bulgara mi deve pagare e l'ufficio è a Bari | Il Fisco dice che la mia società svizzera è italiana | Una ditta americana vuole aprire una sede a Milano | Chi risponde dei debiti di una società straniera? | Società di Malta con amministratore italiano | La srl si può trasferire all'estero? | Ho una società in Slovenia e vivo a Trieste | La casa madre è in Cina e la filiale non paga

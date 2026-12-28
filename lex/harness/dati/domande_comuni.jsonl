@@ -625,7 +625,7 @@
 {"domanda": "Che cos'è il reato di abbandono di minore?", "regola": "vr_abbandono"}
 {"domanda": "Mio fratello non vuole vendere la casa dei nostri genitori, come si fa?", "regola": "suc_divisione_casa"}
 {"domanda": "Il condominio può vietarmi di tenere il cane?", "regola": "dr_animali_condominio"}
-{"domanda": "Sono stato bocciato all'esame di Stato, posso fare ricorso?", "regola": "pa_concorso"}
+{"domanda": "Sono stato bocciato all'esame di Stato, posso fare ricorso?", "regola": "vq_bocciatura"}
 {"domanda": "Quanto tempo ha l'ospedale per darmi la cartella clinica?", "regola": "vw_cartella_clinica"}
 {"domanda": "Un cliente non mi ha pagato la fattura, quanto tempo ho per chiederla?", "regola": "obb_recupero_credito"}
 {"domanda": "La mia ex non mi fa vedere i bambini, cosa posso fare?", "regola": "fam_figli_non_visti"}

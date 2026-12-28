@@ -1,0 +1,341 @@
+# Codice della crisi: domande di imprenditori, lavoratori, fornitori e famiglie (28/12/2026).
+
+@ ar_accorgersi_della_crisi | crisi d'impresa | controlli per accorgersi in tempo che l'azienda va male
++ Chi ha un'impresa deve accorgersi presto dei problemi e muoversi subito. {ccii:3 deve adottare misure idonee a rilevare tempestivamente lo stato di crisi}
++ Una società deve avere un'organizzazione e dei conti adatti allo scopo. {ccii:3 deve istituire un assetto organizzativo, amministrativo e contabile adeguato}
+> Guarda ogni mese cassa, debiti scaduti, stipendi e fornitori in ritardo. L'amministratore che non fa nulla può rispondere con i propri soldi.
+? tipo di impresa; debiti scaduti; bilanci
+~ Come capisco se la mia ditta sta per fallire? | Il commercialista mi parla di assetti adeguati | Non pago i fornitori da tre mesi, devo fare qualcosa? | Sono amministratore e i conti sono in rosso | Che controlli deve fare una piccola srl? | Rischio qualcosa se non mi accorgo della crisi? | La banca mi ha tolto il fido e non so come andare avanti | Devo dire ai soci che l'azienda perde soldi? | Ho una bottega, devo tenere un piano di cassa? | Quando un'impresa si considera in crisi?
+
+@ ar_avviso_inps_crisi | crisi d'impresa | avviso dell'INPS o del Fisco all'impresa con troppi debiti
++ INPS, INAIL e Agenzia avvisano l'impresa quando i debiti superano certe soglie. {ccii:25novies segnalano all'imprenditore}
++ Per l'IVA la soglia parte da cinquemila euro. {ccii:25novies di importo superiore a euro 5.000 e, comunque, non inferiore al 10 per cento}
++ Per le cartelle scadute da più di novanta giorni la soglia parte da centomila euro per una ditta individuale. {ccii:25novies scaduti da oltre novanta giorni} {ccii:25novies all'importo di euro 100.000}
+> Non è una multa: è l'invito a chiedere l'aiuto di un esperto con la composizione negoziata. Non ignorarlo e chiama il commercialista.
+? lettera; importi; data
+~ L'INPS mi ha scritto che la mia azienda è a rischio | Ho ricevuto una PEC dell'Agenzia che mi invita alla composizione negoziata | Che cos'è la segnalazione dei creditori pubblici? | Devo rispondere all'avviso sui debiti IVA della ditta? | L'INAIL segnala debiti della mia impresa | Se ignoro la lettera sulla crisi che succede? | La segnalazione arriva anche ai soci? | Quanto devo avere di arretrati perché mi segnalino? | Agenzia Riscossione dice che i debiti dell'azienda sono troppo alti | La lettera dell'INPS vuol dire che mi fanno fallire?
+
+@ ar_sindaco_segnala_crisi | crisi d'impresa | sindaci o revisore che segnalano la crisi
++ Devono avvisare per iscritto gli amministratori. {ccii:25octies segnalano, per iscritto, all'organo amministrativo}
++ Danno al massimo trenta giorni per dire cosa si farà. {ccii:25octies non superiore a trenta giorni}
+> La segnalazione fatta in tempo aiuta i sindaci a non rispondere dei danni. Gli amministratori devono rispondere con un piano, non con parole vaghe.
+? data della segnalazione; conti; risposta
+~ Il revisore mi ha mandato una lettera sulla crisi | Sono sindaco di una società che non paga più | Il collegio sindacale chiede un piano entro un mese | Che cosa rischia il sindaco che sta zitto? | L'amministratore ignora la mia segnalazione | Devo segnalare io che la società è insolvente? | Entro quanto rispondo ai sindaci? | Faccio il revisore e i conti non tornano | Dopo la segnalazione posso dimettermi? | La società può mandarmi via perché ho segnalato?
+
+@ ar_protezione_dai_creditori | crisi d'impresa | bloccare i creditori mentre l'impresa tratta
++ L'impresa chiede al tribunale di confermare la protezione, il giorno dopo la pubblicazione. {ccii:19 chiede la conferma o la modifica delle misure protettive}
++ In tutto la protezione dura al massimo dodici mesi. {ccii:8 non può superare il periodo, anche non continuativo, di dodici mesi}
+> Gli stipendi dei dipendenti vanno pagati lo stesso. Se il ricorso è in ritardo, la protezione cade.
+? pignoramenti in corso; trattative; data della domanda
+~ Voglio fermare i pignoramenti alla mia azienda mentre tratto | Quanto durano le misure protettive? | Il mio cliente ha chiesto la protezione, posso pignorarlo? | Il tribunale può negare il blocco dei creditori? | Sono un fornitore e mi hanno bloccato l'esecuzione | Le misure protettive valgono per tutti i creditori? | Posso prorogare il blocco dei pignoramenti dell'impresa? | I dipendenti possono pignorare durante la protezione? | È scaduta la protezione e il creditore ha ripreso
+
+@ ar_perdite_e_capitale_sospesi | crisi d'impresa | capitale perso e obblighi sospesi durante le trattative
++ Con la composizione negoziata la società può chiedere di sospendere gli obblighi sul capitale perso. {ccii:20 può dichiarare che, sino alla conclusione delle trattative}
+> Finite le trattative gli obblighi tornano: capitale, trasformazione o scioglimento.
+? bilancio; capitale; trattative
+~ La srl ha perso tutto il capitale ma stiamo trattando con le banche | Devo mettere altri soldi nella società in crisi? | Possiamo evitare lo scioglimento mentre trattiamo? | Il capitale è sotto il minimo, siamo obbligati a chiudere? | Il notaio dice che dobbiamo ricapitalizzare subito | Quanto dura la sospensione degli obblighi sulle perdite? | Le perdite superano il capitale durante la composizione negoziata | I soci non vogliono versare e la società è in trattativa | Come si dichiara la sospensione delle regole sul capitale? | Che succede al capitale quando finiscono le trattative?
+
+@ ar_nuovi_prestiti_in_crisi | crisi d'impresa | nuovi prestiti a un'impresa in crisi
++ Il tribunale può autorizzare nuovi finanziamenti che saranno pagati prima degli altri debiti. {ccii:22 a contrarre finanziamenti in qualsiasi forma}
+> Chi presta senza autorizzazione rischia di finire in fondo alla fila. I soldi dei soci di regola si rimborsano dopo tutti.
+? importo; chi presta; procedura aperta
+~ La banca presta soldi solo se il giudice autorizza | Posso prestare denaro all'azienda di mio fratello in crisi? | Chi finanzia un'impresa in crisi viene pagato prima? | Mi serve liquidità durante la composizione negoziata | Un socio vuole mettere soldi nella ditta che sta fallendo | L'investitore chiede garanzie dal tribunale | Che vuol dire credito prededucibile? | La banca vuole riattivare il fido con l'ok del tribunale | Come mi proteggo se finanzio una società in difficoltà?
+
+@ ar_sconto_tasse_in_crisi | crisi d'impresa | meno interessi e sanzioni fiscali se l'impresa si fa aiutare
++ Durante le trattative gli interessi sulle tasse scendono al tasso legale. {ccii:25bis sono ridotti alla misura legale}
++ Anche molte sanzioni si riducono al minimo. {ccii:25bis sono ridotte alla misura minima}
+> Vale se le trattative finiscono con una vera soluzione. Si possono chiedere anche rate lunghe.
+? debiti fiscali; trattative; data
+~ Se chiedo la composizione negoziata pago meno tasse? | Gli interessi dell'Agenzia si riducono se la ditta è in crisi? | Che sconti fiscali ha chi chiede aiuto per l'impresa? | Le sanzioni sull'IVA si possono ridurre con la composizione? | Posso avere rate più lunghe con il Fisco per l'azienda in crisi? | Quali premi ci sono per chi affronta presto la crisi? | Ho duecentomila euro di debiti con l'Agenzia e la società va male | Se le trattative falliscono perdo gli sconti sulle sanzioni? | Vale anche per i contributi INPS? | Le misure premiali valgono per una ditta individuale?
+
+@ ar_crisi_piccola_impresa | crisi d'impresa | piccola impresa o azienda agricola che chiede un esperto
++ Anche chi è sotto le soglie può chiedere l'esperto. {ccii:25quater può chiedere la nomina dell'esperto indipendente}
++ La domanda va alla Camera di commercio. {ccii:25quater L'istanza è presentata al segretario generale della camera di commercio}
+> Serve che salvare l'attività sia davvero possibile. Se non lo è, meglio guardare le procedure per chi ha troppi debiti.
+? fatturato; debiti; numero di dipendenti
+~ Ho un bar piccolo, posso chiedere l'esperto per la crisi? | La composizione negoziata vale anche per un artigiano? | Sono un agricoltore pieno di debiti ma l'azienda può ripartire | Quanto costa l'esperto della Camera di commercio? | Ho due dipendenti e non riesco a pagare i fornitori | Le imprese minori hanno una procedura più semplice? | Dove presento la domanda per la composizione negoziata? | La mia ditta è troppo piccola per fallire? | Il negozio va male ma ho ordini per l'anno prossimo | L'esperto decide al posto mio?
+
+@ ar_debiti_con_tasse_accordo | crisi d'impresa | impresa che propone al Fisco di pagare solo una parte
++ L'impresa può proporre di pagare in parte o a rate tasse e contributi. {ccii:63 può proporre il pagamento, parziale o anche dilazionato, dei tributi}
+> Serve un esperto che dica che al Fisco conviene più della liquidazione. La proposta va fatta dentro un accordo con i creditori.
+? importi; cartelle; procedura
+~ La società può pagare solo metà dell'IVA arretrata? | Transazione fiscale: come funziona? | L'Agenzia ha rifiutato la nostra proposta per la società | Posso fare un saldo e stralcio con l'INPS per la ditta? | Il Fisco è il creditore più grosso della mia impresa | Quanto tempo ha l'Agenzia per rispondere alla proposta? | Il giudice può approvare anche se l'Agenzia dice no? | Se salto una rata dell'accordo fiscale della società? | Debiti con INPS e Agenzia: si possono tagliare insieme? | Che documenti servono per proporre l'accordo al Fisco?
+
+@ ar_moratoria_banche | crisi d'impresa | sospendere i debiti dell'impresa con un accordo fra creditori
++ Se quasi tutti accettano, il rinvio vale anche per chi non firma. {ccii:62 è efficace anche nei confronti dei creditori non aderenti}
++ Servono creditori che valgono almeno il settantacinque per cento della loro categoria. {ccii:62 rappresentino il settantacinque per cento}
+> Rinvia le scadenze ma non cancella i debiti. Chi non è d'accordo può fare opposizione in tribunale.
+? creditori; importi; durata
+~ Tre banche accettano di aspettare e una no | Posso sospendere le rate dei mutui dell'azienda? | Mi hanno esteso un accordo che non ho firmato | Convenzione di moratoria: che cosa vuol dire? | La mia banca vuole i soldi subito mentre le altre aspettano | Come faccio opposizione a una moratoria fra creditori? | Un accordo con le banche può obbligare anche i fornitori? | Quanto può durare il rinvio dei debiti dell'impresa? | Che percentuale serve per obbligare tutti ad aspettare? | La moratoria riduce il debito?
+
+@ ar_famiglia_debiti_insieme | crisi d'impresa | marito e moglie con troppi debiti: una domanda sola
++ Chi vive insieme o ha debiti nati dalla stessa causa può fare una sola domanda. {ccii:66 possono presentare un'unica domanda}
+> Si paga una sola procedura, ma i beni e i debiti di ognuno restano separati.
+? chi ha i debiti; convivenza; redditi
+~ Io e mia moglie abbiamo troppi debiti, facciamo domanda insieme? | Padre e figlio con gli stessi debiti possono fare una procedura unica? | Siamo conviventi e non paghiamo più le rate | Procedura familiare per i debiti: come si apre? | Uno solo di noi ha la partita IVA, possiamo fare insieme? | Il mutuo e i prestiti sono di tutti e due | Se mia moglie non vuole partecipare alla domanda? | Con la domanda di famiglia si pagano due compensi? | Mia madre vive con noi e ha debiti anche lei
+
+@ ar_piano_debiti_non_rispettato | crisi d'impresa | piano dei debiti approvato e poi non rispettato
++ Bisogna fare tutto quello che il piano prevede. {ccii:71 è tenuto a compiere ogni atto necessario a dare esecuzione al piano omologato}
++ Se ci sono trucchi o il piano salta, il giudice può revocarlo. {ccii:72 Il giudice revoca l'omologazione}
+> Se perdi il lavoro o cambia il reddito, avvisa subito l'organismo di composizione: si può chiedere di modificare il piano prima di saltare le rate.
+? piano; rate saltate; motivo
+~ Ho saltato due rate del piano del giudice | Il creditore vuole far annullare il mio piano | Posso cambiare le rate del piano già approvato? | Che cosa succede se revocano l'omologazione? | Ho nascosto un conto e ho paura che lo scoprano | L'OCC mi chiede le prove dei pagamenti | Ho ricevuto un'eredità durante il piano dei debiti | Se il piano salta tornano gli interessi? | Il gestore della crisi non mi risponde più
+
+@ ar_domanda_debiti_bocciata | crisi d'impresa | domanda sui debiti dichiarata non ammissibile
++ Il concordato minore è bocciato se mancano documenti, se l'attività è troppo grande o se ci sono frodi. {ccii:77 se mancano i documenti di cui agli articoli 75 e 76}
++ Anche se i debiti sono già stati cancellati nei cinque anni prima, o due volte. {ccii:77 se è già stato esdebitato nei cinque anni precedenti la domanda}
+> Leggi il motivo: spesso basta completare le carte e ripresentare. Contro il rifiuto c'è un termine breve per il reclamo.
+? motivo del rifiuto; data; procedura
+~ Il giudice ha rifiutato la mia domanda per i debiti | Mancavano dei documenti e hanno respinto il piano | Posso rifare la domanda di sovraindebitamento? | Avevo già cancellato i debiti quattro anni fa | Entro quando faccio reclamo contro il no al concordato minore? | Mi dicono che sono troppo grande per il concordato minore | Quante volte si possono cancellare i debiti nella vita? | La mia proposta è stata dichiarata inammissibile | L'avvocato ha dimenticato un allegato e hanno bocciato tutto | Ho donato casa l'anno scorso e ora mi negano la procedura
+
+@ ar_morto_con_debiti_impresa | crisi d'impresa | imprenditore morto con l'azienda piena di debiti
++ La liquidazione può essere aperta anche dopo la morte. {ccii:34 può essere dichiarata quando ricorrono le condizioni di cui all'articolo 33}
++ Se era già aperta, continua verso gli eredi, anche se hanno accettato con beneficio d'inventario. {ccii:35 questa prosegue nei confronti degli eredi}
+> Prima di toccare i beni, valuta la rinuncia o l'accettazione con beneficio d'inventario. Se siete in tanti, scegliete chi vi rappresenta entro quindici giorni.
+? data della morte; chi ha accettato; procedura
+~ Mio padre aveva una ditta fallita ed è morto | Il titolare è morto e i fornitori vogliono i soldi da noi | Possono aprire il fallimento di un morto? | Mio marito era in liquidazione giudiziale quando è mancato | Noi eredi possiamo chiedere la liquidazione dell'impresa di papà? | Il curatore ci scrive dopo la morte di nostro padre | Chi rappresenta gli eredi nella procedura? | Entro quanto si può far fallire un imprenditore morto?
+
+@ ar_pm_chiede_fallimento | crisi d'impresa | procuratore che chiede la liquidazione dell'impresa
++ Il pubblico ministero può chiederla quando viene a sapere che l'impresa non paga più. {ccii:38 in ogni caso in cui ha notizia dell'esistenza di uno stato di insolvenza}
+> Presentati all'udienza con conti e piano: puoi provare che paghi o chiedere un'altra soluzione. Non ignorare la notifica.
+? udienza; debiti; bilanci
+~ Nessun creditore ha fatto domanda ma il tribunale mi convoca | Il pubblico ministero può far fallire una ditta? | Durante un'indagine hanno segnalato che siamo insolventi | Ho pagato il creditore ma il PM va avanti | Il giudice civile ha segnalato la mia azienda alla Procura | Come mi difendo dalla richiesta del PM di liquidazione? | Il creditore ha rinunciato, il procedimento si chiude? | La finanza ha trovato debiti e ora parlano di fallimento | L'udienza per la liquidazione è fra dieci giorni
+
+@ ar_documenti_per_fallire | crisi d'impresa | documenti per chiedere la propria liquidazione
++ Servono scritture contabili, dichiarazioni degli ultimi tre anni ed elenco dei creditori. {ccii:39 deposita presso il tribunale le scritture contabili e fiscali obbligatorie} {ccii:39 l'elenco nominativo dei creditori}
+> Chiederla da soli, in tempo, aiuta a evitare accuse e a farsi cancellare i debiti rimasti.
+? tipo di impresa; bilanci; creditori
+~ Voglio portare i libri in tribunale | Come chiedo il fallimento della mia ditta? | Che carte servono per l'autofallimento? | Ho perso le scritture contabili, posso chiedere la liquidazione? | Sono obbligato a dichiarare che non riesco più a pagare? | Quanto costa chiedere la liquidazione giudiziale della propria srl? | L'amministratore può chiedere la liquidazione senza i soci? | Non ho dipendenti ma ho debiti, porto i libri in tribunale? | Se aspetto troppo a chiedere il fallimento è reato? | Dove si presenta la domanda per chiudere un'impresa insolvente?
+
+@ ar_fallimento_annullato | crisi d'impresa | liquidazione giudiziale annullata dopo il reclamo
++ Gli atti già fatti in regola dal curatore restano validi. {ccii:53 restano salvi gli effetti degli atti legalmente compiuti dagli organi della procedura}
++ Gli organi restano finché la decisione è definitiva. {ccii:53 fino al momento in cui la sentenza che pronuncia sulla revoca passa in giudicato}
+> Chi ha chiesto il fallimento con colpa può dover pagare spese e danni.
+? data della revoca; beni venduti; chi aveva chiesto
+~ Hanno annullato il fallimento della mia azienda | Il curatore ha già venduto il capannone e ora il fallimento è revocato | Dopo la revoca riprendo subito l'azienda? | Chi paga i danni di un fallimento sbagliato? | La Corte d'appello ha revocato la liquidazione giudiziale | I contratti fatti dal curatore valgono ancora? | Il creditore mi ha fatto fallire senza motivo | Chi paga il curatore se il fallimento è annullato? | Dopo la revoca i creditori possono pignorarmi? | Torno a gestire i conti dopo la revoca?
+
+@ ar_concordato_gestione | crisi d'impresa | chi comanda in azienda durante il concordato
++ L'imprenditore continua a gestire, ma un commissario lo controlla. {ccii:94 il debitore conserva l'amministrazione dei suoi beni e l'esercizio dell'impresa, sotto la vigilanza del commissario giudiziale}
+> Vendere immobili, fare mutui o transazioni senza permesso del giudice non vale contro i creditori.
+? fase del concordato; atto da fare; commissario
+~ Durante il concordato posso ancora decidere io in azienda? | Il commissario mi blocca la vendita di un macchinario | Serve il giudice per firmare un mutuo in concordato? | L'azienda in concordato può assumere? | Il mio cliente è in concordato, con chi parlo? | Posso pagare un vecchio fornitore mentre sono in concordato? | L'amministratore in concordato ha venduto un immobile di nascosto | Che poteri ha il commissario giudiziale? | L'impresa in concordato può fare nuovi contratti? | Lo stipendio dell'amministratore continua durante il concordato?
+
+@ ar_contratti_con_ditta_in_concordato | crisi d'impresa | contratto con un'impresa che chiede il concordato
++ I contratti di regola continuano; le clausole che li fanno finire non valgono. {ccii:97 proseguono anche durante il concordato} {ccii:97 Sono inefficaci eventuali patti contrari}
++ L'impresa può chiedere al giudice di sospenderli o scioglierli. {ccii:97 può chiedere, con autonoma istanza, l'autorizzazione alla sospensione o allo scioglimento}
+> Quello che fornisci dopo la domanda va pagato prima; il vecchio credito segue la procedura.
+? contratto; data della domanda; crediti vecchi e nuovi
+~ Un mio cliente ha chiesto il concordato, continuo a fornirlo? | Posso sciogliere il contratto perché l'altra ditta è in concordato? | Il contratto dice che finisce se una parte va in crisi | La ditta in concordato vuole liberarsi del nostro contratto | Le nuove forniture me le pagano durante il concordato? | Il leasing continua se la società è in concordato? | L'impresa che mi fa casa ha chiesto il concordato | Mi hanno sospeso il contratto per sessanta giorni con l'ok del giudice | Rischio di non essere pagato se continuo a lavorare per loro? | Che danni chiedo se il giudice scioglie il contratto?
+
+@ ar_votare_concordato | crisi d'impresa | creditore chiamato a votare sul concordato
++ Si vota per via telematica. {ccii:107 Il voto dei creditori è espresso con modalità telematiche}
++ Di regola passa se dice sì chi ha più della metà dei crediti. {ccii:109 la maggioranza dei crediti ammessi al voto}
+> Leggi prima la relazione del commissario: confronta quanto ti offrono con quanto avresti dalla liquidazione. Se non voti, controlla che cosa vale il silenzio.
+? proposta; importo del credito; data del voto
+~ Mi chiedono di votare un concordato al dieci per cento | Come voto nel concordato del mio cliente? | Se non voto conta come un sì? | Mi conviene accettare la proposta di concordato? | Non sono stato inserito fra i creditori che votano | Una banca da sola può decidere il concordato? | Ho ricevuto una PEC del commissario con la data del voto | Posso cambiare il voto sul concordato? | Siamo divisi in classi, che cosa significa? | Il concordato è passato ma io avevo votato no
+
+@ ar_concordato_non_pagato | crisi d'impresa | impresa che non paga quello promesso nel concordato
++ Il creditore può chiedere al tribunale di sciogliere il concordato. {ccii:119 possono richiedere la risoluzione del concordato per inadempimento}
++ Va chiesto entro un anno dall'ultima scadenza e non per cose di poco conto. {ccii:119 entro un anno dalla scadenza del termine fissato per l'ultimo adempimento} {ccii:119 non si può risolvere se l'inadempimento ha scarsa importanza}
+> Avvisa prima il commissario, che controlla i pagamenti.
+? percentuale promessa; scadenza; pagamenti avuti
+~ Mi avevano promesso il trenta per cento e non ho visto niente | L'azienda non rispetta il concordato approvato | Entro quando chiedo la risoluzione del concordato? | Il concordato è finito da due anni e non mi hanno pagato | Dopo la risoluzione posso chiedere tutto il credito? | Chi controlla che paghino le rate del concordato? | Il garante del concordato deve pagare lui? | Ho ricevuto solo la prima rata del concordato | La società in concordato ora chiede altro tempo | Se il concordato salta parte la liquidazione?
+
+@ ar_curatore_cosa_fa | crisi d'impresa | che cosa fa il curatore
++ Gestisce tutto il patrimonio sotto il controllo del giudice e dei creditori. {ccii:128 ha l'amministrazione del patrimonio compreso nella liquidazione giudiziale}
++ Scrive al giudice le cause del dissesto e le responsabilità. {ccii:130 cause dell'insolvenza e alla responsabilità del debitore}
+> Per ogni domanda scrivi alla PEC della procedura. Contro i suoi atti puoi fare reclamo al giudice delegato in pochi giorni.
+? procedura; PEC del curatore; richiesta
+~ Il curatore vuole vedermi, devo andare? | Chi controlla il curatore fallimentare? | Il curatore non risponde alle mie email | Che poteri ha il curatore sulla mia azienda? | Il curatore può entrare in casa mia? | Il curatore mi fa domande sui soldi della società | Posso lamentarmi del curatore? | Chi paga il curatore? | Il curatore ha scritto cose false su di me nella relazione | Il curatore può fare causa senza il giudice?
+
+@ ar_cause_e_fallimento | crisi d'impresa | causa in corso e una parte va in liquidazione giudiziale
++ La causa si ferma e poi va avanti il curatore. {ccii:143 determina l'interruzione del processo} {ccii:143 sta in giudizio il curatore}
++ Se chiedi soldi alla ditta fallita, devi presentare la domanda nella procedura. {ccii:151 deve essere accertato secondo le norme stabilite}
+> Attento ai termini per riprendere la causa: chi li perde rischia che finisca nel nulla.
+? causa in corso; data di apertura; chi è fallito
+~ La ditta contro cui faccio causa è fallita | Il mio avversario è in liquidazione giudiziale, la causa continua? | Il processo è stato interrotto per fallimento | Devo rifare la causa contro il curatore? | Avevo un decreto ingiuntivo e il debitore è fallito | La mia società è fallita, posso difendermi io in causa? | Ero in appello e l'azienda è finita in liquidazione | Il curatore non vuole continuare la causa della mia ditta
+
+@ ar_pagamenti_dopo_fallimento | crisi d'impresa | pagamenti fatti o ricevuti dopo il fallimento
++ Dopo l'apertura, pagamenti e atti dell'imprenditore non valgono verso i creditori. {ccii:144 sono inefficaci rispetto ai creditori}
+> Se devi dei soldi a una ditta fallita, paga solo il curatore. Se paghi il vecchio titolare, puoi dover pagare due volte.
+? data del pagamento; data della sentenza; chi hai pagato
+~ Ho pagato il titolare e poi ho saputo che era fallito | Devo una fattura a una società in liquidazione giudiziale, a chi la pago? | Il curatore mi chiede di nuovo i soldi già pagati | L'azienda fallita mi ha fatto un bonifico, devo restituirlo? | Il fallito ha incassato in contanti da me | Posso compensare quello che devo con quello che mi devono? | Mi hanno pagato il giorno dopo la sentenza di fallimento | Il vecchio amministratore mi chiede di pagare su un altro conto | Il pagamento fatto lo stesso giorno del fallimento è valido?
+
+@ ar_cosa_resta_al_fallito | crisi d'impresa | che cosa può tenere chi è fallito
++ Restano fuori le cose personali e la parte di stipendio o pensione che serve a vivere. {ccii:146 i beni e i diritti di natura strettamente personale} {ccii:146 entro i limiti di quanto occorre per il mantenimento suo e della sua famiglia}
++ La famiglia può restare nella casa finché non viene venduta. {ccii:147 non può essere distratta da tale uso fino alla sua liquidazione}
++ Se manca il necessario, il giudice può dare un aiuto. {ccii:147 può concedergli un sussidio a titolo di alimenti}
+> Chiedi al giudice delegato di fissare quanto puoi tenere: porta affitto, figli e spese.
+? stipendio; famiglia; casa
+~ Sono fallito, possono prendermi lo stipendio nuovo? | Dopo il fallimento dove vado ad abitare? | Il curatore vuole la mia pensione | Ho una ditta individuale fallita, perdo anche la casa? | Posso lavorare come dipendente mentre sono in liquidazione? | Quanto dello stipendio resta a chi è fallito? | Non ho soldi per mangiare durante la procedura | L'assegno per i figli entra nel fallimento? | Mia moglie deve lasciare la casa perché io sono fallito?
+
+@ ar_obblighi_del_fallito | crisi d'impresa | obblighi di chi è in liquidazione giudiziale
++ Deve dire al curatore dove abita e consegnare la posta che riguarda la procedura. {ccii:149 sono tenuti a indicare al curatore la propria residenza} {ccii:148 è tenuto a consegnare al curatore la propria corrispondenza}
++ Nascondere beni o inventare creditori è reato. {ccii:327 denuncia creditori inesistenti od omette di dichiarare l'esistenza di altri beni}
+> Collabora sempre: serve anche per farsi cancellare i debiti alla fine.
+? tipo di impresa; richieste del curatore; residenza
+~ Da fallito posso cambiare città? | Posso andare all'estero durante la liquidazione giudiziale? | Ho dimenticato di dichiarare un terreno al curatore | La posta dell'azienda fallita arriva a casa mia | Che cosa rischio se non mi presento dal curatore? | Devo consegnare anche le lettere private? | Ero amministratore della società fallita, ho degli obblighi? | Posso aprire una nuova ditta mentre sono fallito? | Non ho detto al curatore di un conto all'estero
+
+@ ar_banca_con_ipoteca_fallimento | crisi d'impresa | ordine in cui vengono pagati i creditori
++ Prima si pagano le spese della procedura, poi chi ha privilegi, pegni o ipoteche, infine tutti gli altri in proporzione. {ccii:221 per il pagamento dei crediti prededucibili} {ccii:221 per il pagamento dei creditori chirografari, in proporzione}
++ Chi ha l'ipoteca è pagato con il prezzo di quel bene. {ccii:153 fanno valere il loro diritto di prelazione sul prezzo dei beni vincolati}
+> Dipendenti, artigiani e professionisti hanno un privilegio: scrivilo nella domanda, altrimenti rischi di essere trattato come gli altri.
+? tipo di credito; garanzie; domanda fatta
+~ In che ordine pagano i creditori di un fallimento? | Sono un artigiano, vengo pagato prima delle banche? | Che vuol dire creditore chirografario? | La banca ha l'ipoteca, resta qualcosa per me? | Come so se il mio credito passa avanti agli altri? | Il curatore mi ha messo fra gli ultimi | Lo stipendio arretrato viene prima delle tasse? | Quanto prenderò da un fallimento con pochi beni? | Sono avvocato e la società fallita mi deve l'onorario | Ho dimenticato di scrivere il privilegio nella domanda
+
+@ ar_riparto_fallimento | crisi d'impresa | quando si vedono i soldi in un fallimento
++ Il curatore manda ogni quattro mesi il conto delle somme e, se può, una divisione. {ccii:220 ogni quattro mesi}
++ Ci sono quindici giorni per contestare la divisione. {ccii:220 entro il termine perentorio di quindici giorni dalla ricezione della comunicazione}
++ Quello che è stato pagato in eccesso va restituito. {ccii:229 devono restituire le somme riscosse}
+> Comunica subito al curatore se cambi PEC o conto corrente.
+? credito ammesso; comunicazioni; data
+~ Sono creditore da cinque anni di un fallimento, quando pagano? | Il piano di riparto mi dà meno del dovuto | Entro quando contesto il riparto del curatore? | Il curatore mi chiede indietro dei soldi già avuti | Non ho mai ricevuto notizie dal curatore | Ho cambiato PEC e ho perso la comunicazione del riparto | Quanto dura un fallimento? | C'è un acconto prima della fine della procedura? | Mi hanno pagato il venti per cento, posso avere altro? | Il riparto finale non mi nomina
+
+@ ar_donazione_prima_fallimento | crisi d'impresa | regalo o donazione fatta da chi poi fallisce
++ I regali importanti degli ultimi due anni non valgono verso i creditori. {ccii:163 Sono privi di effetto rispetto ai creditori} {ccii:163 nei due anni anteriori, gli atti a titolo gratuito}
++ Restano i regali d'uso. {ccii:163 esclusi i regali d'uso}
+> Anche fondo patrimoniale e casa intestata ai figli possono cadere. Per gli atti più vecchi il curatore può usare l'azione comune.
+? data del regalo; valore; data del fallimento
+~ Il curatore vuole l'appartamento che mi hanno regalato | Ho intestato tutto a mia moglie prima di fallire | La donazione è di tre anni prima del fallimento | Il regalo di nozze di mio suocero fallito va restituito? | Mio marito mi ha dato dei soldi e l'azienda è fallita | Il fondo patrimoniale regge se fallisco? | Mio zio imprenditore mi ha regalato un'auto l'anno scorso | Posso salvare la casa donandola ai figli prima di fallire? | Ho rivenduto la casa donata da un fallito
+
+@ ar_moglie_del_fallito | crisi d'impresa | atti fra marito e moglie prima del fallimento
++ Gli atti fatti fra coniugi o conviventi durante l'impresa si possono annullare, salvo prova che non si sapeva della crisi. {ccii:169 compiuti tra coniugi, parti di un'unione civile tra persone dello stesso sesso o conviventi di fatto nel tempo in cui il debitore esercitava un'impresa}
+> Conserva le prove di aver pagato con soldi tuoi. I beni comprati con il tuo lavoro restano tuoi.
+? atto; data; soldi usati
+~ Mio marito è fallito e il curatore chiede la mia parte di casa | Ho comprato l'auto da mia moglie prima del fallimento | Siamo in separazione dei beni, il curatore può toccare i miei? | Mio marito mi ha venduto il negozio e poi ha chiuso | Il mio compagno mi ha pagato un debito prima di fallire | Il conto cointestato con il marito fallito è bloccato | Eravamo separati quando mi ha dato la casa | Come provo che non sapevo della crisi di mio marito? | La casa in comunione entra nel fallimento di mia moglie? | Nell'accordo di separazione mi ha dato la casa e poi è fallito
+
+@ ar_contratto_a_meta_fallimento | crisi d'impresa | contratto a metà quando l'altra parte fallisce
++ Il contratto resta fermo finché il curatore decide se continuarlo. {ccii:172 rimane sospesa fino a quando il curatore}
++ Puoi chiedere al giudice di dargli al massimo sessanta giorni. {ccii:172 un termine non superiore a sessanta giorni, decorso il quale il contratto si intende sciolto}
+> Se il contratto si scioglie, chiedi nella procedura gli anticipi pagati; i danni in più di regola no.
+? contratto; anticipi; data
+~ Ho pagato metà cucina e il mobilificio è fallito | Il curatore non mi dice se continua il contratto | Posso chiamare un'altra impresa se la prima è fallita? | Il fornitore del software è in liquidazione giudiziale | Come obbligo il curatore a decidere sul contratto? | L'azienda fallita vuole che paghi il resto del contratto | Il curatore vuole continuare ma io non mi fido | Mi spettano i danni se il curatore scioglie il contratto?
+
+@ ar_appalto_e_fallimento | crisi d'impresa | impresa edile che fallisce durante i lavori
++ L'appalto finisce, salvo che il curatore scelga di continuare entro sessanta giorni con garanzie. {ccii:186 si scioglie per effetto dell'apertura della liquidazione giudiziale} {ccii:186 nel termine di sessanta giorni dall'apertura della procedura ed offrendo idonee garanzie}
+> Fai subito foto e perizia dei lavori fatti: serve per i conti con il curatore e per i bonus fiscali.
+? stato dei lavori; pagamenti; contratto
+~ L'impresa del cappotto è fallita con i ponteggi montati | I lavori in condominio sono fermi per fallimento della ditta | Chi finisce la mia casa se il costruttore è fallito? | Ho pagato più lavori di quelli fatti e l'impresa è fallita | I ponteggi della ditta fallita sono ancora sul palazzo | Perdo il bonus se l'impresa fallisce? | Il subappaltatore chiede i soldi a me perché la ditta è fallita | La garanzia sui lavori vale se l'impresa non c'è più? | Il curatore vuole finire lui il cantiere | Come faccio i conti con l'impresa edile fallita?
+
+@ ar_merce_a_fallito | crisi d'impresa | merce spedita a una ditta che fallisce
++ Se la merce è ancora in viaggio puoi riprenderla, pagando le spese e restituendo gli acconti. {ccii:180 il venditore può riprenderne il possesso, assumendo a suo carico le spese e restituendo gli acconti ricevuti}
++ Se hai venduto con riserva di proprietà, il curatore deve scegliere e puoi chiedere garanzie. {ccii:178 Il venditore può chiedere cauzione}
+> Blocca subito il corriere. Se la merce è già in magazzino di regola ti resta solo il credito.
+? data di spedizione; dove si trova la merce; contratto
+~ Ho spedito merce a un negozio che è appena fallito | Il camion è ancora in viaggio e il cliente è fallito | Posso riprendere i macchinari venduti a rate a una ditta fallita? | La merce non pagata è nel magazzino del fallito | Avevo la riserva di proprietà sul trattore venduto | Il corriere può riportarmi indietro il pacco? | Il fallito ha rivenduto la mia merce | I miei prodotti in conto vendita sono nel negozio fallito | Devo restituire l'acconto se riprendo la merce? | Il curatore vuole tenere la macchina venduta a rate
+
+@ ar_cose_mie_dal_fallito | crisi d'impresa | cose mie rimaste in un'azienda fallita
++ Se è chiaro che la cosa è tua, il giudice può fartela ridare subito. {ccii:196 siano restituiti agli aventi diritto i beni mobili}
++ Altrimenti devi fare domanda e provare che è tua. {ccii:210 domande di restituzione o di rivendicazione}
+> Servono carte con data certa: fatture, contratti, ricevute di consegna. Fai presto, prima della vendita.
+? bene; prove; data
+~ La mia auto è nell'officina fallita | Ho lasciato un quadro in un negozio di restauro che è fallito | Il macchinario in noleggio è nella ditta fallita | I miei attrezzi da lavoro sono nel capannone sigillato | Il curatore ha inventariato cose che sono mie | Come provo che il computer nella ditta fallita è mio? | Il deposito dove tengo i mobili è fallito | Hanno venduto all'asta una cosa mia rimasta nell'azienda | La lavanderia è fallita con i miei abiti dentro
+
+@ ar_dipendente_ditta_fallita | crisi d'impresa | dipendente di un'azienda fallita
++ Il lavoro resta sospeso finché il curatore decide; se tace, dopo quattro mesi finisce. {ccii:189 sono sospesi fino a quando il curatore} {ccii:189 decorso il termine di quattro mesi dalla data di apertura della liquidazione giudiziale}
++ Chi si dimette in quel periodo ha una giusta causa. {ccii:189 si intendono rassegnate per giusta causa}
++ Poi spetta la disoccupazione, se ci sono i requisiti. {ccii:190 costituisce perdita involontaria dell'occupazione}
+> Chiedi nella procedura stipendi, liquidazione e preavviso. TFR e ultimi stipendi si chiedono poi al Fondo di garanzia dell'INPS.
+? data del fallimento; stipendi arretrati; anzianità
+~ La mia azienda è fallita, sono licenziato? | Il curatore non ci dice se lavoriamo ancora | Siamo sospesi senza stipendio dopo il fallimento | Chi mi paga gli stipendi se l'azienda è fallita? | Il titolare è fallito e aspetto da tre mesi | Dopo il fallimento mi spetta il preavviso? | Lavoro per una ditta in liquidazione giudiziale, continuo ad andare? | Il curatore mi ha licenziato con una lettera | Come chiedo il TFR se il datore è fallito?
+
+@ ar_azienda_venduta_dal_curatore | crisi d'impresa | azienda in crisi venduta e dipendenti che passano
++ Per il passaggio valgono regole speciali e la trattativa con i sindacati. {ccii:191 si applicano, in presenza dei relativi presupposti}
+> Un accordo sindacale può cambiare condizioni o numero di chi passa. Prima di firmare rinunce fatti assistere.
+? chi compra; accordo sindacale; contratto
+~ Il nuovo proprietario vuole assumermi con meno stipendio | Hanno preso solo metà dei dipendenti dopo il fallimento | Il compratore paga gli stipendi arretrati della vecchia azienda? | Mi chiedono di rinunciare all'anzianità per essere assunto | Il curatore vende il ramo dove lavoro | Il TFR lo paga chi compra dal fallimento? | Il sindacato ha firmato un accordo e sono rimasto fuori | L'azienda in concordato è stata ceduta a un gruppo | Che diritti ho se la mia ditta è comprata all'asta?
+
+@ ar_affitto_azienda_fallimento | crisi d'impresa | azienda presa in affitto e una delle parti fallisce
++ L'affitto non finisce da solo, ma il curatore può uscirne entro sessanta giorni pagando un indennizzo. {ccii:184 non scioglie il contratto di affitto d'azienda} {ccii:184 può recedere entro sessanta giorni, corrispondendo alla controparte un equo indennizzo}
+> Continua a pagare il canone al curatore e chiedi se hai diritto di essere preferito nella vendita.
+? chi è fallito; canone; durata
+~ Gestisco un ristorante in affitto e il proprietario è fallito | Il curatore vuole riprendersi il bar che ho in gestione | Ho affittato la mia azienda a uno che è fallito | A chi pago il canone se il proprietario dell'azienda è fallito? | Quanto mi devono se il curatore chiude l'affitto di azienda? | Posso comprare io l'azienda che ho in affitto dal fallimento? | Il gestore fallito ha lasciato il locale vuoto | I dipendenti tornano a me se il gestore fallisce? | Ho investito nel locale e il curatore mi manda via | Il fallimento blocca il contratto di gestione del negozio?
+
+@ ar_azienda_continua_fallita | crisi d'impresa | azienda fallita che continua a lavorare
++ Il tribunale può far continuare l'attività se non danneggia i creditori. {ccii:211 non determina la cessazione dell'attività d'impresa} {ccii:211 purché la prosecuzione non arrechi pregiudizio ai creditori}
+> Chi lavora o fornisce in questo periodo viene pagato prima dei vecchi creditori. Chiedi al curatore l'autorizzazione scritta.
+? attività; autorizzazione; forniture nuove
+~ Il negozio è fallito ma è ancora aperto | Il curatore mi chiede di continuare a fornire la ditta | L'albergo dove ho prenotato è fallito, resta aperto? | Come mai l'azienda fallita lavora ancora? | Se lavoro per il curatore mi pagano? | La clinica è in liquidazione giudiziale ma funziona | Il giudice ha autorizzato l'esercizio provvisorio | La scuola privata è fallita a metà anno | L'esercizio provvisorio quanto può durare?
+
+@ ar_comprare_da_fallimento | crisi d'impresa | comprare beni da un fallimento
++ Le vendite si fanno con gare aperte a tutti. {ccii:216 tramite procedure competitive}
++ In casi gravi il giudice può fermare la vendita. {ccii:217 può sospendere, con decreto motivato, le operazioni di vendita}
+> Guarda il portale delle vendite pubbliche, leggi la perizia e visita il bene. Di regola non c'è garanzia per i difetti.
+? bene; data della gara; perizia
+~ Voglio comprare un capannone da un fallimento | Dove trovo le aste delle ditte fallite? | Ho vinto la gara del curatore, quando ho le chiavi? | L'auto comprata dal fallimento non parte | Posso fare un'offerta al curatore senza asta? | Hanno venduto il bene a un amico del curatore | Il giudice ha sospeso la vendita che avevo vinto | Il fallito può ricomprare i suoi beni all'asta? | Devo pagare una commissione al sito delle aste fallimentari? | La casa del fallimento è occupata
+
+@ ar_fallimento_chiuso | crisi d'impresa | fallimento chiuso: che cosa succede dopo
++ Si chiude quando i creditori sono pagati, i soldi divisi o non c'è più niente da dividere. {ccii:233 quando è compiuta la ripartizione finale dell'attivo}
++ Finiscono i limiti personali e gli organi della procedura decadono. {ccii:236 gli effetti della procedura di liquidazione giudiziale sul patrimonio del debitore}
++ Entro cinque anni può essere riaperto se spuntano beni. {ccii:237 entro cinque anni dal decreto di chiusura}
+> Senza la cancellazione dei debiti, i creditori possono tornare a chiedere: chiedi l'esdebitazione prima della chiusura.
+? data di chiusura; debiti rimasti; beni nuovi
+~ Il mio fallimento è stato chiuso, sono libero dai debiti? | Dopo la chiusura del fallimento i creditori possono pignorarmi? | Possono riaprire un fallimento di quattro anni fa? | Quando si chiude una liquidazione giudiziale? | Ho ereditato una casa dopo la chiusura del fallimento | Il fallimento si è chiuso senza pagare nessuno | Le cause del curatore vanno avanti dopo la chiusura? | Dopo il fallimento posso avere un mutuo? | Restano limitazioni dopo la fine della procedura?
+
+@ ar_cancellare_debiti_condizioni | crisi d'impresa | chi non può farsi cancellare i debiti
++ Non può chi è stato condannato per bancarotta fraudolenta, salvo riabilitazione. {ccii:280 non sia stato condannato con sentenza passata in giudicato per bancarotta fraudolenta}
++ Non può chi l'ha già avuta negli ultimi cinque anni o due volte. {ccii:280 nei cinque anni precedenti} {ccii:280 non abbia già beneficiato dell'esdebitazione per due volte}
++ Si può chiedere dopo tre anni dall'apertura, anche se la procedura non è finita. {ccii:281 almeno tre anni dalla data in cui è stata aperta la procedura}
+> Restano comunque gli assegni di mantenimento e i risarcimenti per fatti illeciti.
+? condanne; procedure passate; data di apertura
+~ Ho una condanna per bancarotta, posso cancellare i debiti? | Dopo quanti anni di fallimento chiedo l'esdebitazione? | Mi hanno negato l'esdebitazione perché non ho collaborato | Posso cancellare anche il mantenimento arretrato? | Il creditore si oppone alla cancellazione dei miei debiti | Le multe si cancellano con l'esdebitazione? | Ho già avuto l'esdebitazione tre anni fa | La società può chiedere la cancellazione dei debiti? | Il mio garante resta obbligato dopo la mia esdebitazione? | La procedura dura da quattro anni, posso liberarmi prima?
+
+@ ar_soci_snc_falliti | crisi d'impresa | società di persone fallita e soci coinvolti
++ Se fallisce una snc o una sas, falliscono anche i soci che rispondono senza limiti. {ccii:256 anche nei confronti dei soci, pur se non persone fisiche, illimitatamente responsabili}
++ Per chi è uscito c'è un limite di un anno, se l'uscita è stata resa nota. {ccii:256 decorso un anno dallo scioglimento del rapporto sociale}
+> Controlla subito al registro delle imprese la data della tua uscita. Il socio accomandante di regola non fallisce.
+? tipo di società; ruolo; data di uscita
+~ La snc di famiglia è fallita, fallisco anch'io? | Sono uscito dalla società due anni prima del fallimento | Ero socio accomandante, rischio il fallimento? | Mio fratello ha fatto debiti e la nostra snc è fallita | Il notaio non ha registrato la mia uscita dalla società | Il curatore vuole la mia casa perché ero socio | Mia moglie è socia della sas fallita | I creditori della società possono prendere i miei beni personali? | Ho ceduto le quote sei mesi prima del fallimento | Un socio occulto può essere dichiarato fallito?
+
+@ ar_amministratore_citato_dal_curatore | crisi d'impresa | curatore che fa causa all'amministratore
++ Il curatore può chiedere i danni ad amministratori, sindaci e a chi ha deciso con loro. {ccii:255 può promuovere o proseguire} {ccii:255 l'azione sociale di responsabilità}
+> Raccogli verbali, bilanci ed email che spiegano le scelte. Controlla subito se avevi un'assicurazione e chi era in carica in quegli anni.
+? periodo in carica; accuse; bilanci
+~ Il curatore mi chiede un milione come ex amministratore | Ero amministratore solo sulla carta e mi fanno causa | Ho ricevuto una lettera del curatore per danni alla società | Rispondo con la mia casa dei debiti della srl fallita? | Ero sindaco della società fallita e mi citano | Il curatore dice che ho continuato l'attività troppo a lungo | L'assicurazione degli amministratori copre il fallimento? | Mi sono dimesso prima del fallimento, rispondo lo stesso? | Entro quando il curatore può fare causa agli amministratori? | Posso fare un accordo con il curatore sui danni?
+
+@ ar_liquidazione_controllata_domanda | crisi d'impresa | creditori nella liquidazione controllata
++ I creditori hanno al massimo novanta giorni per fare domanda, altrimenti restano fuori. {ccii:270 giorni entro il quale, a pena di inammissibilità}
++ Il liquidatore prepara l'elenco e lo comunica. {ccii:273 predispone un progetto di stato passivo}
+> La domanda si manda via PEC al liquidatore con le prove del credito. Il termine è scritto nella sentenza.
+? sentenza; credito; data
+~ Il mio debitore è in liquidazione controllata, come faccio? | Entro quando mando la domanda al liquidatore? | Ho saputo tardi della liquidazione controllata di chi mi deve soldi | Il liquidatore non ha messo il mio credito nell'elenco | L'inquilino moroso ha aperto la liquidazione controllata | Posso continuare il pignoramento contro chi è in liquidazione controllata? | La lettera del liquidatore dice di mandare una PEC | Non ho la PEC, come presento il credito? | Ho prestato soldi a un privato che ora è in procedura | Quanto prendono i creditori nella liquidazione controllata?
+
+@ ar_liquidazione_controllata_vita | crisi d'impresa | vivere durante la liquidazione controllata
++ Il giudice ordina di consegnare i beni, salvo motivi gravi per usarne alcuni. {ccii:270 in presenza di gravi e specifiche ragioni, di autorizzare il debitore o il terzo a utilizzare alcuni di essi}
++ I beni li gestisce il liquidatore. {ccii:275 ha l'amministrazione dei beni che compongono il patrimonio di liquidazione}
++ I nuovi creditori non possono pignorare quei beni. {ccii:277 non possono procedere esecutivamente sui beni oggetto di liquidazione}
+> Chiedi di tenere l'auto se ti serve per lavorare e fai fissare quanto stipendio ti resta.
+? beni; stipendio; lavoro
+~ In liquidazione controllata posso tenere la macchina per lavorare? | Quanto del mio stipendio prende il liquidatore? | Devo lasciare la casa subito con la liquidazione controllata? | Il liquidatore vuole vendere il mio furgone | Posso fare nuovi debiti durante la liquidazione controllata? | Ho vinto dei soldi mentre ero in liquidazione controllata | Quanto dura la liquidazione controllata? | Posso cambiare lavoro durante la procedura dei debiti? | Il liquidatore può vendere la quota della casa dei miei genitori? | La tredicesima va al liquidatore?
+
+@ ar_creditore_chiede_liquidazione | crisi d'impresa | creditore che chiede la liquidazione di un privato
++ Il debitore può rispondere proponendo un suo piano o chiedendo fino a sessanta giorni. {ccii:271 può presentare domanda di accesso a una procedura} {ccii:271 in misura non superiore a sessanta giorni}
+> Alla prima udienza bisogna già muoversi: contatta subito un organismo di composizione della crisi.
+? udienza; debiti; redditi
+~ Un creditore ha chiesto la mia liquidazione controllata | Mi hanno convocato in tribunale per i miei debiti personali | Posso proporre un piano dopo la domanda del creditore? | Quanto tempo ho per trovare una soluzione alla liquidazione? | Sono un agricoltore e un fornitore vuole la liquidazione controllata | Non ho niente, possono aprire lo stesso la liquidazione? | Il mio debitore è un artigiano, posso chiedere la sua liquidazione? | Che debito minimo serve per chiedere la liquidazione di una persona? | Come mi oppongo alla liquidazione chiesta dal condominio?
+
+@ ar_cooperativa_liquidazione_coatta | crisi d'impresa | cooperativa, banca o assicurazione in liquidazione coatta
++ Per alcune imprese decide un ministero o un'autorità, non il tribunale. {ccii:293 è il procedimento concorsuale amministrativo che si applica nei casi espressamente previsti dalla legge}
++ Gestisce tutto un commissario liquidatore. {ccii:301 viene nominato un commissario liquidatore}
+> Il commissario scrive ai creditori con l'importo che riconosce: se è sbagliato o non arriva nulla, rispondi entro il termine indicato.
+? impresa; lettera del commissario; importo
+~ La cooperativa dove lavoravo è in liquidazione coatta | Avevo soldi nella coop di consumo che è saltata | Il commissario liquidatore non riconosce il mio credito | Che differenza c'è fra fallimento e liquidazione coatta? | La mia assicurazione è in liquidazione coatta | La cooperativa edilizia è commissariata e ho versato la caparra | Come presento il credito al commissario? | Chi decide la liquidazione coatta di una cooperativa? | Il commissario mi chiede la quota sociale non versata
+
+@ ar_credito_nascondendo_crisi | crisi d'impresa | chiedere prestiti nascondendo che l'azienda è rovinata
++ È un reato per imprenditori e amministratori. {ccii:325 dissimulando il dissesto o lo stato d'insolvenza sono puniti con la reclusione da sei mesi a tre anni}
+> Dire la verità sui conti protegge. Bilanci falsi portati in banca aggiungono altri reati.
+? documenti dati alla banca; data; esito
+~ Ho chiesto un fido quando la ditta era già a terra | La banca mi accusa di aver nascosto la crisi | Il fornitore dice che sapevo di non poter pagare | Ho firmato un prestito con un bilancio abbellito | Un cliente ha ordinato merce sapendo di fallire | Ricorso abusivo al credito: che cosa significa? | Il direttore della banca sapeva della nostra crisi | Ho continuato a comprare a credito prima del fallimento | Che pena rischio se ho nascosto i debiti alla finanziaria? | L'amministratore prendeva prestiti mentre la società affondava
+
+@ ar_bugie_per_concordato | crisi d'impresa | dati falsi per ottenere concordato o cancellazione dei debiti
++ Gonfiare i beni o inventare crediti per avere il concordato è reato. {ccii:341 sia attribuito attività inesistenti}
++ Vale anche per chi ha debiti personali e altera i documenti. {ccii:344 è punito con la reclusione da sei mesi a due anni}
+> Se ti accorgi di un errore, correggi subito per iscritto: conta se l'hai fatto apposta.
+? dato sbagliato; documento; fase
+~ Ho dimenticato un debito nella domanda all'OCC | Il mio debitore ha mentito nel piano dei debiti | Nel concordato hanno inserito crediti che non esistono | Ho gonfiato il valore del capannone nella proposta | Che cosa rischio se nascondo una casa al gestore della crisi? | Il commercialista ha messo dati falsi nel piano | Come denuncio un concordato truccato? | Ho distrutto delle fatture prima della domanda per i debiti | L'OCC ha scritto cose non vere nella relazione | Mi sono accorto di un errore nell'elenco dei creditori
+
+@ ar_curatore_scorretto | crisi d'impresa | curatore che fa i propri interessi
++ Il curatore che prende un interesse privato è punito. {ccii:334 prende interesse privato in qualsiasi atto della liquidazione giudiziale}
+> Prima dei sospetti raccogli i fatti: vendite sottocosto, parenti che comprano, compensi strani. Scrivi al giudice delegato e chiedi la revoca.
+? fatti; date; atti della procedura
+~ Il curatore ha venduto tutto a suo cugino | Sospetto che il curatore prenda soldi | Il curatore compra i beni del fallimento tramite una società | Come faccio togliere un curatore? | Il perito e il curatore sono soci | Il curatore ha venduto la merce a un prezzo ridicolo | Chi denuncio se il curatore è corrotto? | Il curatore chiede compensi in nero | Il giudice delegato protegge il curatore | Il curatore ha dato l'incarico alla moglie

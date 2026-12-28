@@ -1,0 +1,64 @@
+# Rinforzo del 28/12/2026: casi del banco 37 e delle duecento frasi nuove che il modello leggeva male o con poca certezza.
+vq_convocazione_polizia: Mi hanno chiamato in caserma come persona informata sui fatti | I carabinieri vogliono sentirmi su una lite fra vicini | Devo andare in procura a dire quello che ho visto | Il pubblico ministero mi vuole sentire ma io non ho fatto niente | Mi hanno dato un foglio per rendere sommarie informazioni | Mi sentono come informata sui fatti e ho paura di diventare indagata
+vl_straordinario: Al bar mi scrivono venti ore a settimana e ne faccio quaranta | Il foglio presenze lo compila il capo e mancano sempre delle ore | Il titolare registra solo mezza giornata e io ci sto fino a sera
+ar_buca_paga_sbagliata: Le ore scritte nel cedolino sono la metà di quelle vere | Nella busta c'è un orario che non è il mio
+ar_mutuo_ex: Ci separiamo e restano vent'anni di rate in comune | Chi paga le rate della casa se ci dividiamo? | Il mio compagno se ne va e il prestito della casa è cointestato | Ci lasciamo ma paghiamo ancora insieme le rate dell'appartamento
+ban_mutuo_non_pagato: Mio marito ha smesso di versare la rata e la banca scrive a me | Sono indietro di quattro rate della casa
+cons_prodotto_difettoso: Il venditore prometteva venti chilometri con un litro e ne fa dieci | La lavatrice consuma molto più di quanto dice l'etichetta | La batteria dell'auto elettrica fa metà della strada promessa | La caldaia appena montata va in blocco tutti i giorni
+wb_danno_cosa_altrui: Piantando un chiodo ho rotto l'impianto del vicino | Ho rotto il citofono del palazzo con uno scatolone | L'asta dell'ombrellone mi è volata sulla macchina del vicino
+ar_prestito_amico: La suocera rivuole i ventimila euro che ci aveva dato in prestito | Ho aiutato mio figlio con un prestito e la nuora dice che era un regalo | Mio padre chiede indietro a mio marito i soldi dell'officina
+vs_permesso_scaduto: Sono rimasto in Marocco più del previsto e il permesso è scaduto | Il documento è scaduto mentre ero dai miei in Senegal, posso rientrare? | Mi si è scaduto il soggiorno durante le vacanze a casa dei miei
+wa_fumi_odori: Il vicino tiene le galline sotto la mia finestra e puzza tutto | La stalla accanto riempie la casa di mosche | Dal letamaio del confinante arriva un odore insopportabile | Le capre del vicino sporcano e la puzza entra in camera
+vj_cognome_figlio: La madre di mio figlio ha fatto togliere il mio cognome | Voglio che mio figlio non porti più il cognome del padre che è sparito
+ar_oblio_assolto: Un giornale online racconta ancora un fatto del 1998 con il mio nome | Se mi cercano trovano una storia di trent'anni fa | Il giornale locale tiene in rete la notizia del mio vecchio arresto | Chi mi vuole assumere legge un articolo del 2003 su di me
+vl_licenziamento_collettivo: La ditta sposta tutto in Romania e noi restiamo a casa | Il gruppo apre in Serbia e chiude il nostro capannone
+ar_motivo_economico: Il mio posto adesso lo fanno in Albania e io sono fuori
+vy_offerta_assicurazione: Per la gamba rotta mi offrono mille euro | Il liquidatore vuole chiudere con due soldi
+vr_lesioni: Mi hanno rotto il naso per un posto macchina
+ar_ganascia: Ho trovato i ceppi alla ruota della macchina | Mi hanno bloccato la ruota con le ganasce davanti al negozio
+ar_dispositivi_protezione: Al magazzino lavoro con le mie scarpe da ginnastica | Il capo dice che gli scarponi me li devo comprare io | In cantiere non ci danno né casco né scarpe
+ar_espulsione: La questura mi ha detto che devo lasciare l'Italia | Mi hanno dato un foglio per andarmene in sette giorni | Ho paura che mi rimandino al mio Paese
+vw_caduta_scale: Sono andato a sbattere contro la porta a vetri del centro commerciale | La vetrata della banca non aveva nessun adesivo e mi sono rotto il naso | Ho dato una testata a una porta trasparente
+rc_errore_medico: Dopo la manipolazione dal fisioterapista ho due costole incrinate | Il dottore ha scritto una dose sbagliata di sciroppo per mio figlio | L'osteopata mi ha fatto male alla schiena
+va_spese_inquilino: I lavori straordinari del condominio li mette in conto a me che sono in affitto
+ar_sconfinamento_edificio: Il vicino ha appoggiato una scala di cemento sulla mia terra | La veranda dell'altro sta per metà nel mio giardino
+ar_riconciliazione: Abbiamo firmato davanti al giudice ma vogliamo riprovarci | Ci siamo separati a marzo e adesso viviamo di nuovo insieme
+vb_revoca_donazione: Posso riprendermi l'appartamento donato se ne ho bisogno?
+ar_casa_vedova: Papà è morto e la sua seconda moglie resta in casa | La vedova di mio padre dice che la casa è sua
+ar_genitore_vuole_sposarsi: Mio padre a ottant'anni vuole sposare la badante | Papà ha una compagna giovane e parla di matrimonio
+modifica_condizioni: Vorrei che i figli tornassero a vivere con me
+ar_figlio_portato_via: Come faccio a riavere mio figlio che sta in casa famiglia? | Vorrei riportare a casa il bambino dalla comunità
+ar_stalking_condominio: Quello di fronte mi osserva con il cannocchiale tutto il giorno | Il vicino mi guarda dalla finestra e prende appunti
+ar_molestie_telefono: Uno sconosciuto mi ha spedito una foto delle sue parti intime | Ricevo immagini sporche da un numero che non conosco
+ar_scarso_rendimento: Mi mandano via perché produco poco | Dicono che sono lento e per questo mi licenziano
+ve_testamento_pubblico: Si può fare testamento da soli a casa?
+ar_testimone_in_altra_citta: Devo testimoniare a Palermo ma vivo a Trento | Abito a ottocento chilometri dal tribunale che mi ha chiamato
+ar_idea_rubata: Una collega ha presentato il mio progetto come se fosse suo
+ar_scippo: In metropolitana mi hanno sfilato il cellulare dalla tasca | Mi sono addormentato in treno e il telefono non c'era più
+ar_committente_infortunio_casa: Il signore che mi puliva le grondaie si è rotto un braccio
+ar_avvocato_non_risponde: L'avvocato continua a chiedermi acconti e non mi dice niente
+wb_costo_avvocato: La parcella è il doppio di quello che mi aveva detto
+vy_lavoro_chiamata: Mi chiamano solo quando c'è bisogno e non so mai se lavoro | Vado al ristorante solo se mi telefonano
+ar_cantiere_orari: Ogni mattina alle sei e mezza partono i martelli pneumatici | Gli operai cominciano a battere prima delle sette
+vs_pensione_sbagliata: Mancano cinque anni di contributi nel conto della mia pensione | Secondo il patronato l'INPS ha sbagliato i conti
+ar_pagato_due_volte: Ho pagato il verbale in posta e mia moglie l'ha pagato online
+vc_convocazione: Ho saputo dell'assemblea quando era già finita | L'avviso della riunione di condominio non è mai arrivato
+ar_medico_famiglia: Il dottore di base mi ha cancellato dai suoi assistiti
+vq_malattia_professionale: Trent'anni di turni di notte mi hanno rovinato il cuore
+ar_progetto_sbagliato: Il tecnico ha preso male le misure del mio terreno | Il geometra ha disegnato un confine che non è quello
+vs_prestito_mai_chiesto: Una finanziaria vuole soldi per un acquisto che non ho mai fatto
+ar_ditta_individuale_debiti: Se chiudo la mia ditta i debiti con i fornitori restano?
+fam_violenza_in_casa: Mia moglie urla ai bambini e a volte li picchia
+ar_bambini_rumorosi: La vicina del piano di sotto protesta per le mie scarpe | Dicono che cammino troppo forte in casa e vogliono portarmi in tribunale
+prop_rumori_vicino: Il signore di sotto batte sul soffitto e mi accusa di fare rumore | Quella di sopra porta gli zoccoli dalla mattina alla sera
+ar_valigia_o_ferito_viaggio: Scendendo dal taxi mi sono fatta male alla caviglia per colpa dell'autista | Sul pulmino mi hanno schiacciato le dita con la porta
+ar_categoria_protetta: Sono sordomuto e in azienda nessuno mi aiuta a capire le riunioni | Ho chiesto un aiuto per lavorare nonostante la mia disabilità e il capo non risponde | Sono ipovedente e non mi danno lo schermo adatto
+ar_mobili_casa: Ci lasciamo: il divano e la cucina a chi restano? | Mia moglie si tiene tutto l'arredamento che ho pagato io
+ar_debiti_azienda_ceduta: Ho passato il bar a mia figlia e i creditori scrivono ancora a me | Ho ceduto il negozio e i conti vecchi li chiedono a me | Ho dato l'officina a mio nipote ma le fatture non pagate arrivano a me
+ar_notaio_errore: Ho comprato e solo dopo si è scoperto un sequestro che il notaio non ha visto
+ese_sentenza_vinta: Ho vinto e l'altro non si muove | La sentenza dice che devono pagarmi ma non succede niente
+ar_non_rispetta_sentenza: Il giudice gli ha ordinato di togliere la siepe e lui non la tocca
+cond_bnb: Posso dare le stanze di casa ai turisti se il condominio non vuole?
+ar_truffa_investimenti: Il consulente a cui papà aveva affidato i risparmi non risponde più | Un signore gestiva i soldi di mezza parrocchia e se n'è andato con tutto | Il promotore ha preso i nostri risparmi e l'ufficio adesso è vuoto
+ar_cibo_adulterato: Al banco frigo hanno ricotta con la data passata da una settimana | Ho comprato del latte già oltre la scadenza | Il negozio cambia le etichette alla carne vecchia
+ar_svantaggio_eta: Al concorso c'era un limite di trentacinque anni e io ne ho quaranta

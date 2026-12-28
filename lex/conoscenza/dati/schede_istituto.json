@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "pipeline": "schede-istituto/1",
- "aggiornato_il": "2026-12-27T13:14:45+01:00",
+ "aggiornato_il": "2026-12-28T18:38:15+01:00",
  "schede": {
   "ist-abbreviato": {
    "id": "ist-abbreviato",
@@ -198887,14 +198887,14 @@
          "citazione": "art. 270 d.lgs. 14/2019 (CCII)",
          "rubrica": "Apertura della liquidazione controllata",
          "comma": "",
-         "ancora": "Il contraente puo' mettere in mora il liquidatore, facendogli assegnare dal giudice delegato un termine non superiore a sessanta giorni, decorso il quale il contratto si intende sciolto",
+         "ancora": "Il contraente può mettere in mora il liquidatore, facendogli assegnare dal giudice delegato un termine non superiore a sessanta giorni, decorso il quale il contratto si intende sciolto",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art270",
          "aggiornamento": "21/11/2026",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "3c66ba9f886e8287"
+         "versione": "d6fefa0f1b28e4f8"
         }
        ],
        "verifica": "ancora letterale trovata nel testo vigente",
@@ -199050,7 +199050,7 @@
        "etichetta": "Termine nel testo della norma"
       },
       {
-       "testo": "Con la sentenza il tribunale: a) nomina il giudice delegato; c) ordina al debitore il deposito entro sette giorni dei bilanci e delle scritture contabili e fiscali obbligatorie, nonché dell'elenco dei creditori; d) assegna ai terzi che vantano diritti sui beni del debitore e ai creditori risultanti dall'elenco depositato un termine non superiore a novanta giorni entro il quale, a pena di inammissibilità, devono trasmettere al liquidatore, a mezzo posta elettronica certificata, la domanda di restituzione, di rivendicazione o di ammissione al passivo, predisposta ai sensi dell'articolo 201; si applica l'articolo 10, comma 3; e) ordina la consegna o il rilascio dei beni facenti parte del patrimonio di liquidazione, salvo che non ritenga, in presenza di gravi e specifiche ragioni, di autorizzare il debitore o il terzo a utilizzare alcuni di essi.",
+       "testo": "In questo ultimo caso la scelta è effettuata di regola tra i gestori aventi il domicilio nel distretto di corte d'appello cui appartiene il tribunale competente e l'eventuale deroga deve essere espressamente motivata e comunicata al presidente del tribunale c) ordina al debitore il deposito entro sette giorni dei bilanci e delle scritture contabili e fiscali obbligatorie, nonché dell'elenco dei creditori; d) assegna ai terzi che vantano diritti sui beni del debitore e ai creditori risultanti dall'elenco depositato un termine non superiore a novanta giorni entro il quale, a pena di inammissibilità, devono trasmettere al liquidatore, a mezzo posta elettronica certificata, la domanda di restituzione, di rivendicazione o di ammissione al passivo, predisposta ai sensi dell'articolo 201; si applica l'articolo 10, comma 3; e) ordina la consegna o il rilascio dei beni facenti parte del patrimonio di liquidazione, salvo che non ritenga, in presenza di gravi e specifiche ragioni, di autorizzare il debitore o il terzo a utilizzare alcuni di essi.",
        "fonti": [
         {
          "tipo": "norma",
@@ -199058,14 +199058,14 @@
          "citazione": "art. 270 d.lgs. 14/2019 (CCII)",
          "rubrica": "Apertura della liquidazione controllata",
          "comma": "",
-         "ancora": "giorni entro il quale, a pena di inammissibilita', devono trasmettere al liquidatore, a mezzo posta elettronica certificata, la domanda di restituzione, di rivendicazione o di ammissione al passivo, predisposta ai sensi dell'articolo 201; si applica l'articolo 10, comma 3; e) ordina la consegna o il rilascio dei beni facenti parte del patrimonio di liquidazione, salvo che non ritenga, in presenza ",
+         "ancora": "In questo ultimo caso la scelta è effettuata di regola tra i gestori aventi il domicilio nel distretto di corte d'appello cui appartiene il tribunale competente e l'eventuale deroga deve essere espressamente motivata e comunicata al presidente del tribunale c) ordina al debitore il deposito entro sette giorni dei bilanci e delle scritture contabili e fiscali obbligatorie, nonché dell'elenco dei cr",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art270",
          "aggiornamento": "21/11/2026",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "3c66ba9f886e8287"
+         "versione": "d6fefa0f1b28e4f8"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -199081,14 +199081,14 @@
          "citazione": "art. 270 d.lgs. 14/2019 (CCII)",
          "rubrica": "Apertura della liquidazione controllata",
          "comma": "",
-         "ancora": "Se un contratto e' ancora ineseguito o non compiutamente eseguito nelle prestazioni principali da entrambe le parti al momento in cui e' aperta la procedura di liquidazione controllata, l'esecuzione del contratto rimane sospesa fino a quando il liquidatore, sentito il debitore, dichiara di subentrare nel contratto in luogo del predetto debitore, assumendo, a decorrere dalla data del subentro, tutt",
+         "ancora": "Se un contratto è ancora ineseguito o non compiutamente eseguito nelle prestazioni principali da entrambe le parti al momento in cui è aperta la procedura di liquidazione controllata, l'esecuzione del contratto rimane sospesa fino a quando il liquidatore, sentito il debitore, dichiara di subentrare nel contratto in luogo del predetto debitore, assumendo, a decorrere dalla data del subentro, tutti ",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art270",
          "aggiornamento": "21/11/2026",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "3c66ba9f886e8287"
+         "versione": "d6fefa0f1b28e4f8"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -199162,7 +199162,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "3c66ba9f886e8287"
+         "versione": "d6fefa0f1b28e4f8"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -199305,7 +199305,30 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "3c66ba9f886e8287"
+         "versione": "d6fefa0f1b28e4f8"
+        }
+       ],
+       "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
+       "provenienza": "frase di art. 270 d.lgs. 14/2019 (CCII) (norma di riferimento dell'istituto)",
+       "etichetta": "Giudice e forma nel testo della norma"
+      },
+      {
+       "testo": "Con la sentenza il tribunale: a) nomina il giudice delegato; b) nomina il liquidatore, confermando, in caso di domanda presentata dal debitore, l'OCC di cui all'articolo 269 o scegliendolo nel registro degli organismi di composizione della crisi da sovraindebitamento.",
+       "fonti": [
+        {
+         "tipo": "norma",
+         "chiave": "ccii:270",
+         "citazione": "art. 270 d.lgs. 14/2019 (CCII)",
+         "rubrica": "Apertura della liquidazione controllata",
+         "comma": "",
+         "ancora": "Con la sentenza il tribunale: a) nomina il giudice delegato; b) nomina il liquidatore, confermando, in caso di domanda presentata dal debitore, l'OCC di cui all'articolo 269 o scegliendolo nel registro degli organismi di composizione della crisi da sovraindebitamento",
+         "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art270",
+         "aggiornamento": "21/11/2026",
+         "origine": "istantanea dell'archivio",
+         "vigente": true,
+         "stato": "vigente",
+         "nota_abrogazione": "",
+         "versione": "d6fefa0f1b28e4f8"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -199426,7 +199449,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "3c66ba9f886e8287",
+     "versione": "d6fefa0f1b28e4f8",
      "stato_biblioteca": "vigente"
     },
     {
@@ -199587,7 +199610,7 @@
    "dipendenze": {
     "norma:ccii:268": "5749dfedba26a261",
     "norma:ccii:269": "d8617cd829d1091b",
-    "norma:ccii:270": "3c66ba9f886e8287",
+    "norma:ccii:270": "d6fefa0f1b28e4f8",
     "norma:ccii:271": "8548a3d2a71eeb36",
     "norma:ccii:272": "76edaed3fcb32514",
     "norma:ccii:273": "5f2ee889c412e0ff",
@@ -199597,10 +199620,11 @@
     "norma:ccii:276": "46a394c5b897fb12",
     "norma:ccii:277": "60cd13fd122a630c"
    },
-   "impronta": "d780bbf55ee52b551329c3e7cb609055ecf5f5ebb45c9ab89a83ca8438513583",
-   "revisione": 7,
-   "generata_il": "2026-11-26T05:54:31+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "01571422a3f228bec839a72d85e7ea2890a224c39773f00f5defba97196be418",
+   "revisione": 8,
+   "generata_il": "2026-12-28T18:37:49+01:00",
+   "ultimo_controllo": "2026-12-28T18:37:49+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -199643,9 +199667,14 @@
      "data": "2026-11-26T05:54:31+01:00",
      "impronta": "d780bbf55ee52b55",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 8,
+     "data": "2026-12-28T18:37:49+01:00",
+     "impronta": "01571422a3f228be",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-ccii-misure-cautelari-e-protettive": {
    "id": "ist-ccii-misure-cautelari-e-protettive",
@@ -207641,7 +207670,7 @@
      "stato": "compilata",
      "voci": [
       {
-       "testo": "L'Istituto nazionale della previdenza sociale, l'Istituto nazionale per l'assicurazione contro gli infortuni sul lavoro, l'Agenzia delle entrate e l'Agenzia delle entrate-Riscossione segnalano all'imprenditore e, ove esistente, all'organo di controllo, nella persona del presidente del collegio sindacale in caso di organo collegiale, a mezzo di posta elettronica certificata o, in mancanza, mediante raccomandata con avviso di ricevimento inviata all'indirizzo risultante dall'anagrafe tributaria: a) per l'Istituto nazionale della previdenza sociale, il ritardo di oltre novanta giorni nel versamento di contributi previdenziali di ammontare superiore: 1) per le imprese con lavoratori subordinati e parasubordinati, al 30 per cento di quelli dovuti nell'anno precedente e all'importo di euro 15.000; 2) per le imprese senza lavoratori subordinati e parasubordinati, all'importo di euro 5.000; b) per l'Istituto nazionale per l'assicurazione contro gli infortuni sul lavoro, l'esistenza di un debito per premi assicurativi scaduto da oltre novanta giorni e non versato superiore all'importo di euro 5.000; d) per l'Agenzia delle entrate-Riscossione, l'esistenza di crediti affidati per la riscossione, autodichiarati o definitivamente accertati e scaduti da oltre novanta giorni, superiori, per le imprese individuali, all'importo di euro 100.000, per le società di persone, all'importo di euro 200.000 e, per le altre società, all'importo di euro 500.000.",
+       "testo": "L'Istituto nazionale della previdenza sociale, l'Istituto nazionale per l'assicurazione contro gli infortuni sul lavoro, l'Agenzia delle entrate e l'Agenzia delle entrate-Riscossione segnalano all'imprenditore e, ove esistente, all'organo di controllo, nella persona del presidente del collegio sindacale in caso di organo collegiale, a mezzo di posta elettronica certificata o, in mancanza, mediante raccomandata con avviso di ricevimento inviata all'indirizzo risultante dall'anagrafe tributaria: a) per l'Istituto nazionale della previdenza sociale, il ritardo di oltre novanta giorni nel versamento di contributi previdenziali di ammontare superiore: 1) per le imprese con lavoratori subordinati e parasubordinati, al 30 per cento di quelli dovuti nell'anno precedente e all'importo di euro 15.000; 2) per le imprese senza lavoratori subordinati e parasubordinati, all'importo di euro 5.000; b) per l'Istituto nazionale per l'assicurazione contro gli infortuni sul lavoro, l'esistenza di un debito per premi assicurativi scaduto da oltre novanta giorni e non versato superiore all'importo di euro 5.000; …",
        "fonti": [
         {
          "tipo": "norma",
@@ -207656,7 +207685,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "3ab71d78d0282db6"
+         "versione": "9794146aa5193899"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -207679,7 +207708,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "3ab71d78d0282db6"
+         "versione": "9794146aa5193899"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -207812,7 +207841,7 @@
        "etichetta": "Termine nel testo della norma"
       },
       {
-       "testo": "Le segnalazioni di cui al comma 1 sono inviate: a) dall'Agenzia delle entrate, contestualmente alla comunicazione di irregolarità di cui all'articolo 54-bis del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e, comunque, non oltre centocinquanta giorni dal termine di presentazione delle comunicazioni di cui all'articolo 21-bis del decreto-legge n. 78 del 2010 ; b) dall'Istituto nazionale della previdenza sociale, dall'Istituto nazionale per l'assicurazione contro gli infortuni sul lavoro e dall'Agenzia delle entrate-Riscossione, entro sessanta giorni decorrenti dal verificarsi delle condizioni o dal superamento degli importi indicati nel medesimo comma 1.",
+       "testo": "Le segnalazioni di cui al comma 1 sono inviate: a) dall'Agenzia delle entrate, contestualmente alla comunicazione di irregolarità di cui all'articolo 54-bis del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e, comunque, non oltre centocinquanta giorni dal termine di presentazione delle comunicazioni di cui all'articolo 21-bis del decreto-legge n. 78 del 2010; b) dall'Istituto nazionale della previdenza sociale, dall'Istituto nazionale per l'assicurazione contro gli infortuni sul lavoro e dall'Agenzia delle entrate-Riscossione, entro sessanta giorni decorrenti dal verificarsi delle condizioni o dal superamento degli importi indicati nel medesimo comma 1.",
        "fonti": [
         {
          "tipo": "norma",
@@ -207820,14 +207849,14 @@
          "citazione": "art. 25-novies d.lgs. 14/2019 (CCII)",
          "rubrica": "Segnalazioni dei creditori pubblici qualificati",
          "comma": "",
-         "ancora": "a) dall'Agenzia delle entrate, contestualmente alla comunicazione di irregolarita' di cui all'articolo 54-bis del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e, comunque, non oltre centocinquanta giorni dal termine di presentazione delle comunicazioni di cui all'articolo 21-bis del decreto-legge n. 78 del 2010",
+         "ancora": "Le segnalazioni di cui al comma 1 sono inviate: a) dall'Agenzia delle entrate, contestualmente alla comunicazione di irregolarità di cui all'articolo 54-bis del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e, comunque, non oltre centocinquanta giorni dal termine di presentazione delle comunicazioni di cui all'articolo 21-bis del decreto-legge n. 78 del 2010; b) dall'Istituto na",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art25novies",
          "aggiornamento": "21/11/2026",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "3ab71d78d0282db6"
+         "versione": "9794146aa5193899"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -207835,7 +207864,7 @@
        "etichetta": "Termine nel testo della norma"
       },
       {
-       "testo": "Le disposizioni del presente articolo si applicano: a) con riferimento all'Istituto nazionale della previdenza sociale e all'Istituto nazionale per l'assicurazione contro gli infortuni sul lavoro, in relazione ai debiti accertati a decorrere dal 1° gennaio 2022, per il primo, e ai debiti accertati a decorrere dall'entrata in vigore del presente decreto per il secondo; c) con riferimento all'Agenzia delle entrate-Riscossione, in relazione ai carichi affidati all'agente della riscossione a decorrere dal 1° luglio 2022.",
+       "testo": "Le disposizioni del presente articolo si applicano: a) con riferimento all'Istituto nazionale della previdenza sociale e all'Istituto nazionale per l'assicurazione contro gli infortuni sul lavoro, in relazione ai debiti accertati a decorrere dal 1° gennaio 2022, per il primo, e ai debiti accertati a decorrere dall'entrata in vigore del presente decreto per il secondo; b) con riferimento all'Agenzia delle entrate, in relazione ai debiti risultanti dalle comunicazioni di cui all'articolo 21-bis del decreto-legge n. 78 del 2010 a decorrere da quelle relative al secondo trimestre 2022 c) con riferimento all'Agenzia delle entrate-Riscossione, in relazione ai carichi affidati all'agente della riscossione a decorrere dal 1° luglio 2022.",
        "fonti": [
         {
          "tipo": "norma",
@@ -207843,14 +207872,14 @@
          "citazione": "art. 25-novies d.lgs. 14/2019 (CCII)",
          "rubrica": "Segnalazioni dei creditori pubblici qualificati",
          "comma": "",
-         "ancora": "Le disposizioni del presente articolo si applicano: a) con riferimento all'Istituto nazionale della previdenza sociale e all'Istituto nazionale per l'assicurazione contro gli infortuni sul lavoro, in relazione ai debiti accertati a decorrere dal 1° gennaio 2022, per il primo, e ai debiti accertati a decorrere dall'entrata in vigore del presente decreto per il secondo; c) con riferimento all'Agenzi",
+         "ancora": "Le disposizioni del presente articolo si applicano: a) con riferimento all'Istituto nazionale della previdenza sociale e all'Istituto nazionale per l'assicurazione contro gli infortuni sul lavoro, in relazione ai debiti accertati a decorrere dal 1° gennaio 2022, per il primo, e ai debiti accertati a decorrere dall'entrata in vigore del presente decreto per il secondo; b) con riferimento all'Agenzi",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art25novies",
          "aggiornamento": "21/11/2026",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "3ab71d78d0282db6"
+         "versione": "9794146aa5193899"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -207990,7 +208019,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "3ab71d78d0282db6",
+     "versione": "9794146aa5193899",
      "stato_biblioteca": "vigente"
     },
     {
@@ -208078,14 +208107,15 @@
    "errori_segnalati": [],
    "dipendenze": {
     "norma:ccii:25octies": "7413f1a4c4c9fc81",
-    "norma:ccii:25novies": "3ab71d78d0282db6",
+    "norma:ccii:25novies": "9794146aa5193899",
     "norma:ccii:25decies": "7fe35eed3b59a15e",
     "norma:ccii:25undecies": "e4f112dc66bb8dd8"
    },
-   "impronta": "34049dbdf2aa14a08f9e23ef4e4eaffb6ab3ebc5cb02f7b827e1048698531786",
-   "revisione": 6,
-   "generata_il": "2026-11-28T18:25:14+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "d5caf9f7f8a3cf85358200bf624a170f2b1911f8652d08dc5e6587befc95e538",
+   "revisione": 7,
+   "generata_il": "2026-12-28T18:38:04+01:00",
+   "ultimo_controllo": "2026-12-28T18:38:04+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -208122,9 +208152,14 @@
      "data": "2026-11-28T18:25:14+01:00",
      "impronta": "34049dbdf2aa14a0",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 7,
+     "data": "2026-12-28T18:38:04+01:00",
+     "impronta": "d5caf9f7f8a3cf85",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-ccii-strumenti-di-regolazione-della-crisi-e-dell-insolvenza-delle-soci": {
    "id": "ist-ccii-strumenti-di-regolazione-della-crisi-e-dell-insolvenza-delle-soci",
@@ -361692,14 +361727,14 @@
          "citazione": "art. 381 c.p.p.",
          "rubrica": "Arresto facoltativo in flagranza",
          "comma": "",
-         "ancora": "Gli ufficiali e gli agenti di polizia giudiziaria hanno facolta' di arrestare chiunque e' colto in flagranza di un delitto non colposo, consumato o tentato, per il quale la legge stabilisce la pena della reclusione superiore nel massimo a tre anni ovvero di un delitto colposo per il quale la legge stabilisce la pena della reclusione non inferiore nel massimo a cinque anni",
+         "ancora": "Gli ufficiali e gli agenti di polizia giudiziaria hanno facoltà di arrestare chiunque è colto in flagranza di un delitto non colposo, consumato o tentato, per il quale la legge stabilisce la pena della reclusione superiore nel massimo a tre anni ovvero di un delitto colposo per il quale la legge stabilisce la pena della reclusione non inferiore nel massimo a cinque anni",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art381",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "6e6dcf40a90f9373"
+         "versione": "bdf2d45eab80f985"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -361866,7 +361901,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "6e6dcf40a90f9373",
+     "versione": "bdf2d45eab80f985",
      "stato_biblioteca": "vigente"
     },
     {
@@ -362096,7 +362131,7 @@
    "dipendenze": {
     "norma:cpp:379": "876f1b19d83b8361",
     "norma:cpp:380": "9b85f0bacdddb421",
-    "norma:cpp:381": "6e6dcf40a90f9373",
+    "norma:cpp:381": "bdf2d45eab80f985",
     "norma:cpp:382": "6f9ee58e2cd6acfd",
     "norma:cpp:382bis": "fa0cfe16204840c6",
     "norma:cpp:383": "7e6caa60e98732e2",
@@ -362111,10 +362146,11 @@
     "norma:cpp:390": "51baa485e36b499b",
     "norma:cpp:391": "07644315aa8c6e18"
    },
-   "impronta": "b33e4dc40ce4293af1636e21d8f526875e3f4c82aee39c4e7b043b5c0889ae40",
-   "revisione": 9,
-   "generata_il": "2026-11-28T18:25:14+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "54c7074dfa6209e2cbba32b99f67982b57f37816927ece7781845d636b4cdd35",
+   "revisione": 10,
+   "generata_il": "2026-12-28T18:38:05+01:00",
+   "ultimo_controllo": "2026-12-28T18:38:05+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -362169,9 +362205,14 @@
      "data": "2026-11-28T18:25:14+01:00",
      "impronta": "b33e4dc40ce4293a",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 10,
+     "data": "2026-12-28T18:38:05+01:00",
+     "impronta": "54c7074dfa6209e2",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-cpp-atti-disposizioni-generali": {
    "id": "ist-cpp-atti-disposizioni-generali",
@@ -400059,7 +400100,7 @@
        "etichetta": "Giudice e forma nel testo della norma"
       },
       {
-       "testo": "Oltre che nei casi particolarmente previsti dalla legge, la corte pronuncia sentenza di annullamento senza rinvio: a) se il fatto non è previsto dalla legge come reato, se il reato è estinto o se l'azione penale non doveva essere iniziata o proseguita; b) se il reato non appartiene alla giurisdizione del giudice ordinario; c) se il provvedimento impugnato contiene disposizioni che eccedono i poteri della giurisdizione, limitatamente alle medesime; d) se la decisione impugnata consiste in un provvedimento non consentito dalla legge; e) se la sentenza è nulla a norma e nei limiti dell'articolo 522 in relazione a un reato concorrente; f) se la sentenza è nulla a norma e nei limiti dell'articolo 522 in relazione a un fatto nuovo; g) se la condanna è stata pronunciata per errore di persona; h) se vi è contraddizione fra la sentenza o l'ordinanza impugnata e un'altra anteriore concernente la stessa persona e il medesimo oggetto, pronunciata dallo stesso o da un altro giudice penale; i) se la sentenza impugnata ha deciso in secondo grado su materia per la quale non è ammesso l'appello.",
+       "testo": "Oltre che nei casi particolarmente previsti dalla legge, la corte pronuncia sentenza di annullamento senza rinvio: a) se il fatto non è previsto dalla legge come reato, se il reato è estinto o se l'azione penale non doveva essere iniziata o proseguita; b) se il reato non appartiene alla giurisdizione del giudice ordinario; c) se il provvedimento impugnato contiene disposizioni che eccedono i poteri della giurisdizione, limitatamente alle medesime; d) se la decisione impugnata consiste in un provvedimento non consentito dalla legge; e) se la sentenza è nulla a norma e nei limiti dell'articolo 522 in relazione a un reato concorrente; f) se la sentenza è nulla a norma e nei limiti dell'articolo 522 in relazione a un fatto nuovo; g) se la condanna è stata pronunciata per errore di persona; h) se vi è contraddizione fra la sentenza o l'ordinanza impugnata e un'altra anteriore concernente la stessa persona e il medesimo oggetto, pronunciata dallo stesso o da un altro giudice penale; i) se la sentenza impugnata ha deciso in secondo grado su materia per la quale non è ammesso l'appello; l) se la corte ritiene di poter decidere, non essendo necessari ulteriori accertamenti di fatto, o di rideterminare la pena sulla base delle statuizioni del giudice di merito o di adottare i provvedimenti necessari, e in ogni altro caso in cui ritiene superfluo il rinvio.",
        "fonti": [
         {
          "tipo": "norma",
@@ -400067,14 +400108,14 @@
          "citazione": "art. 620 c.p.p.",
          "rubrica": "Annullamento senza rinvio",
          "comma": "",
-         "ancora": "Oltre che nei casi particolarmente previsti dalla legge, la corte pronuncia sentenza di annullamento senza rinvio: a) se il fatto non e' previsto dalla legge come reato, se il reato e' estinto o se l'azione penale non doveva essere iniziata o proseguita; b) se il reato non appartiene alla giurisdizione del giudice ordinario; c) se il provvedimento impugnato contiene disposizioni che eccedono i pot",
+         "ancora": "Oltre che nei casi particolarmente previsti dalla legge, la corte pronuncia sentenza di annullamento senza rinvio: a) se il fatto non è previsto dalla legge come reato, se il reato è estinto o se l'azione penale non doveva essere iniziata o proseguita; b) se il reato non appartiene alla giurisdizione del giudice ordinario; c) se il provvedimento impugnato contiene disposizioni che eccedono i poter",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art620",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "22bb5eff2e07e76e"
+         "versione": "c003b4cb271d5911"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -400232,7 +400273,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "22bb5eff2e07e76e",
+     "versione": "c003b4cb271d5911",
      "stato_biblioteca": "vigente"
     },
     {
@@ -400424,7 +400465,7 @@
     "norma:cpp:617": "2cb7c79929fdbc9f",
     "norma:cpp:618": "0efa15bde772ccf4",
     "norma:cpp:619": "707db9845df8b8ab",
-    "norma:cpp:620": "22bb5eff2e07e76e",
+    "norma:cpp:620": "c003b4cb271d5911",
     "norma:cpp:621": "bb59e43a6abdb753",
     "norma:cpp:622": "3360959ca25414af",
     "norma:cpp:623": "3cdee27fa676696c",
@@ -400436,10 +400477,11 @@
     "norma:cpp:627": "0fd13bdafcae49ad",
     "norma:cpp:628": "aa6d750852bf6023"
    },
-   "impronta": "dfc97c2604662073f90e5c1b4126d027a12d3e19b45623f9962ade8926239708",
-   "revisione": 12,
-   "generata_il": "2026-11-28T18:25:14+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "79b74e45b2de53a58aec7943d6d9b9b38af42852397a99f58c383cf08b276627",
+   "revisione": 13,
+   "generata_il": "2026-12-28T18:38:07+01:00",
+   "ultimo_controllo": "2026-12-28T18:38:07+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -400512,9 +400554,14 @@
      "data": "2026-11-28T18:25:14+01:00",
      "impronta": "dfc97c2604662073",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 13,
+     "data": "2026-12-28T18:38:07+01:00",
+     "impronta": "79b74e45b2de53a5",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-cpp-sequestri": {
    "id": "ist-cpp-sequestri",
@@ -404902,7 +404949,7 @@
        "etichetta": "Testo della norma, non sintesi dei presupposti"
       },
       {
-       "testo": "La richiesta di rinvio a giudizio contiene: a) le generalità dell'imputato o le altre indicazioni personali che valgono a identificarlo nonché le generalità della persona offesa dal reato qualora ne sia possibile l'identificazione; c) l'indicazione delle fonti di prova acquisite; d) la domanda al giudice di emissione del decreto che dispone il giudizio; e) la data e la sottoscrizione.",
+       "testo": "La richiesta di rinvio a giudizio contiene: a) le generalità dell'imputato o le altre indicazioni personali che valgono a identificarlo nonché le generalità della persona offesa dal reato qualora ne sia possibile l'identificazione; b) l'enunciazione, in forma chiara e precisa, del fatto, delle circostanze aggravanti e di quelle che possono comportare l'applicazione di misure di sicurezza, con l'indicazione dei relativi articoli di legge c) l'indicazione delle fonti di prova acquisite; d) la domanda al giudice di emissione del decreto che dispone il giudizio; e) la data e la sottoscrizione.",
        "fonti": [
         {
          "tipo": "norma",
@@ -404910,14 +404957,14 @@
          "citazione": "art. 417 c.p.p.",
          "rubrica": "Requisiti formali della richiesta di rinvio a giudizio",
          "comma": "",
-         "ancora": "La richiesta di rinvio a giudizio contiene: a) le generalita' dell'imputato o le altre indicazioni personali che valgono a identificarlo nonche' le generalita' della persona offesa dal reato qualora ne sia possibile l'identificazione; c) l'indicazione delle fonti di prova acquisite; d) la domanda al giudice di emissione del decreto che dispone il giudizio; e) la data e la sottoscrizione",
+         "ancora": "La richiesta di rinvio a giudizio contiene: a) le generalità dell'imputato o le altre indicazioni personali che valgono a identificarlo nonché le generalità della persona offesa dal reato qualora ne sia possibile l'identificazione; b) l'enunciazione, in forma chiara e precisa, del fatto, delle circostanze aggravanti e di quelle che possono comportare l'applicazione di misure di sicurezza, con l'in",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art417",
          "aggiornamento": "",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "c3a963e40634f12f"
+         "versione": "6478ad86928e785a"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -405591,7 +405638,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "c3a963e40634f12f",
+     "versione": "6478ad86928e785a",
      "stato_biblioteca": "vigente"
     },
     {
@@ -405959,7 +406006,7 @@
    "errori_segnalati": [],
    "dipendenze": {
     "norma:cpp:416": "e7cd106bed3ea1f3",
-    "norma:cpp:417": "c3a963e40634f12f",
+    "norma:cpp:417": "6478ad86928e785a",
     "norma:cpp:418": "59fb030dbc18ca39",
     "norma:cpp:419": "6f15d63680c13186",
     "norma:cpp:420": "8774ff6259b9c377",
@@ -405984,10 +406031,11 @@
     "norma:cpp:432": "efc705311fd68059",
     "norma:cpp:433": "87690ec665f77ba3"
    },
-   "impronta": "7997c16b1cd53f355cbcf36b02ab0ca1038033bd8f5ca0aa8fc0a3c004646d10",
-   "revisione": 9,
-   "generata_il": "2026-11-28T18:25:14+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "951cd66b4a2fdec178c73b9ef95c479ce8c91ddf976ae3ec3c571d7b0e3fef35",
+   "revisione": 10,
+   "generata_il": "2026-12-28T18:38:08+01:00",
+   "ultimo_controllo": "2026-12-28T18:38:08+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -406042,9 +406090,14 @@
      "data": "2026-11-28T18:25:14+01:00",
      "impronta": "7997c16b1cd53f35",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 10,
+     "data": "2026-12-28T18:38:08+01:00",
+     "impronta": "951cd66b4a2fdec1",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-data-breach": {
    "id": "ist-data-breach",
@@ -431800,7 +431853,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "8c89ad27a244b9b9",
+     "versione": "ee0eea6cf138ff0c",
      "stato_biblioteca": "vigente"
     },
     {
@@ -431880,14 +431933,15 @@
     "norma:dlgs206:141quinquies": "b39f6a63a95c07f9",
     "norma:dlgs206:141sexies": "e39dd2d4f90d7696",
     "norma:dlgs206:141septies": "dc402160d9c2309f",
-    "norma:dlgs206:141octies": "8c89ad27a244b9b9",
+    "norma:dlgs206:141octies": "ee0eea6cf138ff0c",
     "norma:dlgs206:141novies": "519159fe97064617",
     "norma:dlgs206:141decies": "6589dfe9e73ba10f"
    },
-   "impronta": "5c5af688f3f9a75ca13eebf4e33b63c0e4c02efd16e020ee0dc0e638a81e92ac",
-   "revisione": 5,
-   "generata_il": "2026-11-28T18:25:14+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "d5895fd8b2c97cf4541d3f613c1ce5d9aad8b72fcc7de9be64e10c5de1b83947",
+   "revisione": 6,
+   "generata_il": "2026-12-28T18:38:10+01:00",
+   "ultimo_controllo": "2026-12-28T18:38:10+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -431918,9 +431972,14 @@
      "data": "2026-11-28T18:25:14+01:00",
      "impronta": "5c5af688f3f9a75c",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 6,
+     "data": "2026-12-28T18:38:10+01:00",
+     "impronta": "d5895fd8b2c97cf4",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-dlgs206-sicurezza-dei-prodotti": {
    "id": "ist-dlgs206-sicurezza-dei-prodotti",
@@ -435966,7 +436025,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "1f72b8a904b5ff49"
+         "versione": "f63e6a2e08df0dc6"
         }
        ],
        "verifica": "dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione)",
@@ -436154,7 +436213,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "1f72b8a904b5ff49"
+         "versione": "f63e6a2e08df0dc6"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -436364,14 +436423,14 @@
          "citazione": "art. 116 d.lgs. 285/1992 (codice della strada)",
          "rubrica": "Patente e abilitazioni professionali per la guida di veicoli a motore",
          "comma": "",
-         "ancora": "Per le violazioni di cui al presente comma e' competente il tribunale in composizione monocratica",
+         "ancora": "Per le violazioni di cui al presente comma è competente il tribunale in composizione monocratica",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art116",
          "aggiornamento": "21/11/2026",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "1f72b8a904b5ff49"
+         "versione": "f63e6a2e08df0dc6"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -436519,7 +436578,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "1f72b8a904b5ff49",
+     "versione": "f63e6a2e08df0dc6",
      "stato_biblioteca": "vigente"
     },
     {
@@ -436957,7 +437016,7 @@
    "errori_segnalati": [],
    "dipendenze": {
     "norma:dlgs285:115": "8d8f6e77a2f695cc",
-    "norma:dlgs285:116": "1f72b8a904b5ff49",
+    "norma:dlgs285:116": "f63e6a2e08df0dc6",
     "norma:dlgs285:116bis": "27d74c68cd236658",
     "norma:dlgs285:117": "6439eaf3350f60e4",
     "norma:dlgs285:118": "f8f7862772973b41",
@@ -436986,10 +437045,11 @@
     "norma:dlgs285:138": "3bc33a611250fba4",
     "norma:dlgs285:139": "a95eae73b6d07424"
    },
-   "impronta": "2b0e2b3ef6ab07cc55175c29a6158bd1f26422766e67de5b59d4ca94240b433b",
-   "revisione": 12,
-   "generata_il": "2026-11-28T13:12:48+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "d2bb7030a35bc2a5246b5976c239552eb36541f5ce1d55e64883648870876df2",
+   "revisione": 13,
+   "generata_il": "2026-12-28T18:38:12+01:00",
+   "ultimo_controllo": "2026-12-28T18:38:12+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -437062,9 +437122,14 @@
      "data": "2026-11-28T13:12:48+01:00",
      "impronta": "2b0e2b3ef6ab07cc",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 13,
+     "data": "2026-12-28T18:38:12+01:00",
+     "impronta": "d2bb7030a35bc2a5",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-dlgs285-guida-sotto-l-influenza-dell-alcool": {
    "id": "ist-dlgs285-guida-sotto-l-influenza-dell-alcool",
@@ -497873,7 +497938,7 @@
      "stato": "compilata",
      "voci": [
       {
-       "testo": "I diritti di cui agli articoli da 15 a 22 del Regolamento non possono essere esercitati con richiesta al titolare del trattamento ovvero con reclamo ai sensi dell'articolo 77 del Regolamento qualora dall'esercizio di tali diritti possa derivare un pregiudizio effettivo e concreto: a) agli interessi tutelati in base alle disposizioni in materia di riciclaggio; b) agli interessi tutelati in base alle disposizioni in materia di sostegno alle vittime di richieste estorsive; c) all'attività di Commissioni parlamentari d'inchiesta istituite ai sensi dell' articolo 82 della Costituzione ; d) alle attività svolte da un soggetto pubblico, diverso dagli enti pubblici economici, in base ad espressa disposizione di legge, per esclusive finalità inerenti alla politica monetaria e valutaria, al sistema dei pagamenti, al controllo degli intermediari e dei mercati creditizi e finanziari, nonché alla tutela della loro stabilità; e) allo svolgimento delle investigazioni difensive o all'esercizio di un diritto in sede giudiziaria; f-bis) agli interessi tutelati in materia tributaria e allo svolgimento delle attività di prevenzione e contrasto all'evasione fiscale.",
+       "testo": "I diritti di cui agli articoli da 15 a 22 del Regolamento non possono essere esercitati con richiesta al titolare del trattamento ovvero con reclamo ai sensi dell'articolo 77 del Regolamento qualora dall'esercizio di tali diritti possa derivare un pregiudizio effettivo e concreto: a) agli interessi tutelati in base alle disposizioni in materia di riciclaggio; b) agli interessi tutelati in base alle disposizioni in materia di sostegno alle vittime di richieste estorsive; c) all'attività di Commissioni parlamentari d'inchiesta istituite ai sensi dell'articolo 82 della Costituzione; d) alle attività svolte da un soggetto pubblico, diverso dagli enti pubblici economici, in base ad espressa disposizione di legge, per esclusive finalità inerenti alla politica monetaria e valutaria, al sistema dei pagamenti, al controllo degli intermediari e dei mercati creditizi e finanziari, nonché alla tutela della loro stabilità; e) allo svolgimento delle investigazioni difensive o all'esercizio di un diritto in sede giudiziaria; …",
        "fonti": [
         {
          "tipo": "norma",
@@ -497888,7 +497953,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "22bdc05b6c772024"
+         "versione": "82a005d09bb6e433"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -498039,14 +498104,14 @@
          "citazione": "art. 2-undecies d.lgs. 196/2003",
          "rubrica": "Limitazioni ai diritti dell'interessato",
          "comma": "",
-         "ancora": "In tale ipotesi, il Garante informa l'interessato di aver eseguito tutte le verifiche necessarie o di aver svolto un riesame, nonche' del diritto dell'interessato di proporre ricorso giurisdizionale",
+         "ancora": "In tale ipotesi, il Garante informa l'interessato di aver eseguito tutte le verifiche necessarie o di aver svolto un riesame, nonché del diritto dell'interessato di proporre ricorso giurisdizionale",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art2undecies",
          "aggiornamento": "21/11/2026",
          "origine": "istantanea dell'archivio",
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "22bdc05b6c772024"
+         "versione": "82a005d09bb6e433"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -498088,7 +498153,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "22bdc05b6c772024",
+     "versione": "82a005d09bb6e433",
      "stato_biblioteca": "vigente"
     },
     {
@@ -498167,14 +498232,15 @@
    "stato_verifica": "lacune",
    "errori_segnalati": [],
    "dipendenze": {
-    "norma:privacy:2undecies": "22bdc05b6c772024",
+    "norma:privacy:2undecies": "82a005d09bb6e433",
     "norma:privacy:2duodecies": "20c58e2bd5d957c3",
     "norma:privacy:2terdecies": "822c7e3495d1e39c"
    },
-   "impronta": "7786661456ac53a7ddb4ec6f0ff59cb7971187540820bfc32da963cac495f61e",
-   "revisione": 6,
-   "generata_il": "2026-11-28T18:25:14+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "de0592153a5210b76bb6c3f3aa20ab40a4b501ed4f83c3751db216161020886c",
+   "revisione": 7,
+   "generata_il": "2026-12-28T18:38:13+01:00",
+   "ultimo_controllo": "2026-12-28T18:38:13+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -498211,9 +498277,14 @@
      "data": "2026-11-28T18:25:14+01:00",
      "impronta": "7786661456ac53a7",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 7,
+     "data": "2026-12-28T18:38:13+01:00",
+     "impronta": "de0592153a5210b7",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-privacy-giornalismo-liberta-di-informazione-e-di-espressione-profili-g": {
    "id": "ist-privacy-giornalismo-liberta-di-informazione-e-di-espressione-profili-g",
@@ -544114,7 +544185,7 @@
          "vigente": true,
          "stato": "vigente",
          "nota_abrogazione": "",
-         "versione": "f65b92acf215d9fa"
+         "versione": "22f80ea55996310c"
         }
        ],
        "verifica": "frase esatta del testo vigente (ancora letterale controllata)",
@@ -544609,7 +544680,7 @@
      "vigente": true,
      "stato": "vigente",
      "nota_abrogazione": "",
-     "versione": "f65b92acf215d9fa",
+     "versione": "22f80ea55996310c",
      "stato_biblioteca": "vigente"
     },
     {
@@ -544946,7 +545017,7 @@
     "norma:tub:121": "99eec2b7996caade",
     "norma:tub:122": "97a629d23ce357bf",
     "norma:tub:122bis": "5bc0c53f1da9aa6c",
-    "norma:tub:123": "f65b92acf215d9fa",
+    "norma:tub:123": "22f80ea55996310c",
     "norma:tub:123bis": "bd9513d93a96c6c7",
     "norma:tub:124": "09c929462de8e6d0",
     "norma:tub:1241": "7d0404d058128d0d",
@@ -544968,10 +545039,11 @@
     "norma:tub:125terdecies": "d15e8e770dba363f",
     "norma:tub:126": "1141bcedf0630ed2"
    },
-   "impronta": "fbd2691efd39b9ef0cea5872d77d2575e01d704a2d2e51719eb969141afbb14a",
-   "revisione": 13,
-   "generata_il": "2026-11-28T18:25:14+01:00",
-   "ultimo_controllo": "2026-12-25T23:27:32+01:00",
+   "impronta": "c0039b161e58adcc9f6064a9b2ead0001b6daa584010dfec4f332e491f4ed735",
+   "revisione": 14,
+   "generata_il": "2026-12-28T18:38:15+01:00",
+   "ultimo_controllo": "2026-12-28T18:38:15+01:00",
+   "stato_ciclo": "attiva",
    "storia": [
     {
      "revisione": 1,
@@ -545050,9 +545122,14 @@
      "data": "2026-11-28T18:25:14+01:00",
      "impronta": "fbd2691efd39b9ef",
      "motivo": "contenuto delle regole cambiato con le stesse fonti"
+    },
+    {
+     "revisione": 14,
+     "data": "2026-12-28T18:38:15+01:00",
+     "impronta": "c0039b161e58adcc",
+     "motivo": "istituto del catalogo cambiato (regole o norme collegate)"
     }
-   ],
-   "stato_ciclo": "attiva"
+   ]
   },
   "ist-tub-credito-fondiario-e-alle-opere-pubbliche": {
    "id": "ist-tub-credito-fondiario-e-alle-opere-pubbliche",

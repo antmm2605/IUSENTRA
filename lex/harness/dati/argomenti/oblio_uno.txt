@@ -1,0 +1,9 @@
+# Notizie vecchie in rete (28/12/2026).
+
+@ ar_oblio_assolto | privacy | togliere da internet le notizie di un vecchio processo
++ Chi è stato assolto o archiviato può chiedere che il suo nome non porti più a quelle notizie nei motori di ricerca. {dispattcpp:64ter può richiedere che sia preclusa l'indicizzazione o che sia disposta la deindicizzazione}
++ La richiesta si fa alla cancelleria del giudice che ha deciso, che scrive un'annotazione sul provvedimento. {dispattcpp:64ter la cancelleria del giudice che ha emesso il provvedimento appone e sottoscrive la seguente annotazione}
++ Negli altri casi si chiede la cancellazione al sito o al motore di ricerca, se la notizia non è più di interesse pubblico. {gdpr:17 L'interessato ha il diritto di ottenere dal titolare del trattamento la cancellazione dei dati personali che lo riguardano senza ingiustificato ritardo}
+> Se non rispondono entro un mese, puoi fare reclamo al Garante della privacy, gratis. Al giornale chiedi almeno di aggiornare l'articolo con l'assoluzione.
+? sentenza o archiviazione; indirizzi delle pagine; richieste già inviate
+~ Cerco il mio nome e viene fuori il vecchio arresto | Il caso è stato archiviato ma gli articoli ci sono ancora | Vorrei togliere da Google una notizia di dieci anni fa | Ho finito di scontare la pena e in rete si legge ancora tutto | I clienti trovano una vecchia indagine quando mi cercano | Come funziona il diritto all'oblio? | Il sito non vuole cancellare la pagina su di me | Mi hanno prosciolto e voglio ripulire il mio nome online | Una storia del 2009 mi rovina ancora i colloqui di lavoro

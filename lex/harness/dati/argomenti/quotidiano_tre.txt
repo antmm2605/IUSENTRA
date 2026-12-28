@@ -1,0 +1,197 @@
+# Situazioni di tutti i giorni che non avevano una risposta (giro di duecento situazioni del 28/12/2026).
+
+@ ar_allergia_ristorante | consumatori | allergia e ingredienti non segnalati al ristorante
++ Ristoranti, bar e mense devono dire quali piatti contengono sostanze che danno allergia: chi non lo fa paga da tremila a ventiquattromila euro. {dlgs231_2017:23 l'indicazione delle sostanze o prodotti che possono provocare allergie o intolleranze} {dlgs231_2017:23 da 3.000 euro a 24.000 euro}
++ Se sei stato male puoi chiedere i danni al locale. {cc:1218 è tenuto al risarcimento del danno, se non prova che l'inadempimento o il ritardo è stato determinato da impossibilità della prestazione}
+> Avvisare il cameriere, meglio davanti a qualcuno, rende la prova più facile. Vai al pronto soccorso e segnala il fatto all'ASL.
+? referto medico; scontrino; che cosa hai chiesto e a chi
+~ Mio figlio è celiaco e gli hanno servito pasta normale | Ho detto che ero allergica alle arachidi e nel dolce c'erano | Nel menu non c'era scritto che il piatto conteneva latte | Ho avuto uno shock allergico dopo la cena fuori | La mensa della scuola ha dato le uova a mia figlia allergica | Il barista mi ha assicurato che non c'erano noci e sono finito in ospedale | Al ristorante non hanno l'elenco degli allergeni | Sono intollerante e nessuno mi ha avvertito della salsa | Il gelato senza glutine era contaminato | Ho aperto un locale: devo scrivere gli allergeni?
+
+@ ar_mestiere_senza_albo | consumatori | professionista che non è iscritto a nessun albo
++ Molti mestieri si possono fare senza albo, per esempio l'amministratore di condominio, il consulente o il naturopata, ma non le attività riservate ai medici e agli altri iscritti. {l4_2013:1 disciplina le professioni non organizzate in ordini o collegi}
++ Chi li svolge deve scriverlo nei documenti per il cliente, citando la legge; se non lo fa è una pratica scorretta. {l4_2013:1 in ogni documento e rapporto scritto con il cliente} {l4_2013:1 rientra tra le pratiche commerciali scorrette tra professionisti e consumatori}
++ Fare un lavoro che richiede l'abilitazione, senza averla, è invece un reato. {cp:348 esercita una professione per la quale è richiesta una speciale abilitazione dello Stato}
+> Prima di pagare cerca il nome sull'albo pubblico, se per quel mestiere esiste, e chiedi un preventivo scritto.
+? biglietto o fattura; che cosa ha promesso; pagamenti
+~ Il mio consulente finanziario non è iscritto da nessuna parte | Il naturopata mi ha dato una cura e non è un medico | Faccio il fotografo, devo iscrivermi a un albo? | La counselor che seguivo non era una psicologa | Voglio aprire uno studio di massaggi, serve un titolo? | Il coach mi ha chiesto duemila euro ed è senza qualifica | Il perito che ho chiamato non risulta in nessun elenco | Posso fare il consulente senza essere iscritto a un ordine? | Mia madre si fa curare da uno che non ha la laurea | Che differenza c'è tra un professionista con l'albo e uno senza?
+
+@ ar_morte_cerebrale | persone | morte cerebrale e macchine staccate
++ Per la legge una persona è morta quando il cervello ha smesso di funzionare per sempre, anche se il cuore batte con le macchine. {l578_1993:1 La morte si identifica con la cessazione irreversibile di tutte le funzioni dell'encefalo}
++ La accerta un collegio di tre medici, dopo almeno sei ore di osservazione. {l578_1993:2 da un collegio medico nominato dalla direzione sanitaria} {l578_1993:2 non puo' essere inferiore alle sei ore}
+> È diversa dal coma e dallo stato vegetativo, in cui la persona è viva: lì contano le volontà che ha lasciato. Puoi chiedere copia del verbale dei medici.
+? cartella clinica; volontà scritte della persona; dichiarazione sulla donazione
+~ I medici vogliono staccare le macchine a mio fratello | Dicono che papà è morto ma il cuore batte ancora | Che differenza c'è fra coma e morte cerebrale? | Possiamo opporci se vogliono spegnere il respiratore? | Quante ore devono passare prima di dichiarare la morte del cervello? | Ci hanno chiesto gli organi di mia figlia mentre respirava | Chi decide che una persona in rianimazione è morta? | Vorrei un secondo parere prima che stacchino la spina a mia moglie | Mia nonna è attaccata a una macchina da un mese, che cosa si può fare? | I dottori hanno firmato la morte ma noi non siamo d'accordo
+
+@ ar_hiv_test | lavoro | test dell'HIV chiesto dal datore o fatto senza consenso
++ Il datore di lavoro non può fare ricerche per sapere se un dipendente o un candidato è sieropositivo. {l135_1990:6 lo svolgimento di indagini volte ad accertare nei dipendenti o in persone prese in considerazione per l'instaurazione di un rapporto di lavoro l'esistenza di uno stato}
++ Nessuno può essere sottoposto al test senza il suo consenso, salvo necessità di cura nel suo interesse. {l135_1990:5 Nessuno puo' essere sottoposto, senza il suo consenso, ad analisi tendenti ad accertare l'infezione da HIV se non per motivi di necessita' clinica nel suo interesse}
+> Il risultato si comunica solo all'interessato. Se la notizia è girata, puoi chiedere i danni e rivolgerti al Garante della privacy.
+? richiesta scritta del datore; referto; a chi è stata detta la notizia
+~ Mi hanno chiesto l'esame dell'AIDS per assumermi | Il capo ha saputo che sono sieropositivo e mi ha isolato | In ospedale mi hanno fatto il test senza dirmelo | Devo dire al datore che ho l'HIV? | Mi hanno licenziata dopo aver scoperto che sono sieropositiva | Nelle visite aziendali c'era anche quell'esame del sangue | Il dentista non vuole curarmi perché ho il virus | Hanno scritto la mia sieropositività su un foglio visibile a tutti | Possono obbligarmi a fare il test dell'HIV?
+
+@ ar_terreno_bruciato | proprietà | terreno o bosco percorso da un incendio
++ Un bosco o un pascolo bruciato non può cambiare destinazione per quindici anni. {l353_2000:10 non possono avere una destinazione diversa da quella preesistente all'incendio per almeno quindici anni}
++ Per dieci anni non ci si può costruire, né pascolare, né cacciare. {l353_2000:10 vietata per dieci anni, sui predetti soprassuoli, la realizzazione di edifici} {l353_2000:10 il pascolo e la caccia}
++ Se si vende, il vincolo va scritto nell'atto, altrimenti la vendita è nulla. {l353_2000:10 deve essere espressamente richiamato il vincolo di cui al primo periodo, pena la nullita' dell'atto}
+> Prima di comprare chiedi al Comune se il terreno è nel catasto degli incendi.
+? certificato di destinazione urbanistica; data dell'incendio; atto di vendita
+~ Il mio bosco è bruciato l'estate scorsa, posso costruire? | Ho comprato un terreno e poi ho saputo che era andato a fuoco | Le mie capre possono pascolare dove è passato l'incendio? | Voglio vendere un uliveto bruciato | Quanti anni devo aspettare dopo un incendio per edificare? | Il notaio non ha scritto che il terreno era bruciato | Dopo il rogo il Comune ha messo un vincolo sulla mia proprietà | Posso ripiantare gli alberi dopo l'incendio del bosco? | Un costruttore vuole comprare la collina bruciata | Si può andare a caccia in una zona incendiata?
+
+@ ar_malattia_rara | sanità | farmaco o cura negati per una malattia rara
++ Chi ha una malattia rara ha diritto a un piano di cura personalizzato, preparato dal centro di riferimento. {l175_2021:4 definiscono il piano diagnostico terapeutico assistenziale personalizzato}
++ I farmaci di fascia A o H prescritti per quella malattia li danno l'ospedale, l'ASL o le farmacie convenzionate. {l175_2021:5 I farmaci di fascia A o H prescritti per l'assistenza dei pazienti affetti da una malattia rara sono erogati dai seguenti soggetti}
+> Se l'ASL rifiuta, fatti dare il no per iscritto: con il piano di cura e il referto si può chiedere al giudice un provvedimento urgente.
+? piano di cura; rifiuto scritto dell'ASL; relazione dello specialista
+~ L'ASL non mi dà la medicina che mi serve per vivere | Mio figlio ha una malattia genetica e la cura costa troppo | Il farmaco c'è solo all'estero e nessuno lo rimborsa | Mi hanno negato la terapia per una malattia rarissima | La regione non paga il farmaco che l'altra regione dà | Lo specialista ha prescritto una medicina che la farmacia non ha mai | Aspetto da mesi l'autorizzazione per la cura di mia figlia | Come si ottiene il riconoscimento di una malattia rara? | Dicono che il farmaco è fuori dall'elenco e devo pagarlo io | Hanno interrotto la terapia per mancanza di fondi
+
+@ ar_servizio_civile | lavoro | servizio civile
++ Possono farlo i cittadini italiani, dell'Unione europea e gli stranieri in regola, dai diciotto ai ventotto anni. {dlgs40_2017:14 abbiano compiuto il diciottesimo e non superato il ventottesimo anno di eta'}
++ Non è un rapporto di lavoro, ma si riceve un assegno ogni mese. {dlgs40_2017:16 non e' assimilabile ad alcuna forma di rapporto di lavoro di natura subordinata} {dlgs40_2017:17 e' corrisposto un assegno mensile per il servizio effettuato}
+> Se l'ente ti usa come un dipendente, o per compiti diversi dal progetto, segnalalo per iscritto al Dipartimento per le politiche giovanili.
+? contratto di servizio; progetto; orari svolti
+~ Faccio il volontario del servizio civile e mi fanno coprire i turni dei dipendenti | Ho ventinove anni, posso ancora fare domanda? | Voglio lasciare il servizio civile prima della fine | Mi hanno escluso dalla selezione per il servizio civile | Il servizio civile vale per la pensione? | Quanto si prende al mese con il servizio civile? | Mi sono ammalata durante il servizio volontario, perdo l'assegno? | Sono albanese con permesso di soggiorno, posso partecipare al bando? | Posso lavorare mentre faccio il servizio civile? | Perdo la disoccupazione se inizio il servizio civile?
+
+@ ar_licenza_taxi | impresa | ottenere una licenza taxi o un'autorizzazione NCC
++ La licenza la dà il Comune con un concorso pubblico, a chi ha la disponibilità del veicolo. {l21_1992:8 sono rilasciate dalle amministrazioni comunali, attraverso bando di pubblico concorso}
++ Prima bisogna essere iscritti al ruolo dei conducenti. {l21_1992:6 E' requisito indispensabile per l'iscrizione nel ruolo il possesso del certificato di abilitazione professionale}
++ Un rifiuto o una graduatoria sbagliata si impugnano al TAR entro sessanta giorni. {cpa:29 si propone nel termine di decadenza di sessanta giorni}
+> Chiedi al Comune il regolamento locale: decide quante licenze ci sono e i punteggi.
+? bando; graduatoria o rifiuto; iscrizione al ruolo
+~ Il Comune non mi rilascia la licenza per fare il tassista | Come si diventa tassista? | Sono arrivato decimo nel bando per le nuove auto pubbliche | Vorrei fare il noleggio con conducente, che cosa mi serve? | Mio padre è morto e aveva la licenza del taxi | Posso comprare la licenza di un collega che va in pensione? | Il bando per i taxi dà troppi punti ai residenti | Mi hanno revocato l'autorizzazione per il noleggio con autista | Posso avere due licenze di taxi? | Ho il furgone e voglio portare turisti a pagamento
+
+@ ar_patente_nautica | trasporti | barca guidata senza patente nautica
++ La patente nautica serve oltre le sei miglia dalla costa, sulle moto d'acqua e con i motori più potenti, sopra i trenta kilowatt. {dlgs171_2005:39 per la navigazione oltre le sei miglia dalla costa o, comunque, su moto d'acqua} {dlgs171_2005:39 comunque con potenza superiore a 30 kW o a 40,8 CV}
++ Chi guida senza averla paga da 2.755 a 11.017 euro. {dlgs171_2005:53 senza la prescritta abilitazione} {dlgs171_2005:53 da 2755 euro a 11017 euro}
+> Il verbale si può contestare con scritti difensivi entro trenta giorni. Per il noleggio, il negozio deve chiederti la patente se il motore la richiede.
+? verbale; potenza e cilindrata del motore; distanza dalla costa
+~ La capitaneria mi ha multato perché guidavo il gommone senza patente | Mio figlio di sedici anni guidava la moto d'acqua | Serve la patente per una barca con quaranta cavalli? | Ho noleggiato un motoscafo e non mi hanno chiesto niente | Eravamo a otto miglia dalla costa con un piccolo gozzo | Mi si è scaduta la patente nautica e mi hanno fermato | La guardia costiera mi ha fatto un verbale da tremila euro | Posso portare la barca a vela di mio zio senza abilitazione? | Il bagnino mi ha segnalato per l'acquascooter | Mi hanno sospeso la patente della barca
+
+@ ar_barca_alcol | trasporti | barca guidata dopo aver bevuto
++ Guidare una barca con più di 0,5 grammi di alcol per litro costa da 2.755 a 11.017 euro, con la patente nautica sospesa da tre a sei mesi. {dlgs171_2005:53bis superiore a 0,5 e non superiore a 0,8 grammi per litro} {dlgs171_2005:53bis da 2755 euro a 11017 euro} {dlgs171_2005:53bis sospensione della patente nautica da tre a sei mesi}
++ Tra 0,8 e 1,5 si sale fino a 12.500 euro. {dlgs171_2005:53bis da 3500 euro a 12500 euro}
+> Vale anche per le barche che si guidano senza patente. Se c'è stato un incidente, le conseguenze possono essere penali.
+? esito dell'etilometro; verbale; eventuali feriti
+~ Mi hanno fatto l'etilometro sul motoscafo | Avevo bevuto due spritz e guidavo il gommone | La guardia costiera mi ha trovato ubriaco al timone | Che cosa si rischia a bere e portare la barca? | Un ubriaco in motoscafo ha quasi investito mia figlia | Mi hanno sospeso la patente nautica per l'alcol | Il tasso era uno e dieci ed eravamo in mare | In barca vale lo stesso limite di alcol dell'auto? | Lo skipper che abbiamo noleggiato era sbronzo | Dopo la festa in barca ci ha fermati la finanza
+
+@ ar_pesca_regole | tempo libero | pescare senza licenza o in zona vietata
++ In fiumi e laghi serve la licenza di pesca, anche per chi pesca per divertimento. {rd1604:22 e' fatto obbligo di essere muniti della licenza governativa di pesca}
++ In mare è vietato vendere il pesce preso per sport. {dlgs4_2012:6 Sono vietati la vendita e il commercio dei prodotti della pesca non professionale}
++ Pescare in zone o periodi vietati costa da mille a seimila euro. {dlgs4_2012:11 svolge attivita' di pesca in zone e tempi vietati} {dlgs4_2012:11 da 1.000 euro a 6.000 euro}
+> Le regole precise su misure, quantità e costi della licenza le fa la Regione: controllale prima di partire.
+? verbale; luogo e data; attrezzi sequestrati
+~ Mi hanno multato perché pescavo nel lago senza licenza | Ho preso dei ricci di mare e la capitaneria mi ha fermato | Mio nonno vende il pesce che prende con la canna | Mi hanno sequestrato le canne al fiume | Si può pescare dal molo del porto? | Ho pescato un tonno rosso, che cosa rischio? | Un guardapesca mi ha fatto un verbale di mille euro | Serve la licenza per pescare in mare dalla spiaggia? | Hanno trovato pesci sotto misura nel mio secchio | Mio figlio di dodici anni può pescare nel torrente?
+
+@ ar_scartato_visita_militare | pubblica amministrazione | scartati alla visita o ai test per militari e forze di polizia
++ Per entrare nelle Forze armate serve essere idonei nel fisico e nelle prove attitudinali. {com:635 essere in possesso dell'idoneità psicofisica e attitudinale al servizio militare incondizionato}
++ Il giudizio negativo si impugna al TAR entro sessanta giorni da quando te lo comunicano. {cpa:29 si propone nel termine di decadenza di sessanta giorni}
+> Fai subito una visita in una struttura pubblica per lo stesso problema: è la prova che il giudice guarda. Chiedi anche copia del verbale della commissione.
+? verbale della commissione; referti recenti; bando
+~ Mia figlia non ha superato la visita medica della polizia | Mi hanno scartato dall'esercito per un tatuaggio | La commissione dice che sono troppo basso per i carabinieri | Il test psicologico della finanza mi ha dichiarato non idoneo | Ho una cicatrice e mi hanno escluso dal concorso in marina | Mi hanno scartato per la vista ma il mio oculista dice il contrario | Quanto tempo ho per contestare l'inidoneità al concorso militare? | Mio nipote è stato escluso dai vigili del fuoco per il peso | All'accademia mi hanno detto che non ho il profilo attitudinale | Mi hanno trovato positivo a un esame prima dell'arruolamento ed era un errore
+
+@ ar_camion_attesa | trasporti | camionista che aspetta ore per caricare o scaricare
++ Dopo novanta minuti di attesa, chi ha ordinato il trasporto o carica la merce deve al trasportatore cento euro per ogni ora, anche solo iniziata. {dlgs286_2005:6bis e' pari a novanta minuti per ciascuna operazione} {dlgs286_2005:6bis pari a 100 euro per ogni ora o frazione di ora di ritardo}
++ L'orario di arrivo si prova anche con il satellitare del camion. {dlgs286_2005:6bis mediante le risultanze del proprio sistema satellitare di geolocalizzazione del veicolo}
+> L'importo si aggiorna ogni anno. Fattura l'attesa subito dopo il viaggio e allega i dati del satellitare.
+? orari di arrivo e partenza; documento di trasporto; contratto
+~ Il mio autista resta fermo cinque ore davanti al magazzino | Mi fanno aspettare tutta la mattina per scaricare | La logistica non mi paga le ore di attesa del camion | Quanto posso chiedere per il tempo perso al carico? | Sono un padroncino e perdo mezza giornata a ogni consegna | Il cliente dice che l'attesa è compresa nel prezzo del viaggio | Il piazzale era pieno e il bilico è ripartito il giorno dopo | Come dimostro a che ora sono arrivato a caricare? | Ho tre camion e i supermercati li tengono fermi per ore | Chi paga la sosta forzata del mezzo?
+
+@ ar_trasporto_abusivo | trasporti | trasporti per conto di altri senza autorizzazione
++ Per portare merci di altri a pagamento bisogna essere iscritti all'albo degli autotrasportatori: senza, c'è una sanzione pesante. {l298_1974:26 senza essere iscritto nell'albo} {l298_1974:26 e' punito con la sanzione amministrativa del pagamento di una somma}
++ Chi fa viaggiare un camion senza licenza rischia anche una pena e il fermo del mezzo per tre mesi. {l298_1974:46 con la reclusione da uno a sei mesi o con la multa} {l298_1974:46 fermo amministrativo del veicolo per un periodo di tre mesi}
+> Anche chi affida la merce a un trasportatore non iscritto rischia: controlla l'iscrizione all'albo, che si legge gratis in rete.
+? verbale; carta di circolazione; documento di trasporto
+~ Faccio piccoli traslochi con il mio furgone e mi hanno fermato | Mi hanno bloccato il camion per tre mesi | Trasportavo mobili per un amico in cambio di soldi | Ho un furgone, posso fare consegne per altre ditte? | La stradale dice che il mio mezzo è solo per uso proprio | La ditta che ho chiamato per il trasporto non era in regola | Che cosa serve per fare il corriere in proprio? | Mi hanno multato perché portavo merce non mia | Ho affidato un carico a uno senza licenza e ora mi chiamano | Mio cognato fa trasporti in nero con l'autocarro
+
+@ ar_foglio_di_via | penale | foglio di via da un Comune
++ Il questore può ordinare a una persona ritenuta pericolosa di lasciare un Comune dove non abita entro quarantotto ore, e di non tornarci da sei mesi a quattro anni. {dlgs159:2 entro un termine non superiore a quarantotto ore} {dlgs159:2 per un periodo non inferiore a sei mesi e non superiore a quattro anni}
++ Chi torna lo stesso rischia da sei a diciotto mesi di reclusione. {dlgs159:76 Il contravventore alle disposizioni di cui all'articolo 2} {dlgs159:76 da sei a diciotto mesi}
+> Si può fare ricorso al prefetto entro trenta giorni o al TAR entro sessanta. Se devi tornare per lavoro o per i figli, chiedi l'autorizzazione al questore.
+? foglio ricevuto e data; motivi scritti; ragioni per tornare
+~ Mi hanno dato il foglio di via da Rimini | Non posso più entrare nel paese dove vive mia figlia | La polizia mi ha ordinato di lasciare la città entro due giorni | Ho violato il foglio di via per andare a lavorare | Quanto dura il divieto di tornare in un Comune? | Mi hanno allontanato dopo una manifestazione | Facevo l'elemosina e mi hanno mandato via dalla città | Come si toglie un foglio di via? | Mio fratello è stato trovato nel Comune da cui era stato espulso | Lavoravo in strada e la questura mi ha vietato di tornare
+
+@ ar_datore_alza_mani | lavoro | datore o collega che alza le mani
++ Uno schiaffo o una spinta sono reato: percosse, o lesioni se ti sei fatto male. {cp:581 Chiunque percuote taluno} {cp:582 dalla quale deriva una malattia nel corpo o nella mente}
++ Il datore deve proteggere anche la dignità di chi lavora. {cc:2087 a tutelare l'integrità fisica e la personalità morale dei prestatori di lavoro}
++ Puoi dimetterti subito, senza preavviso, per giusta causa. {cc:2119 qualora si verifichi una causa che non consenta la prosecuzione, anche provvisoria, del rapporto}
+> Con le dimissioni per giusta causa resta la disoccupazione. Vai al pronto soccorso lo stesso giorno: la querela va fatta entro tre mesi.
+? referto; colleghi presenti; messaggi successivi
+~ Il principale mi ha tirato un piatto addosso | Il cuoco mi ha dato una spinta davanti a tutti | La titolare mi ha preso per i capelli | Un collega mi ha colpito nello spogliatoio e l'azienda non fa niente | Il caporeparto mi ha strattonato perché ero lento | Ho preso un pugno dal mio superiore | Il proprietario del bar alza le mani sui camerieri | Se il capo mi picchia posso andarmene senza preavviso? | Mi hanno aggredito in ufficio e mi dicono di lasciar perdere | Lavoro in un cantiere e il padrone ci prende a calci
+
+@ ar_certificato_penale_lavoro | lavoro | certificato penale chiesto per lavorare
++ Il datore non può indagare su fatti che non contano per il lavoro da fare. {l300:8 su fatti non rilevanti ai fini della valutazione dell'attitudine professionale del lavoratore}
++ È invece obbligatorio per chi lavora a contatto diretto con i minorenni. {dpr313_2002:25bis deve essere richiesto dal soggetto che intenda impiegare al lavoro una persona per lo svolgimento di attività professionali o attività volontarie organizzate}
+> Per banche, vigilanza e lavori pubblici ci sono regole proprie. Una vecchia condanna che non c'entra con le mansioni, di regola, non basta per licenziarti.
+? richiesta del datore; mansione; certificato
+~ Per fare il magazziniere vogliono la fedina penale | L'asilo mi chiede il certificato penale prima di assumermi | Ho una vecchia condanna, devo dirlo al colloquio? | Mi hanno licenziato perché hanno scoperto un precedente | La società sportiva deve controllare gli allenatori? | È legale chiedere il certificato dei carichi pendenti a un cameriere? | Faccio l'animatrice per bambini e mi serve il certificato antipedofilia | Il datore vuole sapere se ho processi in corso | Sono stato condannato vent'anni fa e nessuno mi assume | Chi paga il certificato penale chiesto dal datore?
+
+@ ar_anziano_solo | persone | parente o vicino anziano che non si cura più
++ Chiunque abbia un problema può essere seguito dai servizi sociali del Comune. {l328:6 I comuni sono titolari delle funzioni amministrative concernenti gli interventi sociali svolti a livello locale} {l328:2 Hanno diritto di usufruire delle prestazioni e dei servizi}
++ Se non riesce più a badare ai propri interessi, si può chiedere al giudice un amministratore di sostegno. {cc:404 si trova nella impossibilità, anche parziale o temporanea, di provvedere ai propri interessi}
+> Segnalalo agli assistenti sociali anche se sei solo un vicino. Se c'è un pericolo immediato chiama il 112. Nessuno può essere portato in casa di riposo contro la sua volontà senza un giudice.
+? condizioni di salute; parenti; episodi con le date
+~ Mia zia vive sola in mezzo alla spazzatura | Il mio vicino anziano non mangia più e non apre la porta | Lo zio lascia il gas acceso e non vuole aiuto | Papà rifiuta la badante e non prende le medicine | Una signora del palazzo accumula sacchi in casa e puzza tutto | Nonno non si lava e non vuole vedere nessuno | Chi posso chiamare per un'anziana abbandonata a sé stessa? | Mio cugino malato vive da solo e nessuno se ne occupa | La mamma dell'amica mia esce di notte e si perde | Come faccio ad aiutare un parente che non vuole farsi curare?
+
+@ ar_setta | persone | familiare finito in una setta o manipolato da un gruppo
++ Un adulto è libero di seguire il gruppo che vuole: il vecchio reato di plagio è stato cancellato dalla Corte costituzionale nel 1981. {cost:19 professare liberamente la propria fede religiosa} {cp:603 la Corte Costituzionale, con sentenza}
++ È reato però approfittare di una persona fragile per farle dare soldi o beni. {cp:643 abusando dello stato d'infermità o deficienza psichica di una persona, anche se non interdetta o inabilitata}
++ Se ci sono minacce, violenze o lavoro forzato si può denunciare. {cp:610 con violenza o minaccia, costringe altri a fare, tollerare od omettere qualche cosa}
+> Conserva bonifici, atti di donazione e messaggi. Se ci sono figli minorenni coinvolti, si può chiedere l'intervento del tribunale per i minorenni.
+? soldi o beni consegnati; stato di salute; nomi del gruppo
+~ Mia figlia è entrata in un gruppo religioso strano e non ci parla più | Mio fratello ha dato tutti i risparmi a un santone | Un guru ha convinto mia moglie a lasciare il lavoro | Mio figlio vive in una comunità e non può telefonare | La zia segue una veggente che le chiede soldi ogni mese | Hanno fatto il lavaggio del cervello a mia madre | Un gruppo spirituale tiene i nostri nipoti senza scuola | Si può denunciare una setta? | Mia sorella ha donato la casa al capo della sua congregazione | Come tiro fuori un parente da un gruppo che lo manipola?
+
+@ ar_venditore_non_esce | proprietà | casa comprata e il venditore non se ne va
++ Chi vende deve consegnare la casa, libera come promesso nell'atto. {cc:1476 quella di consegnare la cosa al compratore} {cc:1477 La cosa deve essere consegnata nello stato in cui si trovava al momento della vendita}
++ Se non lo fa puoi chiedere al giudice di farla liberare e i danni, per esempio l'affitto che paghi intanto. {cc:1453 può a sua scelta chiedere l'adempimento o la risoluzione del contratto, salvo, in ogni caso, il risarcimento del danno}
+> Non cambiare la serratura da solo: rischi una denuncia. Manda una diffida con una data precisa e controlla se il contratto prevede una penale.
+? atto di acquisto; data di consegna; spese che stai pagando
+~ Il venditore doveva lasciare la casa a settembre e non esce | Abbiamo comprato casa ma c'è ancora la madre del venditore | Mi chiede altri due mesi ma io pago già il mutuo | Nella casa che ho acquistato sono rimasti tutti i loro mobili | L'ex padrone non mi consegna le chiavi | Ho pagato tutto e non posso entrare in casa mia | Posso far uscire con la forza chi mi ha venduto l'appartamento? | Il venditore ha lasciato la cantina piena di roba | Chi mi rimborsa l'albergo se la casa comprata non è libera?
+
+@ ar_ricoverato_senza_dirmelo | famiglia | genitore messo in casa di riposo da un altro parente
++ Decide la persona anziana, finché è capace: nessun figlio può scegliere al suo posto. {l219:1 se privo del consenso libero e informato della persona interessata}
++ Se non è più capace serve un amministratore di sostegno nominato dal giudice, che si può chiedere anche da figlio. {cc:404 può essere assistita da un amministratore di sostegno, nominato dal giudice tutelare} {cc:406 da uno dei soggetti indicati nell'articolo 417}
+> Hai diritto di andare a trovarlo: se la struttura o tuo fratello te lo impediscono, scrivi alla direzione e rivolgiti al giudice tutelare.
+? contratto con la struttura; stato di salute; chi ha firmato
+~ Mia sorella ha portato la mamma in un ospizio a mia insaputa | Mio fratello ha ricoverato papà e non mi dice dove | Non mi fanno visitare mia madre nella struttura | Hanno venduto la casa della nonna dopo averla portata in RSA | Papà piange e vuole tornare a casa dalla casa di riposo | Chi decide se un anziano deve andare in struttura? | Mio cognato ha firmato il ricovero di mia zia | La direttrice dice che solo mio fratello può avere notizie | Possono mettere un anziano in una struttura contro la sua volontà? | La badante e mia sorella l'hanno portato via una mattina
+
+@ ar_pronto_soccorso | sanità | attese e errori al pronto soccorso
++ L'ospedale risponde dei danni causati da ritardi e disorganizzazione, non solo degli errori del medico. {l24:7 si avvalga dell'opera di esercenti la professione sanitaria}
++ Rifiutare una visita urgente, senza motivo, può essere anche un reato. {cp:328 di igiene e sanità, deve essere compiuto senza ritardo}
+> Chiedi copia del verbale di pronto soccorso: riporta il colore assegnato e gli orari. L'attesa lunga da sola non basta: serve un medico legale che dica che cosa è cambiato.
+? verbale con orari; cartella clinica; referti successivi
+~ Hanno lasciato mia madre otto ore su una barella | Ho aspettato tutta la notte e avevo un infarto | Mi hanno dato il codice verde ed era un'appendicite | Nessuno ha visitato mio figlio con la febbre a quaranta | Il papà è morto in corridoio aspettando il dottore | Mi hanno mandato a casa dal pronto soccorso con una frattura | Al triage hanno sottovalutato il dolore al petto | Si può denunciare l'ospedale per l'attesa troppo lunga? | L'ambulanza ci ha messo un'ora ad arrivare | Dal pronto soccorso ci hanno detto che non c'erano posti
+
+@ ar_ditta_chiusa_lavoratori | lavoro | azienda che chiude da un giorno all'altro: diritti dei lavoratori
++ Anche se chiude, il datore deve licenziare per iscritto e spiegare il motivo. {l604:2 deve comunicare per iscritto il licenziamento al prestatore di lavoro}
++ Se non rispetta il preavviso deve pagarlo. {cc:2118 In mancanza di preavviso, il recedente è tenuto verso l'altra parte a un'indennità}
++ Ti spetta anche la liquidazione. {cc:2120 In ogni caso di cessazione del rapporto di lavoro subordinato}
+> Chiedi subito la disoccupazione: hai sessantotto giorni. Se i soldi non arrivano, l'INPS può pagare liquidazione e ultimi tre stipendi.
+? ultima busta paga; eventuale lettera; numero dei dipendenti
+~ Sono arrivato al lavoro e il cancello era chiuso | Il ristorante ha abbassato la serranda e non ci hanno detto niente | Il titolare è sparito e noi siamo senza stipendio | La fabbrica ha chiuso e non ho nessuna lettera di licenziamento | Chi mi paga la liquidazione se l'azienda chiude? | Il negozio dove lavoravo non esiste più da lunedì | Hanno portato via i macchinari di notte | Siamo in dieci e l'azienda ci ha lasciati a casa con un messaggio | La cooperativa ha cessato l'attività e mancano due mensilità | L'azienda chiude, ho diritto al preavviso?
+
+@ ar_estetista_abusiva | consumatori | estetista o parrucchiere che lavora senza titolo
++ Per fare l'estetista serve una qualifica professionale, e in ogni negozio deve esserci un responsabile qualificato. {l1_1990:3 almeno un responsabile tecnico in possesso della qualificazione professionale}
++ Anche per i parrucchieri serve l'abilitazione; chi non ce l'ha paga una sanzione. {l174_2005:3 e' necessario conseguire un'apposita abilitazione professionale} {l174_2005:5 sono inflitte sanzioni amministrative pecuniarie}
+> Vale anche per chi lavora in casa. Puoi segnalare al Comune o alla polizia locale; se ti ha fatto male, servono foto e referto.
+? luogo in cui lavora; foto o messaggi; referto
+~ Una ragazza fa le unghie in casa senza titolo | La mia vicina taglia i capelli in cucina e si fa pagare | Posso fare le ciglia a domicilio senza diploma? | Ho aperto un centro estetico, chi deve avere la qualifica? | L'estetista che mi ha fatto la ceretta non aveva nessun attestato | Mi hanno multata perché acconcio le spose a casa | Il barbiere sotto casa lavora senza abilitazione | Faccio massaggi rilassanti, mi serve la qualifica? | Mia cugina fa il trucco permanente in salotto | Un salone concorrente ha solo dipendenti senza patentino
+
+@ ar_chiuso_fuori_casa | famiglia | coniuge o convivente che cambia la serratura e mi lascia fuori
++ Finché non decide il giudice, nessuno dei due può cacciare l'altro: vivere insieme è un diritto e un dovere. {cc:143 alla coabitazione}
++ Chi è stato lasciato fuori con un trucco o con la forza può chiedere al giudice, entro un anno, di rientrare. {cc:1168 può, entro l'anno dal sofferto spoglio, chiedere contro l'autore di esso la reintegrazione del possesso}
+> Chiama i carabinieri per far scrivere che cosa è successo, non sfondare la porta. Vale anche per i conviventi. È diverso se c'è un ordine del giudice per violenza.
+? chi è proprietario; data; eventuali ordini del giudice
+~ Mio marito ha messo una serratura nuova e non entro più | Torno dal lavoro e le mie chiavi non aprono | Il mio compagno mi ha buttato i vestiti sul pianerottolo | La casa è di mia moglie, può mandarmi via senza un giudice? | Mi ha lasciata fuori con i bambini | Sono convivente da sei anni e mi ha chiuso la porta in faccia | Posso chiamare un fabbro per rientrare in casa mia? | Dopo la lite ha cambiato il cilindro della porta | Mi impedisce di prendere le mie cose da casa nostra | I suoceri mi hanno sbarrato l'ingresso
+
+@ ar_diamanti_banca | banca e finanza | diamanti, oro o altri beni consigliati dalla banca
++ La banca che ti ha spinto a comprare nascondendo il vero valore ha usato una pratica scorretta. {dlgs206:22 omette informazioni rilevanti di cui il consumatore medio ha bisogno} {dlgs206:20 Le pratiche commerciali scorrette sono vietate}
++ Puoi chiedere i danni anche a lei, non solo a chi vendeva i diamanti. {cc:1218 è tenuto al risarcimento del danno}
+> Attento al tempo: di regola cinque o dieci anni, secondo il tipo di responsabilità. Fai stimare le pietre e chiedi in banca la proposta firmata.
+? proposta d'acquisto; estratti conto; stima delle pietre
+~ In filiale mi hanno venduto pietre preziose come investimento sicuro | I diamanti che ho valgono un quarto di quello che ho pagato | Il direttore della banca mi fece comprare brillanti nel 2015 | Voglio rivendere le pietre e nessuno le compra | La società dei diamanti è fallita, la banca risponde? | Mia madre ha ventimila euro in diamanti consigliati allo sportello | L'impiegata disse che il prezzo era quello del mercato ufficiale | Ho comprato lingotti d'oro tramite la banca | Mi hanno proposto quadri come investimento | Dopo quanto tempo non posso più chiedere i soldi dei diamanti?
+
+@ ar_bagarino | consumatori | biglietti comprati da un bagarino o su siti non ufficiali
++ Rivendere biglietti di spettacoli senza essere il venditore ufficiale è vietato e punito con sanzioni molto alte. {l232_2016:1 titoli di accesso ad attivita' di spettacolo effettuata da soggetto diverso dai titolari}
++ Se il biglietto era falso, chi te lo ha venduto rischia una condanna per truffa. {cp:640 con artifizi o raggiri, inducendo taluno in errore, procura a sé o ad altri un ingiusto profitto con altrui danno}
+> Il privato che cede il suo biglietto allo stesso prezzo, ogni tanto, non è punito. Se hai pagato con la carta, chiedi subito alla banca lo storno.
+? biglietto e ricevuta; annuncio o sito; pagamento
+~ Fuori dallo stadio mi hanno venduto due ingressi falsi | Il codice del biglietto era già stato usato | Ho pagato quattrocento euro un biglietto da ottanta | Ho preso i posti per il concerto su un sito di rivendita e non mi hanno fatto entrare | Non posso andare al concerto, posso rivendere il biglietto? | Un tizio su un gruppo mi ha venduto un ingresso inesistente | Mi hanno multato perché vendevo biglietti davanti al teatro | Il nome sul biglietto non era il mio e mi hanno respinto | Ho comprato la finale da un privato e non è arrivato niente | È legale comprare biglietti da chi li rivende al doppio?

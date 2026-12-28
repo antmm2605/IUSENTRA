@@ -75,7 +75,7 @@ SCHEDE = (
          norma("Se nessuno ti ha avvisato, puoi riscattare la quota da chi l'ha comprata, finché dura la comunione.", "cc:732", "i coeredi hanno diritto di riscattare la quota dall'acquirente"),
          consigli=("Chiedi subito una visura della casa: dice chi ha venduto, quando e con quale notaio. Controlla anche se c'era un testamento.",),
          chiede=_RACCONTO, dati=("visura della casa", "parentela con chi è morto", "data della vendita")),
-    voce("vs_lascito_associazione", _SUC, "lasciare beni a un'associazione",
+    voce("vs_lascito_associazione", _SUC, "lasciare beni a un'associazione, a una chiesa o in beneficenza",
          r"(?:lasci|don|devol|destin)\w*.{0,40}(?:associazion|benefic|\benti?\b|fondazion|parrocchi|chiesa|\bonlus\b|volontariat|canile|ricerca)\w*.{0,40}(?:muo|mort|testament|eredit)|(?:testament|eredit)\w*.{0,50}(?:associazion|benefic|fondazion|parrocchi|\bonlus\b)",
          norma("Si fa con un testamento: può lasciare tutto, una parte o un bene preciso.", "cc:587", "dispone, per il tempo in cui avrà cessato di vivere, di tutte le proprie sostanze o di parte di esse"),
          norma("Se ha coniuge, figli o genitori, una quota però spetta a loro per legge.", "cc:536", "Le persone a favore delle quali la legge riserva una quota di eredità"),

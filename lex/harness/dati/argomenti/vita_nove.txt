@@ -1,0 +1,105 @@
+# Vuoti trovati con le situazioni di ogni giorno (idee6, 28/12/2026).
+
+@ ar_targa_persa | circolazione | targa dell'auto persa o rubata
++ Se perdi la targa o te la rubano devi fare denuncia entro quarantotto ore. {dlgs285:102 l'intestatario della carta di circolazione deve, entro quarantotto ore, farne denuncia agli organi di polizia}
++ Se dopo quindici giorni non si trova, devi chiedere una nuova immatricolazione. {dlgs285:102 Trascorsi quindici giorni dalla presentazione della denuncia di smarrimento o sottrazione anche di una sola delle targhe}
++ Intanto puoi circolare con un pannello bianco che riporta gli stessi numeri e lettere. {dlgs285:102 è consentita la circolazione del veicolo previa apposizione sullo stesso, a cura dell'intestatario, di un pannello a fondo bianco}
+> Tieni in auto la ricevuta della denuncia. Se arrivano multe prese da altri con quella targa, la denuncia serve per contestarle.
+? data in cui te ne sei accorto; ricevuta della denuncia; documenti dell'auto
+~ Mi è caduta la targa per strada e non la trovo | Hanno rubato la targa posteriore del furgone | Ho perso la targa dopo l'alluvione, posso guidare? | Quanto tempo ho per denunciare la targa smarrita? | Devo rifare l'immatricolazione se perdo una targa sola? | Posso scrivere la targa su un cartone finché arriva quella nuova? | La targa del motorino è sparita nel parcheggio | Mi hanno portato via tutte e due le targhe di notte | La targa è rovinata e non si legge più | Che succede se giro senza la targa davanti?
+
+@ ar_riconoscere_prima_nascita | famiglia | riconoscere un figlio prima che nasca
++ Se non siete sposati, il padre può riconoscere il figlio già durante la gravidanza, insieme alla madre o dopo di lei e con il suo consenso. {dpr396:44 Il riconoscimento di un figlio nascituro puo' essere fatto dal padre o contestualmente a quello della gestante o dopo il riconoscimento di quest'ultima}
++ Si va all'ufficio di stato civile del Comune, oppure si fa con un atto pubblico; vale anche per testamento. {cc:254 posteriore alla nascita o al concepimento, davanti ad un ufficiale dello stato civile o in un atto pubblico o in un testamento}
++ L'ufficio rilascia subito una copia della dichiarazione. {dpr396:44 rilascia di ufficio a chi la effettua copia di tale dichiarazione}
+> È utile se il padre lavora lontano, sta male o teme di non poter essere presente alla nascita. Portate i documenti e il certificato di gravidanza.
+? documenti dei genitori; certificato di gravidanza; eventuale matrimonio con altri
+~ Posso riconoscere mio figlio prima che nasca? | Parto per lavoro e temo di non esserci quando nasce | Non siamo sposati e il bambino nasce a marzo | Il mio compagno è molto malato e vuole riconoscere il bimbo adesso | Come facciamo a dare il cognome del papà se non siamo marito e moglie? | Siamo conviventi e aspettiamo una bambina | Si può andare in Comune durante la gravidanza per la paternità? | Se muoio prima del parto mio figlio risulta mio? | Sono incinta e vorrei che il padre fosse già sulle carte | Basta che vada solo io a dichiarare il nascituro?
+
+@ ar_visto_negato | immigrazione | visto d'ingresso rifiutato dall'ambasciata
++ Se mancano i requisiti, l'ambasciata o il consolato nega il visto e deve comunicarlo in una lingua che la persona capisce. {dlgs286:4 comunica il diniego allo straniero in lingua a lui comprensibile, o, in mancanza, in inglese, francese, spagnolo o arabo}
++ Per i visti di famiglia, di lavoro, di studio e di cura il rifiuto deve sempre spiegare il perché. {dlgs286:4 salvo quando riguarda le domande di visto presentate ai sensi degli articoli 22, 24, 26, 27, 28, 29, 36 e 39}
++ Per i visti di famiglia si fa opposizione al tribunale ordinario, sezione immigrazione. {dlgs286:30 l'interessato può proporre opposizione all'autorità giudiziaria ordinaria} {dlgs150:20 È competente il tribunale sede della sezione specializzata in materia di immigrazione}
++ Per gli altri visti si ricorre al TAR entro sessanta giorni. {cpa:29 si propone nel termine di decadenza di sessanta giorni}
++ Chi presenta documenti falsi si vede respingere la domanda. {dlgs286:4 La presentazione di documentazione falsa o contraffatta o di false attestazioni a sostegno della domanda di visto comporta automaticamente}
+> Conserva la busta o la mail con la data del rifiuto: il termine parte da lì.
+? provvedimento di rifiuto e data; tipo di visto; documenti presentati
+~ L'ambasciata non ha dato il visto a mia moglie | Hanno respinto la domanda di visto di mio fratello | Il consolato dice che i documenti non bastano | Mia madre voleva venire a trovarmi e le hanno negato il visto turistico | Visto di studio rifiutato senza spiegazioni | Si può fare ricorso contro l'ambasciata? | Mio marito aspetta all'estero e il visto è stato negato | Il lavoratore che voglio assumere non ottiene il visto d'ingresso | Quanto tempo ho per contestare il rifiuto del consolato? | Mi hanno scritto dal consolato che il visto non viene rilasciato | Vorrei invitare un'amica dall'estero ma non le danno il visto
+
+@ ar_permesso_in_attesa | immigrazione | permesso di soggiorno che non arriva mai
++ La questura dovrebbe rispondere entro novanta giorni dalla domanda, trenta per il permesso unico di lavoro. {dlgs286:5 Il permesso di soggiorno è rilasciato, rinnovato o convertito entro} {dlgs286:5 il permesso unico è rilasciato dal questore entro il termine di trenta giorni dal completamento della domanda}
++ Finché aspetti puoi restare in Italia e lavorare, purché tu abbia la ricevuta della domanda. {dlgs286:5 lo straniero può legittimamente soggiornare nel territorio dello Stato e svolgere temporaneamente attività lavorativa} {dlgs286:5 la ricevuta attestante l'avvenuta presentazione della richiesta di rilascio, di rinnovo o di conversione del permesso di soggiorno}
+> Porta sempre con te la ricevuta e mostrane una copia al datore. Se il ritardo è lungo, l'avvocato può diffidare la questura e poi rivolgersi al giudice contro il silenzio.
+? ricevuta della domanda e data; tipo di permesso; convocazioni ricevute
+~ Aspetto il permesso di soggiorno da un anno | La questura non mi dà ancora il rinnovo | Ho solo la ricevuta delle poste, posso lavorare? | Il datore non mi assume perché il permesso è in rinnovo | Ho fatto le impronte a maggio e non so più niente | Posso firmare un contratto con la ricevuta del permesso? | Quanto ci mette la questura a dare il permesso? | Sul sito la mia pratica è sempre in lavorazione | Ho chiesto la conversione da studio a lavoro e nessuno risponde | Con il permesso scaduto e la domanda di rinnovo sono in regola? | La mia badante aspetta il permesso da dieci mesi
+
+@ ar_stipendio_restituito | lavoro | datore che vuole indietro una parte dello stipendio
++ Il datore non può farsi ridare una parte dello stipendio: la paga ti spetta per il lavoro fatto ed è tutelata dalla Costituzione. {cost:36 Il lavoratore ha diritto ad una retribuzione proporzionata alla quantità e qualità del suo lavoro}
++ Se ti minaccia di licenziarti per avere quei soldi può essere estorsione, punita da cinque a dieci anni. {cp:629 mediante violenza o minaccia, costringendo taluno a fare o ad omettere qualche cosa, procura a sé o ad altri un ingiusto profitto con altrui danno, è punito con la reclusione da cinque a dieci anni}
++ I soldi già restituiti si possono chiedere indietro. {cc:2033 Chi ha eseguito un pagamento non dovuto ha diritto di ripetere ciò che ha pagato}
+> Conserva i messaggi, i prelievi in contanti fatti dopo ogni bonifico e i nomi di chi ha visto. Non firmare ricevute per somme mai avute.
+? buste paga e bonifici; prelievi in contanti; messaggi o testimoni
+~ Il capo mi paga con il bonifico e poi vuole trecento euro in contanti | Ogni mese devo ridare una parte della paga al titolare | Mi ha detto che se non gli restituisco i soldi mi manda via | Sulla busta c'è una cifra ma in tasca me ne resta la metà | Il padrone vuole indietro la tredicesima | Devo prelevare e portargli i contanti il giorno dopo lo stipendio | A tutti noi operai chiede di ridare duecento euro al mese | Mi fa firmare per milleduecento e me ne lascia ottocento | Vuole che gli ridia i soldi dei contributi | Se denuncio che devo ridare la paga perdo il posto? | Lavoro in un negozio e la proprietaria si riprende parte dello stipendio
+
+@ ar_casa_vale_di_piu | tributario | Fisco che dice che la casa comprata vale di più
++ Se per l'ufficio la casa vale più del prezzo scritto nell'atto, può rettificare il valore e chiederti la differenza d'imposta, con interessi e sanzioni. {dpr131:52 provvede con lo stesso atto alla rettifica e alla liquidazione della maggiore imposta, con gli interessi e le sanzioni}
++ Deve spiegare come è arrivato a quel valore: se manca la spiegazione l'accertamento è nullo. {dpr131:52 deve indicare i presupposti di fatto e le ragioni giuridiche che lo hanno determinato} {dpr131:52 L'accertamento e' nullo se non sono osservate le disposizioni}
++ Il confronto va fatto con vendite di immobili simili degli ultimi tre anni. {dpr131:51 anteriori di non oltre tre anni alla data dell'atto}
++ L'avviso deve arrivare entro due anni dalla registrazione. {dpr131:76 entro il termine di decadenza di due anni}
+> Il ricorso si fa entro sessanta giorni. Una perizia con le foto dello stato della casa aiuta molto. Per la casa di abitazione comprata da un privato chiedendo il prezzo-valore, questa rettifica di regola non si fa.
+? avviso ricevuto e data; atto di acquisto; perizia o foto della casa
+~ L'Agenzia delle Entrate dice che ho pagato la casa troppo poco | È arrivato un avviso perché il prezzo dell'atto è basso | Ho comprato un rudere e il Fisco lo valuta come una casa nuova | Mi chiedono altra imposta di registro sul terreno comprato | Il valore dichiarato dal notaio non va bene all'ufficio | Come fa il Fisco a dire quanto vale il mio negozio? | Avviso di rettifica e liquidazione per un acquisto di due anni fa | Hanno confrontato la mia casa con una in centro | Ho comprato un capannone e ora vogliono la differenza d'imposta | Posso contestare la stima dell'Agenzia sulla casa? | Il prezzo era vero, perché devo pagare di più?
+
+@ ar_viaggio_cambiato | turismo | programma della vacanza cambiato durante il viaggio
++ Chi organizza il viaggio risponde di tutti i servizi promessi, anche se li svolgono altri. {dlgs79:42 L'organizzatore è responsabile dell'esecuzione dei servizi turistici previsti dal contratto di pacchetto turistico}
++ Segnala subito il problema: deve rimediare, altrimenti puoi arrangiarti tu e farti rimborsare le spese. {dlgs79:42 il viaggiatore può ovviare personalmente al difetto e chiedere il rimborso delle spese necessarie, ragionevoli e documentate}
++ Hai diritto a una riduzione del prezzo per il periodo rovinato, e al risarcimento salvo che la causa sia inevitabile e straordinaria. {dlgs79:43 Il viaggiatore ha diritto a un'adeguata riduzione del prezzo per il periodo durante il quale vi sia stato difetto di conformità} {dlgs79:43 è dovuto a circostanze inevitabili e straordinarie}
+> Fai foto e scrivi all'agenzia già durante il viaggio. Conserva il programma originale: è la prova di quello che era promesso.
+? programma e contratto; segnalazioni fatte; ricevute delle spese in più
+~ La nave ha cambiato itinerario e abbiamo saltato la Grecia | Le escursioni comprese nel pacchetto non le hanno fatte | Il tour prevedeva sei città e ne abbiamo viste tre | Ci hanno spostati in un villaggio diverso da quello prenotato | La guida in italiano non c'era, solo in inglese | In crociera hanno tolto una tappa senza rimborso | Hanno accorciato il viaggio organizzato di due giorni | A metà vacanza ci hanno cambiato albergo | Il safari promesso nel programma è stato cancellato sul posto | Posso avere indietro una parte del prezzo del tour? | L'agenzia dice che il cambio di programma era previsto
+
+@ ar_separati_in_casa | famiglia | vivere separati nella stessa casa
++ Vivere da separati sotto lo stesso tetto non basta: per la legge restate marito e moglie, con gli stessi obblighi. {cc:143 Dal matrimonio deriva l'obbligo reciproco alla fedeltà, all'assistenza morale e materiale, alla collaborazione nell'interesse della famiglia e alla coabitazione}
++ Il tempo per il divorzio non parte da quando dormite in stanze diverse, ma dall'udienza di separazione o dall'accordo firmato davanti agli avvocati o in Comune: un anno se c'è causa, sei mesi se siete d'accordo. {l898:3 da almeno dodici mesi dalla data dell'udienza di comparizione dei coniugi nella procedura di separazione personale e da sei mesi nel caso di separazione consensuale}
++ Una volta chiesta la separazione, puoi andare via di casa senza che sia una colpa. {cc:146 costituisce giusta causa di allontanamento dalla residenza familiare}
+> Se non potete permettervi due case, si può mettere per iscritto chi usa le stanze e chi paga che cosa anche durante la separazione.
+? data del matrimonio; figli; chi è proprietario della casa
+~ Io e mio marito dormiamo in stanze diverse da due anni | Viviamo da separati ma nella stessa casa perché non abbiamo i soldi | Siamo separati in casa, posso già divorziare? | Non ci parliamo più da anni ma abitiamo insieme | Mia moglie dice che siamo già separati perché non dormiamo insieme | Contano gli anni in cui abbiamo vissuto in camere separate? | Ognuno fa la sua vita sotto lo stesso tetto | Se ho un'altra persona mentre viviamo ancora insieme rischio qualcosa? | Da quando siamo separati in casa lui non paga più niente | Siamo in casa come due coinquilini, come si mette in regola?
+
+@ ar_spari_vicino | penale | vicino che spara o usa un fucile vicino alle case
++ Sparare in un luogo abitato, o vicino alle case e alle strade, senza licenza dell'autorità è un reato. {cp:703 in un luogo abitato o nelle sue adiacenze, o lungo una pubblica via o in direzione di essa spara armi da fuoco} {tulps:57 Senza licenza dell'autorità locale di pubblica sicurezza non possono spararsi armi da fuoco}
++ Chi ferisce un animale per crudeltà o senza necessità rischia da sei mesi a due anni, e di più se muore. {cp:544ter per crudeltà o senza necessità, cagiona una lesione ad un animale} {cp:544ter deriva la morte dell'animale}
+> Se senti spari vicino a casa chiama subito il 112: i carabinieri possono anche controllare e ritirare le armi. Annota giorni e ore e fai fotografie dei segni.
+? giorni e orari; foto o video; testimoni
+~ Il vicino spara ai piccioni dal balcone | Un uomo usa la carabina in giardino accanto a casa mia | Dal terreno accanto sparano la domenica mattina | Ho trovato dei pallini di piombo sul tetto | Hanno sparato al mio gatto con un fucile ad aria | Il mio vicino si allena con la pistola nell'orto | È legale sparare ai cinghiali vicino alle case? | Un proiettile ha rotto il vetro della mia cucina | Il figlio del vicino spara con il piombino verso il mio cortile | Ho paura perché il vicino gira con il fucile | Spara in aria a Capodanno ogni anno
+
+@ ar_reazione_provocazione | penale | avere reagito a un insulto o a una provocazione
++ Reagire con le mani a un insulto resta un reato, ma se eri in stato d'ira per un fatto ingiusto dell'altro la pena è più bassa. {cp:62 l'aver reagito in stato di ira, determinato da un fatto ingiusto altrui}
++ Uno schiaffo o una spinta senza ferite si punisce solo se l'altro fa querela. {cp:581 se dal fatto non deriva una malattia nel corpo o nella mente, è punito, a querela della persona offesa}
++ Se invece hai solo risposto con parole offensive, subito dopo l'offesa e in stato d'ira, non sei punibile. {cp:599 nello stato d'ira determinato da un fatto ingiusto altrui, e subito dopo di esso}
+> È diverso dalla legittima difesa, che vale solo per fermare un'aggressione in corso. Raccogli i nomi di chi ha sentito l'insulto.
+? che cosa è successo prima; testimoni o video; eventuale referto dell'altro
+~ Ha offeso mia madre e l'ho spinto a terra | Mi provocava da un'ora e alla fine ho reagito | Gli ho tirato un pugno perché mi ha sputato | Rischio qualcosa se ho risposto a una provocazione? | Ho perso la testa dopo che ha toccato mia figlia | Mi ha tagliato la strada e insultato, sono sceso e l'ho strattonato | Ha cominciato lui con le parolacce e io gli ho risposto uguale | La provocazione è una scusante? | Ho risposto male su internet a uno che mi aveva offeso | Mi ha riso in faccia e gli ho rotto gli occhiali
+
+@ ar_corrente_rubata | penale | vicino o inquilino che ruba la corrente dal mio contatore
++ Attaccarsi alla luce di un altro è furto: per la legge anche l'energia elettrica è una cosa che si può rubare. {cp:624 si considera cosa mobile anche l'energia elettrica e ogni altra energia che abbia un valore economico}
++ Si può chiedere al colpevole il rimborso di tutti i consumi. {cc:2043 obbliga colui che ha commesso il fatto a risarcire il danno}
+> Non staccare i fili da solo: chiama il distributore per una verifica del contatore e fatti lasciare il verbale, poi vai dai carabinieri. Di regola serve la querela, entro tre mesi.
+? bollette prima e dopo; verbale del tecnico; foto del cavo
+~ Il vicino si è attaccato al mio contatore | Pago bollette altissime e ho scoperto un cavo che va nell'altra casa | L'inquilino di sotto mi ruba la luce | Qualcuno usa la mia corrente in garage | Ho spento tutto e il contatore gira lo stesso | Il tecnico dice che c'è un allaccio abusivo alla mia linea | Il negozio accanto prende l'elettricità da me | Con la luce delle scale ricarica l'auto a spese di tutti | L'ex inquilino ha lasciato un filo collegato al mio impianto | Mi rubano l'acqua dal tubo del giardino | Come dimostro che mi stanno rubando l'elettricità?
+
+@ ar_residenza_negata | amministrativo | Comune che non vuole dare la residenza
++ La residenza va data a chi abita davvero nel Comune: chiederla è un obbligo, non un favore. {l1228:2 fatto obbligo ad ognuno di chiedere per se'} {cc:43 La residenza è nel luogo in cui la persona ha la dimora abituale}
++ Il Comune può controllare le condizioni della casa, ma il controllo non è di per sé un motivo di rifiuto. {l1228:1 possono dar luogo alla verifica, da parte dei competenti uffici comunali, delle condizioni igienico-sanitarie dell'immobile}
++ Anche chi non ha una casa ha diritto alla residenza, nel Comune dove tiene il suo domicilio. {l1228:2 la persona che non ha fissa dimora si considera residente nel comune dove ha stabilito il proprio domicilio}
+> Fatti dare il rifiuto per iscritto con i motivi. Contro il rifiuto ci si può rivolgere al prefetto o al tribunale ordinario, perché la residenza è un diritto.
+? domanda e rifiuto scritto; contratto di affitto o ospitalità; prove che abiti lì
+~ Il Comune non mi vuole dare la residenza | Il vigile è passato quando non c'ero e hanno respinto la residenza | Dicono che la casa è troppo piccola per darmi la residenza | Il proprietario non vuole che prenda la residenza nel suo appartamento | Vivo in un camper, posso avere la residenza? | Dormo da un amico e mi serve la residenza per il medico | Mi hanno rifiutato l'iscrizione all'anagrafe | Sto in una casa vacanze tutto l'anno e il Comune dice di no | Senza residenza non mi danno la tessera sanitaria | Sono senza casa e l'anagrafe non mi iscrive | Il Comune dice che l'abitazione non è a norma e quindi niente residenza
+
+@ ar_lavori_condominio_rate | condominio | non avere i soldi per i lavori del condominio
++ Se l'assemblea ha approvato i lavori, la tua parte è dovuta in proporzione ai millesimi, anche se hai votato contro. {cc:1123 sono sostenute dai condomini in misura proporzionale al valore della proprietà di ciascuno}
++ Prima dei lavori va creato un fondo; se il contratto prevede pagamenti a tappe, anche il fondo può essere versato a tappe. {cc:1135 costituendo obbligatoriamente un fondo speciale di importo pari all'ammontare dei lavori} {cc:1135 il fondo può essere costituito in}
++ Se non paghi, l'amministratore può chiedere subito un decreto ingiuntivo. {dispattcc:63 può ottenere un decreto di ingiunzione immediatamente esecutivo, nonostante opposizione}
+> Scrivi all'amministratore prima della scadenza e proponi un piano di rate: di solito è accettato. Controlla anche che la delibera e il riparto siano giusti: per contestarli ci sono trenta giorni.
+? verbale dell'assemblea; riparto delle spese; proposta di rate
+~ Mi chiedono dodicimila euro per il tetto del palazzo | Sono pensionata e non posso pagare i lavori dell'ascensore | Posso pagare a rate i lavori straordinari del condominio? | Hanno deciso il cappotto e io sono disoccupato | Se non pago la mia quota del tetto mi portano via la casa? | Ho votato no ai lavori, devo pagare lo stesso? | L'amministratore vuole tutta la somma prima di cominciare | Non riesco a versare il fondo per la facciata | Quanto tempo mi possono dare per pagare i lavori condominiali? | La spesa per il palazzo è troppo alta per me

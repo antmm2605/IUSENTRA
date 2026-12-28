@@ -1,0 +1,124 @@
+# Sport (d.lgs. 36/2021), calamità (d.lgs. 1/2018), deleghe digitali (CAD), famiglie con più cittadinanze (l. 218/1995), vita di tutti i giorni
+
+@ ar_sport_cambiare_squadra | sport | squadra che non lascia andare un atleta
++ Il vincolo che legava l'atleta alla società non esiste più. {dlgs36_2021:31 il vincolo sportivo si intende abolito}
++ Il contratto non può nemmeno vietarti di giocare altrove quando è finito. {dlgs36_2021:26 Il contratto non può contenere clausole di non concorrenza o, comunque, limitative della libertà professionale dello sportivo per il periodo successivo alla cessazione del contratto}
+> La nuova società può dover pagare un premio di formazione alla vecchia: non lo paghi tu. Guarda le date dei tesseramenti della tua federazione.
+? sport; età; scadenza del tesseramento; lettera della società
+~ La società non mi dà il nulla osta per cambiare squadra | Mio figlio vuole giocare con un'altra squadra e chiedono soldi | Il cartellino di mio figlio è della società? | Vogliono mille euro per lasciare andare la bambina | Esiste ancora il vincolo sportivo? | La pallavolo mi tiene bloccata per un anno | Ho firmato un contratto che mi vieta di giocare in zona | Posso cambiare squadra a metà stagione? | Il presidente minaccia di non farmi più giocare | La vecchia squadra vuole un premio dalla nuova
+
+@ ar_sport_istruttore_pagato | sport | istruttore o allenatore pagato da una società dilettantistica
++ Chi insegna o allena per soldi è un lavoratore sportivo e ha dei diritti. {dlgs36_2021:25 l'allenatore, l'istruttore, il direttore tecnico} {dlgs36_2021:25 esercita l'attività sportiva verso un corrispettivo}
++ Fino a ventiquattro ore a settimana si presume una collaborazione autonoma. {dlgs36_2021:28 non supera le ventiquattro ore settimanali}
++ Fino a quindicimila euro l'anno non si pagano tasse. {dlgs36_2021:36 fino all'importo complessivo annuo di euro 15.000}
++ I contributi si pagano solo sopra i primi cinquemila euro. {dlgs36_2021:35 sulla parte di compenso eccedente i primi 5.000,00 euro annui}
+> Devi dichiarare alla società quanto hai preso da tutte le altre nell'anno. Se hai orari e ordini come un dipendente, può essere lavoro dipendente.
+? ore; compenso; contratto; altre società
+~ Insegno in palestra e mi pagano in nero | Alleno i bambini del calcio tre volte a settimana, che contratto serve? | Quante tasse paga un istruttore di nuoto? | La società non mi paga l'ultimo mese di allenamenti | Sono istruttrice di yoga in un'associazione sportiva | Lavoro in piscina trenta ore, sono dipendente? | Prendo ottomila euro dallo sport, pago i contributi? | Il maestro di tennis deve avere la partita IVA? | Lavoro per due società sportive diverse | Sono arbitro e mi pagano a partita
+
+@ ar_sport_volontario | sport | volontario in una società sportiva
++ Il volontario non può essere pagato. {dlgs36_2021:29 non sono retribuite in alcun modo, nemmeno dal beneficiario}
++ Può avere un rimborso fisso fino a quattrocento euro al mese per le manifestazioni. {dlgs36_2021:29 nel limite complessivo di 400 euro mensili}
+> Il rimborso va deciso prima dalla società e comunicato. Chi è volontario non può avere nella stessa società anche un lavoro pagato.
+? società; attività; somme ricevute
+~ Faccio il volontario in una squadra e mi danno un rimborso | Quanto può dare di rimborso una società sportiva? | Aiuto alle partite e mi pagano la benzina | Il presidente mi chiama volontario ma lavoro ogni giorno | Posso essere dipendente e volontario nella stessa associazione sportiva? | Accompagno i ragazzi alle gare gratis | Il rimborso al volontario sportivo va dichiarato? | Papà volontario alla partita si fa male | La società mi dà trecento euro al mese come rimborso | Volontario al bar del campo sportivo
+
+@ ar_sport_figlio_tesseramento | sport | iscrivere un figlio a uno sport se un genitore non vuole
++ Basta la firma di un genitore, ma se l'altro non è d'accordo decide il giudice. {dlgs36_2021:16 Essa può essere compiuta disgiuntamente da ciascun genitore} {dlgs36_2021:16 in caso di disaccordo}
++ Dai quattordici anni serve anche il sì del ragazzo. {dlgs36_2021:16 non può essere tesserato se non presta personalmente il proprio assenso} {dlgs36_2021:16 Il minore che abbia compiuto i}
++ Un minore straniero può essere tesserato anche senza permesso, se va a scuola da almeno un anno. {dlgs36_2021:16 siano iscritti da almeno un anno a una qualsiasi classe dell'ordinamento scolastico italiano}
+> Scrivi all'altro genitore perché quello sport fa bene al figlio e quanto costa. Il giudice guarda i desideri del ragazzo.
+? età; sport; accordi di separazione
+~ Il mio ex non vuole che nostro figlio faccia pugilato | Ho iscritto mia figlia a danza senza dirlo al padre | Il padre ha tesserato il bambino senza chiedermelo | Mio figlio di quindici anni non vuole più giocare a calcio | Serve la firma di tutti e due i genitori per il calcio? | Mio figlio è straniero senza permesso, può giocare in squadra? | L'altro genitore non porta il bambino agli allenamenti | Chi paga lo sport del figlio dopo la separazione? | Ragazzo di sedici anni tesserato senza la sua firma | Il giudice può decidere lo sport di mio figlio?
+
+@ ar_sport_contratto_atleta | sport | contratto di un atleta con la società
++ Il contratto può durare al massimo otto anni. {dlgs36_2021:26 un termine finale non superiore a}
++ Può passare a un'altra società solo se l'atleta è d'accordo. {dlgs36_2021:26 purché vi consenta l'altra parte}
++ Le liti possono essere decise da un arbitro, se il contratto lo dice. {dlgs36_2021:26 una clausola compromissoria con la quale le controversie concernenti l'attuazione del contratto}
+> Le regole normali sui licenziamenti non valgono tutte. Leggi anche l'accordo collettivo e il regolamento della federazione.
+? contratto; scadenza; società; federazione
+~ Sono un calciatore e la società non mi paga | La squadra vuole vendermi e io non voglio andare | Il mio contratto sportivo è di dieci anni, è valido? | Mi hanno messo fuori rosa | La società vuole tagliarmi lo stipendio dopo la retrocessione | Posso liberarmi da un contratto di pallacanestro? | Il contratto dice che decidono gli arbitri | Sono una ciclista professionista senza stipendio da tre mesi | Ho firmato con due squadre | Il procuratore vuole una percentuale sul mio contratto
+
+@ ar_sport_lavoratore_infortunio | sport | atleta o istruttore pagato che si fa male, si ammala o aspetta un figlio
++ Chi è dipendente è assicurato all'INAIL. {dlgs36_2021:34 sono sottoposti al relativo obbligo assicurativo}
++ I collaboratori hanno l'assicurazione sportiva obbligatoria. {dlgs36_2021:34 si applica esclusivamente la tutela assicurativa obbligatoria prevista}
++ Valgono anche le regole su malattia, maternità e disoccupazione, secondo il contratto. {dlgs36_2021:33 a tutela della malattia, dell'infortunio, della gravidanza, della maternità e della genitorialità}
+> Denuncia l'infortunio alla società e all'assicurazione della federazione nei giorni scritti nella polizza. Se la struttura era pericolosa puoi chiedere anche i danni.
+? contratto; data; polizza della federazione
+~ Alleno e sono incinta, ho la maternità? | Il giocatore infortunato ha diritto allo stipendio? | Mi sono fatto male mentre allenavo i ragazzi | L'assicurazione della federazione mi paga poco | Maestra di danza con un braccio rotto | Atleta dilettante pagato e malattia | La società non ha fatto la denuncia di infortunio | Istruttore di sci caduto durante la lezione | Finita la stagione posso avere la disoccupazione?
+
+@ ar_sport_utili_societa | sport | guadagni di un'associazione o società sportiva dilettantistica
++ Non può dividere i guadagni fra soci, allenatori o dirigenti. {dlgs36_2021:8 è vietata la distribuzione, anche indiretta, di utili ed avanzi di gestione}
++ Deve scrivere nello statuto che non ha scopo di lucro e iscriversi al registro nazionale. {dlgs36_2021:7 l'assenza di fini di lucro} {dlgs36_2021:10 mediante l'iscrizione}
++ Il bar o altre attività sono possibili solo come aggiunta. {dlgs36_2021:9 abbiano carattere secondario e strumentale rispetto alle attività istituzionali}
+> Stipendi gonfiati, affitti troppo alti pagati al presidente o spese private contano come guadagni divisi di nascosto: si perdono le agevolazioni.
+? statuto; bilancio; registro
+~ Il presidente della società sportiva si prende i soldi | Vorrei aprire una palestra come associazione sportiva | Che cosa serve per aprire una scuola di danza senza scopo di lucro? | La nostra associazione sportiva ha fatto un utile | Siamo una ASD e il Fisco ci contesta che siamo un'azienda | Possiamo aprire un bar nella sede sportiva? | Iscrizione al registro delle attività sportive | I soci possono dividersi gli incassi della palestra? | La società sportiva paga l'affitto al presidente | Statuto di una squadra dilettantistica
+
+@ ar_sport_animali | sport | cavalli e altri animali usati nello sport
++ Chi usa un animale nello sport deve curarlo e farlo stare bene. {dlgs36_2021:19 sono tenuti a preservarne il benessere}
++ Sono vietati gli allenamenti che fanno male all'animale. {dlgs36_2021:19 Sono vietati metodi di addestramento e di allenamento che possono danneggiare la salute}
++ La federazione può togliere la tessera. {dlgs36_2021:21 fino alla revoca dell'affiliazione, per le società e le associazioni sportive, o del tesseramento}
+> Se l'animale è maltrattato è anche un reato: chiama i carabinieri forestali o l'ASL veterinaria e fai foto.
+? animale; luogo; foto; veterinario
+~ Al maneggio picchiano i cavalli | Fanno gareggiare un cavallo zoppo | Cani da corsa tenuti in gabbia tutto il giorno | L'istruttore usa la frusta con il pony | Chi controlla i cavalli delle gare? | Ho il cavallo a pensione e non lo curano | Il palio del paese è pericoloso per gli animali | Hanno drogato il cavallo prima della corsa | Il mio cane fa agility e l'addestratore usa il collare elettrico | Un cavallo a fine carriera può essere macellato?
+
+@ ar_aiuti_dopo_alluvione | calamità | aiuti dopo alluvione, terremoto o frana
++ Il Governo può dichiarare lo stato di emergenza e dare i primi aiuti a famiglie e imprese. {dlgs1_2018:24 delibera lo stato d'emergenza di rilievo nazionale} {dlgs1_2018:25 prime misure economiche di immediato sostegno al tessuto economico e sociale}
++ Poi si contano i danni e lo Stato può dare contributi, nei limiti dei soldi disponibili. {dlgs1_2018:25 alla ricognizione dei fabbisogni per il ripristino delle strutture} {dlgs1_2018:28 forme di ristoro in favore dei soggetti pubblici, privati e attività economiche}
++ Se sei assicurato, il contributo copre solo quello che l'assicurazione non paga. {dlgs1_2018:28 solo fino alla concorrenza dell'eventuale differenza}
+> Fai foto prima di pulire, conserva fatture e chiedi al Comune il modulo per la segnalazione dei danni: i termini sono brevi.
+? Comune; data; danni; assicurazione
+~ L'alluvione mi ha distrutto la cucina, chi mi aiuta? | Il fiume è entrato in negozio | Dopo il terremoto non posso rientrare in casa | A chi chiedo i soldi per i danni della frana? | Il Comune raccoglie le domande per i danni del maltempo | Ho l'assicurazione, posso avere anche il contributo pubblico? | La mia auto è stata portata via dall'acqua | Tromba d'aria sul capannone | Contributo per chi è fuori casa dopo il terremoto | Quanto tempo ho per segnalare i danni dell'alluvione?
+
+@ ar_ordine_evacuare | calamità | ordine di lasciare la casa per un pericolo
++ Gli ordini della protezione civile vanno rispettati. {dlgs1_2018:31 hanno il dovere di ottemperare alle disposizioni impartite dalle autorità di protezione civile}
++ Il Sindaco può ordinarlo con urgenza quando c'è un pericolo grave. {tuel:54 al fine di prevenire e di eliminare gravi pericoli che minacciano l'incolumità pubblica}
+> Chi resta rischia una denuncia e mette in pericolo i soccorritori. Chiedi al Comune dove dormire e se c'è un contributo per l'alloggio.
+? ordinanza; motivo; dove abiti
+~ Il sindaco ci ordina di lasciare la casa per la frana | Devo evacuare ma ho gli animali | Mio padre non vuole uscire di casa nonostante l'allerta | I vigili del fuoco dicono che la casa è pericolante | Posso rientrare un'ora per prendere vestiti e medicine? | Allerta rossa e ordine di stare ai piani alti | Quanto dura un'ordinanza di sgombero? | Chi mi paga l'albergo se devo lasciare casa per il pericolo? | L'ordinanza di sgombero è sbagliata, la mia casa è sicura | Disinnesco di una bomba, devo andare via per forza?
+
+@ ar_delega_servizi_online | digitale | delegare un familiare per i servizi pubblici online
++ Puoi delegare al massimo due persone a usare i servizi online per te. {dlgs82:64ter non più di due soggetti iscritti}
++ La delega si fa online o in Comune e si può togliere quando vuoi. {dlgs82:64ter recandosi presso gli uffici del comune di residenza} {dlgs82:64ter La delega è revocabile in ogni momento}
++ Tutore e amministratore di sostegno possono entrare per la persona che assistono. {dlgs82:64ter relative alla qualifica di tutore, di curatore o di amministratore di sostegno}
+> Non dare mai a nessuno la tua password SPID: è tua e basta. INPS e Agenzia delle Entrate hanno già una loro delega.
+? persona da aiutare; servizio; documento
+~ Mia madre non sa usare SPID, posso entrare per lei? | Come delego mio figlio per il sito dell'INPS? | Uso lo SPID di mio padre, è un problema? | Sono amministratore di sostegno e non riesco ad accedere al suo fascicolo | Nonna di novant'anni e i servizi del Comune online | Delega per vedere i referti di mio marito | Voglio togliere la delega digitale a mia sorella | Quante persone posso delegare per i servizi online? | Il CAF mi chiede le credenziali SPID | Senza telefono come accedo al sito del Comune?
+
+@ ar_riconoscere_figlio_straniero | famiglia | riconoscere un figlio quando un genitore è straniero
++ Si guarda la legge del Paese del figlio o, se è più favorevole, quella di chi lo riconosce. {l218_1995:35 dalla legge nazionale del figlio al momento della nascita, o se più favorevole, dalla legge nazionale del soggetto che fa il riconoscimento}
++ Se quelle leggi non lo permettono vale la legge italiana. {l218_1995:35 se tali leggi non prevedono il riconoscimento si applica la legge italiana}
+> Porta in Comune passaporto, atto di nascita tradotto e legalizzato. Il figlio riconosciuto da un italiano di solito diventa italiano.
+? cittadinanze; atto di nascita; Paese
+~ La mia compagna è marocchina, come riconosco nostro figlio? | Il consolato non riconosce la paternità fuori dal matrimonio | Ho un figlio in Brasile e voglio riconoscerlo | Il Comune chiede documenti che il mio Paese non dà | Mio figlio è nato in Romania da una donna sposata con un altro | Riconoscimento di un figlio con mamma senza documenti | Padre italiano e madre straniera non sposati | Nel mio Paese non esiste il riconoscimento
+
+@ ar_provvedimento_estero_persona | famiglia | tutela, cambio di nome o altro provvedimento straniero su una persona
++ Vale in Italia senza un'altra causa, se rispetta i diritti di difesa e i principi italiani. {l218_1995:65 Hanno effetto in Italia i provvedimenti stranieri relativi alla capacità delle persone nonché all'esistenza di rapporti di famiglia o di diritti della personalità} {l218_1995:65 purché non siano contrari all'ordine pubblico}
++ Se un ufficio non lo accetta, si va in Corte d'appello. {l218_1995:67 in caso di mancata ottemperanza o di contestazione del riconoscimento}
+> Servono traduzione giurata e legalizzazione o apostille. Fra Paesi europei le regole sono più semplici.
+? Paese; documento; ufficio che rifiuta
+~ Un giudice svizzero mi ha nominato tutore di mio zio | Ho cambiato cognome all'estero e il Comune non lo accetta | La sentenza di tutela americana vale in Italia? | Mia nipote ha un tutore nominato in Ucraina | Il Comune rifiuta l'atto straniero di mia madre | Affidamento del nipote deciso in Marocco con la kafala | Ho cambiato sesso all'estero, vale in Italia? | L'interdizione fatta in Germania vale per la banca italiana? | Provvedimento inglese sulla paternità da registrare in Italia | Che cosa serve per usare in Italia una decisione straniera su una persona?
+
+@ ar_dati_medici_sbagliati | salute | errore o scambio di dati nella cartella clinica o nel referto
++ I dati devono essere esatti e puoi chiedere di correggerli senza ritardo. {gdpr:16 la rettifica dei dati personali inesatti che lo riguardano senza ingiustificato ritardo}
++ Se per l'errore ti hanno curato male puoi chiedere i danni alla struttura. {l24:7 delle loro condotte dolose o colpose}
+> Scrivi alla direzione sanitaria con copia del referto. La cartella non si cancella: si aggiunge la correzione con la data. Se c'è stato uno scambio, chiedi di avvisare anche l'altro paziente.
+? referto; ospedale; conseguenze
+~ Nella mia cartella clinica c'è una malattia che non ho | Mi hanno dato il referto di un altro paziente | Hanno scambiato le mie analisi del sangue | Il gruppo sanguigno sul referto è sbagliato | Il pronto soccorso ha scritto che ero ubriaco e non è vero | Diagnosi sbagliata per uno scambio di biopsie | Nel fascicolo sanitario risulta un ricovero non mio | Il medico ha scritto cose false nella cartella | Come correggo un errore nel verbale del pronto soccorso? | Radiografia con il nome di un'altra persona
+
+@ ar_scuolabus_bambino | scuola | bambino lasciato alla fermata o dimenticato sullo scuolabus
++ Chi trasporta il bambino deve portarlo sano e salvo e risponde dei danni. {cc:1681 risponde dei sinistri che colpiscono la persona del viaggiatore durante il viaggio}
++ I genitori possono autorizzare il figlio a salire e scendere da solo: allora la scuola e il Comune non rispondono della sorveglianza alla fermata. {dl148_2017:19bis esonera dalla responsabilità connessa all'adempimento dell'obbligo di vigilanza}
++ Lasciare da solo un bambino piccolo può essere un reato. {cp:591 Chiunque abbandona una persona minore degli anni quattordici}
+> Scrivi subito a Comune, scuola e ditta. Controlla che cosa avevi firmato all'inizio dell'anno.
+? età; autorizzazione firmata; che cosa è successo
+~ Lo scuolabus ha lasciato mio figlio alla fermata sbagliata | L'autista ha dimenticato la bambina addormentata sul pulmino | Lo scuolabus non ha aspettato la nonna e ha fatto scendere il bambino | Mio figlio di otto anni è sceso da solo dal pulmino | Mio figlio si è fatto male sullo scuolabus | Il pulmino della scuola non ha le cinture | Lo scuolabus è passato in anticipo e il bambino è rimasto a piedi | Il Comune vuole una firma per far scendere i bambini da soli | Hanno escluso mio figlio dallo scuolabus perché disturba | Chi risponde se un bambino viene investito alla fermata?
+
+@ ar_dimenticato_sul_bus | vita quotidiana | oggetto dimenticato su autobus, treno, taxi o in piscina
++ Chi trova una cosa deve ridarla al proprietario o portarla al Comune. {cc:927 Chi trova una cosa mobile deve restituirla al proprietario}
++ Hai un anno per riprenderla. {cc:929 Trascorso un anno dall'ultimo giorno della pubblicazione senza che si presenti il proprietario}
++ Chi se la tiene paga i danni e una sanzione fino a ottomila euro. {dlgs7_2016:4 avendo trovato denaro o cose da altri smarrite, se ne appropria} {dlgs7_2016:4 da euro cento a euro ottomila}
+> Chiama subito l'ufficio oggetti smarriti dell'azienda di trasporto con numero del bus, ora e posto. Blocca telefono e carte.
+? mezzo; ora; oggetto; segni particolari
+~ Ho lasciato lo zaino sull'autobus | Ho dimenticato il telefono in taxi | Ho perso gli occhiali in piscina | Il portafoglio è rimasto sul treno | L'autista dice che non ha trovato niente | Dove si trovano gli oggetti smarriti in metropolitana? | Quanto tempo tengono gli oggetti smarriti? | Il tassista ha il mio computer e non me lo ridà | Ho dimenticato la giacca al ristorante e non c'è più

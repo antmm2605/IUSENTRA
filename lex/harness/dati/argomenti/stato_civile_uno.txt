@@ -1,0 +1,114 @@
+# Stato civile: nascita, morte, unione civile, documenti (d.P.R. 396/2000 e norme collegate). 28/12/2026.
+
+@ ar_dichiarare_nascita | persone | registrare la nascita di un figlio
++ Può farlo uno dei genitori, entro dieci giorni in Comune o entro tre giorni in ospedale. {dpr396:30 La dichiarazione puo' essere resa, entro dieci giorni dalla nascita, presso il comune nel cui territorio e' avvenuto il parto o in alternativa, entro tre giorni, presso la direzione sanitaria}
++ Se siete sposati basta uno solo; se non siete sposati ognuno riconosce il figlio in quell'atto o con una dichiarazione a parte, quindi andateci insieme. {cc:254 è fatto nell'atto di nascita, oppure con una apposita dichiarazione}
+> Porta i documenti e l'attestazione di nascita dell'ospedale. Si può scegliere anche il Comune di residenza.
+? data e luogo della nascita; attestazione; genitori sposati o no; cognome scelto
+~ È nato mio figlio, dove lo registro? | Quanti giorni ho per dichiarare la nascita? | Posso registrare la bambina da sola se mio marito è via? | Non siamo sposati, chi va in Comune per il neonato? | Abbiamo partorito in un'altra città e vogliamo registrarlo a casa | Serve il certificato dell'ospedale per la nascita? | Il papà può andare da solo a registrare il bambino? | Mio cognato può dichiarare la nascita al posto nostro? | Parto in casa, come registro il bambino? | L'ospedale registra il neonato da solo?
+
+@ ar_nascita_in_ritardo | persone | nascita registrata in ritardo o mai registrata
++ Dopo dieci giorni si può ancora fare, spiegando il motivo; il Comune avvisa il procuratore. {dpr396:31 il dichiarante deve indicare le ragioni del ritardo}
++ Se non spieghi il motivo o mancano i documenti serve un decreto del tribunale. {dpr396:31 puo' essere ricevuta solo in forza di decreto dato con il procedimento della rettificazione}
+> Vai subito, anche senza tutti i documenti: più passa il tempo e più diventa difficile.
+? data di nascita; motivo del ritardo; documenti dell'ospedale; decisioni già ricevute
+~ Sono passate tre settimane e non abbiamo ancora registrato la bambina | Non ho mai registrato la nascita di mio figlio | Ho scoperto che mio padre non è mai stato registrato all'anagrafe | Eravamo in quarantena e sono scaduti i dieci giorni | Il Comune non accetta la dichiarazione di nascita in ritardo | Una ragazza vive qui senza alcun atto di nascita | Rischio una multa se registro tardi il neonato? | Il bambino nato in casa non risulta da nessuna parte | Il procuratore mi ha chiamata per la nascita non dichiarata | Mio marito credeva di averlo registrato ma non è così
+
+@ ar_bambino_nato_morto | persone | bambino nato morto o morto poco dopo il parto
++ Se il bambino è nato morto si fa il solo atto di nascita; se è morto dopo, si fanno nascita e morte. {dpr396:37 forma il solo atto di nascita se il bambino e' nato morto}
++ Serve il certificato del medico e la dichiarazione va fatta in Comune, non in ospedale. {dpr396:37 Tali circostanze devono essere comprovate dal dichiarante con certificato medico} {dpr396:30 deve essere resa esclusivamente all'ufficiale dello stato civile}
+> Potete dargli un nome e chiedere la sepoltura. Alla madre spettano di regola i congedi: chiedi all'INPS o al patronato.
+? data e luogo; certificato medico; volontà sulla sepoltura; lavoro dei genitori
+~ Nostro figlio è nato senza vita | Il bambino è morto due ore dopo il parto | Possiamo dare un nome al bimbo nato morto? | Come si fa il funerale di un neonato? | L'ospedale non ci fa vedere il bambino morto | Al nono mese non c'era più battito | Dobbiamo andare in Comune anche se è nato morto? | Mia moglie ha diritto alla maternità se il bambino è morto alla nascita? | Vogliamo seppellire nostra figlia nata senza vita | Chi registra un bambino morto subito dopo il parto?
+
+@ ar_comune_rifiuta_atto | persone | Comune che rifiuta di fare o registrare un atto
++ L'ufficiale dello stato civile deve scrivere i motivi del rifiuto. {dpr396:7 deve indicare per iscritto al richiedente i motivi del rifiuto}
++ Contro il rifiuto si va in tribunale. {dpr396:95 intende opporsi a un rifiuto dell'ufficiale dello stato civile}
+> Fatti dare il rifiuto scritto e datato: senza quello è più difficile fare ricorso.
+? richiesta fatta; rifiuto scritto; documenti portati; Comune
+~ L'ufficio dello stato civile non accetta la mia dichiarazione | Il Comune non trascrive il nostro atto | L'impiegato ha detto di no a voce e non scrive niente | Non vogliono registrare mia figlia con due mamme | Hanno respinto la richiesta di annotazione del divorzio | Il Comune rifiuta la trascrizione della nascita avvenuta all'estero | Come faccio ricorso contro l'ufficiale di stato civile? | L'anagrafe pretende documenti che non esistono | Non mi rilasciano l'estratto e non dicono perché | Il sindaco si rifiuta di registrare l'unione civile
+
+@ ar_fare_unione_civile | famiglia | passi per fare un'unione civile
++ La richiesta si presenta al Comune che preferite. {dpr396:70bis e' presentata all'ufficio dello stato civile del comune scelto dalle parti}
++ Il Comune controlla entro trenta giorni; poi avete centottanta giorni per la cerimonia. {dpr396:70ter devono essere effettuate entro trenta giorni dalla redazione del processo verbale} {dpr396:70ter non avviene nei centottanta giorni successivi}
++ Vi presentate insieme con due testimoni e potete scegliere un cognome comune e la separazione dei beni. {dpr396:70octies alla presenza di due testimoni} {dpr396:70octies un cognome comune scegliendolo tra i loro cognomi}
+> Il Comune non può rifiutare la data o la sala che dà ai matrimoni.
+? Comune scelto; documenti; cittadinanza; scelte su cognome e beni
+~ Io e la mia compagna vogliamo unirci civilmente, da dove iniziamo? | Servono le pubblicazioni per l'unione civile? | Il mio compagno è straniero e vogliamo l'unione civile | Quanti testimoni ci vogliono per unirsi civilmente? | Il Comune ci offre solo una stanza e di mattina | Possiamo prendere lo stesso cognome? | Quanto tempo passa tra la domanda e la cerimonia? | L'impiegato non vuole celebrare la nostra unione | Abbiamo fatto domanda sei mesi fa e non ci siamo uniti | Come scegliamo la separazione dei beni nell'unione civile?
+
+@ ar_denunciare_una_morte | persone | che cosa fare subito quando muore una persona in casa
++ La morte va dichiarata al Comune entro ventiquattro ore da un parente, da un convivente o da chi avete incaricato. {dpr396:72 non oltre le ventiquattro ore dal decesso}
++ Se è avvenuta in ospedale o in casa di riposo ci pensa la struttura. {dpr396:72 deve trasmettere avviso della morte}
+> Chiama prima il medico, che accerta la morte. Di solito l'impresa funebre fa la pratica in Comune per te.
+? luogo e ora della morte; medico; impresa funebre; documenti del defunto
+~ Mio nonno è morto in casa, chi devo chiamare? | Entro quando si va in Comune per dichiarare un decesso? | Mio padre è morto nella casa di riposo, devo fare qualcosa? | Ho trovato mio zio morto nel suo appartamento | Può andare l'impresa funebre in Comune al posto nostro? | È morto di domenica, il Comune è chiuso | La badante può dichiarare la morte? | Chi fa il certificato di morte? | Mia madre è morta in vacanza in un'altra regione
+
+@ ar_funerale_subito | persone | quando si può fare il funerale e la sepoltura
++ Serve il permesso del Comune, gratuito, e devono passare almeno ventiquattro ore dalla morte. {dpr396:74 se non sono trascorse ventiquattro ore dalla morte}
++ Senza permesso nessuno può essere sepolto. {dpr396:74 senza la preventiva autorizzazione dell'ufficiale dello stato civile, da rilasciare in carta semplice e senza spesa}
+> Se c'è un'indagine o un'autopsia serve anche il nulla osta del pubblico ministero.
+? ora della morte; permesso del Comune; indagini in corso; cimitero scelto
+~ Possiamo fare il funerale domani mattina? | La salma è bloccata dalla procura | Quando ci ridanno il corpo dopo l'autopsia? | Il Comune non dà il permesso per seppellire papà | Per religione vogliamo seppellirlo subito | Quanto deve passare fra la morte e la sepoltura? | L'impresa funebre chiede soldi per il permesso di sepoltura | L'ospedale trattiene la salma di mio fratello | Il funerale è rimandato perché manca un documento | Si può seppellire in giardino?
+
+@ ar_parente_morto_estero | persone | italiano morto all'estero
++ La morte si dichiara al consolato italiano e alle autorità del posto. {dpr396:15 Le dichiarazioni di nascita e di morte relative a cittadini italiani nati o deceduti all'estero sono rese all'autorita' consolare}
++ Il consolato manda l'atto al Comune italiano. {dpr396:17 trasmette ai fini della trascrizione copia degli atti}
+> Chiama subito il consolato per il rientro della salma: il trasporto lo paga la famiglia o l'assicurazione di viaggio.
+? Paese e data; consolato; documenti locali; assicurazione
+~ Mio fratello è morto in Thailandia | Come riportiamo in Italia la salma di papà? | Mia madre è morta in crociera | Il Comune non sa che mio marito è morto all'estero | Quanto costa il rimpatrio di una salma? | Mio figlio è morto in un incidente in Spagna | Serve l'atto di morte tradotto? | Le autorità straniere non ci danno i documenti del decesso | Vogliamo cremarlo là e portare le ceneri in Italia | L'assicurazione del viaggio paga il rientro del corpo?
+
+@ ar_straniero_morto_italia | persone | straniero morto in Italia
++ Il Comune registra la morte e avvisa il Paese d'origine tramite il ministero degli Esteri. {dpr396:83 spedisce sollecitamente copia dell'atto di morte al Ministero degli affari esteri}
+> Per riportare la salma nel Paese d'origine serve il passaporto mortuario: se ne occupa l'impresa funebre con il consolato.
+> Se nessuno può pagare, chiedi aiuto al Comune e alla comunità del Paese d'origine.
+? nazionalità; familiari; consolato; volontà sulla sepoltura
+~ Il mio dipendente marocchino è morto in Italia | La nostra badante è morta e i figli sono in Ucraina | Come si manda la salma in Senegal? | Mio marito egiziano è morto qui, avviso io il consolato? | Un turista è morto nel mio bed and breakfast | Chi paga la sepoltura di uno straniero senza parenti? | Vogliamo seppellirlo nel suo Paese | È morto un amico straniero senza documenti | Il consolato non risponde dopo la morte di mia moglie | Il mio coinquilino rumeno è morto, cosa faccio?
+
+@ ar_corpo_non_trovato | persone | persona morta senza che si trovi il corpo
++ Il procuratore fa un verbale e il tribunale può ordinare di registrare la morte. {dpr396:78 L'atto di morte viene formato con la procedura di rettificazione sulla base del decreto emesso dal tribunale}
++ Se la morte non è sicura si segue la strada della scomparsa e della morte presunta. {cc:58 anni dal giorno a cui risale l'ultima notizia dell'assente}
+> Raccogli testimonianze e atti dei soccorsi: servono a mostrare che la morte è certa.
+? data e luogo del fatto; verbali dei soccorsi; testimoni; pratiche ferme
+~ Mio marito è disperso in mare dopo il naufragio | La barca è affondata e il corpo non si trova | È caduto in montagna e le ricerche sono state sospese | Senza il corpo non ci danno il certificato di morte | Dopo la frana mio padre non è stato trovato | L'aereo è precipitato e non hanno identificato mia sorella | La banca vuole l'atto di morte ma il corpo non c'è | Come chiudiamo la successione di un disperso? | Il corpo è irriconoscibile e aspettiamo l'esame del DNA | Era sul ponte quando è crollato
+
+@ ar_nato_all_estero | persone | figlio di italiani nato all'estero
++ La nascita si dichiara al consolato italiano, oltre che alle autorità del posto se la legge locale lo chiede. {dpr396:15 devono farsi secondo le norme stabilite dalla legge del luogo alle autorita' locali competenti}
++ Il consolato manda l'atto al Comune italiano per la registrazione. {dpr396:17 trasmette ai fini della trascrizione copia degli atti}
+> Fatelo presto: oggi ci sono termini precisi per la cittadinanza dei figli nati all'estero, quindi verifica subito il vostro caso.
+? Paese e data di nascita; cittadinanza dei genitori; atto locale; consolato
+~ Nostro figlio è nato a Londra, come lo registriamo in Italia? | Mia figlia è nata in America e non risulta al Comune | Ho partorito in vacanza all'estero | Il consolato non ha mai trasmesso l'atto di nascita | Mio nipote è nato in Brasile da padre italiano | L'atto di nascita straniero va tradotto? | Per il passaporto del bambino nato in Germania che serve? | Il Comune dice che la nascita all'estero non è trascritta | Bambino nato in Svizzera da genitori italiani non sposati
+
+@ ar_atto_straniero_registrato | persone | atto straniero che il Comune non può registrare
++ Un atto fatto all'estero non si registra se è contrario ai principi fondamentali italiani. {dpr396:18 non possono essere trascritti se sono contrari all'ordine pubblico}
++ Se l'atto è stato registrato per errore, o manca, decide il tribunale. {dpr396:100 per la cancellazione di quelli indebitamente trascritti nonche' per la formazione di quelli omessi}
+> Chiedi il rifiuto scritto con i motivi: molti casi, come i figli nati da maternità surrogata, dipendono dalle sentenze più recenti.
+? atto e Paese; rifiuto del Comune; cittadinanza; figli coinvolti
+~ Il Comune non trascrive l'atto di nascita fatto in America | Hanno cancellato un genitore dall'atto di nascita di nostro figlio | Un divorzio deciso solo dal marito all'estero è registrabile? | Siamo due papà e il bambino è nato in Canada | Matrimonio straniero con una seconda moglie | La procura vuole cancellare la trascrizione | L'atto del mio Paese dice cose che in Italia non valgono | Adozione fatta all'estero da una persona sola | Il ripudio fatto in Marocco vale in Italia? | Nostro figlio è nato da madre surrogata all'estero
+
+@ ar_documento_straniero_tradotto | persone | tradurre e legalizzare un documento straniero
++ Il documento va accompagnato da una traduzione certificata dal consolato o da un traduttore con giuramento. {dpr396:22 devono essere accompagnati da una traduzione in lingua italiana}
++ Le firme di un documento straniero vanno di regola legalizzate dal consolato italiano di quel Paese. {dpr445_2000:33 sono legalizzate dalle rappresentanze diplomatiche o consolari italiane all'estero}
+> Con molti Paesi basta l'apostille, un timbro che si chiede sul posto; per vari certificati europei non serve nemmeno quello.
+? documento e Paese; ufficio che lo chiede; traduzione già fatta; timbri presenti
+~ Il certificato di nascita del mio Paese deve essere tradotto? | Che cos'è l'apostille? | Il Comune vuole la traduzione giurata del matrimonio | Dove si fa la traduzione asseverata? | Il mio diploma straniero ha bisogno del timbro del consolato | Un documento polacco va legalizzato? | L'ambasciata chiede soldi per legalizzare un atto | Posso tradurre io il certificato di mia moglie? | La traduzione fatta in Albania è valida qui? | Un documento italiano deve valere in America
+
+@ ar_estratto_integrale | persone | copia integrale dell'atto di nascita o di matrimonio
++ La copia integrale si dà solo a chi la chiede in modo espresso e vi ha interesse. {dpr396:107 soltanto quando ne e' fatta espressa richiesta da chi vi ha interesse}
++ Contiene tutto l'atto, comprese le annotazioni. {dpr396:107 le singole annotazioni che si trovano sull'atto originale}
+> Per l'adozione e per la madre che non vuole essere nominata ci sono limiti speciali: serve il permesso del giudice.
+? atto e Comune; motivo della richiesta; legame di parentela; risposta dell'ufficio
+~ Mi serve l'atto di nascita completo di mio nonno | Che differenza c'è fra estratto e copia integrale? | Il Comune mi dà solo il certificato e non la copia intera | Per la cittadinanza vogliono la copia integrale | Le annotazioni sul mio atto di nascita chi le vede? | Posso avere l'atto di matrimonio dei miei genitori? | Nell'atto di nascita c'è scritto che sono adottato? | Chiedo l'estratto per posta a un altro Comune | L'atto del bisnonno è illeggibile | Mi rifiutano la copia integrale dell'atto di mia zia
+
+@ ar_non_parlo_italiano_ufficio | persone | dichiarazione in Comune di chi non parla italiano o non sente
++ Si usa un interprete che giura di tradurre bene. {dpr396:13 e' ricevuta con l'ausilio di un interprete che deve previamente prestare il giuramento}
++ Per chi è sordo, muto o cieco il Comune deve usare mezzi adatti. {dpr396:13 con forme e mezzi idonei a garantire la conformita' della dichiarazione stessa alla volonta' del dichiarante}
+> Avvisa l'ufficio prima dell'appuntamento, così trovano l'interprete.
+? lingua o disabilità; atto da fare; data dell'appuntamento; persona che può aiutare
+~ Mia moglie non parla italiano e dobbiamo sposarci in Comune | Sono sordo e devo dichiarare la nascita di mio figlio | Serve un interprete per il matrimonio civile? | Il Comune dice che devo trovare io il traduttore | Mio fratello può fare da interprete all'anagrafe? | Sono cieca, come firmo l'atto in Comune? | Il mio compagno capisce solo l'inglese e vogliamo l'unione civile | Il Comune non ha un interprete della lingua dei segni | Non ho capito che cosa ho firmato in Comune | Parlo solo arabo e devo registrare il bambino
+
+@ ar_cognome_illustre | persone | cambiare cognome: limiti e tempi
++ Non puoi chiedere un cognome storico o di una famiglia nota del posto. {dpr396:89 l'attribuzione di cognomi di importanza storica}
++ Decide il prefetto con decreto, dopo l'affissione dell'avviso e le eventuali opposizioni. {dpr396:92 provvede sulla domanda con decreto}
+> Spiega bene il motivo: cognome ridicolo, legame affettivo, abbandono da parte di un genitore. Contro il no si va al TAR.
+? cognome attuale e voluto; motivi; documenti; risposta del prefetto
+~ Il prefetto ha respinto il cambio di cognome | Voglio prendere il cognome di una famiglia nobile | Qualcuno si è opposto al mio cambio di cognome | Quanto dura la pratica in prefettura per il cognome? | Voglio il cognome del mio patrigno | Posso usare un cognome d'arte sui documenti? | Dopo il cambio di cognome devo rifare tutti i documenti? | Vorrei aggiungere il cognome della nonna

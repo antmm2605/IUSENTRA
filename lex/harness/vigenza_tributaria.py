@@ -20,9 +20,29 @@ from .norme import NORME, contiene
 
 DECORRENZA = date(2027, 1, 1)
 # articolo del d.lgs. 546/1992 -> articolo del d.lgs. 175/2024 (dalle rubriche del testo unico)
-TAVOLA = {"18": "64", "19": "65", "21": "67", "22": "68", "38": "87", "47": "96", "51": "105", "52": "106", "53": "107"}
+TAVOLA = {"4bis": "49", "7": "52", "8": "53", "11": "56", "12": "57", "15": "59", "18": "64", "19": "65", "20": "66",
+          "21": "67", "22": "68", "24": "70", "32": "80", "33": "81", "34bis": "83", "38": "87", "39": "88", "40": "89",
+          "43": "92", "44": "93", "46": "95", "47": "96", "48": "99", "48ter": "102", "51": "105", "52": "106", "53": "107",
+          "58": "112", "68": "126", "69": "127", "70": "128"}
 # Stesso contenuto con parole diverse nel testo unico: (articolo, parole di oggi) -> parole nuove.
-PAROLE_NUOVE = {("38", "si applica l'art. 327, comma 1"): "articolo 327, primo comma"}
+PAROLE_NUOVE = {
+    ("12", "Per le controversie di valore fino a tremila euro le parti possono stare in giudizio senza assistenza tecnica"):
+        "Per le controversie di valore fino a 3.000 euro le parti possono stare in giudizio senza assistenza tecnica",
+    ("22", "Il ricorrente, entro trenta giorni dalla proposizione del ricorso, a pena d'inammissibilità deposita"):
+        "Il ricorrente, entro trenta giorni dalla proposizione del ricorso, a pena d'inammissibilità lo deposita",
+    ("38", "si applica l'art. 327, comma 1"): "articolo 327, primo comma",
+}
+# Regole passate in un altro testo unico: le sanzioni ridotte con la conciliazione stanno con le sanzioni (d.lgs. 173/2024).
+ALTRO_TESTO_UNICO = {
+    ("48ter", "nella misura del quaranta per cento del minimo previsto dalla legge"): "dlgs173:69tricies",
+}
+
+
+def nuovo(numero: str, parole: str) -> Rif | None:
+    """L'articolo del testo unico dove si leggono le stesse parole; None se non si trovano."""
+    chiave = ALTRO_TESTO_UNICO.get((numero, parole)) or f"dlgs175:{TAVOLA.get(numero, '')}"
+    ancora = PAROLE_NUOVE.get((numero, parole), parole)
+    return Rif(chiave, ancora) if chiave in NORME and contiene(chiave, ancora) else None
 
 
 def _cita_546(a: Analisi) -> bool:
@@ -32,13 +52,13 @@ def _cita_546(a: Analisi) -> bool:
 
 def _testo(s: str) -> str:
     def sost(m: re.Match) -> str:
-        nuovi = [TAVOLA.get(n) for n in re.findall(r"\d+(?:-bis)?", m.group(1))]
+        nuovi = [TAVOLA.get(n.replace("-", "")) for n in re.findall(r"\d+(?:-(?:bis|ter))?", m.group(1))]
         if not all(nuovi):
             return m.group(0)
         return ("artt. " if len(nuovi) > 1 else "art. ") + " e ".join(nuovi) + " d.lgs. 175/2024"
     # Elenco «12», «12 e 14», «12, 13 e 14»: il separatore è obbligatorio fra un numero e l'altro, così il motore
     # delle espressioni regolari non prova tutti i modi di spezzare le cifre («0000…»: tempo esponenziale, CodeQL py/redos).
-    return re.sub(r"\bartt?\. (\d+(?:-bis)?(?:(?:, | e )\d+(?:-bis)?)*) d\.lgs\. 546/1992", sost, s)
+    return re.sub(r"\bartt?\. (\d+(?:-(?:bis|ter))?(?:(?:, | e )\d+(?:-(?:bis|ter))?)*) d\.lgs\. 546/1992", sost, s)
 
 
 def applica(a: Analisi, oggi: date) -> None:
@@ -58,10 +78,9 @@ def applica(a: Analisi, oggi: date) -> None:
         nuovi = []
         for r in p.rif:
             numero = r.chiave.split(":", 1)[1] if r.chiave.startswith("dlgs546:") else ""
-            chiave = f"dlgs175:{TAVOLA.get(numero, '')}"
-            ancora = PAROLE_NUOVE.get((numero, r.ancora), r.ancora)
-            if numero and chiave in NORME and contiene(chiave, ancora):
-                nuovi.append(Rif(chiave, ancora))
+            passato = nuovo(numero, r.ancora) if numero else None
+            if passato:
+                nuovi.append(passato)
             else:
                 if numero and numero != "17bis":  # già abrogato nel 2023: si cita solo per dire che non c'è più
                     a.dubbi.append(f"{NORME[r.chiave].citazione} è abrogato dal 1° gennaio 2027 (art. 130 d.lgs. 175/2024) "

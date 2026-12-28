@@ -28,6 +28,13 @@ def _comuni(a: Analisi, f: Fatti) -> None:
                     "competente.", [Rif("cpc:414", "si propone con ricorso")])]
 
 
+#: Il prospetto di paga che non arriva (l. 4/1953), senza somme da chiedere: «il datore non mi ha dato la busta paga». La
+#: normalizzazione aggiunge «[retribuzione]» in coda: contano solo le parole di chi scrive.
+SOLO_PROSPETTO = (
+    r"^(?!.*(?:differenz|(?<!\[)retribuz|stipend|\btfr\b|trattamento di fine|straordinar|arretrat|mensilit|\bpaga(?:t\w*|no|re)\b|euro|\d|importo))"
+    r".*\b(?:non|mai|senza)\b.{0,40}\b(?:dat|dann|consegn|mand|vist|ricev|arriv)\w*.{0,20}\b(?:bust[ae] paga|cedolin\w*|prospett\w* (?:di )?paga)")
+
+
 def riconosci_crediti(c: Comprensione, f: Fatti) -> int:
     from ..negazioni import negato
 
@@ -38,6 +45,8 @@ def riconosci_crediti(c: Comprensione, f: Fatti) -> int:
         return 0
     # Debiti personali del lavoratore (prestiti, finanziarie, carte): è il sovraindebitamento, non un credito di lavoro.
     if re.search(r"(?:miei|nostri|suoi) debiti|debiti (?:tra|con|per|verso)|prestit|finanziari|sovraindebit|carte di credito", t):
+        return 0
+    if re.search(SOLO_PROSPETTO, t):
         return 0
     if re.search(r"differenz\w* retributiv|retribuz|stipend|tfr|trattamento di fine rapporto|straordinar|buste? paga|"
                  r"mensilit\w* arretrat|arretrati", t) and (

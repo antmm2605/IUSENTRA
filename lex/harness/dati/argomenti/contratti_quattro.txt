@@ -1,0 +1,230 @@
+# Affitti di terreni, trasporti, incarichi, depositi, banca, rendite e assicurazioni: regole senza una risposta (28/12/2026).
+
+@ ar_bestiame_affitto | agricoltura | animali ricevuti insieme al terreno in affitto
++ Se gli animali muoiono, di regola il danno è di chi ha preso in affitto. {cc:1643 è a carico dell'affittuario dal momento in cui questi lo ha ricevuto, se non è stato diversamente pattuito}
++ In cambio i nati e gli altri guadagni sono suoi. {cc:1644 L'affittuario fa suoi i parti e gli altri frutti del bestiame}
++ Alla fine restituisce animali uguali per tipo, numero, sesso, qualità, età e peso. {cc:1645 deve restituire bestiame corrispondente per specie, numero, sesso, qualità, età e peso a quello ricevuto}
+> All'inizio fate un elenco firmato degli animali, con le marche auricolari e il valore.
+? contratto; elenco degli animali; certificati del veterinario
+~ Ho preso in affitto una stalla con venti mucche e tre sono morte | Di chi sono i vitelli nati mentre avevo il terreno in affitto? | Devo ridare le pecore che mi hanno dato con il podere | L'affittuario ha venduto le mie capre | Alla fine dell'affitto mancano quattro cavalli | Le vacche si sono ammalate, chi paga? | Mi hanno restituito animali vecchi al posto dei miei | Il latte delle mucche affittate a chi spetta? | Una malattia ha ucciso tutto il gregge che avevo in gestione | Il padrone vuole i maialini nati quest'anno
+
+@ ar_terreno_affittato_espropriato | agricoltura | terreno in affitto espropriato
++ Chi coltiva ha diritto alla parte dell'indennità per il raccolto perso. {cc:1638 l'affittuario ha diritto di ottenere dal locatore la parte d'indennità a questo corrisposta per i frutti non percepiti o per il mancato raccolto}
+> Chi coltiva direttamente può avere anche un'indennità propria: chiedila subito all'ente che espropria, insieme al proprietario.
+? contratto d'affitto; decreto di esproprio; colture in corso
+~ Passa l'autostrada sul campo che ho in affitto | Hanno preso il terreno al padrone e io perdo il grano | Il proprietario ha avuto i soldi dell'esproprio e a me niente | Coltivo la terra da trent'anni e il Comune la espropria | Hanno occupato metà del mio campo in affitto per i lavori | Avevo appena seminato e sono arrivate le ruspe | L'affittuario può chiedere l'indennità di esproprio? | Le serre sono mie ma il terreno è di un altro e lo espropriano | Il proprietario non mi dice quanto ha preso | La ferrovia taglia in due il fondo che coltivo
+
+@ ar_attrezzi_e_scorte_fine_affitto | agricoltura | attrezzi e scorte da restituire a fine affitto del terreno
++ Le scorte e gli attrezzi ricevuti all'inizio vanno restituiti uguali per tipo, qualità e quantità. {cc:1640 essere restituite al locatore alla fine dell'affitto, nella stessa specie, qualità e quantità}
++ Chi esce deve lasciare a chi entra lo spazio per preparare i lavori dell'anno dopo. {cc:1646 L'affittuario uscente deve mettere a disposizione di chi gli subentra nella coltivazione i locali opportuni}
+> Fate un verbale con le foto il giorno della riconsegna. I miglioramenti fatti con il permesso del proprietario possono dare diritto a un'indennità.
+? elenco iniziale; foto; contratto
+~ Finisce l'affitto del podere e il padrone vuole il trattore nuovo | Mancano gli attrezzi che avevo lasciato all'affittuario | Devo lasciare il fieno a chi viene dopo di me? | Il vecchio contadino non libera il magazzino | Mi chiedono di ridare il concime che c'era all'inizio | L'affittuario ha consumato tutta la legna del fondo | A novembre lascio il terreno, posso ancora raccogliere le olive? | Chi entra vuole la stalla prima della fine del contratto | Ho consegnato la cascina con le macchine e me la ridanno vuota | Ho fatto un pozzo sul terreno in affitto, mi pagano?
+
+@ ar_terreno_subaffittato | agricoltura | terreno o azienda subaffittati senza permesso
++ Chi ha in affitto un terreno o un'azienda non può darli a un altro senza il consenso del proprietario. {cc:1624 L'affittuario non può subaffittare la cosa senza consenso del locatore}
+> Il proprietario può chiedere la fine del contratto. Se lo sai e continui a prendere l'affitto senza dire niente, può sembrare che tu sia d'accordo: scrivi subito.
+? contratto; prove di chi lavora davvero; lettere mandate
+~ Nel mio campo lavora un'altra persona che non conosco | L'affittuario ha dato metà della terra a suo cugino | Ho l'azienda agricola in affitto e vorrei passarla a un amico | Il gestore del mio bar l'ha dato in mano ad altri | Posso far coltivare a un altro il terreno che ho in affitto? | Il contadino prende soldi da chi usa il mio pascolo | Ho scoperto che il mio agriturismo è gestito da un'altra società | Chi ha affittato il vigneto lo ha subaffittato a una cantina | Serve il permesso per far pascolare le greggi di altri? | Il proprietario vuole mandarmi via perché ho fatto un subaffitto
+
+@ ar_lavori_e_canone_attivita | impresa | lavori del proprietario che fanno perdere incassi a chi ha in affitto l'attività
++ Se le riparazioni fanno perdere più di un quinto del reddito dell'anno, si può chiedere un canone più basso. {cc:1622 una perdita superiore al quinto del reddito annuale} {cc:1622 l'affittuario può domandare una riduzione del fitto}
++ Anche una nuova legge o un ordine dell'autorità che cambia molto l'attività può far rivedere l'affitto. {cc:1623 una perdita e un vantaggio}
+> Confronta gli incassi con gli stessi mesi dell'anno prima e chiedi la riduzione per iscritto mentre i lavori sono in corso.
+? contratto d'affitto; incassi mese per mese; date dei lavori
+~ Il proprietario rifà il tetto e il mio albergo in gestione è vuoto | Ho in affitto un ristorante e i lavori lo tengono chiuso | Per i lavori al pavimento ho perso metà della stagione | Il padrone dell'azienda sostituisce l'impianto e io non produco | Posso pagare meno affitto mentre ristrutturano il locale? | Un'ordinanza ha ridotto gli orari della discoteca che ho in gestione | Il campeggio che ho in affitto è pieno di operai | Una nuova legge vieta metà di quello che vendevo | I lavori del proprietario durano da sei mesi e gli incassi crollano | Ho l'autolavaggio in affitto e hanno chiuso l'ingresso per lavori
+
+@ ar_trasporto_fermo | trasporti | merce ferma perché il trasporto è bloccato
++ Se la strada è chiusa o c'è un altro impedimento, il trasportatore deve chiedere subito istruzioni a chi spedisce e custodire la merce. {cc:1686 questi deve chiedere immediatamente istruzioni al mittente, provvedendo alla custodia delle cose consegnategli}
+> Rispondi per iscritto e in fretta: se la merce si rovina, può essere venduta. Le spese di sosta vanno provate.
+? lettera di vettura; messaggi; foto della merce
+~ Il camion è fermo per la neve con la mia frutta | La merce è bloccata in dogana da dieci giorni | Lo sciopero dei traghetti ha fermato il mio carico | Il trasportatore ha venduto la merce perché andava a male | Mi chiedono i soldi della sosta in magazzino | L'autostrada è chiusa e i fiori appassiscono | Il carico è rimasto due settimane in un deposito | Il ponte è crollato e il mio carico è rimasto dall'altra parte | Il camion si è rotto e la merce aspetta da tre giorni | Per un'alluvione la spedizione è ferma a metà strada
+
+@ ar_spedizioniere | trasporti | spedizioniere e merce persa o rovinata
++ Lo spedizioniere organizza il viaggio, ma non lo fa lui: di regola risponde solo se sceglie male o non segue le istruzioni. {cc:1737 assume l'obbligo di concludere in nome proprio e per conto del mandante} {cc:1739 è tenuto a osservare le istruzioni del mandante}
++ Se si è preso l'incarico di trasportare, risponde come un trasportatore. {cc:1741 ha gli obblighi e i diritti del vettore}
++ Non deve assicurare la merce, se non glielo chiedi. {cc:1739 non ha l'obbligo di provvedere all'assicurazione delle cose spedite, salva espressa richiesta del mandante}
+> Chiedi sempre l'assicurazione per iscritto e fatti dare i nomi dei trasportatori. Per le azioni sul trasporto c'è di regola un anno.
+? incarico; fattura; documenti di viaggio
+~ La casa di spedizioni ha perso il mio container | Lo spedizioniere dice che la colpa è della nave | Credevo che la merce fosse assicurata | Lo spedizioniere ha scelto un trasportatore senza licenza | Mi fattura spese doganali che non mi aveva detto | Ha mandato la merce al porto sbagliato | Chi risponde se il carico si perde in Cina? | Avevo detto di spedire refrigerato e non l'hanno fatto | La differenza fra corriere e spedizioniere qual è?
+
+@ ar_corrieri_diversi | trasporti | pacco passato fra più corrieri che si danno la colpa
++ Se il viaggio è stato venduto con un solo contratto, rispondono tutti: puoi chiedere l'intero danno a uno qualsiasi. {cc:1700 i vettori rispondono in solido per l'esecuzione del contratto dal luogo originario di partenza fino al luogo di destinazione}
+> Manda il reclamo a chi ti ha venduto il trasporto e a chi ha consegnato. Sarà fra loro che si divideranno la colpa.
+? ricevuta di spedizione; tracciamento; foto del pacco
+~ Il primo corriere dice che è stato il secondo | Il pacco è partito con uno e arrivato con un altro, ed è rotto | Dalla Germania all'Italia ha cambiato tre corrieri | Nessuno dei due trasportatori vuole pagare | Il tracciamento si ferma dove il pacco passa all'altra ditta | La merce è arrivata bagnata dopo nave e camion | Il corriere locale scarica la colpa su quello nazionale | Un pezzo del carico è sparito fra un magazzino e l'altro | Mi rimbalzano da una società di spedizioni all'altra
+
+@ ar_vende_per_conto_mio | contratti | affidare a qualcuno una cosa da vendere a suo nome
++ Chi vende per te a suo nome deve seguire le tue istruzioni e può dare tempo al compratore solo se si usa e se non glielo hai vietato. {cc:1731 l'acquisto o la vendita di beni per conto del committente e in nome del commissionario} {cc:1732 si presume autorizzato a concedere dilazioni di pagamento in conformità degli usi del luogo}
++ Puoi cambiare idea finché non ha venduto, pagando una parte del compenso. {cc:1734 Il committente può revocare l'ordine di concludere l'affare fino a che il commissionario non l'abbia concluso}
++ Risponde del compratore che non paga solo se lo ha promesso. {cc:1736 risponde nei confronti del committente per l'esecuzione dell'affare}
+> Scrivete prezzo minimo, durata, compenso e chi paga le spese. Fatti dare una ricevuta con la descrizione della cosa.
+? scrittura con l'incaricato; descrizione della cosa; prezzo minimo
+~ La galleria ha venduto il mio quadro e non mi ha ancora pagato | Ho dato l'auto al concessionario perché la vendesse | La casa d'aste ha venduto l'anello a un prezzo troppo basso | Voglio ritirare il mobile che avevo dato da vendere | L'antiquario ha venduto a rate senza chiedermelo | Il negozio dell'usato dice che il compratore non ha pagato | Quanto spetta a chi vende una cosa per me? | Ho affidato la barca a un cantiere per venderla | Il mercante si è comprato lui stesso le mie monete | Se cambio idea devo pagare lo stesso la provvigione?
+
+@ ar_agente_incassa | impresa | agente di commercio che ha incassato o fatto sconti
++ L'agente non può incassare per la ditta, se non è autorizzato. {cc:1744 L'agente non ha facoltà di riscuotere i crediti del preponente}
++ Anche se può incassare, non può fare sconti o dare tempo senza un permesso speciale. {cc:1744 egli non può concedere sconti o dilazioni senza speciale autorizzazione}
++ I reclami sulla merce, invece, si possono fare a lui. {cc:1745 i reclami relativi alle inadempienze contrattuali sono validamente fatti all'agente}
+> Se hai pagato l'agente, chiedi subito alla ditta la conferma scritta: se non era autorizzato, rischi di pagare due volte.
+? mandato di agenzia; ricevute; email sugli sconti
+~ Ho pagato il rappresentante in contanti e la ditta vuole ancora i soldi | Il mio agente si è tenuto gli incassi | Il rappresentante mi aveva fatto uno sconto che l'azienda non riconosce | L'agente ha promesso tre mesi di tempo per pagare | Sono un agente e la ditta mi chiede i soldi dei clienti | Il venditore di zona ha preso l'acconto ed è sparito | Ho detto dei difetti all'agente, vale come reclamo? | L'azienda dice che il suo rappresentante non poteva incassare | Posso trattenere le provvigioni dagli incassi? | Il cliente ha pagato me e non la mandante
+
+@ ar_agente_doveri | impresa | che cosa deve fare un agente per la ditta
++ Deve curare gli interessi della ditta, seguire le istruzioni e informarla su mercato e clienti. {cc:1746 l'agente deve tutelare gli interessi del preponente e agire con lealtà e buona fede}
++ Se non può lavorare deve avvisare subito, altrimenti paga i danni. {cc:1747 deve dare immediato avviso al preponente}
+> L'agente resta un lavoratore autonomo: se la ditta impone orari, ferie e permessi, può essere un rapporto di lavoro dipendente.
+? contratto di agenzia; istruzioni ricevute; report
+~ Il mio agente lavora anche per un concorrente | La ditta vuole un rapporto ogni sera | Sono agente e mi sono ammalato per due mesi | Il rappresentante non visita più i clienti | L'azienda mi impone gli orari anche se ho la partita IVA | L'agente ha parlato male dei nostri prodotti | Devo raggiungere un minimo di vendite? | La mandante mi contesta di non aver avvisato | Posso rifiutare un cliente che la ditta mi indica? | Il mio venditore non mi dice che i clienti si lamentano
+
+@ ar_firma_dopo_revoca | contratti | incaricato che ha firmato quando l'incarico era già finito
++ Se non sapeva che l'incarico era finito, quello che ha fatto vale. {cc:1729 Gli atti che il mandatario ha compiuti prima di conoscere l'estinzione del mandato sono validi}
++ La revoca di una procura va fatta conoscere anche a chi tratta con lui. {cc:1396 devono essere portate a conoscenza dei terzi con mezzi idonei}
+> Manda la revoca con PEC o raccomandata all'incaricato, alla banca e a chi sta trattando, e fatti ridare l'originale.
+? revoca e data in cui l'ha ricevuta; contratto firmato; procura
+~ Mio padre è morto e il suo incaricato ha firmato il giorno dopo | La delega in banca era revocata ma ha prelevato | Il mio incaricato non sapeva che avevo cambiato idea | Ho comprato da uno che non era più autorizzato | La procura era scaduta quando ha firmato | Il commercialista ha mandato la dichiarazione dopo che l'avevo licenziato | La badante ha usato la delega dopo la morte della nonna | Vale il contratto fatto da chi non aveva più i poteri? | Ho revocato l'incarico a voce
+
+@ ar_due_vogliono_la_cosa | contratti | cosa in custodia chiesta indietro da due persone
++ Chi custodisce la ridà a chi gliel'ha consegnata e non può chiedergli di provare che è sua. {cc:1777 non può esigere che il depositante provi di esserne proprietario}
++ Se un altro gli fa causa dicendo che è sua, deve avvisare subito chi l'ha consegnata. {cc:1777 denunziare la controversia al depositante}
++ Se era d'accordo anche una terza persona, serve pure il suo consenso. {cc:1773 il depositario non può liberarsi restituendo la cosa al depositante senza il consenso del terzo}
+> Se hai un dubbio serio non consegnare a nessuno dei due: chiedi al giudice o proponi di affidarla a un terzo.
+? ricevuta di deposito; richieste scritte; data della consegna
+~ Tengo in garage la moto di un amico e la moglie la vuole | Ho i gioielli della zia e li chiedono due nipoti | Il quadro me l'ha lasciato lui ma suo fratello dice che è suo | Sono separati e tutti e due vogliono i mobili che custodisco | Il deposito non mi ridà le cose perché un altro le reclama | A chi devo restituire la merce lasciata nel mio magazzino? | Il carrozziere non sa a chi dare l'auto | Un tizio con una fattura vuole la bici che ho in custodia | Mi chiedono la prova che i mobili in deposito sono miei
+
+@ ar_erede_vende_cosa_altrui | successioni | erede che vende una cosa che il defunto teneva per un altro
++ Se non sapeva che era di un altro, deve dargli solo i soldi che ha preso. {cc:1776 è obbligato soltanto a restituire il corrispettivo ricevuto}
+> Se invece lo sapeva, paga tutto il danno. Chi ha lasciato cose in custodia faccia sapere subito agli eredi quali sono le sue, con le prove.
+? ricevuta della custodia; prezzo della vendita; data
+~ Avevo lasciato la mia bici da un amico che è morto e i figli l'hanno venduta | Mio padre teneva dei quadri che non erano suoi e li abbiamo venduti | Gli eredi del meccanico hanno rottamato la mia auto | Ho venduto i mobili della nonna e adesso un vicino dice che uno era suo | Il mio violino era in casa del maestro, morto da poco | Nella cantina di papà c'era roba di altri | Chi mi ridà le cose che avevo affidato a chi non c'è più? | Ho regalato un orologio trovato in casa di mio zio e non era suo | La figlia del defunto dice che non sapeva che la moto era mia | Mi devono i soldi veri o quelli della vendita?
+
+@ ar_banca_non_mi_da_i_miei_soldi | banca e finanza | banca che non fa prelevare i soldi del conto
++ I soldi del conto sono a tua disposizione in ogni momento, salvo un preavviso concordato. {cc:1852 il correntista può disporre in qualsiasi momento delle somme risultanti a suo credito}
++ La banca deve restituirli quando li chiedi. {cc:1834 è obbligata a restituirla nella stessa specie monetaria}
+> Per somme alte la filiale può chiedere qualche giorno e il motivo del prelievo: sono i controlli contro il riciclaggio. Se il blocco continua, fai un reclamo scritto e poi vai all'Arbitro Bancario.
+? estratto conto; richiesta di prelievo; risposta della banca
+~ Volevo ritirare diecimila euro e allo sportello hanno detto di no | La filiale mi chiede a che cosa mi servono i miei soldi | Il prelievo in contanti me lo danno fra una settimana | L'app non mi fa spostare i risparmi su un'altra banca | La banca ha limitato i miei prelievi senza avvisare | Posso prendere tutti i soldi dal conto in un giorno? | Il direttore non vuole chiudermi il libretto | Il vincolo sul deposito è finito ma non mi ridanno i soldi | Mi obbligano a usare il bancomat per piccole somme | Perché devo giustificare un prelievo?
+
+@ ar_libretto_al_portatore | banca e finanza | vecchio libretto di risparmio al portatore
++ I libretti al portatore non si possono più usare né passare ad altri: andavano chiusi entro il 31 dicembre 2018. {dlgs231_2007:49 sono estinti dal portatore entro il 31 dicembre 2018}
++ La banca che paga in buona fede chi ha il libretto in mano è liberata. {cc:1836 è liberata, anche se questi non è il depositante}
+> I soldi non sono persi solo per questo: porta il libretto in banca o alla posta e chiedi il rimborso per iscritto. Può esserci una sanzione per il ritardo, e dopo molti anni di silenzio le somme possono essere finite al fondo dei conti dormienti.
+? libretto originale; banca o ufficio postale; ultima operazione
+~ In un cassetto della nonna c'era un libretto al portatore del 1995 | La posta dice che il mio libretto non vale più | Ho ancora un vecchio libretto senza nome | Si possono incassare i libretti al portatore nel 2026? | La banca mi vuole multare perché non ho chiuso il libretto in tempo | Lo zio mi aveva regalato un libretto al portatore | Qualcuno ha incassato il libretto che avevo perso | La banca che ha fatto il libretto non esiste più | Il libretto trovato in soffitta ha ancora i soldi dentro? | Mio padre teneva i risparmi su un libretto anonimo
+
+@ ar_fatture_anticipate | banca e finanza | banca che ha anticipato fatture non pagate dal cliente
++ La banca anticipa i soldi salvo buon fine: se il cliente non paga, li devi restituire tu. {cc:1858 mediante la cessione, salvo buon fine, del credito stesso}
++ Vale anche per cambiali e assegni non pagati. {cc:1859 ha anche il diritto alla restituzione della somma anticipata}
+> Controlla se il contratto è «pro soluto»: in quel caso il rischio è della banca o della società di factoring.
+? contratto di anticipo; fatture; avviso di insoluto
+~ La banca mi ha scontato una fattura e il cliente è fallito | Mi hanno riaddebitato l'anticipo sul conto | Ho portato le cambiali in banca e non le hanno pagate | Il factoring vuole indietro i soldi | Avevo ceduto le fatture alla banca e ora chiedono a me | Che cosa vuol dire salvo buon fine? | L'anticipo fatture mi ha mandato in rosso | La Ri.Ba. è tornata insoluta e mi hanno tolto i soldi | La banca non anticipa più le fatture del Comune | La società di factoring dice che il credito era contestato
+
+@ ar_banca_vuole_piu_garanzie | banca e finanza | banca che chiede altre garanzie perché i titoli sono scesi
++ Se quello che hai dato in pegno vale almeno un decimo in meno, la banca può chiedere altre garanzie. {cc:1850 Se il valore della garanzia diminuisce almeno di un decimo rispetto a quello che era al tempo del contratto, la banca può chiedere al debitore un supplemento di garanzia}
++ Se non le dai può vendere i titoli o le merci. {cc:1850 si procederà alla vendita dei titoli o delle merci dati in pegno}
+> Controlla il valore del giorno del contratto e il termine che ti hanno dato. Puoi anche offrire di restituire una parte del prestito.
+? contratto di pegno; valore dei titoli allora e oggi; lettera della banca
+~ I miei titoli in pegno hanno perso valore e la banca vuole altri soldi | Mi hanno venduto le azioni che garantivano il prestito | La borsa è scesa e devo integrare la garanzia | Avevo dato obbligazioni in garanzia del fido | La banca mi dà cinque giorni per portare altri titoli | Possono vendere i miei investimenti senza chiedermelo? | L'oro che ho in pegno vale meno di prima | Il supplemento di garanzia è obbligatorio? | Ho il castelletto coperto da fondi che sono crollati | Se i titoli risalgono me li ridanno?
+
+@ ar_rendita_non_si_riscatta | contratti | smettere di pagare una rendita vitalizia
++ Chi paga una rendita per tutta la vita di una persona non può liberarsi restituendo il capitale. {cc:1879 non può liberarsi dal pagamento della rendita stessa offrendo il rimborso del capitale}
++ Se i beneficiari sono due e uno muore, la sua parte passa all'altro, salvo accordo diverso. {cc:1874 la parte spettante al creditore premorto si accresce a favore degli altri, salvo patto contrario}
++ Se quando si firma la persona è già morta, il contratto è nullo. {cc:1876 Il contratto è nullo, se la rendita è costituita per la durata della vita di persona che, al tempo del contratto, aveva già cessato di vivere}
+> Si può cambiare solo con l'accordo di chi la riceve. Un accordo diverso può già essere scritto nel contratto: rileggilo.
+? contratto dal notaio; pagamenti fatti; età del beneficiario
+~ Pago un vitalizio a una signora che ha compiuto cento anni | Vorrei chiudere la rendita dando tutto in una volta | Ho già pagato più del valore della casa | Il vitalizio era per marito e moglie e lui è morto | Fino a quando devo pagare la rendita alla vecchia proprietaria? | La signora è morta il 10, devo pagarle tutto il mese? | Posso vendere la casa su cui pago il vitalizio? | L'inflazione ha fatto salire la rendita e non ce la faccio | Gli eredi vogliono continuare a prendere il vitalizio | Il venditore è morto due giorni prima della firma
+
+@ ar_rendita_per_sempre | contratti | canone o rendita da pagare per sempre
++ Una rendita senza fine si può sempre chiudere pagando il riscatto, anche se il contratto dice di no. {cc:1865 La rendita perpetua è redimibile a volontà del debitore, nonostante qualunque convenzione contraria}
++ Il contratto può vietarlo solo per un certo numero di anni. {cc:1865 il quale non può eccedere i dieci anni nella rendita semplice e i trenta anni nella rendita fondiaria}
+> Il riscatto si calcola sul valore di una rata annuale. Fai prima controllare se non è invece un livello o un'enfiteusi, che hanno regole proprie.
+? vecchio atto; importo della rata; chi la riceve
+~ La mia famiglia paga ogni anno una somma alla parrocchia da un secolo | Sulla casa c'è una rendita perpetua del 1920 | Come mi libero di un canone che non finisce mai? | Il vecchio atto dice che pagheremo per sempre un sacco di grano | Una fondazione mi chiede una rendita che non conoscevo | Si può cancellare una rendita perpetua? | Il nonno aveva promesso una somma annuale a un istituto | Devo pagare io la rendita legata al terreno che ho comprato? | Quanto costa riscattare una rendita antica? | L'ente dice che il canone non si può togliere
+
+@ ar_polizza_su_cosa_non_mia | assicurazioni | polizza su una cosa che non è mia o che non ho più
++ La polizza contro i danni non vale se, quando inizia, non hai un interesse tuo su quella cosa. {cc:1904 non esiste un interesse dell'assicurato al risarcimento del danno}
+> L'interesse c'è anche per chi ha la cosa in affitto, in prestito o in garanzia. Se hai venduto la cosa, avvisa subito la compagnia.
+? polizza; titolo per usare la cosa; data di inizio
+~ Ho assicurato la casa dei miei genitori a nome mio | L'auto è intestata a mia moglie ma la polizza furto è mia | Ho venduto la barca e pago ancora l'assicurazione | La compagnia dice che non avevo interesse ad assicurare | Affitto un negozio, posso assicurare i muri? | Ho fatto la polizza incendio su un fienile che uso ma non è mio | Il quadro assicurato era in prestito da un amico | Mi rifiutano il danno perché la casa è di mio figlio | Posso assicurare una cosa che appartiene a un altro? | La polizza sul telefono è mia ma il telefono è di mia figlia
+
+@ ar_polizza_difetto_interno | assicurazioni | assicurazione che non paga per un difetto della cosa
++ La compagnia non paga i danni nati da un difetto della cosa stessa che non le è stato detto. {cc:1906 l'assicuratore non risponde dei danni prodotti da vizio intrinseco della cosa assicurata, che non gli sia stato denunziato}
++ Se il difetto ha solo peggiorato il danno, paga la parte che ci sarebbe stata comunque. {cc:1906 risponde del danno nella misura in cui sarebbe stato a suo carico}
+> Chiedi alla compagnia la perizia e fanne fare una tua. Se il difetto è di fabbrica, puoi rivolgerti anche al produttore.
+? polizza; perizia; storia della cosa
+~ Il perito dice che il tetto era già marcio e non pagano | La lavatrice ha preso fuoco da sola e l'assicurazione rifiuta | Dicono che il motore si è rotto per usura | Il tubo era vecchio e la polizza acqua non copre | La compagnia sostiene che la casa aveva un vizio di costruzione | L'incendio è partito da un difetto della batteria | Il muro è crollato e danno la colpa ai materiali | Il perito ha scritto «vetustà» e mi ha tolto tutto | La merce si è rovinata da sola durante il viaggio | Mi rimborsano solo metà perché l'impianto era difettoso
+
+@ ar_cambio_lavoro_polizza | assicurazioni | cambiare lavoro e polizza vita o infortuni
++ Se il nuovo lavoro non aumenta molto il rischio, la polizza vita resta uguale. {cc:1926 non fanno cessare gli effetti dell'assicurazione, qualora non aggravino il rischio}
+> Avvisa per iscritto la compagnia del nuovo lavoro prima possibile: può chiedere un premio più alto o ridurre la somma. Conserva la ricevuta.
+? polizza; vecchio e nuovo lavoro; data del cambio
+~ Ero impiegato e adesso faccio il muratore, la polizza vale? | Ho iniziato a fare il pompiere e ho una polizza vita | Devo dire alla compagnia che ho cambiato mestiere? | Sono andato in pensione, il premio scende? | Ho una polizza infortuni e ora guido i camion | La compagnia vuole più soldi perché ho cambiato attività | Non avevo detto che facevo il sub per lavoro | Sono diventato pilota e ho un'assicurazione sulla vita | Da casalinga sono passata a operaia, cambia qualcosa per la polizza?
+
+@ ar_beneficiario_colpevole | assicurazioni | beneficiario della polizza che ha ucciso o tentato di uccidere
++ Chi attenta alla vita dell'assicurato perde i soldi della polizza, anche se era stato nominato in modo definitivo. {cc:1922 La designazione del beneficiario, anche se irrevocabile, non ha effetto qualora il beneficiario attenti alla vita dell'assicurato}
+> Avvisa subito la compagnia per iscritto, così blocca il pagamento mentre c'è il processo. Di solito i soldi vanno agli altri beneficiari o agli eredi.
+? polizza; atti del processo; nomi dei beneficiari
+~ Il marito ha ucciso mia sorella e aveva la polizza vita a suo favore | Chi ha tentato di avvelenare mio padre prende l'assicurazione? | La compagnia può pagare chi è indagato per l'omicidio? | A chi vanno i soldi se il beneficiario è l'assassino? | Mia madre ha cercato di uccidere papà, resta beneficiaria? | Il figlio condannato per la morte del padre vuole la polizza | Si può bloccare il pagamento della polizza durante il processo? | Il beneficiario ha organizzato l'incidente | La moglie è accusata della morte del marito assicurato | L'assicurazione aspetta la sentenza prima di pagare gli eredi
+
+@ ar_garanzia_a_parole | contratti | garanzia per il debito di un altro data solo a parole
++ Per diventare garante la volontà deve essere chiara ed espressa. {cc:1937 La volontà di prestare fideiussione deve essere espressa}
+> La legge non chiede sempre lo scritto, ma senza un foglio è difficile provarla. Frasi come «stai tranquillo, è una persona seria» non bastano.
+? messaggi o testimoni; debito garantito; che cosa è stato detto
+~ Ho detto «garantisco io» per un amico e adesso cercano me | Mio suocero aveva promesso a voce di pagare se non pagavo io | Basta un messaggio per diventare garante? | Avevo detto al proprietario che mio figlio paga sempre | Il fornitore dice che mi ero impegnato per mio fratello | Una stretta di mano vale come garanzia? | Ho presentato un cliente e ora vogliono i soldi da me | Aveva assicurato davanti a tutti che ci pensava lui | Ho firmato solo come testimone, sono garante? | Il negoziante ha scritto il mio nome accanto al debito di mia cugina
+
+@ ar_casa_in_uso_al_creditore | contratti | dare una casa in uso al creditore finché il debito è pagato
++ Si può: il creditore usa o affitta la casa e quello che ne ricava si toglie dagli interessi e poi dal debito. {cc:1960 affinchè il creditore ne percepisca i frutti, imputandoli agli interessi, se dovuti, e quindi al capitale}
++ Può durare al massimo dieci anni. {cc:1962 l'anticresi non può avere una durata superiore a dieci anni}
++ È nullo il patto che gli fa diventare proprietario se non paghi. {cc:1963 È nullo qualunque patto, anche posteriore alla conclusione del contratto, con cui si conviene che la proprietà dell'immobile passi al creditore nel caso di mancato pagamento del debito}
+> Serve un atto scritto e trascritto, con il conto degli affitti incassati ogni anno.
+? debito e interessi; valore dell'affitto; atto firmato
+~ Devo dei soldi a un amico, può abitare nel mio appartamento invece di essere pagato? | Il creditore si tiene l'affitto del mio negozio | Gli ho dato la casa al mare finché non estinguo il debito | Sta usando il mio magazzino da otto anni per un debito | Posso far incassare gli affitti a chi mi ha prestato i soldi? | Vive in casa mia per il debito e non vuole più uscire | Quanto tempo può tenere il mio terreno in garanzia? | Chi paga l'IMU se la casa la usa il creditore? | Dice che ormai la casa è sua perché non ho pagato | Voglio un conto di quello che ha incassato dalla mia casa
+
+@ ar_accordo_firma_falsa | procedura | accordo quando si discute se una firma o un atto è falso
++ L'accordo fatto dentro la causa sul falso non vale se il tribunale non lo approva, sentito il pubblico ministero. {cc:1968 non produce alcun effetto, se non è stata omologata dal tribunale, sentito il pubblico ministero}
+> Si può invece fare la pace sui soldi, senza decidere se il documento è vero. L'accordo non ferma da solo un processo penale per il falso.
+? documento contestato; stato della causa; bozza dell'accordo
+~ Stiamo litigando su un testamento falso e vorremmo accordarci | L'altra parte ammette che la firma non è mia se rinuncio ai danni | Possiamo chiudere la causa di falso con un accordo? | Ho contestato una firma sull'assegno e mi offrono dei soldi | Il giudice deve approvare la pace sulla querela di falso? | Mio fratello vuole un accordo sul testamento contraffatto | Se ci mettiamo d'accordo, il processo per il falso si ferma? | Abbiamo firmato una transazione ma il tribunale non lo sa | La banca propone un accordo sulla firma falsa della fideiussione | La ditta riconosce che il documento era falso e vuole pagare
+
+@ ar_titolo_annullato_ma_ce_lho_io | contratti | assegno o cambiale annullati in tribunale mentre li ho io
++ Chi ha in mano il titolo può opporsi davanti al tribunale, depositandolo in cancelleria. {cc:2017 L'opposizione del detentore deve essere proposta davanti al tribunale che ha pronunziato l'ammortamento} {cc:2017 senza il deposito del titolo presso la cancelleria del tribunale}
++ Se passa il termine senza opposizione, il titolo non vale più. {cc:2019 il titolo non ha più efficacia, salve le ragioni del detentore verso chi ha ottenuto l'ammortamento}
+> Il termine è breve, di solito trenta giorni dalla pubblicazione: controlla subito la data del decreto. Resta l'azione contro chi ha dichiarato il falso.
+? titolo originale; decreto del tribunale; come lo hai ricevuto
+~ Ho una cambiale e mi dicono che è stata annullata | Il cliente ha denunciato lo smarrimento dell'assegno che mi aveva dato | Ha detto al tribunale di aver perso il titolo ma ce l'ho io | L'assegno circolare che ho risulta ammortizzato | La banca non paga perché c'è un decreto di ammortamento | Come mi oppongo se hanno fatto annullare la mia cambiale? | Ha finto di perdere l'assegno per non pagarmi | Il termine per l'opposizione è già passato | Mio zio ha fatto annullare un libretto che avevo in mano io | Ho ricevuto un titolo in buona fede e adesso non vale
+
+@ ar_soldi_per_cosa_immorale | contratti | riavere i soldi dati per uno scopo vergognoso o illegale
++ Chi ha pagato per uno scopo contrario al buon costume, anche suo, non può riavere i soldi. {cc:2035 non può ripetere quanto ha pagato}
+> Se invece sei stato minacciato o truffato la situazione cambia: non sei complice ma vittima, e puoi fare denuncia.
+? che cosa è stato promesso; pagamenti; messaggi
+~ Ho pagato una persona per avere un posto di lavoro in Comune | Ho dato soldi per un favore e non me l'hanno fatto | Ho pagato un incontro e non è venuta nessuna | Avevo dato tremila euro per passare l'esame della patente | Rivoglio i soldi della mazzetta | Ho pagato per un matrimonio finto e lei è sparita | Ho finanziato un giro di scommesse illegali | Mi avevano promesso di aggiustare un concorso | Posso fare causa per una bustarella? | Ho pagato uno per testimoniare e poi ha detto la verità
+
+@ ar_ricevuta_per_errore_e_venduta | contratti | cosa ricevuta per errore e già venduta, rotta o consumata
++ Chi riceve una cosa per errore deve restituirla; se lo sapeva e l'ha persa, ne paga il valore. {cc:2037 Chi ha ricevuto indebitamente una cosa determinata è tenuto a restituirla} {cc:2037 chi l'ha ricevuta in mala fede è tenuto a corrisponderne il valore}
++ Se l'ha venduta senza sapere dell'errore, deve dare solo i soldi che ha preso. {cc:2038 è tenuto a restituire il corrispettivo conseguito}
++ Chi è incapace restituisce solo quello che gli è rimasto utile. {cc:2039 nei limiti in cui ciò che ha ricevuto è stato rivolto a suo vantaggio}
+> Avvisa subito chi ha sbagliato e metti la cosa da parte: tenersela di nascosto può diventare un reato.
+? che cosa è arrivato; data in cui hai scoperto l'errore; messaggi
+~ Mi hanno consegnato due televisori al posto di uno e ne ho venduto uno | Il fornitore ha mandato la merce di un altro e l'ho usata | Mi hanno dato la bici sbagliata dal meccanico | Ho mangiato il cesto natalizio che era per il vicino | La tintoria mi ha dato il cappotto di un'altra e l'ho perso | Il negozio rivuole il telefono spedito due volte | Ho mandato a un cliente la macchina sbagliata e l'ha rivenduta | Mio figlio ha ricevuto per sbaglio un gioco e lo ha rotto | Mi chiedono il valore di una cosa che non avevo ordinato
+
+@ ar_aiuto_e_danno | contratti | ho aiutato qualcuno di mia iniziativa e ho fatto un danno
++ Chi si occupa delle cose di un altro senza incarico deve farlo con attenzione, come se fosse incaricato. {cc:2030 Il gestore è soggetto alle stesse obbligazioni che deriverebbero da un mandato}
++ Il giudice può però ridurre il risarcimento, guardando perché lo ha fatto. {cc:2030 può moderare il risarcimento dei danni}
++ Una volta iniziato bisogna andare avanti finché l'altro può pensarci da solo. {cc:2028 è tenuto a continuarla e a condurla a termine finchè l'interessato non sia in grado di provvedervi da se stesso}
+> Avvisa l'interessato appena puoi e tieni gli scontrini: se l'aiuto era utile, le spese ti vanno rimborsate.
+? che cosa è successo; perché era urgente; spese fatte
+~ Ho spento la perdita d'acqua del vicino e gli ho rotto la porta | Il mio amico era in ospedale e ho venduto la sua merce che andava a male | Ho chiamato l'idraulico per la casa accanto e ora non vogliono pagare | Ho dato da mangiare agli animali del vicino e uno è morto | Ho fatto riparare il tetto di mio cugino che era all'estero | Volevo salvare i mobili dall'allagamento e li ho rotti | Mi chiedono i danni per un favore che nessuno mi aveva chiesto | Ho iniziato a occuparmi del negozio di mio zio malato, posso smettere?
+
+@ ar_contratto_pulizie | impresa | contratto continuativo di pulizie, giardino o manutenzione
++ Chi ordina può disdire quando vuole, pagando lavoro fatto, spese e guadagno perso. {cc:1677 le norme di questo capo e quelle relative al contratto di somministrazione} {cc:1671 purché tenga indenne l'appaltatore delle spese sostenute, dei lavori eseguiti e del mancato guadagno}
++ Se non c'è una scadenza, tutti e due possono uscire con un preavviso. {cc:1569 ciascuna delle parti può recedere dal contratto, dando preavviso}
+> Guarda la clausola sul rinnovo automatico e sulla disdetta. Se il servizio è fatto male, contesta per iscritto ogni volta, con foto.
+? contratto; disdetta; foto dei lavori fatti male
+~ L'impresa di pulizie viene una volta sì e tre no | Voglio disdire il contratto del giardiniere del condominio | La ditta di manutenzione della caldaia mi ha rinnovato il contratto senza dirmelo | Ho un'impresa di pulizie e il cliente mi ha mandato via in un giorno | Quanto preavviso serve per cambiare chi pulisce gli uffici? | Mi chiedono dodici mesi per aver disdetto la manutenzione dell'ascensore | La ditta della piscina non si presenta | Il contratto di assistenza ai computer si rinnova da solo | Abbiamo lasciato la ditta delle pulizie e vuole una penale | Il giardiniere ha rovinato la siepe e pretende il mese
+
+@ ar_restituire_prestito_prima | contratti | restituire prima della scadenza un prestito fra privati
++ Se il prestito è senza interessi, chi l'ha ricevuto può restituirlo quando vuole. {cc:1816 e, se il mutuo è a titolo gratuito, a favore del mutuatario}
++ Se ci sono gli interessi, la scadenza vale per tutti e due e serve l'accordo dell'altro. {cc:1816 Il termine per la restituzione si presume stipulato a favore di entrambe le parti}
+> Con le banche è diverso: il credito ai consumatori e il mutuo per la casa si possono sempre estinguere prima. Fatti firmare una ricevuta a saldo.
+? scrittura del prestito; interessi; prova dei pagamenti
+~ Mio cognato mi ha prestato dei soldi e voglio ridarglieli subito | Se restituisco oggi devo pagare gli interessi fino alla fine? | Mi ha chiesto indietro il prestito prima della data | Avevamo detto due anni e lui li vuole adesso | Posso restituire un po' alla volta prima della scadenza? | Ho vinto dei soldi e vorrei chiudere il debito con lo zio | Il prestito era senza interessi, posso ridarlo in anticipo? | Chi mi ha prestato i soldi pretende il guadagno che perde | La scrittura dice dicembre ma io pago a marzo

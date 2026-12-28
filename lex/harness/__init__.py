@@ -59,6 +59,7 @@ def _affidabilita(esito: EsitoControllo, punti: int) -> float:
 def risposta_norma(domanda: str) -> RispostaHarness | None:
     """Testo di un articolo del catalogo dall'istantanea dell'archivio: risposta immediata, senza ricerche."""
     from lex.testi_ufficiali import riconosci_articolo
+    from lex.voce_giuridica.suffissi import nomi_articolo
 
     richiesta = riconosci_articolo(domanda)
     if richiesta is None:
@@ -67,7 +68,9 @@ def risposta_norma(domanda: str) -> RispostaHarness | None:
              "codice di procedura penale": "cpp"}.get(richiesta.etichetta_atto)
     if not sigla:
         return None
-    chiave = f"{sigla}:{richiesta.chiave}"
+    # Nell'harness «473-bis.12» è «cpc:473bis12».
+    nomi = [f"{sigla}:{n}" for n in nomi_articolo(richiesta.chiave.replace(".", ""))]
+    chiave = next((n for n in nomi if n in NORME), nomi[0])
     t = testo_norma(chiave)
     if chiave not in NORME or t is None:
         return None

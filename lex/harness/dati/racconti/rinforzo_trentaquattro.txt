@@ -1,0 +1,47 @@
+# Seconda raccolta di situazioni di tutti i giorni finite lontano dal loro argomento (28/12/2026).
+ar_gatto_graffia_auto: Il micio della signora accanto dorme sul cofano e mi riga la vernice | Un gatto mi ha lasciato i segni delle unghie sulla carrozzeria
+vq_albergo_diverso: Il materasso della camera era pieno di insetti | La stanza che ci hanno dato era sporca e con le cimici nel letto
+ar_sci_pista: Il maestro ha perso di vista il bambino durante la lezione sulla neve | A lezione di sci mio figlio si è fatto male perché era da solo
+vs_ricatto_video: Il mio ex dice che spedisce i nostri filmati ai miei genitori | Se non torno con lui manda le foto intime a tutti
+vr_accesso_abusivo: Sono entrati nel mio profilo social e hanno cambiato la password | Non riesco più ad aprire la mia pagina perché qualcuno me l'ha presa
+vq_identita_rubata: Scrivono ai miei amici fingendo di essere me
+ar_truffa_investimenti: Ho comprato monete digitali da un consulente e il sito è scomparso | Mi facevano vedere i guadagni sullo schermo ma non riesco a ritirare niente
+vs_chiamate_recupero: La società di recupero crediti telefona in ufficio ai miei colleghi | Chiamano mia madre e i vicini per il mio debito
+ar_polizza_vita_eredi: La compagnia non versa il capitale della polizza di mio papà defunto | Da un anno aspettiamo i soldi dell'assicurazione sulla vita della mamma
+ar_assicurazione_auto_rinnovo: La compagnia non mi vuole più assicurare la macchina | Mi hanno mandato la lettera di disdetta della polizza auto
+vq_multa_altrui: Mio cugino ha usato la mia auto e ha collezionato verbali
+vu_punti_patente: Sono rimasto a zero punti e devo rifare l'esame | Ho finito i punti e non lo sapevo
+ar_metri_in_meno: Nell'atto c'è scritto cento metri ma la casa è di ottantasei
+wa_costruttore_ritardo: L'impresa ha lasciato il palazzo a metà e noi aspettiamo le chiavi | I lavori del mio appartamento nuovo sono fermi da un anno
+ar_sopraelevazione: Quello dell'ultimo piano vuole aggiungere una mansarda sul tetto
+ar_uso_cosa_comune: Un condomino ha messo un cancello nell'androne e lo usa solo lui | Quello del piano terra si è preso una parte del porticato con una vetrata
+vq_conti_condominio: Le rate condominiali sono raddoppiate senza spiegazioni | Quest'anno pago il doppio di condominio e non mi dicono perché
+vs_muffa_affitto: La stanza che affitto è un seminterrato senza aria e senza luce | L'appartamento in affitto non ha nemmeno una finestra
+con_minorenne: Mio figlio ha comprato gemme e personaggi con la mia carta giocando sul tablet | La bambina ha fatto acquisti in un videogioco per centinaia di euro
+ar_coniuge_dilapida: Mio marito si beve lo stipendio al bar e a casa non resta niente
+ar_sposati_estero: Ci siamo sposati a Las Vegas e in Comune non risulta niente | Le nozze in Messico sono valide anche qui?
+ar_nozze_incapace: Il nonno a novant'anni ha sposato la signora che lo assisteva e non era lucido | La badante si è fatta sposare da mio zio malato
+ar_testamento_falso: La calligrafia del testamento non è quella di papà | Quel foglio non l'ha scritto la mamma, la firma è diversa
+vs_beni_presi: Il conto della mamma era vuoto quando è morta e la delega l'aveva mia sorella
+ar_tomba_famiglia: Il Comune vuole liberare il loculo di mia nonna | La concessione del loculo è scaduta e spostano le ossa
+ar_apprendista_solo_lavoro: Mi fanno lavorare un mese gratis dicendo che è formazione | Nessuno stipendio perché dicono che devo prima imparare il mestiere
+lav_in_nero: Ogni settimana mi danno una busta con i contanti e nessun documento
+ar_infortunio_itinere: Sono scivolata sul ghiaccio andando in ufficio | In bici verso la fabbrica mi ha investito un'auto
+vq_malattia_professionale: Per anni ho tagliato lastre di eternit e adesso ho problemi ai polmoni | Lavoravo nei cantieri navali con l'amianto e mi hanno trovato una macchia
+ar_rider: La piattaforma mi ha disattivato e non posso più fare consegne | L'app non mi dà più ordini da un giorno all'altro
+ar_troppe_ore: In reparto faccio doppio turno senza riposo | Smonto alle dieci di sera e alle sei sono di nuovo in corsia
+vl_permessi_104: La commissione non ha riconosciuto l'handicap grave a mio padre | Hanno respinto la domanda della 104 per mio figlio
+ar_franchising: Mi avevano promesso guadagni sicuri con il loro marchio e sono in perdita
+ar_precario_scuola: Mi hanno cancellato il punteggio di un servizio e sono scesa in graduatoria | La segreteria ha sbagliato i miei punti per le supplenze
+vz_multa_penale: Non ho versato la pena in denaro della sentenza | Mi chiedono di pagare la multa della condanna e non ho soldi
+vu_asilo: Un ragazzo fuggito dalla guerra è sbarcato a Lampedusa e chiede aiuto
+ar_frode_assicurazione: Abbiamo inventato un tamponamento e adesso ci indagano
+prop_alberi_confine: Il confinante ha segato la mia quercia senza chiedermi niente
+wa_fumi_odori: Ogni domenica il fumo della griglia dei vicini entra in camera mia
+vl_lavoro_agile: L'azienda non mi concede lo smart working
+loc_recesso_conduttore: Ho trovato un altro lavoro lontano e devo lasciare l'appartamento in affitto prima
+vb_revoca_donazione: Lo zio mi ha dato un campo in dono e adesso lo vuole indietro | La nonna si è pentita del regalo e chiede la restituzione
+wb_danno_cosa_altrui: Con il carrello ho urtato una bottiglia costosa al supermercato e si è rotta
+rc_diffamazione: Una collega racconta che ho una storia con il capo e non è vero | In ufficio girano pettegolezzi sulla mia vita sessuale
+prop_distanze_costruzioni: Il confinante alza una casa attaccata alla mia
+wb_anziano_guida: Il papà ha novant'anni e continua a prendere la macchina

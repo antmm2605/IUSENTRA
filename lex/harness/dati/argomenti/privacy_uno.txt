@@ -1,0 +1,113 @@
+# Privacy: situazioni di tutti i giorni (28/12/2026)
+
+@ ar_iscrizione_social_minore | privacy | età per iscriversi ai social
++ Un ragazzo può dare da solo il consenso ai social dai quattordici anni. {privacy:2quinquies il minore che ha compiuto i quattordici anni può esprimere il consenso al trattamento dei propri dati personali}
++ Sotto i quattordici serve il sì di un genitore. {privacy:2quinquies è lecito a condizione che sia prestato da chi esercita la responsabilità genitoriale}
+> Se il profilo è stato aperto con un'età falsa, chiedi alla piattaforma di chiuderlo. Se non risponde, c'è il reclamo al Garante.
+? età del figlio; social usato; risposta della piattaforma
+~ Mia figlia di undici anni ha aperto un profilo social | A che età un ragazzo può iscriversi ai social? | Mio figlio ha mentito sull'età per avere un account | Voglio far chiudere il profilo di mio figlio di dodici anni | L'altro genitore ha fatto un account al bambino | La scuola chiede di usare una app a ragazzi di tredici anni | Serve la mia firma perché mio figlio usi un gioco online? | La piattaforma non cancella il profilo di una bambina | Mio figlio di quindici anni può decidere da solo sui social? | Un sito ha raccolto i dati di mio figlio senza chiedermi niente
+
+@ ar_nome_tolto_da_sentenza | privacy | nome da togliere da una sentenza
++ Chi è in causa può chiedere, prima della decisione e con un motivo serio, che il suo nome non compaia nelle copie diffuse. {privacy:52 l'interessato può chiedere per motivi legittimi, con richiesta depositata nella cancelleria o segreteria dell'ufficio che procede prima che sia definito il relativo grado di giudizio}
++ I nomi dei minori e delle parti nelle cause di famiglia vanno tolti sempre. {privacy:52 è tenuto ad omettere in ogni caso}
+> Se la sentenza è già in rete con il nome, scrivi al sito e a Google: per la salute, i minori e la famiglia hai buone possibilità.
+? sentenza e data; dove si trova; tipo di causa
+~ Cercando il mio nome su internet esce una sentenza | Voglio che la mia causa resti anonima | La sentenza della separazione è online con i nostri nomi | Come faccio a oscurare i miei dati in una sentenza? | Un sito giuridico ha pubblicato il mio nome e la mia malattia | Il datore ha trovato la mia vecchia causa di lavoro in rete | Il nome di mio figlio compare in una decisione del tribunale | Quando devo chiedere di togliere il mio nome dagli atti? | La causa è finita, posso ancora chiedere l'anonimato? | L'avvocato ha pubblicato la sentenza con il mio nome
+
+@ ar_cartella_clinica_di_un_altro | privacy | copia della cartella clinica di un'altra persona
++ Un estraneo può averla solo se gli serve per difendere in causa un diritto importante quanto quello del paziente. {privacy:92 solo se la richiesta è giustificata dalla documentata necessità} {privacy:92 di rango pari a quello dell'interessato}
+> Per i soli interessi di soldi di solito l'ospedale dice di no. Se il sì è stato dato male, il paziente può fare reclamo al Garante e chiedere i danni.
+? chi la chiede e perché; ospedale; risposta ricevuta
+~ Mio marito ha avuto la mia cartella clinica dall'ospedale | Voglio la cartella della mia ex per la causa sui figli | L'ospedale ha dato i miei referti a un parente | L'assicurazione chiede la cartella dell'altro automobilista | Posso avere la documentazione medica di mia moglie per l'annullamento? | Il mio datore ha ottenuto i miei referti | La controparte ha depositato la mia cartella clinica in tribunale | Mia sorella vuole la cartella di nostro padre ancora vivo | L'ospedale mi nega la cartella di chi mi ha contagiato | Un avvocato può chiedere la mia cartella?
+
+@ ar_tabulati_telefonici | privacy | tabulati e tracce delle telefonate
++ Gli operatori tengono i dati delle telefonate per ventiquattro mesi e quelli di internet per dodici, solo per i reati. {privacy:132 per ventiquattro mesi dalla data della comunicazione, per finalità di accertamento e repressione dei reati} {privacy:132 sono conservati dal fornitore per dodici mesi dalla data della comunicazione}
++ Le chiamate senza risposta restano trenta giorni. {privacy:132 sono conservati per trenta giorni}
++ Li chiede il pubblico ministero o il difensore, e decide il giudice. {privacy:132 previa autorizzazione rilasciata dal giudice con decreto motivato} {privacy:132 su istanza del difensore dell'imputato, della persona sottoposta a indagini, della persona offesa}
+> Il tempo corre: se i tabulati ti servono, chiedi subito al tuo avvocato di farne istanza.
+? data delle telefonate; reato; operatore
+~ Voglio i tabulati per provare che mi ha chiamato | Per quanto tempo restano le telefonate all'operatore? | Posso avere le chiamate di mia moglie? | La polizia ha preso i miei tabulati | Le chiamate senza risposta si possono recuperare? | Mi servono i tabulati di due anni fa | L'operatore mi nega l'elenco delle chiamate ricevute | I tabulati dimostrano che ero da un'altra parte | Si può leggere il contenuto dei messaggi dai tabulati? | Nella causa di separazione posso chiedere i tabulati?
+
+@ ar_bolletta_telefonica_dettaglio | privacy | dettaglio delle telefonate in bolletta
++ Puoi avere gratis l'elenco delle chiamate addebitate, con data, numero, durata e costo. {privacy:124 ha diritto di ricevere in dettaglio, a richiesta e senza alcun aggravio di spesa, la dimostrazione degli elementi che compongono la fattura}
++ L'operatore tiene questi dati per sei mesi, o di più se contesti la bolletta. {privacy:123 per un periodo non superiore a sei mesi}
+> Contesta per iscritto appena vedi l'addebito e chiedi il dettaglio completo dei numeri.
+? bolletta e periodo; numeri contestati; reclamo mandato
+~ In bolletta ci sono chiamate che non ho fatto | Come ottengo l'elenco dei numeri chiamati? | L'operatore vuole soldi per il dettaglio delle telefonate | Mi addebitano telefonate all'estero mai fatte | Nel dettaglio le ultime cifre sono coperte | Quanto tempo ho per contestare le telefonate in bolletta? | Le chiamate a un numero a pagamento non le ho fatte io | Voglio sapere chi in casa ha chiamato quel numero | L'operatore dice che non ha più i dati di un anno fa | Traffico internet addebitato che non mi torna
+
+@ ar_numero_nascosto_scoprire | privacy | scoprire chi chiama con il numero nascosto
++ Chi riceve chiamate di disturbo può chiedere all'operatore di rendere visibile il numero nascosto, per quindici giorni al massimo. {privacy:127 renda temporaneamente inefficace la soppressione della presentazione dell'identificazione della linea chiamante} {privacy:127 per un periodo non superiore a quindici giorni}
++ I dati si possono avere solo per difendersi da quelle chiamate. {privacy:127 per esclusive finalità di tutela rispetto a chiamate di disturbo}
++ Puoi anche bloccare gratis la visione del tuo numero. {privacy:125 la possibilità di impedire, gratuitamente e mediante una funzione semplice, la presentazione dell'identificazione della linea chiamante}
+> La richiesta va scritta, con gli orari delle chiamate. Se ti minacciano, fai subito anche la denuncia.
+? orari e frequenza; operatore; tipo di chiamate
+~ Come faccio a sapere chi c'è dietro l'anonimo? | L'operatore può dirmi chi mi chiama senza numero? | Uno sconosciuto mi telefona con il numero coperto | Voglio nascondere il mio numero quando chiamo | Quanto dura il servizio per vedere i numeri nascosti? | Un anonimo chiama e sta zitto | Quanto costa smascherare un numero anonimo? | Mi chiama un numero sconosciuto alle tre di mattina | Posso bloccare tutte le chiamate anonime?
+
+@ ar_posizione_telefono | privacy | posizione del telefono seguita da altri
++ L'operatore può usare la tua posizione solo se sei d'accordo, e puoi ripensarci sempre. {privacy:126 ha manifestato previamente il proprio consenso, revocabile in ogni momento}
++ Se qualcuno ti segue di nascosto e ti fa vivere nell'ansia, può essere stalking. {cp:612bis cagionare un perdurante e grave stato di ansia o di paura}
+> Controlla le app con la posizione attiva, l'account condiviso e i piccoli localizzatori nella borsa o in auto. Se trovi qualcosa, fotografalo e vai dai carabinieri prima di toglierlo.
+? chi ti segue; che cosa hai trovato; app e account
+~ Il mio ex sa sempre dove sono dal telefono | Ho trovato un localizzatore nella borsa | Una app segue i miei spostamenti senza permesso | Mio marito ha messo un GPS sotto la mia macchina | Posso seguire la posizione di mia figlia? | Il compagno vuole che tenga la posizione sempre accesa | Mi hanno installato un programma spia sul cellulare | L'operatore vende i dati dei miei spostamenti? | È lecito mettere un localizzatore nell'auto della moglie? | Un collega condivide la mia posizione
+
+@ ar_prove_contro_la_privacy | privacy | prove raccolte violando la privacy
++ I dati presi violando le regole sulla privacy non si possono usare. {privacy:2decies I dati personali trattati in violazione della disciplina rilevante in materia di trattamento dei dati personali non possono essere utilizzati}
++ Dentro una causa, però, decide il giudice con le regole del processo. {privacy:160bis restano disciplinate dalle pertinenti disposizioni processuali}
+> Contesta la prova alla prima occasione. Nel processo penale le prove vietate dalla legge non valgono; nel civile spesso il giudice le valuta lo stesso.
+? che prova è; come è stata presa; tipo di causa
+~ Mia moglie ha usato le mie email nella separazione | Il datore mi ha licenziato con un video nascosto | L'altro avvocato ha depositato i miei messaggi privati | Ha preso le foto dal mio telefono e le porta in tribunale | L'investigatore mi ha filmato in casa | Hanno usato la mia cartella medica senza permesso in causa | Posso far togliere dal processo una prova rubata? | I dati del GPS aziendale valgono contro di me?
+
+@ ar_chi_ha_dato_miei_dati | privacy | ditta sconosciuta che ha i miei dati
++ Chi usa dati presi da altri deve dirti chi è e da dove li ha presi, al più tardi entro un mese. {gdpr:14 la fonte da cui hanno origine i dati personali} {gdpr:14 al più tardi entro un mese}
++ Se ti scrivono o ti chiamano, devono dirlo al primo contatto. {gdpr:14 al più tardi al momento della prima comunicazione all'interessato}
+> Chiedi per iscritto: chi siete, da chi avete avuto i miei dati, cancellateli. Senza risposta entro un mese, reclamo al Garante.
+? chi ha scritto; messaggio ricevuto; richiesta mandata
+~ Una ditta mai sentita ha il mio nome e il mio numero | Chi ha dato la mia email a questa azienda? | Mi arrivano lettere da una società che non conosco | Come scopro da dove hanno preso i miei dati? | Un'agenzia immobiliare mi scrive perché sa che vendo casa | Dopo il lutto mi chiamano le pompe funebri e i venditori | Una finanziaria sa quanto guadagno | Dicono di avere comprato i miei dati da una lista | Il partito mi scrive a casa e non sono iscritto | Il call center conosce la mia bolletta della luce
+
+@ ar_congelare_i_dati | privacy | bloccare i propri dati senza cancellarli
++ Se contesti che i dati sono sbagliati, puoi farli congelare finché controllano. {gdpr:18 l'interessato contesta l'esattezza dei dati personali, per il periodo necessario al titolare del trattamento per verificare l'esattezza}
++ Puoi farli conservare anche quando li vogliono cancellare e ti servono per una causa. {gdpr:18 i dati personali sono necessari all'interessato per l'accertamento, l'esercizio o la difesa di un diritto in sede giudiziaria}
+> È utile per i video delle telecamere, che spesso si cancellano dopo pochi giorni: scrivi subito con PEC, giorno e ora esatti.
+? quali dati; perché servono; richiesta mandata
+~ Mi serve il video del supermercato prima che lo cancellino | Sono caduto in stazione e le telecamere hanno ripreso tutto | Il registro dice una cosa sbagliata su di me e la usano ancora | Come faccio a conservare le immagini di una telecamera? | L'azienda vuole cancellare le email che mi servono per la causa | La banca usa dati sbagliati mentre controlla | Voglio che non tocchino i miei dati finché non finisce la causa | Dopo l'incidente chiedo le riprese del Comune | Il negozio dice che i video si cancellano dopo due giorni | Posso bloccare i miei dati senza farli sparire?
+
+@ ar_domande_salute_religione | privacy | domande su salute o religione fatte da scuola, palestra o proprietario
++ Di regola è vietato usare dati su salute, religione, idee politiche, origine o vita sessuale. {gdpr:9 È vietato trattare dati personali che rivelino l'origine razziale o etnica, le opinioni politiche, le convinzioni religiose}
++ Serve il tuo sì chiaro, oppure un obbligo di legge. {gdpr:9 l'interessato ha prestato il proprio consenso esplicito}
+> Puoi rifiutare di rispondere. Se il rifiuto ti costa un lavoro o una casa, può essere discriminazione.
+? chi lo chiede; domanda scritta o a voce; conseguenze
+~ Il proprietario mi chiede di che religione sono | La palestra chiede le mie malattie | Il modulo della scuola chiede la religione dei genitori | L'agenzia vuole sapere da quale Paese viene la mia famiglia | L'asilo vuole sapere se mio figlio ha l'HIV | Una app raccoglie i dati del mio ciclo | Il campo estivo vuole il certificato con la diagnosi di mia figlia | Un sondaggio chiede per chi voto e il mio nome | Il condominio vuole sapere che malattia ho per il posto auto | Il sito di incontri ha i miei gusti sessuali, può tenerli? | La piscina ha messo in un elenco chi ha problemi di salute
+
+@ ar_nome_minore_sul_giornale | privacy | nome o foto di un minorenne sul giornale
++ Non si possono pubblicare notizie o immagini che fanno riconoscere un minore coinvolto in una causa, anche non penale. {privacy:50 di pubblicazione e divulgazione con qualsiasi mezzo di notizie o immagini idonee a consentire l'identificazione di un minore}
++ I giornalisti possono scrivere solo quello che serve davvero alla notizia. {privacy:137 quello dell'essenzialità dell'informazione riguardo a fatti di interesse pubblico}
+> Non serve il nome: basta che si capisca chi è dalla scuola, dal paese o dai genitori. Chiedi subito la rimozione e avvisa il Garante e l'Ordine dei giornalisti.
+? articolo e data; che cosa rivela; età del minore
+~ Il giornale ha scritto il nome di mio figlio | Un sito racconta l'affidamento dei miei figli | La televisione ha ripreso mio figlio durante l'incidente | Mio nipote è vittima di bullismo e il giornale dice in quale classe è | Nel servizio non c'è il nome ma tutti hanno capito chi è | Una pagina del paese ha messo la foto del ragazzo arrestato | Il giornalista ha intervistato mio figlio senza di noi | La notizia della violenza su mia figlia è in rete | Possono pubblicare la foto di un minorenne scomparso?
+
+@ ar_vendita_dati_reato | privacy | uso dei dati altrui che diventa reato
++ È reato usare o diffondere dati contro la legge per guadagno o per fare male, se la persona ne riceve un danno. {privacy:167 al fine di trarre per sé o per altri profitto ovvero di arrecare danno all'interessato} {privacy:167 è punito con la reclusione da sei mesi a un anno e sei mesi}
++ Per i dati sulla salute o sui processi la pena sale fino a tre anni. {privacy:167 è punito con la reclusione da uno a tre anni}
+> Raccogli le prove di chi ha avuto i dati e del danno. Puoi fare denuncia e chiedere anche i danni.
+? dati usati; chi li ha diffusi; danno subito
+~ Un impiegato ha venduto i miei dati | È reato diffondere il numero di telefono di una persona? | Hanno messo il mio indirizzo online per farmi del male | Un collega ha preso i dati dei clienti e li ha dati alla concorrenza | Un ex dipendente ha portato via l'archivio dei clienti | Mi accusano di trattamento illecito di dati | L'agenzia ha venduto le cartelle dei pazienti | Un bancario ha guardato il mio conto per curiosità | La mia ex ha pubblicato i miei referti medici
+
+@ ar_dati_studenti_aziende | privacy | scuola o università che passa i dati degli studenti
++ Scuole e università possono dare voti e contatti alle aziende per aiutare a trovare lavoro, ma solo se lo studente lo chiede. {privacy:96 su richiesta degli interessati, possono comunicare o diffondere, anche a privati e per via telematica, dati relativi agli esiti formativi}
++ Chi li riceve può usarli solo per quello. {privacy:96 I dati possono essere successivamente trattati esclusivamente per le predette finalità}
+> Se ti arriva pubblicità dopo il diploma, chiedi alla scuola a chi ha dato i tuoi dati e su quale base.
+? scuola o università; chi ha scritto; consenso firmato
+~ Dopo il diploma mi chiamano scuole private e agenzie | L'università ha dato il mio curriculum alle aziende senza chiedermelo | La scuola può pubblicare i voti di tutti? | I tabelloni della scuola con i bocciati sono online | Voglio che l'università mandi i miei voti alle aziende | L'agenzia interinale ha avuto i dati dalla mia scuola | La scuola ha mandato l'elenco degli studenti a una casa editrice | Il professore ha letto i voti davanti a tutti | La mia tesi e i miei dati sono pubblici sul sito dell'ateneo | La media di mio figlio è finita nel gruppo dei genitori
+
+@ ar_curriculum_mandato | privacy | dati del curriculum mandato a un'azienda
++ Per il curriculum che mandi tu non serve il consenso: le informazioni sui dati te le danno al primo contatto. {privacy:111bis il consenso al trattamento dei dati personali presenti nei curricula non è dovuto} {privacy:111bis al momento del primo contatto utile, successivo all'invio del curriculum medesimo}
+> L'azienda non può tenerlo per sempre: puoi chiedere quali dati ha e farli cancellare. Non scrivere salute, religione o codice fiscale.
+? azienda; data dell'invio; uso scorretto
+~ Devo scrivere l'autorizzazione alla privacy nel curriculum? | L'azienda ha girato il mio curriculum ad altri | Ho mandato il curriculum e il mio capo attuale lo ha saputo | Per quanto tempo tengono il mio curriculum? | Voglio far cancellare il curriculum da un'agenzia | Senza la frase sulla privacy scartano il curriculum? | Dopo la candidatura mi arriva pubblicità | Il selezionatore ha chiamato il mio vecchio datore senza dirmelo | Ricevo curriculum in negozio, che cosa devo fare con la privacy? | Hanno pubblicato i nomi dei candidati scartati
+
+@ ar_impatto_privacy_azienda | privacy | valutazione d'impatto sulla privacy
++ Prima di usare sistemi rischiosi per le persone l'azienda deve fare una valutazione d'impatto. {gdpr:35 effettua, prima di procedere al trattamento, una valutazione dell'impatto dei trattamenti previsti sulla protezione dei dati personali}
++ Serve soprattutto per profili automatici che decidono sulle persone e per dati sulla salute in grandi quantità. {gdpr:35 una valutazione sistematica e globale di aspetti personali relativi a persone fisiche, basata su un trattamento automatizzato}
+> Mettila per iscritto e chiedi il parere del responsabile della protezione dei dati. Il Garante pubblica l'elenco dei casi in cui è obbligatoria.
+? sistema usato; dati trattati; numero di persone
+~ Voglio usare il riconoscimento del volto in azienda, che documenti servono? | Che cos'è la DPIA? | Mettiamo un sistema che valuta i dipendenti da solo | La clinica passa a cartelle digitali, serve la valutazione d'impatto? | Installiamo telecamere intelligenti in negozio | Il Garante ci chiede la valutazione dei rischi privacy | Uso un programma che decide a chi dare credito | Per una app con dati sanitari quali documenti privacy servono? | Tracciamo i clienti con il wifi del centro commerciale | L'impronta digitale per timbrare è permessa?

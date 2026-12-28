@@ -1,0 +1,289 @@
+# Lotto finale_uno: responsabilità penale nei casi della vita, strada, contratti rari, documenti digitali, professioni (28/12/2026)
+
+@ ar_colpito_uno_per_altro | penale | voler colpire una persona e ferirne un'altra
++ Chi voleva colpire una persona e per errore ne ferisce un'altra risponde come se avesse colpito quella che voleva. {cp:82 come se avesse commesso il reato in danno della persona che voleva offendere}
++ Se ferisce tutte e due, la pena è quella del reato più grave, aumentata. {cp:82 aumentata fino alla metà}
++ Se invece succede una cosa del tutto diversa da quella voluta, ne risponde solo se la legge punisce quel fatto anche per colpa. {cp:83 a titolo di colpa, dell'evento non voluto}
+> Chi è stato ferito al posto di un altro resta comunque vittima del reato: può fare denuncia e chiedere i danni.
+? chi doveva essere colpito; chi è stato ferito; referto del pronto soccorso
+~ Durante una rissa hanno tirato una bottiglia a un altro e hanno preso me | Ha sparato al rivale ma ha colpito un passante | Volevo dare un pugno a uno e l'ho dato a sua moglie | Mi sono messo in mezzo e la coltellata è arrivata a me | Il sasso era per il mio vicino e ha rotto la testa a mio figlio | Ha sbagliato persona e ha picchiato mio fratello credendolo un altro | Il colpo era diretto al mio amico ma ha preso me all'occhio | Ha lanciato il piatto al marito e ha ferito la suocera | Può dire che non voleva colpire me e cavarsela? | Ho tirato una spinta a uno ed è caduta una signora che passava
+
+@ ar_reato_in_altro_paese | penale | reato commesso o subito in un altro Paese
++ Se anche solo una parte del fatto è avvenuta in Italia, si applica la legge italiana. {cp:6 è ivi avvenuta in tutto o in parte}
++ Un italiano che commette fuori un reato grave può essere punito anche qui, quando si trova in Italia. {cp:9 è punito secondo la legge medesima, sempre che si trovi nel territorio dello Stato}
++ Per i reati meno gravi serve la denuncia di chi li ha subiti o la richiesta del Ministro. {cp:9 a richiesta del Ministro della giustizia, ovvero a istanza o a querela della persona offesa}
++ Anche lo straniero che fa del male a un italiano all'estero può essere giudicato qui, se si trova in Italia e il reato è abbastanza grave. {cp:10 a danno dello Stato o di un cittadino}
+> Fai subito denuncia anche sul posto, dove ci sono le prove, e fatti dare una copia; al rientro porta tutto a un avvocato.
+? Paese; data; che cosa è successo; se il responsabile è in Italia
+~ Mi hanno picchiato in vacanza in Spagna, posso denunciare in Italia? | Sono stata violentata durante un viaggio all'estero da un italiano | Mio figlio ha fatto una rissa in Grecia, lo processano anche qui? | Mi hanno rapinato all'estero e il ladro abita in Italia | Un italiano mi ha truffato quando vivevo in Germania | Ho commesso un reato in Svizzera e ora sono tornato in Italia | L'aggressione è successa fuori dall'Italia, chi se ne occupa? | Il mio ex mi minacciava dall'estero al telefono mentre ero in Italia | Hanno ucciso mio fratello durante una vacanza, possono fare il processo in Italia? | Sono stato derubato in crociera in un porto straniero da un altro turista italiano
+
+@ ar_ingannato_commette_reato | penale | reato commesso perché ingannati da un altro
++ Chi ha fatto una cosa vietata perché un altro lo ha ingannato sui fatti non risponde: risponde chi lo ha ingannato. {cp:48 del fatto commesso dalla persona ingannata risponde chi l'ha determinata a commetterlo}
++ Senza volontà e coscienza di quello che si fa non c'è reato. {cp:42 se non l'ha commessa con coscienza e volontà}
+> Conserva messaggi, telefonate e ricevute che mostrano che cosa ti avevano detto: serve a provare l'inganno. Prima di rispondere alla polizia parla con un avvocato.
+? che cosa ti è stato chiesto; chi te l'ha chiesto; messaggi conservati
+~ Mi hanno fatto portare un pacco e dentro c'era droga | Un amico mi ha chiesto di ritirare una busta e io non sapevo che erano soldi rubati | Il mio capo mi ha fatto firmare carte false dicendo che era tutto a posto | Ho consegnato una valigia per un conoscente e mi hanno arrestato | Mi hanno detto che la macchina era loro e l'ho spostata, invece era rubata | Mi hanno usato per incassare soldi di una truffa a mia insaputa | Mi avevano assicurato che era una merce regolare e invece era contrabbando | Ho fatto un bonifico per conto di uno conosciuto in rete e ora sono indagato | Il collega mi ha fatto premere un tasto e ho cancellato dati per colpa sua | Mi hanno preso in giro e mi hanno fatto commettere un reato
+
+@ ar_rabbia_gelosia_scusa | penale | rabbia o gelosia come scusa per un reato
++ La rabbia, la gelosia o la paura non tolgono la responsabilità e non riducono da sole la capacità di chi ha agito. {cp:90 non escludono né diminuiscono l'imputabilità}
++ Il giudice però guarda perché e come è successo quando decide quanta pena dare. {cp:133 dai motivi a delinquere e dal carattere del reo}
+> Se dietro c'è una vera malattia della mente è un discorso diverso: servono cartelle e una perizia.
+? che cosa è successo; se c'è una malattia curata da un medico
+~ Ho perso la testa per gelosia e l'ho colpita | Il mio ex dice che era fuori di sé e quindi non è colpevole | Ero accecato dalla rabbia, conta qualcosa per il giudice? | Ha avuto un raptus e mi ha aggredito, lo assolvono? | L'avvocato di lui parla di tempesta emotiva | Ero sconvolto per il tradimento e ho spaccato tutto | Dice che lo ha fatto per troppo amore | Mi è salito il sangue alla testa e gli ho dato un pugno | Se uno è molto nervoso gli tolgono la colpa? | Ha detto al giudice che era in preda all'ira
+
+@ ar_ordine_del_capo_reato | penale | ordine del superiore di fare una cosa vietata
++ Chi fa il proprio dovere o esegue un ordine legittimo dell'autorità non è punito. {cp:51 imposto da una norma giuridica o da un ordine legittimo della pubblica Autorità, esclude la punibilità}
++ Se l'ordine era illegittimo rispondono sia chi lo ha dato sia chi lo ha eseguito, salvo che per un errore sui fatti lo credesse regolare. {cp:51 Risponde del reato altresì chi ha eseguito l'ordine, salvo che, per errore di fatto, abbia ritenuto di obbedire a un ordine legittimo}
+> Vale per gli ordini di un'autorità pubblica. L'ordine del titolare di una ditta privata non è una scusa: chiedi che te lo scriva e, se è vietato, rifiuta per iscritto.
+? chi ha dato l'ordine; se è scritto; che cosa ti ha chiesto di fare
+~ Il mio superiore mi ha ordinato di scrivere un verbale falso | Il capo mi ha detto di buttare i rifiuti nel fosso, sono colpevole anch'io? | Ho solo obbedito agli ordini e adesso sono indagato | Il titolare mi ha fatto lavorare in nero gli altri e dicono che c'entro anch'io | Il comandante mi ha ordinato una cosa che non era legale | Devo per forza fare quello che dice il dirigente se è contro la legge? | Mi hanno ordinato di cancellare dei documenti in ufficio | Se il capo mi chiede di falsificare le firme e io lo faccio chi paga? | Sono un impiegato pubblico e il dirigente mi ha imposto di firmare un atto irregolare | Ho eseguito l'ordine del sindaco e ora mi accusano
+
+@ ar_malore_alla_guida | penale | incidente causato da un malore improvviso
++ Chi causa un incidente per un malore che non poteva prevedere non commette reato. {cp:45 per caso fortuito o per forza maggiore}
++ Per i danni, chi guidava deve dimostrare di aver fatto tutto il possibile per evitarli. {cc:2054 se non prova di aver fatto tutto il possibile per evitare il danno}
+> Se sapevi di soffrire di svenimenti o avevi preso farmaci che danno sonno, il malore era prevedibile e non ti scusa. L'assicurazione dell'auto va avvisata lo stesso.
+? referto dell'ospedale; malattie e farmaci; dinamica dell'incidente
+~ Ho avuto un infarto al volante e ho investito una persona | Sono svenuto mentre guidavo e ho preso un'altra macchina | Mio padre ha avuto un ictus in auto e ha fatto un incidente | Mi è venuto un colpo di sonno per un malore e sono uscito di strada | Chi mi ha tamponato dice che si è sentito male | Un attacco epilettico alla guida mai avuto prima, sono colpevole? | L'autista del pullman è svenuto e ci siamo feriti | Se uno ha un malore e causa un incidente paga lo stesso? | Mi è calato lo zucchero all'improvviso e ho centrato un muro e una bici
+
+@ ar_agente_usa_arma | penale | poliziotto che spara o usa la forza
++ Un agente può usare le armi o la forza solo se è costretto a respingere una violenza o a vincere una resistenza, o per impedire delitti gravissimi. {cp:53 quando vi è costretto dalla necessità di respingere una violenza o di vincere una resistenza all'Autorità}
++ La stessa regola protegge il cittadino a cui l'agente ha chiesto aiuto. {cp:53 legalmente richiesta dal pubblico ufficiale, gli presti assistenza}
+> Se pensi che la forza sia stata esagerata, vai subito al pronto soccorso, cerca testimoni e video e parla con un avvocato: i termini per la querela sono brevi.
+? data e luogo; referto; testimoni o video
+~ Un carabiniere ha sparato a mio cugino che scappava | La polizia può sparare a chi fugge in macchina? | Un agente mi ha colpito con il manganello durante una manifestazione | Hanno usato il taser su mio fratello che era agitato | Mi hanno spruzzato lo spray al peperoncino durante un controllo | Quando un poliziotto può usare la pistola? | Un vigile mi ha buttato a terra per ammanettarmi | Mio figlio è rimasto ferito mentre lo arrestavano | Un poliziotto mi ha chiesto aiuto per fermare uno e l'ho fatto cadere | Hanno sparato alle gomme della mia auto a un posto di blocco
+
+@ ar_direttore_del_giornale | penale | direttore responsabile per quello che esce sul giornale
++ Il direttore che non controlla quello che viene pubblicato risponde a titolo di colpa se con l'articolo si commette un reato. {cp:57 omette di esercitare sul contenuto del periodico da lui diretto il controllo necessario}
++ La sua pena è più bassa di quella di chi ha scritto. {cp:57 diminuita in misura non eccedente un terzo}
+> Chi è stato offeso può chiamare in causa chi ha scritto e il direttore: conserva la pagina intera con la data.
+? copia dell'articolo con la data; nome della testata; che cosa c'è di falso
+~ Posso denunciare anche il direttore del giornale oltre al giornalista? | Dirigo un giornale locale e un mio collaboratore ha offeso una persona | Il giornale ha pubblicato un articolo senza firma contro di me | Il direttore dice che non sapeva niente di quell'articolo | Sono il direttore responsabile di una rivista e mi hanno querelato | Chi risponde se l'articolo anonimo mi diffama? | Non ho letto il pezzo prima della stampa e ora mi accusano | Faccio il direttore solo sulla carta di un periodico, rischio qualcosa? | Il giornale ha scritto bugie, risponde chi lo dirige? | Mi hanno chiesto di fare il direttore responsabile di un mensile
+
+@ ar_vietato_fare_mestiere | penale | condannato a cui vietano di fare il proprio mestiere
++ Chi è condannato per un reato commesso abusando della professione non può esercitarla per un periodo. {cp:31 con l'abuso di una professione, arte, industria, o di un commercio o mestiere}
++ Il divieto dura da un mese a cinque anni, salvo casi speciali, e fa perdere la licenza o l'abilitazione. {cp:30 non può avere una durata inferiore a un mese, né superiore a cinque anni} {cp:30 importa la decadenza dal permesso o dall'abilitazione}
++ Per i reati minori c'è la sospensione, da tre mesi a tre anni. {cp:35 priva il condannato della capacità di esercitare, durante la sospensione, una professione}
+> Prima di accettare una pena concordata chiedi all'avvocato se porta con sé anche il divieto di lavorare.
+? sentenza; mestiere e licenza; durata scritta nella sentenza
+~ Sono stato condannato e non posso più fare il mio lavoro per due anni | La sentenza mi vieta di fare l'agente immobiliare | Sono un commercialista condannato, mi tolgono dall'albo? | Dopo la condanna mi hanno ritirato la licenza del negozio | Per quanto tempo non posso fare il medico dopo la condanna? | Se patteggio posso continuare a fare l'idraulico? | Sono infermiera e nella sentenza c'è scritto interdizione dalla professione | Il geometra che mi ha truffato può ancora lavorare? | Mi hanno sospeso dal mestiere per una condanna | Posso riaprire l'attività finito il divieto del giudice?
+
+@ ar_disattenzione_di_piu_persone | penale | disgrazia causata dalla disattenzione di più persone
++ Quando la disgrazia nasce dalla disattenzione di più persone insieme, ognuna risponde del reato. {cp:113 ciascuna di queste soggiace alle pene stabilite per il delitto stesso}
++ A chi ha avuto una parte minima il giudice può ridurre la pena. {cp:114 abbia avuto minima importanza nella preparazione o nell'esecuzione del reato}
+> Contano i compiti di ciascuno: raccogli turni, incarichi scritti e ordini di servizio.
+? chi doveva fare che cosa; carte sugli incarichi; che cosa è successo
+~ Eravamo in tre a montare il ponteggio ed è caduto su un passante | L'infermiera e il medico hanno sbagliato tutti e due e mia madre è morta | Io ho lasciato aperto il cancello e il collega non ha legato il cane | Siamo stati distratti in due e il bambino si è fatto male | Il bagnino e il gestore non guardavano e un ragazzo è annegato | Ho sbagliato io ma anche il mio collega, la colpa è divisa? | Nel processo dicono che abbiamo collaborato alla stessa imprudenza | Il muratore ha sbagliato e il capocantiere non ha controllato | Io facevo solo una piccola parte del lavoro e accusano anche me | Gareggiavamo in auto e l'altro ha investito una persona
+
+@ ar_non_ha_impedito | penale | chi doveva impedire una disgrazia e non lo ha fatto
++ Chi ha il dovere di impedire un danno e non lo impedisce risponde come se lo avesse causato. {cp:40 Non impedire un evento, che si ha l'obbligo giuridico di impedire, equivale a cagionarlo}
++ Se nessuna regola gli imponeva di intervenire, non risponde dell'evento. {cp:40 se l'evento dannoso o pericoloso, da cui dipende la esistenza del reato, non è conseguenza della sua azione od omissione}
+> Bisogna trovare la regola, il contratto o l'incarico che imponeva di agire: per esempio genitori, datori di lavoro, medici, bagnini, maestri.
+? chi doveva intervenire; quale incarico aveva; che cosa sapeva
+~ La madre sapeva che il compagno picchiava la bambina e non ha fatto niente | Il capo sapeva che la macchina era rotta e non l'ha fermata | Il medico di guardia non è venuto e mio padre è morto | Il bagnino non c'era quando mio figlio stava annegando | Chi doveva controllare la strada non ha fatto niente e c'è stato il morto | Il vicino ha visto tutto e non è intervenuto, è colpevole? | Gli assistenti della casa di riposo hanno lasciato solo mio nonno | L'amministratore sapeva del balcone pericolante e non ha mosso un dito | Rispondo io se non ho fermato mio fratello che picchiava uno?
+
+@ ar_gia_malato_prima | penale | ferito o morto che era già malato prima
++ Chi ha ferito qualcuno risponde anche se la vittima era già malata o debole. {cp:41 Il concorso di cause preesistenti o simultanee o sopravvenute}
++ Non risponde della morte solo se è arrivato dopo un fatto che da solo bastava a causarla. {cp:41 quando sono state da sole sufficienti a determinare l'evento}
+> Decide una perizia medica: porta le cartelle di prima e quelle di dopo.
+? cartelle cliniche precedenti; referti dopo il fatto; perizia
+~ Mio padre era cardiopatico e dopo l'aggressione è morto, chi lo ha spinto risponde? | L'assicurazione dice che mia madre stava già male prima dell'incidente | Gli ho dato una spinta ed è morto perché era malato di cuore | È morto in ospedale per un'infezione dopo l'incidente, l'investitore è colpevole? | Era già anziana e fragile, per questo dicono che non è colpa loro | Dopo la botta mio marito ha avuto un infarto | Il medico dice che la frattura è guarita male per l'osteoporosi | La vittima ha rifiutato le cure ed è morta, rispondo io? | Avevo già la schiena rovinata prima che mi investissero | Sul referto scrivono che c'erano malattie precedenti
+
+@ ar_ragazzi_usati_per_reati | penale | adulto che fa commettere reati a un ragazzo
++ Chi usa un minorenne o una persona fragile per un reato ha una pena più alta. {cp:112 ha determinato a commettere il reato un minore di anni 18 o una persona in stato di infermità o di deficienza psichica}
++ Se il ragazzo non può essere punito, del reato risponde l'adulto che lo ha spinto. {cp:111 risponde del reato da questa commesso; e la pena è aumentata}
++ Se a spingerlo è stato un genitore, l'aumento è ancora più forte. {cp:111 Se chi ha determinato altri a commettere il reato ne è il genitore esercente}
+> Se tuo figlio è stato usato da un adulto, dillo subito al suo avvocato: cambia molto la sua posizione.
+? età del ragazzo; chi lo ha spinto; messaggi
+~ Usano i ragazzini per consegnare la droga | Il compagno di mia sorella fa rubare i bambini al supermercato | Mio figlio minorenne ha fatto il palo per dei grandi | Un padre manda la figlia a chiedere soldi e a sfilare i portafogli | Hanno convinto mio nipote disabile a firmare e a ritirare soldi rubati | I grandi del quartiere danno soldi ai ragazzi per spaccare le vetrine | Chi ha spinto mio figlio a fare la rapina viene punito di più? | Mio figlio di dodici anni è stato usato per portare dei pacchi | Un maggiorenne ha organizzato i furti e ha mandato i minorenni
+
+@ ar_come_decide_la_pena | penale | come il giudice decide quanta pena dare
++ Il giudice guarda quanto è grave il fatto: come è stato fatto, quanto danno ha causato e quanto era voluto. {cp:133 dalla gravità del danno o del pericolo cagionato alla persona offesa dal reato}
++ Guarda anche la persona: precedenti, vita e comportamento prima e dopo. {cp:133 dalla condotta contemporanea o susseguente al reato}
+> Aiutano i fatti veri: danno risarcito, scuse, lavoro stabile, cure seguite. Porta le prove al tuo avvocato prima dell'udienza.
+? reato contestato; precedenti; risarcimenti già pagati
+~ Da che cosa dipende quanti anni mi danno? | La legge dice da uno a cinque anni, il giudice come sceglie? | Se ho risarcito la vittima mi danno meno? | Perché a lui hanno dato sei mesi e a me due anni per la stessa cosa? | Il giudice tiene conto che sono incensurato e lavoro? | Conta che mi sono pentito e ho chiesto scusa? | Come fa il giudice a stabilire la condanna? | Vorrei sapere se la mia situazione familiare conta sulla pena | Che cosa posso portare in udienza per avere una pena più bassa? | La pena mi sembra troppo alta rispetto a quello che ho fatto
+
+@ ar_sostanza_a_sua_insaputa | penale | reato commesso dopo essere stati ubriacati o drogati di nascosto
++ Chi era del tutto fuori di sé perché altri lo hanno ubriacato o per un caso non è punibile. {cp:91 a cagione di piena ubriachezza derivata da caso fortuito o da forza maggiore}
++ Se era solo molto confuso, la pena è ridotta. {cp:91 senza escluderla, la capacità d'intendere o di volere, la pena è diminuita}
++ Chi gli ha dato la sostanza senza il suo consenso è punito. {cp:613 mediante somministrazione di sostanze alcooliche o stupefacenti}
+> Fai subito le analisi del sangue e delle urine al pronto soccorso: molte sostanze spariscono in poche ore.
+? analisi fatte; chi ti ha dato da bere; testimoni
+~ Mi hanno messo qualcosa nel bicchiere e ho fatto un incidente | Mi hanno fatto ubriacare di nascosto e ho picchiato uno | Ho mangiato un dolce con dentro la droga senza saperlo e ho combinato un guaio | Non ero in me perché mi avevano drogato, sono responsabile? | Gli amici mi hanno corretto la bibita per scherzo e poi ho guidato | Mia figlia è stata drogata in discoteca e ha rotto una vetrina | Ho preso un farmaco sbagliato datomi da un altro e non ricordo cosa ho fatto | Qualcuno ha versato dell'alcol nel mio succo e ho aggredito il barista | Non ricordo nulla della serata e dicono che ho rubato, credo mi abbiano dato qualcosa | Ho respirato vapori al lavoro e ho perso il controllo
+
+@ ar_condanna_estera_in_italia | penale | condanna presa all'estero e suoi effetti in Italia
++ Una condanna penale straniera può essere riconosciuta in Italia, per esempio per contare i precedenti. {cp:12 per stabilire la recidiva o un altro effetto penale della condanna}
++ Si può riconoscere anche per avere qui i danni decisi dal giudice straniero. {cp:12 quando la sentenza straniera porta condanna alle restituzioni o al risarcimento del danno}
++ Per i danni la domanda si fa alla Corte d'appello. {cpp:732 può domandare il riconoscimento della sentenza alla corte di appello}
+> Serve una copia ufficiale della sentenza ormai definitiva, tradotta in italiano: fatti seguire da un avvocato.
+? Paese e data della condanna; copia della sentenza; traduzione
+~ Sono stato condannato in Germania, risulta anche in Italia? | Ho una condanna all'estero e vorrei fare un concorso qui | Il giudice francese ha condannato chi mi ha ferito a risarcirmi e lui vive in Italia | La mia condanna in Romania conta come precedente in Italia? | Mi hanno condannato in Svizzera, finisce sul casellario italiano? | Ho una sentenza penale spagnola e vorrei farla valere qui | Sono già stato in carcere all'estero, qui sono incensurato? | Un tribunale inglese mi ha dato ragione contro un italiano per lesioni | Mio marito ha precedenti penali presi in un altro Stato | La condanna presa in Albania può farmi diventare recidivo?
+
+@ ar_reato_impossibile | penale | reato immaginario o che non poteva riuscire
++ Chi crede di commettere un reato ma fa una cosa permessa non è punito. {cp:49 nella supposizione erronea che esso costituisca reato}
++ Non è punito nemmeno chi prova a fare una cosa che non poteva in nessun modo riuscire. {cp:49 per la inidoneità dell'azione o per la inesistenza dell'oggetto di essa, è impossibile l'evento dannoso o pericoloso}
++ Se però nel fatto c'è un altro reato, risponde di quello. {cp:49 si applica la pena stabilita per il reato effettivamente commesso}
+> I giudici sono severi: se c'era anche una piccola possibilità di riuscire resta il tentativo.
+? che cosa è stato fatto; perché non poteva riuscire
+~ Ho provato a rubare da una cassaforte vuota | Ho comprato droga che era solo farina, rischio qualcosa? | Ho falsificato un documento così male che si vedeva subito | Ho cercato di avvelenare le piante con dell'acqua credendo fosse veleno | Pensavo di aver fatto una cosa illegale ma mi dicono che era permessa | Volevo pagare con una banconota finta da gioco | Ho messo le mani nella tasca di uno ma non c'era niente | Mi accusano di tentata truffa ma non poteva funzionare | Credevo di non poter registrare la telefonata e avevo paura del carcere | Ho sparato con una pistola giocattolo per spaventarlo
+
+@ ar_creduto_aggressione | penale | reagire credendo per errore di essere aggrediti
++ Chi reagisce perché crede davvero di essere in pericolo può non essere punito, anche se il pericolo non c'era. {cp:59 Se l'agente ritiene per errore che esistano circostanze di esclusione della pena, queste sono sempre valutate a favore di lui}
++ Se l'errore è nato da leggerezza risponde lo stesso, quando la legge punisce quel fatto anche per colpa. {cp:59 se si tratta di errore determinato da colpa, la punibilità non è esclusa}
+> Non basta la paura: servono fatti concreti che facevano pensare a un'aggressione. Scrivi subito che cosa hai visto e sentito.
+? che cosa ti ha fatto credere al pericolo; ora e luce; testimoni
+~ Credevo fosse un ladro e ho colpito mio genero | Ho visto uno mettere la mano in tasca e ho pensato a un coltello | Di notte ho sentito rumori e ho sparato, era un vicino | Pensavo che volesse picchiarmi e l'ho spinto per primo | Mi si è avvicinato correndo e gli ho dato un pugno, voleva solo ridarmi il telefono | Ho scambiato uno scherzo per una rapina e mi sono difeso | L'uomo aveva una pistola finta e io l'ho ferito | Ho creduto di difendermi ma non c'era nessun pericolo | Ho spruzzato lo spray a uno che mi chiedeva l'ora al buio | Mi sono sbagliato, pensavo mi stesse aggredendo e l'ho fatto cadere
+
+@ ar_congedo_formazione | lavoro | mesi senza stipendio per finire gli studi
++ Dopo cinque anni nella stessa azienda puoi chiedere fino a undici mesi di congedo per studiare. {l53_2000:5 almeno cinque anni di anzianità di servizio presso la stessa azienda} {l53_2000:5 non superiore ad undici mesi, continuativo o frazionato}
++ Il posto resta tuo, ma non prendi lo stipendio. {l53_2000:5 il dipendente conserva il posto di lavoro e non ha diritto alla retribuzione}
++ Il datore può rinviare o dire no solo per esigenze dell'azienda dimostrate. {l53_2000:5 nel caso di comprovate esigenze organizzative}
+> Quei mesi non contano per l'anzianità: puoi pagare tu i contributi. Il contratto collettivo dice quanto tempo prima chiederlo, almeno trenta giorni.
+? anni in azienda; corso o laurea da finire; contratto collettivo
+~ Vorrei fermarmi dal lavoro per finire la laurea | Posso prendere un anno di pausa dal lavoro per studiare? | Il datore mi nega i mesi per prendere il diploma | Lavoro da sei anni e voglio fare un master, mi tengono il posto? | Esiste un congedo per la formazione? | Ho chiesto undici mesi per studiare e l'azienda dice che non può | Se mi assento per studiare perdo il posto? | Mi pagano i mesi in cui frequento l'università? | Vorrei tornare a scuola a quarant'anni senza licenziarmi | I mesi presi per studiare valgono per la pensione?
+
+@ ar_veicolo_uso_diverso | strada | veicolo usato per uno scopo diverso dal libretto
++ Ogni veicolo va usato solo per lo scopo scritto sul libretto: se no c'è una multa. {dlgs285:82 utilizza un veicolo per una destinazione o per un uso diversi da quelli indicati sulla carta di circolazione}
++ Portare persone su un mezzo fatto per le merci costa di più. {dlgs285:82 utilizza per il trasporto di persone un veicolo destinato al trasporto di cose}
++ In tutti e due i casi il libretto viene sospeso da uno a sei mesi. {dlgs285:82 sospensione della carta di circolazione da uno a sei mesi}
++ È uso di terzi quando ti pagano per usare il mezzo nell'interesse di altri. {dlgs285:82 dietro corrispettivo, nell'interesse di persone diverse dall'intestatario}
+> Controlla sul libretto la voce «uso proprio» o «uso di terzi» prima di fare trasporti a pagamento.
+? libretto; che cosa trasportavi; se eri pagato
+~ Mi hanno multato perché portavo gli operai nel cassone del furgone | Faccio trasporti a pagamento con il mio furgone privato | Il libretto dice uso proprio e io consegno pacchi per altri | Usavo il camion per portare persone a una festa | Mi hanno sospeso il libretto perché usavo il mezzo in modo diverso | Ho dato la mia auto a pagamento a dei turisti | Posso fare traslochi per conto di altri con un autocarro mio? | Portavo gli amici dietro nel furgone e la polizia mi ha fermato | Con il pulmino della ditta faccio da navetta a pagamento | Che multa c'è se uso l'autocarro di domenica per la famiglia?
+
+@ ar_segnale_mancante | strada | segnali stradali mancanti, coperti o contrari fra loro
++ I segnali li mettono e li curano il Comune nei centri abitati e il proprietario della strada fuori. {dlgs285:37 agli enti proprietari delle strade, fuori dei centri abitati} {dlgs285:37 ai comuni, nei centri abitati}
++ Se due segnali dicono cose diverse vale il cartello rispetto alle strisce, e il semaforo sui segnali di precedenza. {dlgs285:38 Le prescrizioni dei segnali verticali prevalgono su quelle dei segnali orizzontali}
++ Prima di tutto vale però quello che ordina l'agente. {dlgs285:38 In ogni caso prevalgono le segnalazioni degli agenti}
+> Fai subito foto del posto, con i rami o i cartelli storti: servono contro la multa e per l'incidente.
+? foto del luogo; verbale; strada comunale o provinciale
+~ Il cartello di stop era coperto dai rami e ho preso la multa | Le strisce erano cancellate e ho fatto un incidente | C'era un cartello che diceva una cosa e le strisce un'altra | Il segnale di divieto era caduto a terra | Chi deve mettere i segnali sulla strada davanti a casa? | Il divieto era su un cartello scolorito e illeggibile | All'incrocio mancava il segnale di precedenza | Il limite di velocità non era segnalato bene | Il cartello era girato dall'altra parte | Chiedo da mesi al Comune di rifare le strisce pedonali e non lo fanno
+
+@ ar_foglio_di_via_auto | strada | targa provvisoria per portare un'auto alla frontiera o a una fiera
++ Per portare un veicolo alla frontiera, al controllo tecnico o a una fiera servono un foglio di via e una targa provvisoria. {dlgs285:99 devono essere muniti di un foglio di via e di una targa provvisoria}
++ Il foglio dice la strada da fare e dura al massimo sessanta giorni. {dlgs285:99 Il foglio di via deve indicare il percorso, la durata e le eventuali prescrizioni tecniche} {dlgs285:99 La durata non può comunque eccedere i giorni sessanta}
+> Si chiede alla Motorizzazione o a un'agenzia di pratiche auto. Tieni il foglio in auto e non uscire dal percorso scritto; serve anche l'assicurazione.
+? documenti dell'auto; dove devi portarla; data del viaggio
+~ Ho venduto la macchina all'estero e devo portarla alla frontiera | Come faccio a guidare un'auto senza targa fino al confine? | Devo portare una moto non immatricolata a una mostra | Mi serve una targa provvisoria per esportare l'auto | L'auto è radiata, posso portarla fuori dall'Italia guidando? | Quanto dura il foglio di via della macchina? | Mi hanno fermato con la targa provvisoria fuori dal percorso | Devo andare alla Motorizzazione con un veicolo ancora senza targa | Ho comprato un rimorchio nuovo da portare in fiera | Il compratore tedesco vuole portarsi via la mia auto senza targa italiana
+
+@ ar_aprire_autoscuola | strada | aprire o controllare un'autoscuola
++ Per aprire un'autoscuola si manda una segnalazione allo sportello unico del Comune. {dlgs285:123 trasmessa per via telematica allo Sportello unico delle attività produttive}
++ Il titolare deve avere almeno ventuno anni, un diploma, buona condotta, soldi sufficienti ed essere insegnante e istruttore con esperienza. {dlgs285:123 di abilitazione quale insegnante di teoria e istruttore di guida con almeno un'esperienza biennale}
++ Se l'autoscuola non lavora in modo regolare può essere sospesa da uno a tre mesi. {dlgs285:123 è sospesa per un periodo da uno a tre mesi}
+> Se la tua autoscuola non fa le lezioni pagate, scrivi una richiesta di rimborso e segnala tutto alla Provincia, che la controlla.
+? contratto o iscrizione; ricevute; lezioni fatte
+~ Vorrei aprire una scuola guida, che cosa mi serve? | La scuola guida non mi fa fare le lezioni che ho pagato | Chi controlla le autoscuole? | Sono istruttore di guida e voglio mettermi in proprio | L'autoscuola usa macchine vecchie e senza doppi comandi | Mi hanno sospeso l'autoscuola per irregolarità | Posso dare lezioni di guida a pagamento senza autoscuola? | L'autoscuola mi chiede altri soldi prima dell'esame | L'istruttore della scuola guida non ha l'abilitazione
+
+@ ar_patente_vivendo_da_poco | strada | prendere la patente in Italia per chi vive tra due Paesi
++ La patente si prende dove si vive di solito, cioè almeno centottantacinque giorni l'anno. {dlgs285:118bis dimora abitualmente, vale a dire per almeno centottantacinque giorni all'anno}
++ Chi lavora in un altro Paese europeo ma ha qui la famiglia e torna regolarmente vale come residente in Italia. {dlgs285:118bis ha i propri interessi personali, a condizione che vi ritorni regolarmente}
++ Allo studente bastano sei mesi l'anno di studio in Italia. {dlgs285:118bis il possesso della qualifica di studente nel territorio nazionale, per almeno sei mesi all'anno}
+> Porta le prove di dove vivi: contratto di lavoro o di affitto, iscrizione a scuola, bollette.
+? da quanto vivi in Italia; lavoro o studio; documenti
+~ Lavoro in Germania ma la famiglia è in Italia, dove faccio la patente? | Sono in Italia da tre mesi, posso prendere la patente qui? | Studio in Italia con l'Erasmus e vorrei fare la patente | Sono francese e vivo a metà fra i due Paesi, dove rinnovo la patente? | Mi hanno rifiutato l'iscrizione all'esame di guida perché non sono residente | Quanti giorni devo stare in Italia per fare la patente? | Mio nipote studia qui da un anno, può prendere la patente italiana? | Sono rumeno e torno a casa ogni due mesi, che patente devo avere? | Mi serve la residenza per fare la patente in Italia?
+
+@ ar_pagato_per_tenere_cosa | contratti | pagare un altro per non perdere una cosa comprata
++ Se hai pagato qualcuno per non perdere la cosa comprata, il venditore se la cava rimborsandoti quella somma, gli interessi e le spese. {cc:1486 col rimborso della somma pagata, degli interessi e di tutte le spese}
++ Vale quando il pagamento è servito a evitare di perdere il bene. {cc:1486 ha evitato l'evizione della cosa mediante il pagamento di una somma di danaro}
+> Prima di pagare avvisa per iscritto il venditore e chiama un avvocato: se paghi una pretesa inventata rischi di non riavere niente.
+? contratto di acquisto; chi pretende il bene; ricevuta di quanto hai pagato
+~ Ho dovuto pagare il fratello del venditore per tenermi il terreno | Un creditore del vecchio proprietario voleva la casa e l'ho pagato | Ho comprato una moto e il vero proprietario ha voluto dei soldi per lasciarmela | Ho versato una somma per non perdere il garage comprato, me la ridà chi me lo ha venduto? | Il venditore deve rimborsarmi quello che ho dato all'altro proprietario? | Per chiudere la lite sul quadro comprato ho pagato un terzo | Dopo l'acquisto si è presentato un erede e gli ho dato dei soldi | Ho pagato io per togliere la pretesa di un altro sulla casa comprata | Mi sono accordato con chi rivendicava il terreno che avevo appena comprato | Ho dato cinquemila euro a uno che diceva di essere il padrone dell'auto
+
+@ ar_conto_vendita_creditori | contratti | merce in conto vendita e debiti del negozio
++ I creditori del negozio non possono pignorare la merce che hai lasciato in conto vendita, finché non è stata pagata. {cc:1558 i suoi creditori non possono sottoporle a pignoramento o a sequestro}
++ Se però il negozio la vende, la vendita vale. {cc:1558 Sono validi gli atti di disposizione compiuti da chi ha ricevuto le cose}
++ Tu non puoi venderla ad altri finché non ti viene restituita. {cc:1558 Colui che ha consegnato le cose non può disporne fino a che non gli siano restituite}
+> Fatti firmare un elenco con data certa dei pezzi lasciati: è la prova da mostrare all'ufficiale giudiziario.
+? elenco dei pezzi; data di consegna; verbale di pignoramento
+~ L'ufficiale giudiziario ha preso i miei quadri dal negozio dove li avevo lasciati | Il negozio è pieno di debiti e ha i miei vestiti in conto vendita | Avevo lasciato dei gioielli a un orefice da vendere e glieli hanno sequestrati | La libreria fallisce e ha i miei libri non pagati | Il mercatino dell'usato ha chiuso con i miei mobili dentro | Posso riprendere e vendere io la roba lasciata in conto vendita? | I creditori del gallerista vogliono le mie sculture | Il negozio ha svenduto la mia merce prima di pagarmi | Ho dato le borse a una boutique e ora c'è il pignoramento
+
+@ ar_incaricato_con_debiti | contratti | incaricato con debiti o che ritarda a darmi i miei soldi
++ Chi incassa per te deve anche pagarti gli interessi dal giorno in cui doveva consegnarti i soldi. {cc:1714 deve corrispondere al mandante gli interessi legali sulle somme riscosse}
++ I suoi creditori non possono prendere le cose comprate per te a suo nome, se l'incarico risulta da un documento con data certa di prima. {cc:1707 il mandato risulti da scrittura avente data certa anteriore al pignoramento}
++ Per le case conta che sia già trascritto il passaggio a te o la tua domanda al giudice. {cc:1707 la trascrizione dell'atto di ritrasferimento o della domanda giudiziale diretta a conseguirlo}
+> Metti sempre l'incarico per iscritto e fagli dare una data certa, per esempio con la PEC o la registrazione.
+? incarico scritto; data; che cosa ha comprato o incassato per te
+~ Ho incaricato un amico di comprarmi un trattore e i suoi creditori lo vogliono | Mio cugino incassa gli affitti per me e me li dà dopo mesi | L'incaricato è fallito e ha ancora le cose comprate per me | Chi riscuote i miei soldi li tiene e non mi paga gli interessi | Il mio agente tiene i soldi dei clienti da un anno | Ho dato la delega a mio fratello per incassare e lui ritarda a darmi i soldi | Il quadro è mio ma l'ha comprato lui per mio conto e la banca lo pignora | L'intermediario ha riscosso la somma e mi deve anche gli interessi? | Un conoscente pieno di debiti ha in mano la merce comprata per me
+
+@ ar_polizza_fatta_da_altri | assicurazioni | polizza firmata a nome mio da un altro
++ Se un altro ha firmato una polizza a nome tuo senza permesso, puoi accettarla anche dopo la scadenza o dopo il danno. {cc:1890 l'interessato può ratificare il contratto anche dopo la scadenza o il verificarsi del sinistro}
++ Finché l'assicurazione non sa se accetti, risponde chi ha firmato. {cc:1890 Il contraente è tenuto personalmente ad osservare gli obblighi derivanti dal contratto}
++ Se rifiuti, è lui che deve pagare il premio del periodo in corso. {cc:1890 Egli deve all'assicuratore i premi del periodo in corso}
+> Scrivi subito alla compagnia se accetti o rifiuti. Se la firma è stata imitata, puoi anche fare denuncia.
+? copia della polizza; chi l'ha firmata; che cosa è successo
+~ Mio figlio ha firmato un'assicurazione a nome mio senza dirmelo | Ho scoperto una polizza intestata a me che non ho mai firmato | L'agente ha fatto una polizza a mio nome e ora mi chiede il premio | Mia moglie ha assicurato la casa a nome mio e c'è stato un incendio, vale? | Un parente mi ha fatto la polizza dell'auto senza chiedermi niente | Mi chiedono i soldi di un'assicurazione che ha fatto un altro per me | Il mio socio ha firmato la polizza al posto mio, devo pagarla? | Posso tenere buona la polizza che ha fatto mio fratello a nome mio? | L'ex compagno ha aperto una polizza con i miei dati | La polizza l'ha firmata mio padre ma è intestata a me
+
+@ ar_usucapione_collezione | proprietà | usucapione di una raccolta o di un insieme di cose
++ Per un insieme di cose, come una biblioteca o un gregge, l'usucapione richiede venti anni di possesso. {cc:1160 si compie in virtù del possesso continuato per venti anni}
++ Bastano dieci anni a chi l'ha comprato in buona fede da chi non era il proprietario, con un atto valido. {cc:1160 l'usucapione si compie con il decorso di dieci anni}
+> Per una cosa sola le regole sono diverse e spesso più rapide. Tieni foto, elenchi e ricevute che mostrino da quando hai tutto.
+? da quando hai la raccolta; come l'hai avuta; foto o elenchi
+~ Ho da ventitré anni la collezione di francobolli di uno zio | La biblioteca di un amico è in casa mia da trent'anni, è diventata mia? | Tengo da vent'anni le pecore di un altro come se fossero mie | Ho comprato una raccolta di monete da chi non era il proprietario | Gli eredi vogliono i quadri della galleria che ho io da venticinque anni | Quanti anni servono per diventare padrone di una collezione? | Da quindici anni possiedo un archivio di fotografie comprato in buona fede | La collezione di vini era di mio suocero ma è da me dal 1998 | Un museo privato ha da decenni la raccolta di mio nonno | I dischi e i libri lasciati da un inquilino trent'anni fa sono miei?
+
+@ ar_entrare_con_spid_cie | digitale | entrare nei siti pubblici con SPID o carta d'identità elettronica
++ Per entrare nei siti degli uffici pubblici che chiedono di riconoscerti si usano SPID o la carta d'identità elettronica. {dlgs82:64 avviene tramite SPID, nonché tramite la carta di identità elettronica}
++ Anche i siti privati possono accettarli. {dlgs82:64 è altresì riconosciuta ai soggetti privati}
++ SPID lo danno gestori privati e pubblici controllati, dopo averti identificato. {dlgs82:64 identificano gli utenti per consentire loro il compimento di attività e l'accesso ai servizi in rete}
+> Non dare mai a nessuno le tue credenziali. Se qualcuno ha aperto uno SPID a tuo nome, avvisa subito il gestore e fai denuncia.
+? quale sito; quale gestore; messaggi di errore
+~ Non riesco a entrare nel sito dell'INPS senza SPID | Posso usare la carta d'identità elettronica al posto dello SPID? | Hanno aperto uno SPID a mio nome senza dirmelo | Mia madre ha ottant'anni e il sito vuole lo SPID | Mi hanno rubato le credenziali SPID | Il Comune accetta solo SPID, è obbligatorio? | Ho perso il telefono con lo SPID, come entro nel fascicolo sanitario? | Qualcuno è entrato nel mio cassetto fiscale con un'identità falsa | Il sito dell'Agenzia non mi fa entrare con la mia vecchia password | Mio marito è morto e devo entrare in un sito che chiede lo SPID
+
+@ ar_stampa_documento_digitale | digitale | valore della stampa di un documento digitale
++ La stampa di un documento digitale vale come l'originale se un pubblico ufficiale ne attesta la conformità. {dlgs82:23 è attestata da un pubblico ufficiale a ciò autorizzato}
++ Vale anche senza attestazione, se è fatta secondo le regole e nessuno contesta che è uguale all'originale. {dlgs82:23 hanno la stessa efficacia probatoria dell'originale se la loto conformità non è espressamente disconosciuta}
+> Conserva sempre il file originale, con la firma digitale o la ricevuta PEC: la stampa da sola può essere contestata.
+? file originale; chi l'ha firmato; dove devi presentarlo
+~ Ho stampato un contratto firmato digitalmente, vale? | L'ufficio non accetta la stampa del documento ricevuto via PEC | La controparte dice che la mia stampa non è uguale all'originale | Ho solo la copia su carta di un documento elettronico | Come rendo valida la stampa di un file firmato? | Il certificato scaricato da internet e stampato è valido? | Devo portare in tribunale la stampa di una mail certificata | Il codice a barre sul certificato stampato a che serve? | Ho perso il file e mi resta solo la stampa | La banca vuole l'originale ma il documento è nato digitale
+
+@ ar_straniero_dimora_abituale | immigrazione | straniero residente che ha rinnovato il permesso
++ Dopo il rinnovo del permesso lo straniero residente deve confermare al Comune che vive ancora lì, entro sessanta giorni. {dpr394_1999:15 l'obbligo di rinnovare all'ufficiale di anagrafe la dichiarazione di dimora abituale nel comune, entro 60 giorni dal rinnovo del permesso di soggiorno}
++ Vale anche per chi ha la carta di soggiorno. {dpr394_1999:15 è effettuato entro 60 giorni dal rinnovo della carta di soggiorno}
+> Porta all'anagrafe il permesso nuovo e un documento. Se non lo fai il Comune può cancellarti dalla residenza: se ricevi un avviso rispondi subito.
+? data del rinnovo; Comune; avvisi ricevuti
+~ Ho rinnovato il permesso di soggiorno, devo andare in Comune? | Il Comune mi ha cancellato perché non ho portato il permesso nuovo | Mi è arrivata una lettera dell'anagrafe sulla dimora abituale | Sono straniera e mi chiedono di confermare che abito ancora qui | Quanto tempo ho per portare il permesso rinnovato all'anagrafe? | Ho la carta di soggiorno nuova, devo dirlo al Comune? | Sono residente da anni ma il Comune vuole di nuovo la dichiarazione | Che cosa è la dichiarazione di dimora abituale per gli stranieri? | Non sapevo di dover avvisare l'anagrafe dopo il rinnovo
+
+@ ar_avvocato_specialista | avvocati | avvocato che si presenta come specialista
++ Un avvocato può dirsi specialista solo se ha ottenuto il titolo, con corsi di almeno due anni o con esperienza provata. {l247:9 all'esito positivo di percorsi formativi almeno biennali o per comprovata esperienza nel settore di specializzazione}
++ Il titolo lo dà solo il Consiglio nazionale forense. {l247:9 spetta in via esclusiva al CNF}
++ Anche chi non è specialista può seguire la causa. {l247:9 Il conseguimento del titolo di specialista non comporta riserva di attività professionale}
+> Puoi controllare l'iscrizione e i titoli sul sito dell'Ordine o del Consiglio nazionale forense.
+? nome dell'Ordine; materia della causa
+~ Come faccio a sapere se un avvocato è davvero specializzato? | Cerco un avvocato specialista in divorzi | L'avvocato dice di essere specialista ma non trovo il titolo | Serve per forza uno specialista per una causa di lavoro? | Sono avvocato e vorrei il titolo di specialista | Chi dà il titolo di avvocato specialista? | Quanti anni di esperienza servono per diventare avvocato specialista? | Il mio legale si è spacciato per esperto certificato | Un avvocato generico può seguire una causa penale? | Sul biglietto da visita c'è scritto specialista, è vero?
+
+@ ar_avvocato_per_cassazione | avvocati | avvocato che può andare in Cassazione
++ In Cassazione può difenderti solo un avvocato iscritto in un albo speciale. {l247:22 albo speciale per il patrocinio davanti alle giurisdizioni superiori}
++ Per entrarci servono cinque anni di albo e un esame, oppure otto anni e una scuola apposita. {l247:22 da almeno cinque anni e abbia superato l'esame} {l247:22 anzianità di iscrizione all'albo di otto anni}
+> Chiedi subito al tuo avvocato se è abilitato: i termini per il ricorso corrono e, se non lo è, ti serve un collega. Per la Cassazione la procura va firmata apposta.
+? sentenza d'appello e data di notifica; nome dell'avvocato
+~ Il mio avvocato può seguirmi anche in Cassazione? | Mi hanno detto che il mio legale non è cassazionista | Che cosa vuol dire avvocato cassazionista? | Il ricorso in Cassazione l'ha firmato un avvocato non abilitato | Sono avvocato da sei anni, posso iscrivermi all'albo dei cassazionisti? | Devo cambiare avvocato per andare al Consiglio di Stato? | Come si diventa avvocato cassazionista? | Il mio avvocato giovane mi manda da un altro per la Cassazione | Un avvocato qualsiasi può fare ricorso alla Suprema Corte?
+
+@ ar_avvocato_sospende_attivita | avvocati | avvocato che si sospende o deve lasciare per una carica
++ Un avvocato può sempre chiedere di sospendersi dalla professione. {l247:20 L'avvocato iscritto all'albo può sempre chiedere la sospensione dall'esercizio professionale}
++ Chi diventa ministro, presidente di Regione o sindaco di una città molto grande è sospeso finché dura la carica. {l247:20 Sono sospesi dall'esercizio professionale durante il periodo della carica}
++ La sospensione è scritta nell'albo, che tutti possono vedere. {l247:20 è fatta annotazione nell'albo}
+> Se il tuo avvocato è sospeso non può difenderti: nominane subito un altro e chiedi a lui di controllare le scadenze.
+? nome dell'avvocato; Ordine; prossima udienza
+~ Il mio avvocato si è sospeso dall'albo, chi mi difende? | Sono avvocata e vorrei fermarmi per un anno senza cancellarmi | Il mio legale è diventato ministro, può seguire la mia causa? | Ho scoperto che l'avvocato era sospeso quando ha firmato | Posso sospendere l'iscrizione all'albo per fare un altro lavoro? | L'avvocato è stato eletto sindaco di una grande città | Come vedo se un avvocato è sospeso? | Vorrei prendere una pausa dalla professione forense | L'avvocato non esercita più per un incarico politico | Chiedo la sospensione volontaria dall'albo, come si fa?
+
+@ ar_professionista_ue_occasionale | professioni | professionista europeo che lavora in Italia per poco tempo
++ Un professionista stabilito in un altro Paese europeo può lavorare qui in modo occasionale senza chiedere il riconoscimento completo del titolo. {dlgs206_2007:9 la libera prestazione di servizi sul territorio nazionale non può essere limitata per ragioni attinenti alle qualifiche professionali}
++ La prima volta deve avvisare prima l'autorità, con una dichiarazione che vale un anno. {dlgs206_2007:10 è tenuto a informare in anticipo l'autorità} {dlgs206_2007:10 Tale dichiarazione ha validità per l'anno in corso}
++ Chi vuole stabilirsi qui può dover fare un tirocinio o un esame, se gli studi sono molto diversi. {dlgs206_2007:22 un tirocinio di adattamento non superiore a tre anni o di una prova attitudinale}
+> Alla dichiarazione vanno uniti documento, prova dei titoli e notizie sull'assicurazione. Per i lavori che toccano salute o sicurezza ci può essere prima un controllo dei titoli. Chiedi al Ministero o all'Ordine quale ufficio la riceve.
+? professione; Paese; durata del lavoro in Italia
+~ Sono un fisioterapista austriaco e vorrei lavorare in Italia due settimane | Un architetto francese può seguire i miei lavori in Italia? | Faccio la guida in Spagna e porto gruppi in Italia per qualche giorno | Sono dentista in Slovenia e un collega italiano mi chiede di sostituirlo per un mese | Devo farmi riconoscere il titolo per un solo lavoro in Italia? | Ho chiamato un ingegnere tedesco per una perizia, è regolare? | Sono maestro di sci svizzero e vorrei fare una stagione qui | Mi chiedono un tirocinio per riconoscere il mio titolo rumeno | Sono infermiera polacca e mi offrono un lavoro breve in Italia | Il professionista straniero che ho pagato poteva lavorare qui?
+
+@ ar_medico_non_parla_italiano | professioni | medico o professionista straniero che non parla bene italiano
++ Chi ottiene il riconoscimento del titolo deve conoscere la lingua quanto serve per il suo lavoro. {dlgs206_2007:7 devono possedere le conoscenze linguistiche necessarie}
++ Per chi cura i pazienti le autorità devono controllare che sappia l'italiano. {dlgs206_2007:7 le Autorità competenti di cui all'articolo 5 devono verificare la conoscenza della lingua italiana}
+> Se non hai capito una cura o un consenso, chiedi che te lo spieghino in modo chiaro prima di firmare, e segnala il problema alla direzione sanitaria.
+? nome della struttura; che cosa non è stato capito; documenti firmati
+~ Il dottore del pronto soccorso non parlava italiano e non ci siamo capiti | L'infermiere straniero non ha capito che ero allergico | Il medico di guardia non sa la nostra lingua | Mi hanno fatto firmare un consenso ma il medico non riusciva a spiegarmi | Sono medico straniero, devo fare un esame di italiano? | La dottoressa della clinica parla solo inglese | Il dentista non parla italiano e ha tolto il dente sbagliato | Chi controlla che i medici stranieri sappiano l'italiano? | Sono infermiera e per lavorare mi chiedono la prova di lingua | Il farmacista non capiva quello che chiedevo
+
+@ ar_contratto_a_piu_mani | contratti | contratto firmato da tre o più persone e uno si tira indietro
++ In un contratto con più persone per uno scopo comune, se uno non fa la sua parte il contratto resta in piedi per gli altri. {cc:1459 l'inadempimento di una delle parti non importa la risoluzione del contratto rispetto alle altre}
++ Cade per tutti solo se la parte di quello era essenziale. {cc:1459 salvo che la prestazione mancata debba, secondo le circostanze, considerarsi essenziale}
++ Lo stesso vale se la firma di uno solo non è valida. {cc:1420 la nullità che colpisce il vincolo di una sola delle parti non importa nullità del contratto} {cc:1446 l'annullabilità che riguarda il vincolo di una sola delle parti non importa annullamento del contratto}
+> Scrivete nel contratto che cosa succede se uno esce: chi prende il suo posto e chi paga la sua quota.
+? contratto; chi si è tirato indietro; quale era la sua parte
+~ Eravamo in quattro a firmare un accordo e uno si è tirato indietro | Abbiamo fatto un contratto in tre e uno non paga la sua quota | Un gruppo di acquisto e una famiglia ha rinunciato, il contratto cade? | Nel consorzio fra amici uno non ha fatto il suo lavoro | Uno dei firmatari era minorenne, vale ancora per gli altri? | Abbiamo comprato una barca in cinque e uno non versa i soldi | Se un artigiano del gruppo si ritira gli altri devono continuare? | L'accordo fra i tre fratelli salta se uno non lo rispetta? | Una firma non è valida nel contratto fatto con altri soci di progetto | Siamo più persone nello stesso contratto e una è sparita

@@ -7,11 +7,14 @@ occupa ``vigenza_tributaria``.
 - prima del 1° gennaio 2027 la risposta cita la norma in vigore e avverte quale articolo la sostituirà;
 - da quel giorno cita l'articolo nuovo, solo se vi si leggono le stesse parole (o quelle corrispondenti verificate in
   ``PAROLE_NUOVE``); altrimenti resta un dubbio esplicito.
+
+Le corrispondenze degli articoli citati dagli argomenti (``dati/argomenti``) stanno in ``dati/passaggi_testi_unici.tsv``.
 """
 from __future__ import annotations
 
 import re
 from datetime import date
+from pathlib import Path
 
 from .modello import Analisi, Punto, Rif
 from .norme import NORME, contiene
@@ -34,7 +37,7 @@ CORRISPONDENZE: dict[str, tuple[str, ...]] = {
 # Articoli abrogati solo in parte: le parole che non sono nel testo unico restano nell'articolo di oggi.
 PARZIALI = frozenset({"dlgs28:17", "dlgs23_11:3", "l160_2019:1"})
 # Testo unico -> articolo che ne fissa la decorrenza.
-_DECORRENZE = {"dlgs33": "243", "dlgs123": "205", "dlgs173": "102", "dlgs117_2026": "377", "dlgs10_2026": "171"}
+_DECORRENZE = {"dlgs33": "243", "dlgs123": "205", "dlgs173": "102", "dlgs175": "131", "dlgs117_2026": "377", "dlgs10_2026": "171"}
 # Stessa regola scritta con altre parole nel testo unico: (articolo di oggi, parole) -> parole nuove.
 PAROLE_NUOVE: dict[tuple[str, str], str] = {
     ("l160_2019:1", "la detrazione dall'imposta lorda nella misura del 19 per cento degli oneri indicati nell'articolo 15"):
@@ -61,6 +64,28 @@ PAROLE_NUOVE: dict[tuple[str, str], str] = {
         "se l'importo complessivo del credito per cui procede supera 120.000 euro",
     ("dpr602:77", "non sia inferiore complessivamente a ventimila euro"): "non sia inferiore complessivamente a 20.000 euro",
 }
+
+PASSAGGI = Path(__file__).with_name("dati") / "passaggi_testi_unici.tsv"
+
+
+def _dal_file() -> tuple[dict[str, tuple[str, ...]], frozenset[str], dict[tuple[str, str], str]]:
+    """Corrispondenze, articoli abrogati solo in parte e parole nuove, dal file degli argomenti."""
+    articoli, parziali, parole = {}, set(), {}
+    righe = PASSAGGI.read_text(encoding="utf-8").splitlines() if PASSAGGI.is_file() else []
+    for campi in (riga.split("\t") for riga in righe if riga.strip() and not riga.startswith("#")):
+        if campi[0] == "=":
+            parole[campi[1], campi[2]] = campi[3]
+            continue
+        articoli[campi[0]] = tuple(campi[1].split(","))
+        if campi[2:] == ["parziale"]:
+            parziali.add(campi[0])
+    return articoli, frozenset(parziali), parole
+
+
+_ARTICOLI, _IN_PARTE, _PAROLE = _dal_file()
+CORRISPONDENZE.update(_ARTICOLI)
+PARZIALI |= _IN_PARTE
+PAROLE_NUOVE.update(_PAROLE)
 
 
 def _punti(a: Analisi) -> list[Punto]:

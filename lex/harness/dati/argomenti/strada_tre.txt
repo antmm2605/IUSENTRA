@@ -1,0 +1,240 @@
+# Codice della strada: veicoli, comportamento e sanzioni ancora scoperti (28/12/2026).
+
+@ ar_alberi_sulla_strada | strada | siepi, rami o alberi di un privato che danno sulla strada
++ Il proprietario deve potare siepi e rami che stringono la strada o coprono i cartelli. {dlgs285:29 I proprietari confinanti hanno l'obbligo di mantenere le siepi in modo da non restringere o danneggiare la strada}
++ Se cade un albero, deve toglierlo in fretta. {dlgs285:29 il proprietario di essi è tenuto a rimuoverli nel più breve tempo possibile}
+> Se il Comune ti ordina di potare, fallo e fai foto prima e dopo. Chi subisce un danno può chiederlo al proprietario.
+? luogo; ordinanza; foto
+~ Il Comune mi obbliga a tagliare la siepe sulla strada | I rami del terreno accanto coprono il cartello di stop | Le piante del vicino invadono il marciapiede | Ho preso una multa per la siepe che sporge | Chi pota gli alberi privati lungo la strada? | La siepe non fa vedere chi arriva all'incrocio | Il bosco di famiglia perde rami sulla carreggiata | A che distanza dalla strada posso piantare gli alberi?
+
+@ ar_terreno_frana_sulla_strada | strada | terreno privato che frana sulla strada
++ Il proprietario deve tenere la scarpata in modo che non cadano terra o massi. {dlgs285:31 I proprietari devono mantenere le ripe dei fondi laterali alle strade}
+> Se la frana è grande o viene dalla strada stessa, può toccare all'ente. Avvisa subito Comune e assicurazione.
+? luogo; di chi è il terreno; danni
+~ Dal mio campo è scesa terra sulla strada | Cadono sassi dal pendio del vicino sulla provinciale | Il Comune vuole che faccia un muro di sostegno | Chi mette in sicurezza una scarpata privata? | Dopo la pioggia il mio terreno è scivolato sulla carreggiata | Mi ordinano di sistemare la riva sopra la strada | Il muretto sulla strada si sta aprendo | La frana ha chiuso la via per casa nostra | Devo pagare io la pulizia della strada dopo la frana?
+
+@ ar_ponteggio_su_strada | strada | mettere ponteggi, cassoni o materiali sulla strada
++ Serve prima il permesso dell'ente che gestisce la strada. {dlgs285:21 Senza preventiva autorizzazione o concessione della competente autorità}
++ Il cantiere deve essere sicuro e ben visibile, anche di notte. {dlgs285:21 deve adottare gli accorgimenti necessari per la sicurezza e la fluidità della circolazione}
+> Chiedi l'occupazione di suolo pubblico alcune settimane prima. Di solito la chiede l'impresa, ma controlla che l'abbia fatto.
+? via; durata; impresa
+~ Devo mettere un ponteggio sul marciapiede | Serve un permesso per il camion del trasloco davanti a casa? | L'impresa ha lasciato la sabbia in strada e ho preso la multa | Posso mettere un cassone per i calcinacci sotto casa? | Hanno occupato il mio posto auto con le transenne | Il ponteggio non aveva luci e ci sono finito contro | Chi paga l'occupazione del suolo per i lavori del condominio? | Quanto prima si chiede il permesso per i lavori in strada? | Il vigile ha fermato il cantiere perché manca l'autorizzazione | Voglio aprire uno scavo per il tubo del gas
+
+@ ar_vigile_contro_semaforo | strada | vigile che dà un ordine diverso dal semaforo
++ I segnali del vigile valgono più di semafori e cartelli. {dlgs285:43 annullano ogni altra prescrizione data a mezzo della segnaletica stradale}
+> Se hai preso una multa automatica mentre seguivi il vigile, chiedi al comando di confermarlo e fai ricorso.
+? luogo; ora; multa
+~ Il vigile mi faceva cenno di passare ma era rosso | Ho seguito l'agente e la telecamera mi ha fatto la multa | Devo obbedire al vigile o al semaforo? | Il poliziotto mi ha mandato contromano per un incidente | Mi hanno alzato la paletta e non mi sono fermato | L'agente ha alzato il braccio, che cosa vuol dire? | Il cartello dice divieto ma il vigile mi ha fatto entrare | Mi hanno multato per non aver rispettato i segni dell'agente | Durante la partita i vigili cambiano i sensi di marcia | Un volontario può fermare il traffico?
+
+@ ar_bici_elettrica_modificata | strada | bici elettrica troppo veloce
++ Il motore deve aiutare solo se pedali e spegnersi a venticinque chilometri all'ora. {dlgs285:50 è progressivamente ridotta ed infine interrotta quando il veicolo raggiunge i 25 km/h}
++ Altrimenti la bici è trattata come un motorino. {dlgs285:50 sono considerati ciclomotori}
+> Allora servono targa, casco, patente e assicurazione. Fatti dare dal venditore il certificato con potenza e velocità.
+? modello; potenza; verbale
+~ La mia bici elettrica va a quaranta all'ora, è legale? | Devo assicurare la bicicletta elettrica? | Ho comprato una fat bike e la polizia dice che è un motorino | La bici del rider è stata multata | Mio figlio ha sbloccato la velocità della bici | Serve il casco sulla bici a pedalata assistita? | Il venditore non mi ha detto che non era a norma | Con l'acceleratore a mano è ancora una bicicletta? | Quanti watt può avere una bici elettrica?
+
+@ ar_auto_modificata | strada | auto o moto modificata
++ Le modifiche importanti vanno controllate e scritte sul libretto. {dlgs285:78 devono essere sottoposti a visita e prova presso i competenti uffici}
+> Senza controllo rischi multa, ritiro del libretto e problemi con l'assicurazione. Per alcune modifiche semplici basta la dichiarazione dell'officina.
+? modifica fatta; officina; libretto
+~ Ho messo il gancio traino, devo aggiornare il libretto? | Mi hanno multato per l'assetto ribassato | Posso montare gomme più larghe? | Ho comprato una moto con lo scarico non omologato | I vetri oscurati davanti sono vietati? | Il furgone è stato trasformato in camper senza carte | Hanno ritirato la carta di circolazione per le modifiche | L'impianto GPL va scritto sul libretto? | L'assicurazione non paga perché l'auto era elaborata | Ho cambiato il motore della macchina
+
+@ ar_gomme_e_fari | strada | gomme lisce, fari rotti o freni che non vanno
++ L'auto deve essere sempre in buono stato, soprattutto gomme, freni e luci. {dlgs285:79 particolarmente per quanto riguarda i pneumatici e i sistemi equivalenti, la frenatura}
+> Dopo un incidente le gomme consumate possono farti dare parte della colpa. D'inverno, dove è scritto, servono gomme invernali o catene.
+? difetto; verbale; incidente
+~ Ho preso la multa per una lampadina bruciata | Le gomme erano lisce e ho tamponato | Mi hanno fermato con un faro spento | L'assicurazione dice che i freni erano consumati | Senza gomme da neve che cosa rischio? | L'auto aziendale ha i pneumatici finiti e devo guidarla | Il meccanico non ha visto che i freni erano rotti | Posso girare con lo specchietto rotto? | Mi hanno multato perché non avevo le catene | Il parabrezza è crepato, posso guidare?
+
+@ ar_richiamo_auto | strada | auto richiamata dalla casa costruttrice
++ La casa deve avvisarti e riparare il pericolo. {dlgs285:80bis garantiscono l'immediata adozione di adeguate misure correttive e di informazione}
+> La riparazione del richiamo è gratis, anche se la garanzia è finita. Controlla il numero di telaio sul sito della casa o del ministero.
+? modello; lettera ricevuta; danni
+~ La mia macchina è fra quelle con gli airbag pericolosi | Ho ricevuto una lettera di richiamo dalla casa automobilistica | L'officina mi dice di non usare l'auto e non ho un'altra | Chi paga la riparazione di un richiamo? | Il concessionario mi fa aspettare mesi per il pezzo | Ho comprato un'usata con un richiamo mai fatto | Come so se il mio modello è stato richiamato? | Mi danno una macchina sostitutiva durante il richiamo? | Se ignoro il richiamo rischio qualcosa?
+
+@ ar_passaggi_a_pagamento | strada | portare persone a pagamento con la propria auto
++ Senza licenza è vietato: si rischiano multa, auto confiscata e patente sospesa. {dlgs285:86 Chiunque, senza avere ottenuto la licenza} {dlgs285:86 della confisca del veicolo e della sospensione della patente}
+> Dividere le spese di un viaggio con altri è permesso; guadagnarci no.
+? come trovi i passeggeri; prezzo; verbale
+~ Accompagno persone all'aeroporto e mi pagano, posso? | Posso fare viaggi con la mia auto tramite un'app? | Dividere la benzina con i passeggeri è legale? | Porto i colleghi al lavoro e mi danno qualcosa | Un autista senza licenza mi ha chiesto cento euro | Vorrei arrotondare portando turisti | Il passaggio con BlaBlaCar è regolare? | L'assicurazione vale se porto gente a pagamento?
+
+@ ar_auto_intestata_ad_altri | strada | intestare l'auto a un'altra persona per finta
++ È vietato intestare l'auto a chi non è il vero proprietario per nascondere il responsabile. {dlgs285:94bis situazioni di intestazione o cointestazione simulate}
++ C'è una multa e l'auto può essere cancellata dai registri. {dlgs285:94bis è punito con la sanzione amministrativa del pagamento di una somma}
+> Chi presta il nome riceve multe, bolli e richieste di danni. Se usi a lungo l'auto di un altro, fai scrivere il tuo nome sul libretto.
+? chi usa l'auto; chi paga; da quanto
+~ Ho intestato l'auto a mia madre per pagare meno assicurazione | Mio cugino ha dieci auto a suo nome e non ne usa nessuna | Rischio qualcosa se la macchina è a nome di un altro? | Guido da mesi l'auto di mio zio, devo segnarlo? | Mi hanno pagato per intestarmi un furgone | Mio cognato vuole mettere la sua moto a nome mio | L'auto del pregiudicato è a nome della compagna | Posso intestare l'auto a mio figlio minorenne?
+
+@ ar_auto_cancellata_per_bollo | strada | auto cancellata dai registri per il bollo non pagato
++ Dopo almeno tre anni di bollo non pagato possono avviare la cancellazione. {dlgs285:96 qualora accerti il mancato pagamento delle stesse per almeno tre anni consecutivi}
++ Hai trenta giorni dalla lettera per pagare o spiegare. {dlgs285:96 entro trenta giorni dalla data di tale notifica}
+> Non lasciar passare la lettera: con l'auto cancellata non puoi circolare e targhe e libretto vengono ritirati.
+? lettera; anni non pagati; uso dell'auto
+~ Mi scrivono che la macchina sarà radiata per il bollo | Hanno cancellato la mia auto dal PRA | Posso reimmatricolare un'auto cancellata per il bollo? | Mi hanno ritirato le targhe per i bolli arretrati | La moto ferma in garage può essere radiata? | Ho pagato ma l'avviso di radiazione è arrivato lo stesso | Entro quanto pago per non far radiare la macchina? | Il bollo del vecchio proprietario fa cancellare la mia auto?
+
+@ ar_documenti_auto_persi | strada | libretto o patente persi o rubati
++ Il furto o lo smarrimento va denunciato alla polizia entro quarantotto ore, sia per il libretto sia per la patente. {dpr105_2000:2 entro quarantotto ore dalla constatazione, l'intestatario deve farne denuncia} {dpr104_2000:2 entro quarantotto ore dalla constatazione, il titolare deve farne denuncia}
++ La polizia dà un permesso che vale novanta giorni. {dpr105_2000:2 un permesso provvisorio di circolazione della validita' di novanta giorni}
+> Il duplicato di solito arriva a casa per posta. Se poi ritrovi il vecchio documento, non vale più: va distrutto.
+? documento perso; data; denuncia
+~ Ho perso il libretto della macchina | Come rifaccio la carta di circolazione? | Posso guidare mentre aspetto il duplicato della patente? | Il libretto si è rovinato e non si legge | Il duplicato della patente non arriva | Ho ritrovato la patente dopo la denuncia | Quanto costa rifare il libretto? | Ho lavato i documenti dell'auto in lavatrice | Ho perso il foglio di circolazione del motorino
+
+@ ar_a_che_eta_si_guida | strada | età per guidare motorino, moto e auto
++ A quattordici anni il motorino, a sedici le moto leggere, a diciotto l'auto. {dlgs285:115 anni quattordici per guidare} {dlgs285:115 anni sedici per guidare} {dlgs285:115 anni diciotto per guidare}
+> Se guida un ragazzo troppo giovane, la multa arriva ai genitori e l'assicurazione può chiedere indietro i soldi pagati.
+? età; veicolo; patente
+~ Mio figlio di quindici anni può guidare una microcar? | A che età si prende la patente della moto? | Un sedicenne può portare un amico in moto? | Mia figlia di quattordici anni vuole il motorino | Hanno fermato mio figlio di tredici anni sul motorino | C'è un'età massima per guidare? | A diciassette anni si può guidare l'auto? | Mio nipote guida il trattore a quindici anni | Con la patente AM che cosa posso guidare? | Chi paga se il ragazzo senza età fa un incidente?
+
+@ ar_patente_tolta_per_reati | strada | patente negata o tolta per condanne o misure di sicurezza
++ Chi ha certe condanne o misure non può avere la patente. {dlgs285:120 Non possono conseguire la patente di guida}
++ Dopo tre anni dalla condanna definitiva non te la possono più togliere per questo. {dlgs285:120 La revoca non può essere disposta se sono trascorsi più di tre anni}
+> Conta spesso la droga, non i furti. Con la riabilitazione la patente si può riavere prima; il ricorso va fatto in fretta.
+? condanna; data; lettera del prefetto
+~ Ho avuto una condanna per droga, posso fare la patente? | Sono sorvegliato speciale e mi negano la patente | La motorizzazione mi nega l'esame per i precedenti | Con la riabilitazione mi ridanno la patente? | Mi serve la patente per lavorare ma ho precedenti | La condanna è di cinque anni fa e me la revocano ora | Ho patteggiato per droga, perdo la patente? | Posso fare ricorso contro la revoca del prefetto?
+
+@ ar_patente_revocata_quando_rifarla | strada | patente revocata e quando si può rifare
++ Viene revocata, per esempio, a chi non è più idoneo per sempre. {dlgs285:130 quando il titolare non sia in possesso, con carattere permanente, dei requisiti fisici e psichici prescritti}
++ Dopo una revoca per una violazione passano almeno due anni prima di rifarla; tre se c'entrano alcol o droga. {dlgs285:219 almeno due anni} {dlgs285:219 prima di tre anni a decorrere dalla data di accertamento del reato}
+> Poi si ripetono visita ed esami. Se la salute torna buona, invece, non c'è attesa.
+? motivo della revoca; data; atto ricevuto
+~ Che differenza c'è tra patente sospesa e revocata? | La commissione medica dice che non posso più guidare | Devo rifare tutti gli esami dopo la revoca? | Mio padre ha avuto un ictus e gli hanno tolto la patente per sempre | Dopo la revoca posso guidare il motorino? | Da quando partono i tre anni della revoca? | Posso guidare all'estero se la patente è revocata qui? | Il giudice ha revocato la patente dopo l'incidente mortale
+
+@ ar_velocita_non_adatta | strada | multa per velocità pericolosa senza autovelox
++ Bisogna andare piano quanto serve, anche sotto il limite. {dlgs285:141 regolare la velocità del veicolo}
++ Bisogna sempre avere il controllo dell'auto. {dlgs285:141 Il conducente deve sempre conservare il controllo del proprio veicolo}
+> Il verbale deve spiegare perché la velocità era pericolosa. Se dice solo frasi generiche, si può contestare.
+? verbale; strada e tempo; incidente
+~ Sono uscito di strada e mi hanno anche dato la multa | Il vigile dice che andavo forte ma non ha misurato niente | Pioveva e ho perso il controllo dell'auto | Dopo l'incidente mi hanno contestato l'articolo 141 | Andavo a quaranta e mi multano per la velocità | Nebbia fitta e tamponamento, di chi è la colpa? | Come contesto una velocità decisa a occhio? | Ho frenato tardi sulle strisce | Vicino alla scuola che velocità devo tenere?
+
+@ ar_corsia_centrale | strada | guidare nella corsia sbagliata
++ Si deve tenere la destra, anche con la strada vuota. {dlgs285:143 anche quando la strada è libera}
+> Stare sempre in mezzo o a sinistra in autostrada costa multa e punti. Contromano in curva o su dosso si rischia la sospensione della patente.
+? strada; verbale; punti
+~ Mi hanno multato perché stavo nella corsia di mezzo | Uno sta sempre a sinistra e non fa passare | Posso superare a destra se quello davanti va piano? | Ho imboccato l'autostrada nel senso sbagliato | In rotonda quale corsia devo tenere? | La bici può stare in mezzo alla strada? | Nella strada larga dove devo stare? | Quanti punti tolgono se non tengo la destra? | In città posso scegliere la corsia che voglio?
+
+@ ar_passaggio_a_livello | strada | attraversare un passaggio a livello
++ Senza sbarre bisogna controllare che non arrivi nessun treno e passare in fretta. {dlgs285:147 devono assicurarsi che nessun treno sia in vista}
+> Con le sbarre che scendono o la luce rossa non si passa mai. Se resti bloccato, scendi, allontanati e chiama il 112.
+? luogo; verbale; danni
+~ Sono passato mentre le sbarre si abbassavano | Le sbarre si sono chiuse con la mia auto in mezzo | Multa al passaggio a livello con la telecamera | Il passaggio a livello è sempre rotto | Ho rotto la sbarra del treno, quanto pago? | Passaggio a livello senza barriere, chi ha torto? | A piedi posso attraversare i binari con le sbarre chiuse? | Il treno ha colpito la macchina di mio padre | Il semaforo del passaggio a livello non funzionava
+
+@ ar_luci_accese_di_giorno | strada | fari accesi e abbaglianti
++ Fuori città le luci vanno accese anche di giorno; le moto sempre. {dlgs285:152 hanno l'obbligo di usare le luci di posizione, i proiettori anabbaglianti}
+> Le luci diurne delle auto nuove bastano di giorno. Gli abbaglianti si spengono quando arriva qualcuno.
+? strada; ora; verbale
+~ Mi hanno multato perché avevo i fari spenti di giorno | Devo tenere le luci accese in autostrada? | Con la moto in città servono i fari accesi? | Uno mi ha accecato con gli abbaglianti | Ho avvisato gli altri di una pattuglia con i fari e mi hanno multato | Le luci diurne valgono come anabbaglianti? | Quando si usano i fendinebbia? | Di notte in città posso usare gli abbaglianti? | Ho dimenticato le luci e mi hanno fermato | Le luci blu sotto la macchina sono vietate?
+
+@ ar_marmitta_e_clacson | strada | marmitta rumorosa, musica alta o clacson
++ Il silenziatore deve funzionare e non si può modificare. {dlgs285:155 non deve essere alterato}
++ Il clacson serve solo per la sicurezza e per poco tempo. {dlgs285:156 deve essere usato con la massima moderazione e solamente ai fini della sicurezza stradale}
+> Se un veicolo ti disturba ogni notte, segnala targa e orari ai vigili: se disturba molte persone può essere anche reato.
+? veicolo; orari; verbale
+~ Un ragazzo passa ogni notte con la moto senza marmitta | Multa per aver suonato il clacson in città | Lo stereo della macchina era troppo alto e mi hanno multato | L'allarme dell'auto del vicino suona sempre | Posso cambiare lo scarico della moto? | Cortei di clacson per un matrimonio, si può? | Il motorino di mio figlio fa troppo rumore per i vigili | Il bus scalda il motore sotto casa ogni mattina | A che ora non si può suonare il clacson?
+
+@ ar_carico_caduto | strada | carico che cade o sporge dall'auto
++ Il carico va legato bene e non deve coprire vista, luci o targa. {dlgs285:164 deve essere sistemato in modo da evitare la caduta o la dispersione dello stesso}
++ Se cade qualcosa, bisogna liberare subito la strada. {dlgs285:161 deve sollecitamente rendere libero per quanto possibile il transito}
+> Chi viene colpito può chiedere i danni all'assicurazione del veicolo. Se il veicolo non si trova, c'è il Fondo vittime della strada.
+? veicolo; carico; danni
+~ Un sasso caduto da un camion mi ha rotto il parabrezza | Quanto può sporgere una scala dall'auto? | Multa per le bici sul portabici che coprono la targa | Il camion davanti ha perso il carico e l'ho colpito | Posso trasportare un materasso sul tetto? | Il furgone aveva la merce slegata | Dal rimorchio è caduta della ghiaia | Il cartello per il carico sporgente è obbligatorio?
+
+@ ar_auto_in_panne | strada | auto ferma per un guasto
++ Fuori città va segnalata, di notte e quando non si vede bene, con il triangolo. {dlgs285:162 fuori dei centri abitati i veicoli} {dlgs285:162 è di forma triangolare}
++ Si può farsi trainare solo in emergenza, con un collegamento solido e segnalato. {dlgs285:165 deve avvenire attraverso un solido collegamento tra i veicoli stessi}
+> Metti il giubbino riflettente prima di scendere. In autostrada il traino fra privati è vietato: chiama il soccorso.
+? strada; ora; danni
+~ L'auto mi ha lasciato a piedi in galleria | Un amico può trainarmi con una corda? | Ero fermo per un guasto e mi hanno tamponato | Il triangolo è obbligatorio se sono in panne? | Il soccorso stradale mi ha chiesto quattrocento euro | Sono rimasto senza benzina in autostrada | Mi hanno multato perché non avevo il giubbino | Ho lasciato la macchina guasta sul bordo della strada | Chi paga il carro attrezzi se l'auto è in garanzia? | Ho spinto l'auto da solo e mi hanno investito
+
+@ ar_bambino_sulla_moto | strada | portare qualcuno in moto o motorino
++ Sotto i cinque anni i bambini non possono salire. {dlgs285:170 è vietato il trasporto di minori di anni cinque}
++ Si guida seduti, con le due mani e senza alzare la ruota. {dlgs285:170 deve reggere il manubrio con ambedue le mani} {dlgs285:170 Non deve procedere sollevando la ruota anteriore}
+> Il passeggero deve avere casco e posto omologato. Se non aveva il casco, il risarcimento può essere ridotto.
+? età; veicolo; casco
+~ Posso portare mia figlia di quattro anni in moto? | In due sul motorino a sedici anni è permesso? | Il passeggero era senza casco e si è ferito | Posso portare il cane sullo scooter? | Mio figlio di sei anni può venire in Vespa? | Da che età si può portare un passeggero in moto? | Guidavo la moto con una mano sola | Il casco del bambino deve essere speciale? | Tre persone sullo stesso motorino
+
+@ ar_vietato_in_autostrada | strada | chi non può andare in autostrada
++ Niente bici, motorini e moto piccole. {dlgs285:175 velocipedi, ciclomotori, motocicli di cilindrata inferiore a 150 centimetri cubici}
++ Le moto da centoventi in su possono entrare, ma solo se chi guida è maggiorenne. {dlgs285:175 è consentita la circolazione dei motocicli di cilindrata non inferiore a 120}
++ A piedi si va in corsia di emergenza solo per chiedere aiuto. {dlgs285:175 solo per raggiungere i punti per le richieste di soccorso}
+> Anche chiedere passaggi e fermarsi senza emergenza è vietato. Retromarcia e inversione costano la patente.
+? veicolo; verbale; motivo
+~ Con uno scooter 125 posso andare in autostrada? | Ho sbagliato uscita e ho fatto retromarcia | Mi sono fermato in corsia di emergenza per telefonare | La microcar può entrare in tangenziale? | Ho fatto inversione al casello | Posso camminare in autostrada se finisce la benzina? | Il navigatore mi ha mandato in autostrada con il motorino | Un trattore può andare in superstrada? | Quanto posso fermarmi nella corsia di emergenza?
+
+@ ar_camionista_ore_guida | strada | camionista che guida troppe ore
++ Ore di guida e riposi sono fissati dalle regole europee. {dlgs285:174 sono disciplinati dalle norme previste dal regolamento (CE) n. 561/2006}
++ Il camion deve avere l'apparecchio che le registra. {dlgs285:179 i veicoli devono circolare provvisti di cronotachigrafo}
+> In sintesi: nove ore al giorno, pausa di quarantacinque minuti ogni quattro ore e mezza. Se il capo ti fa superare i limiti, risponde anche lui: conserva messaggi e dischi.
+? ore; ordini ricevuti; verbale
+~ Il capo mi fa guidare quattordici ore di fila | Multa per non aver fatto la pausa con il camion | Mi hanno chiesto di usare la carta di un collega | Il cronotachigrafo era manomesso e non lo sapevo | Quante ore può guidare un autista di pullman? | Devo dormire in cabina ogni notte? | L'azienda vuole che stacchi la calamita dal tachigrafo | La multa per i tempi di guida la paga la ditta? | Ho avuto un incidente dopo dodici ore di guida | Mi licenziano se rifiuto di guidare oltre l'orario?
+
+@ ar_gregge_o_cavallo_in_strada | strada | cavalli, mucche o pecore sulla strada
++ Gli animali vanno condotti e controllati da una persona, senza creare pericolo. {dlgs285:184 deve avere costantemente il controllo dei medesimi}
++ I greggi hanno un guardiano fino a cinquanta capi e due se sono di più. {dlgs285:184 da un guardiano fino al numero di cinquanta}
+> Se un animale scappa e causa un incidente, paga il proprietario, salvo un caso imprevedibile.
+? animale; luogo; danni
+~ Ho colpito una mucca sulla provinciale | Posso andare a cavallo sulla strada? | Un gregge mi ha bloccato per mezz'ora | Le mie pecore sono uscite sulla strada | Il cavallo si è spaventato per una macchina e mi ha buttato giù | Chi paga se una capra libera causa un incidente? | Serve un permesso per spostare le mucche su strada? | Un cavallo scappato ha rovinato la mia auto | Multa perché portavo gli animali senza aiuto | Di notte si possono condurre animali in strada?
+
+@ ar_camper_sosta | strada | sosta e notte in camper
++ Il camper parcheggia dove possono parcheggiare le auto. {dlgs285:185 sono soggetti alla stessa disciplina prevista per gli altri veicoli}
++ Dormire dentro non è campeggio, se non si appoggia altro a terra oltre alle ruote e non si scarica nulla. {dlgs285:185 non costituisce campeggio, attendamento e simili se l'autoveicolo non poggia sul suolo salvo che con le ruote}
+> Tenda, sedie e gradino fuori diventano campeggio. Un divieto solo per i camper deve avere un motivo scritto: si può contestare.
+? luogo; cartello; verbale
+~ Posso dormire in camper in un parcheggio? | Multa al camper per campeggio abusivo | Il Comune vieta la sosta solo ai camper | Dove scarico l'acqua del camper? | Ho aperto il tendalino e mi hanno multato | Un camper occupa la strada davanti a casa da un mese | Posso lasciare il camper in strada tutto l'inverno? | Di notte mi hanno fatto spostare il camper | In spiaggia si può stare con il furgone attrezzato? | I vigili dicono che il camper è troppo lungo per quel posto
+
+@ ar_posto_rosa | strada | parcheggio per donne incinte e genitori con bimbi piccoli
++ I Comuni possono creare posti per chi aspetta un figlio o ha un bimbo fino a due anni. {dlgs285:188bis possono allestire spazi per la sosta}
+> Serve il permesso rosa del Comune da esporre. Chi occupa il posto senza permesso prende la multa.
+? Comune; permesso; età del bambino
+~ Sono incinta, posso parcheggiare nei posti rosa? | Come si chiede il permesso rosa? | Ho preso la multa sul parcheggio per le mamme | Il papà può usare il posto rosa? | Fino a che età del bambino vale il pass rosa? | Il mio Comune non ha posti per donne incinte | Il posto rosa del supermercato è obbligatorio? | Ho il pancione ma non il tagliando | Il permesso rosa vale in altre città? | Un uomo solo ha occupato il posto per le mamme
+
+@ ar_pedone_multato | strada | multa a chi va a piedi
++ Si attraversa sulle strisce se ci sono entro cento metri. {dlgs285:190 devono servirsi degli attraversamenti pedonali, dei sottopassaggi e dei soprapassaggi} {dlgs285:190 distano più di cento metri dal punto di attraversamento}
++ Senza marciapiede si cammina sul lato opposto alle auto. {dlgs285:190 sul margine della carreggiata opposto al senso di marcia dei veicoli}
+> Anche un pedone può avere parte della colpa in un incidente, ma l'auto deve sempre fare attenzione.
+? luogo; verbale; incidente
+~ Mi hanno multato perché attraversavo fuori dalle strisce | Un pedone può prendere una multa? | Ho attraversato con il rosso a piedi | Camminavo sulla strada perché il marciapiede era chiuso | Da che lato devo camminare senza marciapiede? | Posso andare in skate sulla strada? | Con le cuffie sono finito davanti a una macchina | Il pedone ubriaco ha causato l'incidente | Mio figlio attraversa sempre di corsa, di chi è la colpa?
+
+@ ar_tante_multe_insieme | strada | tante multe uguali una dopo l'altra
++ Più violazioni con una sola azione, nello stesso tratto, si pagano come la più grave aumentata. {dlgs285:198 soggiace alla sanzione prevista per la violazione più grave aumentata fino al triplo}
++ Per assicurazione o revisione mancanti, più multe prima della prima notifica possono valere come una. {dlgs285:198bis come un'unica infrazione}
+> Nelle zone a traffico limitato di regola ogni ingresso è una multa. Controlla date e luoghi e chiedi l'unificazione per iscritto.
+? verbali; date; luoghi
+~ Ho ricevuto dieci multe per lo stesso errore | Ogni giorno sono entrato nella zona vietata senza saperlo | Mi sono arrivate sei multe per la revisione scaduta | Devo pagarle tutte o una sola? | Stessa strada, stesso giorno, tre multe | Le telecamere mi hanno multato ogni mattina per un mese | Si possono unire più verbali? | Ho due autovelox a un chilometro e due multe | L'assicurazione era scaduta e ho cinque verbali | Il giudice può ridurre venti multe uguali?
+
+@ ar_multa_a_rate | strada | pagare a rate una multa stradale
++ Si può se la multa supera duecento euro e il reddito è basso. {dlgs285:202bis di importo superiore a 200 euro}
++ La domanda va fatta entro trenta giorni e fa perdere il diritto al ricorso. {dlgs285:202bis entro trenta giorni dalla data di contestazione o di notificazione della violazione} {dlgs285:202bis implica la rinuncia ad avvalersi della facoltà di ricorso}
+> Le rate vanno da dodici a sessanta secondo l'importo, almeno cento euro ciascuna. Chiedile a chi ha fatto la multa: Comune o prefetto.
+? importo; reddito; data di notifica
+~ Non riesco a pagare una multa di ottocento euro | Posso dividere la multa in più pagamenti? | Che reddito serve per rateizzare un verbale? | Il Comune mi ha negato le rate per la multa | Ho chiesto le rate, posso ancora fare ricorso? | Ho saltato una rata della multa stradale | A chi chiedo di pagare a rate la contravvenzione? | Entro quando si chiede la rateazione di una multa? | Una multa da quattromila euro come la pago? | Sono disoccupato e ho una multa altissima
+
+@ ar_targa_estera_multa_subito | strada | multa con targa straniera da pagare subito
++ Con targa straniera si può pagare subito all'agente. {dlgs285:207 è ammesso ad effettuare immediatamente, nelle mani dell'agente accertatore, il pagamento in misura ridotta}
++ Altrimenti si lascia una cauzione. {dlgs285:207 a titolo di cauzione}
+> Se non paghi né lasci la cauzione, il veicolo può essere fermato. Chiedi sempre la ricevuta e il verbale.
+? targa; verbale; pagamento
+~ Ho una macchina rumena e la polizia vuole i soldi subito | Mi hanno fermato con la targa francese e non avevo contanti | Il camion straniero è stato bloccato finché non paga | Se lascio la cauzione posso fare ricorso? | L'agente mi ha chiesto i soldi senza darmi il verbale | Turista multato in Italia, come paga? | Posso pagare con la carta alla pattuglia? | Quanto è la cauzione per una targa straniera?
+
+@ ar_sospensione_breve_punti | strada | patente sospesa pochi giorni per pochi punti
++ Per alcune infrazioni, se hai meno di venti punti, la patente è sospesa per una o due settimane. {dlgs285:218ter per un periodo di sette giorni} {dlgs285:218ter per un periodo di quindici giorni}
+> Succede per esempio per cellulare, casco, cintura e precedenza. Se hai causato un incidente il tempo raddoppia. In quei giorni non si guida mai: si rischia la revoca.
+? punti; infrazione; data del ritiro
+~ Quanti punti devo avere per non perdere la patente subito? | La sospensione breve da quando parte? | Posso andare a lavoro nei sette giorni di sospensione? | Mi restituiscono la patente da soli dopo quindici giorni? | Sospensione breve per la cintura non allacciata | Avevo nove punti e non ho dato la precedenza | Come contesto la mini sospensione della patente? | Il vigile ha tenuto la patente e mi ha dato un foglio
+
+@ ar_minorenne_e_patente | strada | infrazione grave di un ragazzo con il patentino
++ Al minorenne non si ritira o sospende la patente: si fa la revisione. {dlgs285:219bis è commessa da un conducente minorenne in luogo delle predette sanzioni si applicano le disposizioni dell'articolo 128}
+> La multa la pagano i genitori. La revisione vuol dire rifare visita o esame.
+? età; infrazione; verbale
+~ Mio figlio di sedici anni ha perso il patentino? | Il ragazzo è stato fermato ubriaco sul motorino | Chi paga la multa di un minorenne? | Mia figlia deve rifare l'esame dopo una multa | Sospendono la patente a un diciassettenne? | Il motorino di mio figlio è stato fermato | Il minorenne guidava una moto troppo grande | Dopo l'infrazione mio figlio può ancora guidare? | Un quindicenne con il monopattino ha preso una multa | Mio figlio ha corso una gara in strada con il motorino
+
+@ ar_condannato_incidente_lavoro_gratis | strada | lavoro gratuito dopo una condanna per incidente
++ Il giudice può aggiungere un periodo di lavoro gratuito per la comunità. {dlgs285:224bis attività non retribuita in favore della collettività}
+> Si può organizzare in modo da non perdere il proprio lavoro. Scegli un ente convenzionato vicino a casa.
+? sentenza; ore; ente
+~ Dopo l'incidente il giudice mi ha dato lavori socialmente utili | Condannato per lesioni stradali e devo lavorare gratis | Quante ore si fanno al giorno di lavoro utile? | Posso scegliere dove fare i lavori per la comunità? | Lavoro di pubblica utilità dopo un incidente con feriti | Se non vado ai lavori che cosa rischio? | Ho un lavoro vero, come faccio le ore gratis? | L'ente non mi vuole prendere | Il lavoro gratuito è oltre alla pena? | Dove trovo l'elenco degli enti per i lavori di pubblica utilità?
+
+@ ar_libretto_ritirato | strada | libretto ritirato o sospeso dopo un controllo
++ L'agente ritira il documento e lo scrive nel verbale. {dlgs285:217 del ritiro è fatta menzione nel verbale di contestazione}
++ Ti dà un permesso solo per portare il veicolo nel posto scelto. {dlgs285:217 rilascia permesso provvisorio di circolazione limitatamente al periodo di tempo necessario}
+> Sistema il difetto e chiedi indietro il documento con le prove. Se guidi intanto, la sanzione è molto più pesante.
+? motivo; verbale; difetto risolto
+~ Mi hanno ritirato il libretto per la revisione | Come riavere la carta di circolazione ritirata? | Posso portare l'auto dal meccanico senza libretto? | La polizia ha sospeso la circolazione del furgone | Dopo il controllo posso tornare a casa con l'auto? | Hanno ritirato la targa della mia moto | Ho riparato il difetto, dove riprendo il libretto? | L'auto è ferma perché manca il documento ritirato | Ho guidato con il libretto ritirato | Quanto dura la sospensione della carta di circolazione?

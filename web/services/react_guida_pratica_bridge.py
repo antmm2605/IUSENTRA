@@ -557,7 +557,7 @@ def collega_normativa_guida(guida: Any) -> None:
             fonte = _text(voce.get("fonte") or voce.get("source") or voce.get("codice"))
             articolo = _text(voce.get("articolo") or voce.get("article"))
             # Una voce può citare un comma o un numero dell'articolo. Il lettore apre l'articolo intero.
-            numero = re.fullmatch(r"(\d{1,5}(?:[ -][a-z]{2,24})?)(?:\s+(?:comma|n\.)\s*\d+)?", articolo, re.I)
+            numero = re.fullmatch(r"(\d{1,5}(?:[ -][a-z]{2,24}(?:\.\d{1,2})?)?)(?:\s+(?:comma|n\.)\s*\d+)?", articolo, re.I)
             if not numero:
                 continue
             codice = next((c for c in CODICI if fonte.casefold() in c.sinonimi), None)

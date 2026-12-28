@@ -1,0 +1,132 @@
+# Adozioni, affido e minori in difficoltà (28/12/2026)
+
+@ ar_affidatari_adottano | famiglia | famiglia affidataria che vuole adottare il bambino
++ Se durante un affido lungo il bambino diventa adottabile, il tribunale tiene conto del legame con chi lo ha cresciuto e chiede di adottarlo. {l184:4 tiene conto dei legami affettivi significativi e del rapporto stabile e duraturo consolidatosi tra il minore e la famiglia affidataria}
++ Servono i requisiti normali dell'adozione. {l184:4 sussistendo i requisiti previsti dall'articolo 6}
++ Se il bambino torna a casa o va in un'altra famiglia, i rapporti buoni vanno comunque protetti. {l184:4 la continuità delle positive relazioni socio-affettive consolidatesi durante l'affidamento}
+> Fate domanda appena si apre il procedimento e chiedete di essere ascoltati: relazioni dei servizi, scuola e medico pesano molto.
+? durata dell'affido; provvedimenti; requisiti della coppia
+~ La bimba che cresciamo sta per essere data a un'altra coppia | Il piccolo ci chiama mamma e papà ma siamo solo affidatari | L'affido diventa adozione da solo? | I servizi vogliono spostare il bambino che vive con noi da sempre | Siamo affidatari, abbiamo la precedenza per adottare? | Il bambino in affido torna dai genitori, possiamo ancora vederlo? | Ha due anni ed è con noi dalla nascita, chi decide se resta? | Dopo l'affido la coppia adottiva non ci lascia più sentire il bambino
+
+@ ar_affidatari_poteri | famiglia | che cosa può decidere la famiglia affidataria
++ La famiglia affidataria mantiene, educa e fa studiare il bambino e decide le cose ordinarie con la scuola e con i medici. {l184:5 in relazione agli ordinari rapporti con la istituzione scolastica e con le autorità sanitarie}
++ Deve tener conto delle indicazioni dei genitori e seguire le regole date dall'autorità. {l184:5 osservando le prescrizioni stabilite dall'autorità affidante}
++ Nei processi che riguardano il bambino va sempre chiamata. {l184:5 devono essere convocati, a pena di nullità}
+> Per operazioni, viaggi all'estero e scelte importanti serve il genitore, il tutore o il giudice: chiedi un'autorizzazione scritta.
+? provvedimento di affido; decisione da prendere; chi ha la responsabilità
+~ Posso firmare io la pagella del bambino in affido? | Il medico vuole la firma dei genitori veri | Il ragazzo in affido deve fare un'operazione, chi autorizza? | Vorremmo portare in vacanza all'estero la bimba affidata | Il tribunale ha deciso senza ascoltare noi affidatari | I genitori naturali non vogliono che faccia sport | Posso iscrivere a scuola il minore che ho in affido? | Chi sceglie la religione del bambino affidato? | Siamo affidatari e la scuola non ci dà informazioni | Possiamo fare il vaccino al bambino che abbiamo in affido?
+
+@ ar_affido_aiuti | famiglia | assegni e permessi per chi ha un minore in affido
++ Il giudice può far arrivare a chi ha il bambino in affido gli assegni e le prestazioni che lo riguardano. {l184:80 siano erogati temporaneamente in favore dell'affidatario}
++ Congedi, permessi per malattia e riposi sono gli stessi dei genitori. {l184:80 di permessi per malattia, di riposi giornalieri, previsti per i genitori biologici}
++ Regione e Comune possono dare un contributo, anche se la famiglia ha un buon reddito. {l184:80 indipendentemente dalle condizioni economiche}
+> Porta il provvedimento di affido all'INPS e al datore di lavoro e chiedi al Comune quale contributo mensile è previsto.
+? provvedimento; datore di lavoro; chi riceve oggi l'assegno
+~ Ho un bambino in affido, prendo l'assegno unico? | L'assegno del bambino lo riceve ancora la madre che non lo vede | Il datore mi nega i permessi perché il minore è solo affidato | Il Comune dà un contributo a chi prende un ragazzo in affido? | Posso avere il congedo parentale per una bimba affidata? | Mio nipote è affidato a me, posso scaricarlo dalle tasse? | Il contributo per l'affido è fermo da mesi | Quanti soldi aiutano una famiglia affidataria? | Se il bambino affidato si ammala posso stare a casa dal lavoro?
+
+@ ar_minore_ospitato_in_casa | famiglia | tenere in casa un minore che non è parente
++ Chi accoglie stabilmente per più di sei mesi un minore che non è parente entro il quarto grado deve segnalarlo alla procura per i minorenni. {l184:9 accoglie stabilmente nella propria abitazione un minore, qualora l'accoglienza si protragga per un periodo superiore a sei mesi}
++ Lo stesso deve fare il genitore che lascia il figlio così a lungo a un estraneo: chi tace rischia di perdere la responsabilità sul figlio. {l184:9 uguale segnalazione deve essere effettuata dal genitore} {l184:9 può comportare la decadenza dalla}
+> La segnalazione non è un'accusa: serve a mettersi in regola e ad avere un vero affidamento.
+? da quando il minore vive in casa; parentela; accordi con i genitori
+~ Un compagno di classe di mio figlio vive da noi da un anno | L'amica di mia figlia si è trasferita a casa nostra | Ospito il figlio di una collega che è tornata al suo Paese | Mando mio figlio a vivere dalla madrina per un anno | I vicini crescono il figlio di altri senza nessun documento | Posso tenere a casa il nipote della mia compagna? | La madre me lo ha lasciato e non è più tornata | Una famiglia amica può tenere mia figlia mentre lavoro all'estero? | Devo avvisare qualcuno se un ragazzino vive da me? | Vivo con il figlio del mio ex convivente e lui è sparito
+
+@ ar_segnalare_minore_abbandonato | famiglia | segnalare un bambino trascurato
++ Chiunque può segnalare all'autorità un bambino abbandonato a se stesso. {l184:9 Chiunque ha facoltà di segnalare all'autorità pubblica situazioni di abbandono di minori di età}
++ Insegnanti, medici e pubblici ufficiali sono obbligati a farlo subito. {l184:9 debbono riferire al più presto al procuratore della Repubblica presso il tribunale per i minorenni}
++ Chi per lavoro doveva riferire e non lo fa commette un reato. {l184:70 sono puniti ai sensi dell'articolo 328 del codice penale}
+> Racconta fatti precisi, con date e nomi dei testimoni, ai servizi sociali o alla procura per i minorenni. Se c'è pericolo immediato chiama il 112.
+? che cosa hai visto; età del bambino; dove vive
+~ I bambini del vicino sono sempre soli e affamati | Sono una maestra e un alunno arriva sporco e senza mangiare | A chi dico che un bambino è trascurato? | Mia sorella beve e non cura i figli | La scuola sapeva e non ha detto niente | Il pediatra è obbligato a segnalare una famiglia? | Posso segnalare senza dare il mio nome? | Il figlio dei miei inquilini non va mai a scuola ed esce di notte | Se segnalo e mi sbaglio rischio qualcosa? | Il neonato della casa accanto piange tutto il giorno da solo
+
+@ ar_adottabilita_figlio | famiglia | tribunale che vuole dichiarare adottabile mio figlio
++ Un bambino può essere dichiarato adottabile solo se è davvero abbandonato, senza cure materiali e affettive, e non per difficoltà passeggere. {l184:8 privi di assistenza morale e materiale da parte dei genitori o dei parenti tenuti a provvedervi} {l184:8 non sia dovuta a causa di forza maggiore di carattere transitorio}
++ I genitori hanno diritto a un avvocato fin dall'inizio, anche d'ufficio. {l184:8 deve svolgersi fin dall'inizio con l'assistenza legale del minore e dei genitori}
++ Rifiutare senza motivo gli aiuti dei servizi pesa contro di voi. {l184:8 rifiutano le misure di sostegno offerte dai servizi sociali locali}
+> Presentati a ogni convocazione, segui le prescrizioni e fatti assistere subito: ogni assenza conta.
+? decreto ricevuto; prescrizioni; parenti disponibili
+~ Il tribunale per i minorenni ha aperto un procedimento per dare in adozione i miei figli | Possono togliermi il bambino perché sono povera? | Sono uscito dalla tossicodipendenza e vogliono adottare mia figlia | Ho perso la casa e dicono che ho abbandonato i bambini | Che cosa vuol dire stato di adottabilità? | Il giudice mi ha dato delle regole da rispettare per riavere mio figlio | Non sono andata all'udienza e ora mio figlio può essere adottato | I servizi sociali dicono che non sono capace di fare la madre | Mi hanno nominato un avvocato d'ufficio per la causa sui bambini | Sono stato in ospedale tre mesi e hanno detto che i miei figli erano soli
+
+@ ar_appello_adottabilita | famiglia | opporsi alla sentenza di adottabilità
++ Contro la sentenza si va alla Corte d'appello per i minorenni entro trenta giorni dalla notifica. {l184:17 avanti la Corte d'appello, sezione per i minorenni, entro trenta giorni dalla notificazione}
++ Dopo c'è il ricorso in Cassazione, sempre entro trenta giorni. {l184:17 è ammesso ricorso per Cassazione, entro trenta giorni dalla notificazione}
++ Se le cose cambiano davvero si può chiedere la revoca, ma non dopo che il bambino è già in affidamento preadottivo. {l184:21 siano venute meno le condizioni di cui all'articolo 8} {l184:21 Nel caso in cui sia in atto l'affidamento preadottivo, lo stato di adottabilità non può essere revocato}
+> Non perdere un giorno: porta all'avvocato la sentenza con la data di consegna e tutto quello che prova i progressi fatti.
+? sentenza e data di notifica; cambiamenti avvenuti; dove si trova il bambino
+~ Hanno dichiarato adottabile mio figlio, posso fare appello? | Adesso ho casa e lavoro, posso riavere la bambina dichiarata adottabile? | La Corte d'appello ha confermato l'adozione dei miei figli | Il bambino è già con la nuova famiglia, posso ancora fermare tutto? | Mia nuora ha perso il figlio in tribunale e vuole opporsi | I termini per l'appello sull'adottabilità sono scaduti ieri | Si può revocare lo stato di adottabilità? | Il giudice non ha creduto al mio percorso di cura | Voglio andare in Cassazione per mio figlio
+
+@ ar_nonni_adottabilita | famiglia | nonni e zii quando un nipote rischia l'adozione
++ Se mancano i genitori, il tribunale deve avvisare i parenti fino al quarto grado che hanno un rapporto vero con il bambino. {l184:10 in mancanza, i parenti entro il quarto grado che abbiano rapporti significativi con il minore}
++ Con un avvocato possono partecipare agli accertamenti, chiedere prove e leggere gli atti. {l184:10 possono presentare istanze anche istruttorie e prendere visione ed estrarre copia degli atti contenuti nel fascicolo previa autorizzazione del giudice}
++ Il bambino non è abbandonato se i parenti si occupano di lui. {l184:8 o dei parenti tenuti a provvedervi}
+> Dimostrate con foto, scuola, pediatra e testimoni che siete presenti nella sua vita e che potete tenerlo con voi.
+? parentela; rapporti con il bambino; casa e disponibilità
+~ Mio nipote è in comunità, posso prenderlo io? | Siamo i nonni e nessuno ci ha avvisati del tribunale | Mia figlia non può tenere il bambino, vogliamo crescerlo noi | Lo zio può impedire l'adozione del nipote? | Il giudice dice che siamo troppo anziani per il nipotino | Vogliono dare in adozione la figlia di mio fratello morto | Non vedo mia nipote da un anno, ho diritto di essere sentita? | I nonni paterni e materni litigano per il bambino tolto ai genitori | Ci hanno negato di leggere gli atti sul nostro nipote | Sono la zia, mi basta dire che lo voglio con me?
+
+@ ar_sospendere_adottabilita | famiglia | sospensione del procedimento di adottabilità
++ Il tribunale può fermare il procedimento fino a un anno, se serve al bambino e i genitori possono recuperare. {l184:14 la sospensione è disposta con ordinanza motivata per un periodo non superiore a un anno}
++ Prima di decidere può dare ai genitori delle prescrizioni e controllare come vanno le cose. {l184:12 prescrizioni idonee a garantire l'assistenza morale, il mantenimento, l'istruzione e l'educazione del minore}
+> Porta un programma concreto: cura, casa, lavoro, incontri con il bambino, con date e nomi di chi ti segue.
+? percorso in corso; relazioni; tempi previsti
+~ Sto finendo la comunità di recupero, il giudice può aspettare? | Mi serve qualche mese per trovare casa e riprendere mio figlio | Si può fermare la procedura di adozione mentre mi curo? | Il giudice mi ha dato sei mesi per dimostrare che cambio | Esco dal carcere a primavera, possono aspettare a decidere su mia figlia? | Le prescrizioni del tribunale sono impossibili da rispettare | Che cosa succede se non rispetto le regole del giudice minorile? | Vado agli incontri protetti e va tutto bene, basta per fermare l'adozione? | I servizi hanno chiesto altro tempo per aiutarci | La causa sull'adottabilità può essere sospesa?
+
+@ ar_minore_affidato_servizi | famiglia | minore affidato ai servizi sociali
++ Il giudice può affidare un minore ai servizi sociali quando gli aiuti non bastano o i genitori non collaborano. {l184:5bis si sono rivelati inefficaci o i genitori non hanno collaborato alla loro attuazione}
++ Il provvedimento deve dire dove vive il bambino, chi decide che cosa e quanto dura: al massimo ventiquattro mesi. {l184:5bis gli atti che possono essere compiuti dai genitori} {l184:5bis non superiore a ventiquattro mesi}
++ I servizi devono riferire al giudice almeno ogni sei mesi. {l184:5bis la periodicità, non superiore a sei mesi}
+> Chiedi il nome del responsabile: devono comunicarlo entro quindici giorni. Se il provvedimento è vago si può chiedere al giudice di precisarlo.
+? provvedimento; nome del responsabile; scadenza
+~ Mio figlio è affidato ai servizi sociali ma vive con me | Che cosa posso decidere io se il bambino è affidato al Comune? | L'assistente sociale decide tutto senza dirmi niente | L'affidamento ai servizi dura da tre anni, è normale? | I servizi non mandano mai la relazione al giudice | Il giudice della separazione ha affidato i ragazzi ai servizi | Non so chi è l'assistente sociale che segue mia figlia | Affidato ai servizi vuol dire che me lo portano via? | Posso cambiare scuola a mio figlio se è affidato ai servizi? | Come faccio a far finire l'affidamento ai servizi sociali?
+
+@ ar_adozione_quanto_dura_prova | famiglia | anno di prova prima dell'adozione
++ Prima dell'adozione c'è un anno di affidamento preadottivo, che si può allungare di un altro anno. {l184:25 decorso un anno dall'affidamento} {l184:25 può essere prorogato di un anno}
++ Il ragazzo che ha compiuto quattordici anni deve dire di sì. {l184:25 deve manifestare espresso consenso all'adozione}
++ Se la convivenza non funziona e non si può rimediare, il tribunale può interromperlo. {l184:23 quando vengano accertate difficoltà di idonea convivenza ritenute non superabili}
+> Se ci sono difficoltà chiedete subito aiuto ai servizi: è previsto un sostegno e non vi fa perdere il bambino.
+? data dell'affidamento; età del ragazzo; difficoltà
+~ Quanto dura l'affidamento preadottivo? | Il bambino è con noi da un anno, quando arriva la sentenza di adozione? | Il ragazzo di quindici anni non vuole essere adottato | La convivenza con il bambino è difficilissima, che cosa succede? | Possono riprendersi il bambino durante l'anno di prova? | Il tribunale ha allungato di un anno la prova | I genitori naturali possono tornare durante il preadottivo? | Che cognome porta il bambino prima della sentenza? | Abbiamo già dei figli, vengono sentiti anche loro? | Non ce la facciamo più con il ragazzo che ci hanno affidato per adottarlo
+
+@ ar_adozione_coppia_cambia | famiglia | separazione o morte durante l'adozione
++ Se uno dei due muore o si ammala gravemente, l'altro può chiedere che l'adozione vada avanti per tutti e due. {l184:25 può essere ugualmente disposta ad istanza dell'altro coniuge nei confronti di entrambi}
++ Se la coppia si separa, l'adozione si può fare lo stesso, per uno o per entrambi, solo se è bene per il bambino. {l184:25 può essere disposta nei confronti di uno solo o di entrambi, nell'esclusivo interesse del minore}
+> Dite la verità al tribunale e ai servizi appena succede: nasconderlo può far cadere tutto.
+? data dell'affidamento; che cosa è cambiato; dove vive il bambino
+~ Ci stiamo separando ma il bambino è già con noi | Mia moglie si è ammalata durante l'anno di prova | Se divorziamo ci tolgono il bambino da adottare? | Posso continuare l'adozione da sola dopo il lutto? | La coppia adottiva si è lasciata prima della sentenza | Mio marito non vuole più adottare e io sì | Dobbiamo dire al tribunale che siamo in crisi? | L'adozione può essere fatta solo a nome mio dopo la separazione? | Il bambino prende il cognome di mio marito anche se lui è morto?
+
+@ ar_adozione_malattia_passata | famiglia | tumore guarito e domanda di adozione
++ Chi è guarito da un tumore da più di dieci anni non deve essere valutato per quella malattia; bastano cinque se si è ammalato prima dei ventuno anni. {l184:22 patologie oncologiche pregresse quando siano trascorsi più di dieci anni dalla conclusione del trattamento attivo della patologia} {l184:22 ovvero più di cinque anni se la patologia è insorta prima del compimento del ventunesimo anno di età}
++ Le indagini sulla coppia devono finire entro centoventi giorni, salvo una sola proroga. {l184:22 concludersi entro centoventi giorni}
+> Se nella relazione compare la vecchia malattia, chiedi per iscritto di toglierla prima della decisione.
+? data di fine delle cure; relazione dei servizi; domanda
+~ Ho avuto un tumore quindici anni fa, posso adottare? | Nella relazione per l'adozione hanno scritto della mia leucemia da bambina | Il tribunale mi ha scartato per una malattia da cui sono guarito | Devo dire ai servizi che ho avuto un cancro? | L'oblio oncologico vale anche per l'adozione? | Le indagini su di noi per adottare durano da un anno | Mia moglie è guarita da otto anni, ci fanno problemi per l'adozione | Sono guarito a diciotto anni e ora vogliamo un figlio in adozione | L'assistente sociale chiede tutte le mie cartelle cliniche | Quanto tempo ci mettono a valutare una coppia che vuole adottare?
+
+@ ar_fratelli_separati_adozione | famiglia | fratelli divisi nell'adozione
++ Fratelli tutti adottabili non si possono dividere, salvo ragioni gravi. {l184:22 Non può essere disposto l'affidamento di uno solo di più fratelli, tutti in stato di adottabilità, salvo che non sussistano gravi ragioni}
++ Il tribunale sceglie la coppia più adatta al bambino e deve dirle le cose importanti che riguardano la sua storia. {l184:22 quella maggiormente in grado di corrispondere alle esigenze del minore} {l184:22 deve in ogni caso informare i richiedenti sui fatti rilevanti, relativi al minore}
+> Chi ha un legame con i fratelli può chiedere al giudice almeno incontri regolari.
+? numero ed età dei fratelli; motivi della divisione; provvedimenti
+~ Ci hanno proposto uno solo di due fratellini | I miei fratelli sono stati adottati da famiglie diverse | Possono dividere tre fratelli in adozione? | Non ci avevano detto che il bambino aveva una malattia | Il tribunale ha separato i gemelli | Come ritrovo mio fratello adottato da piccolo? | I servizi dicono che i fratelli litigano troppo per stare insieme | Possiamo sapere la storia del bambino che adottiamo? | Dopo l'adozione i fratelli hanno diritto di vedersi?
+
+@ ar_adozione_fatta_estero | famiglia | adozione decisa da un giudice straniero
++ L'adozione fatta all'estero secondo le regole vale in Italia dopo il controllo del tribunale per i minorenni, che ordina la trascrizione. {l184:35 ordina la trascrizione del provvedimento di adozione nei registri dello stato civile}
++ Chi ha vissuto e avuto la residenza in quel Paese da almeno due anni può farla riconoscere. {l184:36 di aver soggiornato continuativamente nello stesso e di avervi avuto la residenza da almeno due anni}
++ Per le altre coppie italiane serve l'idoneità e un ente autorizzato. {l184:31 devono conferire incarico a curare la procedura di adozione ad uno degli enti autorizzati}
+> Non partire per adottare da solo: senza idoneità ed ente il bambino può non entrare in Italia.
+? Paese; sentenza straniera; residenza della coppia
+~ Abbiamo adottato in Brasile mentre vivevamo lì | Vivo in Francia e ho adottato una bimba, vale in Italia? | Posso adottare da solo un orfano conosciuto in viaggio? | Il tribunale non riconosce la nostra adozione fatta in Africa | Come si trascrive in Italia una sentenza di adozione americana? | Siamo italiani residenti all'estero e vogliamo adottare un bambino italiano | Il consolato non dà il visto al bambino adottato | L'ente per l'adozione ci ha lasciati a metà pratica | Ho pagato un avvocato straniero per adottare senza passare dall'ente | La bambina adottata all'estero prende la cittadinanza italiana?
+
+@ ar_vendita_bambino | penale | pagare o farsi pagare per dare un bambino
++ Affidare per sempre un bambino a qualcuno fuori dalle regole dell'adozione è reato: da uno a tre anni. {l184:71 affida a terzi con carattere definitivo un minore} {l184:71 è punito con la reclusione da uno a tre anni}
++ È punito anche chi lo prende dando o promettendo soldi o altri vantaggi. {l184:71 consegnando o promettendo denaro od altra utilità a terzi, accolgono minori in illecito affidamento}
++ Il genitore che lo fa perde la responsabilità sul figlio, e chi lo accoglie non può più adottare. {l184:71 la condanna comporta la perdita della relativa}
+> Chi non può tenere un figlio ha strade sicure: partorire senza dare il nome, chiedere un affido, rivolgersi ai servizi.
+? che cosa è stato promesso; chi è coinvolto; età del bambino
+~ Una donna incinta ci offre il bambino in cambio di soldi | Hanno proposto a mia cugina diecimila euro per il neonato | Un conoscente dice di poterci trovare un bambino senza tribunale | Ho lasciato mio figlio a una coppia che mi ha aiutata con le spese | È reato dare il proprio bambino a un'altra famiglia per sempre? | Abbiamo registrato come nostro il figlio di un'altra donna | Un'agenzia straniera vende l'adozione veloce | Non posso crescere questo bambino, posso darlo a mia sorella? | Che cosa rischia chi fa da intermediario per un bambino? | Ci hanno chiesto un regalo per farci avere prima il bambino
+
+@ ar_orfano_di_delitto | famiglia | bambino rimasto solo perché un genitore ha ucciso l'altro
++ Il tribunale deve preferire i parenti fino al terzo grado con cui il bambino ha un legame. {l184:4 provvede privilegiando la continuità delle relazioni affettive consolidatesi tra il minore stesso e i parenti fino al terzo grado}
++ I fratelli vanno tenuti insieme per quanto possibile. {l184:4 assicurando, per quanto possibile, la continuità affettiva tra gli stessi}
++ I servizi devono dare sostegno psicologico e aiuti per lo studio e il lavoro. {l184:4 un adeguato sostegno psicologico e l'accesso alle misure di sostegno volte a garantire il diritto allo studio}
+> Chi li accoglie chieda subito la nomina a tutore e il fondo per gli orfani di crimini domestici: copre studio e cure.
+? parenti disponibili; provvedimenti; età dei bambini
+~ Mio cognato ha ucciso mia sorella e i bambini sono soli | Vogliamo crescere noi i nipoti dopo il delitto | Il padre è in carcere per aver ucciso la madre, chi decide per i figli? | Ci sono aiuti per gli orfani di femminicidio? | I nonni paterni chiedono i bambini dopo che il figlio ha ucciso la moglie | Il padre assassino può ancora decidere per i figli? | Gli orfani di un omicidio in famiglia possono restare insieme? | Chi paga lo psicologo ai bambini della donna uccisa? | Mia nipote vive con me da quando la mamma è stata uccisa dal compagno | L'assassino di mia figlia vuole vedere i bambini

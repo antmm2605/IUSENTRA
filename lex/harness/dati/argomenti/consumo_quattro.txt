@@ -1,0 +1,228 @@
+# Consumatori: resi, garanzia, pubblicità e prezzi (codice del consumo, d.lgs. 206/2005) — 28/12/2026.
+
+@ ar_reso_spese_spedizione | consumatori | spese di spedizione per restituire un acquisto online
++ La spedizione di ritorno la paghi tu, a meno che il negozio non ti abbia avvisato. {dlgs206:57 Il consumatore sostiene solo il costo diretto della restituzione dei beni} {dlgs206:57 abbia omesso di informare il consumatore che tale costo è a carico del consumatore}
++ Le spese per averlo ricevuto invece te le devono ridare. {dlgs206:56 eventualmente comprensivi delle spese di consegna}
+> Se il prodotto è difettoso non è un ripensamento: la spedizione la paga il negozio.
+? ordine; pagina con le condizioni; ricevuta di spedizione
+~ Chi paga la spedizione se rimando indietro le scarpe? | Il sito trattiene dieci euro per il reso | Mi hanno rimborsato il vestito ma non la consegna | Il reso di un divano costa duecento euro | Devo pagare io il corriere per restituire un frullatore? | Sul sito c'era scritto reso gratuito e ora vogliono i soldi | Nessuno mi aveva detto che il ritorno era a mio carico | Ho cambiato idea su una lavatrice già consegnata, chi la ritira? | Rimando un pacco in Germania, quanto mi costa? | Il prodotto è rotto e vogliono che paghi io la spedizione
+
+@ ar_reso_rimborso_non_arriva | consumatori | rimborso del reso che non arriva
++ Il negozio deve restituire i soldi entro quattordici giorni da quando gli comunichi il ripensamento. {dlgs206:56 entro quattordici giorni dal giorno in cui è informato della decisione del consumatore di recedere dal contratto}
++ Può aspettare solo finché non riceve la merce o la prova che l'hai spedita. {dlgs206:56 il professionista può trattenere il rimborso finchè non abbia ricevuto i beni oppure finchè il consumatore non abbia dimostrato di aver rispedito i beni}
++ Deve usare lo stesso mezzo con cui hai pagato, non un buono. {dlgs206:56 utilizzando lo stesso mezzo di pagamento usato dal consumatore per la transazione iniziale}
+> Manda una PEC con la ricevuta della spedizione. Se hai pagato con carta chiedi anche lo storno alla banca.
+? data del recesso; prova di spedizione; mezzo di pagamento
+~ Ho rimandato il pacco un mese fa e non vedo i soldi | Il sito mi offre un buono invece del rimborso | Dicono che non hanno ricevuto il reso | Entro quanto mi ridanno i soldi di un acquisto online? | Mi hanno rimborsato solo metà | Il negozio online non risponde dopo il reso | Il rimborso è stato fatto su una carta che non ho più | Ho annullato l'ordine prima della spedizione e tengono i soldi | Aspettano di controllare il prodotto prima di pagarmi | Il venditore del marketplace non rimborsa
+
+@ ar_reso_prodotto_provato | consumatori | restituire un prodotto aperto o provato
++ Puoi aprirlo e provarlo come faresti in negozio. {dlgs206:57 manipolazione dei beni diversa da quella necessaria per stabilire la natura, le caratteristiche e il funzionamento dei beni}
++ Se lo usi di più, ti possono togliere la perdita di valore, ma non rifiutare il reso. {dlgs206:57 Il consumatore è responsabile unicamente della diminuzione del valore dei beni}
+> Se il negozio non ti ha informato del ripensamento, non può toglierti niente. Fai foto prima di chiudere il pacco.
+? prodotto; quanto è stato usato; foto
+~ Ho buttato la scatola, posso ancora restituire? | Mi rifiutano il reso perché ho aperto la confezione | Il sito dice che il telefono ha un graffio | Ho provato le cuffie due giorni e non mi piacciono | Mi hanno tolto il trenta per cento dal rimborso | Il vestito aveva già l'etichetta staccata | Posso accendere un computer e poi renderlo? | Il venditore dice che il materasso è stato usato | Manca un cavetto e non accettano il reso | Ho montato il mobile e poi ho cambiato idea
+
+@ ar_ripensamento_escluso | consumatori | acquisti online che non si possono restituire
++ Non c'è ripensamento per le cose fatte su misura e per quelle che scadono presto. {dlgs206:59 la fornitura di beni confezionati su misura o chiaramente personalizzati} {dlgs206:59 la fornitura di beni che rischiano di deteriorarsi o scadere rapidamente}
++ Nemmeno per i prodotti sigillati aperti, quando c'è un motivo di igiene. {dlgs206:59 non si prestano ad essere restituiti per motivi igienici o connessi alla protezione della salute e sono stati aperti dopo la consegna}
+> Se però il prodotto è difettoso o diverso da quello ordinato la garanzia vale lo stesso.
+? prodotto; come è stato ordinato; stato della confezione
+~ Ho ordinato una tenda su misura e non mi piace | Posso restituire un anello con il nome inciso? | Il costume da bagno aperto non lo riprendono | Ho comprato online una torta e non la voglio più | I biglietti del concerto si possono rendere? | Il negozio dice che i cosmetici aperti non si restituiscono | Ho scaricato un gioco e voglio i soldi indietro | Prenotazione di albergo online: posso ripensarci? | Il quadro con la foto del cane si può restituire? | Farmaci comprati online e mai aperti
+
+@ ar_ripensamento_non_detto | consumatori | venditore che non ha parlato del ripensamento
++ Se nessuno te l'ha detto, il tempo si allunga di dodici mesi. {dlgs206:53 il periodo di recesso termina dodici mesi dopo la fine del periodo di recesso iniziale}
++ Basta una frase chiara: non serve il loro modulo. {dlgs206:54 una qualsiasi altra dichiarazione esplicita della sua decisione di recedere dal contratto}
+> Spetta a te provare che l'hai mandata in tempo: usa PEC o raccomandata.
+? contratto; data; informazioni ricevute
+~ Sono passati due mesi ma nessuno mi ha detto che potevo ripensarci | Nel contratto non c'è scritto niente sul recesso | Il modulo per il recesso non esiste sul sito | Ho firmato in fiera e ora mi negano il ripensamento | Dicono che i quattordici giorni sono passati | Come scrivo una lettera di ripensamento? | Vale il recesso mandato con una mail? | Il venditore dice che ho perso il diritto di recesso | Non trovo da nessuna parte le condizioni del contratto | Ho disdetto a voce per telefono, basta?
+
+@ ar_riparazione_urgente_extra | consumatori | tecnico chiamato d'urgenza che fa lavori in più
++ Per la riparazione urgente che hai chiesto tu non c'è ripensamento. {dlgs206:59 ha specificamente richiesto una visita da parte del professionista ai fini dell'effettuazione di lavori urgenti di riparazione o manutenzione}
++ Per i lavori o gli oggetti aggiunti che non avevi chiesto, sì. {dlgs206:59 il diritto di recesso si applica a tali servizi o beni supplementari}
+> Fatti sempre dire il prezzo prima e chiedi la ricevuta con ore e pezzi. Se ti hanno minacciato per farti pagare è un reato.
+? che cosa hai chiesto; ricevuta; messaggi
+~ Il fabbro mi ha chiesto novecento euro per aprire la porta | L'idraulico ha cambiato la caldaia senza chiedermelo | Pronto intervento trovato online: prezzo folle | Il tecnico ha montato un filtro che non volevo | Ho chiamato per una perdita e mi hanno rifatto il bagno | Mi hanno fatto pagare subito con il bancomat | Lo spurgo mi è costato duemila euro | Posso contestare il conto dell'elettricista di notte? | Il fabbro non mi dà la fattura | Il pronto intervento diceva quaranta euro al telefono
+
+@ ar_supplemento_pagamento | consumatori | costo in più per pagare con carta o bonifico
++ Il negozio non può chiederti un costo in più perché paghi con la carta. {dlgs206:62 i professionisti non possono imporre ai consumatori, in relazione all'uso di determinati strumenti di pagamento, spese per l'uso di detti strumenti}
+> Chiedi lo scontrino con il supplemento e segnalalo all'Antitrust: la segnalazione è gratuita.
+? scontrino; importo; mezzo usato
+~ Il bar mi ha chiesto venti centesimi in più per la carta | La compagnia aerea aggiunge cinque euro se pago con carta di credito | Spese di incasso sulla bolletta | Pago il bollettino e mi mettono due euro di spese | Il distributore fa pagare di più con il bancomat | Commissione sul pagamento con PayPal | Il dentista vuole il due per cento in più con il POS | Il sito mette un costo di gestione alla fine | È legale il supplemento per la carta? | Mi hanno fatto lo sconto solo se pagavo in contanti
+
+@ ar_caselle_gia_spuntate | consumatori | servizi aggiunti con la casella già segnata
++ Per ogni costo in più serve il tuo sì chiaro. {dlgs206:65 il professionista chiede il consenso espresso del consumatore per qualsiasi pagamento supplementare}
++ Se la casella era già segnata, ti devono restituire i soldi. {dlgs206:65 il consumatore ha diritto al rimborso di tale pagamento}
+> Fai la schermata del sito prima che lo cambino.
+? ordine; voce aggiunta; schermate
+~ Nel biglietto aereo c'era un'assicurazione che non volevo | Il sito mi ha messo nel carrello una garanzia extra | Ho pagato l'imballaggio regalo senza accorgermene | La casella era già spuntata | Mi hanno aggiunto una donazione al conto | Noleggio auto con la protezione vetri mai chiesta | Ho trovato un costo in più nella ricevuta | Mi hanno iscritto a un club con l'acquisto | Il sito dei treni aggiunge servizi da togliere a mano | Posso riavere i soldi dell'assicurazione viaggio nascosta?
+
+@ ar_numero_assistenza_caro | consumatori | numero a pagamento per l'assistenza clienti
++ Chi ha già un contratto deve poter telefonare alla tariffa normale. {dlgs206:64 il consumatore non è tenuto a pagare più della tariffa di base quando contatta il professionista}
+> Conserva la bolletta e chiedi il rimborso all'azienda.
+? numero chiamato; costo; contratto
+~ Per avere assistenza devo chiamare un numero a pagamento | Mi è costato venti euro stare in attesa | Il numero dell'azienda comincia con 899 | L'assistenza della lavatrice si paga al minuto | Dieci minuti di musica a due euro al minuto | Il servizio clienti risponde solo a un numero speciale | Il venditore online ha solo un numero costoso | Posso riavere i soldi delle telefonate all'assistenza? | La compagnia aerea ha una linea a pagamento | È giusto pagare per fare un reclamo?
+
+@ ar_prova_gratis_a_pagamento | consumatori | prova gratuita diventata abbonamento a pagamento
++ Il tasto per ordinare deve dire chiaro che si paga. {dlgs206:51 "ordine con obbligo di pagare"}
++ Se non lo diceva, non sei obbligato. {dlgs206:51 il consumatore non è vincolato dal contratto o dall'ordine}
+> Blocca subito gli addebiti dalla banca e scrivi che contesti il contratto.
+? pagina; data; addebiti
+~ Credevo fosse una prova gratis e mi addebitano quaranta euro al mese | Ho messo la carta per un euro e ora pago un abbonamento | Il sito di ricette mi scala soldi ogni settimana | Ho fatto un test online e mi hanno abbonato | Non sapevo che cliccando mi abbonavo | Il pulsante diceva solo continua | Mio figlio ha attivato un abbonamento a un gioco | Come disdico una prova gratuita scaduta? | Il sito per il curriculum mi prende soldi | Ho scaricato un documento e mi trovo abbonato
+
+@ ar_si_detto_al_telefono | consumatori | contratto accettato al telefono
++ Un sì detto al telefono non basta: sei vincolato solo dopo aver firmato o accettato per iscritto. {dlgs206:51 il quale è vincolato solo dopo aver firmato l'offerta o dopo averla accettata per iscritto}
+> Chiedi la registrazione e la conferma scritta. In ogni caso hai quattordici giorni per ripensarci.
+? data della chiamata; che cosa hai ricevuto; azienda
+~ Ho detto sì al telefono e ora dicono che ho un contratto | Hanno registrato la mia voce che dice sì | Mia suocera ha accettato un'offerta per telefono | Vale un contratto fatto solo a voce al telefono? | Mi hanno venduto un depuratore con una telefonata | Mi chiedono di confermare con un codice via messaggio | Non ho mai firmato niente ma arrivano le fatture | L'operatore parlava veloce e non ho capito | Voglio sentire la registrazione della chiamata | Contratto di telesoccorso attivato con una telefonata
+
+@ ar_finto_sconto | consumatori | sconto finto o prezzo gonfiato prima dei saldi
++ Il prezzo vecchio scritto sul cartellino deve essere il più basso degli ultimi trenta giorni. {dlgs206:17bis il prezzo più basso applicato dal professionista alla generalità dei consumatori nei trenta giorni precedenti}
+> Fotografa cartellino e data. Le segnalazioni vanno alla polizia locale o all'Antitrust.
+? prodotto; prezzi e date; foto
+~ Hanno alzato il prezzo prima del Black Friday | Lo sconto del settanta per cento è finto | Il prezzo barrato non è mai esistito | Una settimana fa costava meno di adesso in saldo | Come so se i saldi sono veri? | Il sito cambia il prezzo ogni ora | In vetrina c'è scritto sconto ma il prezzo è lo stesso | Il prezzo di partenza era inventato | Il negozio è in liquidazione da tre anni | Che cosa rischia chi fa sconti falsi?
+
+@ ar_ultimi_pezzi_falsi | consumatori | offerta civetta o falsa urgenza
++ È vietato far credere che l'offerta stia per finire se non è vero. {dlgs206:23 dichiarare, contrariamente al vero, che il prodotto sarà disponibile solo per un periodo molto limitato}
++ È vietato anche pubblicizzare un prezzo basso sapendo di non avere la merce. {dlgs206:23 invitare all'acquisto di prodotti ad un determinato prezzo senza rivelare l'esistenza di ragionevoli motivi}
+> Se hai comprato per questo inganno puoi chiedere sconto, danni o fine del contratto.
+? volantino; data; risposta del negozio
+~ Il volantino offriva un televisore che non c'era più alle nove | Il sito dice sempre che resta un solo pezzo | Il conto alla rovescia ricomincia ogni giorno | Il supermercato non ha mai avuto il prodotto in offerta | Mi hanno detto oggi o mai più e ho firmato | L'articolo in promozione era finito e me ne hanno venduto uno più caro | Offerta civetta: che cosa posso fare? | La camera d'albergo sembrava l'ultima e non era vero | Hanno annullato il mio ordine in offerta dopo un'ora | In negozio non vogliono mostrarmi il modello in promozione
+
+@ ar_finto_premio | consumatori | finto premio o vincita
++ È vietato dirti che hai vinto se il premio non c'è o se devi pagare per averlo. {dlgs206:26 non esiste alcun premio né vincita equivalente} {dlgs206:26 è subordinata al versamento di denaro o al sostenimento di costi da parte del consumatore}
+> Non mandare soldi, documenti o dati della carta. Se hai già pagato fai denuncia e blocca la carta.
+? messaggio; pagamenti; dati forniti
+~ Mi hanno scritto che ho vinto un telefono ma devo pagare la spedizione | Ho vinto una crociera e vogliono i miei dati | Lettera che dice che ho vinto una lotteria straniera | Mia zia ha mandato soldi per ritirare un premio | Il pacco misterioso da due euro | Ho vinto un buono del supermercato, è vero? | Per il premio devo andare a una presentazione | Hanno usato il nome di una marca per una finta vincita | Mi chiedono le tasse sulla vincita prima di darmela | Al centro commerciale ho vinto un set di pentole ma devo comprare il materasso
+
+@ ar_finto_ecologico | consumatori | prodotto venduto come ecologico senza prove
++ Non si può scrivere «verde» o «amico dell'ambiente» senza poterlo dimostrare. {dlgs206:23 formulare un'asserzione ambientale generica per la quale il professionista non è in grado di dimostrare l'eccellenza riconosciuta delle prestazioni ambientali}
++ Le etichette di sostenibilità inventate sono vietate. {dlgs206:23 esibire una etichetta di sostenibilità che non è basata su un sistema di certificazione}
+> Chi ha comprato per questo può chiedere sconto o danni; un'impresa concorrente può fare causa.
+? etichetta; pubblicità; prodotto
+~ L'etichetta dice ecologico ma non è vero | Vestiti venduti come sostenibili senza nessuna prova | Un concorrente scrive di essere a impatto zero | Posso scrivere green sui miei prodotti? | L'auto era pubblicizzata come pulita | Marchio verde inventato da chi vende | La bottiglia dice cento per cento riciclata ed è falso | Che cosa rischia un'azienda che si vanta di essere ecologica? | Il detersivo naturale contiene prodotti chimici | Certificazione ambientale falsa sul sito
+
+@ ar_recensioni_comprate | consumatori | recensioni false o comprate
++ È vietato scrivere o far scrivere recensioni finte. {dlgs206:23 recensioni di consumatori false o falsi apprezzamenti}
++ Chi dice che le recensioni sono vere deve averle controllate. {dlgs206:23 senza adottare misure ragionevoli e proporzionate per verificare che le recensioni provengano da tali consumatori}
+> Segnala al sito e all'Antitrust con schermate e date. Se la recensione falsa colpisce la tua attività c'è anche la diffamazione.
+? sito; recensioni; prove
+~ Il ristorante accanto si compra le recensioni a cinque stelle | Mi hanno offerto soldi per una recensione positiva | Ho comprato per le recensioni ed erano tutte finte | Un'agenzia mi propone cento recensioni per il mio albergo | Il venditore mi regala il prodotto se metto cinque stelle | Il sito cancella le recensioni negative | Come denuncio recensioni false di un concorrente? | Il mio capo ci chiede di scrivere recensioni al negozio | Influencer che non dice di essere pagato | Rischio qualcosa se scrivo una recensione inventata?
+
+@ ar_venditore_insistente | consumatori | venditore troppo insistente o che non fa andare via
++ Sono vietate le visite a casa quando hai detto di non tornare e le telefonate continue. {dlgs206:26 ignorando gli inviti del consumatore a lasciare la sua residenza o a non ritornarvi} {dlgs206:26 effettuare ripetute e non richieste sollecitazioni commerciali per telefono}
++ È vietato anche far credere che non puoi uscire senza firmare. {dlgs206:26 creare l'impressione che il consumatore non possa lasciare i locali commerciali fino alla conclusione del contratto}
+> Se hai firmato per paura o pressione il contratto si può contestare. Se insistono sulla porta, chiama la polizia.
+? date delle visite; contratto; testimoni
+~ Il venditore di aspirapolvere non se ne andava più da casa | Ci hanno tenuti quattro ore in una sala per farci comprare | Suonano ogni giorno per cambiarmi il gestore | Ho firmato pur di farli uscire | Durante la gita in pullman ci hanno obbligati a comprare | Il venditore diceva che perdeva il lavoro se non firmavo | In concessionaria mi hanno trattenuto le chiavi della mia auto | Mia nonna è chiamata dieci volte al giorno dalla stessa ditta | Sono tornati anche dopo che ho detto di no
+
+@ ar_istruzioni_non_italiane | consumatori | etichetta o istruzioni non in italiano
++ Le informazioni per chi compra devono essere anche in italiano. {dlgs206:9 Tutte le informazioni destinate ai consumatori e agli utenti devono essere rese almeno in lingua italiana}
+> Chiedi al venditore il manuale in italiano. Se manca e il prodotto è pericoloso segnala alla Camera di commercio.
+? prodotto; confezione; venditore
+~ Il manuale della sega elettrica è solo in cinese | Etichetta in inglese su un cosmetico | Il giocattolo non ha avvertenze in italiano | Posso vendere prodotti con istruzioni solo in tedesco? | Ho sbagliato a montarlo perché le istruzioni erano in inglese | Il farmacista mi ha dato un prodotto senza foglio in italiano | Mi hanno multato per le etichette non tradotte | Il contratto online è solo in inglese | Il seggiolino per bambini ha istruzioni in polacco | Il venditore dice che il manuale è solo sul sito in inglese
+
+@ ar_prezzo_al_chilo | consumatori | prezzo al chilo o al litro non indicato
++ Sul cartellino ci vuole anche il prezzo al chilo o al litro. {dlgs206:14 l'indicazione del prezzo per unità di misura}
++ Per i prodotti sfusi basta il prezzo al chilo. {dlgs206:14 Per i prodotti commercializzati sfusi è indicato soltanto il prezzo per unità di misura}
+> Se alla cassa il prezzo è più alto del cartellino chiedi quello esposto e fai una foto.
+? cartellino; scontrino; foto
+~ Il supermercato non scrive il prezzo al chilo | La confezione è più piccola ma costa uguale | Il pescivendolo non espone i prezzi | Hanno ridotto il peso del pacco di pasta | Il prezzo sullo scaffale è diverso da quello alla cassa | Al mercato non ci sono i cartellini | Sul prosciutto manca il prezzo per etto | Obbligo di esporre i prezzi in vetrina | Ho un negozio di alimentari, che cosa scrivo sul cartellino? | La vaschetta pesa meno di quello che c'è scritto
+
+@ ar_prodotto_anonimo | consumatori | prodotto senza nome del produttore o provenienza
++ Sulla confezione devono esserci il nome del produttore, i materiali e i rischi. {dlgs206:6 al nome o ragione sociale o marchio e alla sede legale del produttore} {dlgs206:6 all'eventuale presenza di materiali o sostanze che possono arrecare danno all'uomo}
++ Le indicazioni vanno sulla confezione quando il prodotto è in vendita. {dlgs206:7 devono figurare sulle confezioni o sulle etichette dei prodotti nel momento in cui sono posti in vendita al consumatore}
+> Se ti sei fatto male e il produttore non si trova, risponde chi te l'ha venduto se non ti dice da chi lo ha preso.
+? prodotto; confezione; scontrino
+~ Sul giocattolo non c'è scritto chi lo produce | Ho comprato una stufetta senza marca che ha preso fuoco | Caricabatterie senza nessuna indicazione | Vendo oggetti fatti da me, che cosa scrivo sull'etichetta? | La crema non ha l'elenco degli ingredienti | Non c'è il paese di origine sulla borsa | Il negozio non sa chi è il fabbricante | Mi hanno sequestrato la merce senza etichetta | Bigiotteria senza indicazioni che mi ha dato allergia | Che cosa deve esserci per legge su una confezione?
+
+@ ar_prodotto_richiamato | consumatori | prodotto ritirato dal commercio o richiamato
++ L'avviso di richiamo deve essere anche in italiano. {dlgs206:104 gli eventuali avvisi di richiamo e i relativi servizi di informazione per i consumatori siano in lingua italiana}
++ Chi produce e chi vende deve garantire che il prodotto sia sicuro. {dlgs206:104 Gli operatori economici si assicurano che il prodotto sia conforme all'obbligo generale di sicurezza}
+> Smetti di usarlo e chiedi riparazione, cambio o rimborso senza spese. Conserva prodotto e scontrino se ti ha fatto male.
+? modello; lotto; avviso ricevuto
+~ Hanno richiamato la mia auto per gli airbag | Il seggiolino di mio figlio è stato ritirato dal mercato | Il supermercato ha richiamato il formaggio che ho mangiato | Ho letto che la mia lavastoviglie può prendere fuoco | Il negozio non vuole rimborsarmi un prodotto richiamato | Dove controllo se un prodotto è pericoloso? | La casa automobilistica mi chiede di aspettare otto mesi per il richiamo | Mi hanno scritto di non usare più il monopattino | Il richiamo riguarda un prodotto comprato usato | Vendo un articolo che è stato richiamato, che faccio?
+
+@ ar_negozio_manda_dal_produttore | consumatori | negozio che manda dal produttore per la garanzia
++ Per due anni risponde il negozio che ti ha venduto il prodotto. {dlgs206:133 Il venditore è responsabile nei confronti del consumatore di qualsiasi difetto di conformità esistente al momento della consegna} {dlgs206:133 si manifesta entro due anni da tale momento}
+> Non devi spedire niente al fabbricante. Scrivi al negozio e chiedi riparazione o cambio, allegando lo scontrino o la prova della carta.
+? scontrino; data; risposta del negozio
+~ Il negozio dice di rivolgermi al centro assistenza | La televisione è rotta e mi mandano dal produttore | Dopo un anno il negozio non risponde più della garanzia | Il commesso dice che la garanzia è della casa madre | Devo spedire io il telefono in fabbrica? | Ho perso lo scontrino, vale la garanzia? | Il venditore dice che la garanzia dura solo dodici mesi | Il negozio ha chiuso, chi mi ripara la lavatrice? | Mi chiedono di pagare il trasporto in garanzia | Chi è responsabile se il frigo si rompe dopo un anno e mezzo?
+
+@ ar_riparazione_troppo_lunga | consumatori | prodotto in riparazione da troppo tempo
++ La riparazione deve essere gratuita e in tempi ragionevoli. {dlgs206:135ter periodo di tempo} {dlgs206:135ter dal momento in cui il venditore è stato informato dal consumatore del difetto di conformità}
++ Se non arriva puoi chiedere uno sconto o i soldi indietro. {dlgs206:135bis il venditore non ha effettuato la riparazione o la sostituzione}
+> Scrivi una data entro cui lo vuoi pronto, tenendo conto di quanto ti serve quell'oggetto.
+? data di consegna al negozio; ricevuta; solleciti
+~ Il centro assistenza tiene il mio telefono da nove settimane | L'auto nuova è ferma in officina da ottanta giorni | Aspetto il pezzo di ricambio da sei mesi | Il negozio non mi dà un computer sostitutivo | Quanto può durare una riparazione in garanzia? | Il frigorifero è rotto da tre settimane e siamo senza | L'assistenza ha perso il mio tablet | Posso rinunciare alla riparazione e volere i soldi? | Mi rimandano di settimana in settimana | La bicicletta elettrica è dal tecnico da tutta l'estate
+
+@ ar_riparato_e_rotto_ancora | consumatori | prodotto riparato che si rompe di nuovo
++ Se il difetto torna dopo la riparazione puoi chiedere lo sconto o chiudere il contratto. {dlgs206:135bis Il consumatore ha diritto ad una riduzione proporzionale del prezzo o alla risoluzione del contratto di vendita}
++ Basta una dichiarazione al venditore. {dlgs206:135quater mediante una dichiarazione diretta al venditore contenente la manifestazione di volontà di risolvere il contratto di vendita}
+> Per un difetto piccolo si può avere lo sconto ma non la restituzione di tutto.
+? riparazioni fatte; ricevute; difetto
+~ Hanno riparato la lavatrice tre volte e non funziona | Il telefono si spegne ancora dopo l'assistenza | Voglio i soldi indietro e non un'altra riparazione | L'auto ha sempre lo stesso guasto | Dopo la sostituzione anche il secondo è difettoso | Quante riparazioni devo accettare? | Il negozio insiste a riparare invece di rimborsare | Il divano riparato si è scucito di nuovo | Mi offrono uno sconto ma voglio restituirlo | Il computer torna dall'assistenza peggio di prima
+
+@ ar_scelta_riparare_cambiare | consumatori | scegliere fra riparazione e cambio in garanzia
++ La scelta è tua, salvo che sia impossibile o costi troppo al negozio. {dlgs206:135bis il consumatore può scegliere tra riparazione e sostituzione}
+> Subito i soldi non si possono pretendere, tranne nei casi gravi. Il cambio con uno ricondizionato va accettato da te.
+? prodotto; difetto; proposta del negozio
+~ Posso chiedere un telefono nuovo invece della riparazione? | Il negozio vuole riparare ma io voglio il cambio | Il prodotto è rotto dopo tre giorni, me lo cambiano? | Mi danno uno ricondizionato al posto del nuovo | Il modello non esiste più, che cosa mi spetta? | Il cambio con un prodotto diverso è obbligatorio? | Decide il cliente o il negozio in garanzia? | Vogliono cambiarmi solo un pezzo | Dicono che sostituire costa troppo | La scarpa si è scollata, la riparano o me ne danno un'altra?
+
+@ ar_garanzia_estesa | consumatori | garanzia extra a pagamento o del produttore
++ La garanzia in più vale come è scritta, anche nella pubblicità. {dlgs206:135quinquies La garanzia convenzionale vincola chi la offre secondo le modalità indicate nella dichiarazione di garanzia medesima e nella relativa pubblicità}
+> Si aggiunge ai due anni di legge, non li sostituisce. Leggi che cosa esclude prima di pagarla.
+? contratto della garanzia; data; guasto
+~ Ho pagato l'estensione di garanzia e non coprono il guasto | La garanzia di cinque anni non vale per la batteria | Conviene comprare la garanzia in più? | La pubblicità diceva garanzia a vita | Il produttore offre sette anni ma il concessionario dice di no | Mi hanno negato la garanzia perché non ho fatto il tagliando da loro | Garanzia extra venduta insieme alla televisione | La garanzia commerciale passa a chi compra usato? | Dopo due anni chi mi ripara il condizionatore con la garanzia estesa? | Hanno registrato la garanzia con la data sbagliata
+
+@ ar_usato_dal_negozio | consumatori | garanzia su una cosa usata comprata da un negozio
++ Anche l'usato ha la garanzia: si può accorciare, ma non sotto un anno. {dlgs206:133 Nel caso di beni usati le parti possono limitare la durata della responsabilità} {dlgs206:133 ad un periodo di tempo non inferiore ad un anno}
+> Se nel contratto non c'è scritto niente valgono due anni. La formula «venduto senza garanzia» non vale fra un negozio e un cliente privato.
+? contratto; data; difetto
+~ La macchina usata del concessionario si è rotta dopo quattro mesi | Il rivenditore ha scritto senza garanzia | Telefono ricondizionato che non si accende | Quanto dura la garanzia di un'auto usata? | Il venditore di usato dice vista e piaciuta | La garanzia dell'usato copre la frizione? | Computer rigenerato rotto dopo un mese | Il negozio dell'usato non ripara la lavatrice | Mi hanno dato solo sei mesi di garanzia su un usato
+
+@ ar_aggiornamenti_finiti | consumatori | aggiornamenti mancati o che rovinano un telefono, un'app o un apparecchio
++ Il venditore deve far avere gli aggiornamenti, anche di sicurezza, per un tempo ragionevole. {dlgs206:130 è obbligato a tenere informato il consumatore sugli aggiornamenti disponibili, anche di sicurezza}
++ Vale anche per app e programmi: se eri stato avvisato e non li installi, dei problemi che ne nascono il fornitore non risponde. {dlgs206:135undecies non installa entro un congruo termine gli aggiornamenti forniti dal professionista}
+> Se un aggiornamento rovina l'apparecchio è come un difetto: chiedi riparazione o sconto. Prima di aggiornare fai una copia dei dati.
+? modello; data di acquisto; problema
+~ La televisione non apre più le app dopo un anno | Il telefono è lentissimo dopo l'aggiornamento | L'orologio intelligente non è più supportato | L'auto elettrica non riceve gli aggiornamenti promessi | Hanno spento il servizio del mio citofono online | Dopo l'aggiornamento la stampante non accetta le cartucce | Il robot aspirapolvere non funziona perché l'app non c'è più | Per quanto tempo devono aggiornare un telefono? | Un aggiornamento mi ha cancellato delle funzioni | Il navigatore dell'auto non si aggiorna più | Dopo l'aggiornamento l'app non parte più | L'aggiornamento ha cancellato i miei salvataggi | Il programma chiede aggiornamenti a pagamento per continuare | Non ho installato l'aggiornamento e ora il servizio non va | L'app della casa non riceve più correzioni | Dopo l'ultima versione la televisione è lentissima | Il produttore ha bloccato una funzione con un aggiornamento | Il software non è più sicuro e non lo aggiornano | Mi obbligano a comprare la nuova versione | La serratura elettronica non funziona dopo l'aggiornamento
+
+@ ar_montaggio_sbagliato | consumatori | mobile o apparecchio montato male
++ Se lo ha montato il venditore, il montaggio sbagliato vale come difetto. {dlgs206:131 l'installazione è prevista dal contratto di vendita ed è stata eseguita dal venditore o sotto la sua responsabilità}
++ Vale anche se lo hai montato tu e le istruzioni erano sbagliate. {dlgs206:131 l'errata installazione dipende da carenze nelle istruzioni di installazione fornite dal venditore}
+> Fai foto e non far toccare niente ad altri prima che il venditore abbia visto.
+? contratto con il montaggio; foto; istruzioni
+~ I montatori hanno rovinato la cucina nuova | L'armadio è storto e le ante non chiudono | Il condizionatore installato dal negozio perde acqua | Le istruzioni erano sbagliate e il letto si è rotto | Hanno forato un tubo montando i pensili | Il piano della cucina è tagliato male | La caldaia montata dal venditore non funziona | Il negozio dice che il montaggio lo ha fatto un'altra ditta | La porta blindata non si chiude dopo il montaggio | Hanno graffiato il parquet durante la consegna
+
+@ ar_vacanze_club | consumatori | punti vacanza o club di viaggi venduti in una presentazione
++ Hai quattordici giorni per uscire senza dare motivi. {dlgs206:73 per recedere, senza specificare il motivo, dal contratto di multiproprietà, dal contratto relativo a prodotti per le vacanze di lungo termine}
++ In quei giorni è vietato farti versare un acconto. {dlgs206:75 è vietato qualunque versamento di danaro a titolo di acconto}
++ Il finanziamento collegato cade insieme. {dlgs206:77 il contratto di credito è risolto senza costi per il consumatore}
+> Se non ti hanno dato il modulo per il recesso, il tempo diventa di un anno e quattordici giorni.
+? contratto; data; pagamenti
+~ Ci hanno venduto dei punti vacanza in albergo | Abbiamo firmato per un club viaggi da dodicimila euro | Il club vacanze ci chiede la quota ogni anno | Le settimane promesse non sono mai libere | Ho pagato subito l'acconto per il pacchetto vacanze a vita | Come esco da un certificato vacanze? | Ci hanno invitati a ritirare un premio e abbiamo firmato | La società del club viaggi è sparita | Ho il finanziamento per le vacanze ma non ci vado più | Possiamo disdire il contratto firmato in vacanza a Tenerife?
+
+@ ar_rivendere_multiproprieta | consumatori | società che promette di rivendere la multiproprietà
++ È vietato chiederti soldi prima che la vendita sia fatta davvero. {dlgs206:75 Per i contratti di rivendita è vietata qualunque forma di versamento di denaro a titolo di acconto} {dlgs206:75 prima che la vendita abbia effettivamente luogo}
+> È una truffa molto comune: ti dicono che c'è già il compratore. Non pagare e fai querela.
+? contratto; soldi versati; messaggi
+~ Mi chiamano perché hanno un compratore per la mia multiproprietà | Ho pagato duemila euro per vendere la multiproprietà e sono spariti | Una società spagnola vuole le tasse per rivendere la mia settimana | Mi chiedono un deposito per liberarmi della multiproprietà | Un finto avvocato dice di avermi recuperato i soldi della multiproprietà | Come vendo la settimana in montagna che non uso? | Ho firmato un incarico di rivendita e non succede niente | Promettono di cancellare la multiproprietà se pago | Il notaio estero chiede l'anticipo | Mio padre ha dato la carta a chi vendeva le settimane
+
+@ ar_soldi_dopo_inganno_vendita | consumatori | riavere i soldi dopo una vendita ingannevole
++ Chi è stato ingannato può chiedere i danni, uno sconto o la fine del contratto. {dlgs206:27 la riduzione del prezzo o la risoluzione del contratto, tenuto conto, se del caso, della gravità e della natura della pratica commerciale sleale}
+> La multa dell'Antitrust non ti dà soldi da sola, ma aiuta molto la tua causa.
+? pubblicità; acquisto; decisione dell'Antitrust
+~ L'Antitrust ha multato l'azienda, a me spetta qualcosa? | Come segnalo una pubblicità falsa? | Ho comprato per una promessa che non era vera | Voglio il rimborso perché il prodotto non fa quello che dicono | Il materasso miracoloso non cura il mal di schiena | L'influencer diceva che dimagrivo | Quanto costa segnalare all'Autorità garante della concorrenza? | La banca è stata multata per pratiche scorrette, posso chiedere i danni? | La pubblicità mostrava un'auto diversa | L'Antitrust risponde ai cittadini?
+
+@ ar_pubblicita_ai_bambini | consumatori | pubblicità rivolta ai bambini
++ È vietato dire ai bambini di comprare o di convincere i genitori. {dlgs206:26 includere in un messaggio pubblicitario un'esortazione diretta ai bambini}
+> Se tuo figlio ha comprato da solo, l'acquisto si può spesso annullare perché è minorenne.
+? gioco o pubblicità; spesa; età
+~ Il gioco dice a mio figlio di comprare le gemme | La pubblicità chiede ai bambini di farsi comprare i pupazzi | Mia figlia ha speso trecento euro in un'app | Un video per bambini è tutto pubblicità | Il videogioco spinge i ragazzini a comprare casse a sorpresa | Mio figlio di otto anni ha usato la mia carta su un gioco | A scuola hanno distribuito volantini di una marca di merendine | Posso farmi ridare i soldi degli acquisti nel gioco? | Uno youtuber invita i bambini a comprare | È permessa la pubblicità dentro i giochi per bambini?
+
+@ ar_associazione_consumatori | consumatori | che cosa può fare un'associazione di consumatori
++ Può fare causa per fermare un comportamento scorretto, anche senza il tuo mandato. {dlgs206:140septies senza bisogno di mandato da parte dei consumatori interessati}
++ Può chiedere al giudice di vietare le clausole ingiuste. {dlgs206:37 richiedere al giudice competente che inibisca l'uso delle condizioni di cui sia accertata l'abusività}
+> Per avere soldi tuoi devi aderire all'azione o fare la tua causa. Controlla che sia iscritta nell'elenco del Ministero.
+? problema; quante persone; associazione
+~ Un'associazione di consumatori può aiutarmi gratis? | Siamo in mille con lo stesso problema con la banca | L'associazione vuole una tessera da cinquanta euro | Le associazioni possono fare causa al posto mio? | Come aderisco a un'azione dell'associazione contro la compagnia? | L'associazione dei consumatori ha perso la mia pratica | Quali associazioni di consumatori sono riconosciute? | Posso fidarmi di un'associazione trovata sui social? | L'associazione ha chiuso un accordo senza chiedermelo | Serve un avvocato se mi segue un'associazione?

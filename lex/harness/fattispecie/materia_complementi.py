@@ -7,6 +7,7 @@ Base normativa (testo vigente, istantanea dati/norme_vigenti_materie.json): vedi
 """
 from __future__ import annotations
 
+from .lavoro import SOLO_PROSPETTO
 from .monitorio import _DECRETO_INGIUNTIVO, aggiungi_scadenza_opposizione
 from .schede import R, Scadenza, Scheda, p
 
@@ -247,7 +248,7 @@ CREDITI_LAVORO = Scheda(
     segnali=(r"contratto collettivo|\bccnl\b|stipendi|differenze retributiv|livello inferiore|inquadrament|mi devono|"
              r"non (?:mi )?(?:ha|hanno) pagato|busta paga|buste paga|straordinar",),
     alcuni=(r"datore|lavor|dipendent|azienda|mansion|stipendi|buste paga|straordinar",),
-    esclusi=(r"licenzia|minister|scuol|docent|pubblic\w* amministrazion|\binps\b|carta", r"pignor|precett"), punteggio=2,
+    esclusi=(r"licenzia|minister|scuol|docent|pubblic\w* amministrazion|\binps\b|carta", r"pignor|precett", SOLO_PROSPETTO), punteggio=2,
     capito="Lavoratore subordinato privato che chiede retribuzioni o differenze non pagate.",
     rimedio="ricorso ex art. 414 c.p.c. al giudice del lavoro (o decreto ingiuntivo con le buste paga)",
     conclusione=[

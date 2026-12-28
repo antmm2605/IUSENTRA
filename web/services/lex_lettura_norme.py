@@ -4,6 +4,7 @@ import re
 from hashlib import sha256
 from pathlib import Path
 
+from lex.voce_giuridica.suffissi import ARTICOLO_DETTO
 from web.services.lex_colloquio_studio import Clarify, norm, short
 
 ARCHIVE = Path(__file__).resolve().parents[2] / "lex/normativa/integrazioni/biblioteca_20261019/atti"
@@ -18,9 +19,9 @@ ACTS = {
 def reference(q):
     match = re.fullmatch(
         r"(?:(?:mi |puoi |puoi leggermi |mi puoi )?(?:leggi|leggimi|cerca|dimmi|cosa dice|"
-        r"cosa prevede|che cosa prevede|recita|cosa dispone|come recita|riportami) )?"
-        r"(?:l )?((?:articolo|art) (\d{1,5}(?: (?:bis|ter|quater|quinquies|sexies))?)) "
-        r"(?:del |della |dello )?(.+)", q)
+        r"(?:che )?cosa (?:prevede|dispone|stabilisce)|che cosa dice|recita|come recita|riportami) )?"
+        rf"(?:l )?((?:articolo|art) ({ARTICOLO_DETTO})) "
+        r"(?:del |della |dello )?(.+)", re.sub(r"\b(bis|ter|quater) punto (?=\d)", r"\1 ", q))
     if not match:
         raise Clarify("Mi indichi un solo articolo e il codice o la legge di riferimento?")
     head, article, act = match.groups()

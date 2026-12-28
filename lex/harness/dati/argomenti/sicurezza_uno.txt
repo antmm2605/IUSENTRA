@@ -1,0 +1,171 @@
+# Sicurezza sul lavoro: controlli, cantieri, rischi (28/12/2026)
+
+@ ar_attivita_sospesa_ispettorato | sicurezza sul lavoro | attività o cantiere sospeso dall'Ispettorato
++ L'attività si ferma se almeno un lavoratore su dieci è in nero o se ci sono gravi violazioni sulla sicurezza. {dlgs81_2008:14 almeno il 10 per cento dei lavoratori presenti sul luogo di lavoro risulti occupato} {dlgs81_2008:14 in caso di gravi violazioni in materia di tutela della salute e della sicurezza del lavoro}
++ Per riaprire bisogna regolarizzare i lavoratori e pagare una somma: duemilacinquecento euro fino a cinque irregolari, cinquemila se sono di più. {dlgs81_2008:14 una somma aggiuntiva pari a 2.500 euro qualora siano impiegati fino a cinque lavoratori irregolari e pari a 5.000 euro}
++ Basta versare subito il venti per cento e il resto entro sei mesi. {dlgs81_2008:14 pagamento del venti per cento della somma aggiuntiva dovuta} {dlgs81_2008:14 è versato entro sei mesi dalla data di presentazione dell'istanza di revoca}
++ Durante il blocco i dipendenti vanno pagati lo stesso. {dlgs81_2008:14 Il datore di lavoro è tenuto a corrispondere la retribuzione}
+> Non riaprire prima della revoca: è un reato. Se nell'impresa c'è un solo lavoratore il blocco per lavoro nero non si applica.
+? verbale; numero dei lavoratori presenti; comunicazioni di assunzione
+~ L'Ispettorato mi ha chiuso il ristorante per un cameriere in nero | Hanno bloccato il cantiere durante un controllo | Come faccio a riaprire dopo la sospensione dell'attività? | Ho pagato la multa ma il cantiere è ancora fermo | Mi hanno sospeso l'azienda per mancanza del documento sui rischi | Quanto costa la revoca della sospensione? | Avevo un solo dipendente e non era assunto | I miei operai vanno pagati se il cantiere è sospeso? | Ho riaperto il bar prima del permesso dell'ispettore | Contestare la sospensione dell'attività imprenditoriale
+
+@ ar_occasionale_non_comunicato | sicurezza sul lavoro | avvisare l'Ispettorato prima di un lavoro autonomo occasionale
++ L'impresa che chiama un lavoratore autonomo occasionale deve avvisare prima l'Ispettorato, per via telematica. {dlgs81_2008:14 è oggetto di preventiva comunicazione all'Ispettorato territoriale del lavoro competente per territorio, da parte del committente}
++ Senza avviso rischia da cinquecento a duemilacinquecento euro per ogni persona. {dlgs81_2008:14 si applica la sanzione amministrativa da euro 500 a euro 2.500 in relazione a ciascun lavoratore autonomo occasionale}
+> L'obbligo è dell'impresa, non di chi lavora. Non riguarda chi ha la partita IVA.
+? data d'inizio; tipo di lavoro; ricevuta della comunicazione
+~ Ho pagato un grafico con la ritenuta d'acconto e non ho avvisato nessuno | Devo comunicare all'Ispettorato un collaboratore occasionale? | Multa per non aver comunicato la prestazione occasionale | Entro quando si avvisa l'Ispettorato per un lavoratore occasionale? | La mia associazione deve comunicare chi fa una lezione a pagamento? | Ho chiamato un fotografo occasionale per la mia ditta | Il committente non ha fatto la comunicazione per me | Quanto si paga se manca la comunicazione preventiva? | Un professionista con partita IVA va comunicato all'Ispettorato? | Ho dimenticato la comunicazione per tre promoter
+
+@ ar_capo_squadra_preposto | sicurezza sul lavoro | preposto o capo squadra responsabile della sicurezza
++ Il preposto controlla che si lavori in sicurezza e, se qualcuno non obbedisce, deve fermarlo e avvisare i superiori. {dlgs81_2008:19 interrompere l'attività del lavoratore e informare i superiori diretti}
++ Il datore lo deve individuare, e non può penalizzarlo per questo compito. {dlgs81_2008:18 individuare il preposto o i preposti per l'effettuazione delle attività di vigilanza} {dlgs81_2008:18 Il preposto non può subire pregiudizio alcuno a causa dello svolgimento della propria attività}
++ Chi comanda di fatto ha gli stessi doveri, anche senza nomina. {dlgs81_2008:299 pur sprovvisto di regolare investitura, eserciti in concreto i poteri giuridici}
+> Segnala i pericoli per iscritto e conserva le copie: è la tua difesa. Il compenso in più c'è solo se lo prevede il contratto collettivo.
+? lettera di nomina; corsi fatti; segnalazioni inviate
+~ Mi hanno nominato preposto senza chiedermelo | Il preposto prende più soldi? | Posso rifiutare di fare il preposto? | Non ho nessuna nomina ma dirigo io gli operai | I miei colleghi non mettono il casco e io sono il responsabile | Sono indagato come preposto per un infortunio | Ho segnalato il pericolo e il titolare non ha fatto niente | Che cosa rischia un preposto?
+
+@ ar_lavoratore_non_usa_protezioni | sicurezza sul lavoro | lavoratore che non usa casco, guanti o altre protezioni
++ Usare le protezioni, seguire i corsi e fare le visite è un dovere anche del lavoratore. {dlgs81_2008:20 utilizzare in modo appropriato i dispositivi di protezione messi a loro disposizione}
++ Chi non lo fa rischia fino a un mese di arresto o da duecento a seicento euro. {dlgs81_2008:59 con l'arresto fino a un mese o con l'ammenda da 200 a 600 euro}
++ Il datore deve pretendere che le usi. {dlgs81_2008:18 richiedere l'osservanza da parte dei singoli lavoratori delle norme vigenti}
+> L'azienda può anche dare una sanzione disciplinare. Se ti fai male senza casco di regola l'INAIL paga lo stesso, e il datore risponde se non controllava.
+? consegna delle protezioni; corsi; richiami
+~ Un mio operaio non vuole mettere il casco | Mi hanno dato un richiamo perché non portavo i guanti | Il dipendente si rifiuta di usare l'imbracatura | Posso licenziare chi non usa le protezioni? | Multa all'operaio senza cintura di sicurezza | Se non avevo il casco perdo il risarcimento? | Gli occhiali di protezione mi danno fastidio | Ho tolto la protezione perché rallentava il lavoro | Il lavoratore può essere multato per la sicurezza?
+
+@ ar_tesserino_di_cantiere | sicurezza sul lavoro | tesserino di riconoscimento in cantiere e negli appalti
++ Chi lavora in appalto o subappalto deve portare un tesserino con foto, nome e datore di lavoro. {dlgs81_2008:20 devono esporre apposita tessera di riconoscimento, corredata di fotografia, contenente le generalità del lavoratore e l'indicazione del datore di lavoro}
++ Vale anche per gli autonomi, che se lo fanno da soli. {dlgs81_2008:20 Tale obbligo grava anche in capo ai lavoratori autonomi}
++ Il lavoratore che non lo espone rischia da cinquanta a trecento euro. {dlgs81_2008:59 con la sanzione amministrativa pecuniaria da 50 a 300 euro}
+> Lo fornisce l'impresa: se non te lo dà, chiedilo per iscritto.
+? tipo di appalto; tesserino; verbale
+~ Mi hanno multato perché non avevo il tesserino in cantiere | Che cosa ci deve essere scritto sul cartellino dell'operaio? | Sono artigiano, devo avere il tesserino? | L'impresa non mi ha dato la tessera di riconoscimento | Lavoro nelle pulizie in appalto, serve il cartellino? | Ho perso il badge del cantiere | Gli operai in casa mia devono avere il tesserino? | La foto sul tesserino è obbligatoria? | Il tesserino di cantiere e la privacy | Chi paga la multa per il tesserino mancante?
+
+@ ar_documento_rischi | sicurezza sul lavoro | documento di valutazione dei rischi che manca o è vecchio
++ Chi ha lavoratori deve valutare tutti i rischi, compreso lo stress; non può affidare ad altri questo compito. {dlgs81_2008:28 tutti i rischi per la sicurezza e la salute dei lavoratori} {dlgs81_2008:17 Il datore di lavoro non può delegare le seguenti attività}
++ Va rifatto subito dopo un infortunio serio o se cambia il lavoro. {dlgs81_2008:29 La valutazione dei rischi deve essere immediatamente rielaborata}
++ Se manca si rischia l'arresto da tre a sei mesi o una somma da duemilacinquecento a seimilaquattrocento euro. {dlgs81_2008:55 con l'arresto da tre a sei mesi o con l'ammenda da 2.500 a 6.400 euro}
+> Serve anche con un solo dipendente. Fino a dieci lavoratori ci sono procedure semplificate.
+? numero dei lavoratori; tipo di attività; documento e data
+~ Ho un negozio con una commessa, serve il documento sui rischi? | Mi hanno multato perché manca il DVR | Il documento di valutazione dei rischi è di dieci anni fa | Dopo l'incidente non hanno aggiornato il DVR | Chi firma il documento di valutazione dei rischi? | Sono solo nella mia ditta, devo fare il DVR? | Quanto si paga senza DVR? | Il consulente ha copiato il documento da un'altra azienda | Uno studio professionale deve avere il DVR? | Come rappresentante dei lavoratori posso avere il documento sui rischi?
+
+@ ar_rspp_datore | sicurezza sul lavoro | responsabile della prevenzione interno o esterno
++ Ogni datore deve nominarlo; nelle aziende piccole può farlo lui, dopo un corso da sedici a quarantotto ore. {dlgs81_2008:34 il datore di lavoro può svolgere direttamente i compiti propri del servizio di prevenzione} {dlgs81_2008:34 di durata minima di 16 ore e massima di 48 ore}
++ Prendere un consulente esterno non toglie la responsabilità al datore. {dlgs81_2008:31 non è per questo esonerato dalla propria responsabilità in materia}
++ Chi fa questo lavoro non può essere penalizzato. {dlgs81_2008:31 Essi non possono subire pregiudizio a causa della attività svolta}
+> Il responsabile può però rispondere di un infortunio se non ha segnalato un pericolo che doveva conoscere.
+? nomina; attestati; numero dei lavoratori
+~ Posso fare io il responsabile della sicurezza della mia ditta? | Il consulente della sicurezza ha sbagliato, chi paga? | Devo nominare l'RSPP con due dipendenti? | Mi hanno licenziato da RSPP perché segnalavo i pericoli | Quanto dura il corso per il datore RSPP? | Sono RSPP esterno e sono indagato per un infortunio | L'azienda non ha nominato il responsabile della prevenzione | Il corso da RSPP è scaduto | L'RSPP può essere un dipendente? | Ho pagato un consulente e mi hanno multato lo stesso
+
+@ ar_addetto_antincendio_primo_soccorso | sicurezza sul lavoro | essere scelti come addetti antincendio o primo soccorso
++ Chi viene scelto non può rifiutare senza un motivo serio. {dlgs81_2008:43 I lavoratori non possono, se non per giustificato motivo, rifiutare la designazione}
++ Il datore deve formarlo e dargli i mezzi. {dlgs81_2008:43 Essi devono essere formati, essere in numero sufficiente e disporre di attrezzature adeguate}
+> Il corso si fa in orario di lavoro e a spese dell'azienda. Il compito di solito non è pagato in più, salvo che lo dica il contratto collettivo.
+? lettera di nomina; motivo del rifiuto; attestati
+~ Mi hanno nominato addetta al primo soccorso e non voglio | Posso rifiutare di fare l'addetto antincendio? | L'addetto alle emergenze viene pagato di più? | Ho paura del sangue e mi hanno messo al pronto soccorso aziendale | Sono l'unico addetto antincendio e faccio il turno di notte | Il corso antincendio va fatto di sabato? | Se sbaglio a soccorrere un collega sono responsabile? | In ufficio non c'è la cassetta del pronto soccorso | Quanti addetti alle emergenze servono in azienda? | Mi ha scelto il capo senza farmi il corso
+
+@ ar_lavorare_in_alto | sicurezza sul lavoro | lavorare su tetti, ponteggi o scale
++ Sopra i due metri è lavoro in quota: servono ponteggi, parapetti o altre difese contro le cadute. {dlgs81_2008:107 ad altezza superiore a 2 m rispetto ad un piano stabile} {dlgs81_2008:122 adeguate impalcature o ponteggi o idonee opere provvisionali}
++ Le difese che proteggono tutti vengono prima dell'imbracatura. {dlgs81_2008:111 priorità alle misure di protezione collettiva rispetto alle misure di protezione individuale}
++ Prima di salire su un tetto si controlla che regga. {dlgs81_2008:148 deve essere accertato che questi abbiano resistenza sufficiente per sostenere il peso degli operai}
++ La scala si usa solo per lavori brevi e poco rischiosi. {dlgs81_2008:111 limitato livello di rischio e della breve durata di impiego}
+> Se mancano le difese puoi rifiutarti di salire: scrivilo al datore e al rappresentante per la sicurezza.
+? altezza; attrezzature presenti; foto
+~ Mi fanno salire sul tetto senza protezioni | Quando è obbligatorio il ponteggio? | Lavoro su una scala a cinque metri | Il lucernario ha ceduto e l'operaio è caduto | Basta l'imbracatura per lavorare in alto? | Da che altezza si parla di lavori in quota? | Mi chiedono di pulire i vetri del terzo piano dall'esterno | Il ponteggio non ha il parapetto | L'antennista è salito sul mio tetto senza corda | Il muratore usa la scala invece del ponteggio
+
+@ ar_piano_ponteggio | sicurezza sul lavoro | ponteggio montato male o senza piano
++ Per montare e smontare un ponteggio serve un piano scritto da una persona competente. {dlgs81_2008:136 un piano di montaggio, uso e smontaggio}
++ Non si gettano i pezzi dall'alto e non si sale arrampicandosi sui montanti. {dlgs81_2008:138 È fatto divieto di gettare dall'alto gli elementi del ponteggio} {dlgs81_2008:138 È fatto divieto di salire e scendere lungo i montanti}
++ Sotto una demolizione non si può passare né sostare. {dlgs81_2008:154 deve essere vietata la sosta ed il transito, delimitando la zona stessa con appositi sbarramenti}
+> Se il ponteggio ti sembra pericoloso avvisa il coordinatore della sicurezza, scritto sul cartello del cantiere, o l'ASL.
+? foto; cartello del cantiere; impresa
+~ Il ponteggio davanti casa traballa | Buttano i pezzi del ponteggio dall'alto | Hanno montato il ponteggio operai senza corso | Dal cantiere cadono calcinacci sul marciapiede | Che cos'è il PiMUS? | Demoliscono il palazzo accanto senza transenne | Il ponteggio non è ancorato al muro | Il vento ha fatto cadere l'impalcatura | Gli operai si arrampicano sui tubi | Chi controlla se un ponteggio è a norma?
+
+@ ar_coordinatore_cantiere | sicurezza sul lavoro | coordinatore della sicurezza, notifica e documenti prima dei lavori
++ Se nel cantiere lavorano più imprese, chi fa fare i lavori nomina un coordinatore, anche se le imprese arrivano una dopo l'altra. {dlgs81_2008:90 Nei cantieri in cui è prevista la presenza di più imprese esecutrici, anche non contemporanea}
++ Prima di iniziare manda la notifica all'ASL e all'Ispettorato, e la appende in cantiere. {dlgs81_2008:99 prima dell'inizio dei lavori, trasmette all'azienda unità sanitaria locale} {dlgs81_2008:99 Copia della notifica deve essere affissa in maniera visibile presso il cantiere}
++ Se mancano piano, notifica o documento dei contributi, il permesso edilizio è sospeso. {dlgs81_2008:90 è sospesa l'efficacia del titolo abilitativo}
++ Il committente che non nomina il coordinatore rischia l'arresto da tre a sei mesi o una somma. {dlgs81_2008:157 con l'arresto da tre a sei mesi o con l'ammenda da 2.500 a 6.400 euro}
+> Vale anche per il privato e per il condominio. Con una sola impresa la notifica serve solo per i lavori grandi. Puoi incaricare un tecnico come responsabile dei lavori.
+? imprese previste; permesso edilizio; incarichi firmati
+~ Ristrutturo casa con tre ditte, serve il coordinatore? | Il geometra dice che devo mandare la notifica preliminare | Mi hanno multato perché non ho nominato il coordinatore della sicurezza | Il condominio deve nominare il coordinatore per la facciata? | Chi paga il coordinatore del cantiere? | L'impresa ha chiamato un subappaltatore a lavori iniziati | I lavori sono bloccati perché manca il DURC | Che cos'è il piano di sicurezza e coordinamento? | Con una sola impresa devo fare la notifica? | Il committente privato può finire sotto processo?
+
+@ ar_rumore_al_lavoro | sicurezza sul lavoro | troppo rumore sul posto di lavoro
++ Da ottanta decibel l'azienda deve dare le protezioni per le orecchie; da ottantacinque deve farle usare; ottantasette è il limite. {dlgs81_2008:193 nel caso in cui l'esposizione al rumore superi i valori inferiori di azione} {dlgs81_2008:189 valori limite di esposizione rispettivamente LEX = 87 dB(A)}
++ Prima però deve ridurre il rumore alla fonte. {dlgs81_2008:192 il datore di lavoro elimina i rischi alla fonte o li riduce al minimo}
++ Sopra ottantacinque la visita all'udito è di regola ogni anno. {dlgs81_2008:196 sottopone a sorveglianza sanitaria i lavoratori la cui esposizione al rumore eccede i valori superiori di azione}
+> Se ci senti meno fai un esame dell'udito e chiedi al medico di denunciare la malattia professionale all'INAIL.
+? mansione e anni; misure del rumore; esami dell'udito
+~ In fabbrica c'è un rumore insopportabile | Sto diventando sordo per colpa del lavoro | Non ci danno i tappi per le orecchie | Quanti decibel si possono avere in officina? | Lavoro in discoteca e mi fischiano le orecchie | Il datore non misura il rumore | Ho perso l'udito dopo venti anni in segheria | Le cuffie antirumore sono obbligatorie? | Il compressore è accanto alla mia scrivania | Ogni quanto si fa la visita per l'udito?
+
+@ ar_lavoratore_esposto_amianto | sicurezza sul lavoro | operaio che ha lavorato con l'amianto
++ Prima di lavori in un edificio si deve cercare se c'è amianto, e nel dubbio si trattano i materiali come se ci fosse. {dlgs81_2008:248 individuare la presenza di materiali a potenziale contenuto d'amianto} {dlgs81_2008:248 Se vi è il minimo dubbio sulla presenza di amianto}
++ Lo tolgono solo imprese autorizzate, con un piano di lavoro. {dlgs81_2008:256 possono essere effettuati solo da imprese rispondenti ai requisiti}
++ Chi è esposto va visitato almeno ogni tre anni e alla fine del rapporto. {dlgs81_2008:259 almeno una volta ogni tre anni} {dlgs81_2008:259 sono sottoposti ad una visita medica all'atto della cessazione del rapporto di lavoro}
+> La malattia può uscire dopo decenni: conserva libretto, buste paga e nomi dei colleghi. Si può chiedere la rendita INAIL e il risarcimento, anche dagli eredi.
+? aziende e anni; mansioni; diagnosi; colleghi testimoni
+~ Ho rimosso lastre di eternit senza maschera | Mio padre ha lavorato in cantiere navale ed è morto di mesotelioma | Il capo ci ha fatto rompere i tubi di amianto | Ho respirato polvere di amianto per anni | Lavoravo con i freni dei treni e ho una malattia ai polmoni | Un idraulico può togliere un tubo in eternit? | Mi hanno trovato le placche pleuriche | L'azienda dell'amianto non esiste più, a chi chiedo i danni? | Durante la demolizione abbiamo trovato amianto | Ogni quanto si fanno le visite per chi è stato esposto all'amianto?
+
+@ ar_prodotti_chimici_lavoro | sicurezza sul lavoro | prodotti chimici o tossici usati al lavoro
++ Chi usa sostanze pericolose va visitato prima di iniziare, di regola ogni anno e alla fine del rapporto. {dlgs81_2008:229 prima di adibire il lavoratore alla mansione che comporta l'esposizione} {dlgs81_2008:229 di norma una volta l'anno o con periodicità diversa decisa dal medico competente}
++ Va informato e formato sui pericoli. {dlgs81_2008:184 vengano informati e formati in relazione al risultato della valutazione dei rischi}
+> Chiedi la scheda di sicurezza del prodotto: l'azienda deve averla. Se hai tosse, macchie o bruciature vai dal medico e di' con che cosa lavori.
+? nome dei prodotti; sintomi e referti; protezioni ricevute
+~ Al lavoro usiamo solventi e mi gira la testa | La parrucchiera è diventata allergica alle tinte | Mi si sono rovinate le mani con i detersivi del lavoro | Non ci dicono che cosa c'è nei prodotti che usiamo | Verniciavo senza maschera e ho l'asma | Spruzzano pesticidi mentre raccogliamo la frutta | Sono incinta e lavoro in un laboratorio chimico | Ho respirato gas in fabbrica | Posso vedere la scheda di sicurezza di un prodotto? | L'acido mi ha bruciato il braccio in officina
+
+@ ar_puntura_ago_ospedale | sicurezza sul lavoro | puntura con un ago o contatto con sangue al lavoro
++ L'ospedale deve usare dispositivi sicuri e contenitori vicini, e vietare di rimettere il cappuccio agli aghi con le mani. {dlgs81_2008:286sexies adozione di dispositivi medici dotati di meccanismi di protezione e di sicurezza} {dlgs81_2008:286sexies divieto immediato della pratica del reincappucciamento manuale degli aghi}
++ Il rischio va scritto nella valutazione dell'azienda. {dlgs81_2008:286quinquies tutte le situazioni di rischio che comportano ferite e contatto con sangue}
+> Vai subito al pronto soccorso: la cura preventiva funziona se iniziata in poche ore. È un infortunio: fallo denunciare all'INAIL e fai gli esami di controllo.
+? ora e luogo; paziente; verbale di pronto soccorso; dispositivi usati
+~ Mi sono punta con una siringa usata in reparto | Sono infermiera e mi è schizzato sangue negli occhi | L'addetto alle pulizie si è punto con un ago nel sacco | La puntura con l'ago è un infortunio sul lavoro? | L'ospedale non ha gli aghi di sicurezza | Ho preso l'epatite lavorando in ambulatorio | Il tirocinante si è ferito con un bisturi | Il paziente rifiuta il test dopo che mi sono punta | Dopo la puntura l'ospedale non mi ha fatto i controlli | Un netturbino si è punto con una siringa
+
+@ ar_cartella_medica_lavoro | sicurezza sul lavoro | cartella sanitaria tenuta dal medico dell'azienda
++ Il medico te ne dà una copia quando finisce il rapporto, e anche prima se la chiedi. {dlgs81_2008:25 consegna al lavoratore, alla cessazione del rapporto di lavoro, copia della cartella sanitaria e di rischio} {dlgs81_2008:25 gli rilascia copia della documentazione sanitaria}
++ Al datore va solo il giudizio: idoneo, idoneo con limiti o non idoneo. {dlgs81_2008:41 dando copia del giudizio medesimo al lavoratore e al datore di lavoro}
++ La visita non può servire a scoprire una gravidanza. {dlgs81_2008:41 per accertare stati di gravidanza}
+> L'originale resta in azienda almeno dieci anni, protetto dal segreto. Se il datore conosce la tua diagnosi, puoi reclamare al Garante.
+? richiesta inviata; medico; giudizio ricevuto
+~ Voglio i miei esami fatti dal medico aziendale | Il datore ha letto la mia cartella sanitaria | Ho cambiato lavoro e non mi hanno dato la cartella del medico competente | Il medico dell'azienda ha detto al capo che malattia ho | Alla visita di assunzione mi hanno chiesto se ero incinta | Dove sono finite le mie visite dopo la chiusura dell'azienda? | Chi può vedere le visite mediche del lavoro? | Il medico aziendale mi ha fatto un test antidroga | Mi servono gli esami vecchi per la malattia professionale | Quanto tempo si conserva la cartella sanitaria del lavoratore?
+
+@ ar_rifiutare_visita_lavoro | sicurezza sul lavoro | rifiutare la visita medica del lavoro
++ La visita prevista è un obbligo e vale come orario di lavoro. {dlgs81_2008:20 sottoporsi ai controlli sanitari previsti dal presente decreto legislativo} {dlgs81_2008:20 devono essere computati nell'ambito dell'orario di lavoro}
++ La paga il datore. {dlgs81_2008:41 a cura e spese del datore di lavoro}
++ La puoi chiedere anche tu, se il problema dipende dal lavoro. {dlgs81_2008:41 qualora il lavoratore ne faccia richiesta e la stessa sia ritenuta dal medico competente correlata ai rischi lavorativi}
+> Se la rifiuti senza motivo il datore può tenerti fermo senza paga e darti una sanzione. Se non sei d'accordo con il giudizio hai trenta giorni per il ricorso all'ASL.
+? convocazione; mansione; motivo del rifiuto
+~ Non voglio fare la visita medica aziendale | Mi hanno fissato la visita del lavoro nel giorno libero | Devo pagare io la visita per l'assunzione? | Un dipendente non si presenta alla visita del medico competente | Posso chiedere io una visita al medico del lavoro? | Ho mal di schiena e voglio la visita aziendale | Il datore non ci manda mai a visita | Mi sospendono perché ho saltato la visita di idoneità | La visita medica è fuori orario, me la pagano? | Posso rifiutare gli esami del sangue dell'azienda?
+
+@ ar_guidare_muletto | sicurezza sul lavoro | usare muletto, gru o macchinari senza abilitazione
++ Le macchine che richiedono capacità particolari le usa solo chi ha avuto una formazione adatta. {dlgs81_2008:71 l'uso dell'attrezzatura di lavoro sia riservato ai lavoratori allo scopo incaricati che abbiano ricevuto una informazione, formazione ed addestramento adeguati}
++ Per alcune, come muletti, gru e piattaforme, serve una abilitazione precisa. {dlgs81_2008:73 le attrezzature di lavoro per le quali è richiesta una specifica abilitazione degli operatori}
+> Se ti chiedono di guidare senza corso, rifiuta per iscritto. L'abilitazione va rinnovata: di regola ogni cinque anni.
+? macchina; attestati; ordine ricevuto
+~ Mi fanno guidare il muletto senza patentino | Ho investito un collega con il carrello elevatore | Il patentino della gru è scaduto | Serve un corso per la piattaforma aerea? | Il magazziniere nuovo usa il transpallet elettrico senza corso | Chi paga il corso per il muletto? | Il trattore si può guidare senza abilitazione? | Il titolare di una ditta deve avere il patentino per la gru? | Mi hanno licenziato perché ho rifiutato di usare il muletto | Ho usato la pressa senza che nessuno mi spiegasse niente
+
+@ ar_noleggiare_attrezzi | sicurezza sul lavoro | noleggiare macchine o attrezzi da lavoro
++ Chi noleggia deve dichiarare che la macchina è in buono stato e sicura. {dlgs81_2008:72 attestarne il buono stato di conservazione, manutenzione ed efficienza a fini di sicurezza}
++ Deve anche farsi dichiarare chi la userà e che ha fatto il corso. {dlgs81_2008:72 una dichiarazione autocertificativa del soggetto che prende a noleggio}
+> Fotografa la macchina alla consegna e al ritorno. Se si rompe per un difetto vecchio risponde chi l'ha data a noleggio.
+? contratto di noleggio; verbale di consegna; danni; foto
+~ Ho noleggiato un escavatore e si è rotto subito | La piattaforma a noleggio aveva i freni guasti | Mi chiedono i danni per un attrezzo noleggiato | Noleggio furgoni con gru, che documenti devo dare? | Un privato può noleggiare un mini escavatore? | Il cliente ha fatto un incidente con il mio muletto a noleggio | Mi hanno dato una macchina senza libretto di istruzioni | La ditta di noleggio trattiene la cauzione per un graffio | Chi risponde se la macchina noleggiata ferisce qualcuno? | Ho prestato la mia betoniera a un amico e si è fatto male
+
+@ ar_delega_sicurezza | sicurezza sul lavoro | delegare a qualcuno la sicurezza dell'azienda
++ Vale solo se è scritta con data certa, accettata per iscritto, data a una persona capace con poteri e soldi per agire. {dlgs81_2008:16 che essa risulti da atto scritto recante data certa} {dlgs81_2008:16 l'autonomia di spesa necessaria allo svolgimento delle funzioni delegate} {dlgs81_2008:16 che la delega sia accettata dal delegato per iscritto}
++ Il datore deve comunque controllare. {dlgs81_2008:16 non esclude l'obbligo di vigilanza in capo al datore di lavoro}
+> Se ti propongono una delega senza potere di spesa, non firmare: rischi tu senza poter fare niente. La valutazione dei rischi non si può delegare.
+? testo della delega; budget; firma e data
+~ Il titolare vuole che firmi una delega per la sicurezza | Sono direttore di stabilimento e rispondo degli infortuni | La delega sulla sicurezza mi salva dal processo? | Mi hanno dato la delega ma non posso spendere niente | L'amministratore ha delegato tutto al capo reparto | La delega non ha data certa | Posso rinunciare alla delega per la sicurezza? | Che cosa deve esserci scritto in una delega di funzioni? | Il delegato può passare la delega a un altro? | Dopo l'infortunio dicono che il responsabile ero io
+
+@ ar_controllo_asl_prescrizioni | sicurezza sul lavoro | ordine dell'ASL o dell'Ispettorato di mettersi in regola
++ Chi sistema tutto nei tempi dati può chiudere il reato pagando una somma ridotta. {dlgs81_2008:301 si applicano le disposizioni in materia di prescrizione ed}
++ Per le sanzioni amministrative si paga il minimo se si rimedia entro il termine del verbale. {dlgs81_2008:301bis è ammesso al pagamento di una somma pari alla misura minima prevista dalla legge}
+> Fai i lavori subito e avvisa per iscritto l'ispettore. Se il tempo non basta chiedi una proroga prima della scadenza. Se non paghi parte il processo penale.
+? verbale e termine; lavori fatti; fatture
+~ L'ASL mi ha dato trenta giorni per sistemare l'officina | Ho ricevuto un verbale di prescrizione dallo SPRESAL | Se mi metto in regola evito il processo? | Non riesco a finire i lavori entro la data del verbale | Ho pagato la somma ridotta, il reato è chiuso? | L'ispettore è tornato e non avevo finito | Che cosa succede se ignoro la prescrizione dell'ASL? | Mi contestano cinque violazioni sulla sicurezza | Quanto si paga per chiudere una contravvenzione sulla sicurezza? | Posso contestare il verbale dell'ASL sulla sicurezza?
+
+@ ar_processo_infortunio_famiglia | sicurezza sul lavoro | famiglia e sindacato nel processo per un infortunio
++ Il pubblico ministero avvisa subito l'INAIL, che può chiedere al colpevole i soldi pagati. {dlgs81_2008:61 il pubblico ministero ne dà immediata notizia all'INAIL}
++ Anche i sindacati e le associazioni dei familiari possono partecipare al processo. {dlgs81_2008:61 le associazioni dei familiari delle vittime di infortuni sul lavoro hanno facoltà di esercitare i diritti e le facoltà della persona offesa}
+> La famiglia può chiedere i danni come parte civile. Nominate presto un avvocato e un perito: le prove in cantiere spariscono in fretta.
+? denuncia e numero del procedimento; verbali dell'ASL; rapporto di parentela
+~ Il processo per l'infortunio di mio figlio non parte | Il sindacato può costituirsi parte civile per l'incidente in fabbrica? | Chi paga la famiglia di un operaio morto? | Il datore vuole patteggiare per la morte di mio padre | Vogliamo sapere come è morto nostro fratello al lavoro | Hanno sequestrato il macchinario dopo l'incidente mortale | L'INAIL ha fatto causa all'azienda dopo il mio infortunio | Esiste un'associazione per le vittime del lavoro? | L'azienda ci offre dei soldi per non fare causa dopo la morte

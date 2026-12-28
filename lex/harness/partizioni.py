@@ -9,6 +9,8 @@ from __future__ import annotations
 import re
 from functools import lru_cache
 
+from lex.voce_giuridica.suffissi import ARTICOLO_DETTO, attaccato
+
 from .norme import piano
 
 # Nome detto dall'avvocato → atto dell'albero. Dal più lungo: «codice di procedura civile» contiene «civile».
@@ -34,7 +36,7 @@ _NUMERO = r"[ivxl]+|\d{1,2}[ao]?|[a-z]+(?:esim[oa]|prim[oa]|second[oa]|terz[oa]|
 _DOPO = re.compile(rf"\b(parte|libro|titolo|capo|sezione)\s+(?:[oe]\s+|numero\s+)?({_NUMERO})(?:\s+({_LATINI}))?\b")
 _PRIMA = re.compile(rf"\b({_NUMERO})\s+(parte|libro|titolo|capo|sezione)\b")
 _CHIEDE = re.compile(r"\b(?:che\s+cosa|cosa|che|di\s+che|quali|qual|come|parlami|spiegami|dimmi|elencami|mi\s+(?:dici|spieghi|elenchi|parli)|contenuto|rubrica|dove|quale)\b")
-_ARTICOLO = re.compile(rf"\b(?:articolo|art)\s+(\d+(?:\s+(?:{_LATINI}|septies|octies|novies|decies)(?:\s+\d+)?)?)\b")
+_ARTICOLO = re.compile(rf"\b(?:articolo|art)\s+({ARTICOLO_DETTO})\b")
 _DOVE = re.compile(r"\b(?:in\s+(?:che|quale)\s+(?:parte|libro|titolo|capo|sezione)|dove\s+(?:si\s+trova|e\s+(?:collocato|messo)|sta))\b")
 _MOSTRATE = 8
 
@@ -173,7 +175,7 @@ def _posizione(numero: str, resto: str, nome_atto: str, partizioni: tuple[dict, 
     """«In quale libro si trova l'articolo 2043 del codice civile?»."""
     if not _DOVE.search(resto):
         return None
-    cercato = re.sub(r"^(\d+[a-z]*)\s+(\d+)$", r"\1.\2", re.sub(r"^(\d+)\s+([a-z]+)", r"\1\2", numero))
+    cercato = attaccato(numero)
     trovata = next((p for p in partizioni if cercato in p["articoli"]), None)
     if not trovata:
         return None

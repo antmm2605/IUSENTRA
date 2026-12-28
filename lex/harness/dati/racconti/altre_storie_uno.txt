@@ -179,7 +179,7 @@ vc_riscaldamento: Voglio staccarmi dal riscaldamento centrale | Ho i termosifoni
 vc_convocazione: Non mi hanno avvisato della riunione di condominio | L'avviso dell'assemblea mi è arrivato il giorno dopo
 vd_possesso: Uso una cosa da anni ma non è mia, che diritti ho? | Che differenza c'è fra avere e possedere?
 vd_comunione: Io e mio cugino abbiamo un magazzino a metà e lui lo usa solo per sé | Voglio uscire dalla comproprietà
-vd_confini: Il vicino ha spostato la recinzione di un metro | Non si capisce dove finisce il mio terreno | Ha costruito il muro sulla mia parte
+vd_confini: Non si capisce dove finisce il mio terreno | Ha costruito il muro sulla mia parte
 vd_albero_caduto: Un ramo è caduto sulla mia macchina parcheggiata | Il vento ha buttato giù l'albero del vicino sul mio tetto | Mi è cascata una tegola in testa
 vf_fondo_patrimoniale: Vorrei proteggere la casa per la famiglia dai creditori | La casa in fondo patrimoniale la possono pignorare?
 vf_unione_civile: Io e la mia compagna vogliamo unirci in Comune | Siamo due uomini e vogliamo gli stessi diritti degli sposati | L'unione civile si scioglie come un matrimonio?

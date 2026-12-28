@@ -1,0 +1,124 @@
+# Responsabilità delle società per i reati (d.lgs. 231/2001) e legge sulla droga (d.P.R. 309/1990)
+
+@ ar_societa_indagata | impresa | società accusata per un reato di chi ci lavora
++ La società risponde dei reati commessi nel suo interesse o a suo vantaggio da chi la dirige o ci lavora. {dlgs231_01:5 L'ente è responsabile per i reati commessi nel suo interesse o a suo vantaggio}
++ Non risponde se chi ha sbagliato ha agito solo per sé. {dlgs231_01:5 L'ente non risponde se le persone indicate nel comma 1 hanno agito nell'interesse esclusivo proprio o di terzi}
++ Va avanti anche se il colpevole non è stato trovato. {dlgs231_01:8 l'autore del reato non è stato identificato o non è imputabile}
+> Vale solo per i reati scritti nella legge: per esempio corruzione, infortuni gravi, reati ambientali e fiscali. La società deve avere un avvocato diverso da quello dell'amministratore indagato.
+? reato contestato; chi l'avrebbe commesso; vantaggio per la società
+~ La mia srl è indagata insieme a me | Un dipendente ha corrotto un funzionario e accusano l'azienda | Dopo l'infortunio in fabbrica è sotto processo anche la società | Può una ditta essere processata come una persona? | L'azienda è accusata per un reato ambientale | Il direttore ha falsificato le fatture e indagano la società | La società paga anche se il direttore è stato prosciolto? | Hanno notificato alla cooperativa un'accusa penale | Una piccola srl risponde con la 231? | Il commerciale ha fatto tutto di testa sua, l'azienda che c'entra?
+
+@ ar_modello_evita_condanna | impresa | regole interne che salvano la società dalla condanna
++ Se il reato è di un dirigente, la società deve provare che aveva regole adatte e un controllore interno indipendente. {dlgs231_01:6 modelli di organizzazione e di gestione idonei a prevenire reati della specie di quello verificatosi} {dlgs231_01:6 un organismo dell'ente dotato di autonomi poteri di iniziativa e di controllo}
++ Se il reato è di un dipendente, le regole applicate davvero escludono la colpa della società. {dlgs231_01:7 è esclusa l'inosservanza degli obblighi di direzione o vigilanza}
+> Un modello copiato e lasciato nel cassetto non serve. Tieni prova di corsi, controlli e verbali dell'organismo di vigilanza.
+? data del modello; verbali dei controlli; chi ha commesso il fatto
+~ Abbiamo il modello 231, siamo salvi? | Il modello organizzativo è stato fatto dopo l'incidente | L'organismo di vigilanza non si riuniva mai | A che serve un organismo di vigilanza? | Il giudice dice che il nostro modello era solo di carta | Una ditta con dieci operai deve fare il modello? | Il consulente ci ha dato un modello copiato | Chi può fare parte dell'organismo di vigilanza? | Il direttore ha aggirato le regole interne di nascosto | Il cliente ci chiede il modello organizzativo per lavorare con lui
+
+@ ar_attivita_societa_fermata | impresa | attività della società fermata dal giudice penale
++ Il giudice può vietare l'attività già durante le indagini, se ci sono gravi indizi e il rischio che si ripeta. {dlgs231_01:45 gravi indizi per ritenere la sussistenza della responsabilità dell'ente} {dlgs231_01:45 concreto il pericolo che vengano commessi illeciti della stessa indole}
++ Al posto del blocco può nominare un commissario se il fermo danneggia tutti o i lavoratori. {dlgs231_01:15 la prosecuzione dell'attività dell'ente da parte di un commissario}
++ La società può chiedere di sospendere il divieto mentre ripara. {dlgs231_01:49 Le misure cautelari possono essere sospese se l'ente chiede di poter realizzare gli adempimenti}
+> Chi continua a lavorare nonostante il divieto commette un reato.
+? provvedimento; attività vietata; dipendenti
+~ Il giudice ci ha vietato di lavorare con gli enti pubblici | Hanno sospeso l'attività della società per un'indagine | Ci hanno mandato un commissario in azienda | Come faccio a togliere l'interdizione alla mia ditta? | La società non può più fare pubblicità per ordine del tribunale | Abbiamo continuato a lavorare con il divieto del giudice | Cento operai restano a casa per colpa di un reato del capo | Ci hanno revocato l'autorizzazione per un reato del direttore | Quanto può durare il blocco dell'azienda? | La misura contro la società si può impugnare?
+
+@ ar_societa_ripara_danno | impresa | riparare il danno per evitare il blocco dell'attività
++ Niente blocco se prima del processo la società risarcisce, corregge le regole interne e consegna il guadagno illecito. {dlgs231_01:17 l'ente ha risarcito integralmente il danno e ha eliminato le conseguenze dannose o pericolose del reato} {dlgs231_01:17 l'ente ha eliminato le carenze organizzative} {dlgs231_01:17 ha messo a disposizione il profitto conseguito}
++ Anche la multa scende, da un terzo alla metà. {dlgs231_01:12 La sanzione è ridotta da un terzo alla metà}
++ Se serve tempo il giudice può sospendere il processo. {dlgs231_01:65 il giudice può disporre la sospensione del processo}
+> Il momento limite è l'apertura del dibattimento di primo grado. Se per la multa hai già fatto tutte e due le cose, danno riparato e regole nuove, lo sconto è più alto.
+? danno da risarcire; modello aggiornato; data dell'udienza
+~ Se risarciamo subito l'operaio la società evita il blocco? | Vogliamo rimediare prima del processo alla società | Come si abbassa la multa della 231? | Abbiamo bonificato il terreno, conta nel processo? | Entro quando la ditta deve riparare il danno? | Il giudice ci chiede una cauzione per darci tempo | Abbiamo licenziato il responsabile, basta? | Restituiamo il guadagno dell'appalto truccato | L'assicurazione ha pagato il danno, vale per la società? | Adottare il modello adesso serve ancora?
+
+@ ar_multa_societa_reato | impresa | multa e confisca alla società per un reato
++ La multa si calcola a quote, da cento a mille. {dlgs231_01:10 in un numero non inferiore a cento né superiore a mille}
++ Viene tolto anche il guadagno del reato. {dlgs231_01:19 la confisca del prezzo o del profitto del reato}
++ La multa la paga solo la società, non i soci con i loro beni. {dlgs231_01:27 risponde soltanto l'ente con il suo patrimonio o con il fondo comune}
+> Ogni quota ha un valore deciso sui conti della società. Dopo cinque anni dal reato senza contestazione la sanzione si prescrive.
+? sentenza o contestazione; bilancio; data del reato
+~ Quanto paga la società se viene condannata con la 231? | Ci hanno confiscato i soldi dell'appalto | I soci pagano la multa penale della srl? | La società è fallita dopo la condanna | La sanzione alla ditta è troppo alta per i nostri conti | Dopo quanti anni si prescrive l'illecito della società? | Hanno bloccato i conti aziendali per la confisca | Una quota quanti euro vale? | La multa alla società si può patteggiare? | Il reato ci ha fatto guadagnare pochissimo
+
+@ ar_difesa_societa_processo | impresa | difendere la società nel processo penale
++ La società partecipa con il suo rappresentante, ma non se è lui l'imputato. {dlgs231_01:39 salvo che questi sia imputato del reato da cui dipende l'illecito amministrativo}
++ Deve depositare una dichiarazione con il nome dell'avvocato e la procura. {dlgs231_01:39 si costituisce depositando nella cancelleria dell'autorità giudiziaria procedente una dichiarazione}
++ Senza avvocato di fiducia ne ha uno d'ufficio. {dlgs231_01:40 è assistito da un difensore di ufficio}
+> Se l'amministratore è indagato, nominate subito un altro rappresentante per il processo: una nomina fatta da lui rischia di non valere.
+? chi è il legale rappresentante; atto ricevuto; data dell'udienza
+~ L'amministratore è imputato, chi rappresenta la società in tribunale? | La società può avere il mio stesso avvocato? | Ci è arrivato un atto penale intestato alla srl | L'associazione deve costituirsi nel processo penale? | Non abbiamo nominato nessuno per la società | Il socio unico è anche l'indagato | La società può fare appello da sola? | Hanno notificato l'accusa alla società tramite l'amministratore indagato | Il giudice non accetta la nomina firmata dall'imputato | La srl può essere testimone contro l'ex direttore?
+
+@ ar_compro_azienda_con_processo | impresa | comprare un'azienda che ha un processo per reati
++ Chi compra l'azienda risponde della multa insieme al venditore, fino al valore dell'azienda. {dlgs231_01:33 il cessionario è solidalmente obbligato} {dlgs231_01:33 nei limiti del valore dell'azienda}
++ Vale solo per le multe scritte nei libri contabili o che conosceva. {dlgs231_01:33 limitata alle sanzioni pecuniarie che risultano dai libri contabili obbligatori}
+> Prima di firmare chiedi il certificato dei carichi e delle sanzioni della società e una garanzia scritta del venditore.
+? data dell'acquisto; processo in corso; garanzie nel contratto
+~ Ho comprato un ristorante e la vecchia società era sotto processo | Dopo l'acquisto dell'azienda mi chiedono la multa del reato | Il venditore non mi ha detto del processo alla società | Come controllo se una ditta ha condanne prima di comprarla? | Rilevo un ramo d'azienda di una srl indagata | La multa 231 passa a chi compra? | Voglio garanzie contro i vecchi reati dell'azienda | Sto comprando un capannone con l'attività dentro e c'è un'inchiesta | Abbiamo affittato l'azienda e poi è arrivata la condanna | Fusione con una società sotto processo penale
+
+@ ar_programma_cura_pena | penale | cura per la droga o l'alcol al posto del carcere
++ Chi è dipendente da droga o alcol può chiedere la prova ai servizi sociali con un programma di cura, se la pena non supera sei anni. {dpr309:94 può chiedere in ogni momento di essere affidato in prova al servizio sociale} {dpr309:94 non superiore a sei anni}
++ Serve un certificato del servizio pubblico o di una struttura autorizzata. {dpr309:94 attestante lo stato di tossicodipendenza o di alcooldipendenza}
+> Per i reati più gravi il limite è quattro anni. La domanda è respinta subito se manca il certificato: chiedilo al SerD prima di tutto.
+? pena da scontare; certificato del SerD; programma già iniziato
+~ Mio figlio è tossicodipendente e deve scontare tre anni | Si può andare in comunità invece che in prigione? | Mio marito alcolista è stato condannato, può curarsi? | Il SerD mi segue da un anno, mi serve per la pena? | Mi hanno negato l'affidamento terapeutico | Ho interrotto la comunità, torno in carcere? | Quale certificato serve per curarsi al posto della pena? | È già in carcere, può chiedere la comunità adesso? | La comunità è piena e il giudice non aspetta | Cocaina e furti, la cura cancella la condanna?
+
+@ ar_domiciliari_in_comunita | penale | arresti domiciliari in comunità per chi si sta curando
++ Se chi è arrestato ha già un programma di cura, il giudice dà i domiciliari invece del carcere, salvo casi eccezionali. {dpr309:89 dispone gli arresti domiciliari quando imputata è una persona tossicodipendente o alcooldipendente che abbia in corso un programma terapeutico di recupero}
++ Conta se fermare la cura farebbe male alla persona. {dpr309:89 l'interruzione del programma può pregiudicare il recupero dell'imputato}
+> Porta la lettera del SerD o della comunità già all'udienza di convalida. Chi scappa dalla comunità rischia di tornare in carcere.
+? programma in corso; struttura; reato
+~ Lo hanno arrestato ma stava facendo la comunità | Il giudice può mandarlo in comunità prima del processo? | Mia figlia è in cella e prendeva il metadone | È scappato dalla comunità dove era ai domiciliari | La comunità lo accetta ma il carcere non lo lascia | Era in cura al SerD quando lo hanno preso | Rapina e tossicodipendenza, può avere i domiciliari in struttura? | Chi avvisa il giudice che segue una terapia? | Serve il posto già pronto in comunità? | L'arrestato è alcolista in cura
+
+@ ar_detenzione_comunita_otto_anni | penale | pena fino a otto anni scontata in comunità
++ Chi è dipendente e non può avere l'affidamento può chiedere di scontare in comunità una pena fino a otto anni. {dpr309:94ter non superiore a otto anni} {dpr309:94ter l'interessato può chiedere in ogni momento di essere ammesso alla detenzione domiciliare}
++ Si può chiedere già nel processo, con un accordo sulla pena. {dpr309:94quater può chiedere l'applicazione}
+> È una regola nuova. Bisogna spiegare il legame fra la dipendenza e il reato e allegare il programma. Per i reati più gravi il limite è quattro anni.
+? pena; programma residenziale; legame fra dipendenza e reato
+~ Mio fratello ha sette anni da scontare ed è tossicodipendente | C'è una nuova legge per scontare la pena in comunità? | Troppi anni per l'affidamento, esiste un'altra strada? | Può patteggiare e andare direttamente in struttura? | La detenzione in comunità per chi si droga | Quali comunità possono accogliere un condannato? | Il programma deve essere residenziale? | Ha rubato per comprarsi la droga, può curarsi? | L'udienza è fra un mese e vogliamo chiedere la comunità | Gli hanno dato sei anni e mezzo per spaccio
+
+@ ar_pena_sospesa_dopo_cura | penale | pena sospesa a chi ha finito la cura
++ Chi ha finito bene il programma di cura può avere la pena sospesa per cinque anni. {dpr309:90 può sospendere l'esecuzione della pena detentiva per cinque anni} {dpr309:90 si è sottoposta con esito positivo ad un programma terapeutico}
++ Se in cinque anni non commette reati gravi, la pena si cancella. {dpr309:93 le pene ed ogni altro effetto penale si estinguono}
+> Si può avere una volta sola e il reato doveva essere legato alla dipendenza.
+? relazione finale del SerD; pena; nuovi reati
+~ Ho finito la comunità e devo ancora scontare due anni | Sono pulito da tre anni, devo andare in carcere? | La condanna è vecchia e io sono guarito dalla droga | Il SerD ha chiuso il mio programma con esito positivo | Posso cancellare la pena perché mi sono curato? | Ho avuto la pena sospesa per tossicodipendenza e poi una multa | La multa penale si sospende insieme al carcere? | Il risarcimento alla vittima resta anche se la pena è sospesa? | Mio figlio ha finito la cura prima della sentenza definitiva
+
+@ ar_curarsi_droga_anonimo | famiglia | curarsi dalla droga senza farlo sapere
++ Chiunque può chiedere aiuto al servizio pubblico per le dipendenze. {dpr309:120 può chiedere al servizio pubblico per le dipendenze}
++ Può restare anonimo. {dpr309:120 possono beneficiare dell'anonimato nei rapporti con i servizi}
++ Chi lavora lì non può essere obbligato a testimoniare. {dpr309:120 non possono essere obbligati a deporre su quanto hanno conosciuto per ragione della propria professione}
+> Per un minore la domanda la possono fare anche i genitori. Un maggiorenne non può essere curato contro la sua volontà.
+? età; sostanza; consenso alla cura
+~ Voglio smettere con la cocaina ma non devono saperlo al lavoro | Il SerD avvisa la polizia? | Mia figlia di sedici anni si droga, posso portarla io a curarsi? | Mio marito non vuole curarsi dalla droga, posso obbligarlo? | La terapia del SerD resta scritta da qualche parte? | L'operatore può raccontare al giudice quello che gli ho detto? | Se vado al SerD perdo la patente? | Dove si va per uscire dalla droga gratis? | Mio figlio maggiorenne rifiuta la comunità | Il medico può dire ai miei genitori che faccio uso di sostanze?
+
+@ ar_posto_lavoro_durante_cura | lavoro | posto di lavoro conservato durante la cura della dipendenza
++ Chi è assunto a tempo indeterminato e si cura dalla droga conserva il posto fino a tre anni. {dpr309:124 hanno diritto alla conservazione del posto di lavoro} {dpr309:124 per un periodo non superiore a tre anni}
++ Anche un familiare può chiedere un'aspettativa senza stipendio per aiutarlo. {dpr309:124 possono a loro volta essere posti, a domanda, in aspettativa senza assegni}
+> Chiedi l'aspettativa per iscritto prima di entrare in comunità, con la lettera del SerD. Durante questo periodo di solito non si è pagati.
+? contratto; lettera del SerD; durata del programma
+~ Devo entrare in comunità, perdo il lavoro? | L'azienda mi ha licenziato mentre ero in comunità | Quanto tempo posso stare via per curarmi dalla droga? | Mi pagano lo stipendio durante la disintossicazione? | Vorrei un'aspettativa per seguire mio figlio tossicodipendente | Ho un contratto a termine e devo curarmi dalla cocaina | Il capo vuole sapere perché mi assento | Rientro dalla comunità e hanno preso un altro al posto mio | Posso chiedere al datore tre anni per curarmi? | Il SerD mi vuole tre pomeriggi a settimana, come faccio con il lavoro?
+
+@ ar_test_droga_lavoro | lavoro | test antidroga per chi guida o fa lavori rischiosi
++ Chi fa lavori rischiosi per gli altri può essere controllato prima dell'assunzione e poi ogni tanto, a spese del datore. {dpr309:125 ad accertamento di assenza di tossicodipendenza prima dell'assunzione in servizio}
++ Se il test conferma la dipendenza, il datore deve togliere la persona da quel lavoro. {dpr309:125 il datore di lavoro è tenuto a far cessare il lavoratore dall'espletamento della mansione}
+> Vale solo per i lavori scritti negli elenchi ufficiali, come autisti e gruisti. Puoi chiedere la controanalisi. Un solo test positivo non basta per dire che c'è dipendenza.
+? mansione; esito del test; controanalisi
+~ Faccio l'autista e mi hanno trovato positivo al test | Il datore può farmi il test antidroga a sorpresa? | Sono carrellista e ho fumato una canna nel weekend | Mi hanno tolto dalla gru dopo le analisi | Posso rifiutare il test antidroga al lavoro? | Lavoro in ufficio e vogliono le urine | Il test è sbagliato, prendo un farmaco | Mi licenziano perché positivo alla cannabis | Quanto tempo ho per chiedere le controanalisi? | Dopo il test positivo possono pagarmi di meno?
+
+@ ar_soccorrere_chi_sta_male_droga | penale | chiamare aiuto per chi sta male dopo la droga
++ Chi ha dato la droga ma soccorre e avvisa subito ha la pena ridotta dalla metà a due terzi. {dpr309:81 sono ridotte dalla metà a due terzi se il colpevole ha prestato assistenza alla persona offesa ed ha tempestivamente informato l'autorità sanitaria o di polizia}
+> Chiama subito il 112 o il 118 e di' che cosa ha preso: può salvare la vita. Chi scappa e lascia la persona rischia molto di più.
+? chi ha dato la sostanza; ora della chiamata; condizioni della persona
+~ Un amico si è sentito male dopo la pasticca che gli ho dato | È morto per overdose a casa mia | Se chiamo l'ambulanza mi arrestano per la droga? | Eravamo in quattro e uno è svenuto dopo aver tirato | L'ho lasciato in ospedale e sono scappato | La mia ragazza è in coma per una dose che ho comprato io | Rischio l'omicidio se gli ho passato l'eroina? | Alla festa una ragazza è collassata | Ho chiamato i soccorsi troppo tardi | Mio figlio è morto di overdose, chi ha venduto la droga paga?
+
+@ ar_locale_dove_si_droga | penale | locale o casa dove altri usano droga
++ Chi mette a disposizione un locale pubblico o un circolo per usare droga rischia il carcere. {dpr309:79 adibisce o consente che sia adibito un locale pubblico o un circolo privato di qualsiasi specie a luogo di convegno}
+> Vale anche per chi lascia usare sempre una casa privata a questo scopo. Se gestisci un locale, avvisa la polizia e conserva la prova delle chiamate: il questore può chiudere il locale.
+? tipo di locale; che cosa sapevi; segnalazioni fatte
+~ Nel mio bar girano dosi e rischio la chiusura | Mi accusano perché nel circolo si fumava | Un cliente si drogava nel bagno del mio locale | Gli amici usano casa mia per farsi | La polizia dice che sapevo dello spaccio nella discoteca | Sono il gestore di un pub e trovo siringhe | L'inquilino ha trasformato l'appartamento in un posto per drogarsi | Mi hanno sospeso la licenza per la droga dei clienti | Ho affittato la sala e hanno fatto un rave | Il presidente del circolo risponde se i soci si drogano?
+
+@ ar_farmaco_forte_ricetta | sanità | ricetta per farmaci forti contro il dolore
++ La ricetta per questi farmaci copre una cura di trenta giorni al massimo. {dpr309:43 per una cura di durata non superiore a trenta giorni}
++ In farmacia chiedono e annotano un documento di chi ritira. {dpr309:45 annota sulla ricetta il nome, il cognome e gli estremi di un documento di riconoscimento dell'acquirente}
+> Può ritirarli anche un parente con il documento. Tieni con te la ricetta o una copia quando viaggi o se ti fermano.
+? farmaco; ricetta; chi ritira
+~ La farmacia non mi dà la morfina per mia madre | Chi può ritirare gli oppiacei al posto del malato? | Mi hanno fermato con le fiale di mio padre malato di tumore | La ricetta dell'ossicodone vale quanto? | Posso portare la morfina in aereo? | Il medico non vuole prescrivere la cannabis terapeutica | Ho ancora in casa i cerotti di mio nonno morto | Il farmacista vuole la carta d'identità per un antidolorifico | Il pronto soccorso mi ha dato metadone, guido lo stesso? | Mi serve il farmaco per più di un mese

@@ -131,7 +131,8 @@ def _nota(question: str, state: dict, opened: str, oggi: date) -> dict | None:
         chiave, domanda, resto, detta = _fascicolo(resto, state, opened)
     if domanda:
         return _esito(chiarimento=domanda, stato={"operazione": question[:240]})
-    testo = re.sub(r"^\s*[:,;]?\s*(?:che dice|dicendo|scrivendo|con scritto|con testo|testo|che|di)?\s*[:,]?\s*", "", resto,
+    # «Prendi nota, comprare…» sentito «prendi nota a comprare…»: la «a» davanti all'infinito non è del testo.
+    testo = re.sub(r"^\s*[:,;]?\s*(?:che dice|dicendo|scrivendo|con scritto|con testo|testo|che|di|a(?=\s\w{1,40}[aei]re\b))?\s*[:,]?\s*", "", resto,
                    count=1, flags=re.IGNORECASE)
     testo = _pulito(testo, 480)
     if len(testo) < 3:

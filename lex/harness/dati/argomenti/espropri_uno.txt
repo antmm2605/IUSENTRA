@@ -1,0 +1,112 @@
+# Espropri per pubblica utilità: d.P.R. 327/2001
+
+@ ar_vincolo_esproprio_scaduto | immobili | terreno bloccato da un vincolo per un'opera pubblica
++ Il vincolo dura cinque anni. Se l'opera non viene dichiarata di pubblica utilità in quel tempo, decade. {dpr327:9 Il vincolo preordinato all'esproprio ha la durata di cinque anni} {dpr327:9 Se non è tempestivamente dichiarata la pubblica utilità dell'opera, il vincolo preordinato all'esproprio decade}
++ Se il Comune lo rinnova, ti spetta un'indennità per il danno. {dpr327:39 è dovuta al proprietario una indennità, commisurata all'entità del danno effettivamente prodotto}
+> Quando il vincolo è scaduto chiedi al Comune di dare al terreno una nuova destinazione. Se non risponde si può andare al TAR.
+? data del piano; opera prevista; rinnovi del vincolo
+~ Il mio terreno è vincolato da vent'anni per una strada mai fatta | Il piano regolatore prevede un parco sul mio campo | Dopo quanti anni scade il vincolo per esproprio? | Non posso costruire perché ci vogliono fare una scuola | Il Comune ha rinnovato il vincolo sul mio lotto | Il vincolo è scaduto e l'ufficio tecnico non risponde | Ho comprato un terreno con un vincolo di esproprio | Mi pagano per il vincolo che blocca il terreno? | Il terreno è fermo per una rotonda da dieci anni
+
+@ ar_avviso_progetto_sul_mio_terreno | immobili | avviso che un'opera passerà sul proprio terreno
++ Prima di mettere il vincolo devono avvisarti almeno venti giorni prima. {dpr327:11 va inviato l'avviso dell'avvio del procedimento} {dpr327:11 almeno venti giorni prima della delibera del consiglio comunale}
++ Se i proprietari sono più di cinquanta l'avviso può uscire solo in Comune e sui giornali. {dpr327:11 superiore a 50, la comunicazione è effettuata mediante pubblico avviso}
+> Rispondi per iscritto entro trenta giorni: proponi un percorso diverso o meno danno. L'ente deve valutare le tue osservazioni. Senza avviso l'atto si può impugnare al TAR.
+? avviso e data; opera; proposta alternativa
+~ Mi hanno scritto che una tangenziale passerà sul mio terreno | Ho letto sul giornale che espropriano la mia zona | Nessuno mi ha avvisato e il progetto è approvato | Posso chiedere di spostare la strada più in là? | Il Comune mi manda l'avvio del procedimento di esproprio | Come faccio osservazioni contro l'opera pubblica? | La pista ciclabile taglia il mio cortile | Posso vedere il progetto dell'opera sul mio terreno? | La ferrovia passerà accanto a casa mia e ne prende un pezzo
+
+@ ar_accettare_indennita_esproprio | immobili | accettare o rifiutare la somma offerta per l'esproprio
++ Hai trenta giorni per dire se accetti. Se accetti non puoi più cambiare idea. {dpr327:20 Nei trenta giorni successivi alla notificazione, il proprietario può comunicare all'autorità espropriante che condivide} {dpr327:20 La relativa dichiarazione è irrevocabile}
++ Chi accetta riceve subito un acconto dell'80 per cento. {dpr327:20 ha diritto a ricevere un acconto dell'80 per cento dell'indennità}
++ Con l'accordo di cessione si può avere di più: per un terreno edificabile il dieci per cento in più. {dpr327:45 con l'aumento del dieci per cento}
+> Prima di rispondere fai stimare il terreno da un tecnico tuo. Se non rispondi la somma viene depositata e puoi ancora contestarla.
+? somma offerta; data della notifica; tipo di terreno
+~ Mi offrono poco per il terreno della nuova strada | Conviene firmare la cessione volontaria? | Se accetto l'esproprio quando mi pagano? | Ho trenta giorni per rispondere all'offerta del Comune | Ho accettato la somma e mi sono pentito | Non ho risposto alla lettera dell'esproprio | Che cosa succede se rifiuto l'indennità? | Mia sorella accetta e io no, il terreno è di tutti e due | L'acconto dell'ottanta per cento non è arrivato | Mi propongono di vendere il campo al Comune invece dell'esproprio
+
+@ ar_contestare_stima_esproprio | immobili | contestare quanto pagano per l'esproprio
++ Puoi chiedere una stima fatta da tre tecnici, uno scelto da te. {dpr327:21 designare un tecnico di propria fiducia}
++ Oppure vai davanti alla Corte d'appello. {dlgs150:29 è competente la corte di appello nel cui distretto si trova il bene espropriato}
++ Il termine è trenta giorni dalla notifica del decreto o della stima. {dlgs150:29 entro il termine di trenta giorni dalla notifica del decreto di esproprio o dalla notifica della stima peritale}
+> Attenzione alle spese dei tecnici: se la loro stima è più bassa dell'offerta le paghi tu. Intanto puoi incassare la somma depositata.
+? decreto e data; stima; perizia di parte
+~ La stima dell'esproprio è ridicola | A quale giudice vado per avere di più dall'esproprio? | Mi chiedono di nominare un tecnico per la stima | Quanti giorni ho per oppormi alla stima? | La commissione ha valutato il terreno come agricolo ma è edificabile | I tre tecnici hanno detto meno dell'offerta | Posso prendere i soldi e fare causa lo stesso? | Il decreto è arrivato un mese fa, sono ancora in tempo per la stima? | Chi paga i periti dell'esproprio? | Vogliono pagarmi il capannone la metà del valore
+
+@ ar_esproprio_urgente | immobili | terreno occupato subito prima dell'esproprio
++ Se i lavori sono urgenti possono occupare il terreno con un decreto che fissa una somma provvisoria. {dpr327:22bis che dispone anche l'occupazione anticipata dei beni immobili necessari}
++ Devono entrare entro tre mesi dal decreto. {dpr327:22bis entro il termine perentorio di tre mesi dalla data di emanazione del decreto}
++ Fino al pagamento ti spetta un'indennità di occupazione. {dpr327:22bis è dovuta l'indennità di occupazione}
+> Il giorno dell'ingresso sii presente: fai scrivere nel verbale piante, muri, pozzi e recinzioni, e scatta foto. Hai trenta giorni per dire che la somma non va bene.
+? decreto di occupazione; giorno dell'ingresso; che cosa c'è sul terreno
+~ Domani entrano nel mio terreno con le ruspe | Hanno occupato il campo senza avermi pagato | Mi è arrivato un decreto di occupazione d'urgenza | Il Comune dice che i lavori sono urgenti e prende il giardino | Hanno tagliato gli ulivi il giorno dell'occupazione | Sono passati tre mesi dal decreto e non sono venuti | Mi spetta qualcosa per ogni mese che usano il terreno? | Posso impedire l'ingresso agli operai? | Il verbale non parla della mia tettoia | Hanno occupato d'urgenza e l'esproprio non arriva mai
+
+@ ar_esproprio_terreno_agricolo | immobili | quanto pagano un terreno agricolo espropriato
++ Per un terreno non edificabile si guarda al valore agricolo e alle colture. {dpr327:40 in base al criterio del valore agricolo, tenendo conto delle colture effettivamente praticate sul fondo}
++ Il proprietario che lo coltiva di persona ha un'indennità in più. {dpr327:40 Al proprietario coltivatore diretto o imprenditore agricolo a titolo principale spetta un'indennità aggiuntiva}
++ Anche chi lo coltiva in affitto ha un'indennità sua, se lo fa da almeno un anno. {dpr327:42 Spetta una indennità aggiuntiva al fittavolo}
+> La Corte costituzionale ha cancellato i valori medi fissi per l'indennità definitiva: conta il valore vero del terreno. Fai valutare anche usi diversi, come deposito o parcheggio, se permessi.
+? coltura; chi coltiva; prezzi di terreni simili
+~ Mi espropriano la vigna per l'autostrada | Il terreno agricolo quanto me lo pagano? | Sono coltivatore diretto e perdo metà del podere | Coltivo in affitto e il terreno viene espropriato | Mi danno il valore agricolo medio ma il campo vale di più | Ho un frutteto e lo pagano come seminativo | La stalla è compresa nell'indennità? | Il terreno è incolto, quanto vale per l'esproprio? | Sull'uliveto passerà la nuova provinciale | Le piante e il pozzo li pagano a parte?
+
+@ ar_esproprio_di_un_pezzo | immobili | esproprio di una sola parte del terreno o della casa
++ Il prezzo deve contare anche quanto perde di valore la parte che resta. {dpr327:33 tenendo conto della relativa diminuzione di valore}
++ Se l'opera porta un vantaggio speciale a quello che resta, la somma scende, ma non sotto la metà. {dpr327:33 è detratto l'importo corrispondente al medesimo vantaggio} {dpr327:33 non può essere inferiore alla metà}
+> Fai calcolare accessi persi, distanze dalla strada, rumore e terreno rimasto troppo piccolo.
+? parte espropriata; uso della parte rimasta; accesso
+~ Prendono solo una striscia ma il resto non serve più a niente | L'esproprio mi taglia in due il terreno | Mi tolgono il cortile e la casa perde valore | Dopo l'esproprio non ho più l'ingresso | Mi pagano solo i metri presi | Dicono che la nuova strada mi fa guadagnare e tolgono soldi | Il pezzo che resta non è più edificabile | Posso obbligarli a prendere tutto il terreno? | Mi espropriano il parcheggio del ristorante | La casa resta a due metri dalla strada nuova
+
+@ ar_esproprio_casa_abusiva | immobili | esproprio di una casa con lavori abusivi
++ La casa in regola si paga al valore di mercato. {dpr327:38 l'indennità è determinata nella misura pari al valore venale}
++ La parte abusiva non si paga: conta solo il terreno o la parte in regola. {dpr327:38 tenendo conto della sola area di sedime} {dpr327:38 della sola parte della costruzione realizzata legittimamente}
++ Se c'è una domanda di condono aperta, l'ente verifica se si può accettare. {dpr327:38 accerta la sanabilità ai soli fini della corresponsione delle indennità}
+> Recupera subito licenze, condoni e pagamenti: senza carte perdi gran parte della somma.
+? licenza o condono; anno di costruzione; parte abusiva
+~ Mi espropriano la casa ma una stanza è abusiva | Ho chiesto il condono nel 1986 e ora mi espropriano | Il capannone non è in regola, me lo pagano? | La casa è stata costruita senza licenza e la buttano giù per la ferrovia | Quanto pagano una casa espropriata? | La veranda abusiva abbassa l'indennità? | Il condono è fermo e arriva l'esproprio | Abito lì e devo andarmene per l'opera pubblica | La mia casa è del 1950 e non trovo i documenti | L'ente dice che pagherà solo il terreno
+
+@ ar_ente_usa_terreno_senza_pagare | immobili | opera pubblica costruita sul proprio terreno senza esproprio
++ L'ente può prendersi il bene solo con un atto motivato e pagando il valore di mercato. {dpr327:42bis può disporre che esso sia acquisito, non retroattivamente, al suo patrimonio indisponibile} {dpr327:42bis in misura corrispondente al valore venale del bene}
++ Deve aggiungere il dieci per cento per il danno non economico e il cinque per cento all'anno per gli anni passati. {dpr327:42bis nella misura del dieci per cento del valore venale del bene} {dpr327:42bis l'interesse del cinque per cento annuo}
+> Finché non lo fa il terreno resta tuo: puoi chiedere al TAR di restituirlo o di obbligare l'ente a decidere.
+? anno dell'opera; atti ricevuti; uso attuale
+~ La scuola è costruita sul campo di mio nonno senza esproprio | Hanno allargato la via prendendo due metri del mio giardino | L'esproprio è stato annullato ma l'opera c'è | Dopo trent'anni posso chiedere i soldi per il terreno preso? | L'ente dice che ormai è suo per usucapione | Rivoglio il terreno dove hanno messo il depuratore | Il parcheggio pubblico è ancora intestato a me | Pago le tasse su un terreno che usa il Comune | Mai arrivato il decreto di esproprio e c'è la rotonda
+
+@ ar_riavere_terreno_espropriato | immobili | riavere il terreno espropriato e mai usato
++ Se dopo dieci anni l'opera non è fatta né cominciata puoi chiedere indietro il terreno. {dpr327:46 non è stata realizzata o cominciata entro il termine di dieci anni, decorrente dalla data in cui è stato eseguito il decreto di esproprio}
++ Se l'opera è finita puoi chiedere i pezzi avanzati. {dpr327:47 l'espropriato può chiedere la restituzione della parte del bene, già di sua proprietà, che non sia stata utilizzata}
++ Devi pagare un prezzo calcolato come l'indennità. {dpr327:48 sulla base dei criteri applicati per la determinazione dell'indennità di esproprio}
+> Il Comune può comprarli prima di te entro centottanta giorni. Se hanno fatto un'opera diversa da quella prevista, fai vedere gli atti a un avvocato.
+? data dell'esproprio; stato dei lavori; atti dell'opera
+~ Mi hanno espropriato e dopo dodici anni è ancora un campo | L'ospedale non si farà più, rivoglio la terra | È avanzato un pezzo di terreno dopo la strada | Quanto devo pagare per riavere il terreno espropriato? | Al posto della scuola vogliono vendere il mio ex terreno | Mio padre fu espropriato, posso chiederlo io? | Il Comune vuole dare a un altro il pezzo avanzato | Hanno cominciato i lavori e poi si sono fermati | Dopo quanti anni posso chiedere indietro la terra presa dallo Stato? | Il terreno espropriato è diventato una discarica abusiva
+
+@ ar_cantiere_occupa_terreno | immobili | terreno occupato per un cantiere pubblico e poi restituito
++ Possono occupare per un tempo anche un terreno che non verrà espropriato, se serve ai lavori. {dpr327:49 può disporre l'occupazione temporanea di aree non soggette al procedimento espropriativo}
++ Ti spetta ogni anno un dodicesimo di quello che varrebbe l'esproprio, e una quota per ogni mese. {dpr327:50 per ogni anno pari ad un dodicesimo di quanto sarebbe dovuto nel caso di esproprio dell'area}
+> Fai foto prima e dopo. I danni oltre l'occupazione, come drenaggi rotti o alberi tagliati, si chiedono a parte.
+? decreto; mesi di occupazione; stato prima e dopo
+~ Usano il mio campo come deposito per i lavori della strada | L'impresa della ferrovia ha messo i container da me | Quanto mi danno per il terreno occupato due anni? | Mi hanno restituito il terreno pieno di macerie | Il cantiere pubblico passa sul mio viale | Possono occupare il mio terreno anche se non lo espropriano? | I lavori sono finiti ma i mezzi sono ancora qui | Non ho potuto seminare per colpa del cantiere del Comune | Mi hanno avvisato il giorno prima dell'occupazione | L'occupazione temporanea dura da sei anni
+
+@ ar_opera_vicina_svaluta_casa | immobili | casa che perde valore per un'opera pubblica vicina
++ Anche senza esproprio ti spetta un'indennità se l'opera crea una servitù o fa perdere valore per sempre alla proprietà. {dpr327:44 sia gravato da una servitù o subisca una permanente diminuzione di valore}
+> Non basta un fastidio comune a tutta la zona: serve una perdita vera del tuo diritto, come luce, accesso, rumore molto forte. Fai misurare e fotografare prima e dopo.
+? opera; distanza; perizia sul valore
+~ Hanno fatto un viadotto davanti alle mie finestre | La nuova ferrovia fa tremare casa e nessuno mi paga | Il mio negozio non ha più passaggio dopo il sottopasso | La casa vale la metà per colpa della superstrada | L'elettrodotto passa sopra il mio terreno | Hanno chiuso l'incrocio e non si arriva più da me | Il gasdotto attraversa il campo e non posso piantare alberi | Possono risarcirmi se non mi hanno espropriato? | Il depuratore è a cinquanta metri dalla mia casa
+
+@ ar_ipoteca_su_bene_espropriato | immobili | esproprio di un immobile con mutuo o ipoteca
++ Con l'esproprio si cancellano ipoteca e altri diritti: valgono solo sulla somma pagata. {dpr327:25 comporta l'estinzione automatica di tutti gli altri diritti, reali o personali, gravanti sul bene espropriato} {dpr327:25 possono essere fatti valere unicamente sull'indennità}
++ Per incassare serve il consenso della banca, con firma autenticata. {dpr327:26 previa esibizione di una dichiarazione del titolare del diritto di ipoteca, con firma autenticata}
+> Senza accordo i soldi restano depositati finché decide il giudice. Il mutuo non si cancella: se la somma non basta, il resto si deve.
+? banca e debito rimasto; somma dell'esproprio; altri diritti sul bene
+~ Mi espropriano la casa e sto pagando il mutuo | La banca vuole tutta l'indennità dell'esproprio | Ho un'ipoteca vecchia sul terreno espropriato | Sul terreno c'era un usufrutto di mia madre | I soldi dell'esproprio sono bloccati alla Cassa depositi | L'inquilino può chiedere una parte dell'indennità? | Come sblocco l'indennità depositata? | Il terreno pignorato viene espropriato | L'indennità non basta a chiudere il mutuo | Mio fratello si oppone al pagamento dell'esproprio
+
+@ ar_decreto_esproprio_in_ritardo | immobili | decreto di esproprio arrivato tardi o non eseguito
++ Se l'atto non dice un termine, il decreto deve arrivare entro cinque anni dalla dichiarazione di pubblica utilità. {dpr327:13 il decreto di esproprio puo essere emanato entro il termine di cinque anni}
++ Poi devono prendere possesso entro due anni. {dpr327:24 entro il termine perentorio di due anni}
++ L'avviso del giorno deve arrivare almeno sette giorni prima. {dpr327:23 almeno sette giorni prima di essa}
+> I termini possono essere prorogati con un atto motivato prima della scadenza: controlla se c'è. Contro il decreto il ricorso va al TAR entro sessanta giorni.
+? dichiarazione di pubblica utilità e data; decreto; giorno dell'ingresso
+~ Il decreto di esproprio è arrivato dopo sette anni | Hanno il decreto da tre anni ma non sono mai entrati | L'opera è stata dichiarata di pubblica utilità nel 2019 | Il decreto è scaduto e mi vogliono fuori | Non mi hanno detto il giorno in cui venivano | Come si annulla un decreto di esproprio? | Hanno prorogato i termini dell'esproprio senza dirmelo | Quanto tempo ho per fare ricorso contro il decreto di esproprio? | Il decreto è intestato al vecchio proprietario | Posso oppormi il giorno in cui prendono possesso?
+
+@ ar_tasse_su_esproprio | tasse | tasse sui soldi dell'esproprio
++ Per i terreni nelle zone abitate, di espansione o industriali l'ente trattiene il venti per cento quando paga. {dpr327:35 opera la ritenuta nella misura del venti per cento, a titolo di imposta} {dpr327:35 all'interno delle zone omogenee di tipo A, B, C e D}
++ Nella dichiarazione puoi scegliere la tassazione normale. {dpr327:35 il contribuente può optare per la tassazione ordinaria}
+> Gli interessi e l'indennità di occupazione sono tassati a parte. Per un terreno agricolo la trattenuta di regola non si applica: controlla la zona nel piano.
+? zona del terreno; somma ricevuta; ritenuta applicata
+~ Dall'indennità di esproprio hanno tolto il venti per cento | Devo dichiarare i soldi dell'esproprio? | Il terreno agricolo espropriato è tassato? | Posso recuperare la trattenuta sull'esproprio? | Hanno tassato anche gli interessi del ritardo | Conviene la tassazione normale sull'indennità? | Ho ricevuto l'indennità da eredi, chi paga le imposte? | La plusvalenza del terreno espropriato come si calcola? | Il Comune ha trattenuto una tassa che non dovevo

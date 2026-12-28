@@ -1,0 +1,52 @@
+# Situazioni della terza raccolta finite lontano dal loro argomento (28/12/2026).
+ar_vendita_online_tasse: La piattaforma degli affitti ha mandato i miei incassi al Fisco | Mio figlio prende soldi dai video che carica in rete | Ricevo prodotti gratis dai marchi in cambio di post
+ar_acquisto_mai_arrivato: Al corriere ho dato i contanti e nella scatola c'era un sasso
+ar_benefit_tolti: Mi chiedono di restituire la macchina della ditta che usavo anche la domenica
+ar_telecamere_lavoro: Il capo ha montato una videocamera puntata su chi sta alla cassa
+vq_sciopero: Sul cedolino mancano due giornate perché ho aderito allo sciopero | Ci minacciano se incrociamo le braccia
+lav_infortunio: Il datore non mi fa fare le visite del medico aziendale
+vz_indebito_inps: Vogliono indietro l'indennità una tantum che avevo ricevuto durante la pandemia
+ese_limiti_stipendio_pensione: Ogni mese mi levano un pezzo di pensione per un vecchio debito
+ar_barriere_architettoniche: La cabina dell'ascensore è troppo stretta per la sedia a rotelle di mio marito
+ar_privacy_ospedale: Il dottore ha detto a mia moglie della mia malattia senza chiedermelo
+ar_affido_familiare: Vorremmo accogliere un bambino in difficoltà per qualche tempo
+vj_cognome_figlio: Il bambino ha preso solo il cognome del padre e non eravamo d'accordo
+modifica_condizioni: Il padre dei miei figli si è risposato e vuole dare meno soldi
+vf_fine_assegno: La mia ex moglie vive con un altro da due anni e io le verso ancora l'assegno
+ar_mobili_casa: Il marito mi chiede indietro gli orecchini che mi aveva regalato per l'anniversario
+fam_casa_coniugale: Viviamo in una casa di proprietà di mio suocero e ci separiamo
+ar_badante_testamento: Il nonno ha nominato erede la signora che lo assisteva
+vq_impugna_testamento: Papà ha firmato il testamento in ospedale poche ore prima di morire
+suc_legittima: Nel testamento papà ha lasciato un appartamento alla sua amante
+vs_eredita_estero: Il babbo teneva soldi in una banca di Lugano
+ar_usucapione_fermare: Quello accanto coltiva un pezzo del mio terreno da anni e dice che è suo
+vs_passaggio_chiuso: Il confinante ha messo una catena e con il trattore non passo più | Una frana ha coperto la strada privata che porta a casa
+ar_pozzo_confine: Da quando il vicino ha scavato, il mio pozzo è senza acqua
+espr_indennita: Hanno fatto la strada sul mio campo e aspetto ancora i soldi dell'esproprio
+ar_progetto_sbagliato: Il geometra ha calcolato male le distanze e devo demolire
+ar_asta_difetti: L'ex proprietario ha distrutto i sanitari prima di lasciare la casa dell'asta
+ar_inquilino_molesto: I ragazzi a cui ho affittato fanno baldoria tutte le notti
+va_aumento: Il padrone del garage vuole venti euro in più al mese
+ar_socio_firma: L'altro socio ha preso un prestito a nome della srl senza parlarmene
+ar_soci_bloccati: Io e mia sorella abbiamo metà azienda ciascuno e litighiamo su tutto
+imp_crisi: Questo mese in ditta non ci sono i soldi per le buste paga
+vs_ispezione_lavoro: Un controllo ha trovato un ragazzo che lavorava da me per il primo giorno
+ar_crediti_imposta_falsi: Ho usato in compensazione un bonus ricerca e adesso dicono che non mi spettava
+ar_fisco_soci_dopo_cancellazione: La società l'ho chiusa anni fa e le tasse le vogliono da me che ero socio
+ar_banco_mercato: Giravo sulla spiaggia a vendere cocco e mi hanno preso la merce
+ar_festa_senza_permessi: La parrocchia vuole fare una sagra con cucina e musica
+ar_fermo_identificazione: Ero al corteo e mi hanno tenuto in questura fino a sera
+ar_atti_vandalici_scritte: Mio figlio ha spruzzato vernice sulla carrozza di un treno
+vr_immagini_intime: Mia figlia ha mandato una foto senza vestiti e il ragazzo l'ha girata ai compagni
+ar_spiare_telefono: Mia moglie legge i miei messaggi mentre dormo
+ar_microspie: Il mio ex sa sempre dove sono, ho trovato un localizzatore sotto la macchina
+ar_visita_detenuto: I bambini vogliono vedere il papà che è detenuto
+ar_domiciliari_lavoro: Sono ai domiciliari e avrei trovato un posto da magazziniere
+ar_avvocato_non_risponde: Il difensore d'ufficio non è venuto al processo
+proc_contumacia: L'altra parte non si è mai costituita nella causa
+ar_ctu_osservazioni: Il consulente del giudice ha misurato male la casa | La perizia del tribunale è piena di errori
+ban_conto_svuotato: Hanno copiato il lettore delle carte del mio negozio e rubato gli incassi
+vj_quota_ereditata: Il marito di mia sorella mi offre due soldi per la mia parte di eredità
+vi_diritto_autore: Il professore ha firmato con il suo nome la ricerca che ho scritto io
+vw_non_definitiva: È uscita una sentenza non definitiva | La sentenza decide solo chi è colpevole e non quanto paga | Ho dimenticato di fare la riserva | La causa continua anche dopo la sentenza parziale | Sentenza sulla divisione ma non sui conti | Il divorzio è stato deciso ma non il mantenimento | L'altra parte ha impugnato subito la sentenza parziale
+vk_misure_interdittive: Sono un dipendente comunale e il giudice mi ha sospeso | La mia ditta non può più lavorare con il Comune per un'indagine | Medico sospeso per un'inchiesta penale | Il giudice mi ha vietato di fare il commercialista per sei mesi | Durante la sospensione prendo lo stipendio? | Il sindaco è stato sospeso dal giudice | Come mi oppongo alla sospensione dalla professione? | Sono solo indagato e non posso più lavorare | Vigile sospeso dal servizio per un processo | La misura interdittiva quanto può durare?

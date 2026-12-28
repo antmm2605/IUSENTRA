@@ -1,0 +1,155 @@
+# Contanti, assegni e controlli antiriciclaggio: d.lgs. 231/2007; servizi finanziari a distanza: codice del consumo artt. 59-octies e 59-decies
+
+@ ar_domande_su_soldi | banca e finanza | domande della banca, del notaio o del commercialista sui propri soldi
++ Banca, notaio e commercialista devono chiederti chi sei, che lavoro fai e a che cosa serve il conto o l'operazione. {dlgs231_2007:18 l'acquisizione e la valutazione di informazioni sullo scopo e sulla natura del rapporto continuativo o della prestazione professionale}
++ Devi rispondere per iscritto, con notizie vere e aggiornate. {dlgs231_2007:22 I clienti forniscono per iscritto, sotto la propria responsabilità, tutte le informazioni necessarie e aggiornate}
++ Per una singola operazione i controlli scattano da quindicimila euro; se c'è un sospetto, scattano sempre. {dlgs231_2007:17 movimentazione di mezzi di pagamento di importo pari o superiore a 15.000 euro} {dlgs231_2007:17 quando vi è sospetto di riciclaggio}
+> Non è un'accusa: sono controlli di legge. Porta un documento valido e una prova di dove vengono i soldi, per esempio un contratto, una successione o la busta paga. Se non rispondi, il conto o la pratica si possono fermare.
+? che cosa ti hanno chiesto; da dove vengono i soldi; documenti che hai
+~ La banca vuole sapere che lavoro faccio | Il notaio mi chiede da dove vengono i soldi per la casa | Il commercialista mi ha dato un modulo antiriciclaggio da firmare | Sono obbligato a dire in banca quanto guadagno? | Mi hanno mandato il questionario di adeguata verifica | La posta vuole aggiornare i miei dati e la mia professione | Perché lo sportello mi domanda a che cosa mi serve il bonifico? | Il consulente mi chiede la carta d'identità e l'origine del denaro | Non voglio rispondere alle domande della filiale | Ho ereditato una somma e in banca vogliono le prove | Il mio avvocato mi fa compilare un foglio sull'antiriciclaggio
+
+@ ar_dati_falsi_alla_banca | penale | dati falsi dati alla banca o al notaio
++ Chi dà notizie false per i controlli antiriciclaggio rischia da sei mesi a tre anni di carcere e una multa da diecimila a trentamila euro. {dlgs231_2007:55 fornisce dati falsi o informazioni non veritiere, è punito con la reclusione da sei mesi a tre anni e con la multa da 10.000 euro a 30.000 euro}
++ È punito chi mente sapendo di mentire, non chi sbaglia in buona fede. {cp:42 Nessuno può essere punito per un fatto preveduto dalla legge come delitto, se non l'ha commesso con dolo}
+> Se ti accorgi di un errore correggilo subito per iscritto e conserva la copia. Se ti hanno già convocato, non dare spiegazioni prima di avere parlato con un avvocato.
+? che cosa hai dichiarato; a chi; quando; se l'hai corretto
+~ Ho detto in banca che i soldi erano un regalo ma non è vero | Ho scritto una bugia sul questionario della banca | Sul modulo del notaio ho nascosto chi mi ha prestato i soldi | Ho indicato mio cognato come proprietario della ditta, ma sono io | Che cosa rischio se dichiaro il falso sull'origine del denaro? | Mio figlio ha dato alla banca un lavoro inventato | Ho aperto il conto con informazioni sbagliate | Il cliente mi ha dato notizie false per l'antiriciclaggio | Mi sono confuso compilando il modulo e ora ho paura | Ho firmato che i contanti venivano dalla vendita di un'auto che non ho mai avuto
+
+@ ar_titolare_effettivo | società | chi è il titolare effettivo di una società
++ È la persona in carne e ossa che alla fine possiede o comanda la società, non un'altra società socia. {dlgs231_2007:20 coincide con la persona fisica o le persone fisiche cui, in ultima istanza, è attribuibile la proprietà diretta o indiretta}
++ Di regola è chi ha più del venticinque per cento del capitale, anche passando per altre società. {dlgs231_2007:20 la titolarità di una partecipazione superiore al 25 per cento del capitale del cliente}
++ Se così non si trova nessuno, si guarda a chi controlla i voti e, per ultimo, a chi amministra. {dlgs231_2007:20 del controllo della maggioranza dei voti esercitabili in assemblea ordinaria} {dlgs231_2007:20 di poteri di rappresentanza legale, amministrazione o direzione della società}
+> I titolari effettivi possono essere più di uno. Tieni uno schema delle quote aggiornato e una nota che spiega come li hai trovati.
+? tipo di società; quote dei soci; chi amministra
+~ La banca vuole il titolare effettivo della mia srl | Che cosa si intende per titolare effettivo? | Siamo quattro soci al venticinque per cento, chi è il titolare effettivo? | La società è di un'altra società: chi devo indicare? | Il socio di maggioranza è una fiduciaria | Sono amministratore ma non ho quote, devo comparire io? | Nella nostra associazione chi va scritto come titolare effettivo? | Mia moglie ha il trenta per cento, va dichiarata? | Nessun socio supera il dieci per cento | Il notaio mi chiede chi c'è dietro la società
+
+@ ar_registro_titolari | società | comunicare il titolare effettivo al Registro delle imprese
++ Le società di capitali e gli enti con personalità giuridica comunicano online al Registro delle imprese chi è il titolare effettivo. {dlgs231_2007:21 comunicano le informazioni relative ai propri titolari effettivi, per via esclusivamente telematica}
++ Chi non lo fa paga da 103 a 1.032 euro, un terzo se rimedia entro trenta giorni dalla scadenza. {cc:2630 la sanzione amministrativa pecuniaria da 103 euro a 1.032 euro} {cc:2630 nei trenta giorni successivi alla scadenza dei termini prescritti, la sanzione amministrativa pecuniaria è ridotta ad un terzo}
++ Il socio che si rifiuta di dare i dati agli amministratori non può votare. {dlgs231_2007:22 rendono inesercitabile il relativo diritto di voto}
+> Le regole sono state cambiate nel giugno 2026 e in passato l'avvio del registro è stato fermato dai ricorsi: prima di inviare controlla sul sito della Camera di commercio la scadenza in vigore.
+? tipo di società o ente; dati dei soci; lettere ricevute dalla Camera di commercio
+~ Devo iscrivere la srl al registro dei titolari effettivi? | La Camera di commercio mi chiede la comunicazione del titolare effettivo | Che multa c'è se non comunico chi possiede la società? | Un socio non mi dà i documenti per il registro | Ho dimenticato la comunicazione sulla titolarità effettiva | Anche una fondazione deve comunicare il titolare effettivo? | Una snc deve fare la pratica dei titolari effettivi? | Il commercialista vuole essere pagato per il registro dei titolari | È cambiato il socio, devo rifare la comunicazione? | Il fiduciario di un trust deve scriversi nel registro?
+
+@ ar_chi_vede_titolare | società | chi può vedere i dati del titolare effettivo
++ Non tutti: può vederli chi dimostra un interesse legato alla lotta al riciclaggio, come i giornalisti o chi sta trattando un affare con la società. {dlgs231_2007:21quater titolari di un legittimo interesse alla prevenzione e al contrasto del riciclaggio} {dlgs231_2007:21quater persone che documentino l'esistenza di una effettiva contrattazione commerciale o finanziaria in corso}
++ Vedono nome, mese e anno di nascita, Paese di residenza e cittadinanza, non il resto. {dlgs231_2007:21quater il mese e l'anno di nascita del titolare effettivo} {dlgs231_2007:21quater il Paese di residenza e la cittadinanza o le cittadinanze del titolare effettivo}
+> Se dalla diffusione dei tuoi dati può nascere un pericolo serio, per esempio minacce o ricatti, spiegalo per iscritto alla Camera di commercio e chiedi che l'accesso sia escluso.
+? società interessata; chi ha chiesto i dati; motivo
+~ Chiunque può sapere che la società è mia? | Un giornalista ha avuto il mio nome dal registro dei titolari | Voglio sapere chi c'è dietro l'azienda con cui sto trattando | Il mio indirizzo di casa compare nel registro dei titolari effettivi? | Come faccio a scoprire il vero padrone di una società? | Ho paura che si sappia che sono io il proprietario | Posso chiedere alla Camera di commercio chi controlla una srl? | Una associazione contro la corruzione ha chiesto i dati della mia società | Il concorrente può vedere i titolari effettivi della mia ditta? | Mi avvisano se qualcuno guarda i miei dati di titolare effettivo?
+
+@ ar_segnalato_dalla_banca | banca e finanza | segnalazione della banca per un'operazione sospetta
++ Se sospettano che i soldi vengano da un reato, banca e professionisti devono segnalarlo all'ufficio antiriciclaggio, la UIF. {dlgs231_2007:35 inviano senza ritardo alla UIF, una segnalazione di operazione sospetta}
++ Possono bastare molti versamenti o prelievi in contanti che non si accordano con il tuo lavoro. {dlgs231_2007:35 Il ricorso frequente o ingiustificato ad operazioni in contante}
++ Non possono dirti che ti hanno segnalato: è vietato. {dlgs231_2007:39 di dare comunicazione al cliente interessato o a terzi dell'avvenuta segnalazione}
+> La segnalazione non è una denuncia e non è una condanna. Metti in ordine le prove di dove vengono i soldi. Se ricevi un atto della Guardia di finanza o della Procura, parla subito con un avvocato.
+? operazione fatta; importo e provenienza; atti ricevuti
+~ La banca mi ha segnalato all'antiriciclaggio? | Come faccio a sapere se c'è una segnalazione su di me? | Ho prelevato spesso contanti e ora mi guardano male allo sportello | Il direttore non mi vuole dire se mi hanno segnalato | Ho versato i risparmi di casa e temo una segnalazione | Che succede dopo una segnalazione di operazione sospetta? | La Guardia di finanza mi ha chiamato per un bonifico | Quanti contanti posso versare senza essere segnalato? | Mi hanno detto che la UIF controlla i miei movimenti
+
+@ ar_chi_segnala_protetto | professione | chi segnala un cliente sospetto: che tutele ha
++ Il nome di chi segnala deve restare riservato e non va scritto nel fascicolo del pubblico ministero. {dlgs231_2007:38 adottano tutte le misure idonee ad assicurare la riservatezza dell'identità} {dlgs231_2007:38 non possono essere inseriti nel fascicolo del Pubblico Ministero}
++ Chi lo rivela rischia da due a sei anni di carcere. {dlgs231_2007:38 chiunque rivela indebitamente l'identità del segnalante è punito con la reclusione da due a sei anni}
++ Se la segnalazione è in buona fede non si risponde di nulla, anche se poi il reato non c'era. {dlgs231_2007:35 non comportano responsabilità di alcun tipo anche nelle ipotesi in cui colui che le effettua non sia a conoscenza dell'attività criminosa sottostante}
+> Non avvisare mai il cliente: anche dirgli che hai segnalato è vietato e punito. Conserva in modo separato e protetto le carte della segnalazione.
+? ruolo di chi segnala; quando; chi ha saputo il nome
+~ Lavoro in banca e ho segnalato un cliente, saprà che sono stata io? | Il cliente ha scoperto che l'ho segnalato | Se segnalo e mi sbaglio il cliente mi può fare causa? | Sono un commercialista e devo segnalare un cliente | Ho paura di ritorsioni dopo una segnalazione antiriciclaggio | Il mio collega ha detto al cliente della segnalazione | In tribunale verrà fuori il nome di chi ha segnalato? | Faccio l'agente immobiliare e un acquirente mi sembra sospetto | Posso avvertire il cliente che sto per segnalarlo? | Un dipendente dello studio ha raccontato a tutti della segnalazione
+
+@ ar_multa_contanti | sanzioni amministrative | multa per aver pagato o ricevuto troppo in contanti
++ La sanzione arriva fino a cinquantamila euro e parte da mille. {dlgs231_2007:63 si applica la sanzione amministrativa pecuniaria da 3.000 euro a 50.000 euro} {dlgs231_2007:63 il minimo edittale, applicabile ai sensi del comma 1, è fissato a 1.000 euro}
++ Il pagamento e il contratto restano validi. {dlgs231_2007:63 Fatta salva l'efficacia degli atti}
++ Prima che scada il termine per il ricorso si può chiedere lo sconto di un terzo, una volta ogni cinque anni. {dlgs231_2007:68 La riduzione ammessa è pari a un terzo dell'entità della sanzione irrogata} {dlgs231_2007:68 nei cinque anni precedenti, della stessa facoltà}
++ Il ricorso si fa entro trenta giorni al tribunale del luogo dove è avvenuto il pagamento. {dlgs150:6 entro trenta giorni dalla notificazione del provvedimento} {dlgs231_2007:65 per i quali permane la competenza del tribunale del luogo in cui è stata commessa la violazione}
+> Di regola la multa arriva sia a chi paga sia a chi riceve. Dopo la contestazione puoi mandare scritti difensivi alla Ragioneria territoriale prima che decida: spiega importo, motivo e buona fede.
+? verbale o decreto e data in cui è arrivato; importo in contanti; motivo del pagamento
+~ Ho ricevuto una multa dal Ministero dell'economia per i contanti | Ho pagato i mobili seimila euro in banconote e mi vogliono sanzionare | La Ragioneria dello Stato mi ha mandato una contestazione | Quanto si paga se si supera il limite dei contanti? | Il venditore ha accettato troppi contanti, rischiamo tutti e due? | Come faccio ricorso contro il decreto sanzionatorio sui contanti? | Posso avere uno sconto sulla sanzione antiriciclaggio? | Ho prestato ottomila euro in contanti a mio fratello e ci hanno scoperti | La Finanza ha trovato una ricevuta da settemila euro in contanti | Mi contestano tre pagamenti divisi fatti in contanti
+
+@ ar_assegno_senza_clausola | banca e finanza | assegno da mille euro o più senza «non trasferibile»
++ Da mille euro in su l'assegno deve avere il nome di chi incassa e la scritta «non trasferibile». {dlgs231_2007:49 Gli assegni bancari e postali emessi per importi pari o superiori a 1.000 euro devono recare l'indicazione del nome o della ragione sociale del beneficiario e la clausola di non trasferibilità}
++ Per i casi meno gravi sotto i trentamila euro la multa minima è il dieci per cento della somma. {dlgs231_2007:63 l'entità della sanzione minima è pari al 10 per cento dell'importo trasferito in violazione}
++ L'assegno resta valido. {dlgs231_2007:63 Fatta salva l'efficacia degli atti}
+> Succede spesso con i vecchi libretti: controlla se la scritta è stampata, altrimenti aggiungila a mano prima di consegnarlo. Se è arrivata la contestazione, chiedi per iscritto di applicare il minimo ridotto.
+? importo e data dell'assegno; contestazione ricevuta; vecchio o nuovo libretto
+~ Ho dimenticato di scrivere non trasferibile sull'assegno | Mi multano per un assegno di un vecchio libretto | Ho dato un assegno da duemila euro senza la clausola | La banca dice che l'assegno è irregolare perché manca non trasferibile | Tremila euro di multa per un assegno da millecinquecento | Ho incassato un assegno senza la scritta e mi è arrivata una sanzione | Nel cassetto ho assegni di dieci anni fa, posso usarli? | Posso girare un assegno a un'altra persona? | Ho firmato un assegno senza scrivere a chi era | Voglio un libretto di assegni in forma libera
+
+@ ar_assegno_circolare_non_usato | banca e finanza | assegno circolare non usato o scaduto
++ Chi ha chiesto l'assegno circolare può riavere i soldi restituendolo alla banca. {dlgs231_2007:49 può chiedere il ritiro della provvista previa restituzione del titolo all'emittente}
++ Chi lo deve incassare ha tre anni dalla data in cui è stato fatto. {rd1736:84 L'azione contro l'emittente si prescrive nel termine di tre anni dall'emissione}
+> Dopo i tre anni i soldi possono finire al fondo dei rapporti dormienti, ma chi ha chiesto l'assegno può ancora domandarne il rimborso entro i termini del fondo: muoviti subito con una richiesta scritta alla banca.
+? data e importo dell'assegno; chi lo ha chiesto; dove si trova l'originale
+~ Avevo fatto un assegno circolare per il rogito ma la vendita è saltata | Ho ritrovato un assegno circolare di quattro anni fa | Come riprendo i soldi di un circolare mai consegnato? | L'assegno circolare scade? | La banca non mi rimborsa il circolare non incassato | Il venditore non ha mai incassato il mio assegno circolare | Ho perso la caparra ma ho ancora in mano il circolare | Posso annullare un assegno circolare intestato a un altro? | Mi hanno detto che i soldi del circolare sono andati allo Stato
+
+@ ar_assegno_a_me_medesimo | banca e finanza | assegno intestato a sé stessi
++ L'assegno intestato a te stesso si può solo portare in banca o alla posta per incassarlo: non lo puoi girare ad altri. {dlgs231_2007:49 Gli assegni bancari e postali emessi all'ordine del traente possono essere girati unicamente per l'incasso a una banca o a Poste Italiane S.p.A.}
++ Se lo giri a un'altra persona c'è la multa, che parte da mille euro. {dlgs231_2007:63 il minimo edittale, applicabile ai sensi del comma 1, è fissato a 1.000 euro}
+> Per pagare qualcuno scrivi il suo nome o fai un bonifico.
+? importo; chi lo ha ricevuto; che cosa ti è stato contestato
+~ Posso scrivere un assegno a me stesso? | Ho girato a un fornitore un assegno intestato a me | Ho ricevuto un assegno m.m. firmato dietro | Che cosa vuol dire assegno a me medesimo? | Voglio prelevare con un assegno fatto a mio nome | La banca rifiuta un assegno a sé stesso girato da un altro | Per saldare l'affitto gli ho dato un mio assegno girato | Mi multano perché ho passato a un amico l'assegno a me medesimo
+
+@ ar_conto_prestanome | banca e finanza | conto o libretto intestato a un nome finto
++ È vietato aprire un conto o un libretto anonimo o con un'intestazione finta. {dlgs231_2007:50 L'apertura in qualunque forma di conti o libretti di risparmio in forma anonima o con intestazione fittizia}
++ La multa va dal venti al quaranta per cento dei soldi che ci sono sopra. {dlgs231_2007:63 dal 20 per cento al 40 per cento del saldo}
++ Se serve a nascondere beni a un sequestro o a coprire un reato, si rischia il carcere da due a sei anni. {cp:512bis è punito con la reclusione da due a sei anni}
+> Diverso è il conto cointestato o la delega a un parente: quelli sono leciti. Se hai prestato il tuo nome, chiudi il rapporto e fatti consigliare prima di spiegare: risulti tu responsabile di quello che passa sul conto.
+? a chi è intestato il conto; di chi sono i soldi; chi lo usa
+~ Un amico mi ha chiesto di aprire un conto a mio nome per lui | Ho intestato il conto a mia madre ma i soldi sono miei | Mio cugino usa un conto aperto con il mio nome | Ho fatto il prestanome per un conto in banca | Posso intestare il libretto a un'altra persona per non farlo sapere? | Mi offrono cinquecento euro per usare il mio conto corrente | Sul conto a mio nome passano soldi che non conosco | Il mio ex ha un conto nascosto intestato a sua sorella | Tengo i risparmi su un conto di mio nipote | Rischio qualcosa se la carta è mia ma la usa un altro?
+
+@ ar_money_transfer | banca e finanza | mandare soldi all'estero con il money transfer
++ In contanti si possono mandare meno di mille euro per volta. {dlgs231_2007:49 Per il servizio di rimessa di denaro} {dlgs231_2007:49 la soglia è di 1.000 euro}
++ Dividere la somma in più invii per restare sotto il limite è vietato lo stesso. {dlgs231_2007:49 effettuato con più pagamenti, inferiori alla soglia, che appaiono artificiosamente frazionati}
+> Per somme più alte usa un bonifico: resta la traccia e di solito costa meno. Conserva la ricevuta con il codice dell'invio: serve per il reclamo se i soldi non arrivano.
+? somma; Paese e destinatario; ricevuta
+~ Quanto posso mandare a casa con il money transfer? | Devo spedire duemila euro in Senegal ai miei genitori | Mando soldi alla famiglia in Perù ogni settimana | L'agenzia non mi fa spedire più di novecentonovantanove euro | I soldi mandati con il money transfer non sono arrivati | Mi hanno chiesto il documento per inviare denaro all'estero | Posso far spedire il resto a mio fratello per superare il limite? | Voglio mandare soldi in Romania in contanti | L'agenzia del quartiere ha perso il mio invio di denaro | Aiuto mia sorella in Marocco e mi hanno bloccato l'invio
+
+@ ar_persona_politica_banca | banca e finanza | controlli più severi per politici e parenti
++ Chi ha una carica pubblica importante, i suoi familiari e le persone molto vicine sono «persone politicamente esposte». {dlgs231_2007:1 importanti cariche pubbliche, nonché i loro familiari e coloro che con i predetti soggetti intrattengono notoriamente stretti legami}
++ Vale anche per il sindaco di un Comune da quindicimila abitanti in su. {dlgs231_2007:1 Sindaco di comune con popolazione non inferiore a 15.000 abitanti}
++ La banca deve fare controlli più approfonditi, finché non è passato almeno un anno dalla fine della carica. {dlgs231_2007:24 che siano persone politicamente esposte} {dlgs231_2007:1 hanno cessato di occupare da meno di un anno}
+> Non è un sospetto su di te e non può essere, da solo, un motivo per negarti il conto. Rispondi alle domande e, se ti rifiutano il servizio, chiedi il motivo per iscritto.
+? carica e chi la ricopre; quando è finita; richiesta della banca
+~ Mio marito è sindaco e la banca mi fa mille domande | Che cosa vuol dire persona politicamente esposta? | Sono consigliere regionale e mi rifiutano il conto | Nel modulo mi chiedono se sono una PEP | Mio padre è deputato, devo dichiararlo in banca? | Non sono più assessore, valgono ancora i controlli? | La banca mi considera politicamente esposto per mio figlio | Sono direttore di una ASL e mi chiedono da dove vengono i risparmi | Ho dimenticato di dire che mia sorella è senatrice | Il conto è stato rallentato perché ho una carica pubblica
+
+@ ar_conto_gioco_documenti | gioco | documenti per giocare online e riscuotere le vincite
++ Per aprire o cambiare un conto di gioco online devono controllare chi sei. {dlgs231_2007:53 all'identificazione e alla verifica dell'identità di ogni cliente in occasione degli adempimenti necessari all'apertura e alla modifica del conto di gioco}
++ Le ricariche si fanno solo con pagamenti che lasciano traccia. {dlgs231_2007:53 esclusivamente attraverso mezzi di pagamento idonei a garantire la piena tracciabilità}
++ In sala o in agenzia il documento serve da duemila euro in su; per i biglietti delle VLT da cinquecento. {dlgs231_2007:53 per un importo pari o superiore a 2.000 euro} {dlgs231_2007:53 nei casi in cui il valore nominale del ticket sia di importo pari o superiore ai 500 euro}
+> Se la vincita è bloccata, manda i documenti chiesti e una diffida scritta; poi si può andare all'Agenzia delle dogane e dei monopoli. I conti aperti da un minorenne o con i dati di un altro non pagano.
+? sito o sala; importo; documenti già inviati
+~ Il sito di scommesse non mi paga la vincita finché non mando i documenti | Mi hanno chiuso il conto di gioco | Devo dare la carta d'identità per riscuotere alla sala slot? | Ho vinto tremila euro alle VLT e mi chiedono il codice fiscale | Ho aperto il conto scommesse con i dati di mia moglie | Il casinò online tiene fermi i miei soldi | Perché non posso ricaricare in contanti il conto di gioco? | Il bookmaker vuole una foto del documento e della carta | Mio figlio ha giocato con il mio conto e ha vinto | Non mi pagano la giocata perché il documento è scaduto
+
+@ ar_avvocato_segreto_soldi | professione | l'avvocato, il segreto e i controlli sui soldi del cliente
++ L'avvocato fa i controlli antiriciclaggio quando segue compravendite, società o movimenti di denaro del cliente. {dlgs231_2007:3 i notai e gli avvocati quando, in nome o per conto dei propri clienti, compiono qualsiasi operazione di natura finanziaria o immobiliare}
++ Per quello che sa difendendoti in una causa, o consigliandoti se farla, non deve segnalare nulla. {dlgs231_2007:35 nel corso dell'esame della posizione giuridica o dell'espletamento dei compiti di difesa o di rappresentanza del medesimo in un procedimento innanzi a un'autorità giudiziaria}
+> Puoi quindi raccontare al difensore tutta la verità sulla tua causa. Se invece gli chiedi di gestire soldi o comprare immobili, preparati a dare documento e provenienza del denaro.
+? tipo di incarico; se c'è una causa; movimenti di denaro previsti
+~ Il mio avvocato può denunciarmi se gli dico che ho evaso? | Quello che dico al difensore resta segreto? | L'avvocato deve segnalare i miei soldi? | Per la causa di separazione lo studio mi chiede la provenienza dei risparmi | Posso versare i soldi della vendita sul conto dell'avvocato? | Lo studio legale è obbligato all'antiriciclaggio? | Ho confessato tutto all'avvocato, può dirlo alla Finanza? | L'avvocato mi segue nell'acquisto di un capannone e mi fa il questionario | Quando un avvocato deve identificare il cliente? | Durante la negoziazione assistita l'avvocato deve segnalare?
+
+@ ar_studio_antiriciclaggio | professione | controllo antiriciclaggio in uno studio professionale
++ Lo studio deve identificare il cliente e conservare le carte per dieci anni dalla fine dell'incarico. {dlgs231_2007:18 l'identificazione del cliente e la verifica della sua identità} {dlgs231_2007:31 per un periodo di 10 anni dalla cessazione del rapporto continuativo, della prestazione professionale}
++ Se manca l'identificazione, o la conservazione, la sanzione è di duemila euro. {dlgs231_2007:56 si applica la sanzione amministrativa pecuniaria pari a 2.000 euro} {dlgs231_2007:57 si applica la sanzione amministrativa pecuniaria pari a 2.000 euro}
++ Se non si segnala un'operazione sospetta è di tremila; nei casi gravi o ripetuti si sale molto. {dlgs231_2007:58 si applica una sanzione amministrativa pecuniaria pari a 3.000 euro} {dlgs231_2007:58 si applica la sanzione amministrativa pecuniaria da 30.000 euro a 300.000 euro}
+> Per ogni fascicolo tieni documento, scheda del rischio e scopo dell'incarico, con data. Se la Guardia di finanza arriva in studio fai mettere a verbale che cosa consegni.
+? professione; verbale ricevuto; fascicoli contestati
+~ La Guardia di finanza è venuta in studio per l'antiriciclaggio | Sono commercialista e mi manca la scheda di alcuni clienti | Quanto rischio se non ho identificato un cliente? | Per quanti anni devo tenere i fascicoli antiriciclaggio? | Non ho segnalato un cliente e ora mi contestano | Il CAF deve fare l'adeguata verifica? | Ho aperto uno studio e non so quali obblighi antiriciclaggio ho | L'agenzia immobiliare deve fare i controlli sui clienti? | Mi hanno fatto un verbale per omessa conservazione dei documenti | Il consulente del lavoro deve compilare la valutazione del rischio?
+
+@ ar_banca_conserva_dati | privacy | per quanto tempo la banca tiene i documenti di un cliente
++ Banca e professionisti tengono documenti e movimenti per dieci anni dalla fine del rapporto. {dlgs231_2007:31 per un periodo di 10 anni dalla cessazione del rapporto continuativo}
++ Per questi dati, prima dei dieci anni, non puoi pretendere la cancellazione. {gdpr:17 per l'adempimento di un obbligo giuridico}
+> Puoi però chiedere quali dati hanno, farli correggere e far smettere la pubblicità.
+? banca o professionista; data di chiusura del rapporto; che cosa vuoi far cancellare
+~ Ho chiuso il conto, possono tenere la copia dei miei documenti? | La banca non cancella i miei dati | Dopo quanti anni la banca butta le carte di un cliente? | Il notaio ha ancora la mia carta d'identità di otto anni fa | Voglio che la finanziaria elimini i miei dati | Ho cambiato commercialista e il vecchio tiene tutto | La vecchia banca ha ancora i miei movimenti? | Ho chiesto di essere dimenticato e la banca ha detto no | Per legge quanto conservano i dati del conto? | Mi hanno negato la cancellazione per l'antiriciclaggio
+
+@ ar_conto_online_ripensarci | banca e finanza | conto, carta o prestito fatti online: ripensarci
++ Per i servizi finanziari comprati a distanza hai quattordici giorni per ripensarci, senza spese e senza motivo. {dlgs206:59octies Il consumatore dispone di un termine di quattordici giorni di calendario per recedere dal contratto senza penali e senza dover indicare il motivo}
++ Se non ti hanno dato contratto e informazioni, il tempo arriva a dodici mesi e quattordici giorni. {dlgs206:59octies il termine di recesso scade in ogni caso dopo dodici mesi e quattordici giorni dalla conclusione del contratto a distanza}
++ Non vale se il prezzo cambia con il mercato, come azioni, valute o fondi. {dlgs206:59octies il cui prezzo dipende da fluttuazioni del mercato finanziario}
+> Manda il ripensamento per PEC, raccomandata o con il pulsante del sito e conserva la prova: basta spedirlo entro il termine. I soldi già usati vanno restituiti.
+? che cosa hai aperto; data; informazioni ricevute
+~ Ho aperto un conto dal telefono e ci ho ripensato | Posso annullare una carta di credito chiesta su internet? | Ho attivato un finanziamento online ieri sera | Mi hanno fatto aprire un conto per telefono | Quanto tempo ho per disdire un servizio finanziario fatto a distanza? | La banca online non accetta il mio recesso | Ho firmato con lo smartphone una carta revolving | Ho comprato un fondo online e voglio annullare tutto | L'app della banca mi ha venduto un servizio che non volevo | Nessuno mi ha detto che potevo ripensarci sul conto digitale
+
+@ ar_parlare_con_operatore | banca e finanza | chatbot di banca o assicurazione: parlare con una persona
++ Se la banca o l'assicurazione vende online con risposte automatiche, puoi pretendere di parlare con una persona, in italiano se le informazioni erano in italiano. {dlgs206:59decies il consumatore ha il diritto di chiedere e ottenere l'intervento umano nella stessa lingua utilizzata per le informazioni precontrattuali}
++ Prima di firmare devono spiegarti gratis il contratto e che cosa succede se non paghi. {dlgs206:59decies Tali chiarimenti sono forniti al consumatore gratuitamente} {dlgs206:59decies le conseguenze del mancato pagamento o di ritardi di pagamento}
++ Se una macchina decide da sola, per esempio nega un prestito, puoi chiedere che la decisione sia rivista da una persona. {gdpr:22 il diritto di ottenere l'intervento umano da parte del titolare del trattamento}
+> Queste regole valgono per i contratti fatti a distanza dal 19 giugno 2026. Fai una foto dello schermo con la richiesta di parlare con un operatore e la risposta.
+? banca o assicurazione; data del contratto; schermate salvate
+~ La banca risponde solo con il robot | Non riesco a parlare con un operatore dell'assicurazione | Il chatbot mi ha dato informazioni sbagliate sul prestito | Ho chiesto una persona e mi hanno rimandato all'assistente virtuale | Un computer mi ha negato il finanziamento | Il sito della finanziaria non ha un numero da chiamare | La mia banca è solo un'app e nessuno mi risponde | L'assistente automatico mi ha fatto firmare senza spiegarmi niente | Ho diritto a parlare con un essere umano in banca? | L'intelligenza artificiale ha bocciato la mia domanda di mutuo

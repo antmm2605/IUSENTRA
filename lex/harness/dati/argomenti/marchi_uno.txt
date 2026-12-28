@@ -1,0 +1,138 @@
+# Marchi, disegni, brevetti e modelli: d.lgs. 30/2005 (codice della proprietà industriale)
+
+@ ar_marchio_durata | impresa | durata e rinnovo di un marchio
++ Un marchio registrato dura dieci anni dal giorno della domanda. {dlgs30:15 La registrazione dura dieci anni a partire dalla data di deposito della domanda}
++ Si può rinnovare per altri dieci anni, tutte le volte che vuoi. {dlgs30:16 La rinnovazione si effettua per periodi di dieci anni}
++ La domanda di rinnovo si presenta nei dodici mesi prima della scadenza. {dlgs30:227 La domanda di rinnovazione di marchio deve essere depositata entro i dodici mesi precedenti l'ultimo giorno del mese di scadenza del decennio in corso}
++ Protegge solo per i prodotti o servizi indicati e per quelli simili. {dlgs30:15 la registrazione esplica effetto limitatamente ai prodotti o servizi indicati nella registrazione stessa ed ai prodotti o servizi affini}
+> Segna la scadenza in agenda: se è appena passata, chiedi subito all'ufficio brevetti o a un consulente se sei ancora in tempo.
+? data della domanda; prodotti indicati; scadenza
+~ Per quanti anni il logo registrato è solo mio? | Mi scade il marchio a marzo, che faccio? | Ho dimenticato di rinnovare il marchio della ditta | Il marchio di mio padre è del 1998, vale ancora? | Ogni quanto si paga per tenere il marchio? | Ho registrato il logo per i vestiti, vale anche per le scarpe? | Quando devo chiedere il rinnovo del logo? | Il marchio dell'azienda si rinnova per sempre? | Mi hanno detto che il mio marchio non è più attivo | Allargare il marchio a nuovi prodotti
+
+@ ar_nome_generico_marchio | impresa | nome che non si può registrare come marchio
++ Non si registra un nome che dice solo che cosa vendi, com'è fatto o da dove viene. {dlgs30:13 quelli costituiti esclusivamente dalle denominazioni generiche di prodotti o servizi o da indicazioni descrittive}
++ Nemmeno un nome che inganna i clienti. {dlgs30:14 i segni idonei ad ingannare il pubblico}
++ Un nome comune può diventare registrabile se con l'uso i clienti lo riconoscono come tuo. {dlgs30:13 a seguito dell'uso che ne sia stato fatto, abbiano acquistato carattere distintivo}
+> Scegli una parola inventata o che non c'entra con il prodotto: è più facile da registrare e da difendere.
+? nome scelto; prodotti; da quanto lo usi
+~ Posso registrare il nome Pizzeria Napoletana? | Mi hanno rifiutato il marchio perché è troppo generico | Voglio registrare la parola Fresco per la mia frutta | Il nome del mio negozio è una parola comune, posso proteggerlo? | Perché l'ufficio non accetta il mio marchio? | Posso mettere Toscana nel nome del marchio? | Che nomi non si possono registrare? | Il mio marchio descrive il prodotto, va bene? | Registrare una frase o uno slogan | Uso questo nome comune da vent'anni, ora posso registrarlo?
+
+@ ar_opposizione_marchio | impresa | opporsi al marchio chiesto da un altro
++ Chi ha già un marchio può opporsi entro tre mesi da quando la nuova domanda viene pubblicata. {dlgs30:176 deve essere scritta, motivata e documentata entro il termine perentorio di tre mesi} {dlgs30:177 il titolare di un marchio già registrato nello Stato}
++ L'opposizione si fa all'ufficio brevetti e marchi, senza andare in tribunale. {dlgs30:176 possono presentare all'Ufficio italiano brevetti e marchi opposizione}
++ Prima della decisione l'ufficio dà due mesi alle parti per mettersi d'accordo. {dlgs30:178 raggiungere un accordo di conciliazione entro due mesi dalla data della comunicazione}
+> Passati i tre mesi resta la causa in tribunale per far annullare il marchio. Fai controllare ogni tanto le nuove domande.
+? data di pubblicazione; marchio tuo; marchio dell'altro
+~ Un'altra ditta ha chiesto un marchio quasi uguale al mio | Mi è arrivata un'opposizione al mio marchio | Quanto tempo ho per oppormi a un marchio nuovo? | Hanno contestato la mia domanda di marchio | Un'azienda grande si oppone al mio logo | Come si blocca la registrazione di un nome simile al nostro? | Ho visto pubblicato un marchio che copia il mio | Trovare un accordo dopo un'opposizione al marchio | Mi chiedono di ritirare la domanda di marchio | Ho perso i tre mesi per l'opposizione
+
+@ ar_foto_nome_marchio | impresa | nome o foto di una persona usati come marchio
++ La foto di una persona non si può registrare come marchio senza il suo consenso. {dlgs30:8 I ritratti di persone non possono essere registrati come marchi senza il consenso delle medesime}
++ Se la persona è morta decidono il coniuge e i figli. {dlgs30:8 dopo la loro morte, senza il consenso del coniuge e dei figli}
++ Un nome famoso può registrarlo solo chi lo porta o chi ha il suo permesso. {dlgs30:8 possono essere registrati o usati come marchio solo dall'avente diritto}
++ Puoi sempre usare il tuo cognome nella tua ditta, in modo corretto. {dlgs30:8 non impedirà a chi abbia diritto al nome di farne uso nella ditta da lui prescelta}
+> Se vendi l'attività con il tuo cognome come marchio, scrivi bene nel contratto che cosa potrai ancora usare.
+? nome o foto; chi l'ha registrato; permessi scritti
+~ Hanno usato la foto di mio nonno sull'etichetta | Posso registrare come marchio il nome di un calciatore? | Un'azienda ha registrato il mio cognome | Mi chiamo come una marca famosa, posso aprire un negozio con il mio nome? | Ho venduto la ditta e ora non posso usare il mio cognome | Usare il volto di un attore morto per un prodotto | Il nome della sagra registrato da un privato | Hanno messo la mia faccia sul logo senza chiedermelo | Registrare il nome d'arte come marchio | Vogliamo dare al vino il nome di un poeta
+
+@ ar_licenza_marchio | impresa | vendere un marchio o farlo usare ad altri
++ Il marchio si può vendere, anche solo per una parte dei prodotti. {dlgs30:23 Il marchio può essere trasferito per la totalità o per una parte dei prodotti o servizi per i quali è stato registrato}
++ Si può anche dare in licenza: l'altro lo usa e paga. {dlgs30:23 Il marchio può essere oggetto di licenza anche non esclusiva}
++ Se chi lo usa non rispetta durata, zona o qualità, puoi fermarlo. {dlgs30:23 può far valere il diritto all'uso esclusivo del marchio stesso contro il licenziatario che violi le disposizioni del contratto di licenza}
+> Metti per iscritto durata, zona, prodotti, compenso e controlli, e fai annotare il contratto nel registro dei marchi.
+? marchio; durata; compenso; zona
+~ Una società vuole usare il nostro logo pagando | Contratto di licenza per un marchio, che cosa ci scrivo? | Chi ha il mio marchio in licenza produce roba scadente | La licenza è finita ma continuano a usare il nome | Quanto chiedere per far usare il marchio? | Compro il marchio di un'azienda fallita | Posso vendere il nome e tenere il negozio? | L'ex socio usa ancora il marchio che ci aveva dato in uso | Il licenziatario vende fuori dalla zona concordata
+
+@ ar_ricambi_compatibili | impresa | usare la marca di un altro per dire compatibile o riparo
++ Puoi nominare la marca di un altro per dire a che cosa serve il tuo prodotto, come per i ricambi. {dlgs30:21 è necessario per indicare la destinazione di un prodotto o servizio, in particolare come accessori o pezzi di ricambio}
++ Devi farlo in modo corretto, senza sembrare il rivenditore ufficiale. {dlgs30:21 purché l'uso sia conforme ai principi della correttezza professionale} {dlgs30:21 da ingenerare un rischio di confusione sul mercato}
+> Scrivi «compatibile con», in caratteri normali, e non usare il logo né i colori della marca.
+? come usi il nome; sito o insegna; diffida ricevuta
+~ Vendo ricambi compatibili, posso scrivere la marca originale? | Riparo telefoni e ho messo il logo della marca in vetrina | Mi hanno diffidato perché scrivo Apple nel mio sito di riparazioni | Officina indipendente che usa il nome della casa automobilistica | Cartucce compatibili con la stampante di marca, è legale? | Posso dire che il mio accessorio va bene per quella marca? | Vendo usato di marca, posso usare il nome nell'annuncio? | Un tecnico si finge assistenza ufficiale della nostra marca | Pubblicità con il nome della marca concorrente | Scritta specializzati in quella marca sull'insegna
+
+@ ar_design_prodotto | impresa | proteggere la forma o il disegno di un prodotto
++ L'aspetto di un prodotto si può registrare se è nuovo e diverso da quello che c'era già. {dlgs30:31 l'aspetto dell'intero prodotto o di una sua parte} {dlgs30:31 a condizione che siano nuovi ed abbiano carattere individuale}
++ La protezione dura cinque anni e si può allungare fino a venticinque. {dlgs30:37 dura cinque anni a decorrere dalla data di presentazione della domanda} {dlgs30:37 fino ad un massimo di venticinque anni}
++ Chi registra può vietare agli altri di produrre e vendere lo stesso disegno. {dlgs30:41 il diritto esclusivo di utilizzarlo e di vietare a terzi di utilizzarlo senza il suo consenso}
++ Non si protegge una forma che serve solo a far funzionare l'oggetto. {dlgs30:36 sono determinate unicamente dalla funzione tecnica del prodotto stesso}
+> Registra prima di mostrarlo in fiera o sui social. Conserva bozze e file con la data.
+? prodotto; data della prima vendita o foto; registrazione
+~ Ho disegnato una sedia e vorrei proteggerla | Hanno copiato la forma della mia lampada | Come si registra il design di un gioiello? | Quanto dura la protezione di un disegno industriale? | Una catena vende borse uguali alle mie | Ho mostrato il prodotto in fiera e ora me lo copiano | Posso proteggere la forma di una bottiglia? | Il mio modello di scarpa è finito su un sito cinese | Registrare la fantasia di un tessuto | L'etichetta grafica del mio prodotto si può proteggere?
+
+@ ar_design_dipendente | lavoro | disegno o modello creato da un dipendente
++ Se disegnare fa parte del suo lavoro, i diritti sono dell'azienda, salvo accordo diverso. {dlgs30:38 Salvo patto contrario, la registrazione per disegni e modelli, che siano opera di dipendenti} {dlgs30:38 spetta al datore di lavoro}
++ Il dipendente ha diritto a essere riconosciuto autore e a vedere scritto il suo nome. {dlgs30:38 il diritto del dipendente di essere riconosciuto come autore del disegno o modello}
+> Se disegnare non era tra i tuoi compiti, o sei un collaboratore esterno, la risposta può cambiare: porta contratto e mail.
+? mansione; contratto; prodotto creato
+~ Ho disegnato un mobile per l'azienda e non mi citano | Il modello l'ho creato io ma l'ha registrato il mio capo | Sono una stilista dipendente, di chi sono i miei disegni? | Mi licenzio, posso portare via i miei bozzetti? | Il nostro designer dice che la lampada è sua | L'azienda vende un prodotto con il mio disegno senza il mio nome | Ho fatto un disegno fuori orario e l'azienda lo vuole | Mi spetta un premio per il modello che ho disegnato? | Un dipendente ha registrato a suo nome il disegno della ditta | Il grafico assunto vuole i diritti sul packaging
+
+@ ar_cosa_si_brevetta | impresa | che cosa si può brevettare
++ Si brevetta un'invenzione nuova, non ovvia, che si può produrre. {dlgs30:45 che sono nuove e che implicano un'attività inventiva e sono atte ad avere un'applicazione industriale}
++ Non si brevettano scoperte, idee commerciali, giochi o programmi da soli. {dlgs30:45 le scoperte, le teorie scientifiche e i metodi matematici} {dlgs30:45 per gioco o per attività commerciale ed i programmi di elaboratore}
++ Se la racconti o la mostri prima della domanda, non è più nuova. {dlgs30:46 tutto ciò che è stato reso accessibile al pubblico nel territorio dello Stato o all'estero prima della data del deposito della domanda di brevetto}
+> Prima di parlarne con un'azienda fai firmare un impegno a non raccontarla. Per scrivere la domanda serve un consulente in brevetti.
+? invenzione; a chi l'hai mostrata; prototipo
+~ Ho inventato un attrezzo, come lo brevetto? | Si può brevettare un'app? | Ho una ricetta segreta, posso brevettarla? | Ho messo il video della mia invenzione su YouTube, posso ancora brevettare? | Un'idea per un servizio nuovo si può brevettare? | Ho fatto vedere il prototipo a un'azienda prima del brevetto | Come so se la mia invenzione esiste già? | Brevettare un gioco da tavolo | L'ufficio dice che la mia invenzione non è nuova | Quanto costa e che cosa serve per un brevetto?
+
+@ ar_brevetto_durata | impresa | durata del brevetto e tasse non pagate
++ Il brevetto di un'invenzione dura vent'anni dalla domanda e non si rinnova. {dlgs30:60 dura venti anni a decorrere dalla data di deposito della domanda} {dlgs30:60 non può essere rinnovato}
++ Ogni anno c'è una tassa. Dopo la scadenza hai ancora sei mesi per pagare, con una mora. {dlgs30:75 successivi sei mesi nei quali il pagamento è ammesso con l'applicazione di un diritto di mora}
++ Se non paghi nemmeno allora perdi il brevetto. {dlgs30:75 Il brevetto per invenzione decade per mancato pagamento}
+> Se la raccomandata dell'ufficio è già arrivata, muoviti subito: ci sono pochi giorni per rimediare.
+? data della domanda; ultimo pagamento; raccomandata
+~ Per quanti anni sono protetto con il brevetto? | Non ho pagato la tassa annuale del brevetto | Il brevetto del concorrente è scaduto, posso produrre? | Mi è arrivata una raccomandata: brevetto decaduto | Si può rinnovare un brevetto dopo vent'anni? | Ogni quanto si paga per il brevetto? | Il mio consulente ha dimenticato di pagare la tassa del brevetto | Ho saltato un anno di pagamento sull'invenzione | Come faccio a sapere se un brevetto è ancora valido? | Un farmaco con il brevetto scaduto si può copiare?
+
+@ ar_modello_utilita | impresa | brevetto per un miglioramento pratico di un oggetto
++ Se hai reso più comodo o efficace un oggetto che già esiste, puoi chiedere un brevetto per modello di utilità. {dlgs30:82 nuovi modelli atti a conferire particolare efficacia o comodità di applicazione o di impiego a macchine, o parti di esse, strumenti, utensili od oggetti di uso in genere}
++ Dura dieci anni. {dlgs30:85 Il brevetto per modello di utilità dura dieci anni}
+> È più semplice da ottenere del brevetto per invenzione. Anche qui: prima la domanda, poi le foto e le vendite.
+? oggetto; che cosa hai migliorato; già venduto o no
+~ Ho migliorato un cacciavite, posso brevettarlo? | Che differenza c'è fra invenzione e modello di utilità? | Ho fatto una modifica a un passeggino che lo rende più comodo | Quanto dura il modello di utilità? | La mia maniglia nuova si apre con il gomito, come la proteggo? | Un piccolo miglioramento a un attrezzo da giardino si protegge? | Meglio brevetto o modello di utilità per il mio utensile? | Ho cambiato la forma di un manico e si lavora meglio | Brevetto per un accessorio da cucina
+
+@ ar_brevetto_a_nome_altri | impresa | marchio o brevetto registrato da chi non ne aveva diritto
++ Se un altro ha registrato a suo nome la tua invenzione o il tuo marchio, il giudice può passarlo a te. {dlgs30:118 ottenere con sentenza il trasferimento a suo nome del brevetto oppure dell'attestato di registrazione}
++ In alternativa puoi farlo annullare. {dlgs30:118 far valere la nullità del brevetto o della registrazione concessi a nome di chi non ne aveva diritto}
++ Un marchio chiesto in mala fede non è valido. {dlgs30:19 Non può ottenere una registrazione per marchio di impresa chi abbia fatto la domanda in mala fede}
+> Per i brevetti muoviti entro due anni dalla pubblicazione della concessione. Raccogli mail, disegni e testimoni che provano che l'idea era tua.
+? chi ha registrato; quando; prove che era tuo
+~ Il mio ex socio ha registrato il marchio a nome suo | Un cliente ha brevettato la mia invenzione | Il distributore straniero ha registrato il nostro marchio | Ho raccontato l'invenzione a un amico e l'ha brevettata lui | Il fornitore si è preso il nome della nostra linea | Il marchio della band è registrato solo dal batterista | Come riprendo un brevetto che era mio? | Mio fratello ha registrato il nome del ristorante di famiglia | Il consulente ha messo il brevetto a suo nome | Hanno depositato il nostro logo prima di noi sapendo che era nostro
+
+@ ar_invenzione_universita | lavoro | invenzione di un ricercatore dell'università
++ I diritti sono dell'università o dell'ente di ricerca, ma tu resti riconosciuto come autore. {dlgs30:65 i diritti nascenti dall'invenzione spettano alla struttura di appartenenza dell'inventore}
++ Devi comunicare subito l'invenzione all'ente. {dlgs30:65 L'inventore deve comunicare l'oggetto dell'invenzione alla struttura di appartenenza}
++ L'ente ha sei mesi, allungabili di tre, per fare la domanda di brevetto o dirti che non gli interessa. {dlgs30:65 entro sei mesi decorrenti dalla ricezione della comunicazione} {dlgs30:65 è prorogato per un massimo di tre mesi}
++ Se non lo fa, puoi brevettarla a nome tuo. {dlgs30:65 l'inventore può procedere autonomamente al deposito a proprio nome della domanda di brevetto}
+> Comunica per iscritto e non pubblicare l'articolo prima della domanda: perderesti la novità.
+? ente; data della comunicazione; pubblicazioni
+~ Sono ricercatore e ho fatto un'invenzione in laboratorio | L'università vuole il mio brevetto | Ho scoperto un materiale durante il dottorato, di chi è? | L'ateneo non risponde sulla mia invenzione da otto mesi | Posso brevettare da solo quello che ho inventato all'università? | Assegnista di ricerca e brevetto, che diritti ho? | L'ospedale dice che l'invenzione del medico è sua | Vorrei pubblicare la ricerca ma mi parlano di brevetto | Tre ricercatori di enti diversi hanno inventato insieme | L'ente di ricerca ha rinunciato a brevettare la mia idea
+
+@ ar_fermare_contraffazione | impresa | bloccare subito chi copia marchio, disegno o brevetto
++ Puoi chiedere al giudice di far smettere subito produzione e vendita e di ritirare la merce. {dlgs30:131 l'inibitoria della fabbricazione, del commercio e dell'uso delle cose costituenti violazione del diritto} {dlgs30:131 l'ordine di ritiro dal commercio}
++ Puoi far sequestrare gli oggetti copiati e le prove, come campioni e documenti. {dlgs30:129 può chiedere la descrizione o il sequestro} {dlgs30:129 degli elementi di prova concernenti la denunciata violazione e la sua entità}
++ Se c'è urgenza il giudice può decidere senza avvisare prima l'altro. {dlgs30:129 In casi di speciale urgenza} {dlgs30:129 provvede sull'istanza con decreto motivato}
+> Compra un esemplare copiato e tieni lo scontrino, salva le pagine web con la data e non avvisare l'altro prima di averne parlato con l'avvocato.
+? prodotto copiato; dove è venduto; tua registrazione
+~ Vendono online una copia del mio prodotto brevettato | Come faccio a bloccare subito chi usa il mio marchio? | Voglio far sequestrare le magliette con il nostro logo falso | In fiera c'è uno stand che espone la copia della mia macchina | Il concorrente ha il magazzino pieno di pezzi copiati dal mio | Mi hanno sequestrato la merce dicendo che è copiata | Il tribunale può entrare in fabbrica a controllare se mi copiano? | Una piattaforma vende imitazioni del mio disegno | Hanno ricominciato a copiarmi dopo la diffida | Ordine urgente per fermare le vendite di un prodotto uguale al mio
+
+@ ar_danni_contraffazione | impresa | soldi da chi ha copiato marchio, disegno o brevetto
++ Il risarcimento conta il guadagno che hai perso e quello che ha fatto chi ha copiato. {dlgs30:125 compreso il mancato guadagno, del titolare del diritto leso, i benefici realizzati dall'autore della violazione}
++ Come minimo ti spetta quello che avrebbe pagato per avere il tuo permesso. {dlgs30:125 un importo non inferiore a quello dei canoni che l'autore della violazione avrebbe dovuto pagare}
++ Puoi chiedere che ti dia i suoi guadagni. {dlgs30:125 può chiedere la restituzione degli utili realizzati dall'autore della violazione}
++ Il giudice può fissare una somma per ogni nuova violazione. {dlgs30:124 può fissare una somma dovuta per ogni violazione o inosservanza successivamente constatata}
+> Prepara i tuoi conti prima e dopo la copia: vendite, prezzi, clienti persi.
+? vendite perse; guadagni dell'altro; durata della copia
+~ Quanto posso chiedere a chi ha copiato il mio marchio? | Hanno guadagnato migliaia di euro con il mio brevetto | Come si calcola il danno se mi copiano un prodotto? | Mi chiedono i danni per aver usato un marchio senza saperlo | Voglio i soldi che hanno fatto vendendo il mio disegno | Il concorrente ha smesso di copiare, posso avere lo stesso il risarcimento? | Non ho perso clienti ma mi hanno copiato: mi spetta qualcosa? | Continua a vendere anche se il giudice glielo ha vietato | Quanto rischio se ho venduto merce con un marchio altrui? | Il giudice può far pubblicare la sentenza sul giornale contro chi copia?
+
+@ ar_prodotto_tipico_nome | impresa | nome di un prodotto tipico usato da chi non è del posto
++ Non si può far credere che un prodotto venga da un luogo diverso da quello vero. {dlgs30:30 indichino o suggeriscano che il prodotto stesso proviene da una località diversa dal vero luogo di origine}
++ Il nome di un luogo è protetto quando le qualità del prodotto dipendono da lì. {dlgs30:29 le cui qualità, reputazione o caratteristiche sono dovute esclusivamente o essenzialmente all'ambiente geografico d'origine}
+> Segnala il caso al consorzio del prodotto e all'ispettorato repressione frodi del ministero dell'agricoltura. Guarda etichetta e sede di produzione.
+? prodotto; etichetta; luogo di produzione
+~ Vendono come siciliano un olio fatto altrove | Posso scrivere tipo parmigiano sul mio formaggio? | Un concorrente usa il nome del nostro paese per i suoi salumi | Come si protegge un prodotto tipico del territorio? | L'etichetta dice Toscana ma è prodotto all'estero | Produco fuori zona, posso usare il nome del vino? | Ristorante che scrive prodotti DOP ma non lo sono | Il consorzio mi contesta il nome sulla confezione | Bandiera italiana su pasta fatta con tutto straniero | Ceramica con il nome del nostro borgo prodotta in Cina
+
+@ ar_brevetto_uso_privato | impresa | costruire per sé un oggetto brevettato
++ Farlo in casa per uso tuo, senza venderlo, è permesso. {dlgs30:68 agli atti compiuti in ambito privato ed a fini non commerciali}
++ È permesso anche provarlo per studio o esperimento. {dlgs30:68 agli atti compiuti a titolo sperimentale relativi all'oggetto dell'invenzione brevettata}
++ Venderlo o produrlo per altri no, senza il permesso di chi ha il brevetto. {dlgs30:66 il diritto di vietare ai terzi, salvo consenso del titolare, di produrre, usare, mettere in commercio, vendere o importare}
+> Se vuoi venderne anche pochi pezzi, controlla prima se il brevetto è ancora valido o chiedi una licenza.
+? oggetto; uso o vendita; brevetto valido
+~ Posso stampare in 3D un pezzo brevettato per casa mia? | Ho costruito da solo un attrezzo che è brevettato | Rifaccio in garage un oggetto brevettato e lo regalo agli amici | Uso personale di un'invenzione altrui, rischio qualcosa? | Vendo su internet pezzi stampati in 3D uguali a quelli brevettati | A scuola abbiamo riprodotto una macchina brevettata per studio | Importo un oggetto che in Italia è brevettato | Se modifico un po' un prodotto brevettato posso venderlo? | Mi hanno scritto che il mio prodotto viola un brevetto | Faccio prove su una macchina brevettata per migliorarla

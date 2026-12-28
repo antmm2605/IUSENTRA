@@ -27,7 +27,7 @@ vc_parti_comuni: Il sottotetto è di tutti o di chi sta sopra? | Un condomino us
 vc_riscaldamento: Vorrei mettermi una caldaia mia | Se mi stacco dal centralizzato pago ancora?
 vd_abitazione_superficie: Mi hanno dato il diritto di abitare nella casa | Che cos'è il diritto di superficie?
 vd_comunione: Siamo in due proprietari di un terreno e non andiamo d'accordo | Come si scioglie la comunione su un immobile? | L'altro comproprietario usa tutto da solo
-vd_confini: Non sappiamo dove passa il confine fra i terreni | Il vicino ha spostato i paletti | A che distanza dal confine posso costruire?
+vd_confini: Non sappiamo dove passa il confine fra i terreni | A che distanza dal confine posso costruire?
 vd_possesso: Che differenza c'è fra possesso e proprietà?
 vd_servitu: Che cos'è una servitù? | Nel mio campo passano i tubi dell'acqua del vicino | L'Enel ha un palo sul mio terreno | Un tubo di scarico altrui attraversa il mio giardino, devo sopportarlo?
 prop_abuso_del_vicino: Il vicino ha costruito una veranda abusiva | Il mio confinante ha alzato un piano senza permesso, come lo segnalo?

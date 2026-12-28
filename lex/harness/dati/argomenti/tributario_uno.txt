@@ -1,0 +1,124 @@
+# La causa contro il Fisco: d.lgs. 546/1992; dal 01/01/2027 testo unico della giustizia tributaria, d.lgs. 175/2024
+
+@ ar_causa_fisco_senza_avvocato | processo tributario | fare da soli la causa contro il Fisco, senza avvocato
++ Puoi difenderti da solo se la tassa contestata non supera tremila euro. {dlgs546:12 Per le controversie di valore fino a tremila euro le parti possono stare in giudizio senza assistenza tecnica}
++ Contano solo le tasse, senza interessi e sanzioni; se ti chiedono solo sanzioni, conta la loro somma. {dlgs546:12 l'importo del tributo al netto degli interessi e delle eventuali sanzioni irrogate} {dlgs546:12 il valore è costituito dalla somma di queste}
++ Sopra quella cifra serve un difensore abilitato. {dlgs546:12 devono essere assistite in giudizio da un difensore abilitato}
++ All'udienza puoi mandare anche il coniuge o un parente, con una delega scritta. {dlgs546:11 se conferita al coniuge e ai parenti o affini entro il quarto grado ai soli fini della partecipazione all'udienza pubblica}
+> Anche da solo devi rispettare i sessanta giorni per il ricorso e i trenta per depositarlo.
+? atto ricevuto; importo della sola tassa; data di notifica
+~ Posso fare ricorso al Fisco senza avvocato? | La cartella è di ottocento euro, mi serve per forza un avvocato? | Ho una tassa contestata di duemila euro e voglio difendermi da solo | Il commercialista può difendermi davanti ai giudici tributari? | Quanto deve valere la lite per andare da solo alla corte di giustizia tributaria? | L'avvocato mi costa più della cartella | Mia moglie può andare all'udienza tributaria al posto mio? | Con sanzioni e interessi arrivo a quattromila euro, posso stare in giudizio da solo? | Chi può difendermi in una causa di tasse? | Voglio scrivere io il ricorso contro l'avviso IMU
+
+@ ar_giudice_unico_tributario | processo tributario | un solo giudice per le cause di tasse più piccole
++ Se la causa non supera diecimila euro decide un giudice solo. {dlgs546:4bis decidono in composizione monocratica le controversie di valore fino a} {dlgs546:4bis 10.000 euro}
++ Se il valore non si può calcolare decidono in tre. {dlgs546:4bis Sono escluse le controversie di valore indeterminabile}
++ Le regole del ricorso sono le stesse. {dlgs546:4bis si osservano, in quanto applicabili e ove non derogate}
+> Il valore è quello della sola tassa, senza interessi e sanzioni.
+? importo della tassa; atto impugnato
+~ La mia causa contro il Fisco la decide un giudice solo? | Quanti giudici ci sono alla corte di giustizia tributaria? | Mi hanno assegnato un giudice monocratico per il ricorso sulla TARI | La lite vale ottomila euro, chi decide? | Pensavo fossero tre giudici e invece ce n'è uno | Il ricorso riguarda la rendita catastale, decide un giudice solo? | Con un giudice unico posso fare appello lo stesso? | Da che cifra il ricorso tributario va al collegio? | Che cos'è il giudice monocratico tributario? | Per una cartella da cinquemila euro chi giudica?
+
+@ ar_udienza_tributaria_presenza | processo tributario | parlare davanti ai giudici tributari, anche in video
++ Di regola i giudici decidono sulle carte, senza che le parti parlino. {dlgs546:33 La controversia è trattata in camera di consiglio salvo che almeno una delle parti non chieda la discussione in pubblica udienza}
++ Se vuoi discutere devi chiederlo e avvisare le altre parti almeno dieci giorni liberi prima. {dlgs546:33 da notificare alle altre parti costituite} {dlgs546:32 Fino a dieci giorni liberi prima}
++ Si può partecipare anche in video, da casa o dallo studio. {dlgs546:34bis possono partecipare alle udienze} {dlgs546:34bis da remoto}
++ Almeno tre giorni prima ti dicono l'ora e come collegarti. {dlgs546:34bis almeno tre giorni prima} {dlgs546:34bis delle modalità di collegamento}
+> Chiedi la discussione già nel ricorso: così non rischi di dimenticare il termine.
+? data di trattazione; chi vuole discutere; collegamento
+~ Voglio spiegare le mie ragioni di persona al giudice tributario | L'udienza contro il Fisco si può fare in video? | Mi hanno detto che la causa si decide senza udienza | Come si chiede la discussione in pubblica udienza alla corte tributaria? | Abito lontano dalla corte di giustizia tributaria, posso collegarmi da casa? | L'Agenzia vuole l'udienza in presenza e io da remoto | Non ho chiesto la pubblica udienza nel ricorso, sono ancora in tempo? | Il link per l'udienza tributaria non è arrivato | Entro quando devo chiedere di parlare ai giudici del Fisco? | Mi hanno fissato la camera di consiglio, devo andarci?
+
+@ ar_documenti_causa_fisco | processo tributario | consegnare altri documenti nella causa contro il Fisco
++ I documenti si depositano fino a venti giorni liberi prima della trattazione. {dlgs546:32 depositare documenti fino a venti giorni liberi prima della data di trattazione}
++ Le memorie scritte si depositano fino a dieci giorni liberi prima. {dlgs546:32 Fino a dieci giorni liberi prima} {dlgs546:32 può depositare memorie illustrative}
++ Se la causa si decide sulle carte, puoi replicare fino a cinque giorni liberi prima. {dlgs546:32 sono consentite brevi repliche scritte fino a cinque giorni liberi prima}
++ Nell'elenco va scritto ogni documento che consegni. {dlgs546:24 I documenti devono essere elencati negli atti di parte cui sono allegati}
+> «Giorni liberi» vuol dire che non si contano né il giorno del deposito né quello dell'udienza. Se vinci con prove tirate fuori solo in causa, puoi non riavere le spese.
+? data di trattazione; documenti da depositare
+~ Ho trovato altre ricevute dopo il ricorso contro il Fisco | Fino a quando posso depositare documenti nella causa tributaria? | Ho dimenticato di allegare le fatture al ricorso tributario | La trattazione è fra quindici giorni e ho una prova nuova | Entro quando si depositano le memorie alla corte di giustizia tributaria? | L'Agenzia ha depositato la memoria all'ultimo momento | Posso rispondere a quello che ha scritto l'ufficio? | Che cosa sono i venti giorni liberi nel processo tributario? | Ho depositato le prove con due giorni di ritardo | Devo fare un elenco dei documenti che porto al giudice tributario?
+
+@ ar_carte_nuove_del_fisco | processo tributario | documenti che il Fisco tira fuori solo in causa
++ Se da quelle carte emergono altri errori, puoi aggiungere motivi entro sessanta giorni da quando le hai conosciute. {dlgs546:24 L'integrazione dei motivi di ricorso, resa necessaria dal deposito di documenti non conosciuti} {dlgs546:24 è ammessa entro il termine perentorio di sessanta giorni}
++ Se la trattazione è già fissata, devi dire subito che vuoi farlo: la causa viene rinviata. {dlgs546:24 deve dichiarare, non oltre la trattazione in camera di consiglio o la discussione in pubblica udienza, che intende proporre motivi aggiunti} {dlgs546:24 In tal caso la trattazione o l'udienza}
+> Controlla sul fascicolo telematico il giorno esatto in cui l'ufficio ha depositato le carte.
+? documento nuovo; data del deposito; data di trattazione
+~ L'Agenzia ha depositato in causa una notifica che non avevo mai visto | Nel processo il Fisco ha prodotto un verbale che non conoscevo | Dalle carte dell'ufficio risulta un errore nuovo, posso aggiungerlo al ricorso? | Che cosa sono i motivi aggiunti nella causa tributaria? | La Riscossione ha portato la relata solo adesso | Ho scoperto dopo il ricorso che la firma era di un altro | Quanto tempo ho per contestare i documenti depositati dal Comune sulla TARI? | L'udienza è domani e l'ufficio ha appena depositato dei documenti | Posso cambiare i motivi del ricorso contro il Fisco? | Il Fisco mostra foto e mappe che non mi aveva mai allegato
+
+@ ar_spese_causa_fisco | processo tributario | chi paga le spese della causa contro il Fisco
++ Chi perde paga le spese dell'altro. {dlgs546:15 La parte soccombente è condannata a rimborsare le spese del giudizio}
++ Ognuno può restare con le sue spese se avete perso un po' tutti e due o per gravi ragioni spiegate dal giudice. {dlgs546:15 in caso di soccombenza reciproca e quando ricorrono gravi ed eccezionali ragioni}
++ Succede anche se vinci grazie a documenti decisivi che hai mostrato solo in causa. {dlgs546:15 sulla base di documenti decisivi che la stessa ha prodotto solo nel corso del giudizio}
++ Se rifiuti senza motivo una proposta di accordo e poi non ottieni di più, paghi le spese aumentate della metà. {dlgs546:15 non accettata dall'altra parte senza giustificato motivo} {dlgs546:15 le spese del giudizio maggiorate del 50 per cento}
+> Mostra subito al Fisco tutti i documenti, prima della causa.
+? esito della causa; documenti mostrati prima; proposta di accordo
+~ Ho vinto contro l'Agenzia delle Entrate ma il giudice non mi ha dato le spese | Se perdo la causa con il Fisco quanto pago? | Chi mi rimborsa l'avvocato se vinco il ricorso contro la cartella? | Spese compensate in una causa tributaria, che vuol dire? | Ho vinto ma le spese me le devo pagare io | L'ufficio era difeso da un suo funzionario e devo pagare lo stesso le spese | Ho rifiutato l'accordo in causa e adesso mi aumentano le spese | Il Comune ha perso sull'IMU, mi deve ridare il contributo unificato? | Ho portato le prove solo in udienza e non mi hanno rimborsato | Conviene fare ricorso per duecento euro di cartella?
+
+@ ar_accordo_in_causa_fisco | processo tributario | accordo con il Fisco quando la causa è già iniziata
++ Potete chiudere la lite con un accordo, su tutto o su una parte. {dlgs546:48 Se in pendenza del giudizio le parti raggiungono un accordo conciliativo, presentano istanza congiunta} {dlgs546:48 per la definizione totale o parziale della controversia}
++ L'accordo vale quando lo firmate, con le somme e i tempi di pagamento. {dlgs546:48 La conciliazione si perfeziona con la sottoscrizione dell'accordo} {dlgs546:48 nel quale sono indicate le somme dovute con i termini e le modalità di pagamento}
++ Il pagamento, o la prima rata, va fatto entro venti giorni dalla firma. {dlgs546:48ter della prima rata} {dlgs546:48ter deve essere effettuato entro venti giorni dalla data di sottoscrizione dell'accordo conciliativo}
++ Le sanzioni si riducono, e l'accordo si può fare anche in Cassazione. {dlgs546:48ter nella misura del quaranta per cento del minimo previsto dalla legge} {dlgs546:48 anche alle controversie pendenti davanti alla Corte di Cassazione}
+> Prima si chiude, meno si paga di sanzioni: in primo grado lo sconto è più alto che in appello. Se salti una rata ti chiedono tutto il resto con una sanzione in più.
+? importo in causa; grado del giudizio; proposta dell'ufficio
+~ L'Agenzia mi propone un accordo a causa iniziata | Si può trattare con il Fisco dopo aver fatto ricorso? | Che cos'è la conciliazione tributaria? | Quanto risparmio di sanzioni se mi metto d'accordo in causa con l'ufficio? | Ho firmato la conciliazione e non riesco a pagare la rata | Entro quando devo pagare dopo l'accordo con l'Agenzia in tribunale? | Siamo in appello contro il Fisco, possiamo ancora accordarci? | Vorrei chiudere la causa sull'IMU pagando qualcosa | L'accordo con l'ufficio può riguardare solo un anno? | La causa è in Cassazione e l'Agenzia vuole conciliare
+
+@ ar_pagare_durante_causa_fisco | processo tributario | tasse da pagare mentre la causa contro il Fisco va avanti
++ Se perdi in primo grado devi pagare due terzi della tassa, con gli interessi. {dlgs546:68 per i due terzi, dopo la sentenza della corte di giustizia tributaria di primo grado che respinge il ricorso}
++ Il resto si paga dopo la sentenza d'appello. {dlgs546:68 per il residuo ammontare determinato nella sentenza della corte di giustizia tributaria di secondo grado}
++ Da queste somme si toglie quello che hai già pagato. {dlgs546:68 vanno in ogni caso diminuiti di quanto già corrisposto}
+> Il ricorso da solo non ferma i pagamenti. Se pagare ti rovina, chiedi al giudice di sospendere.
+? sentenza; somme già pagate; data
+~ Ho perso in primo grado contro il Fisco, devo pagare subito? | Mi chiedono due terzi della tassa anche se ho fatto appello | Ho fatto ricorso, devo pagare lo stesso la cartella? | Quanto si paga mentre la causa tributaria è in corso? | La sentenza mi ha dato ragione solo in parte, quanto devo versare? | È arrivata una nuova cartella dopo la sentenza della corte tributaria | Ho già pagato un terzo, adesso quanto manca? | Se perdo anche in appello devo pagare tutto il resto al Fisco? | L'Agenzia non aspetta la fine della causa per avere i soldi | Dopo la Cassazione che rinvia la causa quanto devo pagare?
+
+@ ar_vinto_fisco_non_rimborsa | processo tributario | vinta la causa, il Fisco non restituisce i soldi
++ Se hai vinto, devono renderti quanto hai pagato in più entro novanta giorni da quando notifichi la sentenza. {dlgs546:68 deve essere rimborsato d'ufficio entro novanta giorni dalla notificazione della sentenza}
++ La condanna a pagarti vale subito, anche se il Fisco fa appello. {dlgs546:69 Le sentenze di condanna al pagamento di somme in favore del contribuente} {dlgs546:69 sono immediatamente esecutive}
++ Per somme sopra i diecimila euro il giudice può chiederti una garanzia. {dlgs546:69 può essere subordinato dal giudice} {dlgs546:69 alla prestazione di idonea garanzia}
++ Se non pagano, chiedi ai giudici tributari di farli obbedire. {dlgs546:68 In caso di mancata esecuzione del rimborso il contribuente può richiedere l'ottemperanza}
+> Fai notificare subito la sentenza all'ufficio: i novanta giorni partono da lì.
+? sentenza e data; somme pagate; notifica all'ufficio
+~ Ho vinto contro l'Agenzia delle Entrate e non mi ridanno i soldi | La sentenza dice che devono rimborsarmi, quanto tempo hanno? | Il Fisco ha fatto appello e non mi restituisce niente | Ho vinto il ricorso sull'IMU ma il Comune non paga | Sono passati sei mesi dalla sentenza tributaria e nessun rimborso | Per ridarmi ventimila euro il giudice vuole una garanzia | Come obbligo il Fisco a rispettare la sentenza? | Devo mandare io la sentenza all'Agenzia per avere il rimborso? | Hanno annullato l'avviso ma i soldi non tornano
+
+@ ar_ottemperanza_tributaria | processo tributario | far rispettare al Fisco una sentenza definitiva
++ Si fa un ricorso apposta ai giudici tributari, che si chiama ottemperanza. {dlgs546:70 può richiedere l'ottemperanza agli obblighi derivanti dalla sentenza della corte di giustizia tributaria}
++ Prima deve scadere il termine che l'ufficio ha per pagare; se non c'è un termine, lo inviti per iscritto e aspetti trenta giorni. {dlgs546:70 solo dopo la scadenza del termine entro il quale è prescritto dalla legge l'adempimento} {dlgs546:70 dopo trenta giorni dalla loro messa in mora}
++ L'invito si può mandare anche con la PEC. {dlgs546:70 a mezzo posta elettronica certificata}
++ L'ufficio ha venti giorni per rispondere. {dlgs546:70 Entro venti giorni dalla comunicazione l'ufficio può trasmettere le proprie osservazioni}
+> Allega la sentenza e la prova dell'invito a pagare.
+? sentenza; data dell'invito a pagare; che cosa manca
+~ La sentenza tributaria è definitiva e l'ufficio non fa niente | Che cos'è il giudizio di ottemperanza contro il Fisco? | Ho diffidato l'Agenzia a pagare e non risponde | La Riscossione non cancella la cartella annullata dal giudice | Il Comune ignora la sentenza sulla TARI | Dopo quanto posso chiedere ai giudici di far eseguire la sentenza contro il Fisco? | Serve l'ufficiale giudiziario per mettere in mora l'Agenzia? | L'ufficio ha applicato la sentenza a modo suo | A quale corte si chiede l'esecuzione della sentenza tributaria? | Il catasto non ha corretto la rendita dopo la sentenza
+
+@ ar_prove_nuove_appello_fisco | processo tributario | prove nuove nell'appello contro il Fisco
++ In appello di regola non si portano documenti nuovi. {dlgs546:58 Non sono ammessi nuovi mezzi di prova e non possono essere prodotti nuovi documenti}
++ Puoi farlo se per i giudici sono indispensabili o se prima non potevi averli, senza tua colpa. {dlgs546:58 li ritenga indispensabili ai fini della decisione} {dlgs546:58 di non aver potuto proporli o produrli nel giudizio di primo grado per causa ad essa non imputabile}
++ Il Fisco non può mai portare in appello le notifiche o le deleghe di firma che poteva mostrare prima. {dlgs546:58 Non è mai consentito il deposito} {dlgs546:58 che possono essere prodotti in primo grado}
+> Su questa regola è intervenuta la Corte costituzionale nel 2025: fai controllare all'avvocato se vale per la tua causa.
+? documento nuovo; perché non è stato portato prima; data del primo ricorso
+~ In appello il Fisco ha portato la prova della notifica | Ho trovato la ricevuta dopo aver perso in primo grado | L'ufficio ha depositato la delega di firma solo in secondo grado | La banca mi ha dato gli estratti conto dopo la sentenza tributaria | Si possono aggiungere prove alla corte tributaria di secondo grado? | Il primo avvocato non aveva depositato le fatture | Nuovi motivi in appello contro la cartella | La Riscossione mostra la relata solo adesso in appello | Ho perso perché mancava un documento, posso rimediare in appello?
+
+@ ar_morte_durante_causa_fisco | processo tributario | muore chi ha fatto causa al Fisco, o il suo avvocato
++ La causa si ferma se muore il contribuente o il difensore. {dlgs546:40 Il processo è interrotto se, dopo la proposizione del ricorso, si verifica} {dlgs546:40 la morte, la radiazione o sospensione dall'albo}
++ Gli eredi possono farla ripartire entro sei mesi. {dlgs546:43 Se entro sei mesi da quando è stata dichiarata l'interruzione del processo} {dlgs546:43 o i suoi successori}
++ Se la persona muore mentre corre il tempo per il ricorso, ci sono sei mesi in più. {dlgs546:40 si verifica durante il termine per la proposizione del ricorso il termine è prorogato di sei mesi}
+> Se nessuno fa ripartire la causa in tempo, il processo si chiude e l'atto del Fisco resta.
+? data della morte; stato della causa; eredi
+~ Mio padre è morto mentre era in causa con il Fisco | Il mio avvocato è morto durante il ricorso tributario | Noi eredi possiamo continuare la causa contro l'Agenzia? | Quanto tempo hanno gli eredi per riprendere la causa sulle tasse? | Mia madre aveva ricevuto la cartella ed è morta prima di fare ricorso | Il commercialista che mi difendeva è stato radiato | La causa tributaria di mio marito si è interrotta per la sua morte | Nessuno ha avvisato i giudici tributari della morte di mio zio | Sono erede e scopro una causa con il Fisco ancora aperta | Il difensore è stato sospeso dall'albo a metà causa
+
+@ ar_ritirare_ricorso_fisco | processo tributario | ritirare il ricorso contro il Fisco
++ Puoi rinunciare: la causa si chiude. {dlgs546:44 Il processo si estingue per rinuncia al ricorso}
++ Chi rinuncia paga le spese degli altri, se non vi accordate diversamente. {dlgs546:44 Il ricorrente che rinuncia deve rimborsare le spese alle altre parti salvo diverso accordo fra loro}
++ La rinuncia si firma di persona, con il difensore. {dlgs546:44 sono sottoscritte dalle parti personalmente o da loro procuratori speciali}
+> Se rinunci, l'atto del Fisco diventa definitivo. Prima chiedi all'ufficio di accordarvi sulle spese.
+? stato della causa; accordo sulle spese
+~ Voglio ritirare il ricorso contro l'Agenzia delle Entrate | Ho pagato la cartella, come chiudo la causa? | Se rinuncio alla causa tributaria devo pagare le spese? | Ho cambiato idea sul ricorso contro il Comune | Come si fa la rinuncia al ricorso tributario? | Posso lasciar perdere la causa con il Fisco? | L'avvocato può rinunciare al posto mio alla causa sulle tasse? | L'ufficio ha annullato tutto, devo ritirare il ricorso? | Mi conviene abbandonare la causa per la TARI? | Non voglio più andare avanti con il ricorso alla corte tributaria
+
+@ ar_legge_fiscale_non_chiara | processo tributario | sanzioni quando la legge fiscale non è chiara
++ Se la regola è davvero incerta, il giudice toglie le sanzioni. {dlgs546:8 dichiara non applicabili le sanzioni non penali previste dalle leggi tributarie} {dlgs546:8 obiettive condizioni di incertezza sulla portata e sull'ambito di applicazione}
+> La tassa resta dovuta: cadono solo le sanzioni. Scrivilo nel ricorso e porta le circolari o le sentenze che si contraddicono.
+? norma incerta; sanzione; circolari o sentenze contrarie
+~ La legge non era chiara e il Fisco mi ha multato lo stesso | Ho sbagliato perché la norma si capiva male | Due circolari dicono cose diverse e mi hanno sanzionato | Nemmeno il commercialista sapeva come si applicava quella tassa | I giudici hanno deciso in modi diversi e io prendo la sanzione | Si possono togliere le sanzioni se la regola fiscale è confusa? | Che cos'è l'obiettiva incertezza nelle tasse? | La norma è cambiata tre volte in un anno e ho sbagliato la dichiarazione | Pago la tassa ma non voglio pagare la sanzione, la legge era ambigua | Era una tassa nuova e nessuno sapeva spiegarla
+
+@ ar_assolto_ma_fisco_chiede | processo tributario | assolto nel penale ma il Fisco chiede ancora le tasse
++ Se sei stato assolto con sentenza definitiva perché il fatto non c'è o non l'hai commesso, quella decisione vale anche nella causa con il Fisco, sugli stessi fatti. {dlgs74:21bis perché il fatto non sussiste o l'imputato non lo ha commesso} {dlgs74:21bis ha, in questo, efficacia di giudicato}
++ La sentenza si può depositare anche in Cassazione, fino a quindici giorni prima. {dlgs74:21bis può essere depositata anche nel giudizio di Cassazione fino a quindici giorni prima}
+> Deposita la sentenza con l'attestazione che è definitiva. Vale solo se il giudice penale ha deciso dopo un dibattimento.
+? sentenza penale; formula di assoluzione; fatti contestati dal Fisco
+~ Sono stato assolto per le fatture false ma l'Agenzia vuole i soldi | Il penale è finito bene, il Fisco continua la causa | L'assoluzione dal reato tributario cancella l'avviso di accertamento? | Il giudice ha detto che il fatto non sussiste e la cartella arriva lo stesso | Posso usare la sentenza penale nella causa tributaria? | Mi hanno prosciolto dall'evasione, devo ancora pagare? | Ho l'assoluzione definitiva e sono in Cassazione contro il Fisco | Per gli stessi fatti il penale mi assolve e i giudici tributari mi condannano | Assolto perché il fatto non costituisce reato, vale contro il Fisco? | Archiviato il penale, resta la causa sulle tasse

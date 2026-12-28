@@ -1,0 +1,184 @@
+# Proprietà, acque, usufrutto, enfiteusi e servitù: punti precisi del codice civile non ancora spiegati (28/12/2026).
+
+@ ar_usucapire_del_comune | proprietà | terreno del Comune o dello Stato usato da anni
++ Le strade, le spiagge, i cimiteri e gli altri beni demaniali non si comprano e non si acquistano con il tempo. {cc:823 sono inalienabili e non possono formare oggetto di diritti a favore di terzi, se non nei modi e nei limiti stabiliti dalle leggi che li riguardano}
++ Lo stesso vale per le strade e i mercati del Comune e della Provincia. {cc:824 sono soggetti al regime del demanio pubblico}
++ Diverso è un terreno che il Comune possiede come un privato qualsiasi: lì valgono le regole normali. {cc:828 alle regole del presente codice}
++ In quel caso per l'usucapione servono vent'anni. {cc:1158 possesso continuato per venti anni}
+> Chiedi all'ufficio patrimonio del Comune come è classificato il terreno.
+? dati del catasto; uso fatto e da quanti anni; come è classificato il terreno; lettere del Comune
+~ Coltivo da trent'anni un pezzo di terra del Comune | Posso diventare padrone di una strada abbandonata? | Il Comune vuole indietro il giardinetto che curo da una vita | La mia recinzione comprende un pezzo di strada comunale da sempre | Ho una baracca su un terreno dello Stato dal 1980 | Vorrei usucapire un'area comunale davanti a casa | Il terreno accanto al fiume è demaniale, posso averlo? | Mio nonno occupava un campo del Comune e ora lo uso io | Si può acquistare con gli anni un pezzo di spiaggia? | Il Comune dice che il mio orto è suo
+
+@ ar_fosso_di_confine | proprietà | fosso fra due terreni: di chi è e chi lo pulisce
++ Il fosso fra due terreni si presume di tutti e due. {cc:897 Ogni fosso interposto tra due fondi si presume comune}
++ È invece di uno solo se serve soltanto agli scoli della sua terra, o se da tre anni la terra scavata viene buttata dalla sua parte. {cc:897 al proprietario che se ne serve per gli scoli delle sue terre, o al proprietario del fondo dalla cui parte è il getto della terra o lo spurgo ammucchiatovi da almeno tre anni}
++ Se è comune le spese si dividono. {cc:1104 Ciascun partecipante deve contribuire nelle spese necessarie per la conservazione e per il godimento della cosa comune}
+> Fotografa da che parte viene buttata la terra quando si pulisce.
+? mappa catastale; chi ha pulito finora; danni da allagamento; regolamento comunale sui fossi
+~ Il fosso fra me e il vicino è pieno di erba, chi lo pulisce? | Il vicino non pulisce il fosso e il mio campo si allaga | Di chi è il fosso sul confine? | Il vicino ha riempito di terra il fosso in comune | Devo pagare metà della pulizia del canale fra i due campi? | Lo scolo tra le due proprietà lo ha sempre tenuto mio padre | Vorrei chiudere il fossato che divide i terreni | Il canaletto fra i nostri giardini è intasato | L'acqua del fosso esce perché l'altro proprietario non fa niente
+
+@ ar_scavare_fosso | proprietà | scavare un fosso o un canale vicino al confine
++ Se il regolamento del Comune non dice altro, il fosso deve stare lontano dal confine almeno quanto è profondo. {cc:891 deve osservare una distanza eguale alla profondità del fosso o canale}
++ La sponda verso il vicino deve essere in pendenza o rinforzata. {cc:891 deve essere a scarpa naturale ovvero munita di opere di sostegno}
+> Chi scava più vicino può essere obbligato a chiudere e a pagare i danni se il terreno frana.
+? profondità e distanza del fosso; regolamento del Comune; danni o crepe
+~ Il vicino ha scavato un canale a ridosso della mia rete | A che distanza posso fare un fosso? | Hanno fatto uno scavo profondo due metri attaccato al mio terreno | Voglio aprire un canale di scolo vicino al confine | Il mio terreno sta franando nel fosso del vicino | Devo scavare per far defluire l'acqua, quali distanze rispetto? | La ruspa del confinante ha aperto una trincea sul bordo | Il fossato nuovo del vicino ha fatto cadere la mia recinzione | Quanto lontano dal confine si scava un canale per irrigare? | Ha approfondito il fosso e ora il muretto cede
+
+@ ar_argine_rotto | proprietà | argine o sponda rotti sul terreno di un altro
++ Se il proprietario non ripara l'argine, chi rischia il danno può farlo da sé con l'autorizzazione urgente del tribunale. {cc:915 ciascuno dei proprietari che hanno sofferto o possono ricevere danno può provvedervi, previa autorizzazione del tribunale, che provvede in via d'urgenza}
++ Vale anche per togliere tronchi, terra o altro che bloccano l'acqua. {cc:916 anche quando si tratta di togliere un ingombro}
++ La spesa si divide fra chi ne ha vantaggio. {cc:917 devono contribuire nella spesa in proporzione del vantaggio che ciascuno ne ritrae}
++ Se però la colpa è di uno solo, paga lui. {cc:917 deriva da colpa di alcuno dei proprietari}
+> Se è un fiume o un torrente pubblico avvisa subito anche la Regione, il Comune o il consorzio di bonifica.
+? foto della sponda; proprietario del terreno; danni già avuti; avvisi mandati
+~ La sponda del torrente nel campo vicino è crollata e l'acqua viene da me | Il vicino non ripara l'argine | Un tronco blocca il ruscello e allaga casa mia | Posso entrare io ad aggiustare la sponda sul terreno di un altro? | Chi paga la riparazione dell'argine rotto? | Il canale è ostruito nel terreno del confinante | A ogni pioggia il rio esce perché l'argine è ceduto | Il proprietario a monte lascia i rami nel corso d'acqua | Dopo l'alluvione nessuno sistema la riva | Vogliono farmi pagare la riparazione dell'argine del vicino
+
+@ ar_travi_nel_muro_comune | proprietà | infilare travi, ganci o tubi nel muro in comune
++ Nel muro in comune puoi appoggiare la tua costruzione e infilare travi, fermandoti a cinque centimetri dall'altra faccia. {cc:884 può immettervi travi, purché le mantenga a distanza di cinque centimetri dalla superficie opposta}
++ Paghi i danni che provochi. {cc:884 a riparare i danni causati dalle opere compiute}
++ Non puoi indebolire il muro. {cc:884 Non può fare incavi nel muro comune, né eseguirvi altra opera che ne comprometta la stabilità}
+> Per i lavori sulla struttura serve un tecnico e di solito anche una pratica in Comune.
+? muro e spessore; lavoro fatto o da fare; crepe; titolo edilizio
+~ Il vicino ha infilato una trave nel muro in comune e da me ci sono crepe | Posso appoggiare la tettoia al muro che abbiamo in comune? | Ha fatto una nicchia nel muro divisorio | La trave del vicino spunta quasi nella mia camera | Voglio murare dei ganci nel muro in comune | Ho il muro in comune e lui ci ha messo la canna fumaria | Il confinante ha bucato il muro fra le due case | Posso attaccare il soppalco alla parete divisa con il vicino? | Ha messo catene di ferro che attraversano il muro | Il muro tra i due appartamenti trema da quando ha fatto i lavori
+
+@ ar_demolire_casa_attaccata | proprietà | demolire una casa attaccata a quella del vicino
++ Chi abbatte un edificio che sta su un muro in comune può rinunciare al muro, ma deve fare le opere necessarie per non danneggiare il vicino. {cc:883 deve farvi le riparazioni e le opere che la demolizione rende necessarie per evitare ogni danno al vicino}
+> Prima della demolizione fai fare a un tecnico le foto e lo stato della casa accanto: evita discussioni dopo.
+? progetto di demolizione; stato del muro; impermeabilizzazione prevista; danni già visibili
+~ Il vicino demolisce la sua casa e il mio muro resta scoperto | Hanno abbattuto il fabbricato accanto e adesso ho infiltrazioni | Voglio buttare giù il vecchio rudere attaccato alla casa di un altro | La demolizione accanto ha lasciato la mia parete senza intonaco | Chi protegge il muro dopo la demolizione? | Demoliscono la palazzina a fianco e ho paura per la mia | Dopo l'abbattimento della casa vicina entra il freddo | Il costruttore ha tolto l'edificio e il muro comune è pericolante | Posso abbattere la mia parte di una casa a schiera? | L'impresa che ha demolito non vuole coprire il mio muro
+
+@ ar_bene_requisito | proprietà | casa o bene preso per un'emergenza
++ In casi gravi e urgenti l'autorità può prendere in uso una casa, un terreno o un mezzo. {cc:835 può essere disposta la requisizione dei beni mobili o immobili}
++ Al proprietario spetta un'indennità giusta. {cc:835 Al proprietario è dovuta una giusta indennità}
+> Fai mettere per iscritto lo stato del bene quando lo consegni e quando lo riprendi.
+> Contro l'ordine si può fare ricorso: i tempi sono brevi.
+? ordine ricevuto; durata; stato del bene; somme offerte
+~ Il Comune ha requisito il mio albergo per gli sfollati | Dopo il terremoto hanno preso il mio capannone | Il sindaco vuole usare la mia casa vuota per una famiglia | Mi hanno requisito il trattore durante l'alluvione | Quanto mi pagano se requisiscono un mio immobile? | La Prefettura ha occupato il mio terreno per le tende | Possono prendermi la seconda casa per un'emergenza? | Hanno usato la mia palestra come centro di accoglienza | La requisizione è finita ma non mi ridanno le chiavi | Mi restituiscono la casa requisita tutta rovinata
+
+@ ar_enfiteusi_miglioramenti | proprietà | lavori fatti su un terreno a livello o in enfiteusi
++ Quando l'enfiteusi finisce, chi ha migliorato il terreno riceve l'aumento di valore. {cc:975 spetta il rimborso dei miglioramenti nella misura dell'aumento di valore conseguito dal fondo}
++ Fino al pagamento può tenere il terreno, se ha dato qualche prova dei lavori in causa. {cc:975 compete la ritenzione del fondo fino a quando non è soddisfatto il suo credito}
+> Conserva fatture, foto e perizie dei lavori fatti negli anni.
+? atto di enfiteusi; lavori e spese; valore prima e dopo; data di fine
+~ Il proprietario del livello rivuole il terreno dove ho piantato la vigna | Ho costruito una stalla su un terreno in enfiteusi | Finisce l'enfiteusi, mi pagano i lavori? | La curia vuole indietro il campo che la mia famiglia ha bonificato | Chi mi rimborsa l'uliveto piantato sul terreno a livello? | L'enfiteusi scade e ho speso tanto per l'irrigazione | Posso tenere il fondo finché non mi pagano le migliorie? | Il concedente dice che le opere restano a lui gratis | Mio padre aveva migliorato un terreno in enfiteusi dell'ente | Alla fine del livello posso togliere la serra?
+
+@ ar_enfiteusi_vendere | proprietà | vendere o ereditare un terreno in enfiteusi
++ Chi ha il terreno in enfiteusi può vendere il suo diritto o lasciarlo in eredità. {cc:965 L'enfiteuta può disporre del proprio diritto, sia per atto tra vivi, sia per atto di ultima volontà}
++ Al vecchio proprietario non si deve pagare niente per la vendita. {cc:965 Per l'alienazione del diritto dell'enfiteuta non è dovuta alcuna prestazione al concedente}
++ Il canone lo devono tutti gli eredi insieme finché non dividono. {cc:961 grava solidalmente su tutti i coenfiteuti e sugli eredi dell'enfiteuta finchè dura la comunione}
++ Chi compra risponde anche dei canoni vecchi non pagati. {cc:967 il nuovo enfiteuta è obbligato solidalmente col precedente al pagamento dei canoni non soddisfatti}
+> Prima di vendere conviene valutare l'affrancazione: chi compra preferisce un terreno senza livello.
+? atto di enfiteusi o visura con «livellario»; canoni pagati; eredi; prezzo
+~ Posso vendere un terreno che risulta a livello? | Il notaio ha trovato la scritta livellario sulla casa che vendo | Ho ereditato un campo in enfiteusi con i miei fratelli | Compro un terreno enfiteutico, che cosa rischio? | Devo chiedere il permesso alla parrocchia per vendere il terreno a livello? | Chi paga il canone enfiteutico dopo la morte di mio padre? | Il vecchio enfiteuta non ha pagato i canoni e li chiedono a me | La banca non mi dà il mutuo perché il terreno è un livello | Si può lasciare per testamento un terreno in enfiteusi? | L'ente concedente vuole una percentuale sulla vendita
+
+@ ar_usufrutto_soldi | proprietà | usufrutto su soldi, conto o titoli
++ Chi ha l'usufrutto su denaro o altre cose che si consumano può usarle, ma alla fine ne deve il valore. {cc:995 l'usufruttuario ha diritto di servirsene e ha l'obbligo di pagarne il valore al termine dell'usufrutto}
++ Per incassare un capitale in usufrutto devono firmare tutti e due. {cc:1000 è necessario il concorso del titolare del credito e dell'usufruttuario}
++ Il capitale incassato va investito e gli interessi vanno a chi ha l'usufrutto. {cc:1000 dev'essere investito in modo fruttifero e su di esso si trasferisce l'usufrutto}
+> Fate un inventario delle somme alla partenza: senza, dopo anni è difficile dire quanto si deve restituire.
+? testamento o atto; saldo e titoli alla data di partenza; movimenti; accordi con la banca
+~ Mia madre ha l'usufrutto dei soldi in banca di papà | L'usufruttuaria sta spendendo tutto il conto | Ho la nuda proprietà di un deposito e la vedova preleva | Chi incassa gli interessi dei titoli in usufrutto? | La banca chiede la firma di entrambi per svincolare i buoni | Alla morte dell'usufruttuario chi mi ridà i soldi? | Sono usufruttuaria dei titoli di stato di mio marito | I figli non vogliono firmare per incassare il capitale | Come si investe una somma se c'è l'usufrutto?
+
+@ ar_usufrutto_azioni | società | usufrutto sulle azioni o quote di una società
++ Di regola in assemblea vota chi ha l'usufrutto, se non vi siete accordati in modo diverso. {cc:2352 il diritto di voto spetta, salvo convenzione contraria, al creditore pignoratizio o all'usufruttuario}
++ Il diritto di comprare le nuove azioni resta invece al socio. {cc:2352 Se le azioni attribuiscono un diritto di opzione, questo spetta al socio}
++ Per le quote di srl vale la stessa regola. {cc:2471bis Salvo quanto disposto dal terzo comma dell'articolo che precede, si applicano le disposizioni dell'articolo 2352}
+> Gli utili distribuiti spettano a chi ha l'usufrutto: scrivete nell'atto che cosa succede alle riserve.
+? atto di usufrutto; statuto; decisioni prese in assemblea; utili distribuiti
+~ Papà mi ha dato le quote ma si è tenuto l'usufrutto, chi vota? | Ho la nuda proprietà delle azioni e non mi fanno votare | Chi prende gli utili se le quote sono in usufrutto? | La vedova con l'usufrutto delle azioni ha votato contro di noi | Vorrei donare la srl ai figli tenendo l'usufrutto | L'usufruttuario delle quote ha approvato il bilancio senza di me | Aumento di capitale con le azioni in usufrutto | Nudo proprietario di quote: posso vedere i conti? | Mio padre usufruttuario decide tutto in assemblea | Alla morte dell'usufruttuario le azioni sono libere?
+
+@ ar_usufrutto_casa_crollata | proprietà | casa in usufrutto crollata, bruciata o espropriata
++ Se crolla solo una parte, l'usufrutto resta su quello che rimane. {cc:1016 l'usufrutto si conserva sopra ciò che rimane}
++ Se crolla tutta la casa, chi ha l'usufrutto può usare il terreno e i materiali. {cc:1018 l'usufruttuario ha diritto di godere dell'area e dei materiali}
++ Se il danno è colpa di un altro, l'usufrutto passa sull'indennizzo. {cc:1017 l'usufrutto si trasferisce sull'indennità dovuta dal responsabile del danno}
++ Lo stesso succede se la casa viene espropriata. {cc:1020 l'usufrutto si trasferisce sull'indennità relativa}
+> Avvisa subito l'assicurazione: controlla nella polizza chi incassa il risarcimento.
+? causa del crollo; polizza; atto di usufrutto; somme offerte o pagate
+~ La casa di mia madre usufruttuaria è bruciata | Il terremoto ha distrutto la casa che ho in usufrutto | Espropriano il terreno su cui ho l'usufrutto | Chi prende i soldi dell'assicurazione, io o l'usufruttuario? | Posso ricostruire se mio zio ha l'usufrutto? | L'usufrutto finisce se la casa crolla? | Un camion ha abbattuto la casa in usufrutto | La casa in usufrutto è inagibile dopo la frana | Il Comune paga l'esproprio al proprietario o a chi ha l'usufrutto?
+
+@ ar_usufrutto_riparazioni_rifiutate | proprietà | proprietario che non fa i lavori nella casa in usufrutto
++ Se il proprietario rifiuta o ritarda senza motivo le riparazioni grandi, può farle chi ha l'usufrutto. {cc:1006 è in facoltà dell'usufruttuario di farle eseguire a proprie spese}
++ Le spese gli vengono rimborsate alla fine dell'usufrutto, senza interessi. {cc:1006 Le spese devono essere rimborsate alla fine dell'usufrutto senza interesse}
++ Fino al rimborso può tenere la casa riparata. {cc:1006 A garanzia del rimborso l'usufruttuario ha diritto di ritenere l'immobile riparato}
+> Prima dei lavori manda una richiesta scritta con il preventivo e un termine per rispondere.
+? lavori necessari e preventivi; richieste scritte; atto di usufrutto; urgenza
+~ I nudi proprietari non vogliono rifare il tetto | Ho l'usufrutto e la casa sta cadendo a pezzi | Mia madre usufruttuaria ha pagato lei il tetto, chi la rimborsa? | Il proprietario dice che i muri portanti deve sistemarli chi abita | Posso rifare le fondamenta e farmi ridare i soldi? | Ho anticipato la ristrutturazione da usufruttuario | Mio figlio nudo proprietario non risponde sulle riparazioni | Il solaio è pericoloso e chi ha la nuda proprietà si rifiuta | Gli eredi devono restituire i lavori pagati dall'usufruttuaria? | Quando mi rimborsano le spese straordinarie fatte da usufruttuario?
+
+@ ar_usufrutto_alberi | proprietà | tagliare alberi e legna su un terreno in usufrutto
++ Nei boschi da legna chi ha l'usufrutto può fare solo i tagli normali, mantenendo il bosco com'era. {cc:989 l'usufruttuario può procedere ai tagli ordinari, curando il mantenimento dell'originaria consistenza dei boschi o dei filari}
++ Gli alberi da frutto morti o caduti sono suoi, ma deve ripiantarne altri. {cc:991 appartengono all'usufruttuario, ma questi ha l'obbligo di sostituirne altri}
++ Gli altri frutti del terreno gli spettano per tutta la durata. {cc:984 I frutti naturali e i frutti civili spettano all'usufruttuario per la durata del suo diritto}
+> Per il taglio di un bosco serve quasi sempre anche la pratica in Regione o in Comune.
+? atto di usufrutto; tipo di alberi; tagli già fatti; permessi
+~ Posso vendere la legna del terreno in usufrutto? | Mio zio usufruttuario ha abbattuto i noci secolari | Gli ulivi caduti sul terreno in usufrutto di chi sono? | Ho l'usufrutto di un frutteto e alcune piante sono morte | Chi raccoglie le olive, il proprietario o l'usufruttuario? | La zia ha l'usufrutto del castagneto e lo fa tagliare | Devo ripiantare gli alberi seccati se ho solo l'usufrutto? | Il nudo proprietario non vuole che tagli la legna | L'usufruttuaria ha venduto i pioppi a una ditta
+
+@ ar_usufrutto_qualcuno_occupa | proprietà | qualcuno occupa o danneggia un bene in usufrutto
++ Chi ha l'usufrutto deve avvisare il proprietario se un altro occupa o danneggia il bene; se tace paga i danni. {cc:1012 l'usufruttuario è tenuto a fargliene denunzia e, omettendola, è responsabile dei danni}
++ Per le cause sulle servitù deve chiamare anche il proprietario. {cc:1012 egli deve in questi casi chiamare in giudizio il proprietario}
++ Le spese delle cause si dividono secondo l'interesse di ciascuno. {cc:1013 sono sopportate dal proprietario e dall'usufruttuario in proporzione del rispettivo interesse}
+> L'avviso va dato per iscritto e subito.
+? chi occupa e da quando; atto di usufrutto; avvisi mandati; danni
+~ Il vicino ha spostato il confine sul terreno di cui ho l'usufrutto | L'usufruttuaria sapeva dell'occupazione e non ci ha detto niente | Chi fa causa, io usufruttuario o il proprietario? | Ho la nuda proprietà e scopro che un estraneo usa il campo | Il confinante passa sul terreno in usufrutto a mia madre | Chi paga l'avvocato se la casa è in usufrutto? | Sono usufruttuario e mi hanno occupato la cantina | Mio fratello usufruttuario ha lasciato che il vicino costruisse sul nostro terreno | Devo avvisare i nudi proprietari dei danni? | Causa per una servitù sul terreno in usufrutto
+
+@ ar_servitu_cancello | proprietà | cancello messo su un terreno dove passa un altro
++ Il proprietario può chiudere il terreno, ma deve lasciare a chi ha il passaggio un ingresso libero e comodo. {cc:1064 il proprietario deve lasciarne libero e comodo l'ingresso a chi ha un diritto di servitù}
++ Non può fare niente che riduca il passaggio o lo renda più scomodo. {cc:1067 non può compiere alcuna cosa che tenda a diminuire l'esercizio della servitù o a renderlo più incomodo}
+> Di solito basta dare chiavi e telecomandi a tutti, con un cancello che si apre facilmente anche per visitatori e corrieri.
+? atto della servitù; tipo di cancello; chiavi consegnate; chi deve passare
+~ Posso mettere una sbarra se il vicino ha il diritto di passare? | Mi hanno dato una sola chiave per il cancello della servitù | Il cancello automatico si rompe e io resto fuori casa | Voglio chiudere il mio cortile ma c'è un passaggio | I corrieri non riescono a entrare perché il vicino ha chiuso | Ha messo una catena sulla stradina di accesso al mio campo | Il vicino di notte chiude il cancello con il lucchetto | Pretendono che scenda ogni volta ad aprire un cancello pesante
+
+@ ar_servitu_come_usarla | proprietà | in che modo si può usare una servitù
++ La servitù si usa come dice l'atto, o come si è sempre fatto. {cc:1065 non può usarne se non a norma del suo titolo o del suo possesso}
++ Nel dubbio vale la via che serve a chi passa e pesa di meno sull'altro. {cc:1065 col minor aggravio del fondo servente}
++ Comprende tutto quello che è necessario per usarla. {cc:1064 comprende tutto ciò che è necessario per usarne}
++ In caso di lite sul possesso si guarda come è stata usata l'anno prima. {cc:1066 si ha riguardo alla pratica dell'anno antecedente}
+> Per prima cosa recupera l'atto: spesso dice larghezza, orari e se si può passare con i mezzi.
+? atto di acquisto o di servitù; uso fatto finora; mezzi e orari; foto
+~ Ho il passaggio a piedi, posso passare con la macchina? | L'atto dice solo servitù di passaggio e il vicino mi vieta il trattore | Posso parcheggiare sulla strada di servitù? | Il vicino pretende che passi solo in certi orari | La servitù è larga due metri e il camion non passa | Fino a dove arriva il mio diritto di passare? | Posso far passare anche i miei ospiti dalla servitù? | Non è scritto come si usa il passaggio | Il vicino mi impedisce di sistemare la strada della servitù | Ho sempre portato gli animali da lì e ora non vuole più
+
+@ ar_servitu_finita_un_solo_padrone | proprietà | servitù quando i due terreni diventano di una sola persona
++ Se i due terreni diventano dello stesso proprietario la servitù finisce. {cc:1072 La servitù si estingue quando in una sola persona si riunisce la proprietà del fondo dominante con quella del fondo servente}
++ Se poi li vende separati e restano opere visibili, come una strada, la servitù può nascere di nuovo da sola. {cc:1062 s'intende stabilita attivamente e passivamente a favore e sopra ciascuno dei fondi separati}
+> Quando si rivende uno dei due terreni scrivi chiaramente nell'atto se il passaggio c'è o non c'è.
+? atti di acquisto; date; segni visibili del passaggio; accordi scritti
+~ Ho comprato anche il terreno del vicino, la servitù esiste ancora? | Il vecchio proprietario aveva tutti e due i campi | La servitù è finita perché lui ha comprato la mia parte? | Vendo una delle mie due case, il passaggio resta? | I due lotti erano di mio nonno e poi li ha divisi | Se unisco i terreni devo cancellare la servitù? | Nell'atto c'è una servitù ma i fondi erano della stessa persona | Ho ereditato entrambi i terreni con un passaggio in mezzo | Dopo la fusione dei due fondi rivendo solo quello dietro | Chi compra l'altra metà potrà passare da me?
+
+@ ar_turni_acqua | proprietà | turni dell'acqua per irrigare e acqua che non basta
++ Se l'acqua manca, sta senza chi doveva prenderla in quel momento. {cc:1092 deve essere sopportata da chi ha diritto di prenderla e di usarla nel tempo in cui la deficienza si verifica}
++ Fra più utenti si ferma prima chi ha il diritto più recente. {cc:1092 deve essere sopportata prima da quelli che hanno titolo o possesso più recente}
++ Il giudice può cambiare i turni. {cc:1092 può modificare o limitare i turni di utilizzazione}
++ Chi vende l'acqua deve ridurre il prezzo se ne dà meno. {cc:1092 è tenuto a una proporzionale diminuzione del corrispettivo}
+> Tieni un quaderno con giorni, ore e quantità: serve per dimostrare chi prende più del dovuto.
+? regolamento del consorzio o atto; turni; siccità; canoni pagati
+~ Il vicino prende l'acqua nel mio turno | Con la siccità non arriva più acqua al mio campo | Chi resta senza acqua per primo se il canale è basso? | Il consorzio irriguo ha cambiato i turni | Pago l'acqua per irrigare ma ne ricevo la metà | Gli agricoltori a monte si prendono tutta l'acqua | Ho il diritto all'acqua da più tempo degli altri | Il turno di notte è toccato sempre a me | L'acqua della sorgente non basta per tutti | Posso chiedere uno sconto se l'acqua per i campi è poca?
+
+@ ar_canale_manutenzione | proprietà | chi tiene puliti canali e tubi che passano su un altro terreno
++ Se l'atto non dice altro, il canale lo deve tenere pulito a sue spese chi usa l'acqua. {cc:1090 sia mantenuto convenientemente spurgato e le sue sponde siano tenute in stato di buona manutenzione a spese del proprietario del fondo dominante}
++ Chi fornisce l'acqua cura invece la fonte e il percorso fino al punto di consegna. {cc:1091 fino al punto in cui ne fa la consegna}
++ I lavori vanno fatti nel tempo e nel modo che disturbano di meno. {cc:1069 deve scegliere il tempo e il modo che siano per recare minore incomodo al proprietario del fondo servente}
+> Se il canale rotto allaga il tuo terreno, manda una richiesta scritta di riparazione con le foto.
+? atto della servitù; percorso del canale; danni; chi usa l'acqua
+~ Il canale del vicino passa da me ed è pieno di fango | Chi paga la pulizia della condotta che attraversa il mio terreno? | Le sponde del canale irriguo stanno franando sul mio campo | Il vicino vuole scavare in giardino per riparare il suo tubo | La condotta che porta acqua a lui ha allagato la mia cantina | Devo far entrare gli operai per pulire il canale di un altro? | L'acquedotto rurale che passa da me è rotto | Chi ripara la tubatura che attraversa due proprietà? | Il canale non viene spurgato da anni e puzza
+
+@ ar_abbandonare_terreno_servitu | proprietà | liberarsi delle spese di una strada o servitù
++ Se per legge o per contratto devi pagare tu le spese della servitù, puoi liberartene lasciando il terreno al vicino. {cc:1070 può sempre liberarsene, rinunziando alla proprietà del fondo servente a favore del proprietario del fondo dominante}
++ Se la servitù occupa solo una striscia, puoi lasciare solo quella. {cc:1070 la rinunzia può limitarsi alla parte stessa}
+> Serve un atto scritto dal notaio e la registrazione nei registri immobiliari.
+? atto della servitù; spese richieste; parte di terreno interessata
+~ Devo mantenere la strada per il vicino e costa troppo | Vorrei regalare al vicino la striscia dove passa | Come mi libero delle spese della servitù sul mio terreno? | Il contratto mi obbliga a riparare il ponticello per l'altro | Posso rinunciare al pezzo di terra con la strada? | Mi chiedono di asfaltare il passaggio che uso solo in parte | Non voglio più pagare la manutenzione della servitù | Cedere al confinante la parte di terreno gravata | Il muro di sostegno della stradina lo devo pagare io per sempre? | Preferisco dare via il terreno piuttosto che pagare i lavori della strada
+
+@ ar_trovato_in_mare | proprietà | cose trovate in mare o portate a riva
++ Chi trova un relitto deve denunciarlo entro tre giorni all'autorità marittima più vicina. {codnav:510 entro tre giorni dal ritrovamento}
++ Chi denuncia e consegna ha il rimborso delle spese e un premio: un terzo del valore se la cosa era in mare, meno se era sulla riva. {codnav:510 ha diritto al rimborso delle spese e a un premio pari alla terza parte del valore delle cose ritrovate, se il ritrovamento è avvenuto in mare}
++ Le cose che il mare porta a riva seguono leggi speciali. {cc:933 sono regolati dalle leggi speciali}
+> Anfore e altri oggetti antichi non si toccano: avvisa la Capitaneria o la Soprintendenza.
+? che cosa e dove; data; foto; denuncia fatta
+~ Ho trovato un gommone alla deriva | Il mare ha portato a riva un motore fuoribordo | Ho pescato un'anfora con la rete | Posso tenere una boa trovata sulla spiaggia? | Dopo la mareggiata c'era una canoa senza nome | Ho recuperato un relitto mentre facevo immersioni | A chi si consegna un oggetto trovato in mare? | Mi spetta un premio se riporto una barca alla deriva? | Sul lido è arrivato un carico perso da una nave | Ho trovato un'ancora antica sul fondo
+
+@ ar_muro_a_un_metro | proprietà | muro del vicino a meno di un metro e mezzo dal confine
++ Se il muro del vicino è troppo vicino al confine puoi chiedere di appoggiarti, pagando metà del muro e il terreno che occupi. {cc:875 pagando, oltre il valore della metà del muro, il valore del suolo da occupare con la nuova fabbrica}
++ Il vicino può evitarlo portando il muro sul confine oppure tirandolo indietro alla distanza giusta. {cc:875 salvo che il proprietario preferisca estendere il suo muro sino al confine}
++ Fra costruzioni non unite la distanza minima è di tre metri, o quella maggiore del Comune. {cc:873 devono essere tenute a distanza non minore di tre metri}
+> Controlla sempre il regolamento edilizio: spesso impone cinque metri dal confine e vieta di costruire attaccati.
+? distanza misurata; regolamento comunale; progetto; data del muro del vicino
+~ Il garage del vicino è a un metro dal confine, posso costruire contro? | Vorrei ampliare la casa fino al muro del vicino | Fra il mio terreno e il muro di lui c'è uno spazio inutile | Il vicino ha costruito a ottanta centimetri dal confine | Posso occupare la striscia fra il confine e il suo muro? | Mi conviene costruire in aderenza al fabbricato arretrato? | Quanto pago per appoggiarmi al muro del confinante? | Il muro dell'altro non è sul confine ma poco dietro | Lui ha costruito per primo troppo vicino, io che posso fare? | Ho un corridoio di un metro fra le due case pieno di immondizia

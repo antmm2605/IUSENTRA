@@ -425,7 +425,8 @@ def test_con_una_proposta_in_attesa_un_no_la_lascia_cadere_e_non_interroga_lex(c
 # ---------------------------------------------------------------- capacità che leggono
 
 
-@pytest.mark.parametrize("rifiuto", ["No, non è questo.", "non intendevo questo", "no, non è questo che ti ho chiesto"])
+@pytest.mark.parametrize("rifiuto", ["No, non è questo.", "non intendevo questo", "no, non è questo che ti ho chiesto",
+                                     "Ha capito male.", "Era un'altra cosa.", "Mi ha capito male, avvocato"])
 @pytest.mark.parametrize("altre", [None, {"nomi": ["sfratto per morosità"], "domanda": "non mi paga l'affitto"}])
 def test_non_e_questo_con_una_scrittura_in_attesa_la_fa_cadere(chiamata, rifiuto, altre):
     """Revisione di sicurezza del 28/12/2026: «no, non è questo» rispondeva subito e lasciava valida la conferma, così un
@@ -438,6 +439,40 @@ def test_non_e_questo_con_una_scrittura_in_attesa_la_fa_cadere(chiamata, rifiuto
     assert "conferma_lex" not in chiamata.stato()
     chiamata.dico("sì, confermo")
     assert chiamata.lex.scritture == []
+
+
+def test_una_frase_non_capita_non_lascia_valida_la_conferma(chiamata, monkeypatch):
+    """La frase capita male dal riconoscimento non è una conferma: la proposta non può restare eseguibile a sua insaputa."""
+    from web.services import lex_colloquio_naturale as naturale
+
+    chiamata.dico("Prendi nota: comprare le marche da bollo")
+    monkeypatch.setattr(naturale, "capisci", lambda *_: naturale.NON_CAPITA)
+    chiamata.dico("Fori P3 stamma lira")
+    assert "conferma_lex" not in chiamata.stato()
+    chiamata.dico("sì, confermo")
+    assert chiamata.lex.scritture == []
+
+
+def test_rifiutare_una_scelta_toglie_anche_la_conferma_rimasta(chiamata):
+    chiamata.dico("Prendi nota: comprare le marche da bollo")
+    chiamata.aggiungi(scelta_lex={"nomi": ["recesso del conduttore", "sfratto per morosità"], "domanda": "la casa"})
+    chiamata.dico("nessuna di queste")
+    assert "conferma_lex" not in chiamata.stato()
+
+
+def test_confermo_senza_nulla_in_attesa_risponde_subito(chiamata):
+    """Telefonata del 28/12/2026: dopo il rifiuto, «sì, confermo» partiva in una ricerca di venti secondi."""
+    chiamata.dico("Prendi nota: comprare le marche da bollo")
+    chiamata.dico("no, non è questo")
+    comandi = list(chiamata.lex.comandi)
+    assert chiamata.dico("Sì, confermo.")["text"].startswith("Non ho operazioni in sospeso da confermare")
+    assert chiamata.lex.comandi == comandi and chiamata.lex.scritture == []
+
+
+def test_la_nota_dettata_con_a_non_tiene_la_preposizione(chiamata):
+    """«Prendi nota, comprare le marche» sentito «prendi nota a comprare le marche» (telefonata del 28/12/2026)."""
+    chiamata.dico("Prendi nota a comprare le marche da bollo")
+    assert chiamata.lex.comandi[-1] == "aggiungi alle mie note “Comprare le marche da bollo”"
 
 
 def test_lettura_di_un_articolo_dal_testo_ufficiale(chiamata, monkeypatch):

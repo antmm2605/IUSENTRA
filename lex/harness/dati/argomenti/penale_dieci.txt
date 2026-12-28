@@ -1,0 +1,207 @@
+# Articoli del codice penale mai citati prima (28/12/2026). Importi in lire della norma: mai detti.
+
+@ ar_ferito_grave_processo | penale | ferite gravi causate in un incidente stradale: accusa penale
++ Chi ferisce gravemente qualcuno violando le regole della strada rischia da tre mesi a un anno; da uno a tre anni se le ferite sono gravissime. {cp:590bis con violazione delle norme sulla disciplina della circolazione stradale} {cp:590bis la reclusione da tre mesi a un anno per le lesioni gravi e da uno a tre anni per le lesioni gravissime}
++ Se non ci sono aggravanti, come l'alcol o la droga, il processo parte solo con la querela del ferito. {cp:590bis Il delitto è punibile a querela della persona offesa se non ricorre alcuna delle circostanze aggravanti previste dal presente articolo}
+> Le ferite sono gravi, di regola, se la malattia dura più di quaranta giorni. Risarcire presto il ferito, tramite l'assicurazione, può chiudere la causa penale.
+? verbale dell'incidente; referti e giorni di prognosi; esito dell'alcoltest
+~ Ho investito una signora e ha una prognosi di sessanta giorni | Mi accusano di lesioni stradali gravi | Nell'incidente il motociclista si è rotto il bacino e ora sono indagato | Rischio il carcere se ho ferito qualcuno con la macchina? | Il ferito può ritirare la querela per l'incidente? | Per le lesioni stradali mi tolgono la patente? | Avevo bevuto e ho mandato uno in ospedale con l'auto | Il pedone è rimasto invalido, che processo mi aspetta? | L'assicurazione ha pagato il ferito, il penale va avanti? | Mio figlio al volante ha ferito l'amico che era con lui | Sono la vittima e voglio che chi guidava sia punito
+
+@ ar_conseguenza_non_voluta | penale | morte o ferite non volute durante un altro reato
++ Chi commette apposta un reato e, senza volerlo, provoca la morte o il ferimento di qualcuno risponde anche di questo, con pene aumentate. {cp:586 Quando da un fatto preveduto come delitto doloso deriva, quale conseguenza non voluta dal colpevole, la morte o la lesione di una persona} {cp:586 le pene stabilite negli articoli 589 e 590 sono aumentate}
+> È il caso di chi vende droga a una persona che poi muore, o dell'anziano che ha un malore durante una rapina. Si discute se la conseguenza si poteva prevedere.
+? atti ricevuti; referti o autopsia; ricostruzione dei fatti
+~ Ha venduto una dose e il ragazzo è morto | Durante il furto la padrona di casa ha avuto un infarto | Scappando dopo la rapina ha fatto cadere un passante | Non volevo fargli male, volevo solo rubare la borsa | L'amico è morto con la droga che gli avevo dato io | Mio figlio è accusato di morte come conseguenza di altro reato | La vittima della truffa si è uccisa, ne risponde il truffatore? | Lo inseguivano dopo lo scippo ed è finito sotto un'auto | L'anziano è morto di paura quando sono entrati i ladri | Che cosa rischia chi cede stupefacenti se l'altro va in overdose?
+
+@ ar_gravidanza_persa_colpa | penale | gravidanza persa per colpa di un altro
++ Chi per colpa fa perdere il bambino a una donna rischia da tre mesi a due anni. {cp:593bis Chiunque cagiona a una donna per colpa l'interruzione della gravidanza è punito con la reclusione da tre mesi a due anni}
++ Se il bambino nasce prima del tempo la pena scende fino alla metà. {cp:593bis Chiunque cagiona a una donna per colpa un parto prematuro è punito con la pena prevista dal primo comma, diminuita fino alla metà}
++ È più alta se il datore non ha rispettato le regole di sicurezza sul lavoro. {cp:593bis se il fatto è commesso con la violazione delle norme poste a tutela del lavoro la pena è aumentata}
+> Si può chiedere anche il risarcimento, sia la madre sia il padre. Fatti dare subito tutta la cartella clinica.
+? cartella clinica; settimana di gravidanza; che cosa è successo
+~ Ho perso il bambino dopo l'incidente in auto | In ospedale mi hanno mandata a casa e il giorno dopo ho perso il bimbo | Mi facevano sollevare pesi e ho avuto un aborto spontaneo | Il ginecologo non si è accorto di niente e la gravidanza è finita | Mia moglie ha perso il figlio per colpa di chi l'ha tamponata | Mio figlio è nato prematuro dopo una caduta in negozio | Il datore non mi ha cambiato mansione e ho perso la gravidanza | Si può denunciare chi ha causato un aborto senza volerlo? | Mi spetta un risarcimento per la gravidanza persa? | Al pronto soccorso hanno sbagliato e il battito non c'era più
+
+@ ar_aborto_imposto | penale | aborto fatto contro la volontà della donna
++ Far abortire una donna senza il suo consenso si punisce con la reclusione da quattro a otto anni. {cp:593ter Chiunque cagiona l'interruzione della gravidanza senza il consenso della donna è punito con la reclusione da quattro a otto anni}
++ Il consenso strappato con minacce, violenza o inganno non vale. {cp:593ter Si considera come non prestato il consenso estorto con violenza o minaccia ovvero carpito con l'inganno}
++ La stessa pena vale per chi picchia una donna incinta e le fa perdere il bambino. {cp:593ter provochi l'interruzione della gravidanza con azioni dirette a provocare lesioni alla donna}
+> In caso di pericolo chiama il 112 o il 1522, il numero gratuito contro la violenza. Conserva referti e messaggi.
+? referti medici; messaggi; testimoni
+~ Il mio compagno mi ha costretta ad abortire | Mi ha picchiata e ho perso il bambino | I miei genitori mi hanno obbligata a interrompere la gravidanza | Mi hanno dato una pastiglia di nascosto e ho abortito | Mia sorella è stata minacciata perché abortisse | Ho firmato in ospedale solo perché avevo paura di lui | Mio marito mi ha dato calci nella pancia quando ero incinta | È reato obbligare una donna ad abortire? | Il fidanzato ha detto che mi lasciava in strada se tenevo il figlio | Una ragazza straniera è stata portata ad abortire con la forza
+
+@ ar_diffamazione_verita | penale | diffamazione quando quello che ho detto è vero
++ Di regola, chi offende la reputazione di un altro non può difendersi dicendo che il fatto era vero. {cp:596 non è ammesso a provare, a sua discolpa, la verità o la notorietà del fatto attribuito alla persona offesa}
++ La prova però è ammessa se la persona offesa è un pubblico ufficiale e si parla del suo lavoro, se per quel fatto c'è un processo contro di lei, o se è lei a chiederlo. {cp:596 la prova della verità del fatto medesimo è però sempre ammessa} {cp:596 se la persona offesa è un pubblico ufficiale ed il fatto ad esso attribuito si riferisce all'esercizio delle sue funzioni}
+> Per i giornalisti e per chi critica, valgono il diritto di cronaca e di critica: fatto vero, interesse pubblico, parole misurate.
+? testo esatto e dove è stato scritto; prove del fatto; querela ricevuta
+~ Ho scritto la verità e mi hanno querelato lo stesso | Se quello che dico è vero, è diffamazione? | Ho detto a tutti che è un ladro, ed è stato condannato davvero | Ho raccontato sui social che il vigile prende soldi | Posso dimostrare che il fatto che ho raccontato è vero? | Mi ha denunciato per diffamazione ma ho le prove | Ho scritto una recensione cattiva ma tutto vero | Ho detto ai vicini che ha tradito la moglie, era la verità | Un giornalista che scrive cose vere può essere condannato? | Ho avvisato i clienti che quella ditta non paga gli operai
+
+@ ar_ridotto_schiavitu | penale | persona costretta a lavorare o a mendicare come schiava
++ Tenere una persona sottomessa e costringerla a lavorare, a prostituirsi o a chiedere l'elemosina si punisce con la reclusione da otto a venti anni. {cp:600 riduce o mantiene una persona in uno stato di soggezione continuativa, costringendola a prestazioni lavorative o sessuali} {cp:600 è punito con la reclusione da otto a venti anni}
++ Basta approfittare della sua debolezza o del suo bisogno, anche senza botte. {cp:600 approfittamento di una situazione di vulnerabilità, di inferiorità fisica o psichica o di una situazione di necessità}
+> Chi è straniero e denuncia può avere un permesso di soggiorno di protezione. Il numero verde contro la tratta è 800 290 290.
+? luogo e persone coinvolte; documenti trattenuti; messaggi o testimoni
+~ Mi hanno tolto il passaporto e lavoro senza paga | Una ragazza è costretta a prostituirsi per pagare il viaggio | Nel campo vivono in baracche e non possono andarsene | Obbligano dei bambini a chiedere l'elemosina | La signora tiene la domestica chiusa in casa senza stipendio | Mi hanno portato in Italia con una promessa e ora devo restituire trentamila euro | Il mio vicino tiene un uomo a lavorare come uno schiavo | Mia cugina è stata venduta a una famiglia per sposarsi | Lavoravo sedici ore al giorno e mi minacciavano | Come può uscire dallo sfruttamento una persona senza documenti?
+
+@ ar_materiale_minori | penale | immagini illegali di minorenni ricevute o trovate
++ Anche solo tenere, o guardare apposta in rete, immagini pornografiche di minorenni è reato. {cp:600quater consapevolmente si procura o detiene materiale pornografico realizzato utilizzando minori degli anni diciotto} {cp:600quater mediante l'utilizzo della rete internet o di altre reti o mezzi di comunicazione}
++ Chi le produce rischia da sei a dodici anni. {cp:600ter È punito con la reclusione da sei a dodici anni}
+> Se le hai ricevute senza volerlo, non inoltrarle a nessuno, nemmeno per avvisare: vai subito dalla polizia postale. Chi è indagato non deve cancellare nulla e deve chiamare un avvocato.
+? come sono arrivate; dispositivo; eventuale sequestro
+~ In un gruppo mi sono arrivate foto di ragazzini nudi | Hanno sequestrato il computer di mio fratello per immagini di minori | Ho trovato video illegali sul telefono di un parente | Mio figlio ha ricevuto le foto intime di una compagna di classe | Una chat di classe gira il video di una quindicenne | Se una foto così arriva senza chiederla sono nei guai? | La polizia postale è venuta a casa per materiale pedopornografico | Ho comprato un computer usato e dentro c'erano file orribili | Che cosa rischia chi scarica immagini di minorenni? | Un ragazzo ha mandato in giro le foto della sua ex di sedici anni
+
+@ ar_rapporti_minorenne | penale | accusa di rapporti con una persona minorenne
++ Sotto i quattordici anni il consenso non conta mai: per la legge è come una violenza. {cp:609quater non ha compiuto gli anni quattordici}
++ L'età sale a sedici anni se l'adulto è un genitore, un insegnante, un allenatore o chi ne ha la cura. {cp:609quater non ha compiuto gli anni sedici, quando il colpevole sia l'ascendente, il genitore, anche adottivo, o il di lui convivente, il tutore}
++ Fra due minorenni non si punisce se il più piccolo ha almeno tredici anni e la differenza non supera i quattro. {cp:609quater se la differenza di età tra i soggetti non è superiore a quattro anni}
+> Se sei il genitore di un minore offeso, non interrogarlo tu: rivolgiti alla polizia o a un centro specializzato. Chi è accusato non deve cercare contatti con la famiglia.
+? età delle due persone; atti ricevuti; messaggi
+~ Mia figlia di tredici anni ha una storia con un ragazzo di venti | Mio figlio di diciassette anni sta con una di quattordici, è reato? | L'allenatore ha una relazione con una mia compagna di quindici anni | Un professore frequenta un'alunna minorenne | Sono accusato ma lei mi aveva detto di avere diciotto anni | A che età una persona può decidere per la legge? | I genitori della ragazza mi hanno denunciato | Mio nipote maggiorenne esce con una quindicenne | Il patrigno ha avuto comportamenti strani con mia figlia di quindici anni | Due ragazzini di quattordici anni possono essere denunciati?
+
+@ ar_violenza_gruppo | penale | violenza sessuale commessa da più persone
++ Quando a commetterla sono più persone insieme, la pena va da otto a quattordici anni per ciascuno. {cp:609octies nella partecipazione, da parte di più persone riunite, ad atti di violenza sessuale} {cp:609octies è punito con la reclusione da otto a quattordici anni}
++ La Corte costituzionale, con la sentenza n. 202 del 2025, ha corretto la norma: per la pena si guarda anche a quella decisione. {cp:609octies violenza sessuale di gruppo}
+> Chi l'ha subita vada subito al pronto soccorso, senza lavarsi né cambiarsi: le prove si perdono in poche ore. Il 1522 è gratuito e sempre attivo.
+? referto; vestiti e messaggi; nomi delle persone presenti
+~ Mia figlia è stata aggredita da tre ragazzi a una festa | Mio figlio era presente ma dice di non aver fatto niente | Erano in due e uno filmava | Lo accusano di violenza di gruppo con gli amici | Chi guarda e non interviene è colpevole anche lui? | Una mia amica è stata portata in macchina da un gruppo | Quanti anni rischiano se erano in quattro? | Sono stata violentata da due colleghi | Il ragazzo che teneva la porta chiusa risponde come gli altri? | La denuncia per una violenza di gruppo si può ritirare?
+
+@ ar_odio_razziale | penale | insulti e discriminazioni per razza o religione
++ Discriminare qualcuno, o spingere altri a farlo, per razza, origine o religione è reato: fino a un anno e sei mesi, oppure multa fino a seimila euro. {cp:604bis con la reclusione fino ad un anno e sei mesi o con la multa fino a 6.000 euro chi propaganda idee fondate sulla superiorità o sull'odio razziale o etnico}
++ Se si incita alla violenza, da sei mesi a quattro anni. {cp:604bis con la reclusione da sei mesi a quattro anni chi, in qualsiasi modo, istiga a commettere o commette violenza}
+> Per il rifiuto di una casa, di un lavoro o di un servizio si può anche andare dal giudice civile, che ordina di smettere e fissa i danni.
+? frasi esatte, video o schermate; testimoni; luogo e data
+~ Non mi affittano la casa perché sono nero | Mi hanno urlato insulti razzisti sull'autobus | Al bar hanno detto che non servono zingari | Un gruppo online scrive odio contro i musulmani | Mio figlio adottivo viene insultato per il colore della pelle | Hanno disegnato svastiche sulla mia porta | Allo stadio facevano versi di scimmia a un giocatore | Il titolare dice che non assume stranieri | Mi hanno picchiato gridando di tornare al mio paese | È reato scrivere frasi razziste sui social?
+
+@ ar_costretto_a_delinquere | penale | essere costretti a commettere un reato
++ Chi ti obbliga con violenza o minacce a commettere un reato è punito fino a cinque anni. {cp:611 usa violenza o minaccia per costringere o determinare altri a commettere un fatto costituente reato è punito con la reclusione fino a cinque anni}
++ Se eri davvero costretto da una violenza a cui non potevi resistere, del fatto risponde chi ti ha obbligato. {cp:46 mediante violenza fisica alla quale non poteva resistere o comunque sottrarsi}
+> Raccontalo subito all'avvocato e conserva i messaggi: più aspetti, meno sarai creduto.
+? minacce ricevute; messaggi; che cosa hai fatto e quando
+~ Mi hanno costretto a portare un pacco di droga | Se non rubavo mi avrebbero picchiato | Il capo mi ha obbligato a firmare documenti falsi | Lo zio mi minaccia perché nasconda delle armi | Mi hanno detto che facevano del male a mia figlia se non aprivo la cassaforte | Sono sotto processo per una cosa che mi hanno costretto a fare | Il mio ex mi obbligava a truffare gli anziani | Mi hanno puntato un coltello perché guidassi durante la rapina | Un ragazzo più grande costringe mio figlio a spacciare | Chi risponde se ho agito sotto minaccia?
+
+@ ar_sostanza_di_nascosto | penale | sostanza messa di nascosto nel bicchiere
++ Mettere qualcuno fuori di sé con alcol, droga o farmaci, senza il suo consenso, è reato: fino a un anno. {cp:613 mediante somministrazione di sostanze alcooliche o stupefacenti, o con qualsiasi altro mezzo, pone una persona, senza il consenso di lei, in stato d'incapacità d'intendere o di volere}
++ Si arriva a cinque anni se serviva a far commettere un reato. {cp:613 La pena è della reclusione fino a cinque anni} {cp:613 se il colpevole ha agito col fine di far commettere un reato}
+> Vai subito in ospedale e chiedi gli esami del sangue e delle urine: molte sostanze spariscono in poche ore. Se c'è stata anche violenza o furto, le pene sono molto più alte.
+? orario e locale; esami tossicologici; chi era presente
+~ Mi hanno messo qualcosa nel bicchiere in discoteca | Non ricordo niente dopo aver bevuto un cocktail | Mia figlia è svenuta a una festa e pensiamo alla droga dello stupro | Mi hanno fatto mangiare un biscotto con la droga per scherzo | La badante dava sonniferi a mio padre senza dircelo | Credo di essere stata drogata da un ragazzo conosciuto online | Mi sono risvegliato senza portafoglio dopo un caffè offerto | Hanno ubriacato mio figlio di proposito | È reato dare un farmaco a qualcuno di nascosto? | Quali esami devo fare se penso di essere stata drogata?
+
+@ ar_tortura | penale | torture e trattamenti disumani
++ Chi fa soffrire con violenze o crudeltà una persona che ha in custodia o che non può difendersi rischia da quattro a dieci anni. {cp:613bis con violenze o minacce gravi, ovvero agendo con crudeltà, cagiona acute sofferenze fisiche o un verificabile trauma psichico a una persona privata della libertà personale o affidata alla sua custodia} {cp:613bis è punito con la pena della reclusione da quattro a dieci anni}
+> Vale per il detenuto, per l'anziano in struttura, per chi è sequestrato. Servono i referti e una visita psicologica fatta il prima possibile.
+? referti medici; nomi dei responsabili; luogo e date
+~ In caserma lo hanno picchiato per ore | Nella casa di riposo legavano gli anziani e li umiliavano | Un gruppo di ragazzi ha tormentato un uomo disabile per giorni | Lo hanno tenuto chiuso in cantina e bruciato con le sigarette | Che reato è torturare una persona? | Gli educatori maltrattavano i ragazzi della comunità | Mio nonno ha lividi e segni di corda ai polsi | Filmavano le crudeltà contro un senzatetto | Che pena rischia chi ha torturato un detenuto?
+
+@ ar_password_vendute | penale | password e codici altrui rubati, comprati o venduti
++ Procurarsi, passare ad altri o vendere password e codici di accesso altrui è già reato, anche senza averli ancora usati. {cp:615quater abusivamente si procura, detiene, produce, riproduce, diffonde, importa, comunica, consegna} {cp:615quater codici, parole chiave o altri mezzi idonei all'accesso ad un sistema informatico o telematico}
++ Intercettare di nascosto email e comunicazioni in rete si punisce da un anno e sei mesi a cinque anni. {cp:617quater fraudolentemente intercetta comunicazioni relative ad un sistema informatico o telematico} {cp:617quater è punito con la reclusione da un anno e sei mesi a cinque anni}
+> Cambia le password da un altro dispositivo, attiva il doppio codice e fai le schermate prima di cancellare qualcosa.
+? schermate; accessi sospetti; persone che conoscevano i codici
+~ Un collega ha dato la mia password a un altro | Vendono in rete i codici per entrare nei conti | Mio nipote ha comprato una lista di password | Qualcuno legge le mie email in tempo reale | Il tecnico ha installato un programma che copia quello che scrivo | L'ex dipendente ha ancora i codici del gestionale e li passa ai concorrenti | Hanno clonato il codice della mia carta con un apparecchio | Mi intercettano la rete wifi di casa | È reato avere la password di un altro anche se non la uso? | Il mio ex ha messo un programma spia nel computer
+
+@ ar_postino_lettere | penale | postino o corriere che apre o fa sparire la posta
++ Se chi lavora alle poste apre, prende o distrugge la posta altrui rischia da sei mesi a tre anni. {cp:619 L'addetto al servizio delle poste, dei telegrafi o dei telefoni, il quale, abusando di tale qualità} {cp:619 è punito con la reclusione da sei mesi a tre anni}
+> Fai reclamo scritto alle Poste e, se mancano soldi o documenti, una denuncia. Chiedi sempre le spedizioni con il numero da seguire.
+? ricevuta di spedizione; reclamo; che cosa conteneva
+~ Il postino butta le lettere invece di consegnarle | Le mie buste arrivano sempre aperte | Hanno trovato sacchi di posta mai consegnata in un fosso | È sparita la carta di credito che la banca mi aveva spedito | Il portalettere ha detto in giro che ricevo atti del tribunale | Credo che all'ufficio postale aprano i pacchi | Non mi arrivano più bollette e raccomandate | L'impiegato delle poste ha preso i soldi dalla lettera | Che cosa rischia un postino che non consegna? | Il corriere ha letto la mia corrispondenza
+
+@ ar_segreti_azienda_rubati | penale | segreti dell'azienda usati da un concorrente o da un ex dipendente
++ Rivelare o usare i segreti commerciali conosciuti per lavoro, o presi di nascosto, è reato: fino a due anni. {cp:623 di segreti commerciali o di notizie destinate a rimanere segrete} {cp:623 li rivela o li impiega a proprio o altrui profitto, è punito con la reclusione fino a due anni}
++ Vale anche per chi li ha avuti in modo abusivo. {cp:623 avendo acquisito in modo abusivo segreti commerciali}
+> Devono essere davvero segreti: password, accordi di riservatezza, accessi limitati. In sede civile si può chiedere di bloccare subito l'uso e i danni.
+? che cosa è stato copiato; accordi di riservatezza; prove dell'uso
+~ Un ex tecnico ha portato i nostri disegni alla concorrenza | Mi hanno copiato la lista clienti con i prezzi | Il socio uscito usa la nostra ricetta segreta | Un dipendente ha scaricato tutti i progetti prima di andarsene | La ditta rivale conosce le nostre offerte in anticipo | Ho trovato i miei file nel computer di un concorrente | L'ingegnere ha venduto il nostro programma a un'altra azienda | Come proteggo una formula che non è brevettata? | L'agente è passato alla concorrenza con tutto l'archivio | È reato portarsi via i dati dell'azienda?
+
+@ ar_terreno_modificato | penale | vicino che devia l'acqua o modifica il mio terreno
++ Chi devia l'acqua o cambia di nascosto il terreno di un altro per guadagnarci commette un reato, punito con la reclusione fino a tre anni se fai querela. {cp:632 devia acque, ovvero immuta nell'altrui proprietà lo stato dei luoghi, è punito, a querela della persona offesa, con la reclusione fino a tre anni}
++ In più puoi chiedere al giudice civile di rimettere tutto com'era. {cc:2058 Il danneggiato può chiedere la reintegrazione in forma specifica}
+> Fai foto con la data e cerca vecchie immagini dall'alto. La querela va fatta entro tre mesi.
+? foto prima e dopo; mappe; testimoni
+~ Il vicino ha deviato il ruscello verso il suo campo | Ha scavato un fosso nel mio terreno senza chiedere | Mi ha spianato la collina per allargare la sua strada | L'acqua dell'irrigazione adesso va tutta da lui | Con la ruspa ha cambiato il corso del canale | Hanno scaricato terra di scavo nel mio campo e livellato tutto | Ha tolto l'argine e ora si allaga il mio orto | Una ditta ha modificato il mio terreno mentre ero via | È un reato deviare l'acqua che passa da me? | Ha spostato la sorgente con dei tubi
+
+@ ar_minacce_per_mandare_via | penale | violenze o minacce per farmi lasciare casa o terreno
++ Chi con violenza o minacce ti disturba nella casa o nel terreno che usi rischia fino a due anni, se fai querela. {cp:634 turba, con violenza alla persona o con minaccia, l'altrui pacifico possesso di cose immobili, è punito, a querela della persona offesa, con la reclusione fino a due anni}
++ Vale anche per l'inquilino: perfino il proprietario deve passare dal giudice. {cp:392 potendo ricorrere al giudice, si fa arbitrariamente ragione da sé medesimo, mediante violenza sulle cose}
+> Chiama il 112 mentre accade: il verbale vale molto. Entro un anno puoi anche chiedere al giudice civile di essere protetto nel possesso.
+? date e testimoni; contratto o titolo; video o messaggi
+~ I vicini mi minacciano perché vogliono che me ne vada | Il padrone di casa manda due uomini a spaventarmi | Mi hanno detto che se torno nel mio campo mi spaccano le gambe | Un gruppo blocca con la forza l'entrata del mio terreno | Vogliono comprarsi il mio negozio e mi fanno intimidire | Ogni sera battono alla porta per farci sloggiare | Il proprietario ha minacciato di buttarmi i mobili in strada | Un costruttore mi intimidisce perché non vendo | Che reato è cacciare uno da casa con le minacce?
+
+@ ar_animali_allevamento_uccisi | penale | bestiame ucciso o ferito da qualcuno
++ Uccidere o rovinare senza necessità animali di un gregge o di una mandria, anche una sola mucca o un solo cavallo, si punisce da uno a quattro anni. {cp:638 uccide o rende inservibili o comunque deteriora tre o più animali raccolti in gregge o in mandria, ovvero compie il fatto su animali bovini o equini, anche non raccolti in mandria, è punito con la reclusione da uno a quattro anni}
+> Chiama subito il veterinario dell'ASL e i carabinieri forestali e non spostare gli animali: serve capire se è stato l'uomo, il veleno o un lupo.
+? referto del veterinario; numero dei capi; foto e testimoni
+~ Hanno avvelenato le mie pecore | Mi hanno ucciso il cavallo nel recinto | Qualcuno ha sparato a una mucca | Ho trovato quattro capre morte con ferite di coltello | Un vicino ha ferito il mio asino | Hanno tagliato i garretti ai vitelli per dispetto | Mi ammazzano il bestiame per farmi vendere il terreno | Un cacciatore ha colpito la mia cavalla | L'allevatore accanto dà fastidio alle mie vacche e una è morta | Che pena c'è per chi uccide gli animali di un allevamento?
+
+@ ar_frode_informatica | penale | soldi rubati manomettendo computer, conti o bancomat
++ Entrare o alterare un sistema informatico per prendersi soldi si punisce da sei mesi a tre anni. {cp:640ter alterando in qualsiasi modo il funzionamento di un sistema informatico o telematico} {cp:640ter è punito con la reclusione da sei mesi a tre anni}
++ Di regola serve la querela, salvo i casi più gravi, come quando si usa l'identità digitale rubata. {cp:640ter Il delitto è punibile a querela della persona offesa, salvo che ricorra taluna delle circostanze}
+> Blocca conto e carte, fai la querela entro tre mesi e chiedi subito il rimborso alla banca: di regola tocca a lei dimostrare la tua colpa grave.
+? estratto conto; messaggi ricevuti; denuncia
+~ Sono entrati nel mio conto online e hanno fatto un bonifico | Avevano modificato lo sportello del bancomat | Mi accusano di aver truccato le macchinette del bar | Hanno cambiato l'IBAN nella fattura e ho pagato a loro | Un impiegato si accreditava soldi dal computer dell'ufficio | Con il mio SPID hanno chiesto un prestito | Hanno manomesso il distributore di benzina | Mio cugino è indagato per frode informatica | Mi hanno svuotato la ricaricabile entrando nell'applicazione | Che differenza c'è fra truffa e frode informatica?
+
+@ ar_soldi_per_emigrare | penale | soldi chiesti con false promesse di lavoro all'estero
++ Chi con notizie false convince qualcuno a emigrare e si fa pagare rischia da uno a cinque anni. {cp:645 con mendaci asserzioni o con false notizie, eccitando taluno ad emigrare} {cp:645 è punito con la reclusione da uno a cinque anni}
++ La pena sale se le vittime sono due o più. {cp:645 La pena è aumentata se il fatto è commesso a danno di due o più persone}
+> Un'agenzia seria non chiede soldi al lavoratore per trovargli un posto. Conserva ricevute, chat e il nome del conto su cui hai pagato.
+? ricevute dei pagamenti; messaggi; documenti consegnati
+~ Ho pagato tremila euro per un lavoro in Canada che non esiste | Mi hanno promesso un contratto in Svizzera e sono spariti | Un uomo si fa pagare per portare ragazzi a lavorare in Germania | Siamo partiti in cinque e all'arrivo non c'era nessun lavoro | L'agenzia mi ha mandato in un altro Paese rispetto agli accordi | Ho dato i soldi per il visto e il lavoro in Australia ed era una bugia | Mio fratello ha venduto l'auto per un posto su una nave inesistente | Chiedono una quota per farti assumere all'estero, è legale? | Ci hanno fatto emigrare con false promesse | Mi hanno chiesto un anticipo per l'alloggio a Londra e non c'era niente
+
+@ ar_autoriciclaggio | penale | usare in un'attività i soldi del proprio reato
++ Chi investe in un'attività i soldi guadagnati con un proprio reato, per nasconderne l'origine, rischia da due a otto anni in più. {cp:648ter1 Si applica la pena della reclusione da due a otto anni} {cp:648ter1 in modo da ostacolare concretamente l'identificazione della loro provenienza delittuosa}
++ La pena è più bassa per i reati di partenza meno gravi. {cp:648ter1 La pena è della reclusione da uno a quattro anni}
+> Spenderli per vivere o goderseli da soli, di regola, non basta per questa accusa: conta l'averli nascosti dentro un'attività economica.
+? accusa di partenza; movimenti dei conti; atti ricevuti
+~ Ho usato i soldi dell'evasione per comprare un bar | Mi accusano di autoriciclaggio | Con i soldi della truffa ha aperto un negozio | Il denaro nascosto al Fisco l'ho messo nella società di mia moglie | Se spendo per me i soldi di un reato rischio altro? | Che differenza c'è fra riciclaggio e autoriciclaggio? | Hanno sequestrato l'azienda perché aperta con soldi sporchi | Ho comprato case con il nero degli anni passati | L'amministratore ha reinvestito le mazzette in criptovalute | Il mio cliente è indagato per aver reinvestito i soldi di una bancarotta
+
+@ ar_notizie_false | penale | diffondere notizie false che spaventano la gente
++ Pubblicare o far girare notizie false o esagerate che possono creare disordini è reato: arresto fino a tre mesi oppure ammenda. {cp:656 pubblica o diffonde notizie false, esagerate o tendenziose, per le quali possa essere turbato l'ordine pubblico} {cp:656 con l'arresto fino a tre mesi o con l'ammenda}
+> Se la notizia falsa riguarda una persona o un'azienda precisa c'è invece la diffamazione. Cancellare e correggere subito aiuta, ma prima fai una copia.
+? testo o audio diffuso; dove e quante persone; data
+~ Ho inoltrato un messaggio che diceva che l'acqua era avvelenata, ed era falso | Sul gruppo del paese gira la voce falsa di un rapitore di bambini | Mio figlio ha pubblicato la notizia falsa di un attentato | Hanno scritto che la nostra scuola chiude, ma non è vero | Che cosa rischia chi inventa notizie sui social? | Ho condiviso una bufala senza saperlo | Un sito diffonde falsità sul terremoto | Qualcuno ha fatto girare un audio falso su un'epidemia in paese | È reato pubblicare fake news?
+
+@ ar_buca_cantiere_senza_segnali | penale | lavori in strada senza cartelli o barriere
++ Chi lascia uno scavo o un pericolo in strada senza cartelli e barriere, o li toglie, commette un reato: arresto fino a tre mesi oppure ammenda. {cp:673 omette di collocare i segnali o i ripari prescritti dalla legge o dall'Autorità per impedire pericoli alle persone in un luogo di pubblico transito, ovvero rimuove i segnali o i ripari suddetti} {cp:673 è punito con l'arresto fino a tre mesi o con l'ammenda}
++ Chi si fa male può chiedere i danni alla ditta e a chi ha in custodia la strada. {cc:2051 Ciascuno è responsabile del danno cagionato dalle cose che ha in custodia}
+> Fotografa subito lo scavo: di solito i cartelli compaiono il giorno dopo. Chiama i vigili perché facciano un verbale.
+? foto del luogo; verbale dei vigili; referto medico
+~ Sono caduto in uno scavo senza transenne | La ditta ha lasciato un tombino aperto senza segnali | Di notte il cantiere stradale non era illuminato | Ho rovinato la macchina su lavori non segnalati | Qualcuno ha tolto le barriere e un ragazzo è finito nella buca | Gli operai hanno lasciato un cavo teso sul marciapiede | Sono inciampata in un gradino del cantiere senza nastro | Per scherzo hanno spostato il cartello dei lavori | Il marciapiede è rotto e non c'è nessuna protezione | Chi paga se il cantiere non aveva le luci?
+
+@ ar_cibo_pericoloso_accusa | penale | accusa di vendere cibo pericoloso o avariato
++ Vendere, o anche solo tenere in vendita, cibo pericoloso per la salute si punisce da sei mesi a tre anni. {cp:444 detiene per il commercio, pone in commercio ovvero distribuisce per il consumo sostanze destinate all'alimentazione} {cp:444 pericolose alla salute pubblica, è punito con la reclusione da sei mesi a tre anni}
++ Se il pericolo è nato per disattenzione, le pene sono molto più basse. {cp:452 per colpa}
+> Conserva fatture dei fornitori, registri delle temperature e il piano di autocontrollo: sono la tua difesa. Chiedi di assistere alle analisi con un tuo tecnico.
+? verbale dell'ASL o dei NAS; analisi; fatture dei fornitori
+~ I NAS hanno trovato carne scaduta nel mio frigo | Un cliente è stato male e mi hanno denunciato | Ho un ristorante e mi accusano di alimenti nocivi | Hanno sequestrato il pesce del mio banco | Vendevo conserve fatte in casa e una persona è finita in ospedale | Nel mio bar hanno trovato cibi mal conservati | Le analisi dicono che nel formaggio c'era un batterio | Il fornitore mi ha dato merce avariata, chi risponde? | Che cosa rischia chi vende cibo scaduto? | La mensa che gestisco è indagata per un'intossicazione
+
+@ ar_traffico_rifiuti | penale | accusa di traffico di rifiuti o bonifica non fatta
++ Gestire abusivamente grandi quantità di rifiuti, in modo organizzato e per guadagno, si punisce da uno a sei anni. {cp:452quaterdecies gestisce abusivamente ingenti quantitativi di rifiuti è punito con la reclusione da uno a sei anni}
++ Chi deve bonificare un terreno e non lo fa rischia da uno a quattro anni, più una multa da ventimila a ottantamila euro. {cp:452terdecies non provvede alla bonifica, al ripristino o al recupero dello stato dei luoghi è punito con la pena della reclusione da uno a quattro anni e con la multa da euro 20.000 a euro 80.000}
+> Controlla i formulari e le autorizzazioni di chi ha portato via i tuoi rifiuti: chi li affida a un trasportatore non autorizzato rischia anche lui.
+? formulari e registri; autorizzazioni; ordine di bonifica
+~ La mia ditta di trasporti è accusata di traffico di rifiuti | Ho comprato un terreno e sotto c'erano fusti interrati | Il Comune mi ordina di bonificare un'area inquinata da altri | Mi hanno sequestrato i camion con le macerie | Davo gli scarti a uno che li bruciava, rischio anch'io? | L'azienda accanto interra rifiuti industriali | Non ho i soldi per la bonifica ordinata dal giudice | Che cosa rischia chi gestisce una discarica abusiva? | Ho ereditato un capannone pieno di amianto con ordine di bonifica | Smaltivamo senza formulario per risparmiare
+
+@ ar_divieto_con_condanna | penale | violare un divieto deciso con la condanna
++ Se la condanna ti vieta qualcosa, come fare l'amministratore o lavorare con i minori, e tu lo fai lo stesso, rischi altri due o sei mesi. {cp:389 avendo riportato una condanna da cui consegue una pena accessoria, trasgredisce agli obblighi o ai divieti inerenti a tale pena, è punito con la reclusione da due a sei mesi}
++ Vale anche se il divieto è provvisorio. {cp:389 ad una pena accessoria provvisoriamente applicata}
+> Leggi bene la sentenza: c'è scritto quale divieto e per quanto. Dopo la riabilitazione i divieti finiscono.
+? sentenza; durata del divieto; attività svolta
+~ Sono interdetto e ho continuato a fare l'amministratore | La condanna mi vieta di insegnare, posso fare ripetizioni? | Ho il divieto di gestire società ma aiuto mio fratello | Quanto dura l'interdizione decisa dal giudice? | Mi hanno trovato a lavorare in un asilo nonostante il divieto | Non posso emettere assegni per la condanna e ne ho fatto uno | Ho un'interdizione professionale e ho visitato un paziente | Se non rispetto la pena accessoria torno in carcere? | Posso aprire una ditta con una condanna per bancarotta? | Il divieto vale anche se il processo non è finito?
+
+@ ar_beni_nascosti_multa | penale | nascondere i beni per non pagare una multa
++ Fingere vendite o fare altri trucchi per non pagare una multa o una sanzione è reato: da sei mesi a tre anni. {cp:388ter per sottrarsi all'esecuzione di una multa o di una ammenda o di una sanzione amministrativa pecuniaria, compie, sui propri o sugli altrui beni, atti simulati o fraudolenti} {cp:388ter con la reclusione da sei mesi a tre anni}
++ L'accusa scatta se non paghi neanche dopo l'ingiunzione. {cp:388ter qualora non ottemperi nei termini all'ingiunzione di pagamento}
+> Se non riesci a pagare, chiedi le rate: è un diritto in molti casi ed evita guai molto più seri.
+? ingiunzione ricevuta; atti di vendita o donazione; date
+~ Ho intestato la casa a mia moglie per non pagare una multa enorme | Se regalo l'auto a mio figlio la sanzione non la pago più? | Ho finto di vendere il furgone per evitare la multa | Mi accusano di aver nascosto i beni dopo una sanzione | L'azienda ha svuotato i conti prima della sanzione amministrativa | Che cosa succede se faccio sparire i soldi per non pagare la pena pecuniaria? | Posso donare tutto prima che arrivi l'ingiunzione? | Hanno scoperto che la vendita a mio cugino era finta | Non ho pagato l'ammenda e ho svuotato il conto | È reato spogliarsi dei beni per una multa del giudice?
+
+@ ar_sviare_indagini | penale | pubblico ufficiale che altera le prove
++ Un pubblico ufficiale che cambia la scena di un reato, o mente per sviare un'indagine, rischia da tre a otto anni. {cp:375 è punito con la reclusione da tre a otto anni il pubblico ufficiale o l'incaricato di pubblico servizio che, al fine di impedire, ostacolare o sviare un'indagine o un processo penale} {cp:375 immuta artificiosamente il corpo del reato ovvero lo stato dei luoghi}
+> Se sospetti che le prove siano state toccate, chiedi subito al pubblico ministero il sequestro di telecamere, tabulati e registri: spesso si cancellano dopo pochi giorni.
+? atti del procedimento; registrazioni; nomi dei presenti
+~ Gli agenti hanno fatto sparire il video dell'arresto | Il verbale dei vigili non dice quello che è successo davvero | Hanno spostato il corpo prima dell'arrivo del magistrato | Mio fratello è morto in caserma e le carte sono state cambiate | Un ispettore ha mentito al pubblico ministero | La cartella clinica è stata modificata dopo la morte di mamma | Che reato è il depistaggio? | Le telecamere della questura risultano tutte spente proprio quel giorno | Il comandante ha detto ai suoi di dare tutti la stessa versione | Hanno perso apposta la prova che mi scagionava
+
+@ ar_festa_senza_permessi | penale | festa o locale aperto senza i permessi di sicurezza
++ Aprire al pubblico un locale o una festa senza rispettare le regole di sicurezza date dall'autorità è reato: arresto fino a sei mesi e ammenda. {cp:681 apre o tiene aperti luoghi di pubblico spettacolo, trattenimento o ritrovo, senza avere osservato le prescrizioni dell'Autorità a tutela della incolumità pubblica, è punito con l'arresto fino a sei mesi e con l'ammenda}
+> Una festa privata fra invitati è un'altra cosa. Se vendi biglietti o entra chiunque, servono la licenza, la capienza massima e le uscite di sicurezza.
+? permessi e licenze; numero di persone; verbale ricevuto
+~ Abbiamo organizzato una festa con i biglietti e senza permessi | La polizia ha chiuso il mio locale perché c'era troppa gente | Voglio fare un concerto nel mio capannone, che cosa mi serve? | Il bar metteva musica e ballo senza licenza | Hanno chiuso la discoteca per le uscite bloccate | Mio figlio ha organizzato un rave in un campo | Che cosa rischio se faccio ballare la gente nel ristorante? | Festa di Capodanno in un garage con cento persone | Il Comune dice che la mia sala non è agibile per gli spettacoli | Ho affittato la villa per una festa e sono arrivati i vigili

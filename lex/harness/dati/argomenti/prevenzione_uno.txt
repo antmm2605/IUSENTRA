@@ -1,0 +1,105 @@
+# Misure di prevenzione e documentazione antimafia: d.lgs. 159/2011
+
+@ ar_sorvegliato_speciale | penale | sorveglianza speciale: che cos'è e quanto dura
++ La decide il tribunale per chi è ritenuto pericoloso, anche senza una condanna. {dlgs159:6 quando siano pericolose per la sicurezza pubblica, può essere applicata} {dlgs159:6 la misura di prevenzione della sorveglianza speciale di pubblica sicurezza}
++ Dura da uno a cinque anni. {dlgs159:8 non può essere inferiore ad un anno né superiore a cinque}
++ Chi viola gli obblighi rischia l'arresto da tre mesi a un anno, e il carcere più lungo se c'è l'obbligo di soggiorno. {dlgs159:75 è punito con l'arresto da tre mesi ad un anno} {dlgs159:75 si applica la pena della reclusione da uno a cinque anni}
+> All'udienza puoi chiedere che sia pubblica e portare prove di lavoro e vita regolare. Se non hai un avvocato te ne danno uno d'ufficio.
+? decreto o avviso di udienza; obblighi scritti; lavoro
+~ Mi vogliono mettere la sorveglianza speciale | Mio fratello è sorvegliato speciale, che cosa può fare? | Mi hanno fissato un'udienza per una misura di prevenzione | Non sono mai stato condannato e mi chiamano pericoloso | Sono rientrato a casa dopo l'orario con la sorveglianza | Quanto dura la sorveglianza speciale con obbligo di soggiorno? | Il sorvegliato speciale può lavorare di notte? | Posso frequentare un amico con precedenti se sono sorvegliato? | Mi hanno trovato fuori dal Comune con l'obbligo di soggiorno | Il questore ha chiesto al tribunale di controllarmi
+
+@ ar_ricorso_misura_prevenzione | penale | ricorso o revoca della sorveglianza speciale
++ Contro il decreto si va in Corte d'appello entro trenta giorni. {dlgs159:10 hanno facoltà di proporre ricorso alla corte d'appello, anche per il merito} {dlgs159:10 deve essere proposto entro} {dlgs159:10 trenta giorni}
++ Se le cose sono cambiate puoi chiedere di toglierla o alleggerirla in ogni momento. {dlgs159:11 può essere revocato o modificato dall'organo dal quale fu emanato, quando sia cessata o mutata la causa che lo ha determinato}
+> Il ricorso non blocca la misura: intanto rispetta gli orari e gli obblighi.
+? data della comunicazione; obblighi; che cosa è cambiato
+~ Come faccio ricorso contro la sorveglianza speciale? | Quanti giorni ho per impugnare la misura di prevenzione? | Ho trovato lavoro, possono togliermi la sorveglianza? | La Corte d'appello ha confermato la misura | Voglio cambiare l'orario di rientro della sorveglianza | Mi hanno assolto ma la misura di prevenzione resta | Sono uscito dal carcere e la sorveglianza riparte da capo? | Il decreto della sorveglianza non spiega perché sarei pericoloso | Posso chiedere la revoca dopo un anno di buona condotta? | Il ricorso ferma la sorveglianza speciale?
+
+@ ar_sorvegliato_deve_spostarsi | penale | uscire dal Comune con l'obbligo di soggiorno
++ Si può essere autorizzati per gravi motivi di salute o di famiglia, per non più di dieci giorni oltre al viaggio. {dlgs159:12 Quando ricorrono gravi e comprovati motivi di salute} {dlgs159:12 per un periodo non superiore ai dieci giorni, oltre al tempo necessario per il viaggio} {dlgs159:12 gravi e comprovati motivi di famiglia}
+> Chiedi il permesso al tribunale prima di partire, con i certificati. Partire senza permesso è reato anche se il motivo era serio.
+? motivo; certificato; date e luogo
+~ Ho l'obbligo di soggiorno e devo operarmi in un'altra città | Mia madre sta morendo e non posso uscire dal Comune | Sono sorvegliato, posso andare al matrimonio di mia figlia? | A chi chiedo il permesso di spostarmi con la sorveglianza? | Il lavoro è in un altro Comune e ho l'obbligo di soggiorno | Mi hanno fermato fuori paese mentre andavo in ospedale | Posso andare al funerale di mio padre con la misura di prevenzione? | Il tribunale non mi ha risposto e la visita è domani | Quanti giorni posso stare fuori per una cura? | Devo portare mio figlio a una visita lontano e sono sorvegliato
+
+@ ar_beni_sequestrati_prevenzione | penale | case e soldi sequestrati perché troppi rispetto al reddito
++ Il tribunale può sequestrare i beni che valgono molto più del reddito dichiarato. {dlgs159:20 quando il loro valore risulta sproporzionato al reddito dichiarato o all'attività economica svolta}
++ Se non dimostri da dove vengono, li confisca. {dlgs159:24 non possa giustificare la legittima provenienza}
++ Può farlo anche senza una condanna penale. {dlgs159:29 L'azione di prevenzione può essere esercitata anche indipendentemente dall'esercizio dell'azione penale}
+> Raccogli mutui, eredità, vincite, vendite e stipendi di tutta la famiglia, anno per anno. Non serve a niente dire che i soldi venivano da tasse non pagate.
+? beni sequestrati; redditi degli anni di acquisto; documenti
+~ Mi hanno sequestrato la villa perché guadagno poco | La Finanza dice che la casa vale troppo per il mio stipendio | Sequestro di prevenzione senza condanna, è possibile? | Come dimostro da dove vengono i soldi della casa? | Hanno preso i conti di tutta la famiglia | Ho comprato con i soldi del nonno ma non ho carte | Sono stato assolto e mi confiscano lo stesso i beni | Mi sequestrano l'azienda aperta vent'anni fa | Le barche e le auto sono state sequestrate dal tribunale misure di prevenzione | I soldi erano in nero, posso giustificarli così?
+
+@ ar_bene_mio_sequestrato_a_altro | penale | bene mio sequestrato perché creduto di un'altra persona
++ Chi risulta proprietario viene chiamato nel procedimento entro trenta giorni dal sequestro e può difendersi. {dlgs159:23 I terzi che risultino proprietari o comproprietari dei beni sequestrati} {dlgs159:23 nei trenta giorni successivi all'esecuzione del sequestro}
++ I passaggi ai parenti nei due anni prima della proposta si presumono finti, ma si può provare il contrario. {dlgs159:26 fino a prova contraria si presumono fittizi} {dlgs159:26 effettuati nei due anni antecedenti la proposta della misura di prevenzione}
+> Porta la prova del pagamento con soldi tuoi: bonifici, mutuo, busta paga. Conta chi ha pagato, non solo chi è scritto nell'atto.
+? intestatario; chi ha pagato; data dell'acquisto
+~ Hanno sequestrato la mia casa per colpa di mio padre | La macchina è mia ma dicono che è di mio marito | Il suocero mi ha venduto un terreno e ora lo confiscano | Sono comproprietaria di una casa sequestrata a mio fratello | Mio cognato è indagato e bloccano la mia ditta | Mi accusano di essere un prestanome | Mi ha regalato la casa un anno prima del sequestro | Come provo che l'appartamento sequestrato l'ho pagato io? | L'ex marito è sotto misura di prevenzione e prendono la casa dei figli | Il giudice mi ha chiamato come terzo intestatario
+
+@ ar_confisca_prevenzione_revoca | penale | riavere un bene confiscato con una misura di prevenzione
++ Contro la confisca si fa ricorso in appello con le stesse regole della sorveglianza speciale: trenta giorni. {dlgs159:27 si applicano le disposizioni previste dall'articolo 10}
++ Quando è definitiva si può riaprire solo con prove nuove e decisive. {dlgs159:28 in caso di scoperta di prove nuove decisive, sopravvenute alla conclusione del procedimento}
++ Se il bene è già stato dato a un ente si può avere il valore in denaro. {dlgs159:46 può avvenire anche per equivalente}
+> La domanda ha un termine di sei mesi da quando nasce il motivo. Un'assoluzione definitiva può contare, ma non basta sempre.
+? data della confisca; prova nuova; uso attuale del bene
+~ La casa confiscata è diventata una caserma, posso riaverla? | Mi hanno assolto dopo che mi avevano confiscato tutto | Ho trovato i documenti che provano i soldi, riapro la confisca? | La confisca è definitiva, c'è ancora qualcosa da fare? | Mi hanno restituito il bene confiscato pieno di danni | Come si impugna la confisca di prevenzione? | Il Comune usa la mia villa confiscata per sbaglio | Vorrei il valore in soldi del terreno confiscato | Quanto tempo ho per chiedere la revoca della confisca? | Il pentito che mi accusava ha mentito, rivoglio i beni
+
+@ ar_credito_azienda_sequestrata | penale | essere pagati da un'azienda sequestrata o confiscata
++ I crediti con data certa di prima del sequestro restano, se il creditore era in buona fede. {dlgs159:52 La confisca non pregiudica i diritti di credito dei terzi che risultano da atti aventi data certa anteriore al sequestro}
++ Bisogna chiedere al giudice di essere ammessi fra i creditori. {dlgs159:58 presentano al giudice domanda di ammissione del credito}
+> Porta fatture, contratti e consegne con data sicura. Il termine è scritto nel decreto del giudice: dopo, la domanda è tardiva.
+? fatture e loro data; tipo di lavoro; lettera dell'amministratore
+~ L'azienda che mi deve dei soldi è stata sequestrata | Ho fornito merce a una ditta ora confiscata per mafia | Lavoravo per un'impresa sequestrata, chi mi paga? | La banca ha un'ipoteca su una casa confiscata | L'amministratore giudiziario non paga le vecchie fatture | Come presento il mio credito al tribunale misure di prevenzione? | Ho affittato il capannone a una società sequestrata | Mi dicono che dovevo sapere con chi lavoravo | Il termine per chiedere i soldi è già passato | La ditta confiscata mi aveva dato un assegno
+
+@ ar_vivere_in_casa_confiscata | penale | famiglia o inquilino in una casa sequestrata o confiscata
++ Dopo la confisca definitiva la casa va lasciata, ma lo sgombero può essere rinviato. {dlgs159:45bis può differire l'esecuzione dello sgombero}
+> Se hai un contratto di affitto vero e con data di prima del sequestro, fallo avere subito all'amministratore giudiziario. Se in casa ci sono minori, malati o disabili scrivilo nella domanda di rinvio.
+? titolo per abitare; data del contratto; chi vive in casa
+~ Viviamo in una casa confiscata e ci mandano via | Sono in affitto da una persona a cui hanno sequestrato tutto | L'Agenzia dei beni confiscati vuole lo sgombero | Ho due bambini e la casa è stata confiscata a mio marito | A chi pago l'affitto se la casa è sequestrata? | Il nuovo amministratore mi alza il canone | Mia madre malata abita in un immobile confiscato | Quanto tempo ho per lasciare la casa confiscata? | Posso comprare la casa confiscata dove vivo? | L'inquilino di una casa sequestrata deve andarsene?
+
+@ ar_lavorare_impresa_confiscata | lavoro | dipendente di un'azienda sequestrata o confiscata
++ Dopo la confisca non possono restare a lavorarci i parenti e i conviventi di chi l'ha persa. {dlgs159:45bis non possono prestare lavoro presso l'impresa confiscata i soggetti che sono parenti, coniugi, affini o conviventi del destinatario della confisca}
+> Per gli altri il lavoro continua con l'amministratore scelto dal giudice, che paga gli stipendi. Chiedi per iscritto gli arretrati e, se l'attività si ferma, la cassa integrazione.
+? parentela con il vecchio titolare; stipendi mancanti; attività aperta o chiusa
+~ La mia azienda è stata sequestrata, perdo il lavoro? | Sono il nipote del titolare e mi licenziano dopo la confisca | Chi ci paga lo stipendio adesso che c'è il giudice? | L'amministratore giudiziario vuole chiudere il ristorante | Lavoro in un supermercato confiscato alla mafia | Mi devono tre mesi da prima del sequestro | I dipendenti possono prendere l'azienda confiscata? | C'è una cassa integrazione per le aziende sequestrate? | Sono la moglie e facevo la contabile, posso restare? | L'azienda sequestrata non ha più clienti
+
+@ ar_licenza_negata_prevenzione | pubblica amministrazione | licenze e contributi negati per una misura di prevenzione
++ Chi ha una misura definitiva non può avere licenze di polizia o di commercio, concessioni, contributi pubblici. {dlgs159:67 non possono ottenere: a) licenze o autorizzazioni di polizia e di commercio}
++ Il divieto può essere esteso ai conviventi, ma prima devono essere sentiti. {dlgs159:68 chiama, con decreto motivato, ad intervenire nel procedimento le parti interessate}
+> Il divieto finisce con la riabilitazione. Se ti tolgono i mezzi per vivere, chiedi al giudice di escludere quell'effetto.
+? misura e data; licenza richiesta; chi convive con te
+~ Mi hanno tolto la licenza del bar per la sorveglianza speciale | Mio marito è sorvegliato e negano la licenza a me | Non mi danno il contributo pubblico per una vecchia misura di prevenzione | Posso aprire un negozio se ho avuto la sorveglianza? | Vivo con mio padre sotto misura e il Comune mi blocca la concessione | Ho finito la misura da due anni e mi negano ancora la licenza | Posso avere il porto d'armi dopo una misura di prevenzione? | Mi hanno revocato la concessione della spiaggia | Per quanto tempo durano i divieti antimafia?
+
+@ ar_riabilitazione_prevenzione | penale | riabilitazione dopo una misura di prevenzione
++ Si può chiedere tre anni dopo la fine della misura, con buona condotta costante. {dlgs159:70 Dopo tre anni dalla cessazione della misura di prevenzione personale, l'interessato può chiedere la riabilitazione} {dlgs159:70 ha dato prova costante ed effettiva di buona condotta}
++ Fa cadere tutti i divieti. {dlgs159:70 la cessazione dei divieti previsti dall'articolo 67}
+> La domanda va alla Corte d'appello. Allega lavoro, famiglia, volontariato e pagamenti dei debiti.
+? data di fine misura; reati successivi; documenti di buona condotta
+~ Ho finito la sorveglianza quattro anni fa, posso ripulire il nome? | Come si cancella una misura di prevenzione? | Riabilitazione per chi è stato sorvegliato speciale | Vorrei riavere la licenza dopo la misura antimafia | La vecchia sorveglianza speciale risulta ancora ai controlli | Quanti anni devono passare dalla fine della misura? | A quale giudice chiedo la riabilitazione dalla misura di prevenzione? | Ho preso una multa penale dopo la misura, posso chiedere lo stesso? | Mi hanno rifiutato la riabilitazione, posso riprovare? | Serve l'avvocato per la riabilitazione antimafia?
+
+@ ar_controllo_giudiziario_impresa | impresa | impresa con interdittiva che vuole continuare a lavorare
++ Chi ha impugnato l'interdittiva può chiedere al tribunale il controllo giudiziario, e i suoi effetti si fermano. {dlgs159:34bis possono richiedere al tribunale competente per le misure di prevenzione l'applicazione del controllo giudiziario}
++ Va bene quando l'aiuto alla mafia è stato occasionale. {dlgs159:34bis risulta occasionale}
++ In casi simili anche il prefetto può imporre controlli da sei a dodici mesi al posto del blocco. {dlgs159:94bis per un periodo non inferiore a sei mesi e non superiore a dodici mesi}
+> Prepara subito il ricorso al TAR contro l'interdittiva: senza, la domanda di controllo non si può fare. Cambia persone e fornitori contestati e documentalo.
+? interdittiva e data; ricorso al TAR; appalti in corso
+~ La prefettura ha bloccato la mia impresa, posso salvare gli appalti? | Che cos'è il controllo giudiziario dell'azienda? | Ho impugnato l'interdittiva e intanto chiudo | Un mio dipendente ha parenti mafiosi e mi hanno interdetto | Il tribunale può farmi lavorare lo stesso con un controllore? | Il prefetto mi impone un conto dedicato e un esperto | Mi hanno negato il controllo giudiziario | Prevenzione collaborativa, che cosa devo fare? | Quanto dura il controllo del tribunale sulla ditta?
+
+@ ar_certificato_antimafia | impresa | certificato o informazione antimafia per appalti e contributi
++ Gli enti pubblici devono avere la documentazione antimafia prima di firmare o pagare. {dlgs159:83 devono acquisire la documentazione antimafia di cui all'articolo 84 prima di stipulare, approvare o autorizzare i contratti e subcontratti}
++ La comunicazione vale sei mesi, l'informazione dodici. {dlgs159:86 ha una validità di sei mesi dalla data dell'acquisizione} {dlgs159:86 ha una validità di dodici mesi dalla data dell'acquisizione}
+> La chiede l'ente, non tu. In certi casi basta una tua dichiarazione firmata. Se la prefettura ritarda, l'ente può andare avanti ma con la possibilità di sciogliere il contratto.
+? contratto o contributo; valore; da quanto è stata chiesta
+~ L'ente non mi paga perché manca l'antimafia | Dove si fa il certificato antimafia? | La prefettura non risponde e perdo l'appalto | Quanto dura l'informazione antimafia? | Serve l'antimafia per un contributo agricolo? | Il Comune mi chiede l'autocertificazione antimafia | Ho cambiato amministratore, devo rifare l'antimafia? | Che differenza c'è fra comunicazione e informazione antimafia? | Subappalto e documenti antimafia | Devo indicare i familiari conviventi nella dichiarazione antimafia?
+
+@ ar_beni_confiscati_associazione | terzo settore | avere un bene confiscato per un'associazione
++ I beni confiscati vanno allo Stato o agli enti locali, che possono darli gratis ad associazioni e cooperative sociali. {dlgs159:48 possono amministrare direttamente il bene o, sulla base di apposita convenzione, assegnarlo in concessione, a titolo gratuito}
+> Guarda gli elenchi dei beni sul sito del Comune e dell'Agenzia nazionale: per l'assegnazione serve un progetto. Controlla prima lo stato della casa e chi paga i lavori.
+? tipo di ente; bene richiesto; progetto
+~ La nostra associazione vorrebbe una casa confiscata alla mafia | Come si chiede un terreno confiscato? | Il Comune tiene vuota una villa confiscata | Una cooperativa sociale può avere un bene confiscato gratis? | Il bando per i beni confiscati è stato vinto da un amico del sindaco | Ci hanno revocato la concessione della casa confiscata | Chi paga i lavori in un immobile confiscato assegnato? | Possiamo coltivare i campi tolti ai boss? | Dove trovo l'elenco dei beni confiscati? | L'ex proprietario ci minaccia nel bene confiscato
+
+@ ar_erede_confisca_prevenzione | penale | confisca antimafia dopo la morte del proprietario
++ Il procedimento sui beni può continuare contro gli eredi. {dlgs159:18 In tal caso il procedimento prosegue nei confronti degli eredi o comunque degli aventi causa}
+> Dopo la morte la richiesta si può fare solo entro un tempo massimo: controlla subito la data. Gli eredi possono dimostrare da dove venivano i soldi.
+? data della morte; data della richiesta; provenienza dei beni
+~ Possono fare un processo a un morto? | Il tribunale ci chiama per i beni del nonno accusato di mafia | Sono erede e non sapevo niente degli affari di mio zio | Dopo quanti anni dalla morte non possono più confiscare? | Ho ereditato un'azienda e la sequestrano | Ho venduto la casa ereditata e ora la vogliono confiscare | I figli minorenni perdono la casa confiscata al padre? | Come difendo l'eredità da una confisca antimafia?

@@ -1,0 +1,135 @@
+# Patrocinio a spese dello Stato e spese di giustizia: d.P.R. 115/2002
+
+@ ar_patrocinio_dove_si_chiede | procedura civile | dove e come si chiede l'avvocato pagato dallo Stato
++ Nelle cause civili la domanda va all'Ordine degli avvocati, nel penale al giudice. {dpr115:124 al consiglio dell'ordine degli avvocati} {dpr115:93 all'ufficio del magistrato innanzi al quale pende il processo}
++ L'Ordine risponde di regola in dieci giorni. {dpr115:126 Nei dieci giorni successivi a quello in cui è stata presentata o è pervenuta l'istanza}
++ La domanda si può fare in ogni momento del processo e va firmata. {dpr115:78 in ogni stato e grado del processo} {dpr115:78 sottoscritta dall'interessato a pena di inammissibilità}
+> Servono codice fiscale e redditi di tutta la famiglia che vive con te. Le spese sono coperte solo da quando presenti la domanda: non aspettare.
+? tipo di causa; redditi della famiglia; causa già iniziata o no
+~ Come faccio domanda per l'avvocato gratis? | Dove porto il modulo del gratuito patrocinio? | Mi serve l'avvocato dello Stato per separarmi | Quali documenti servono per il gratuito patrocinio? | Posso chiedere il patrocinio a causa già iniziata? | Sono in carcere e voglio l'avvocato gratis | La domanda per l'avvocato gratis la fa lui o io? | Devo portare l'ISEE per il gratuito patrocinio? | Sono imputato e disoccupato, a chi chiedo l'avvocato pagato dallo Stato?
+
+@ ar_patrocinio_negato | procedura civile | domanda di avvocato gratis respinta
++ Nel civile, se l'Ordine dice no puoi chiedere al giudice della causa. {dpr115:126 può essere proposta al magistrato competente per il giudizio, che decide con decreto}
++ Nel penale fai ricorso entro venti giorni. {dpr115:99 entro venti giorni dalla notizia avutane}
+> L'Ordine può dire no anche se la causa sembra del tutto senza ragione: spiega bene i fatti e le prove. Controlla se hanno contato redditi di chi non vive più con te.
+? motivo del no; data; redditi contati
+~ L'Ordine ha rifiutato il mio gratuito patrocinio | Dicono che guadagno troppo ma è lo stipendio di mio figlio | Il giudice penale ha respinto la domanda per l'avvocato gratis | Mi hanno negato il patrocinio perché la causa è infondata | Quanti giorni ho per il ricorso contro il no al patrocinio? | Manca un documento e hanno rigettato la richiesta di avvocato gratuito | Posso ripresentare la domanda di patrocinio respinta? | Hanno contato il reddito del mio ex che non vive con me | Ho superato il limite di cento euro | Il patrocinio è stato dichiarato inammissibile
+
+@ ar_avvocato_gratis_chiede_soldi | procedura civile | avvocato pagato dallo Stato che chiede soldi al cliente
++ Non può chiederti niente, nemmeno un rimborso. {dpr115:85 non possono chiedere e percepire dal proprio assistito compensi o rimborsi a qualunque titolo}
++ Un accordo diverso non vale ed è una grave mancanza dell'avvocato. {dpr115:85 Ogni patto contrario è nullo} {dpr115:85 costituisce grave illecito disciplinare professionale}
+> Vale da quando sei ammesso al patrocinio. Il lavoro fatto prima, o per una causa diversa, si può pagare. Chiedi una ricevuta e, se serve, scrivi all'Ordine.
+? decreto di ammissione e data; soldi chiesti; per quale lavoro
+~ Ho il gratuito patrocinio ma l'avvocato vuole cinquecento euro | L'avvocato dello Stato mi chiede le spese per le fotocopie | Ho già pagato l'avvocato e poi mi hanno ammesso al patrocinio | Mi ha detto che lo Stato paga poco e devo aggiungere io | Posso denunciare l'avvocato che si fa pagare due volte? | Il perito vuole soldi anche se ho il patrocinio gratuito | Ho firmato un accordo per pagare di nascosto l'avvocato gratuito | L'avvocato non continua se non gli do qualcosa | Mi restituisce i soldi se ho il patrocinio dello Stato? | L'avvocata mi chiede una percentuale su quello che vinco e ho il patrocinio
+
+@ ar_patrocinio_tolto | procedura civile | avvocato gratis tolto durante o dopo la causa
++ Se il reddito sale oltre il limite l'aiuto finisce da quel momento. {dpr115:136 La revoca ha effetto dal momento dell'accertamento delle modificazioni reddituali}
++ Se mancavano le condizioni, o hai fatto causa in malafede, si torna indietro all'inizio. {dpr115:136 ha agito o resistito in giudizio con mala fede o colpa grave} {dpr115:136 in tutti gli altri casi ha efficacia retroattiva}
++ Lo Stato può chiederti i soldi pagati dopo. {dpr115:86 diritto di recuperare in danno dell'interessato le somme eventualmente pagate successivamente alla revoca}
+> Ogni anno devi comunicare se il reddito cambia, finché la causa dura.
+? decreto di revoca; redditi degli ultimi anni; comunicazioni fatte
+~ Ho trovato lavoro e ho ancora l'avvocato gratis | Mi hanno revocato il gratuito patrocinio | Lo Stato mi chiede indietro i soldi dell'avvocato | Devo avvisare se guadagno di più durante la causa? | Dopo quattro anni la Finanza controlla il mio patrocinio | Ho ricevuto un'eredità e avevo l'avvocato gratuito | Il giudice ha detto che ho fatto causa in malafede e revoca il patrocinio | Mi sono sposato durante la causa, perdo il patrocinio? | Chi paga l'avvocato se mi tolgono il gratuito patrocinio?
+
+@ ar_patrocinio_dichiarazione_falsa | penale | redditi falsi per avere l'avvocato gratis
++ Mentire o tacere sui redditi è reato: carcere da uno a cinque anni e multa. {dpr115:95 sono punite con la reclusione da uno a cinque anni}
++ Si perde l'aiuto dall'inizio e si restituisce tutto. {dpr115:95 la condanna importa la revoca, con efficacia retroattiva}
+> Vanno scritti anche i soldi esenti da tasse e quelli dei familiari conviventi. Se ti accorgi di un errore correggilo subito per iscritto: l'errore in buona fede è diverso dalla bugia.
+? che cosa mancava; quando te ne sei accorto; lettere ricevute
+~ Non ho scritto lo stipendio di mia moglie nella domanda di patrocinio | Mi accusano di aver mentito sul reddito per l'avvocato gratis | Ho dimenticato la pensione di invalidità nel modulo del gratuito patrocinio | Lavoro in nero, devo scriverlo nella domanda per il patrocinio? | La Finanza dice che non avevo diritto al patrocinio | Sono indagato per la dichiarazione dei redditi del gratuito patrocinio | L'avvocato ha compilato lui e io ho solo firmato | L'errore nel reddito era di poche centinaia di euro | Vivo con mio fratello e non l'ho detto per il patrocinio | Mi conviene correggere la domanda di patrocinio sbagliata?
+
+@ ar_patrocinio_scelta_avvocato | procedura civile | scegliere l'avvocato con il patrocinio dello Stato
++ Lo scegli tu, ma deve essere negli elenchi dell'Ordine. {dpr115:80 può nominare un difensore scelto tra gli iscritti negli elenchi degli avvocati per il patrocinio a spese dello Stato}
++ Puoi averne uno solo: con il secondo perdi l'aiuto. {dpr115:91 gli effetti dell'ammissione cessano a partire dal momento in cui la persona alla quale il beneficio è stato concesso nomina un secondo difensore di fiducia}
+> L'elenco è sul sito dell'Ordine del tuo tribunale. Puoi cambiare avvocato per un motivo serio, chiedendolo.
+? tribunale; materia; avvocato già scelto
+~ Il mio avvocato non fa il gratuito patrocinio | Posso scegliere chi voglio con il patrocinio dello Stato? | Dove trovo l'elenco degli avvocati gratuiti? | Voglio due avvocati e ho il gratuito patrocinio | Posso cambiare l'avvocato pagato dallo Stato? | L'avvocato che voglio è di un'altra città | Nessun avvocato accetta il gratuito patrocinio | L'avvocato gratuito non mi segue bene | L'avvocato può rifiutare un cliente con il patrocinio? | L'avvocato non è iscritto nelle liste del patrocinio
+
+@ ar_patrocinio_straniero | immigrazione | straniero che chiede l'avvocato pagato dallo Stato
++ Nel penale vale per ogni straniero. {dpr115:90 è assicurato altresì allo straniero e all'apolide residente nello Stato}
++ Nel civile serve essere in regola quando nasce il problema. {dpr115:119 allo straniero regolarmente soggiornante sul territorio nazionale al momento del sorgere del rapporto o del fatto oggetto del processo}
++ Se il consolato non risponde sui redditi all'estero, basta una tua dichiarazione. {dpr115:94 la sostituisce, a pena di inammissibilità, con una dichiarazione sostitutiva di certificazione}
+> La Corte costituzionale ha esteso questa possibilità anche alle cause civili. Per l'espulsione le regole sono cambiate nel 2026: chiedi subito al difensore se puoi ancora averlo.
+? permesso di soggiorno; redditi all'estero; tipo di causa
+~ Sono straniero, posso avere l'avvocato gratis? | Non ho il permesso di soggiorno e sono imputato | Sono senza documenti e voglio fare causa al datore | Mi serve l'avvocato gratuito contro l'espulsione | Ho casa nel mio Paese, conta per il gratuito patrocinio? | Un cittadino romeno può chiedere il patrocinio dello Stato? | Il permesso è scaduto durante la causa e ho il patrocinio | L'ambasciata vuole soldi per attestare il mio reddito | Sono rifugiato e devo dichiarare i redditi all'estero
+
+@ ar_patrocinio_e_appello | procedura civile | perdere la causa con l'avvocato gratis
++ Chi perde non può usare lo stesso patrocinio per l'appello: deve chiederlo di nuovo. {dpr115:120 La parte ammessa rimasta soccombente non può giovarsi dell'ammissione per proporre impugnazione}
+> Il patrocinio copre il tuo avvocato, non quello dell'altro: se il giudice ti condanna alle spese della controparte, quelle le paghi tu.
+? sentenza e data; condanna alle spese; motivi dell'appello
+~ Ho perso con il gratuito patrocinio, pago le spese dell'altro? | Voglio fare appello e avevo l'avvocato gratis | Il patrocinio vale anche in Cassazione? | Devo rifare la domanda di patrocinio per il secondo grado? | Ho vinto in primo grado con il patrocinio e l'altro fa appello | L'Ordine dice che l'appello è inutile e nega il patrocinio | Quanto rischio se perdo la causa con l'avvocato dello Stato? | Ho il gratuito patrocinio e ho rinunciato alla causa | Il termine per l'appello scade e non ho ancora il patrocinio
+
+@ ar_patrocinio_e_vittoria | procedura civile | vincere la causa con l'avvocato pagato dallo Stato
++ Le spese a carico di chi perde vanno allo Stato, non a te. {dpr115:133 dispone che il pagamento sia eseguito a favore dello Stato}
++ Se ottieni almeno sei volte le spese, lo Stato può chiederti il rimborso. {dpr115:134 la parte ammessa ha conseguito almeno il sestuplo delle spese}
+> Se fai un accordo, le spese non possono essere messe a carico tuo. Chiedi all'avvocato di scriverlo bene nella transazione.
+? somma ottenuta; sentenza o accordo; spese pagate dallo Stato
+~ Ho vinto la causa con il gratuito patrocinio, devo restituire qualcosa? | Il giudice ha messo le spese a favore dello Stato | Ho ottenuto cinquantamila euro e avevo l'avvocato gratis | Facciamo un accordo e io ho il patrocinio dello Stato | Lo Stato può prendersi una parte del mio risarcimento? | L'avvocato vuole le spese di lite che ha pagato la controparte | Con la transazione perdo il gratuito patrocinio? | Chi paga l'imposta di registro se ho il patrocinio? | Ho vinto poco e lo Stato mi chiede le spese
+
+@ ar_patrocinio_solo_mio_reddito | procedura civile | avvocato gratis quando la lite è con chi vive in casa
++ Di regola si sommano i redditi di chi vive con te. {dpr115:76 il reddito è costituito dalla somma dei redditi conseguiti nel medesimo periodo da ogni componente della famiglia}
++ Se la causa è contro uno di loro conta solo il tuo. {dpr115:76 Si tiene conto del solo reddito personale quando sono oggetto della causa diritti della personalità, ovvero nei processi in cui gli interessi del richiedente sono in conflitto con quelli degli altri componenti}
++ Chi ha subito maltrattamenti, violenza sessuale o stalking può averlo con qualunque reddito. {dpr115:76 può essere ammessa al patrocinio anche in deroga ai limiti di reddito}
+> Nella separazione quindi conta solo il reddito di chi chiede. Scrivi nella domanda contro chi è la causa.
+? chi vive con te; contro chi è la causa; tuo reddito
+~ Mi separo e mio marito guadagna bene, posso avere l'avvocato gratis? | Vivo con i miei genitori, conta il loro stipendio per il patrocinio? | Faccio causa a mio fratello che vive con me | Convivo senza essere sposata, sommano i redditi per il gratuito patrocinio? | Sono vittima di maltrattamenti ma ho uno stipendio | Per lo stalking l'avvocato è gratis anche se lavoro? | Mio figlio maggiorenne lavora e vive con me | La separazione è di comune accordo, quale reddito conta per il patrocinio? | Coinquilini e gratuito patrocinio | Sono stata violentata, devo pagare l'avvocato?
+
+@ ar_associazione_patrocinio | terzo settore | associazione senza soldi che deve fare causa
++ Anche un ente senza scopo di lucro e senza attività economica può avere l'avvocato pagato dallo Stato. {dpr115:119 ad enti o associazioni che non perseguono scopi di lucro e non esercitano attività economica}
+> Valgono gli stessi limiti di reddito. Allega statuto e bilancio. Se vendete servizi o biglietti in modo stabile la domanda può essere respinta.
+? statuto; bilancio; tipo di causa
+~ La nostra associazione può avere l'avvocato gratis? | Siamo un comitato di quartiere e vogliamo fare ricorso | Una onlus senza fondi è stata citata in giudizio | Il circolo culturale non ha soldi per difendersi | L'associazione di volontariato deve fare causa al Comune | Una società sportiva dilettantistica può avere il gratuito patrocinio? | Come dimostra il reddito un'associazione per il patrocinio? | La parrocchia può chiedere l'avvocato pagato dallo Stato? | Il presidente paga di tasca sua l'avvocato dell'associazione | Un ente senza lucro con il bar può avere il patrocinio?
+
+@ ar_testimone_rimborso_viaggio | procedura civile | rimborso del viaggio al testimone
++ Chi viene da un altro Comune ha il rimborso del treno in seconda classe. {dpr115:46 pari al prezzo del biglietto di seconda classe sui servizi di linea}
++ La domanda va fatta entro cento giorni. {dpr115:71 trascorsi cento giorni dalla data della testimonianza}
+> L'indennità al giorno è di pochi centesimi: quello che conta è il rimborso del viaggio. Conserva biglietti e la citazione, e chiedi in cancelleria il giorno stesso. Il datore non può negare l'assenza.
+? città di residenza; biglietti; giorno dell'udienza
+~ Devo testimoniare a trecento chilometri, chi paga il viaggio? | Il testimone è pagato? | Ho perso una giornata di lavoro per testimoniare | Mi rimborsano la benzina per andare a testimoniare? | Ho testimoniato sei mesi fa, posso chiedere il rimborso? | Accompagno mia nonna invalida a testimoniare | Vengo dall'estero per testimoniare, mi pagano l'aereo? | L'udienza è stata rinviata e ho fatto il viaggio per niente | Dove si chiede il rimborso del testimone? | Il datore mi segna assente perché sono andato a testimoniare
+
+@ ar_perito_giudice_non_pagato | procedura civile | consulente o custode del giudice che deve essere pagato
++ La richiesta va fatta entro cento giorni dalla fine del lavoro, se no il diritto si perde. {dpr115:71 a pena di decadenza} {dpr115:71 dal compimento delle operazioni per gli onorari e le spese}
++ Chi consegna in ritardo prende un terzo in meno. {dpr115:52 gli altri onorari sono ridotti}
++ Contro il decreto del giudice si può fare opposizione. {dpr115:170 possono proporre opposizione}
+> L'opposizione va fatta entro trenta giorni da quando ricevi il decreto. Vale anche per le parti che trovano il compenso troppo alto.
+? data di deposito della relazione; decreto; compenso chiesto
+~ Sono un CTU e il tribunale non mi ha ancora liquidato | Ho consegnato la perizia in ritardo, mi riducono il compenso? | Il compenso del consulente del giudice è troppo alto | Faccio l'interprete per il tribunale e non mi pagano | Ho chiesto l'onorario dopo quattro mesi dalla perizia | Il decreto di liquidazione del CTU si può contestare? | Il custode delle auto sequestrate chiede migliaia di euro | Il perito vuole un anticipo dalle parti | Entro quando il consulente deve chiedere i soldi?
+
+@ ar_cancellare_spese_processo | penale | cancellare il debito per le spese del processo penale
++ Chi è in difficoltà e si è comportato bene può chiedere che le spese vengano cancellate. {dpr115:6 è rimesso nei confronti di chi si trova in disagiate condizioni economiche e ha tenuto una regolare condotta in libertà}
++ Per chi è stato in carcere si cancellano anche le spese di mantenimento. {dpr115:6 per quelle di mantenimento è rimesso}
++ La domanda va al giudice prima che finisca il recupero, che intanto si ferma. {dpr115:6 fino a che non è conclusa la procedura per il recupero}
+> Non cancella la multa penale, solo le spese. Allega ISEE, stato di famiglia e prova del lavoro o della disoccupazione.
+? cartella ricevuta; ISEE; condotta e lavoro
+~ Mi è arrivata una cartella per le spese del processo penale | Sono uscito dal carcere e mi chiedono i soldi del mantenimento | Non posso pagare le spese di giustizia | Come si cancella il debito con il tribunale? | Ho una cartella di ottomila euro di spese processuali | Mio figlio è stato in carcere e chiedono la retta | La remissione del debito a chi si chiede? | Mi pignorano per le spese del processo | Sono disoccupato e devo pagare le intercettazioni | Le spese del processo si possono togliere se sono povero?
+
+@ ar_rate_spese_giustizia | penale | pagare a rate le spese di giustizia
++ Puoi chiedere le rate spiegando perché non riesci a pagare subito. {dpr115:232 Il debitore può chiedere la dilazione o la rateizzazione dell'importo dovuto}
++ Va chiesto prima che comincino a pignorare. {dpr115:232 a pena di decadenza, prima dell'inizio della procedura esecutiva}
++ Se salti una rata devi tutto subito. {dpr115:232 In caso di mancato pagamento di una rata il debitore decade automaticamente dal beneficio}
+> Rispondono entro un mese. Se il debito è già in cartella le rate si chiedono all'Agenzia delle entrate Riscossione.
+? invito o cartella; importo; reddito mensile
+~ Il tribunale vuole tremila euro di spese in una volta | Posso pagare a rate il contributo unificato? | Mi hanno mandato un invito al pagamento dalla cancelleria | Ho saltato una rata delle spese del processo | Quante rate mi danno per le spese di giustizia? | Equitalia Giustizia mi chiede dei soldi | A chi scrivo per rateizzare le spese del tribunale? | L'invito del tribunale scade fra una settimana | Pago cinquanta euro al mese al tribunale, va bene?
+
+@ ar_contributo_unificato_non_pagato | procedura civile | contributo unificato pagato in meno o non pagato
++ La cancelleria manda un invito e hai un mese per pagare. {dpr115:248 l'ufficio notifica alla parte} {dpr115:248 in caso di mancato pagamento entro un mese}
++ Dopo arrivano la cartella con gli interessi e una sanzione. {dpr115:16 nell'importo iscritto a ruolo sono calcolati gli interessi al saggio legale} {dpr115:16 si applica la sanzione}
++ Chi alza la domanda o ne fa una nuova deve aggiungere la differenza. {dpr115:14 quando modifica la domanda}
+> Controlla il valore scritto nell'atto: spesso l'errore è lì. L'invito e la cartella si contestano davanti al giudice tributario.
+? valore della causa; ricevuta di pagamento; invito e data
+~ La cancelleria dice che ho pagato poco contributo unificato | Mi è arrivata una cartella per il contributo unificato di una vecchia causa | L'avvocato non ha pagato il contributo e lo chiedono a me | Abbiamo sbagliato il valore della causa | Quanto è la sanzione per il contributo unificato? | Mi chiedono l'integrazione del contributo dopo la domanda riconvenzionale | Ho pagato il contributo unificato due volte | Il pagamento online del contributo non risulta | L'invito al pagamento della cancelleria si può contestare? | La causa si blocca se non pago il contributo?
+
+@ ar_cose_sequestrate_da_ritirare | penale | riavere un oggetto o un'auto dopo il sequestro penale
++ Finito il motivo del sequestro il giudice ordina di restituire. {dpr115:150 è comunque disposta dal magistrato quando la sentenza è diventata inoppugnabile}
++ Chi è stato assolto o archiviato, o non era l'imputato, non deve pagare prima la custodia. {dpr115:150 salvo che siano stati pronunciati provvedimento di archiviazione, sentenza di non luogo a procedere o sentenza di proscioglimento}
++ Se non si trova il proprietario la cosa viene venduta. {dpr115:151 ordina la vendita delle cose sequestrate}
+> Quando ti avvisano ritira entro trenta giorni: dopo, la custodia la paghi tu in ogni caso.
+? verbale di sequestro; decisione finale; luogo di custodia
+~ Mi hanno assolto e la macchina è ancora in deposito | Il custode vuole mille euro per ridarmi il motorino sequestrato | Come chiedo indietro il computer preso dalla polizia? | L'indagine è archiviata e non mi ridanno i soldi | La bici rubata è stata ritrovata ma è sotto sequestro | L'auto sequestrata a mio figlio era mia | Ho ricevuto l'avviso di ritiro due mesi fa | Dopo il processo chi paga il deposito della merce sequestrata?
+
+@ ar_copie_in_tribunale | procedura civile | costo delle copie in tribunale
++ Per avere copie si pagano diritti fissati dalla legge, tre volte tanto se sono urgenti. {dpr115:268 è dovuto il diritto nella misura stabilita dalla tabella} {dpr115:270 il diritto dovuto è triplicato}
++ Davanti al giudice di pace costano la metà. {dpr115:271 tutti i diritti di copia sono ridotti alla metà}
++ Chi scarica l'atto dal fascicolo telematico non paga la copia semplice. {dpr115:269 non è dovuto quando la copia è estratta}
+> Le copie urgenti sono pronte in due giorni. Con il patrocinio dello Stato, le copie necessarie alla difesa sono gratis.
+? atto richiesto; semplice o autentica; urgenza
+~ Quanto costa la copia di una sentenza? | Mi serve la copia autentica della separazione | La cancelleria mi chiede le marche per le fotocopie | Come ottengo una copia urgente in tribunale? | Ho perso la mia sentenza di divorzio | Posso avere le carte del processo senza avvocato? | Le copie dal giudice di pace costano meno? | Quanto tempo ci vuole per una copia conforme? | Voglio leggere gli atti di una causa di mio padre morto | L'avvocato mi ha messo in conto cento euro di copie

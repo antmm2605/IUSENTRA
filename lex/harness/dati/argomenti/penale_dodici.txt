@@ -1,0 +1,402 @@
+# Procedura penale: indagini, udienze, sentenza, appello ed esecuzione (28/12/2026).
+
+@ ar_colpevole_sconosciuto | processo penale | denuncia contro ignoti
++ Se non si trova chi è stato, entro sei mesi la procura chiede di chiudere o di continuare. {cpp:415 Quando è ignoto l'autore del reato il pubblico ministero entro sei mesi dalla data della registrazione della notizia di reato}
+> Se scopri un nome, una targa o un video portali subito: l'indagine si può riaprire. La denuncia serve comunque per l'assicurazione.
+? denuncia; data; nuovi elementi
+~ Denuncia contro ignoti, che fine fa? | Ho scoperto chi mi ha rotto il finestrino dopo la denuncia | La procura ha chiuso il caso perché non trova il ladro | Serve denunciare se non conosco il colpevole? | Hanno imbrattato il negozio di notte e nessuno ha visto | Il furto in casa resta senza colpevole | Ho il video del ladro ma non lo conosco | Quanto cercano il responsabile prima di chiudere? | Lo scippatore non è mai stato trovato
+
+@ ar_indagini_prolungate | processo penale | indagini che si allungano
++ Il pubblico ministero può chiedere più tempo una sola volta, al massimo sei mesi. {cpp:406 per una sola volta e per un tempo non superiore a sei mesi}
++ Se poi non decide, può intervenire il procuratore generale. {cpp:412 può disporre, con decreto motivato, l'avocazione delle indagini preliminari}
+> Indagato e vittima possono chiedere al giudice di ordinare al pubblico ministero di decidere.
+? numero del procedimento; data di iscrizione; avvisi ricevuti
+~ Sono indagato da tre anni e non succede niente | Mi è arrivata una richiesta di proroga delle indagini | Il pubblico ministero tiene fermo il fascicolo | Le indagini sono scadute, che cosa posso fare? | La mia denuncia dorme in procura da due anni | Quanto possono durare le indagini su di me? | Voglio che decidano se processarmi o no | Che cos'è l'avocazione delle indagini? | L'indagine è stata allungata senza dirmelo | Chi controlla un pubblico ministero che non fa niente?
+
+@ ar_archiviazione_senza_avviso | processo penale | denuncia archiviata senza avvisare la vittima
++ Se avevi chiesto di essere avvisato e non l'hanno fatto, l'archiviazione è nulla. {cpp:410bis Il decreto di archiviazione è nullo se è emesso in mancanza dell'avviso}
+> Hai quindici giorni da quando lo scopri per fare reclamo al tribunale. Nella denuncia scrivi sempre che vuoi essere avvisato.
+? denuncia; richiesta di avviso; data in cui l'hai saputo
+~ Hanno archiviato la mia denuncia e nessuno me l'ha detto | Ho scoperto per caso che il caso è chiuso | Avevo chiesto di essere avvisata dell'archiviazione | L'avviso di archiviazione è andato al vecchio indirizzo | Posso far riaprire una denuncia archiviata a mia insaputa? | Il giudice ha archiviato prima della scadenza per oppormi | La mia opposizione all'archiviazione non è stata letta | Come si fa reclamo contro un'archiviazione? | Nella querela non avevo chiesto di essere informata | Dopo l'archiviazione ho trovato un testimone
+
+@ ar_indagato_e_lavoro | processo penale | essere solo indagato e perdere lavoro o permessi
++ La sola iscrizione fra gli indagati non può danneggiarti nel lavoro o con gli uffici. {cpp:335bis non può, da sola, determinare effetti pregiudizievoli di natura civile o amministrativa}
+> Se ti negano un posto o una licenza solo per questo, chiedi il motivo per iscritto e contestalo. Diverso è se c'è già una misura del giudice.
+? atto ricevuto; motivo scritto; stato delle indagini
+~ Mi hanno tolto l'incarico perché sono indagato | Non mi assumono per un'indagine in corso | Il Comune mi nega la licenza perché risulto indagato | Sono solo iscritto nel registro degli indagati | La banca ha chiuso i rapporti dopo aver saputo dell'indagine | Un'indagine può farmi perdere l'appalto? | Mi hanno escluso dal concorso perché indagato | Il porto d'armi me lo tolgono se sono indagato? | Il capo dice che un indagato non può restare | Devo dire al datore che sono indagato?
+
+@ ar_querela_dall_estero | processo penale | fare o spedire una querela da lontano
++ Si può spedire per raccomandata con la firma autenticata, o presentarla a un consolato. {cpp:337 può essere anche recapitata da un incaricato o spedita per posta in piego raccomandato} {cpp:337 a un agente consolare all'estero}
+> Conta la data entro i tre mesi. Per molti reati esiste anche il portale per la denuncia dei furti online.
+? luogo; data del fatto; firma autenticata
+~ Sono tornata in Francia e voglio querelare per un fatto in Italia | Il mio avvocato può consegnare la querela al posto mio? | Vivo all'estero e mi hanno truffato in Italia | La querela si può fare al consolato? | Non posso muovermi, come faccio denuncia? | Ho spedito la querela ma dicono che la firma non è autentica | Mio figlio porta la mia querela ai carabinieri | Sono in Argentina e il fatto è successo a Roma: dove presento la querela? | Mando la querela con raccomandata, chi autentica la mia firma?
+
+@ ar_querela_per_un_minore | processo penale | querela quando la vittima non può farla da sola
++ Se la vittima non può e nessuno la rappresenta, il giudice nomina un curatore. {cpp:338 Alla nomina provvede, con decreto motivato, il giudice per le indagini preliminari del luogo in cui si trova la persona offesa}
++ I tre mesi partono da quando il curatore riceve la nomina. {cpp:338 il termine per la presentazione della querela decorre dal giorno in cui è notificato al curatore speciale il provvedimento di nomina}
+> Serve anche quando chi dovrebbe querelare è proprio la persona sospettata, per esempio un genitore.
+? età o condizione della vittima; chi la rappresenta; data del fatto
+~ Il padre picchia il bambino, chi fa la querela? | Mia zia non capisce più e la badante la deruba | Il tutore ha danneggiato la persona che doveva proteggere | Mio figlio di dieci anni è stato insultato, posso querelare io? | Un disabile è stato truffato dal fratello che lo assiste | Che cos'è il curatore speciale per la querela? | La vittima è in coma e nessuno ha denunciato | Un quattordicenne può querelare da solo? | Il nonno con demenza è stato raggirato | Chi difende un minore se il colpevole è la madre?
+
+@ ar_promessa_di_non_querelare | processo penale | impegnarsi per iscritto a non fare querela
++ Si può rinunciare con una dichiarazione firmata o davanti a un poliziotto o a un notaio. {cpp:339 La rinuncia espressa alla querela è fatta personalmente o a mezzo di procuratore speciale, con dichiarazione sottoscritta}
+> Dopo non si può più querelare per quel fatto. Firma solo quando i soldi sono arrivati e scrivi se tieni il diritto ai danni.
+? testo firmato; accordo; reato
+~ Mi offre mille euro se non lo denuncio | Ho firmato che non farò querela, posso ripensarci? | Il vicino vuole una carta in cui prometto di non querelare | Rinunciare alla querela vuol dire rinunciare ai soldi? | Ho detto a voce che non l'avrei denunciato | Il datore mi fa firmare che non farò denunce | Come si scrive una rinuncia alla querela? | Dopo l'accordo ha ricominciato, posso querelarlo? | L'assicurazione vuole che non quereli | Ho perdonato l'aggressore per iscritto
+
+@ ar_querela_dimenticata_e_rifatta | processo penale | processo chiuso perché mancava la querela
++ Se manca solo la querela, l'azione si può rifare quando la querela arriva in tempo. {cpp:345 non impediscono l'esercizio dell'azione penale per il medesimo fatto}
+> Conta sempre il limite di tre mesi per querelare. Chiedi copia del provvedimento per leggere il motivo esatto.
+? provvedimento; motivo; data del fatto
+~ Il processo è finito perché non avevo fatto querela | Avevo fatto solo una denuncia e il giudice ha chiuso tutto | Posso querelare adesso dopo l'archiviazione? | L'imputato è stato prosciolto per un difetto di querela | La mia querela non era firmata bene | Il reato non era d'ufficio e nessuno me l'ha detto | Si può ricominciare il processo se manca una condizione? | Il giudice dice che manca la condizione di procedibilità | Ho perso perché la querela era tardiva | Chi mi ha picchiato è libero per una firma mancante
+
+@ ar_politico_sotto_indagine | processo penale | indagare su un parlamentare
++ In alcuni casi serve prima il permesso del Parlamento per arrestare o perquisire. {cpp:343 è fatto divieto di disporre il fermo o misure cautelari personali}
+> Il processo può però iniziare senza permesso. Per le opinioni date nell'esercizio del mandato il parlamentare non risponde.
+? persona; atto da compiere; reato
+~ Un deputato mi ha diffamato, posso querelarlo? | Possono arrestare un senatore? | Che cos'è l'autorizzazione a procedere? | Il politico indagato non si può perquisire? | Un parlamentare mi ha truffato | L'immunità vale anche per i reati comuni? | Il ministro può essere processato? | Il consigliere comunale ha l'immunità? | Hanno negato l'arresto dell'onorevole | Un europarlamentare mi ha offeso in televisione
+
+@ ar_polizia_sul_posto | processo penale | rilievi della polizia sul luogo del reato
++ La polizia deve conservare le tracce e non far cambiare nulla. {cpp:354 curano che le tracce e le cose pertinenti al reato siano conservate}
++ Se c'è rischio che spariscano, fa subito foto, rilievi e sequestri. {cpp:354 Se vi è pericolo che le cose, le tracce e i luoghi indicati nel comma 1 si alterino o si disperdano}
+> Fino al loro arrivo non toccare e non pulire. Il tuo avvocato può assistere ma non deve essere avvisato prima.
+? luogo; ora; che cosa è stato preso
+~ Sono entrati i ladri, posso pulire prima che arrivino i carabinieri? | La polizia ha fotografato casa mia dopo il furto | Hanno fatto i rilievi senza il mio avvocato | Dopo l'incidente la strada è stata pulita subito | Il luogo del delitto è chiuso e ci lavoro dentro | Hanno preso le impronte sulla porta | Quando posso rientrare in casa dopo i rilievi? | L'alcoltest è stato fatto senza dirmi dell'avvocato | Le tracce sono state cancellate dalla pioggia | I vigili hanno sequestrato la macchina sul posto
+
+@ ar_sequestro_non_convalidato | processo penale | sequestro della polizia da confermare
++ Il verbale va mandato al pubblico ministero entro quarantotto ore. {cpp:355 comunque non oltre le quarantotto ore, al pubblico ministero}
++ Devono darti una copia con il motivo. {cpp:355 ne consegna copia alla persona alla quale le cose sono state sequestrate}
+> Il pubblico ministero conferma nelle quarantotto ore successive; se non lo fa la cosa va restituita. Per contestare hai dieci giorni.
+? verbale; ora del sequestro; decreto di convalida
+~ Il sequestro è stato confermato dal pubblico ministero? | Sono passati quattro giorni e nessuno ha convalidato | Non mi hanno lasciato copia del verbale di sequestro | Entro quando il magistrato deve confermare un sequestro? | I carabinieri hanno preso il mio coltello da cucina | Come chiedo indietro una cosa sequestrata sul momento? | Il decreto di convalida non ha motivazione | Hanno sequestrato la bici elettrica di mio figlio
+
+@ ar_riconosciuto_dalle_telecamere | processo penale | riconosciuto da telecamere o intelligenza artificiale
++ Il riconoscimento del volto in tempo reale serve solo per reati gravissimi e va autorizzato. {cpp:359ter può essere autorizzato l'impiego di sistemi di intelligenza artificiale}
++ In indagine si può anche mostrare una foto a chi ha visto. {cpp:361 sono presentati ovvero sottoposti in immagine a chi deve eseguire la individuazione}
+> Un'immagine poco chiara da sola non basta. Porta prove di dove eri e chiedi una perizia sul video.
+? immagini; data; dove eri
+~ Un programma mi ha riconosciuto da una telecamera | La polizia usa il riconoscimento facciale contro di me | Dicono che nel video sono io ma non è vero | La foto della telecamera è sfocata | Mi hanno trovato con l'intelligenza artificiale | Le telecamere del Comune possono riconoscere le facce? | Un testimone mi ha indicato su un album di foto | Il volto somiglia ma il tatuaggio no | Il negozio mi ha segnalato come ladro per il video | Possono seguirmi con le telecamere in tempo reale?
+
+@ ar_protezione_urgente_vittima | processo penale | protezione urgente per chi denuncia violenze
++ Per questi reati il giudice decide sulla protezione entro venti giorni dalla richiesta. {cpp:362bis con ordinanza da adottare entro il termine di venti giorni}
++ Se il violento è colto sul fatto, la polizia può allontanarlo subito da casa. {cpp:384bis l'allontanamento urgente dalla casa familiare con il divieto di avvicinarsi ai luoghi abitualmente frequentati dalla persona offesa}
+> In pericolo chiama il 112. Il 1522 è gratuito, attivo giorno e notte, e trova un posto sicuro.
+? denuncia; pericolo attuale; figli
+~ Ho denunciato mio marito e devo tornare a casa con lui | Quanto ci mette il giudice a proteggermi? | Lui è violento e la polizia è qui adesso | Possono cacciarlo di casa stanotte? | Ho paura che mi uccida dopo la denuncia | La procura non ha ancora chiesto il divieto di avvicinamento | Dopo il codice rosso nessuno mi ha chiamato | I miei figli hanno visto tutto e lui vive ancora qui | Mi ha picchiata davanti ai carabinieri | Dove vado se lui non esce di casa?
+
+@ ar_andare_dal_pm | processo penale | presentarsi da soli dal pubblico ministero
++ Chi sa di essere indagato può presentarsi e parlare. {cpp:374 ha facoltà di presentarsi al pubblico ministero e di rilasciare dichiarazioni}
++ Se ti contestano il fatto, vale come un interrogatorio. {cpp:374 equivale per ogni effetto all'interrogatorio}
+> Vai solo con l'avvocato e dopo aver visto le carte possibili. Quello che dici resta.
+? indagine; avvocato; che cosa vuoi dire
+~ So che mi stanno indagando, posso andare a spiegare? | Voglio dire la mia versione prima che mi chiamino | Conviene presentarsi spontaneamente in procura? | Voglio costituirmi, dove vado? | Ho investito una persona e sono scappato, mi presento? | Se vado io dal magistrato è meglio? | Voglio confessare e avere uno sconto | Il pubblico ministero mi riceve se lo chiedo? | Posso andare senza avvocato a chiarire tutto? | Mio fratello ricercato vuole consegnarsi
+
+@ ar_invito_a_comparire | processo penale | invito a presentarsi dal pubblico ministero
++ La carta deve dire giorno, ora, luogo e chi ti aspetta. {cpp:375 il giorno, l'ora e il luogo della presentazione}
++ Hai diritto a un avvocato, anche d'ufficio. {cpp:364 è altresì avvisata che è assistita da un difensore di ufficio, ma che può nominarne uno}
+> Se sei indagato puoi non rispondere. Se non vai senza motivo, possono farti accompagnare con la forza.
+? atto ricevuto; ruolo: indagato o testimone; data
+~ La procura mi ha mandato un invito a comparire | Devo andare dal pubblico ministero lunedì | L'invito non dice di che cosa sono accusato | Posso chiedere di spostare l'interrogatorio? | Mi chiamano come persona informata sui fatti | Devo rispondere alle domande del pubblico ministero? | L'interrogatorio è fra tre giorni e non ho un legale | Mi serve l'avvocato per andare in procura? | Mia moglie è stata convocata dal magistrato
+
+@ ar_arresto_dopo_il_video | processo penale | arresto il giorno dopo grazie a un video
++ Per stalking, maltrattamenti e violazione dei divieti si può arrestare anche dopo, se un video o un messaggio mostra il fatto. {cpp:382bis sulla base di documentazione videofotografica o di altra documentazione legittimamente ottenuta}
+> Il limite è di quarantotto ore dal fatto. Consegna subito video, messaggi e registrazioni originali.
+? video o messaggi; ora del fatto; denuncia
+~ Ho il video di lui che mi aspetta sotto casa | Lo stalker è venuto ieri, possono arrestarlo oggi? | La telecamera del portone ha ripreso mio marito che mi picchia | Ha violato il divieto di avvicinamento e ho le foto | Possono arrestarmi il giorno dopo per un messaggio? | Che cos'è la flagranza differita? | Mi hanno arrestato per un video di due giorni fa | Ho gli audio con le minacce di stanotte | Entro quanto tempo vale il video per l'arresto? | La polizia dice che non era in flagranza
+
+@ ar_arresto_non_permesso | processo penale | arresto sbagliato o non permesso
++ Non si può arrestare chi ha agito per dovere, per diritto o per difendersi. {cpp:385 compiuto nell'adempimento di un dovere o nell'esercizio di una facoltà legittima ovvero in presenza di una causa di non punibilità}
++ Se l'arresto è un errore, il pubblico ministero libera subito la persona. {cpp:389 il pubblico ministero dispone con decreto motivato che l'arrestato o il fermato sia posto immediatamente in libertà}
+> Chiedi copia del verbale di arresto e del decreto di liberazione: servono per chiedere i danni.
+? verbale; ora dell'arresto; motivo
+~ Mi sono difeso da un ladro e hanno arrestato me | Mi hanno arrestato per sbaglio e poi lasciato andare | L'arresto era illegittimo, posso avere i danni? | Il fatto non prevedeva l'arresto | Sono stato in cella una notte per errore | Mio figlio è stato fermato ma non aveva fatto niente | Il pubblico ministero ha liberato subito l'arrestato | Il giudice non ha convalidato l'arresto | Mi hanno ammanettato mentre aiutavo un ferito | Quando la polizia non può arrestare?
+
+@ ar_avvisare_la_famiglia | processo penale | avvisare i familiari dopo l'arresto
++ Se l'arrestato è d'accordo, la polizia deve avvisare subito la famiglia. {cpp:387 dell'avvenuto arresto o fermo ai familiari}
+> Se non sapete nulla chiamate la questura, i carabinieri e l'ufficio matricola del carcere più vicino. Per i minorenni l'avviso ai genitori è obbligatorio.
+? nome; ora; luogo dell'arresto
+~ Mio marito non torna da ieri, forse è stato arrestato | Nessuno ci ha detto che nostro figlio era in caserma | L'arrestato può chiamare a casa? | Come faccio a sapere in quale carcere è? | La polizia deve avvisare i genitori? | Mio fratello è stato fermato e non vuole che lo sappiano | Ho saputo dell'arresto dai giornali | Quando posso portargli i vestiti? | La mia compagna è stata arrestata, mi devono chiamare? | Il consolato va avvisato se arrestano uno straniero?
+
+@ ar_indagini_del_mio_avvocato | processo penale | prove cercate dal mio avvocato
++ Il difensore può cercare prove e parlare con chi sa qualcosa. {cpp:327bis ha facoltà di svolgere investigazioni per ricercare ed individuare elementi di prova a favore del proprio assistito}
++ Può chiedere documenti agli uffici pubblici. {cpp:391quater il difensore può chiedere i documenti in possesso della pubblica amministrazione}
++ Per entrare in un posto privato senza consenso serve il giudice. {cpp:391septies è autorizzato dal giudice, con decreto motivato}
+> Può usare anche un investigatore autorizzato. Fai presto: le registrazioni delle telecamere si cancellano in pochi giorni.
+? prove da cercare; testimoni; urgenza
+~ Voglio fare indagini per conto mio | L'investigatore privato vale nel processo penale? | Il Comune non dà il video al mio difensore | Il testimone non vuole parlare con il mio avvocato | Mi serve vedere il cantiere dove è successo tutto | Come si fanno le indagini difensive? | L'altra parte non ci fa entrare per le foto | Quanto costano le investigazioni della difesa? | La polizia non cerca le prove a mio favore
+
+@ ar_avvocato_prima_del_guaio | processo penale | far indagare l'avvocato prima che ci sia un processo
++ Si può dare un incarico firmato all'avvocato anche prima, nel caso arrivi un'accusa. {cpp:391novies per l'eventualità che si instauri un procedimento penale}
+> Utile dopo un incidente sul lavoro, un controllo o una minaccia di denuncia. Raccogliere prove subito vale molto.
+? fatto temuto; data; documenti
+~ Temo che mi denuncino, posso muovermi prima? | C'è stato un infortunio in azienda e non so se indagano | Mi ha minacciato di denunciarmi, che cosa preparo? | L'avvocato può raccogliere prove prima del processo? | Voglio tutelarmi prima che arrivi l'accusa | Il paziente è morto e temo una denuncia | Una dipendente dice che mi accuserà | Come si dà un mandato preventivo all'avvocato? | Ho visto il video e so che mi incolperanno | Posso far sentire i testimoni prima della querela?
+
+@ ar_vittima_vuole_essere_sentita_subito | processo penale | far sentire subito un testimone prima del processo
++ La vittima può chiederlo al pubblico ministero, che se dice no deve spiegare perché. {cpp:394 può chiedere al pubblico ministero di promuovere un incidente probatorio} {cpp:394 pronuncia decreto motivato e lo fa notificare alla persona offesa}
+> Serve per testimoni malati, anziani, bambini o che partono. Quello che dicono davanti al giudice vale nel processo.
+? testimone; motivo dell'urgenza; numero del procedimento
+~ Il testimone è molto malato e il processo è lontano | Vorrei raccontare tutto una volta sola | La badante che ha visto torna al suo paese | Mia figlia non può aspettare anni per parlare | Il pubblico ministero ha rifiutato di sentire il teste subito | L'anziano che ha visto l'incidente ha novant'anni | Come si blocca una testimonianza prima del processo? | La vittima può chiedere l'incidente probatorio? | Il ferito è grave e può morire | Il perito deve vedere l'auto prima che la rottamino
+
+@ ar_processo_fermo_non_lo_trovano | processo penale | processo chiuso perché l'imputato non ne sa niente
++ Se l'imputato non sa del processo, il giudice lo chiude per ora e fa continuare le ricerche. {cpp:420quater pronuncia sentenza inappellabile di non doversi procedere per mancata conoscenza della pendenza del processo da parte dell'imputato}
++ Quando lo trovano, il processo riparte. {cpp:420sexies le notifica la sentenza e le dà avviso della riapertura del processo}
+> La vittima può intanto fare la causa civile, che non deve aspettare.
+? stato del processo; ultimo indirizzo; causa civile
+~ Il giudice ha chiuso il processo perché lui è irrintracciabile | Il truffatore è sparito e il processo è finito | Mi hanno trovato in aeroporto e il processo riparte | Se non lo trovano ha vinto lui? | La sentenza dice che l'imputato non sapeva del processo | Posso avere i danni anche se l'imputato non si trova? | Quanto tempo lo cercheranno? | Lui è all'estero e il processo si è fermato | Sentenza di non doversi procedere per assenza, che cosa vuol dire? | Vivevo in un altro Paese e non sapevo di essere imputato
+
+@ ar_servono_altre_indagini | processo penale | giudice che chiede altre indagini
++ Se le indagini non bastano, il giudice dice quali fare ed entro quando. {cpp:421bis indica le ulteriori indagini, fissando il termine per il loro compimento e la data della nuova udienza preliminare}
+> La vittima e la difesa possono suggerire al giudice che cosa manca.
+? udienza; prove mancanti; termine dato
+~ Il giudice non ha deciso e vuole altre prove | L'udienza preliminare è stata rinviata per nuove indagini | Il pubblico ministero non ha sentito il testimone principale | Mancava la perizia e il giudice ha preso tempo | Possiamo chiedere al giudice di far fare altri accertamenti? | Le indagini erano fatte male | Il giudice ha dato tre mesi alla procura | È un bene o un male se servono altre indagini? | Nessuno ha controllato le telecamere | L'udienza non è servita a niente
+
+@ ar_accusa_cambiata | processo penale | accusa che cambia durante il processo
++ Il pubblico ministero può cambiare l'accusa se il fatto risulta diverso. {cpp:516 il pubblico ministero modifica l'imputazione}
++ L'imputato può chiedere tempo per difendersi. {cpp:519 può chiedere un termine per la difesa}
+> Con un'accusa nuova puoi anche chiedere un rito più breve o nuove prove. Chiedi che tutto sia scritto a verbale.
+? vecchia accusa; nuova accusa; data dell'udienza
+~ Ero accusato di furto e adesso è rapina | A metà processo hanno aggiunto un'aggravante | Il pubblico ministero ha cambiato l'accusa in udienza | Mi hanno contestato un altro reato durante il processo | Posso patteggiare dopo che l'accusa è cambiata? | La data del fatto è stata corretta in aula | Sono stato condannato per un fatto diverso da quello scritto | Quanto tempo ho per difendermi dalla nuova accusa? | L'accusa è diventata più grave | Il giudice può cambiare il nome del reato?
+
+@ ar_denunciante_paga | processo penale | chi ha querelato e deve pagare le spese
++ Se l'imputato è assolto perché il fatto non c'è o non è stato lui, il querelante può dover pagare le spese. {cpp:427 il giudice condanna il querelante al pagamento delle spese del procedimento anticipate dallo Stato}
++ Con colpa grave paga anche i danni all'imputato, se li chiede. {cpp:542 per ciò che concerne la condanna del querelante al pagamento delle spese}
+> Vale per i reati a querela. Dopo le sentenze della Corte costituzionale non paga chi ha agito senza colpa.
+? sentenza; tipo di reato; richieste dell'imputato
+~ Ho denunciato e l'imputato è stato assolto, devo pagare? | L'assolto mi chiede i danni per la querela | Mi hanno querelato per niente, posso chiedere le spese? | Rischio qualcosa se perdo il processo che ho iniziato? | Ho paura di querelare perché se perdo pago | Chi paga il mio avvocato se vengo assolto da una querela falsa? | La mia querela è stata giudicata infondata | L'ex mi ha querelato tre volte e ho sempre vinto | Devo rimborsare lo Stato per una querela persa?
+
+@ ar_prosciolto_ma_riaprono | processo penale | caso riaperto dopo il proscioglimento
++ Dopo il non luogo a procedere, il giudice può riaprire se spuntano prove nuove. {cpp:434 sopravvengono o si scoprono nuove fonti di prova}
+> Dopo un'assoluzione definitiva in un processo vero, invece, non ti possono più processare per lo stesso fatto.
+? decisione; prove nuove; data
+~ Ero stato prosciolto e ora vogliono riaprire | Hanno trovato un testimone dopo cinque anni | Il non luogo a procedere è per sempre? | La procura ha chiesto di revocare la mia sentenza | Il colpevole è stato prosciolto ma ho una prova nuova | Possono processarmi di nuovo dopo l'udienza preliminare? | È spuntato il DNA dopo la chiusura del caso | Come si fa riaprire un caso chiuso dal giudice? | L'indagine su di me è rinata | Una confessione cambia tutto dopo il proscioglimento?
+
+@ ar_scritti_nel_fascicolo_del_giudice | processo penale | che cosa può leggere il giudice penale prima del processo
++ Il giudice riceve solo alcuni atti, in un fascicolo formato con le parti. {cpp:431 il giudice provvede nel contraddittorio delle parti alla formazione del fascicolo per il dibattimento}
+> Quello che i testimoni hanno detto alla polizia di regola non è una prova: devono ripeterlo in aula.
+? atto contestato; accordo fra le parti; udienza
+~ Il giudice ha letto il verbale dei carabinieri prima dell'udienza | Quello che ho detto in caserma vale come prova? | Il testimone ha cambiato versione in aula | Perché devo ripetere tutto quello che ho già detto? | L'avvocato vuole dare il consenso a usare gli atti | Il giudice non conosce ancora il caso | Che cosa c'è nel fascicolo del dibattimento? | Le foto dei rilievi le vede il giudice? | La mia denuncia può essere letta in aula? | Il verbale di mio padre morto si può usare?
+
+@ ar_limiti_appello_abbreviato | processo penale | appello dopo il rito abbreviato
++ Dopo l'abbreviato il pubblico ministero di regola non può appellare una condanna. {cpp:443 Il pubblico ministero non può proporre appello contro le sentenze di condanna, salvo che si tratti di sentenza che modifica il titolo del reato}
+> L'imputato condannato può appellare. Se nessuno appella, la pena si riduce ancora di un sesto.
+? sentenza; pena; termine
+~ Ho scelto l'abbreviato e mi hanno condannato | Il pubblico ministero può chiedere di più dopo l'abbreviato? | Conviene appellare dopo il rito abbreviato? | Se non faccio appello ho uno sconto? | Dopo l'abbreviato posso portare nuove prove? | La vittima può appellare un'assoluzione in abbreviato? | L'avvocato dice di non impugnare per avere lo sconto di un sesto | Lo sconto dell'abbreviato si perde con l'appello? | Mi hanno assolto in abbreviato, è definitivo? | Entro quando si appella una sentenza di abbreviato?
+
+@ ar_patteggiamento_rifiutato | processo penale | patteggiamento rifiutato dal pubblico ministero o dal giudice
++ Si può riprovare prima del dibattimento, e il giudice può ancora accettare. {cpp:448 pronuncia immediatamente sentenza}
+> Il rifiuto non è una prova di colpa. Se alla fine il giudice ritiene ingiusto il no, può dare la pena che avevi chiesto.
+? richiesta fatta; motivo del rifiuto; stato del processo
+~ Il pubblico ministero non vuole patteggiare | Il giudice ha detto no al nostro accordo sulla pena | Ho chiesto due anni e me ne vogliono dare tre | Posso rifare la richiesta di patteggiamento? | Se il patteggiamento salta sono già colpevole? | L'accordo è stato giudicato troppo leggero | Il pubblico ministero non ha spiegato il rifiuto | Dopo il no cambia il giudice? | Possiamo patteggiare a processo iniziato?
+
+@ ar_direttissima_domani | processo penale | processo per direttissima
++ I testimoni possono essere chiamati anche a voce. {cpp:451 possono essere citati anche oralmente}
++ L'imputato può chiedere tempo o un rito più breve. {cpp:452 Se l'imputato chiede il giudizio abbreviato}
+> Il termine per difendersi arriva a dieci giorni. Chiedilo sempre se l'avvocato non ha potuto leggere le carte.
+? ora dell'arresto; accusa; avvocato
+~ Mio figlio va in direttissima domani mattina | L'hanno arrestato ieri e oggi c'è già il processo | Che cosa succede in un processo per direttissima? | Si può rimandare una direttissima? | In direttissima conviene patteggiare? | L'avvocato d'ufficio ha visto le carte dieci minuti prima | Dopo la direttissima torna a casa? | Sono la vittima e mi hanno chiamato in tribunale stamattina | La direttissima è stata fatta senza motivo | Quanto dura un processo per direttissima?
+
+@ ar_decreto_penale_sconto | processo penale | decreto penale: pagare meno o opporsi
++ Se paghi entro quindici giorni e rinunci a opporti, c'è lo sconto di un quinto. {cpp:460 in misura ridotta di un quinto, nel termine di quindici giorni dalla notificazione del decreto}
+> Se paghi, la condanna resta. Se ti opponi, puoi chiedere la messa alla prova o l'abbreviato, ma la pena può anche salire.
+? data di notifica; importo; precedenti
+~ Il decreto penale dice che posso pagare con lo sconto | Conviene pagare subito il decreto penale? | Se pago il decreto resta sulla fedina? | Quanto risparmio se non mi oppongo? | Ho pagato il decreto, posso ancora fare opposizione? | Il decreto penale si può pagare a rate? | Sono passati venti giorni dal decreto penale | Mi hanno condannato senza sentirmi, che cos'è? | La multa penale è di seimila euro, posso ridurla?
+
+@ ar_messa_alla_prova_come_va | processo penale | durante la messa alla prova
++ Si segue il programma e si lavora gratis per la comunità. {cpp:464quinquies il giudice stabilisce il termine entro il quale le prescrizioni e gli obblighi relativi alle condotte riparatorie o risarcitorie imposti devono essere adempiuti}
++ Se va bene, il reato è cancellato. {cpp:464septies dichiara con sentenza estinto il reato}
++ Se non la rispetti, il giudice può toglierla e il processo riparte. {cpp:464octies La revoca dell'ordinanza di sospensione del procedimento con messa alla prova}
+> Si può pagare il danno a rate, se la vittima è d'accordo. Tieni le presenze firmate e avvisa sempre l'ufficio UEPE.
+? programma; ore fatte; problemi
+~ Sto facendo la messa alla prova e ho saltato due giorni | Ho finito le ore di lavoro gratuito, e adesso? | Posso cambiare ente durante la messa alla prova? | Se la prova va male che cosa succede? | Mi hanno revocato la messa alla prova | Posso andare in ferie durante la messa alla prova? | Non riesco a pagare tutto il danno subito | Il lavoro mi impedisce di fare le ore | Ho preso una multa mentre ero in prova
+
+@ ar_messa_alla_prova_fallita_sconto | processo penale | giorni di messa alla prova contati nella pena
++ Se la prova fallisce, tre giorni fatti valgono un giorno di carcere. {cpp:657bis tre giorni di prova sono equiparati a un giorno di reclusione o di arresto}
+> Oppure valgono come parte della multa. Chiedi alla procura il conteggio scritto.
+? periodo svolto; pena; ordine di esecuzione
+~ Avevo fatto sei mesi di prova prima della revoca | I giorni di messa alla prova si scalano dalla pena? | Ho perso la prova ma avevo lavorato tanto | Quanto vale la prova già fatta? | Il conteggio della pena non tiene conto della prova | Mi hanno condannato dopo la messa alla prova | La prova non è servita a niente? | Si recuperano le ore di lavoro gratuito fatte? | La multa si riduce con i giorni di prova? | Chi calcola lo sconto per la prova fallita?
+
+@ ar_udienza_penale_pubblica | processo penale | chi può assistere a un'udienza penale
++ L'udienza è pubblica, ma non per i minori di diciotto anni. {cpp:471 L'udienza è pubblica a pena di nullità} {cpp:471 coloro che non hanno compiuto gli anni diciotto}
++ Si chiudono le porte, per esempio, quando la vittima di violenza è minorenne. {cpp:472 Si procede sempre a porte chiuse quando la parte offesa è minorenne}
+> La vittima di violenza sessuale adulta può chiedere le porte chiuse, anche solo per una parte. Non registrare senza permesso.
+? tipo di processo; motivo; persone presenti
+~ Posso assistere al processo di mio fratello? | Non voglio pubblico mentre racconto la violenza | I giornalisti possono entrare in aula? | Mio figlio di sedici anni può venire al processo? | Il giudice ha mandato fuori tutti | Il processo a porte chiuse che cosa significa? | La famiglia dell'imputato mi fissa durante l'udienza | Posso portare gli studenti a vedere un processo? | Vorrei vedere un processo penale | Si può riprendere un'udienza con il telefono?
+
+@ ar_imputato_disturba | processo penale | imputato mandato fuori dall'aula
++ Chi continua a disturbare dopo l'avviso viene allontanato; lo rappresenta l'avvocato. {cpp:475 è allontanato dall'aula con ordinanza del presidente} {cpp:475 si considera presente ed è rappresentato dal difensore}
++ Se in aula si commette un reato, si procede subito. {cpp:476 Quando viene commesso un reato in udienza}
+> Può rientrare in ogni momento se il giudice lo permette.
+? che cosa è successo; ordinanza; prossima udienza
+~ Ho urlato contro il testimone e il giudice mi ha cacciato | L'imputato mi ha minacciato in aula | Mio fratello è stato mandato fuori dal processo | Se vengo allontanato il processo continua? | L'imputato ha aggredito l'avvocato in udienza | Posso rientrare in aula dopo essere stato espulso? | Il parente della vittima ha insultato il giudice | Hanno arrestato uno durante l'udienza | L'imputato interrompe sempre | Il testimone è stato arrestato in aula?
+
+@ ar_parlare_al_proprio_processo | processo penale | imputato che vuole parlare al processo
++ Può fare dichiarazioni in ogni momento del processo, sul fatto. {cpp:494 egli ha facoltà di rendere in ogni stato del dibattimento le dichiarazioni che ritiene opportune}
++ Lo si interroga solo se è d'accordo. {cpp:503 Il presidente dispone l'esame delle parti che ne abbiano fatto richiesta o che vi abbiano consentito}
++ Alla fine ha diritto all'ultima parola. {cpp:523 a pena di nullità, la parola per ultimi se la domandano}
+> Prepara poche frasi con il difensore. Chi parla liberamente non deve rispondere alle domande.
+? stato del processo; che cosa vuoi dire
+~ Posso parlare al giudice durante il mio processo? | Non voglio rispondere alle domande del pubblico ministero | L'imputato è obbligato a farsi interrogare? | Voglio leggere una lettera in aula | Che cosa sono le dichiarazioni spontanee? | Il giudice mi ha tolto la parola | Se non parlo pensano che sono colpevole? | Posso dire l'ultima parola prima della sentenza? | L'avvocato mi ha detto di stare zitto | Mentire al proprio processo è reato?
+
+@ ar_come_si_interroga_un_testimone | processo penale | domande ai testimoni nel processo penale
++ Prima chiede chi lo ha chiamato, poi l'altra parte. {cpp:498 Le domande sono rivolte direttamente dal pubblico ministero o dal difensore che ha chiesto l'esame del testimone}
++ Le domande riguardano fatti precisi, e chi ha chiamato il testimone non può suggerire le risposte. {cpp:499 L'esame testimoniale si svolge mediante domande su fatti specifici} {cpp:499 sono vietate le domande che tendono a suggerire le risposte}
+> Al minorenne le domande le fa il giudice. Se non ricordi, dillo: è meglio che indovinare.
+? ruolo; udienza; argomento
+~ L'avvocato dell'altro mi farà domande cattive in aula? | Come funziona l'interrogatorio dei testimoni in tribunale? | Il difensore suggeriva le risposte al suo testimone | Che cos'è il controesame? | Devo rispondere anche alle domande personali? | Mi hanno chiesto cose che non c'entrano | In aula posso guardare i miei fogli mentre rispondo? | L'avvocato ha detto opposizione, che vuol dire? | Il testimone si contraddice, come lo fa notare il legale?
+
+@ ar_testimone_malato_a_casa | processo penale | testimone penale che non può muoversi
++ Il giudice può sentirlo nel posto in cui si trova. {cpp:502 può disporne l'esame nel luogo in cui si trova}
+> Serve un certificato chiaro che dica perché non può venire. In alcuni casi si può usare il collegamento video.
+? certificato; luogo; data dell'udienza
+~ Mia nonna è testimone ma è allettata | Il testimone è in ospedale il giorno dell'udienza | Devo testimoniare ma ho la gamba rotta | Posso testimoniare in video? | Il teste è in casa di riposo e non si muove | Sono al nono mese e mi hanno chiamato come testimone | Il medico dice che non posso viaggiare per testimoniare | Il testimone in carrozzina non può entrare in tribunale
+
+@ ar_prove_a_fine_processo | processo penale | prova nuova alla fine del processo penale
++ Se è davvero necessaria, il giudice può ammetterla anche da solo. {cpp:507 se risulta assolutamente necessario, può disporre anche di ufficio l'assunzione di nuovi mezzi di prove}
+> Spiega perché non potevi portarla prima e perché cambia la decisione.
+? prova; perché adesso; prossima udienza
+~ Ho trovato un video quando il processo è quasi finito | Il giudice da solo può far venire un teste mai nominato dalle parti? | È tardi per portare una prova nel processo penale? | L'avvocato ha dimenticato un testimone importante | Prima della sentenza è spuntato un messaggio | Il giudice ha voluto una perizia all'ultimo | Il pubblico ministero ha portato prove a sorpresa | Un testimone si è fatto vivo adesso | Si può riaprire la fase delle prove nel penale? | Tutti hanno finito di parlare ma io ho altro da mostrare
+
+@ ar_giudice_diverso_alla_fine | processo penale | sentenza penale data da un giudice diverso
++ Decide lo stesso giudice che ha seguito il processo, altrimenti la sentenza è nulla. {cpp:525 gli stessi giudici che hanno partecipato al dibattimento}
+> Se il giudice cambia, puoi chiedere di sentire di nuovo i testimoni. Fai scrivere la richiesta a verbale.
+? cambio del giudice; testimoni già sentiti; udienza
+~ È cambiato il giudice a metà del mio processo penale | Il nuovo giudice non ha visto i testimoni | Bisogna rifare tutto se cambia il giudice penale? | Il presidente del collegio è andato in pensione | La sentenza l'ha firmata uno che non c'era | Devo tornare a testimoniare perché è cambiato il giudice | Il giudice è stato trasferito | Possono usare le registrazioni con il nuovo giudice? | Il collegio è diverso dall'inizio | Un giudice malato può essere sostituito prima della sentenza?
+
+@ ar_genitore_paga_multa_penale | processo penale | pagare la multa penale di un altro
++ In certi casi chi doveva vigilare paga, se il condannato non può. {cpp:534 il giudice condanna la persona civilmente obbligata a pagare, se il condannato risulterà insolvibile}
+> Puoi difenderti nel processo e opporti al decreto penale. Paghi solo se l'altro non ha davvero beni.
+? rapporto con il condannato; atto ricevuto; beni del condannato
+~ La mia società deve pagare la multa penale del dipendente | Mi hanno citato come civilmente obbligato | Pago io se mio figlio non può pagare la multa penale? | L'amministratore è condannato e chiedono i soldi alla ditta | Che cosa vuol dire civilmente obbligato per la pena pecuniaria? | Il decreto penale è arrivato anche a me che non c'entro | Devo pagare per un operaio condannato? | Il condannato non ha niente, vengono da me? | La multa penale passa alla società? | Posso oppormi se sono solo obbligato a pagare?
+
+@ ar_atto_falso_cancellato | processo penale | documento falso cancellato dopo la condanna
++ Con la condanna il giudice dichiara falso l'atto e ne ordina la cancellazione. {cpp:537 La falsità di un atto o di un documento, accertata con sentenza di condanna, è dichiarata nel dispositivo}
+> Porta la sentenza a catasto, registri o banca per far correggere tutto.
+? sentenza; documento; dove è registrato
+~ Il testamento falso resta valido dopo la condanna? | Hanno venduto la mia casa con un atto falso | Il giudice penale ha detto che la firma è falsa, e adesso? | Come faccio cancellare un atto falso dai registri? | Il diploma falso è stato annullato? | La procura notarile era falsificata | Il condannato ha usato un certificato falso | Dopo la condanna per falso devo fare un'altra causa? | La cambiale era falsa secondo il giudice penale | Il documento falso è ancora in Comune
+
+@ ar_spese_della_vittima_nel_penale | processo penale | spese dell'avvocato della vittima nel processo penale
++ Se l'imputato è condannato ai danni, paga anche l'avvocato della parte civile. {cpp:541 il giudice condanna l'imputato e il responsabile civile in solido al pagamento delle spese processuali in favore della parte civile}
+> Se lui non ha soldi, il tuo avvocato può comunque chiederli a te. Per i reati di violenza l'avvocato è gratis a ogni reddito.
+? sentenza; parte civile; reddito
+~ Chi paga il mio avvocato se vinco come parte civile? | L'imputato è stato condannato ma non mi rimborsa le spese | Quanto mi costa essere parte civile? | L'imputato ha patteggiato, chi paga il mio legale? | L'avvocato della vittima è gratis? | L'assicurazione del colpevole paga le mie spese legali? | Ho speso tremila euro per il processo penale | Se l'imputato viene assolto devo pagare qualcosa? | Le spese della parte civile sono troppo basse
+
+@ ar_sentenza_penale_in_ritardo | processo penale | motivi della sentenza penale depositati tardi
++ Se i motivi arrivano dopo il termine, le parti vengono avvisate. {cpp:548 Quando la sentenza non è depositata entro il trentesimo giorno}
+> Il tempo per l'appello parte dall'avviso o dalla scadenza giusta: fallo calcolare dal difensore senza aspettare.
+? data della sentenza; termine indicato; avviso
+~ Il giudice ha letto la condanna ma non ci sono i motivi | Sono passati quattro mesi e la sentenza penale non è scritta | Quanto tempo ha il giudice per scrivere le motivazioni? | Da quando conto i giorni per l'appello penale? | Il giudice si è preso novanta giorni | L'avviso di deposito della sentenza penale non è arrivato | Posso fare appello senza leggere le motivazioni? | La sentenza è stata depositata in ritardo | Che cos'è il dispositivo letto in aula? | Il termine per impugnare è già partito?
+
+@ ar_prima_udienza_filtro | processo penale | prima udienza prima del processo vero
++ Nella citazione diretta c'è una prima udienza a porte chiuse. {cpp:554bis si svolge in camera di consiglio con la partecipazione necessaria del pubblico ministero e del difensore dell'imputato}
++ Il giudice può chiudere subito se l'accusa non sta in piedi. {cpp:554ter che il fatto non sussiste o che l'imputato}
+> È il momento per chiedere patteggiamento, abbreviato o messa alla prova: dopo può essere tardi. Anche la vittima si costituisce qui.
+? citazione; data; scelta del rito
+~ Ho un'udienza predibattimentale, che cos'è? | Devo andare alla prima udienza penale? | Il giudice può assolvermi già alla prima udienza? | Entro quando chiedo la messa alla prova con la citazione diretta? | Alla prima udienza sentono i testimoni? | La vittima quando si costituisce con la citazione diretta? | Mi è arrivato un decreto di citazione diretta a giudizio | L'udienza filtro è andata bene? | Ho saltato l'udienza predibattimentale | Il giudice vuole sapere se ritiro la querela
+
+@ ar_solo_i_danni_in_appello | processo penale | appello solo sui soldi da dare alla vittima
++ L'imputato può impugnare anche solo la parte sui danni. {cpp:574 contro i capi della sentenza che riguardano la sua condanna alle restituzioni e al risarcimento del danno}
++ Si può chiedere alla Cassazione di fermare il pagamento, se il danno è grave. {cpp:612 può sospendere, in pendenza del ricorso, l'esecuzione della condanna civile, quando può derivarne grave e irreparabile danno}
+> In attesa la vittima può già chiedere la provvisionale: valuta un accordo a rate.
+? somma; termine; situazione economica
+~ Accetto la condanna ma i danni sono troppo alti | Devo pagare subito i danni alla vittima? | Posso fermare il pagamento finché decide la Cassazione? | Mi pignorano per i danni decisi dal giudice penale | Appello solo sul risarcimento nel processo penale | La provvisionale è di cinquantamila euro e non li ho | Il giudice penale ha calcolato male i danni | Il mio datore è responsabile civile e vuole impugnare | Ho fatto ricorso ma la vittima vuole i soldi | Si può pagare a rate il risarcimento penale?
+
+@ ar_reato_prescritto_danni | processo penale | reato prescritto e danni alla vittima
++ Se c'era già stata una condanna ai danni, in appello si può ancora decidere sui soldi. {cpp:578 quando nei confronti dell'imputato è stata pronunciata condanna, anche generica, alle restituzioni o al risarcimento dei danni}
+> Se la prescrizione arriva prima della prima sentenza, resta la causa civile: controlla subito i suoi tempi.
+? data della prescrizione; sentenza di primo grado; parte civile
+~ Il reato è prescritto, perdo il risarcimento? | In appello è scattata la prescrizione ma avevo vinto i danni | L'imputato si è salvato con la prescrizione, chi mi paga? | Il processo è diventato improcedibile per i tempi lunghi | Devo rifare tutto davanti al giudice civile? | Dopo la prescrizione devo restituire la provvisionale? | Il giudice d'appello decide lo stesso sui danni? | Ero parte civile e il processo è finito senza condanna | Quanto tempo ho per la causa civile dopo la prescrizione? | La vittima è tutelata se il reato si prescrive?
+
+@ ar_come_si_presenta_appello_penale | processo penale | come si presenta un appello penale
++ Si deposita nella cancelleria del giudice che ha deciso, anche per via telematica. {cpp:582 nella cancelleria del giudice che ha emesso il provvedimento impugnato}
++ L'imputato può farlo di persona o con un procuratore. {cpp:571 L'imputato può proporre impugnazione personalmente o per mezzo di un procuratore speciale}
++ Se mancano i motivi o la forma giusta, è respinto senza esame. {cpp:591 L'impugnazione è inammissibile}
+> In Cassazione serve sempre un avvocato iscritto all'albo speciale. Non fare da solo: gli errori non si correggono.
+? sentenza; data; avvocato
+~ Come faccio appello contro una condanna penale? | Posso scrivere io l'appello penale? | Dove si deposita l'appello contro la sentenza penale? | L'appello è stato dichiarato inammissibile | L'avvocato ha spedito l'appello all'ufficio sbagliato | Serve un mandato nuovo per appellare? | Il mio appello penale è stato rifiutato per la forma | Quanti giorni ho per l'appello penale? | Il figlio può fare appello per il padre condannato? | L'appello penale si manda per PEC?
+
+@ ar_appello_del_coimputato | processo penale | appello fatto solo da un complice
++ Se i motivi non sono personali, il suo appello aiuta anche gli altri. {cpp:587 purché non fondata su motivi esclusivamente personali, giova anche agli altri imputati}
+> Se per esempio il fatto non esiste, vale per tutti; se lui era malato, vale solo per lui. Se la tua condanna è già definitiva parlane con l'avvocato.
+? motivi dell'altro; tua sentenza; stato
+~ Il mio complice ha vinto in appello e io non l'ho fatto | L'altro imputato è stato assolto, vale anche per me? | Eravamo in due e solo lui ha impugnato | Non ho fatto appello ma il coimputato sì | La Cassazione ha annullato la condanna del mio socio | Possono togliermi la pena se l'altro vince? | Lui è stato assolto per lo stesso fatto e io sono dentro | L'appello di mio fratello mi può danneggiare? | Il fatto non esiste per lui e per me sì? | Siamo tutti condannati e solo uno fa ricorso
+
+@ ar_appello_senza_udienza | processo penale | appello penale deciso senza essere presenti
++ Di regola la corte decide sulle carte, se nessuno chiede di partecipare. {cpp:598bis essa giudica sui motivi, sulle richieste e sulle memorie senza la partecipazione delle parti}
++ La richiesta va fatta dal difensore entro quindici giorni dall'avviso. {cpp:601 nel termine perentorio di quindici giorni dalla notifica del decreto}
+> Se vuoi esserci o parlare, dillo subito all'avvocato quando arriva la citazione.
+? citazione; data; richiesta di partecipare
+~ Posso andare all'udienza d'appello del mio processo penale? | Hanno deciso l'appello penale senza di me | L'appello si fa solo con le carte? | Voglio parlare ai giudici d'appello | L'avvocato non ha chiesto la trattazione in presenza | Che cosa vuol dire udienza cartolare in appello penale? | Mi hanno condannato in appello e non c'ero | L'imputato assente in appello è giudicato lo stesso? | Sono detenuto e voglio essere in aula in appello
+
+@ ar_testimoni_di_nuovo_in_appello | processo penale | risentire i testimoni in appello
++ Si può solo se la corte non riesce a decidere con quello che c'è. {cpp:603 di non essere in grado di decidere allo stato degli atti}
++ Se vogliono condannare chi era stato assolto, devono risentire i testimoni decisivi. {cpp:603 Nel caso di appello del pubblico ministero contro una sentenza di proscioglimento per motivi attinenti alla valutazione della prova dichiarativa}
+> Chiedi la nuova prova già nell'atto di appello, spiegando perché è decisiva.
+? prova; atto di appello; sentenza
+~ Voglio far sentire un testimone nuovo in appello penale | Ero stato assolto e in appello vogliono condannarmi | I giudici d'appello non hanno sentito nessuno | Ho una prova scoperta dopo la condanna di primo grado | Si possono rifare le prove in appello penale? | La corte d'appello mi ha condannato leggendo solo le carte | Devo tornare a testimoniare in appello? | Il perito va risentito in appello?
+
+@ ar_ricorso_cassazione_perso | processo penale | ricorso penale in Cassazione respinto
++ Chi perde paga le spese, e spesso anche una somma alla cassa delle ammende. {cpp:616 la parte privata che lo ha proposto è condannata al pagamento delle spese del procedimento} {cpp:616 favore della cassa delle ammende}
++ Se la Cassazione ha letto male un fatto, si può chiedere la correzione entro centottanta giorni. {cpp:625bis la richiesta per la correzione dell'errore materiale o di fatto contenuto nei provvedimenti pronunciati dalla corte di cassazione} {cpp:625bis entro centottanta giorni dal deposito del provvedimento}
+> Dopo la Cassazione la condanna è definitiva: prepara subito la richiesta di misure alternative.
+? decisione; data; pena da scontare
+~ A Roma hanno bocciato il ricorso penale senza nemmeno esaminarlo | Devo pagare tremila euro alla cassa delle ammende | La Cassazione ha sbagliato a leggere gli atti | Dopo la Cassazione vado in carcere? | Ho perso in Cassazione nel penale, è finita? | Che cos'è la cassa delle ammende? | Il ricorso straordinario in Cassazione serve? | La sentenza penale è definitiva da oggi | Quanto costa perdere in Cassazione penale? | La corte non ha visto un documento decisivo
+
+@ ar_strasburgo_penale | processo penale | condanna penale contraria ai diritti dell'uomo
++ Dopo una decisione della Corte europea si può chiedere alla Cassazione di togliere o rivedere la condanna. {cpp:628bis possono richiedere alla Corte di cassazione di revocare}
+> Il tempo è di novanta giorni dalla decisione definitiva. A Strasburgo ci si va entro quattro mesi dall'ultima sentenza italiana.
+? sentenza italiana; decisione europea; date
+~ La Corte europea mi ha dato ragione sulla condanna penale | Posso andare a Strasburgo dopo la Cassazione penale? | Il processo non è stato giusto e voglio ricorrere in Europa | Dopo Strasburgo la condanna italiana si cancella? | Entro quanto si ricorre ai diritti dell'uomo dopo una condanna? | L'Italia è stata condannata per il mio processo | Come si riapre un processo penale dopo la Corte europea? | Sono in carcere e Strasburgo mi ha dato ragione | Il governo ha proposto un accordo a Strasburgo sul mio processo
+
+@ ar_condannato_innocente_soldi | processo penale | soldi a chi è stato condannato per errore
++ Chi viene poi assolto con la revisione ha diritto a una somma, se non ha causato l'errore. {cpp:643 ha diritto a una riparazione commisurata alla durata dell'eventuale espiazione della pena}
++ La domanda si fa entro due anni. {cpp:645 entro due anni dal passaggio in giudicato della sentenza di revisione}
++ Se è morto, spetta ai familiari. {cpp:644 il diritto alla riparazione spetta al coniuge, ai discendenti e ascendenti}
+> Conserva buste paga, spese mediche e tutto ciò che prova quanto hai perso.
+? sentenza di revisione; anni scontati; danni
+~ Ho fatto cinque anni di carcere da innocente | Quanto paga lo Stato per un errore giudiziario? | La revisione mi ha assolto, che cosa chiedo adesso? | Entro quando si chiede il risarcimento per la condanna sbagliata? | Il vero colpevole ha confessato dopo anni | Gli eredi possono chiedere i soldi per l'errore giudiziario? | Ho perso lavoro e famiglia per una condanna ingiusta | Avevo confessato per paura ed ero innocente | Lo Stato può dirmi di no dopo la revisione?
+
+@ ar_chi_puo_chiedere_revisione | processo penale | chiedere di rifare il processo a un condannato
++ Può chiederlo anche un parente stretto o l'erede. {cpp:632 il condannato o un suo prossimo congiunto} {cpp:632 se il condannato è morto, l'erede o un prossimo congiunto}
++ Le prove nuove devono poter portare all'assoluzione. {cpp:631 tali da dimostrare, se accertati, che il condannato deve essere prosciolto}
++ La corte può fermare la pena nel frattempo. {cpp:635 la sospensione dell'esecuzione della pena}
+> Non serve per avere una pena più bassa. Occorrono prove davvero nuove, come DNA, confessioni o testimoni falsi condannati.
+? sentenza; prova nuova; chi chiede
+~ Abbiamo la prova che nostro padre era innocente | Il nonno fu condannato ingiustamente ed è morto | Il testimone ha confessato di aver mentito dopo la condanna | La moglie può chiedere di rifare il processo? | Un nuovo esame del DNA scagiona mio figlio | Esce dal carcere mentre si rifà il processo? | Un'altra persona ha confessato il reato per cui sono condannato | Dopo quanti anni si può rifare un processo penale? | Serve un avvocato per la revisione? | Posso avere la revisione per ridurre la pena?
+
+@ ar_unire_le_condanne | processo penale | unire più condanne per avere una pena più bassa
++ Se i reati facevano parte dello stesso piano, si può chiedere una pena unica più bassa. {cpp:671 possono chiedere al giudice dell'esecuzione}
+> La domanda va al giudice dell'esecuzione. Conta che i fatti siano vicini, simili e decisi prima. La tossicodipendenza può avere peso.
+? sentenze; date dei fatti; pene
+~ Ho quattro condanne per furti dello stesso mese | Si possono sommare le pene in una più bassa? | L'avvocato parla di continuazione in esecuzione | Mio fratello ha dieci sentenze diverse | Le condanne arrivano una alla volta e la pena cresce | Ero tossicodipendente e ho fatto molti piccoli reati | Come si chiede il cumulo delle pene? | Il giudice ha rifiutato la continuazione | Due truffe con lo stesso metodo, due condanne | Posso chiedere lo sconto quando la sentenza è già definitiva?
+
+@ ar_legge_cancellata_dopo_condanna | processo penale | condanna per un fatto che non è più reato
++ Il giudice cancella la condanna, anche se definitiva. {cpp:673 revoca la sentenza di condanna o il decreto penale dichiarando che il fatto non è previsto dalla legge come reato}
+> Chiedilo al giudice dell'esecuzione e fai aggiornare il casellario. I danni alla vittima restano dovuti.
+? sentenza; articolo; casellario
+~ Sono stato condannato per abuso d'ufficio che non esiste più | Il reato è stato abolito ma è ancora sulla mia fedina | Sono in carcere per un fatto che ora è legale | L'ingiuria non è più reato, la mia condanna si cancella? | La Corte costituzionale ha annullato la legge della mia condanna | Come si toglie una condanna per un reato abolito? | Mi restituiscono la multa se il reato è stato cancellato? | Devo ancora pagare i danni se non è più reato? | Il giudice deve cancellarla da solo? | Dopo la nuova legge esco dal carcere?
+
+@ ar_in_carcere_al_posto_di_altro | processo penale | in carcere al posto di un altro
++ Se la persona arrestata non è quella condannata, va liberata subito. {cpp:667 Quando riconosce che non si tratta della persona nei cui confronti}
+> Impronte, foto e documenti lo provano in poche ore: chiedili al giudice dell'esecuzione.
+? ordine di esecuzione; documenti; impronte
+~ Un omonimo è ricercato e hanno preso me | Mio cugino usava il mio nome e ora sono in cella | La pena da scontare è di un'altra persona | Condannato con il mio nome uno che non sono io | Come dimostro che non sono il condannato? | I carabinieri hanno un ordine con il mio nome ma sbagliato | Il casellario mi dà condanne di uno sconosciuto | Sono stato fermato alla frontiera per un omonimo | Le impronte non sono le mie
+
+@ ar_sentenza_penale_e_disciplina | processo penale | assolto in tribunale ma punito dall'ente o dall'ordine
++ Se il giudice dice che il fatto non c'è o non è stato lui, vale anche per la disciplina negli enti pubblici. {cpp:653 ha efficacia di giudicato nel giudizio per responsabilità disciplinare davanti alle pubbliche autorità}
+> Se sei stato assolto per altri motivi o per prescrizione, la sanzione resta possibile. Chiedi di riaprire il procedimento disciplinare con la sentenza.
+? sentenza; sanzione; ente
+~ Sono stato assolto ma il ministero mi ha licenziato | Poliziotto assolto e comunque sospeso | L'ordine dei medici mi punisce anche se il giudice mi ha assolto | Dopo l'assoluzione posso tornare al lavoro nel Comune? | Il procedimento disciplinare aspetta quello penale? | Mi hanno prosciolto per prescrizione e l'ente mi sanziona | L'insegnante assolta può riavere la cattedra? | La condanna penale vale per la commissione di disciplina? | Riaprire una sanzione disciplinare dopo l'assoluzione | Il fatto non costituisce reato ma mi hanno punito lo stesso
+
+@ ar_chiedere_la_grazia | processo penale | domanda di grazia al Presidente
++ La può firmare il condannato, un parente, il convivente o l'avvocato. {cpp:681 è sottoscritta dal condannato o da un suo prossimo congiunto o dal convivente o dal tutore o dal curatore}
++ Chi è detenuto può darla al magistrato di sorveglianza. {cpp:681 la domanda può essere presentata al magistrato di sorveglianza}
+> È un atto di clemenza, non un diritto. Allega relazioni del carcere, lavoro, salute e il parere della vittima, se c'è.
+? condanna; pena residua; motivi
+~ Come si scrive una domanda di grazia? | Posso chiedere la grazia per mio marito? | Il Presidente può perdonare una condanna? | A chi si manda la richiesta di grazia? | Quanto ci vuole per sapere della grazia? | Mio figlio è molto malato e in carcere, chiediamo la grazia? | La vittima deve essere d'accordo per la grazia? | Hanno respinto la grazia, posso rifarla? | Serve un avvocato per chiedere la grazia?
+
+@ ar_non_essere_mandato_all_estero | processo penale | opporsi alla consegna a un altro Paese
++ Non si consegna chi rischia persecuzioni o per un reato politico. {cpp:698 Non può essere concessa l'estradizione per un reato politico né quando vi è ragione di ritenere che l'imputato o il condannato verrà sottoposto ad atti persecutori o discriminatori}
++ Lo Stato che lo riceve non può processarlo per altri fatti vecchi. {cpp:699 Principio di specialità} {cpp:699 per un fatto anteriore alla consegna diverso da quello per il quale l'estradizione è stata concessa}
+> Segnala subito rischi di tortura, carceri disumane, salute e famiglia in Italia. Decide la corte d'appello, poi la Cassazione.
+? Paese richiedente; reato; rischi
+~ Il mio Paese mi vuole indietro per processarmi | Se mi consegnano rischio la tortura | Possono estradarmi per le mie idee politiche? | Ho figli in Italia e mi vogliono estradare | Dopo la consegna mi processano per altre cose? | Sono rifugiato e chiedono la mia estradizione | Come ci si difende da una richiesta di estradizione? | Il carcere del mio Paese è disumano | Mi hanno consegnato per un reato e condannato per un altro

@@ -30,6 +30,7 @@ DUBBIO = 0.05        # nessuna frase è certa al cento per cento
 LOTTO = 64
 FILI = 8             # parti di frasi lavorate insieme; il risultato non dipende da quanto è occupato il computer
 NUMERI_STORIA = 128
+MINIMO = 0.5         # sotto questa quota di frasi di studio riconosciute l'addestramento è andato male
 
 
 def leggi(testi: list[str], consegna: str = "") -> np.ndarray:
@@ -39,13 +40,29 @@ def leggi(testi: list[str], consegna: str = "") -> np.ndarray:
     lette: dict[str, np.ndarray] = {}
     if deposito.is_file():
         with np.load(deposito) as dati:
-            lette = dict(zip(dati["testi"].tolist(), dati["vettori"]))
+            lette = {t: v for t, v in zip(dati["testi"].tolist(), dati["vettori"]) if _intero(v)}
     chiavi = [consegna + t for t in testi]
     if nuove := {c: t for c, t in zip(chiavi, testi) if c not in lette}:
         lette.update(zip(nuove, _leggi(list(nuove.values()), consegna)))
         if deposito.parent.is_dir() and deposito.name != "nessuno":
-            np.savez(deposito, testi=np.array(list(lette)), vettori=np.stack(list(lette.values())))
+            _deposita(deposito, lette)
     return np.stack([lette[c] for c in chiavi])
+
+
+def _intero(vettore: np.ndarray) -> bool:
+    """Un vettore letto bene è lungo uno: un file rovinato lascia numeri enormi o vuoti, e ne basta uno per guastare tutto (28/12/2026)."""
+    with np.errstate(over="ignore", invalid="ignore"):
+        return bool(abs(float(vettore @ vettore) - 1) < 1e-3)
+
+
+def _deposita(deposito: Path, lette: dict[str, np.ndarray]) -> None:
+    """Si scrive su un file a parte e poi si sostituisce: due lavori insieme non mescolano le loro scritture (28/12/2026)."""
+    nuovo = deposito.with_name(f"{deposito.stem}.{os.getpid()}.npz")
+    try:
+        np.savez(nuovo, testi=np.array(list(lette)), vettori=np.stack(list(lette.values())))
+        nuovo.replace(deposito)
+    finally:
+        nuovo.unlink(missing_ok=True)
 
 
 def _leggi(testi: list[str], consegna: str) -> np.ndarray:
@@ -105,7 +122,7 @@ def addestra(vettori: np.ndarray, classi: np.ndarray, quante: int) -> np.ndarray
     parti = [_Parte(vettori[p], classi[p], peso[p], quante, i) for i, p in enumerate(np.array_split(np.arange(len(classi)), FILI))]
     with ThreadPoolExecutor(FILI) as fili:
         for giro in range(1, GIRI + 1):
-            verso = SCALA * sum(fili.map(lambda parte: parte.spinta(pesi), parti)) / len(classi) + FRENO * pesi
+            verso = SCALA * sum(fili.map(_Parte.spinta, parti, [pesi] * FILI)) / len(classi) + FRENO * pesi
             media = 0.9 * media + 0.1 * verso
             quadrati = 0.999 * quadrati + 0.001 * verso * verso
             pesi = pesi - PASSO * (media / (1 - 0.9 ** giro)) / (np.sqrt(quadrati / (1 - 0.999 ** giro)) + 1e-8)
@@ -146,6 +163,14 @@ def storie_in_breve(vettori: np.ndarray, classi: np.ndarray, esempi: list[tuple[
             "riduzione": riduzione.astype(np.float16)}
 
 
+def controlla(punti: np.ndarray, classi: np.ndarray) -> float:
+    """La quota di frasi di studio riconosciute; se il modello è guasto si ferma tutto prima di sostituire quello buono."""
+    quota = float(np.mean(punti.argmax(1) == classi))
+    if not np.isfinite(punti).all() or quota < MINIMO:
+        raise SystemExit(f"Addestramento non riuscito: riconosciute {quota:.1%} delle frasi di studio. Il modello di prima resta al suo posto.")
+    return quota
+
+
 def main() -> int:
     from lex.harness import decisione, voci_vicine
 
@@ -157,14 +182,14 @@ def main() -> int:
     vettori = [leggi(testi, "" if i == 0 else consegna) for i, consegna in enumerate(decisione.CONSEGNE)]
     pesi = [addestra(v, classi, len(regole)) for v in vettori]
     punti = sum(v @ p.T for v, p in zip(vettori, pesi, strict=True))
+    quota = controlla(punti, classi)
     corti, misure = in_un_byte(np.stack(pesi))
     np.savez_compressed(
         decisione.PESI, pesi=corti, misure=misure, regole=np.array(regole), scala=np.float32(SCALA),
         casi=np.array(casi_chiari(punti, classi, testi)), impronta=np.array(decisione.impronta(esempi)),
         **storie_in_breve(vettori[0], classi, esempi))
-    prime = np.array([regole[i] for i in punti.argmax(1)])
     print(f"{len(esempi)} frasi, {len(regole)} argomenti, {decisione.PESI.stat().st_size // 1024} KB, "
-          f"frasi di studio riconosciute {np.mean(prime == np.array([r for _, r in esempi])):.1%}")
+          f"frasi di studio riconosciute {quota:.1%}")
     return 0
 
 

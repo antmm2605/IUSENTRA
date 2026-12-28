@@ -71,23 +71,18 @@
 > Presentati all'invito con estratti conto e documenti: chi non va perde un'occasione importante.
 ? spese contestate; estratti conto; redditi della famiglia
 ~ Ho comprato una macchina cara e il fisco vuole spiegazioni | Dicono che spendo più di quanto guadagno | Mi hanno convocato all'Agenzia per la barca | La casa l'hanno pagata i miei genitori ma mi controllano | Dichiaro poco ma vivo con i risparmi | Mi contestano le spese dei viaggi | Come dimostro che i soldi erano di mia moglie? | Cos'è il redditometro?
-@ ar_soldi_estero | tributi | soldi o case all'estero
+@ ar_soldi_estero | tributi | conti e investimenti all'estero
 + Chi vive in Italia deve dichiarare ogni anno i conti, gli investimenti e le case all'estero. {dl167_1990:4 devono indicarli nella dichiarazione annuale dei redditi}
 + Chi non lo fa rischia una sanzione dal tre al quindici per cento, il doppio per i Paesi a fiscalità privilegiata. {dl167_1990:5 dal 3 al 15 per cento dell'ammontare degli importi non dichiarati}
 > Si può ancora rimediare con il ravvedimento, se non è già partito un controllo. I Paesi si scambiano i dati dei conti in automatico.
 ? Paese; valore; da quando; dichiarazioni presentate
-~ Ho un conto in Svizzera mai dichiarato | Ho ereditato una casa in Romania, devo dichiararla? | Ho un conto online tedesco, lo devo dire al fisco? | Mi è arrivata una lettera per il conto estero | Ho lavorato in Francia e ho lasciato i soldi là | Ho delle criptovalute, vanno dichiarate? | Mio padre aveva soldi all'estero e ora sono miei | Che cos'è il quadro RW?
-@ ar_lavoro_estero_tasse | tributi | lavorare all'estero e pagare le tasse
+~ Ho un conto in Svizzera mai dichiarato | Mio cugino tiene i miei risparmi su una banca di Malta | Ho aperto un conto a Lugano quando lavoravo lì | Ho un conto online tedesco, lo devo dire al fisco? | Mi è arrivata una lettera per il conto estero | Ho lavorato in Francia e ho lasciato i soldi là | Ho delle criptovalute, vanno dichiarate? | Mio padre aveva soldi all'estero e ora sono miei | Che cos'è il quadro RW?
+@ ar_lavoro_estero_tasse | tributi | stipendio estero tassato due volte
 + Paga le tasse in Italia su tutto chi ci vive per la maggior parte dell'anno, o ha qui la residenza, la casa o la famiglia. {dpr917:2 per la maggior parte del periodo di imposta} {dpr917:3 per i residenti da tutti i redditi posseduti}
 + Le tasse già pagate all'estero si tolgono da quelle italiane. {dpr917:165 le imposte ivi pagate a titolo definitivo su tali redditi sono ammesse in detrazione dall'imposta netta dovuta}
 > Chi si trasferisce davvero deve iscriversi all'AIRE. Per i lavoratori di confine e i Paesi con un accordo ci sono regole speciali: controlla l'accordo.
 ? Paese; giorni passati in Italia; famiglia; iscrizione AIRE
 ~ Lavoro in Germania, devo pagare le tasse anche in Italia? | Mi sono trasferito a Londra ma non mi sono iscritto all'AIRE | Lavoro in Svizzera e vivo a Como | Sto sei mesi in Italia e sei in Spagna | L'Agenzia mi chiede le tasse sullo stipendio preso in Francia | Lavoro da casa per una ditta americana | Mia moglie vive in Italia e io all'estero, dove pago? | Torno in Italia dopo dieci anni, c'è uno sconto sulle tasse?
-@ ar_detrazione_figli | tributi | familiari a carico
-+ Un familiare è a carico se guadagna meno di duemilaottocentoquaranta euro e cinquantuno l'anno; per i figli fino a ventiquattro anni il limite è quattromila. {dpr917:12 non superiore a 2.840,51 euro} {dpr917:12 è elevato a 4.000 euro}
-> Per i figli sotto i ventuno anni c'è l'assegno unico al posto della detrazione. Le spese di scuola, mediche e di sport dei figli a carico si possono ancora detrarre.
-? redditi del familiare; età; spese
-~ Mio figlio ha lavorato d'estate, è ancora a carico? | Posso mettere a carico mia madre? | Chi detrae i figli se siamo separati? | Mia moglie guadagna tremila euro l'anno, è a mio carico? | Il mio ex mette i figli a carico al cento per cento | Quanto può guadagnare un figlio per restare a carico? | Mio fratello disabile vive con me, è a carico? | Ho perso la detrazione perché mio figlio ha superato il limite
 @ ar_eredi_debiti_fisco | tributi | tasse e multe di una persona morta
 + Gli eredi rispondono delle tasse del defunto, ma le sanzioni non passano a loro. {dpr600:65 Gli eredi rispondono in solido delle obbligazioni tributarie il cui presupposto si è verificato anteriormente alla morte del dante causa} {dlgs472:8 L'obbligazione al pagamento della sanzione non si trasmette agli eredi}
 + Lo stesso vale per le multe stradali. {dlgs285:199 L'obbligazione di pagamento a titolo di sanzione amministrativa pecuniaria non si trasmette agli eredi}

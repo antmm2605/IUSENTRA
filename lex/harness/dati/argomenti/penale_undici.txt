@@ -1,0 +1,360 @@
+# Procedura penale: giudice, parti, avvocato, notifiche, prove, sequestri e misure (28/12/2026).
+
+@ ar_tribunale_penale_sbagliato | processo penale | processo penale davanti al tribunale sbagliato
++ Se è sbagliato il luogo, bisogna dirlo entro la fine dell'udienza preliminare. {cpp:21 L'incompetenza per territorio è rilevata o eccepita, a pena di decadenza, prima della conclusione dell'udienza preliminare}
++ Le prove già raccolte restano valide. {cpp:26 non produce l'inefficacia delle prove già acquisite}
+> Se l'udienza preliminare non c'è, l'eccezione si fa all'inizio del processo. Di regola conta il luogo dove il reato è avvenuto.
+? luogo del fatto; tribunale; stato del processo
+~ Il fatto è successo a Napoli ma mi processano a Roma | Il truffatore è di un'altra città, chi lo giudica? | Il mio processo penale è lontano mille chilometri | Il reato è su internet, quale tribunale decide? | L'avvocato dice che il giudice penale non è competente | Se cambia tribunale si ricomincia da capo? | Fino a quando si può dire che il tribunale penale è sbagliato? | I testimoni sentiti dal giudice sbagliato valgono? | Hanno spostato il fascicolo a un'altra procura
+
+@ ar_spostare_processo_penale | processo penale | spostare il processo penale in un'altra città
++ Si può solo per gravi situazioni del posto che mettono in pericolo il processo o la sicurezza. {cpp:45 quando gravi situazioni locali, tali da turbare lo svolgimento del processo e non altrimenti eliminabili}
++ Decide la Cassazione; intanto il processo può essere sospeso. {cpp:47 il giudice può disporre con ordinanza la sospensione del processo}
+> Non bastano i giornali contro o un giudice antipatico: per quello c'è la ricusazione.
+? situazione locale; prove; stato del processo
+~ In paese tutti mi credono colpevole, si può fare il processo altrove? | I giurati conoscono la famiglia della vittima | Ci sono proteste davanti al tribunale a ogni udienza | Voglio che il processo si faccia in un'altra città | Che cos'è la rimessione del processo? | I testimoni vengono minacciati nel mio paese | La vittima era il figlio di un giudice di qui | Temo un processo non giusto nella mia città | La Cassazione può cambiare tribunale penale? | Il clima è troppo ostile per un processo sereno
+
+@ ar_processi_uniti_o_divisi | processo penale | processi penali uniti insieme o separati
++ Si possono unire se riguardano le stesse persone o fatti collegati e non si perde tempo. {cpp:17 quando non determini un ritardo nella definizione degli stessi}
++ Si dividono, per esempio, se per qualcuno si può decidere subito. {cpp:18 La separazione di processi è disposta, salvo che il giudice ritenga la riunione assolutamente necessaria per l'accertamento dei fatti}
+> Unire i processi può servire per chiedere una pena sola: parlane con il difensore.
+? numeri dei procedimenti; altri imputati; udienze
+~ Ho tre processi penali aperti, si possono mettere insieme? | Il mio coimputato vuole patteggiare e io no | Mi hanno separato dagli altri imputati | Siamo venti imputati e il processo non finisce mai | Due denunce per lo stesso fatto in due processi | Vorrei essere giudicato da solo | Conviene riunire i processi? | Il giudice ha stralciato la mia posizione | Lo stesso giorno ho due udienze penali diverse | I processi collegati vanno dallo stesso giudice?
+
+@ ar_confidenza_ai_poliziotti | processo penale | frasi dette alla polizia senza avvocato
++ Quello che un indagato dice durante il procedimento non può essere raccontato in aula da un testimone. {cpp:62 non possono formare oggetto di testimonianza}
+> Vale per le frasi dette nel procedimento, non per quelle dette prima a un amico o in chat. Quando parla la polizia puoi dire che aspetti il tuo avvocato.
+? a chi è stato detto; quando; se c'era un verbale
+~ Ho ammesso tutto al maresciallo prima di vedere l'avvocato | In macchina ho detto ai poliziotti che ero stato io | Il carabiniere racconta in aula quello che gli avevo detto | Mi hanno fatto domande senza dirmi che ero indagato | Vale quello che ho detto durante la perquisizione? | Non c'era il difensore quando ho parlato | Ho firmato un verbale senza avvocato in caserma | Quello che dico all'agente può essere usato contro di me? | Ero sconvolto e ho confessato alla pattuglia | Mi hanno registrato mentre parlavo in questura
+
+@ ar_eta_non_sicura | processo penale | imputato che forse era minorenne
++ Se c'è il dubbio che sia minorenne, gli atti passano alla procura per i minorenni. {cpp:67 trasmette gli atti al procuratore della Repubblica presso il tribunale per i minorenni}
+> Porta subito un documento, un atto di nascita o un certificato di scuola. Conta l'età il giorno del fatto.
+? età; documento; data del fatto
+~ Mio figlio aveva diciassette anni ma lo processano come adulto | Il ragazzo straniero non ha documenti e dice di avere sedici anni | Il fatto è successo il giorno prima dei diciott'anni | Come si dimostra l'età senza documenti? | L'hanno messo in carcere con gli adulti ma è minorenne | L'esame del polso dice che ha diciannove anni | Sul verbale hanno scritto una data di nascita sbagliata | Era minorenne quando ha rubato, adesso ha vent'anni | Chi giudica un ragazzo di cui non si sa l'età? | Hanno arrestato mio nipote credendolo maggiorenne
+
+@ ar_scambio_di_persona | processo penale | accusato al posto di un altro per errore di persona
++ Se si scopre che è la persona sbagliata, il giudice chiude il processo in ogni momento. {cpp:68 Se risulta l'errore di persona, in ogni stato e grado del processo il giudice}
+> Porta prove su dove eri, impronte, foto e documenti. Se qualcuno ha usato il tuo nome, fai denuncia per sostituzione di persona.
+? atto ricevuto; prove di dove eri; documenti smarriti
+~ Mi hanno condannato ma era uno con il mio stesso nome | Un ladro ha dato i miei documenti alla polizia | Ho ricevuto un decreto penale per un fatto che non c'entra con me | Mi hanno confuso con mio fratello gemello | Sono arrivati i carabinieri ma cercavano un omonimo | Qualcuno ha guidato ubriaco e ha detto di essere me | Il mio nome risulta in un processo che non conosco | Errore di persona, come lo dimostro? | Il codice fiscale nell'atto penale non è il mio
+
+@ ar_imputato_non_capace | processo penale | imputato che non è in grado di seguire il processo
++ Se non può capire e può guarire, il processo si ferma e il giudice nomina un curatore. {cpp:71 il giudice dispone con ordinanza che il procedimento sia sospeso} {cpp:71 il giudice nomina all'imputato un curatore speciale}
++ Se non può guarire, il processo si chiude. {cpp:72bis pronuncia sentenza di non luogo a procedere o sentenza di non doversi procedere}
+> Porta cartelle cliniche e chiedi la perizia. Dal 2023 conta anche una malattia del corpo che impedisce di partecipare.
+? malattia; certificati; prossima udienza
+~ Mio padre ha l'Alzheimer e lo processano | L'imputato è in coma dopo un incidente | Mio fratello schizofrenico non capisce le accuse | Il processo a mia madre malata si può fermare? | Dopo l'ictus non riesce più a parlare con l'avvocato | Lo zio con demenza ha ricevuto una citazione penale | Il perito dice che non può partecipare al processo | Se non guarisce mai il processo finisce? | L'imputato ha un ritardo grave | Chi rappresenta un imputato che non capisce?
+
+@ ar_dal_civile_al_penale | processo penale | spostare la richiesta di danni dalla causa civile al processo penale
++ Si può finché il giudice civile non ha deciso. {cpp:75 può essere trasferita nel processo penale fino a quando in sede civile non sia stata pronunciata sentenza di merito anche non passata in giudicato}
++ Così però si rinuncia alla causa civile. {cpp:75 comporta rinuncia agli atti del giudizio}
+> Se lasci le due strade separate, di regola la causa civile va avanti da sola. Scegli con il difensore: in penale le prove le cerca anche il pubblico ministero.
+? causa civile in corso; processo penale; danni
+~ Ho già fatto causa civile e adesso c'è il processo penale | Conviene chiedere i danni in penale o in civile? | Posso essere parte civile se ho già una causa in tribunale? | La causa civile si ferma perché c'è il penale? | Ho perso in civile, posso riprovare nel processo penale? | Voglio lasciare la causa e costituirmi parte civile | Causa per truffa e processo per lo stesso fatto | L'avvocato propone di spostare tutto nel penale | Due processi per gli stessi danni
+
+@ ar_lasciare_parte_civile | processo penale | non voler più essere parte civile
++ Si può rinunciare in ogni momento, in udienza o con un atto scritto. {cpp:82 può essere revocata in ogni stato e grado del procedimento}
++ Anche l'imputato può chiedere di escluderla, con motivi. {cpp:80 possono proporre richiesta motivata di esclusione della parte civile}
+> Chi rinuncia può ancora fare la causa civile. Prima di firmare controlla che il risarcimento sia già arrivato.
+? accordo; soldi ricevuti; prossima udienza
+~ Mi hanno risarcito e voglio uscire dal processo penale | Come si ritira la costituzione di parte civile? | Non ho più voglia di andare alle udienze contro di lui | L'avvocato non ha presentato le conclusioni per la parte civile | L'imputato vuole che io lasci il processo in cambio di soldi | Posso rinunciare solo alla parte civile e non alla denuncia? | Il giudice ha escluso la mia parte civile | L'associazione si è costituita ma non c'entra niente | Se revoco posso fare causa dopo? | L'imputato può mandare via la parte civile?
+
+@ ar_chi_paga_per_l_imputato | processo penale | chiamare nel processo penale chi deve pagare al posto dell'imputato
++ La parte civile può far citare il responsabile civile, per esempio il datore di lavoro o l'ente. {cpp:83 può essere citato nel processo penale a richiesta della parte civile}
+> Va fatto presto, prima che inizi il dibattimento. Per gli incidenti stradali si può citare anche l'assicurazione.
+? chi risponde dei danni; polizza; data dell'udienza
+~ L'autista dell'azienda ha investito mio figlio, può pagare la ditta? | L'imputato non ha soldi ma la sua assicurazione sì | Voglio citare l'ospedale nel processo al medico | Il poliziotto è imputato, risponde il ministero? | Che cos'è il responsabile civile nel penale? | La scuola può essere chiamata nel processo contro il maestro? | La ditta è stata citata per il reato di un operaio | Il colpevole è nullatenente, chi mi risarcisce? | Entro quando si cita il responsabile civile? | Il condominio risponde per l'amministratore imputato?
+
+@ ar_diritti_della_vittima | processo penale | diritti di chi ha subito un reato
++ Fin dal primo contatto devono spiegarti i tuoi diritti in una lingua che capisci. {cpp:90bis sin dal primo contatto con l'autorità procedente, vengono fornite, in una lingua a lei comprensibile, informazioni}
++ Puoi nominare un avvocato. {cpp:101 può nominare un difensore}
+> Chiedi il numero del procedimento, di essere avvisato se chiedono l'archiviazione e, se hai paura, le misure di protezione.
+? denuncia; numero del procedimento; pericolo attuale
+~ Ho fatto denuncia e nessuno mi dice niente | Che diritti ho come vittima di un reato? | Mi hanno aggredito e non so cosa succede adesso | La polizia non mi ha spiegato nulla | Posso sapere a che punto è la mia denuncia? | Sono straniera e ho subito una violenza | Ho diritto a un avvocato se sono la vittima? | Mio figlio è stato picchiato, che cosa possiamo chiedere? | Nessuno mi ha avvisato del processo contro chi mi ha derubato | Chi aiuta le vittime dopo la denuncia?
+
+@ ar_sapere_se_esce | processo penale | sapere quando esce chi mi ha fatto del male
++ Nei reati con violenza puoi chiedere di essere avvisato se viene scarcerato o se scappa. {cpp:90ter sono immediatamente comunicati alla persona offesa che ne faccia richiesta}
++ Per i reati più gravi, come maltrattamenti e atti persecutori, l'avviso è sempre dovuto. {cpp:90ter Le comunicazioni previste al comma 1 sono sempre effettuate alla persona offesa e al suo difensore, ove nominato}
+> Dai alla polizia un numero e un indirizzo sempre aggiornati. Se hai paura chiama il 112 o il 1522.
+? procedimento; recapiti; misura in corso
+~ Il mio ex sta per uscire dal carcere e ho paura | Mi avvisano se lo liberano? | Ho saputo dai vicini che è tornato a casa | Lui è evaso dai domiciliari e nessuno mi ha chiamato | Come faccio a sapere quando finisce la sua pena? | L'aggressore è stato scarcerato ieri senza avviso | Voglio essere avvertita se gli tolgono il braccialetto | Lo stalker torna libero la settimana prossima | Chi deve dirmi che è uscito? | Ho cambiato numero e non mi possono avvisare
+
+@ ar_associazione_nel_processo | processo penale | associazione che aiuta la vittima nel processo
++ Enti e associazioni con questo scopo, anche i centri antiviolenza, possono avere un ruolo nel processo. {cpp:91 possono esercitare, in ogni stato e grado}
++ Serve il consenso della vittima, che può darlo a una sola associazione. {cpp:92 è subordinato al consenso della persona offesa}
+> Il centro antiviolenza offre anche avvocati e aiuto gratuito, a prescindere dal processo.
+? associazione; reato; consenso
+~ Il centro antiviolenza può stare con me nel processo? | Un'associazione di animali vuole partecipare al processo | L'associazione delle vittime della strada ci può aiutare in tribunale? | Devo firmare qualcosa perché l'associazione entri nel processo? | Siamo un'associazione ambientalista e c'è un processo per inquinamento | Posso scegliere due associazioni? | Il comitato dei cittadini può intervenire nel processo penale? | L'associazione antiracket mi vuole assistere | Ho cambiato idea sull'aiuto dell'associazione | Un ente può parlare al posto della vittima?
+
+@ ar_perquisito_l_avvocato | avvocato | perquisizione o controlli nello studio di un avvocato
++ Si può perquisire uno studio legale solo in pochi casi. {cpp:103 Le ispezioni e le perquisizioni negli uffici dei difensori sono consentite solo}
++ Non si possono intercettare le telefonate fra avvocato e assistito, né controllare le loro lettere. {cpp:103 Non è consentita l'intercettazione relativa a conversazioni o comunicazioni dei difensori} {cpp:103 Sono vietati il sequestro e ogni forma di controllo della corrispondenza tra l'imputato e il proprio difensore}
+> Il giudice deve esserci o autorizzare, e va avvisato il Consiglio dell'ordine. Quello che è stato preso contro queste regole non si può usare.
+? decreto; che cosa è stato preso; ruolo dell'avvocato
+~ La finanza è venuta nello studio del mio avvocato | Possono sequestrare il mio fascicolo dal legale? | Mi hanno intercettato mentre parlavo con il difensore | Le lettere al mio avvocato dal carcere sono state aperte | Sono avvocato e hanno perquisito il mio studio | I messaggi con il mio legale possono essere usati contro di me? | La polizia ha copiato il computer dello studio legale | Il consiglio dell'ordine va avvisato della perquisizione? | Hanno preso documenti di altri clienti | Il pubblico ministero ascolta le chiamate con l'avvocato?
+
+@ ar_parlare_con_avvocato_arrestato | processo penale | parlare con l'avvocato dopo l'arresto
++ Chi è arrestato ha diritto di parlare subito con il difensore. {cpp:104 ha diritto di conferire con il difensore subito dopo l'arresto o il fermo}
++ Solo per reati come mafia e terrorismo si può rimandare, al massimo di cinque giorni. {cpp:104 dilazionare, per un tempo non superiore a cinque giorni}
+> La famiglia può nominare l'avvocato al posto dell'arrestato, finché lui non lo fa.
+? dove si trova; ora dell'arresto; avvocato scelto
+~ Hanno arrestato mio fratello, può chiamare un avvocato? | Non mi fanno parlare con il mio difensore | Posso nominare io l'avvocato per mio marito arrestato? | È in questura da ieri e non sappiamo niente | L'avvocato può entrare in carcere subito? | Mio figlio è stato fermato di notte | Quanto possono tenermi senza farmi vedere il legale? | L'arrestato non ha soldi per un avvocato | Il giudice ha vietato i colloqui con il difensore | Prima dell'interrogatorio posso parlare con l'avvocato?
+
+@ ar_cambiare_difensore_penale | processo penale | cambiare o perdere l'avvocato nel processo penale
++ Il vecchio avvocato resta finché non ce n'è uno nuovo. {cpp:107 La rinuncia non ha effetto finchè la parte non risulti assistita da un nuovo difensore}
++ Il nuovo ha diritto ad almeno sette giorni per studiare le carte. {cpp:108 a un termine congruo, non inferiore a sette giorni}
+> Nomina il nuovo per iscritto e fagli passare il fascicolo. Se l'avvocato ti abbandona, segnalalo all'Ordine.
+? prossima udienza; vecchio avvocato; nomina nuova
+~ Il mio avvocato penalista ha rinunciato una settimana prima dell'udienza | Voglio cambiare difensore a metà processo penale | L'avvocato d'ufficio non si presenta mai | Ho revocato l'avvocato, chi mi difende domani? | Il nuovo legale non ha avuto tempo di leggere gli atti | Quanti avvocati posso avere in un processo penale? | Il difensore non è venuto in udienza e il giudice ne ha preso un altro | Non mi fido più del mio penalista | Il mio avvocato mi ha lasciato perché non pago | Il vecchio avvocato non mi dà il fascicolo penale
+
+@ ar_giornali_e_indagini | processo penale | giornali o social che pubblicano atti delle indagini
++ Gli atti segreti non si possono pubblicare, nemmeno riassunti. {cpp:114 È vietata la pubblicazione, anche parziale o per riassunto}
++ Lo stesso vale per le intercettazioni che il giudice non ha usato. {cpp:114 È sempre vietata la pubblicazione, anche parziale, del contenuto delle intercettazioni}
+> Salva l'articolo con data e indirizzo. Oltre alla denuncia puoi rivolgerti al Garante della privacy.
+? articolo; data; tipo di atto pubblicato
+~ Il giornale ha pubblicato le mie intercettazioni | Hanno messo online il verbale del mio interrogatorio | La mia foto in manette è sui social | Un blog racconta l'indagine su di me con tutti i dettagli | Chi ha passato gli atti ai giornalisti? | Possono scrivere che sono indagato? | L'ordinanza del giudice è finita sul quotidiano | Hanno pubblicato il nome di mia figlia vittima | Le chat private della mia inchiesta sono in televisione | L'indagine è segreta ma tutto il paese sa
+
+@ ar_trattato_da_colpevole | processo penale | indicato come colpevole prima della sentenza
++ Finché non c'è una condanna definitiva, gli atti non possono presentarti come colpevole. {cpp:115bis non possono essere indicati come colpevoli fino a quando la colpevolezza non è stata accertata con sentenza}
+> Puoi chiedere la correzione al giudice entro dieci giorni da quando lo hai saputo. Se lo ha scritto un giornale, valgono le regole sulla rettifica e sulla diffamazione.
+? atto o comunicato; data; frase usata
+~ Nel decreto c'è scritto che sono un ladro ma non c'è stata sentenza | Il procuratore in conferenza stampa mi ha chiamato colpevole | Sono solo indagato e tutti dicono che ho già perso | Il giudice delle indagini scrive che ho certamente commesso il fatto | Che cosa vuol dire presunzione di innocenza? | Il comunicato della polizia dice che sono uno spacciatore | Mi trattano da condannato prima del processo | Posso far correggere un atto che mi chiama responsabile? | Il sindaco ha detto che sono un delinquente dopo l'arresto | L'ordinanza parla di me come dell'autore del reato
+
+@ ar_copia_atti_penali | processo penale | avere copia degli atti di un processo penale
++ Chi ha un interesse può chiedere le copie, a sue spese. {cpp:116 chiunque vi abbia interesse può ottenere il rilascio a proprie spese di copie, estratti o certificati di singoli atti}
+> Durante le indagini molti atti sono segreti. Si possono chiedere dopo l'avviso di conclusione delle indagini o a processo iniziato.
+? numero del procedimento; tuo ruolo; atto che serve
+~ Come ottengo la copia della sentenza penale? | L'assicurazione vuole il verbale del processo | Voglio leggere tutto il fascicolo della mia denuncia | La procura non mi dà le copie | Quanto costano le copie degli atti penali? | Mi serve la perizia fatta nel processo penale per la causa civile | Sono un testimone, posso avere il mio verbale? | Il processo è finito dieci anni fa, trovo ancora gli atti? | La vedova può avere le carte dell'inchiesta? | L'avvocato può scaricare il fascicolo penale online?
+
+@ ar_scrivere_al_giudice_penale | processo penale | mandare una memoria al giudice penale
++ Le parti e i difensori possono presentare memorie e richieste in ogni momento. {cpp:121 In ogni stato e grado del procedimento le parti e i difensori possono presentare al giudice memorie o richieste scritte}
++ Il giudice risponde alle richieste entro quindici giorni. {cpp:121 entro quindici giorni}
+> Anche la vittima può mandare memorie e indicare prove. Non scrivere da solo: una frase sbagliata può danneggiarti.
+? ruolo nel processo; richiesta; prove allegate
+~ Posso scrivere al giudice del mio processo penale? | Voglio mandare una lettera al pubblico ministero | Ho trovato una prova e vorrei darla al giudice | Il giudice non ha risposto alla nostra richiesta | Che cos'è una memoria difensiva penale? | La vittima può scrivere al giudice? | Vorrei spiegare la mia versione per iscritto | Come si presentano documenti nel processo penale? | Abbiamo chiesto un permesso e nessuno risponde | Posso chiedere scusa al giudice con una lettera?
+
+@ ar_atti_dal_carcere | processo penale | presentare ricorsi e richieste dal carcere
++ Il detenuto può consegnare l'atto al direttore: vale come consegnato al giudice. {cpp:123 hanno efficacia come se fossero ricevute direttamente dall'autorità giudiziaria}
+> Chiedi il numero e la data di registrazione. Per le impugnazioni parla prima con il difensore: servono motivi precisi.
+? tipo di atto; data; istituto
+~ Mio marito è in carcere e vuole fare appello | Un detenuto come presenta una richiesta al giudice? | Ho consegnato il ricorso all'ufficio matricola | Dal carcere posso nominare un nuovo avvocato? | La domanda di permesso è rimasta ferma dal direttore | Il termine scade oggi e sono detenuto | Il carcere ha spedito in ritardo il mio appello | Come scrive al magistrato chi è in cella? | Il registro del carcere prova la data del ricorso? | Mio figlio detenuto vuole denunciare un fatto
+
+@ ar_chiudere_subito_processo | processo penale | chiudere subito un processo inutile
++ In ogni momento il giudice deve dichiarare che il fatto non c'è, che non è stato l'imputato o che il reato è estinto. {cpp:129 In ogni stato e grado del processo}
+> L'assoluzione viene prima della prescrizione solo se l'innocenza è già evidente dalle carte. Alla prescrizione si può rinunciare.
+? stato del processo; motivo; data del fatto
+~ Il fatto non è più reato ma il processo continua | Tutti sanno che non sono stato io, perché devo aspettare? | Il reato è prescritto e l'udienza è fra un anno | Il denunciante ha ammesso di aver mentito | Voglio essere assolto e non prescritto | La legge ha cancellato il reato per cui sono a processo | Si può fermare un processo penale senza senso? | Manca la querela e il processo va avanti lo stesso | L'avvocato ha chiesto il proscioglimento immediato
+
+@ ar_errore_sentenza_penale | processo penale | errore di scrittura in una sentenza penale
++ Gli errori che non cambiano la decisione si correggono, anche senza che nessuno lo chieda. {cpp:130 è disposta, anche di ufficio, dal giudice che ha emesso il provvedimento}
+> Se invece è sbagliata la pena o la decisione, serve l'impugnazione, e i termini corrono.
+? sentenza; errore; data
+~ Il dispositivo dice sei mesi e la motivazione otto | Hanno scritto una data di nascita non mia nella condanna | Il giudice ha dimenticato di scrivere la sospensione della pena | Come si corregge una sentenza penale? | La sentenza condanna alle spese una parte sbagliata | Nel decreto penale c'è un articolo sbagliato | Il calcolo della pena non torna | La cancelleria dice che serve la correzione di errore materiale | Sulla fedina risulta un reato diverso
+
+@ ar_imputato_portato_a_forza | processo penale | imputato portato davanti al giudice con la forza
++ Si può solo nei casi previsti e con un decreto motivato del giudice. {cpp:132 L'accompagnamento coattivo è disposto, nei casi previsti dalla legge, con decreto motivato}
++ Dopo l'atto deve essere lasciato libero. {cpp:132 non può essere tenuta a disposizione oltre il compimento dell'atto previsto}
+> Venire al proprio processo di regola è una scelta. Anche se ti portano, puoi non rispondere alle domande.
+? decreto; tipo di atto; motivo
+~ I carabinieri mi hanno preso a casa per portarmi in tribunale | Sono obbligato ad andare al mio processo? | Il giudice vuole che venga l'imputato per farlo riconoscere | Non mi sono presentato all'interrogatorio e sono venuti a prendermi | Quanto tempo possono tenermi dopo l'accompagnamento? | Possono costringermi a partecipare a un confronto? | L'imputato non vuole venire in aula | Accompagnamento coattivo, che cosa significa? | Mi hanno portato via dal lavoro per un'udienza penale
+
+@ ar_interprete_penale | processo penale | imputato o vittima che non capisce l'italiano
++ L'interprete è gratuito, qualunque sia il risultato del processo. {cpp:143 ha diritto di farsi assistere gratuitamente, indipendentemente dall'esito del procedimento, da un interprete}
++ Gli atti più importanti vanno tradotti per iscritto, come l'accusa e la sentenza. {cpp:143 dispone la traduzione scritta}
++ Anche la vittima ha diritto all'interprete quando viene sentita. {cpp:143bis L'autorità procedente nomina un interprete} {cpp:143bis non conosce la lingua italiana}
+> Dillo subito alla polizia e al giudice: se la traduzione manca, i termini possono non partire.
+? lingua; atto ricevuto; prossima udienza
+~ Ho ricevuto una sentenza penale e non capisco l'italiano | Mia moglie è cinese e deve denunciare un furto | L'interprete ha tradotto male quello che ho detto | L'imputato parla solo arabo | Chi paga l'interprete nel processo penale? | L'ordinanza di arresto non era tradotta | In aula nessuno parla la mia lingua | L'avviso di fine indagini era solo in italiano | Posso avere un interprete per parlare con l'avvocato?
+
+@ ar_indirizzo_di_chi_querela | processo penale | indirizzo da dare quando si fa una querela
++ Chi fa querela deve indicare dove ricevere gli atti, anche una PEC. {cpp:153bis dichiara o elegge domicilio per la comunicazione e la notificazione degli atti del procedimento}
++ Se manca o è sbagliato, gli atti restano depositati in procura e tu non lo sai. {cpp:153bis sono eseguite mediante deposito dell'atto da notificare nella segreteria del pubblico ministero procedente}
+> Se cambi casa o email comunicalo subito: se non vieni all'udienza dove sei citato come testimone, la querela può essere considerata ritirata.
+? denuncia fatta; recapiti; cambio di indirizzo
+~ Ho cambiato casa dopo aver fatto querela | Non mi è arrivato l'avviso del processo contro chi ho denunciato | Che indirizzo devo mettere nella querela? | Voglio che gli atti arrivino al mio avvocato e non a casa | Ho dato alla polizia un'email sbagliata | Mio marito violento vive ancora con me, dove faccio arrivare le carte? | Mi sono trasferita all'estero dopo la denuncia | La querela è decaduta perché non mi hanno trovato | Posso cambiare il recapito dato nella denuncia?
+
+@ ar_notifica_in_carcere | processo penale | atti notificati a chi è in carcere
++ Vanno consegnati a lui, in carcere. {cpp:156 eseguite nel luogo di detenzione mediante consegna di copia alla persona}
++ Se rifiuta, la copia va al direttore e l'atto vale. {cpp:156 la copia rifiutata è consegnata al direttore dell'istituto}
+> Se l'atto è andato alla vecchia casa mentre era detenuto, il difensore può far valere la nullità.
+? data di ingresso in carcere; atto; dove è stato consegnato
+~ L'avviso è arrivato a casa ma mio figlio è in prigione | Ero detenuto e non ho saputo del processo | Il detenuto non vuole firmare la notifica | Mi hanno condannato mentre ero in carcere per altro | Gli atti a chi è ai domiciliari dove si mandano? | La citazione di mio padre detenuto è stata data a me | In carcere mi hanno dato una busta del tribunale | Il tribunale non sapeva che ero già in cella | La notifica è stata lasciata al direttore | Come si avvisa un detenuto dell'udienza?
+
+@ ar_prima_carta_penale | processo penale | prima notifica penale a casa
++ Si consegna alla persona; se non c'è, a chi vive con lui o al portiere. {cpp:157 è eseguita mediante consegna di copia dell'atto in forma di documento analogico alla persona}
++ Non può essere data a un ragazzo sotto i quattordici anni. {cpp:157 La copia non può essere consegnata a persona minore degli anni quattordici}
+> Dopo la prima notifica gli atti vanno quasi sempre al difensore: tieniti in contatto con lui e comunicagli ogni cambio di indirizzo.
+? chi ha ricevuto; data; tipo di atto
+~ I carabinieri hanno lasciato un foglio penale a mia moglie | Un atto della procura è stato dato a mio figlio di dodici anni | Il portiere ha preso una busta del tribunale penale | Ho trovato un avviso della procura nella cassetta | Hanno dato l'atto penale alla mia ex | Non vivo più in quella casa e l'atto è arrivato lì | Mi ha chiamato la polizia per ritirare un atto | La vicina ha ritirato la mia citazione penale | L'avviso di garanzia è arrivato al lavoro | Che cosa faccio con questa prima carta della procura?
+
+@ ar_irreperibile_nel_penale | processo penale | imputato che non si trova
++ Prima di dichiararlo irreperibile vanno fatte nuove ricerche, dal luogo di nascita al lavoro. {cpp:159 dispone nuove ricerche dell'imputato, particolarmente nel luogo di nascita, dell'ultima residenza anagrafica}
++ Chi è latitante o evaso riceve gli atti tramite il difensore. {cpp:165 sono eseguite mediante consegna di copia al difensore}
+> Senza la prova che l'imputato sa del processo, di regola il processo non può andare avanti fino alla condanna.
+? ultimo indirizzo; ricerche fatte; atti notificati
+~ Il processo è fermo perché non trovano l'imputato | Mi hanno dichiarato irreperibile ma lavoravo in regola | Sono tornato in Italia e ho scoperto un processo | Chi mi ha truffato è sparito | Il latitante può essere processato? | Le ricerche le hanno fatte solo a casa vecchia | L'imputato vive per strada, come lo avvisano? | Il decreto di irreperibilità è sbagliato | Mio fratello è scappato, gli atti a chi vanno? | La truffa resta impunita se lui non si trova?
+
+@ ar_imputato_all_estero | processo penale | processo penale a chi vive all'estero
++ Se si conosce l'indirizzo, mandano una raccomandata con l'accusa e l'invito a scegliere un indirizzo in Italia. {cpp:169 risulta dagli atti notizia precisa del luogo di residenza o di dimora all'estero}
+> Rispondi e nomina un avvocato in Italia: così ricevi gli atti e puoi difenderti anche da lontano.
+? Paese; atto ricevuto; difensore
+~ Vivo in Germania e mi è arrivata una raccomandata della procura italiana | Sono emigrato e ho un processo in Italia | Devo tornare per il processo? | L'imputato si è trasferito in Spagna | Mi processano ma abito a Londra da anni | Il consolato mi ha dato un atto penale | Posso seguire il processo in video dall'estero? | Ho lasciato l'Italia e non sapevo della denuncia | Chi mi ha rubato i soldi vive in Romania, che succede? | Rischio l'arresto se torno in Italia?
+
+@ ar_notifica_penale_nulla | processo penale | notifica penale sbagliata
++ È nulla se l'atto è incompleto o non si capisce a chi è diretto o da chi viene. {cpp:171 se l'atto è notificato in modo incompleto} {cpp:171 se vi è incertezza assoluta sull'autorità o sulla parte privata}
++ Se vieni in udienza il difetto è superato; ma puoi venire solo per dirlo e avere più tempo. {cpp:184 è sanata se la parte interessata è comparsa o ha rinunciato a comparire} {cpp:184 ha diritto a un termine per la difesa non inferiore a cinque giorni}
+> Non ignorare l'atto: mostralo subito al difensore.
+? atto ricevuto; errore; data dell'udienza
+~ Manca una pagina nella citazione penale | Il decreto è arrivato con il nome sbagliato | Se vado in udienza perdo il diritto di contestare la notifica penale? | L'avviso è arrivato due giorni prima del processo | Non si legge il giorno dell'udienza | Mi hanno notificato l'atto di un altro imputato | L'avvocato non ha ricevuto l'avviso dell'udienza penale | La PEC della procura era vuota | La citazione è nulla, il processo finisce? | Mi sono presentato lo stesso anche se l'atto era sbagliato
+
+@ ar_termine_penale_perso | processo penale | termine penale perso per un imprevisto
++ Si può riavere il termine se si prova un caso imprevisto o una forza maggiore. {cpp:175 se provano di non averlo potuto osservare per caso fortuito o per forza maggiore}
++ La richiesta si fa entro dieci giorni da quando l'ostacolo è finito. {cpp:175 entro dieci giorni da quello nel quale è cessato il fatto}
+> Una semplice dimenticanza dell'avvocato di regola non basta. Allega certificati e prove.
+? termine perso; motivo; date
+~ Ero in terapia intensiva e ho perso il termine per l'appello penale | Il mio avvocato è morto e nessuno ha fatto appello | Il sistema telematico era bloccato l'ultimo giorno | Ho saputo del decreto penale troppo tardi | L'alluvione ha chiuso lo studio il giorno della scadenza | Si può rimediare a un appello penale non presentato? | Il difensore si è dimenticato di impugnare | Quanti giorni ho per chiedere di riavere il termine? | Restituzione nel termine penale | Ero all'estero in ospedale quando scadeva l'opposizione
+
+@ ar_vizi_del_processo_penale | processo penale | errori di procedura nel processo penale
++ I più gravi, come il processo senza avvocato o senza avvisare l'imputato, valgono sempre. {cpp:179 Sono insanabili e sono rilevate di ufficio in ogni stato e grado del procedimento}
++ Gli altri vanno detti subito, prima dell'atto o appena dopo. {cpp:182 la nullità di un atto deve essere eccepita prima del suo compimento ovvero, se ciò non è possibile, immediatamente dopo}
+> Fai mettere tutto a verbale dal difensore: se tace, spesso l'errore non conta più.
+? errore; quando è successo; chi era presente
+~ Il processo si è fatto senza il mio avvocato | Il pubblico ministero non era in aula | Il difensore non ha detto niente sull'errore | Un vizio di forma può annullare la condanna? | Il collegio aveva un giudice in meno | Hanno sentito il testimone senza avvisarci | Fino a quando si può eccepire una nullità penale? | Nullità assoluta o relativa, che differenza c'è?
+
+@ ar_macchina_della_verita | processo penale | macchina della verità, ipnosi e test simili
++ Sono vietati, anche se la persona è d'accordo. {cpp:188 Non possono essere utilizzati, neppure con il consenso della persona interessata}
++ Prove nuove non previste dalla legge sono possibili solo se rispettano la libertà della persona. {cpp:189 non pregiudica la libertà morale della persona}
+> Meglio cercare riscontri: celle telefoniche, telecamere, ricevute, testimoni.
+? tipo di test; chi lo propone
+~ Voglio fare la macchina della verità per dimostrare che sono innocente | Possono ipnotizzare un testimone? | Il poligrafo vale nei processi italiani? | Mi hanno proposto il siero della verità | Un esperto dice che dalla voce si capisce chi mente | Il test sulla memoria può provare che dico il vero? | L'investigatore ha usato un test psicologico | Si può leggere il cervello di un imputato? | Farei qualsiasi test pur di essere creduto | L'altra parte ha un referto della macchina della verità
+
+@ ar_solo_indizi | processo penale | condanna basata solo su indizi
++ Gli indizi bastano solo se sono gravi, precisi e vanno tutti nella stessa direzione. {cpp:192 gravi, precisi e concordanti}
++ Le accuse di un complice servono, ma devono essere confermate da altro. {cpp:192 sono valutate unitamente agli altri elementi di prova che ne confermano l'attendibilità}
+> Se resta un dubbio ragionevole, il giudice deve assolvere.
+? prove raccolte; chi accusa; riscontri
+~ Non c'è nessuna prova, solo sospetti | Mi accusa solo un complice che vuole uno sconto | Possono condannarmi senza testimoni? | Hanno trovato il mio telefono vicino al posto del furto | La mia parola contro la sua | Il pentito dice che c'ero anch'io | Bastano gli indizi per una condanna? | Le telecamere non mi inquadrano ma dicono che sono stato io | Solo la vittima mi accusa, basta? | Prova indiziaria, che cosa vuol dire?
+
+@ ar_per_sentito_dire | processo penale | testimone che riferisce cose sentite da altri
++ Se una parte lo chiede, il giudice deve far venire la persona che ha raccontato il fatto. {cpp:195 il giudice, a richiesta di parte, dispone che queste siano chiamate a deporre}
+> Se il testimone non sa dire da chi l'ha saputo, la sua frase non si può usare. Fai chiedere la fonte durante l'esame.
+? chi ha visto davvero; testimone; richiesta fatta
+~ Il testimone non ha visto niente, gliel'hanno raccontato | La zia dice che la bambina le ha detto tutto | Vale una voce di paese in un processo? | Il teste non ricorda chi gliel'ha detto | Un collega ha saputo il fatto al bar | Chi ha visto è morto, può parlare il fratello? | Testimonianza indiretta nel penale | Il poliziotto riferisce quello che ha detto un passante | Può testimoniare chi era al telefono con la vittima? | Il testimone parla di cose lette su Facebook
+
+@ ar_messi_a_confronto | processo penale | due persone messe a confronto davanti al giudice
++ Si può solo fra persone già sentite che raccontano cose diverse su fatti importanti. {cpp:211 esclusivamente fra persone già esaminate o interrogate, quando vi è disaccordo fra esse}
+> L'imputato può rifiutare. Per una vittima fragile si possono chiedere cautele per non incontrare l'altro.
+? persone; versioni diverse; stato del processo
+~ Il giudice vuole mettermi a confronto con chi mi accusa | Non voglio rivedere il mio aggressore in aula | I due testimoni si contraddicono | Posso chiedere io un confronto con il denunciante? | Come funziona un confronto fra testimoni? | L'imputato può rifiutare il confronto? | Mi hanno messo davanti al mio ex socio dal magistrato | Il confronto è andato male per me | Sono la vittima e devo parlare davanti a lui? | Confronto all'americana, esiste in Italia?
+
+@ ar_riconoscere_il_colpevole | processo penale | riconoscere una persona fra altre
++ Prima devi descriverla con tutti i particolari. {cpp:213 a descrivere la persona indicando tutti i particolari che ricorda}
++ Poi te la mostrano insieme ad almeno altre due persone simili. {cpp:214 la presenza di almeno due persone il più possibile somiglianti}
+> Non guardare foto sui social prima: può rendere meno credibile il riconoscimento. Puoi chiedere di non essere visto.
+? quando l'hai visto; foto viste prima; descrizione
+~ Mi hanno mostrato delle foto per riconoscere il ladro | Devo riconoscere chi mi ha rapinato e ho paura | La vittima mi ha riconosciuto ma non ero io | Il riconoscimento in caserma è stato fatto con una sola foto | Ho riconosciuto lo scippatore su Instagram | Posso essere visto da lui durante il riconoscimento? | Dopo due anni non sono più sicuro del volto | L'hanno riconosciuto solo dai tatuaggi | Le altre persone in fila non mi somigliavano | Che valore ha un riconoscimento fotografico?
+
+@ ar_rifare_la_scena | processo penale | ricostruire il fatto davanti al giudice
++ Si può rifare la scena per capire se il fatto è potuto accadere in quel modo. {cpp:218 quando occorre accertare se un fatto sia o possa essere avvenuto in un determinato modo}
+> Chiedilo se il racconto dell'accusa è impossibile, per esempio per distanza, luce o tempi. Un consulente può aiutarti a prepararlo.
+? luogo; che cosa si vuole dimostrare; perito
+~ Da quella finestra non si vede niente, come lo dimostro? | Il testimone dice di avermi visto di notte a cento metri | Si può ricostruire l'incidente davanti al giudice? | Vorrei far vedere che in tre minuti non si arriva lì | Esperimento giudiziale nel penale | La porta non si apre come dice lui | Il rumore non si poteva sentire da casa sua | Con quella scala era impossibile salire | La ricostruzione fatta dai carabinieri è sbagliata
+
+@ ar_perito_nel_penale | processo penale | perito e consulenti nel processo penale
++ Se il giudice nomina un perito, puoi avere tanti consulenti tuoi quanti sono i periti. {cpp:225 in numero non superiore, per ciascuna parte, a quello dei periti}
++ Possono seguire i lavori e fare osservazioni. {cpp:230 Essi possono partecipare alle operazioni peritali}
++ Anche senza perito puoi nominarne fino a due. {cpp:233 ciascuna parte può nominare, in numero non superiore a due, propri consulenti tecnici}
+> Con il patrocinio dello Stato puoi avere anche il consulente gratis.
+? tipo di perizia; data di inizio; consulente
+~ Il giudice penale ha nominato un perito per il DNA | Posso avere un mio esperto nel processo? | Il medico legale ha fatto l'autopsia senza di noi | Non ho soldi per un consulente di parte nel penale | Il perito calligrafo dice che la firma è mia | Il mio esperto può vedere le cose sequestrate? | La perizia psichiatrica è sbagliata | Quanti consulenti può avere l'imputato? | L'esperto del pubblico ministero ha già deciso | La vittima può nominare un consulente?
+
+@ ar_lettera_anonima | processo penale | denuncia o lettera anonima
++ Una lettera anonima non si può usare come prova. {cpp:240 I documenti che contengono dichiarazioni anonime non possono essere acquisiti né in alcun modo utilizzati}
++ Fa eccezione se è essa stessa il reato, come una lettera di minacce. {cpp:240 salvo che costituiscano corpo del reato}
+> La polizia può però partire da lì per cercare prove vere. Conserva la busta senza toccarla troppo.
+? lettera o messaggio; busta; contenuto
+~ Qualcuno ha mandato una lettera anonima contro di me | Voglio denunciare senza dire il mio nome | Mi arrivano lettere di minacce senza firma | La finanza è venuta dopo una segnalazione anonima | Una denuncia anonima vale qualcosa? | Il mio capo ha ricevuto una lettera anonima su di me | Posso scoprire chi ha scritto la lettera anonima? | Ho visto un reato ma ho paura di firmare | Mi hanno indagato per una telefonata anonima | Biglietti anonimi nella cassetta della posta
+
+@ ar_ispezione_sul_corpo | processo penale | ispezione o controllo sul corpo di una persona
++ Prima devono dirti che puoi avere vicino una persona di fiducia. {cpp:245 l'interessato è avvertito della facoltà di farsi assistere da persona di fiducia}
++ Va fatta con rispetto della dignità e del pudore, anche da un medico. {cpp:245 nel rispetto della dignità e, nei limiti del possibile, del pudore di chi vi è sottoposto}
+> Chiedi copia del verbale. Se ti hanno umiliato, fatti visitare e parlane subito con l'avvocato.
+? verbale; chi era presente; motivo
+~ La polizia mi ha controllato nelle parti intime | Possono prelevarmi la saliva contro la mia volontà? | Cercavano droga e mi hanno fatto togliere tutto | Avevo diritto a una persona accanto durante il controllo? | Mi hanno fotografato i tatuaggi in caserma | L'ispezione personale va fatta da un medico? | Alla frontiera mi hanno spogliato completamente | Non mi hanno dato il verbale della perquisizione addosso
+
+@ ar_posta_e_conto_sequestrati | processo penale | posta, conto o cassetta di sicurezza sequestrati
++ In banca si può sequestrare tutto quello che riguarda il reato, anche se è intestato ad altri. {cpp:255 quantunque non appartengano all'imputato o non siano iscritti al suo nome}
++ Si possono sequestrare anche lettere, pacchi ed email dell'indagato. {cpp:254 è consentito procedere al sequestro di lettere, pieghi, pacchi, valori, telegrammi e altri oggetti di corrispondenza}
+> Se i soldi sono tuoi e non c'entri, puoi chiedere il riesame entro dieci giorni o la restituzione.
+? decreto; intestazione; provenienza dei soldi
+~ Il mio conto è bloccato per un'indagine su mio marito | La procura ha aperto la mia cassetta di sicurezza | Mi hanno sequestrato i pacchi in arrivo | Hanno preso le mie email dal gestore | I risparmi di mia madre sono sul conto dell'indagato | La posta non mi consegna le lettere per un'inchiesta | Sequestrato il conto della società per colpa di un socio | Come riavere i soldi bloccati dal giudice penale? | Il libretto cointestato è sotto sequestro
+
+@ ar_copia_carte_sequestrate | processo penale | avere copia dei documenti sequestrati
++ Il giudice può restituire gli originali tenendo le copie, o darti copia gratis. {cpp:258 può fare estrarre copia degli atti e dei documenti sequestrati, restituendo gli originali} {cpp:258 rilasciare gratuitamente copia autentica a coloro che li detenevano legittimamente}
+> Spiega perché ti servono: lavoro, tasse, clienti. Per computer e telefoni chiedi una copia dei dati.
+? verbale di sequestro; documenti necessari; urgenza
+~ Mi hanno sequestrato la contabilità e devo pagare le tasse | Il computer con tutti i miei lavori è in procura | Come faccio a lavorare senza i registri sequestrati? | Mi servono le cartelle dei pazienti sequestrate | La finanza ha portato via le fatture originali | Posso avere una copia dei file del telefono sequestrato? | Il passaporto è fra le carte sequestrate | Lo studio è fermo perché hanno preso i fascicoli | Quanto costa la copia dei documenti sotto sequestro? | Hanno preso i progetti del mio cantiere
+
+@ ar_consegnare_prima_della_perquisizione | processo penale | consegnare la cosa cercata per evitare la perquisizione
++ Se cercano una cosa precisa possono chiedertela; se la dai, di regola la perquisizione non si fa. {cpp:248 Se la cosa è presentata, non si procede alla perquisizione}
+> Leggi il decreto, chiama subito l'avvocato e fai scrivere nel verbale che l'hai consegnata tu.
+? decreto; cosa cercata; verbale
+~ La polizia cerca una pistola, posso consegnarla io? | Se do il telefono non mi perquisiscono casa? | Sono alla porta con un decreto e vogliono un documento | Ho consegnato la merce ma hanno perquisito lo stesso | Mi conviene dare spontaneamente quello che cercano? | I carabinieri chiedono i vestiti di mio figlio | La finanza vuole un registro preciso | Posso rifiutarmi di consegnare e aspettare l'avvocato? | Hanno trovato altro mentre cercavano la refurtiva | Mia moglie ha dato tutto agli agenti
+
+@ ar_animali_sequestrati | animali | animale maltrattato e sequestrato: a chi va
++ Il giudice può affidarlo per sempre a un'associazione o a chi ne fa richiesta. {cpp:260bis al fine di garantire la loro effettiva protezione e il mantenimento in condizioni di salute adeguate}
+> Fai domanda alla procura o contatta l'associazione che lo custodisce. Chi è accusato di maltrattamento rischia di non riaverlo.
+? procedimento; dove si trova l'animale; veterinario
+~ Hanno sequestrato i cani di un allevamento lager, posso adottarne uno? | Il cavallo che avevo in cura è stato sequestrato | Mi hanno tolto il gatto per maltrattamento | Dove finiscono gli animali sequestrati? | L'associazione vuole tenere il mio cane dopo il sequestro | Chi paga il canile per un cane sotto sequestro? | Ho denunciato il vicino e i suoi cani sono in un rifugio | Posso riavere il mio cane se vengo assolto? | Cuccioli importati illegalmente e sequestrati | Vorrei l'affido definitivo del cane salvato
+
+@ ar_non_uscire_dall_italia | processo penale | divieto di uscire dall'Italia deciso dal giudice
++ Con questa misura non puoi lasciare l'Italia senza il permesso del giudice, e il passaporto non si può usare. {cpp:281 di non uscire dal territorio nazionale senza l'autorizzazione del giudice che procede}
+> Per un viaggio di lavoro, cure o famiglia si chiede un permesso con biglietti e indirizzo. Contro la misura c'è il riesame entro dieci giorni.
+? misura; motivo del viaggio; date
+~ Il giudice mi ha tolto il passaporto per un'indagine | Ho il divieto di espatrio e mia figlia si sposa a Parigi | Sono indagato, posso andare in vacanza all'estero? | Devo curarmi in Svizzera ma ho una misura penale | Mi hanno fermato in aeroporto per un divieto del giudice | Come si chiede il permesso di uscire dall'Italia? | Il mio lavoro è all'estero e non posso partire | Il divieto di espatrio quanto dura? | Ho violato il divieto di lasciare l'Italia | Posso andare in Europa con la carta d'identità se ho il divieto?
+
+@ ar_obbligo_di_restare_nel_comune | processo penale | obbligo o divieto di stare in un posto deciso dal giudice
++ Con il divieto non puoi andare in quel luogo; con l'obbligo non puoi uscire dal Comune senza permesso. {cpp:283 di non dimorare in un determinato luogo e di non accedervi senza l'autorizzazione del giudice che procede} {cpp:283 di non allontanarsi, senza l'autorizzazione del giudice che procede, dal territorio del comune di dimora abituale}
+> Se lavori altrove chiedi subito il permesso con il contratto di lavoro. Chi non rispetta la misura rischia il carcere.
+? ordinanza; lavoro; motivi familiari
+~ Non posso uscire dal mio Comune e lavoro in un altro | Il giudice mi ha vietato di tornare nel mio paese | Ho l'obbligo di dimora e mio padre è in ospedale fuori città | Posso fare la spesa nel paese vicino con l'obbligo di dimora? | Mi hanno trovato fuori dal Comune | Quanto dura il divieto di dimora? | La mia casa è nel posto dove non posso andare | Devo restare in casa la notte per ordine del giudice | Posso cambiare casa se ho l'obbligo di dimora? | Come chiedo un permesso per lavorare fuori Comune?
+
+@ ar_genitore_sospeso_dal_giudice_penale | figli | poteri di genitore tolti per un processo penale
++ Il giudice penale può sospendere per un periodo i poteri del genitore, tutti o in parte. {cpp:288 priva temporaneamente l'imputato, in tutto o in parte, dei poteri a essa inerenti}
+> L'altro genitore decide da solo. Se mancano tutti e due, interviene il tribunale per i minorenni con un tutore.
+? ordinanza; reato contestato; chi sta con i figli
+~ Il giudice penale mi ha tolto i poteri sui figli | Sono indagato e non posso vedere mia figlia | Il padre è a processo per abusi | Dopo l'assoluzione riavrò i miei diritti di papà? | La sospensione come genitore dura per sempre? | La madre è stata sospesa dal giudice penale | Chi firma per la scuola se il padre è sospeso? | Mi accusano di maltrattamenti in famiglia e mi hanno tolto i figli | Il giudice delle indagini può decidere sui bambini?
+
+@ ar_quanto_dura_custodia | processo penale | quanto si può stare in carcere prima della sentenza
++ Durante le indagini di regola tre mesi, sei mesi o un anno, secondo la gravità del reato. {cpp:303 La custodia cautelare perde efficacia quando} {cpp:303 tre mesi, quando si procede per un delitto}
++ Si conta dal giorno dell'arresto. {cpp:297 decorrono dal momento della cattura, dell'arresto o del fermo}
++ Scaduto il tempo, il giudice ordina la liberazione. {cpp:306 il giudice dispone con ordinanza l'immediata liberazione della persona}
+> I termini ripartono in ogni fase del processo, con un limite totale. Il giudice può mettere misure più leggere.
+? data dell'arresto; reato; stato del processo
+~ Mio fratello è in carcere da cinque mesi senza processo | Quanto possono tenerlo dentro prima della sentenza? | Lo hanno scarcerato per scadenza dei termini | È ai domiciliari da un anno e il processo non è iniziato | Se scadono i termini torna libero? | Mio figlio è detenuto in attesa di giudizio | Il conto parte dall'arresto o dall'ordinanza? | Dopo il primo grado resta in cella? | Sono passati sei mesi e il pubblico ministero chiede altro tempo | Scarcerato ma con l'obbligo di firma
+
+@ ar_non_interrogato_dopo_arresto | processo penale | in carcere senza essere stato interrogato dal giudice
++ Se il giudice non fa l'interrogatorio in tempo, la custodia perde subito effetto. {cpp:302 perde immediatamente efficacia se il giudice non procede all'interrogatorio entro il termine previsto dall'articolo 294}
+> Il termine è di cinque giorni dal carcere e dieci dalle altre misure. L'indagato può non rispondere: conta che il giudice lo abbia sentito.
+? data di inizio della misura; interrogatorio; difensore avvisato
+~ È in carcere da una settimana e il giudice non l'ha ancora sentito | Che cos'è l'interrogatorio di garanzia? | Mio marito è ai domiciliari e nessuno lo ha interrogato | Entro quanti giorni il giudice deve parlare con chi è arrestato? | Non ha risposto alle domande, può restare in carcere? | L'interrogatorio è stato fatto in ritardo | Conviene parlare all'interrogatorio di garanzia? | Lo hanno liberato perché non l'hanno sentito in tempo | Possono arrestarlo di nuovo dopo?
+
+@ ar_madre_con_figli_piccoli_arrestata | processo penale | mamma di bambini piccoli o persona anziana da arrestare
++ Per chi è incinta, ha figli fino a sei anni o ha più di settant'anni, il carcere prima della sentenza è solo un'eccezione. {cpp:275 salvo che sussistano esigenze cautelari di eccezionale rilevanza}
+> Presenta subito stato di famiglia, certificati e un indirizzo per i domiciliari. Per le madri ci sono anche istituti senza celle.
+? età dei figli; gravidanza; età; domicilio
+~ Hanno arrestato mia sorella che ha un bimbo di due anni | Sono incinta e ho una misura del giudice | Mio nonno di settantacinque anni è in carcere | La mamma può tenere il neonato con sé in prigione? | Il papà è vedovo con un figlio di quattro anni e lo hanno arrestato | Mia moglie è in un istituto per madri detenute | Ho un figlio di cinque anni e rischio l'arresto | È malata e anziana, perché non le danno i domiciliari? | Il giudice ha detto che c'è un pericolo eccezionale
+
+@ ar_malato_di_mente_arrestato | processo penale | persona con disturbi mentali arrestata
++ Invece del carcere il giudice può disporre il ricovero in una struttura adatta. {cpp:286 può disporre il ricovero provvisorio in idonea struttura}
++ Il ricovero finisce quando la malattia finisce. {cpp:286 Il ricovero non può essere mantenuto quando risulta che l'imputato non è più infermo di mente}
+> Dai al difensore cartelle cliniche e il nome dello psichiatra. I posti nelle strutture sono pochi: insistete per iscritto.
+? diagnosi; medico curante; dove si trova
+~ Mio figlio è bipolare e lo hanno messo in cella | Mia sorella schizofrenica è stata arrestata | Può essere curato in ospedale invece che in carcere? | È in carcere e non prende le medicine | Lo psichiatra dice che non deve stare in prigione | Che cos'è una REMS? | Non ci sono posti e lui resta detenuto | Ha fatto del male durante una crisi | Come lo facciamo uscire dal carcere se è malato di mente? | Il giudice ha ordinato il ricovero in psichiatria
+
+@ ar_cassazione_contro_arresto | processo penale | ricorso in Cassazione contro il carcere o i domiciliari
++ Dopo il riesame si può andare in Cassazione entro dieci giorni. {cpp:311 possono proporre ricorso per cassazione entro dieci giorni dalla comunicazione o dalla notificazione dell'avviso di deposito del provvedimento}
+> La Cassazione controlla solo gli errori di diritto e di motivazione. Intanto la misura continua; puoi sempre chiedere al giudice di toglierla o cambiarla.
+? decisione del riesame; data; misura
+~ Il riesame ha confermato il carcere, e adesso? | Il tribunale della libertà ha detto no | Si può andare in Cassazione per i domiciliari? | Quanti giorni ci sono dopo il riesame? | Il pubblico ministero ha fatto ricorso contro la scarcerazione | Mentre aspetto la Cassazione resto in cella? | La Cassazione ha annullato l'ordinanza del riesame | Ricorso contro l'ordinanza di custodia cautelare | Vale la pena andare in Cassazione per la misura?

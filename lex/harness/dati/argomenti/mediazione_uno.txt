@@ -1,0 +1,249 @@
+# Mediazione (d.lgs. 28/2010), avvocati (l. 247/2012), stranieri (d.P.R. 394/1999), polizia, assicurazioni, pubblico impiego, viaggi
+
+@ ar_mediazione_accordo_violato | mediazione | accordo firmato in mediazione e non rispettato
++ Se l'hanno firmato le parti con i loro avvocati vale come una sentenza e si può pignorare. {dlgs28:12 l'accordo che sia stato sottoscritto dalle parti e dagli stessi avvocati} {dlgs28:12 costituisce titolo esecutivo per l'espropriazione forzata}
++ Se mancava un avvocato serve prima il sì del presidente del tribunale. {dlgs28:12 con decreto del presidente del tribunale del luogo dove ha sede l'organismo di mediazione}
++ L'accordo può prevedere una somma per ogni giorno di ritardo. {dlgs28:11 il pagamento di una somma di denaro per ogni violazione o inosservanza degli obblighi stabiliti ovvero per il ritardo nel loro adempimento}
+> L'accordo va copiato tutto nel precetto. Con lo stesso verbale puoi mettere anche ipoteca.
+? verbale; firme; cosa non è stato rispettato
+~ Abbiamo fatto la mediazione ma lui non paga | Il vicino ha firmato in mediazione e poi non ha tolto il muro | Con il verbale di mediazione posso pignorare? | L'accordo di mediazione senza avvocati vale? | Mia sorella non rispetta l'accordo fatto dal mediatore | Abbiamo firmato davanti al mediatore e ora ci ripensa | Doveva lasciare la casa entro marzo secondo il verbale di mediazione | Posso mettere ipoteca con l'accordo di mediazione? | La ditta non paga le rate concordate in mediazione
+
+@ ar_mediazione_proposta_rifiutata | mediazione | rifiutare la proposta del mediatore
++ Hai sette giorni per rispondere: il silenzio vale come rifiuto. {dlgs28:11 entro sette giorni dalla comunicazione} {dlgs28:11 In mancanza di risposta nel termine, la proposta si ha per rifiutata}
++ Se poi il giudice decide proprio come diceva la proposta, chi ha rifiutato perde le spese anche se vince. {dlgs28:13 il giudice esclude la ripetizione delle spese sostenute dalla parte vincitrice che ha rifiutato la proposta}
+> Prima di dire no fai il conto con il tuo avvocato: quanto puoi prendere in causa, in quanto tempo e con quali spese.
+? proposta; data; valore della lite
+~ Il mediatore propone diecimila euro, conviene accettare? | Ho detto no alla proposta del mediatore, rischio qualcosa? | Quanto tempo ho per rispondere alla proposta di mediazione? | Non ho risposto al mediatore | Se rifiuto e poi vinco pago le spese? | La controparte ha rifiutato la proposta del mediatore | Il mediatore può fare una proposta da solo? | La proposta del mediatore mi sembra ingiusta | Il giudice ha dato la stessa cifra del mediatore | Devo accettare per forza quello che dice il mediatore?
+
+@ ar_mediazione_online | mediazione | fare la mediazione in videochiamata
++ Puoi sempre chiedere di collegarti a distanza. {dlgs28:8ter Ciascuna parte può sempre chiedere al responsabile dell'organismo di mediazione di partecipare agli incontri con collegamento audiovisivo da remoto}
++ Se siete tutti d'accordo si può fare tutta online, con firma digitale. {dlgs28:8bis Quando la mediazione, con il consenso delle parti, si svolge in modalità telematica}
+> Chiedi il collegamento per tempo e scrivilo per email. Trova un posto dove nessuno ascolta: è vietato registrare o far sentire ad altri.
+? organismo; data dell'incontro; firma digitale
+~ Vivo a Londra, posso fare la mediazione a distanza? | La mediazione si può fare in videochiamata? | Non posso viaggiare fino all'organismo di mediazione | Come firmo il verbale se sono collegato da casa? | L'altra parte non vuole la mediazione online | Mediazione su Zoom, è valida? | Sono malato e l'incontro è fra tre giorni a Torino | Serve la firma digitale per la mediazione? | L'organismo mi obbliga ad andare di persona | Il collegamento è caduto durante la mediazione
+
+@ ar_mediazione_delega | mediazione | mandare un altro alla mediazione
++ Di regola ci vai tu. {dlgs28:8 Le parti partecipano personalmente alla procedura di mediazione}
++ Con un motivo serio puoi mandare qualcuno che conosce i fatti e può decidere. {dlgs28:8 possono delegare un rappresentante a conoscenza dei fatti e munito dei poteri necessari per la composizione della controversia}
++ Basta una delega firmata con gli estremi del documento. {dlgs28:8 conferita con atto sottoscritto con firma non autenticata}
+> Se l'accordo riguarda una casa o un terreno la delega va firmata davanti al notaio. Chi manca senza motivo può pagare il doppio del contributo della causa.
+? motivo; delegato; oggetto della lite
+~ Posso mandare mio figlio al posto mio in mediazione? | L'avvocato può andare da solo alla mediazione? | Sono in ospedale il giorno della mediazione | La delega per la mediazione deve farla il notaio? | La società chi manda alla mediazione? | Non voglio vedere il mio ex socio in mediazione | L'altro ha mandato solo l'avvocato, è valido? | Mia madre ha novant'anni e deve andare in mediazione | Che cosa scrivo nella delega per il mediatore?
+
+@ ar_mediazione_segreto | mediazione | usare in causa quello che è stato detto in mediazione
++ Quello che si dice in mediazione non si può usare in causa. {dlgs28:10 non possono essere utilizzate nel giudizio avente il medesimo oggetto}
++ Non si possono chiamare testimoni e il mediatore non può essere sentito. {dlgs28:10 non è ammessa prova testimoniale} {dlgs28:10 Il mediatore non può essere tenuto a deporre}
++ Se parli da solo con il mediatore, lui non può dirlo all'altro senza il tuo sì. {dlgs28:9 il mediatore è altresì tenuto alla riservatezza nei confronti delle altre parti}
+> Puoi quindi fare un'offerta senza paura che valga come ammissione. I documenti che esistevano già prima si possono usare lo stesso.
+? che cosa è stato detto; chi lo vuole usare
+~ In mediazione ho detto che avrei pagato, lo possono usare in causa? | Ho registrato l'incontro di mediazione | Il mediatore può testimoniare? | L'avvocato avversario ha scritto in causa quello che ho detto in mediazione | Ho ammesso il debito davanti al mediatore | Il mediatore ha raccontato all'altro quello che gli ho detto da solo | Posso far testimoniare chi era presente alla mediazione? | L'offerta fatta in mediazione vale come confessione? | Documenti mostrati in mediazione e usati dopo | È segreto quello che succede in mediazione?
+
+@ ar_mediazione_condominio | condominio | amministratore e mediazione in condominio
++ L'amministratore può iniziare la mediazione e andarci senza chiedere prima all'assemblea. {dlgs28:5ter è legittimato ad attivare un procedimento di mediazione, ad aderirvi e a parteciparvi}
++ L'accordo però vale solo se l'assemblea lo approva. {dlgs28:5ter sono sottoposti all'approvazione dell'assemblea condominiale} {dlgs28:5ter In caso di mancata approvazione entro tale termine la conciliazione si intende non conclusa}
+> Nell'accordo scrivete un termine che lasci il tempo di convocare l'assemblea.
+? lite; delibera; termine scritto nell'accordo
+~ L'amministratore è andato in mediazione senza dirci niente | L'assemblea deve approvare l'accordo della mediazione? | Voglio fare causa al condominio, serve la mediazione? | L'assemblea ha bocciato l'accordo del mediatore | Con quale maggioranza si approva l'accordo di mediazione? | Il condominio non si presenta alla mediazione | Contestare una delibera passando dalla mediazione | L'amministratore ha firmato un accordo senza assemblea | Mediazione per infiltrazioni dal tetto condominiale | Chi paga la mediazione del condominio?
+
+@ ar_mediazione_ordinata_giudice | mediazione | giudice che manda le parti in mediazione durante la causa
++ Il giudice può farlo anche in appello. {dlgs28:5quater Il giudice, anche in sede di giudizio di appello}
++ Se non la fate, la causa si chiude senza decisione. {dlgs28:5quater quando la mediazione non risulta esperita, il giudice dichiara l'improcedibilità della domanda giudiziale}
+> Deve muoversi soprattutto chi ha fatto la domanda. Deposita la richiesta all'organismo subito dopo l'ordinanza e porta il verbale all'udienza.
+? ordinanza; prossima udienza; organismo
+~ Il giudice ci ha rimandati in mediazione a metà causa | In appello ci hanno ordinato la mediazione | Chi deve iniziare la mediazione ordinata dal giudice? | Non abbiamo fatto la mediazione che voleva il giudice | La causa può chiudersi se nessuno va in mediazione? | Avevamo già fatto la mediazione e il giudice la vuole di nuovo | Il giudice ha rinviato l'udienza per la mediazione | Entro quando si fa la mediazione decisa dal giudice? | L'altra parte non fa partire la mediazione ordinata | Il giudice ha dichiarato improcedibile la mia causa
+
+@ ar_mediazione_clausola_contratto | mediazione | contratto o statuto che obbliga a fare prima la mediazione
++ Se il contratto lo dice, prima della causa si passa dal mediatore. {dlgs28:5sexies l'esperimento della mediazione è condizione di procedibilità della domanda giudiziale}
++ L'altro però deve farlo notare entro la prima udienza. {dlgs28:5sexies su eccezione di parte entro la prima udienza}
++ Si va dall'organismo scritto nella clausola, se è registrato. {dlgs28:5sexies è presentata all'organismo indicato dalla clausola se iscritto nel registro}
+> Leggi le ultime pagine del contratto o dello statuto prima di fare causa: perdi mesi se la salti.
+? contratto; clausola; stato della causa
+~ Il contratto dice che prima dobbiamo andare dal mediatore | Lo statuto della società prevede la mediazione | Ho fatto causa e l'altro dice che mancava la mediazione del contratto | L'organismo indicato nel contratto non esiste più | Posso saltare la mediazione scritta nel contratto? | Nel contratto di franchising c'è la clausola di mediazione | L'arbitro si è fermato per la mediazione | Come si scrive una clausola di mediazione? | Il contratto dell'agenzia di viaggi prevede la mediazione
+
+@ ar_mediazione_gratis | mediazione | mediazione con l'avvocato pagato dallo Stato
++ Chi ha un reddito basso può avere l'avvocato gratis nelle mediazioni obbligatorie, se si arriva all'accordo. {dlgs28:15bis per l'assistenza dell'avvocato nel procedimento di mediazione nei casi di cui all'articolo 5, comma 1, se è raggiunto l'accordo di conciliazione}
++ La domanda va al consiglio dell'ordine degli avvocati. {dlgs28:15quinquies al consiglio dell'ordine degli avvocati del luogo dove ha sede l'organismo di mediazione competente}
++ Chi è ammesso non paga l'organismo. {dlgs28:15septies non sono dovute dalla parte ammessa in via anticipata al patrocinio}
++ Contro il no hai venti giorni. {dlgs28:15sexies entro venti giorni dalla comunicazione}
+> Fai la domanda prima di iniziare. Se l'accordo non arriva e inizi la causa, chiedi il gratuito patrocinio anche per quella.
+? reddito della famiglia; materia della lite; documenti
+~ Non ho soldi per la mediazione | Esiste la mediazione gratis per chi ha un reddito basso? | Il gratuito patrocinio vale anche in mediazione? | Hanno respinto la mia domanda di avvocato gratis per la mediazione | Sono disoccupato e devo fare la mediazione per l'eredità | Chi paga il mio avvocato se la mediazione va bene? | Straniero con permesso e mediazione gratuita | Dove si chiede il patrocinio per la mediazione? | Pago l'organismo anche se ho il gratuito patrocinio? | La mediazione è fallita, l'avvocato gratis chi lo paga?
+
+@ ar_mediatore_di_parte | mediazione | mediatore che non sembra imparziale
++ Il mediatore deve dichiarare per iscritto che è imparziale. {dlgs28:14 una dichiarazione di indipendenza e di imparzialità}
++ Deve dire subito se c'è qualcosa che lo lega a una parte. {dlgs28:14 comunicare immediatamente al responsabile dell'organismo e alle parti tutte le circostanze}
++ Non può farsi pagare da voi direttamente. {dlgs28:14 è fatto loro divieto di percepire compensi direttamente dalle parti}
+> Scrivi all'organismo e chiedi di cambiare il mediatore. Non firmare niente finché non rispondono.
+? mediatore; legame; organismo
+~ Il mediatore è amico dell'avvocato dell'altro | Il mediatore mi ha chiesto soldi in mano | Posso cambiare mediatore? | Il mediatore spinge per far vincere l'altro | Il mediatore lavora nello studio della controparte | A chi mi lamento del mediatore? | Il mediatore non mi ha fatto parlare | Mediatore che è cugino del mio vicino | Il mediatore mi ha minacciato di farmi pagare le spese | Chi controlla i mediatori?
+
+@ ar_mediazione_ferma_termini | mediazione | mediazione che ferma la scadenza per fare causa
++ Quando l'altro riceve la domanda di mediazione la prescrizione si interrompe. {dlgs28:8 la domanda di mediazione produce sulla prescrizione gli effetti della domanda giudiziale}
++ Ferma anche la decadenza, ma una volta sola. {dlgs28:8 impedisce la decadenza per una sola volta}
++ Se non trovate l'accordo, il termine riparte dal deposito del verbale. {dlgs28:11 decorrente dal deposito del verbale conclusivo della mediazione}
+> Conta il giorno in cui l'altro la riceve, non quello in cui la depositi: se la scadenza è vicina mandagliela tu subito via PEC o raccomandata.
+? scadenza; data della domanda; data di ricezione
+~ La mediazione blocca la prescrizione? | Ho trenta giorni per impugnare la delibera e voglio fare la mediazione | Da quando riparte il termine dopo la mediazione? | L'organismo ha avvisato l'altro quando il termine era scaduto | Posso fare due mediazioni per guadagnare tempo? | La mediazione è finita ieri, quanto tempo ho per la causa? | Mancano tre giorni alla scadenza, mi basta la domanda di mediazione? | Il giudice dice che ho impugnato tardi nonostante la mediazione | Mando io la domanda di mediazione all'altra parte? | Fermare la decadenza con il mediatore
+
+@ ar_avvocato_punito | avvocati | segnalare un avvocato e che cosa rischia
++ Decide il consiglio di disciplina del distretto. {l247:50 Il potere disciplinare appartiene ai consigli distrettuali di disciplina forense}
++ Le punizioni vanno dall'avvertimento alla cancellazione dall'albo. {l247:52 avvertimento, censura, sospensione dall'esercizio della professione da due mesi a cinque anni, radiazione}
++ Dopo sei anni dal fatto non si può più. {l247:56 L'azione disciplinare si prescrive nel termine di sei anni dal fatto}
+> La segnalazione si manda all'Ordine dove è iscritto. Non serve a riavere soldi: per i danni occorre una causa a parte.
+? avvocato; fatti; documenti
+~ Voglio fare un esposto contro il mio avvocato | A chi segnalo un avvocato scorretto? | Che cosa rischia un avvocato che ha tenuto i miei soldi? | L'avvocato può essere radiato? | L'Ordine non risponde alla mia segnalazione | Il mio ex avvocato ora difende mia moglie | Dopo quanti anni non posso più denunciare un avvocato all'Ordine? | L'avvocato avversario mi ha insultato in tribunale | Con l'esposto all'Ordine riavrò i soldi? | L'avvocato mi ha mentito sulla causa
+
+@ ar_avvocato_ricorso_sanzione | avvocati | avvocato che contesta una sanzione disciplinare
++ Il ricorso va al Consiglio nazionale forense entro trenta giorni. {l247:61 entro trenta giorni dal deposito della sentenza, avanti ad apposita sezione disciplinare del CNF}
++ Il processo disciplinare va avanti da solo rispetto a quello penale. {l247:54 con procedura e con valutazioni autonome rispetto al processo penale avente per oggetto i medesimi fatti}
++ Può essere sospeso per aspettare il penale, al massimo due anni. {l247:54 non può superare complessivamente i due anni}
+> Controlla la data del deposito e della notifica della decisione. Nei casi più gravi può esserci anche una sospensione immediata.
+? decisione; data; eventuale processo penale
+~ Sono avvocato e mi hanno sospeso per tre mesi | Come impugno la censura del consiglio di disciplina? | Ho un procedimento disciplinare e uno penale insieme | Assolto nel penale ma sanzionato dall'Ordine | Entro quando ricorro al CNF? | Il consiglio di disciplina mi ha radiato | Mi contestano un fatto di sette anni fa | Sospensione cautelare di un avvocato arrestato | L'Ordine mi ha dato un avvertimento | Durante il ricorso al CNF posso esercitare?
+
+@ ar_avvocato_pubblicita | avvocati | pubblicità di un avvocato
++ È permessa, ma deve essere vera e corretta. {l247:10 debbono essere trasparenti, veritiere, corrette}
++ Non può fare confronti con altri né ingannare. {l247:10 non devono essere comparative con altri professionisti, equivoche, ingannevoli, denigratorie o suggestive}
++ Chi sbaglia rischia una sanzione dell'Ordine. {l247:10 costituisce illecito disciplinare}
+> Attento a chi promette la vittoria sicura o risarcimenti certi: nessun avvocato può garantire il risultato.
+? annuncio; sito; promessa
+~ Un avvocato in televisione promette risarcimenti sicuri | Lo studio legale può fare pubblicità su Facebook? | Un avvocato scrive che è il migliore della città | Mi hanno contattato dopo l'incidente per offrirmi un avvocato | Sul sito c'è scritto consulenza gratis ma poi mi hanno chiesto soldi | Un avvocato può mettere volantini in ospedale? | L'avvocato dice di essere specialista ma non lo è | Posso scrivere i nomi dei clienti sul sito del mio studio legale? | Annuncio di uno studio che garantisce la vittoria | Un collega avvocato mi scredita nella sua pubblicità
+
+@ ar_avvocato_polizza | avvocati | assicurazione obbligatoria dell'avvocato
++ Ogni avvocato deve avere un'assicurazione per i suoi errori. {l247:12 polizza assicurativa a copertura della responsabilità civile derivante dall'esercizio della professione}
++ Deve dirti compagnia e numero della polizza. {l247:12 L'avvocato rende noti al cliente gli estremi della propria polizza assicurativa}
++ Copre anche soldi e documenti che gli hai affidato. {l247:12 compresa quella per la custodia di documenti, somme di denaro, titoli e valori ricevuti in deposito dai clienti}
+> Se ha sbagliato, chiedi gli estremi per iscritto e manda subito una richiesta di danni: sarà lui ad avvisare la compagnia.
+? errore; danno; polizza
+~ L'avvocato ha sbagliato, è assicurato? | Come so se il mio avvocato ha una polizza? | L'avvocato non mi vuole dire la sua assicurazione | L'avvocato ha perso i miei documenti originali | L'assicurazione dell'avvocato non mi paga | Sono un giovane avvocato, la polizza è obbligatoria? | Che cosa copre l'assicurazione dello studio legale? | L'avvocato senza polizza può lavorare?
+
+@ ar_avvocato_altro_lavoro | avvocati | avvocato che fa anche un altro lavoro
++ Non può essere dipendente né fare un'altra attività in modo stabile. {l247:18 con qualsiasi attività di lavoro subordinato anche se con orario di lavoro limitato} {l247:18 con qualsiasi altra attività di lavoro autonomo svolta continuativamente o professionalmente}
++ Non può fare il commerciante né guidare una società commerciale. {l247:18 con l'esercizio di qualsiasi attività di impresa commerciale}
++ Può insegnare materie giuridiche. {l247:19 è compatibile con l'insegnamento o la ricerca in materie giuridiche}
+> Se succede l'Ordine può cancellarlo dall'albo. Può anche essere commercialista, consulente del lavoro o giornalista pubblicista.
+? altra attività; ore; iscrizione all'albo
+~ Sono avvocato, posso avere un lavoro part-time? | Un avvocato può insegnare a scuola? | Il mio avvocato gestisce anche un ristorante | Posso fare l'avvocato e l'amministratore di una srl? | Avvocato dipendente comunale | Ho vinto un concorso e sono iscritto all'albo degli avvocati | Un avvocato può essere anche commercialista? | Posso avere un negozio online ed essere avvocato? | Sono avvocato e socio di una snc | Mi hanno cancellato dall'albo perché lavoro in banca
+
+@ ar_sportello_cittadino_avvocati | avvocati | informazioni gratis dall'Ordine degli avvocati
++ Ogni Ordine ha uno sportello per spiegare come funzionano avvocati e tribunali. {l247:30 volto a fornire informazioni e orientamento ai cittadini}
++ È gratis. {l247:30 L'accesso allo sportello è gratuito}
+> Non danno pareri sul tuo caso, ma spiegano costi, gratuito patrocinio, mediazione e come scegliere un avvocato.
+? città; che cosa ti serve
+~ Dove trovo informazioni legali gratis? | L'Ordine degli avvocati aiuta i cittadini? | Non so da quale avvocato andare | Esiste uno sportello legale gratuito? | Come scelgo un avvocato bravo in diritto di famiglia? | Vorrei un orientamento prima di pagare un avvocato | Come faccio a sapere se uno è davvero avvocato? | Chi mi spiega come chiedere il gratuito patrocinio? | Consulenza gratuita in tribunale | A chi chiedo aiuto se non conosco avvocati?
+
+@ ar_avvocato_manda_sostituto | avvocati | in udienza va un altro avvocato
++ Il tuo avvocato può farsi sostituire anche con un incarico a voce. {l247:14 Gli avvocati possono farsi sostituire da altro avvocato, con incarico anche verbale}
++ Può mandare anche un praticante abilitato, con delega scritta. {l247:14 o da un praticante abilitato, con delega scritta}
++ Resta responsabile lui. {l247:14 Con l'accettazione dell'incarico l'avvocato ne assume la responsabilità personale illimitata}
+> Per le udienze importanti chiedi prima chi verrà. Il sostituto non si paga a parte se non era scritto nel preventivo.
+? udienza; sostituto; accordi
+~ In udienza c'era un avvocato che non conosco | Il mio avvocato manda sempre un collega | L'avvocato può mandare un praticante? | Il sostituto non sapeva niente della mia causa | Devo pagare anche il sostituto d'udienza? | Voglio che venga il mio avvocato, non un altro | Il sostituto ha sbagliato, chi risponde? | Avvocato assente e nessuno in aula per me | Ho scelto uno studio e mi segue un ragazzo appena laureato | L'avvocato ha passato la mia pratica a un altro studio
+
+@ ar_rientrare_permesso_scaduto | stranieri | uscire dall'Italia e rientrare con il permesso scaduto
++ Con passaporto e permesso valido si rientra senza visto. {dpr394_1999:8 il reingresso è consentito previa esibizione al controllo di frontiera del passaporto o documento equivalente e del permesso di soggiorno}
++ Se è scaduto da non più di sessanta giorni e hai chiesto il rinnovo serve un visto di reingresso. {dpr394_1999:8 è scaduto da non più di sessanta giorni} {dpr394_1999:8 è tenuto a munirsi di visto di reingresso}
++ Per gravi motivi di salute il tempo arriva a sei mesi. {dpr394_1999:8 si estende fino a sei mesi in caso di sussistenza di comprovati gravi motivi di salute}
+> Prima di partire porta con te ricevuta del rinnovo, vecchio permesso e passaporto e chiedi al consolato se passi da altri Paesi.
+? scadenza del permesso; ricevuta; Paese
+~ Sono in Marocco e il permesso è scaduto | Posso andare al mio Paese con la ricevuta del rinnovo? | L'aereo non mi fa salire perché il permesso è scaduto | Mia moglie è rimasta bloccata in Senegal con il permesso scaduto | Quanto tempo posso stare fuori dall'Italia con il permesso? | Mi sono ammalato in Albania e nel frattempo il permesso è scaduto | Visto di reingresso, come si chiede? | Con la ricevuta posso passare dalla Francia?
+
+@ ar_permesso_cambiare_tipo | stranieri | cambiare il tipo di permesso di soggiorno
++ Con il permesso per lavoro dipendente puoi anche metterti in proprio, e al contrario. {dpr394_1999:14 consente l'esercizio di lavoro autonomo} {dpr394_1999:14 consente l'esercizio di lavoro subordinato}
++ Con il permesso di famiglia puoi lavorare. {dpr394_1999:14 il permesso di soggiorno per ricongiungimento familiare o per ingresso al seguito del lavoratore}
+> La conversione si chiede prima che il permesso scada. Per studio e stagionale ci sono regole a parte.
+? tipo di permesso; scadenza; lavoro
+~ Ho il permesso per lavoro e voglio aprire partita IVA | Con il permesso di famiglia posso lavorare? | Convertire il permesso in lavoro autonomo | Sono in pensione e ho il permesso per lavoro | Ho divorziato e ho il permesso per famiglia | Posso fare il socio di una cooperativa con il permesso di soggiorno? | Da permesso autonomo a dipendente | Compio diciotto anni e ho il permesso da minorenne | Che permesso chiedo se smetto di lavorare e ho una rendita?
+
+@ ar_rientro_dopo_espulsione | stranieri | tornare in Italia dopo un'espulsione
++ Il divieto conta dal giorno in cui sei uscito. {dpr394_1999:19 opera a decorrere dalla data di esecuzione dell'espulsione, attestata dal timbro d'uscita}
++ Finito il tempo, porti all'ambasciata italiana le prove di essere stato fuori. {dpr394_1999:19 idonea documentazione comprovante l'assenza}
++ Prima della fine serve un'autorizzazione speciale del Ministero. {dlgs286:13 senza una speciale autorizzazione del Ministro dell'interno}
+> Chi rientra prima senza autorizzazione commette un reato. Conserva timbri, biglietti e documenti che provano dove eri.
+? data di uscita; decreto; motivo del ritorno
+~ Mi hanno espulso tre anni fa, posso tornare in Italia? | Quanto dura il divieto di rientro? | Sono uscito da solo e non ho il timbro | Come chiedo di rientrare prima della fine del divieto? | Sono rientrato nonostante l'espulsione | L'espulsione vale anche per la Spagna? | L'ambasciata dice che risulto ancora espulso | Cancellare una vecchia espulsione
+
+@ ar_incinta_senza_permesso | stranieri | donna incinta o neomamma senza permesso di soggiorno
++ Non può essere espulsa durante la gravidanza e nei sei mesi dopo il parto. {dlgs286:19 delle donne in stato di gravidanza o nei sei mesi successivi alla nascita del figlio}
++ Ha diritto a un permesso per cure mediche. {dpr394_1999:28 per cure mediche, per il tempo attestato mediante idonea certificazione sanitaria}
+> Chiedi il certificato all'ospedale o al consultorio: nessuno può segnalarti. Il permesso di solito spetta anche al marito che vive con te.
+? settimane di gravidanza; documenti; padre del bambino
+~ Sono incinta e non ho il permesso di soggiorno | Partorisco fra un mese e sono irregolare | Mio marito può restare se sono incinta senza documenti? | Ho paura che in ospedale chiamino la polizia | Dopo il parto mi possono espellere? | Permesso per gravidanza, quanto dura? | Il bambino è nato la settimana scorsa e siamo senza documenti | Dove porto il certificato di gravidanza per il permesso? | Con il permesso per gravidanza posso lavorare? | Mia cugina incinta ha ricevuto l'espulsione
+
+@ ar_registrare_al_cinema | polizia | registrare un film o uno spettacolo con il telefono
++ È vietato usare apparecchi per registrare film o spettacoli in sala. {tulps:85bis È vietato introdurre, installare o comunque utilizzare abusivamente nei luoghi di pubblico spettacolo, dispositivi od apparati che consentono la registrazione}
++ Il locale deve avvisare con un cartello. {tulps:85bis deve dare avviso del divieto di cui al primo comma mediante affissione}
+> Una foto ricordo prima dell'inizio di solito non è un problema. Mettere in rete il film è un fatto molto più grave.
+? che cosa hai registrato; dove; pubblicato o no
+~ Mi hanno mandato fuori dal cinema perché filmavo | Posso fare un video a teatro? | Ho registrato un pezzo di film con il telefono | Il cinema mi ha preso il telefono | Ho messo online un video di uno spettacolo | Si può filmare la recita dei bambini a teatro? | Al concerto si può registrare con il cellulare? | Mi vogliono denunciare per un video girato in sala | La maschera del cinema può controllarmi la borsa? | Ho filmato l'opera lirica dal palco
+
+@ ar_licenza_polizia_scaduta | polizia | licenze e autorizzazioni di polizia che scadono
++ Se non è scritto altro valgono tre anni. {tulps:13 le autorizzazioni di polizia hanno la durata di}
+> Chiedi il rinnovo prima della scadenza e tieni la ricevuta. Per il porto d'armi e altre licenze la durata è diversa: guarda che cosa c'è scritto sopra.
+? licenza; data di rilascio
+~ La licenza della questura è scaduta | Quanto dura un'autorizzazione di polizia? | Devo rinnovare la licenza di investigatore | Licenza per vendere oro usato, ogni quanto si rinnova? | Ho lavorato con la licenza scaduta da un mese | La prefettura non mi rinnova l'autorizzazione | Licenza per agenzia d'affari scaduta | Come si contano i tre anni della licenza? | Ho chiesto il rinnovo in ritardo | Guardia giurata con decreto scaduto
+
+@ ar_reddito_perso_incidente | incidenti | stipendio o guadagno perso dopo un incidente
++ Per chi lavora si guarda il reddito più alto degli ultimi tre anni. {dlgs209:137 che risulta il più elevato tra quelli degli ultimi tre anni}
++ Per chi è autonomo valgono le dichiarazioni dei redditi. {dlgs209:137 tra quelli dichiarati dal danneggiato ai fini dell'imposta sul reddito delle persone fisiche negli ultimi tre anni}
++ Chi non lavora ha comunque una misura minima. {dlgs209:137 non può essere inferiore a tre volte l'ammontare annuo della pensione sociale}
+> Conserva buste paga, dichiarazioni e lettere di clienti persi. Puoi provare di guadagnare di più, ma attento a quello che non avevi dichiarato.
+? lavoro; redditi di tre anni; giorni di assenza; percentuale di invalidità
+~ Per l'incidente non ho lavorato quattro mesi | Sono artigiano e ho perso clienti dopo l'incidente | L'assicurazione non mi riconosce lo stipendio perso | Dopo l'incidente non posso più fare il muratore | Sono studente e ho un'invalidità permanente | Casalinga ferita in un incidente, che cosa le spetta? | Lavoravo in nero quando mi hanno investito | Come si calcola il guadagno perso di una partita IVA? | Mio figlio disoccupato è rimasto invalido
+
+@ ar_auto_rubata_polizza | assicurazioni | auto rubata o bruciata e assicurazione che non paga
++ La compagnia deve pagare senza aspettare il certificato di chiusa inchiesta. {dlgs209:150bis indipendentemente dalla richiesta del rilascio del certificato di chiusa inchiesta}
++ Lo può chiedere solo se c'è un processo per frode all'assicurazione. {dlgs209:150bis Nei procedimenti giudiziari nei quali si procede per il reato di cui all'articolo 642 del codice penale}
+> Serve la garanzia furto e incendio nella polizza. Porta denuncia, chiavi, libretto o dichiarazione di perdita del possesso. Se tardano, reclamo e poi IVASS.
+? polizza; denuncia; data; chiavi
+~ L'auto è bruciata di notte, chi paga? | La compagnia vuole la chiusa inchiesta | Mi hanno rubato l'auto e ho una sola chiave | L'auto rubata è stata ritrovata dopo il rimborso | Quanto mi danno per l'auto rubata? | Rubata l'auto in leasing | L'assicurazione dice che ho denunciato il furto in ritardo | Mi hanno rubato solo le ruote | Devo continuare a pagare le rate dell'auto rubata?
+
+@ ar_reclamo_ivass | assicurazioni | reclamo contro una compagnia o un agente
++ Puoi fare reclamo all'IVASS, che controlla le assicurazioni. {dlgs209:7 hanno facoltà di proporre reclamo all'IVASS}
++ Vale anche contro agenti e intermediari. {dlgs209:7 nei confronti delle imprese di assicurazione e di riassicurazione e degli intermediari}
+> Prima scrivi alla compagnia e aspetta la risposta. L'IVASS può punirla ma non ti fa avere i soldi: per quelli servono negoziazione, arbitro assicurativo o causa.
+? compagnia; numero del sinistro; risposta ricevuta
+~ L'assicurazione non risponde da mesi, a chi reclamo? | Come faccio un reclamo all'IVASS? | L'agente mi ha venduto una polizza che non volevo | La compagnia ha rifiutato il danno senza spiegare | L'IVASS mi fa avere i soldi? | Il call center dell'assicurazione mi rimanda da un ufficio all'altro | Polizza falsa comprata su internet, chi avviso? | Quanto tempo ha la compagnia per rispondere al reclamo? | L'assicuratore mi ha dato informazioni sbagliate | Reclamo contro il perito dell'assicurazione
+
+@ ar_contratto_statali_scaduto | pubblico impiego | contratto dei dipendenti pubblici scaduto e non rinnovato
++ Da aprile dell'anno dopo la scadenza spetta un anticipo sugli aumenti. {dlgs165:47bis a decorrere dal mese di aprile dell'anno successivo alla scadenza del contratto collettivo nazionale di lavoro} {dlgs165:47bis una copertura economica che costituisce un'anticipazione dei benefici complessivi}
++ A parità di lavoro lo stipendio deve essere uguale. {dlgs165:45 parità di trattamento contrattuale}
+> Gli arretrati arrivano quando si firma il nuovo contratto. Controlla sul cedolino la voce della vacanza contrattuale.
+? ente; comparto; cedolino
+~ Il nostro contratto statale è scaduto da due anni | Che cos'è la vacanza contrattuale? | Lavoro in ospedale e non ci rinnovano il contratto | Quando arrivano gli arretrati del contratto scuola? | Sul cedolino c'è l'anticipo del rinnovo | Sono andato in pensione prima del rinnovo, ho diritto agli arretrati? | Nel mio Comune un collega prende di più a parità di livello | Dipendente ministeriale senza aumento da anni | L'ente non paga gli aumenti già firmati | Durante la vacanza contrattuale che stipendio mi spetta?
+
+@ ar_ufficio_pubblico_ai_privati | pubblico impiego | servizio pubblico passato a una società o a un privato
++ Chi ci lavora passa con il servizio e mantiene i suoi diritti. {dlgs165:31 al personale che passa alle dipendenze} {dlgs165:31 2112 del codice civile e si osservano le procedure di informazione}
++ Il rapporto continua con il nuovo datore. {cc:2112 il rapporto di lavoro continua con il cessionario ed il lavoratore conserva tutti i diritti che ne derivano}
+> Chiedi per iscritto livello, anzianità, ferie e fondo pensione. Se torna in mano al Comune non sempre si rientra: serve una legge o un concorso.
+? servizio; ente; data del passaggio
+~ Il Comune ha dato la mensa a una cooperativa e io ci lavoravo | L'ospedale privatizza il laboratorio dove lavoro | Passo da dipendente comunale a una società partecipata | Perdo l'anzianità se il servizio passa ai privati? | Posso rifiutare di passare alla nuova società? | L'asilo comunale è stato affidato a un privato | La municipalizzata è stata venduta | Dopo il passaggio mi hanno abbassato lo stipendio | Il Comune si riprende il servizio, torno dipendente pubblico? | I sindacati non sono stati avvisati del passaggio
+
+@ ar_comitato_garanzia_ente | pubblico impiego | offese o discriminazioni in un ufficio pubblico: a chi rivolgersi
++ L'ente deve garantire un ambiente di lavoro sano e senza violenze morali. {dlgs165:7 rilevare, contrastare ed eliminare ogni forma di violenza morale o psichica al proprio interno}
++ In ogni ente c'è un comitato contro le discriminazioni. {dlgs165:57 per le pari opportunità, la valorizzazione del benessere di chi lavora e contro le discriminazioni}
+> Il comitato propone e controlla, ma non dà risarcimenti. Tieni un diario con date e testimoni; per i danni serve il giudice.
+? ente; fatti; date; testimoni
+~ In Comune il dirigente mi umilia davanti a tutti | Lavoro in un ministero e mi isolano | Che cos'è il comitato unico di garanzia? | In ospedale mi trattano male perché sono straniera | A chi segnalo le offese del capo ufficio in un ente pubblico? | Mi hanno tolto ogni compito in Regione | L'ente non ha un comitato per le pari opportunità | Collega pubblico che mi prende in giro perché gay | Il CUG può far trasferire il mio dirigente? | Clima pesante in un ufficio dell'INPS
+
+@ ar_rappresentanti_ente_pubblico | sindacato | eleggere i rappresentanti sindacali in un ente pubblico
++ In ogni ente si elegge un organismo che rappresenta tutti i lavoratori. {dlgs165:42 un organismo di rappresentanza unitaria del personale mediante elezioni}
++ I sindacati più rappresentativi possono avere anche i loro delegati. {dlgs165:42 possono costituire rappresentanze sindacali aziendali}
+> Votano tutti i dipendenti, anche i non iscritti. Il voto è segreto e il dirigente non può influire.
+? ente; data delle elezioni; problema
+~ Come si eleggono le RSU a scuola? | Posso candidarmi alle RSU senza tessera? | Il preside ostacola le elezioni sindacali | Che cosa fanno le RSU in ospedale? | Hanno escluso la nostra lista dalle elezioni RSU | Sono a tempo determinato, voto per le RSU? | Le RSU del Comune sono scadute | Un sindacato piccolo può avere un delegato nel ministero? | Contestare il risultato delle RSU | I permessi per la RSU nella scuola
+
+@ ar_condannato_in_commissione | pubblico impiego | condannato che siede in una commissione o gestisce soldi pubblici
++ Chi è condannato per reati contro l'amministrazione non può stare nelle commissioni di concorso, anche se la condanna non è definitiva. {dlgs165:35bis anche con sentenza non passata in giudicato} {dlgs165:35bis non possono fare parte, anche con compiti di segreteria, di commissioni per l'accesso o la selezione a pubblici impieghi}
++ Non può nemmeno lavorare negli uffici che gestiscono soldi e gare. {dlgs165:35bis agli uffici preposti alla gestione delle risorse finanziarie, all'acquisizione di beni, servizi e forniture}
+> Chi ha perso il concorso può usare questo motivo nel ricorso al TAR, entro sessanta giorni.
+? commissione; reato; data della condanna
+~ Un commissario del concorso è stato condannato per corruzione | Nella gara c'era un dirigente già condannato | Ho una condanna in primo grado e l'ente mi sposta dall'ufficio acquisti | Un condannato può fare il segretario di commissione? | Annullare un concorso per un commissario condannato | Sono stato assolto, posso tornare all'ufficio gare? | Il responsabile dei contributi ha una condanna per peculato | Il commissario ha patteggiato per abuso | Chi controlla i precedenti dei commissari? | Concorso con commissione irregolare
+
+@ ar_agenzia_senza_garanzia | viaggi | agenzia che vende pacchetti senza dire chi organizza o senza garanzia
++ Se l'agenzia non ti dà il modulo con il nome dell'organizzatore, risponde come se fosse lei. {dlgs79:51bis Il venditore è considerato come organizzatore}
++ Organizzatore e venditore devono essere assicurati. {dlgs79:47 sono coperti da contratto di assicurazione per la responsabilità civile a favore del viaggiatore}
++ Se falliscono deve esserci una garanzia per i soldi e per il rientro. {dlgs79:47 il rimborso del prezzo versato per l'acquisto del pacchetto e il rientro immediato del viaggiatore}
+> Prima di pagare chiedi chi è l'organizzatore e il numero della polizza. Se non rispondono, non versare acconti.
+? contratto; agenzia; modulo informativo; pagamenti
+~ L'agenzia non mi dice chi organizza il viaggio | Ho prenotato con una pagina Facebook di viaggi | L'agenzia non ha la polizza contro il fallimento | Il tour operator dice che risponde l'agenzia e l'agenzia dice il contrario | Un conoscente organizza viaggi di gruppo senza agenzia | Il venditore del viaggio non mi ha dato nessun foglio | Come controllo se un'agenzia di viaggi è in regola? | Ho comprato un viaggio da un'agenzia abusiva | L'agenzia dice di essere solo un intermediario | Parrocchia che organizza un viaggio, chi risponde?

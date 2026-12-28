@@ -2,7 +2,7 @@
 @ ar_espulsione | stranieri | decreto di espulsione
 + Contro l'espulsione del prefetto si fa ricorso al giudice di pace entro venti giorni, quaranta se si vive all'estero. {dlgs150:18 entro venti giorni dalla notificazione del provvedimento, ovvero entro quaranta giorni} {dlgs150:18 se il ricorrente risiede all'estero}
 + Non può essere espulso, salvo casi gravi, chi ha meno di diciotto anni, chi vive con parenti stretti italiani , la donna incinta o che ha partorito da meno di sei mesi e, per la Corte costituzionale, il marito che vive con lei. {dlgs286:19 degli stranieri conviventi con parenti entro il secondo grado o con il coniuge, di nazionalità italiana} {dlgs286:19 delle donne in stato di gravidanza o nei sei mesi successivi alla nascita del figlio cui provvedono}
-> Il termine è brevissimo: porta subito il decreto a un avvocato. Chi non può pagare ha il patrocinio a spese dello Stato.
+> Il termine è brevissimo: porta subito il decreto a un avvocato. Chi non può pagare chieda all'avvocato se spetta il patrocinio a spese dello Stato: la regola che lo dava a tutti in questi casi è stata tolta nel 2026.
 ? decreto con la data; famiglia in Italia; figli; motivo
 ~ Mi hanno dato un foglio di via dall'Italia | Mio marito straniero ha ricevuto l'espulsione | La questura mi ha detto di lasciare l'Italia in sette giorni | Sono stato fermato senza documenti e mi hanno espulso | Quanto tempo ho per fare ricorso contro l'espulsione? | Ho un figlio nato in Italia, mi possono mandare via? | Sono incinta e mi vogliono espellere | Mi hanno portato in un centro per il rimpatrio
 @ ar_coesione_italiano | stranieri | straniero sposato con un italiano
@@ -81,7 +81,7 @@
 + I contributi versati in casse diverse si possono sommare gratis per avere una sola pensione. {l228_2012:1 facoltà di cumulare i periodi assicurativi non coincidenti}
 > Anche i periodi di lavoro nell'Unione europea si sommano. Prima di pagare un riscatto o una ricongiunzione chiedi il calcolo a un patronato: è gratis.
 ? estratto conto dei contributi; Paesi; date
-~ Ho lavorato dieci anni in Germania e venti in Italia | Ho contributi come artigiano e come dipendente | Conviene riscattare la laurea? | Mancano due anni di contributi per la pensione | Ho lavorato in Svizzera e il secondo pilastro è rimasto lì | Come sommo i contributi della cassa avvocati con l'INPS? | Il militare vale per la pensione? | Ho dei buchi nei contributi, posso pagarli io?
+~ Ho lavorato dieci anni in Germania e venti in Italia | Ho contributi come artigiano e come dipendente | Mancano due anni di contributi per la pensione | Ho lavorato in Svizzera e il secondo pilastro è rimasto lì | Come sommo i contributi della cassa avvocati con l'INPS? | Il militare vale per la pensione? | Ho dei buchi nei contributi, posso pagarli io? | Ho versato in Francia per otto anni e adesso vivo qui
 @ ar_assegno_sociale | previdenza | anziano senza pensione
 + Chi ha almeno sessantasette anni e poco reddito può avere l'assegno sociale, se vive in Italia da almeno dieci anni. {l335:3 corrisposto un assegno di base non reversibile} {dl112_2008:20 per almeno dieci anni nel territorio nazionale}
 > Conta anche il reddito del coniuge. Chi si separa e rinuncia al mantenimento può vedersi chiedere spiegazioni dall'INPS.

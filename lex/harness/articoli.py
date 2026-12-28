@@ -18,6 +18,8 @@ from __future__ import annotations
 
 import re
 
+from lex.voce_giuridica.suffissi import ALTERNATIVE
+
 from .norme import piano
 
 # Codici: (nome, espressione sul testo piano).
@@ -32,7 +34,7 @@ _CODICI: tuple[tuple[str, re.Pattern], ...] = (
     ("212", re.compile(r"212\s?(?:/|del)\s?2000\b|statuto (?:dei diritti )?del contribuente")),
     ("218", re.compile(r"218\s?(?:/|del)\s?(?:19)?97\b")),
 )
-_SUFFISSO = r"(?:\s?-?\s?(?:bis|ter|quater|quinquies|sexies|septies|octies|terdecies))?"
+_SUFFISSO = rf"(?:\s?-?\s?(?:{ALTERNATIVE}))?"
 _NUMERO = re.compile(r"(\d{1,4})(" + _SUFFISSO + r")")
 # «art. 342», «artt. 339-341», «ex 700», «art. 268 ss.»: la lista di numeri dopo la parola che li introduce.
 _LISTA = re.compile(r"\b(?:artt?\.?|articol[oi]|ex(?: art\.?)?)\s*((?:\d{1,4}" + _SUFFISSO +

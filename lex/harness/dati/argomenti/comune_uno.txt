@@ -1,0 +1,157 @@
+# Comune: cittadini, eletti, debiti (28/12/2026)
+
+@ ar_petizione_al_comune | pubblica amministrazione | petizione o proposta dei cittadini al Comune
++ Cittadini singoli o associati possono presentare istanze, petizioni e proposte: lo statuto deve dire come e in quanto tempo si esaminano. {tuel:8 procedure per l'ammissione di istanze, petizioni e proposte di cittadini singoli o associati} {tuel:8 le garanzie per il loro tempestivo esame}
+> Raccogli nome, indirizzo e firma di chi aderisce, scrivi una richiesta precisa e protocollala. Il Comune deve esaminarla, ma non è obbligato a dire di sì.
+? testo della richiesta; firme; statuto del Comune
+~ Abbiamo raccolto trecento firme per il semaforo | Come si fa una petizione al sindaco? | Il quartiere vuole una pista ciclabile e il Comune non ci ascolta | La petizione contro l'antenna non ha avuto risposta | Quante firme servono per una petizione comunale? | Vogliamo proporre un parco giochi al Comune | Ho firmato una petizione e adesso ricevo telefonate | I residenti chiedono al Comune di chiudere la strada di notte | Le firme raccolte online valgono per il Comune? | Il Comune deve rispondere a una petizione?
+
+@ ar_referendum_comunale | pubblica amministrazione | referendum in un Comune
++ Lo statuto può prevederlo, anche su richiesta di un certo numero di cittadini. {tuel:8 Possono essere, altresì, previsti referendum anche su richiesta di un adeguato numero di cittadini}
++ Può riguardare solo materie del Comune e non si vota insieme alle elezioni comunali. {tuel:8 devono riguardare materie di esclusiva competenza locale} {tuel:8 non possono avere luogo in coincidenza con operazioni elettorali provinciali, comunali e circoscrizionali}
+> Leggi nello statuto quante firme servono, chi decide se il quesito è ammesso e se il risultato vincola il Comune: spesso è solo un consiglio.
+? statuto; quesito; numero di firme
+~ Vogliamo un referendum sulla piazza del paese | Il Comune ha detto no al nostro referendum | Quante firme servono per un referendum in città? | Il sindaco non rispetta il risultato del referendum comunale | Si può votare sul nuovo parcheggio? | Il quesito del referendum cittadino è stato bocciato | Referendum per unire due Comuni | Il referendum del Comune obbliga il sindaco? | Il regolamento sul referendum comunale non esiste | Possono votare anche gli stranieri al referendum locale?
+
+@ ar_causa_al_posto_del_comune | processo amministrativo | cittadino che fa causa al posto del Comune
++ Ogni elettore può fare le azioni e i ricorsi che spetterebbero al suo Comune. {tuel:9 Ciascun elettore può far valere in giudizio le azioni e i ricorsi che spettano al comune}
++ Se perde paga lui le spese, a meno che il Comune abbia aderito. {tuel:9 le spese sono a carico di chi ha promosso l'azione o il ricorso, salvo che l'ente costituendosi abbia aderito}
+> Serve quando il Comune sta fermo e perde un bene o dei soldi. Prima diffidalo per iscritto. Non serve per contestare un atto del Comune stesso.
+? che cosa perde il Comune; diffida; prove
+~ Il Comune non difende la strada pubblica occupata da un privato | Posso fare causa io per il terreno del Comune? | Il sindaco lascia che un'impresa si tenga la piazza | Un elettore può agire per conto del Comune? | Il Comune non chiede i danni a chi ha rovinato la fontana | Che cos'è l'azione popolare? | Un privato ha chiuso un sentiero comunale e nessuno fa niente | Il Comune ha rinunciato a un credito importante | Chi paga l'avvocato se agisco al posto del Comune? | Il bosco comunale viene usato da un'azienda senza pagare
+
+@ ar_leggere_delibere | pubblica amministrazione | vedere le delibere e gli atti del Comune
++ Gli atti del Comune sono pubblici, tranne quelli riservati per legge o per un divieto motivato e a tempo del sindaco. {tuel:10 Tutti gli atti dell'amministrazione comunale e provinciale sono pubblici, ad eccezione di quelli riservati per espressa indicazione di legge}
++ Le copie si pagano solo al costo. {tuel:10 disciplina il rilascio di copie di atti previo pagamento dei soli costi}
++ Le delibere restano all'albo per quindici giorni. {tuel:124 all'albo pretorio, nella sede dell'ente, per quindici giorni consecutivi}
+> L'albo è sul sito del Comune. Se l'atto non ti nomina, il termine per andare al TAR parte di regola dalla fine della pubblicazione.
+? numero o data della delibera; ufficio; richiesta fatta
+~ Dove trovo le delibere del Comune? | Il Comune non mi fa vedere una delibera | Che cos'è l'albo pretorio? | La delibera è sparita dal sito | Voglio una copia del regolamento comunale | Mi chiedono cento euro per le copie degli atti comunali | Quanto resta pubblicata una delibera di giunta? | Un cittadino può leggere i contratti del Comune? | Il sindaco dice che l'atto è riservato | Da quando si contano i giorni per contestare una delibera?
+
+@ ar_assistere_al_consiglio | pubblica amministrazione | assistere o registrare il consiglio comunale
++ Le sedute sono pubbliche, salvo i casi previsti dal regolamento. {tuel:38 Le sedute del consiglio e delle commissioni sono pubbliche salvi i casi previsti dal regolamento}
+> Il pubblico ascolta ma non interviene. Per riprese e dirette guarda il regolamento: di regola basta avvisare il presidente. Le porte si chiudono quando si parla di persone.
+? regolamento; che cosa è successo; data della seduta
+~ Posso entrare al consiglio comunale? | Mi hanno impedito di filmare il consiglio comunale | Il presidente ha fatto uscire il pubblico | Un cittadino può parlare in consiglio comunale? | Il consiglio comunale si riunisce a porte chiuse | Posso mettere online il video della seduta? | I vigili mi hanno mandato via dall'aula consiliare | Le commissioni comunali sono aperte a tutti? | Dove si vede la diretta del consiglio? | Il consiglio si riunisce sempre la mattina e non posso andare
+
+@ ar_consigliere_chiede_atti | pubblica amministrazione | consigliere comunale che chiede documenti o risposte
++ Il consigliere ha diritto di avere dagli uffici tutte le notizie utili al suo mandato, con il dovere del segreto nei casi di legge. {tuel:43 tutte le notizie e le informazioni in loro possesso, utili all'espletamento del proprio mandato} {tuel:43 Essi sono tenuti al segreto nei casi specificamente determinati dalla legge}
++ Alle interrogazioni si risponde entro trenta giorni. {tuel:43 rispondono, entro 30 giorni, alle interrogazioni}
++ Un quinto dei consiglieri può far riunire il consiglio entro venti giorni. {tuel:39 in un termine non superiore ai venti giorni, quando lo richiedano un quinto dei consiglieri}
+> Non deve spiegare perché vuole gli atti. Se l'ufficio rifiuta può andare al TAR entro trenta giorni con il ricorso per l'accesso.
+? richiesta e data; ufficio; risposta
+~ Sono consigliere di minoranza e non mi danno i documenti | Il sindaco non risponde alle mie interrogazioni | L'ufficio tecnico vuole sapere perché chiedo le carte | Come facciamo a far convocare il consiglio comunale? | Il segretario comunale mi nega l'accesso al protocollo | Quanto tempo ha il sindaco per rispondere a un'interrogazione? | Il presidente del consiglio non convoca la seduta che abbiamo chiesto | Un consigliere può vedere le pratiche dei servizi sociali? | Mi fanno pagare le copie da consigliere | La maggioranza non mette in discussione la nostra mozione
+
+@ ar_consigliere_lascia | pubblica amministrazione | consigliere comunale che si dimette o manca alle sedute
++ Le dimissioni si presentano di persona al protocollo e non si possono ritirare. {tuel:38 devono essere presentate personalmente ed assunte immediatamente al protocollo dell'ente} {tuel:38 Esse sono irrevocabili, non necessitano di presa d'atto e sono immediatamente efficaci}
++ Il consiglio lo sostituisce entro dieci giorni. {tuel:38 entro e non oltre dieci giorni, deve procedere alla surroga dei consiglieri dimissionari}
++ Chi manca troppo può decadere, ma può spiegare le assenze. {tuel:43 Lo statuto stabilisce i casi di decadenza per la mancata partecipazione alle sedute}
+> Subentra il primo dei non eletti della stessa lista.
+? lettera e protocollo; statuto; assenze e motivi
+~ Voglio dimettermi da consigliere comunale | Mi dichiarano decaduto per le assenze in consiglio | Sono il primo dei non eletti, quando entro? | Le dimissioni da consigliere mandate per email valgono? | Ero malato e ho saltato tre consigli comunali | Il consiglio non mi nomina al posto del dimissionario | Si sono dimessi metà dei consiglieri, che cosa succede? | Quante assenze può fare un consigliere? | Un consigliere eletto è morto, chi lo sostituisce?
+
+@ ar_candidarsi_in_comune | pubblica amministrazione | candidarsi a sindaco o consigliere
++ Può candidarsi chi è elettore in un Comune italiano e ha diciotto anni il primo giorno del voto. {tuel:55 gli elettori di un qualsiasi comune della Repubblica che abbiano compiuto il diciottesimo anno di età}
++ Come consigliere al massimo in due Comuni nello stesso giorno; come sindaco in uno solo. {tuel:56 in più di due comuni} {tuel:56 Nessuno può essere candidato alla carica di sindaco o di presidente della provincia in più di un comune}
+> Certe condanne definitive impediscono di candidarsi. Chi lavora nel Comune o dirige la ASL deve lasciare prima l'incarico: controlla per tempo.
+? età e Comune di iscrizione; lavoro svolto; condanne
+~ Posso candidarmi in un Comune dove non abito? | A quanti anni si può fare il sindaco? | Voglio presentarmi in due paesi alle elezioni | Ho una vecchia condanna, posso fare il consigliere? | Sono rumeno residente in Italia, posso candidarmi al Comune? | Che cosa serve per fare una lista civica? | Mi hanno eletto in due Comuni | Un consigliere in carica può candidarsi altrove? | Mio padre è vicesindaco, posso candidarmi anch'io? | Posso candidarmi a sindaco se sono disoccupato?
+
+@ ar_dipendente_comune_candidato | pubblica amministrazione | lavori che impediscono di essere eletti in Comune
++ Non sono eleggibili nel loro Comune, fra gli altri, i dipendenti comunali, i vertici della ASL, i magistrati e i parroci del posto. {tuel:60 i dipendenti del comune e della provincia per i rispettivi consigli} {tuel:60 gli ecclesiastici ed i ministri di culto, che hanno giurisdizione e cura di anime}
++ L'ostacolo si toglie lasciando il posto in tempo, anche con l'aspettativa. {tuel:60 se l'interessato cessa dalle funzioni per dimissioni, trasferimento, revoca dell'incarico o del comando, collocamento in aspettativa non retribuita}
+> Bisogna averlo fatto entro il giorno in cui si presentano le candidature. Dopo l'elezione è tardi.
+? lavoro e ente; data delle candidature; domanda di aspettativa
+~ Lavoro in Comune e voglio candidarmi | Il vigile urbano può fare il consigliere nel suo paese? | Il parroco si può candidare a sindaco? | Il direttore della ASL si presenta alle comunali | Devo licenziarmi per candidarmi? | Entro quando chiedere l'aspettativa per le elezioni? | L'avversario eletto lavorava per il Comune | Sono giudice di pace e voglio fare il consigliere | Dirigo una società del Comune e mi candido | L'impiegata dell'anagrafe è stata eletta consigliera
+
+@ ar_consigliere_incompatibile | pubblica amministrazione | consigliere o sindaco in causa o in affari con il Comune
++ Non può restare in carica chi ha appalti con il Comune, chi gli fa causa o chi non paga un debito dopo il sollecito. {tuel:63 ha parte, direttamente o indirettamente, in servizi, esazioni di diritti, somministrazioni o appalti} {tuel:63 colui che ha lite pendente} {tuel:63 avendo un debito liquido ed esigibile}
++ Le cause sulle tasse non contano. {tuel:63 La pendenza di una lite in materia tributaria ovvero di una lite promossa ai sensi dell'articolo 9 del presente decreto non determina incompatibilità}
++ Il consiglio contesta il problema e l'eletto ha dieci giorni per toglierlo. {tuel:69 L'amministratore locale ha dieci giorni di tempo per formulare osservazioni o per eliminare le cause}
+> Se il consiglio non fa niente ogni elettore può chiedere la decadenza al tribunale.
+? tipo di rapporto con il Comune; atti; data dell'elezione
+~ Il consigliere ha una causa contro il Comune | L'assessore ha l'appalto della mensa | Ho fatto ricorso per l'IMU, posso fare il consigliere? | Il sindaco deve soldi al Comune | La ditta di mio marito lavora per il Comune e sono stata eletta | Mi contestano l'incompatibilità dopo l'elezione | Ho una lite con il Comune per una multa e sono consigliere | Il consigliere affitta un locale al Comune | Come si scioglie l'incompatibilità di un eletto? | Il fratello del sindaco ha vinto la gara
+
+@ ar_far_decadere_eletto | pubblica amministrazione | far dichiarare decaduto un sindaco o un consigliere
++ Lo può chiedere al tribunale ogni elettore del Comune, chi ha interesse o il prefetto. {tuel:70 può essere promossa in prima istanza da qualsiasi cittadino elettore del comune} {tuel:70 L'azione può essere promossa anche dal prefetto}
++ Prima si può chiedere al consiglio di contestare la causa di decadenza. {tuel:69 sono adottate di ufficio o su istanza di qualsiasi elettore}
+> Serve l'avvocato e servono documenti, non voci. Il giudice decide se l'eletto poteva essere eletto o restare, non se amministra bene.
+? certificato elettorale; prove; delibera di convalida
+~ Il sindaco non poteva essere eletto, che cosa posso fare? | Voglio far decadere un consigliere | Il consiglio comunale non toglie il consigliere incompatibile | Un cittadino può fare causa per far decadere il sindaco? | A quale giudice si chiede la decadenza di un eletto? | Il prefetto può mandare via un sindaco? | Il sindaco ha mentito sulla sua condanna | L'eletto ha continuato a lavorare per il Comune | Entro quando si contesta l'ineleggibilità? | Il tribunale ha dichiarato decaduto il consigliere
+
+@ ar_quanti_mandati_sindaco | pubblica amministrazione | quante volte si può fare il sindaco
++ Il sindaco resta in carica cinque anni. {tuel:51 durano in carica per un periodo di cinque anni}
++ Nei Comuni sopra i quindicimila abitanti dopo due mandati di fila non può ricandidarsi subito; fino a quindicimila i mandati sono tre. {tuel:51 Chi ha ricoperto per due mandati consecutivi la carica di sindaco} {tuel:51 si applica allo scadere del terzo mandato}
++ Fino a cinquemila abitanti non c'è limite. {tuel:51 non si applicano ai comuni con popolazione fino a 5.000 abitanti}
+> Un mandato molto breve, sotto due anni e mezzo, di regola non si conta, se non è finito per dimissioni volontarie.
+? abitanti del Comune; mandati fatti e date
+~ Quante volte può fare il sindaco una persona? | Il nostro sindaco vuole candidarsi per la terza volta | Nei paesi piccoli c'è un limite ai mandati? | Dopo due mandati può fare il vicesindaco? | Il sindaco si è dimesso dopo un anno, il mandato conta? | Quanto dura in carica un sindaco? | Il Comune ha ottomila abitanti, quanti mandati si possono fare? | Dopo una pausa si può tornare sindaco? | Il quarto mandato del sindaco è valido? | Limite dei mandati per i consiglieri comunali
+
+@ ar_mandare_via_sindaco | pubblica amministrazione | sfiducia, dimissioni o rimozione del sindaco
++ Il consiglio può sfiduciarlo a maggioranza assoluta; la mozione la firmano almeno due quinti dei consiglieri. {tuel:52 votata per appello nominale dalla maggioranza assoluta dei componenti il consiglio} {tuel:52 sottoscritta da almeno due quinti dei consiglieri assegnati}
++ Se si dimette, ha venti giorni per ripensarci. {tuel:53 diventano efficaci ed irrevocabili trascorso il termine di 20 giorni}
++ Quando cade il sindaco si scioglie anche il consiglio e arriva un commissario. {tuel:53 si procede allo scioglimento del rispettivo consiglio, con contestuale nomina di un commissario}
+> I cittadini non possono votare la sfiducia: possono raccogliere firme e segnalare al prefetto le violazioni gravi.
+? che cosa è successo; numero dei consiglieri; date
+~ Come si manda via un sindaco? | Il sindaco si è dimesso, si torna a votare? | La maggioranza vuole sfiduciare il sindaco | Il sindaco ha ritirato le dimissioni | Quanti voti servono per la mozione di sfiducia? | I cittadini possono sfiduciare il sindaco? | Il sindaco è gravemente malato, chi governa il Comune? | È arrivato il commissario al posto del sindaco | Il sindaco è morto durante il mandato | Dopo la sfiducia quando ci sono le elezioni?
+
+@ ar_assessore_tolto | pubblica amministrazione | assessore nominato o mandato via dal sindaco
++ Gli assessori li sceglie il sindaco, che deve garantire la presenza di donne e uomini. {tuel:46 garantendo la presenza di entrambi i sessi}
++ Può toglierli spiegandone il motivo al consiglio. {tuel:46 possono revocare uno o più assessori, dandone motivata comunicazione al consiglio}
+> È una scelta politica: davanti al TAR si vince di rado, solo se manca ogni motivo o se le regole non sono rispettate.
+? decreto di nomina o revoca; motivo scritto; composizione della giunta
+~ Il sindaco mi ha tolto l'assessorato | Nella giunta ci sono solo uomini | Sono stata revocata da assessora senza motivo | Il sindaco può cambiare gli assessori quando vuole? | Un assessore può non essere stato eletto? | Posso fare ricorso contro la revoca da assessore? | Il sindaco ha nominato assessore suo cognato | Quanti assessori donna ci devono essere? | Il partito vuole cambiare l'assessore | Il vicesindaco è stato rimosso con un decreto
+
+@ ar_eletto_vota_per_parenti | pubblica amministrazione | amministratore che vota su cose sue o dei parenti
++ Sindaco, assessori e consiglieri devono astenersi se la delibera riguarda loro o i parenti fino al quarto grado. {tuel:78 devono astenersi dal prendere parte alla discussione ed alla votazione di delibere riguardanti interessi propri o di loro parenti o affini sino al quarto grado}
++ Per i piani urbanistici l'obbligo c'è solo se il legame con l'interesse è diretto. {tuel:78 una correlazione immediata e diretta fra il contenuto della deliberazione e specifici interessi dell'amministratore}
+> La delibera votata lo stesso si può annullare al TAR entro sessanta giorni. Segnala il fatto anche al responsabile anticorruzione del Comune.
+? delibera e verbale di voto; parentela; interesse
+~ Il sindaco ha votato il permesso per il terreno del fratello | Il consigliere non è uscito durante il voto sulla sua ditta | Conflitto di interessi in giunta | L'assessore ha dato un contributo all'associazione della moglie | Il piano regolatore favorisce la famiglia del sindaco | Devo uscire dall'aula se si parla di mio cugino? | La delibera è valida se ha votato un parente? | L'assessore all'edilizia fa il geometra in paese | Un consigliere ha deciso sul terreno della figlia | Fino a che parentela bisogna astenersi in consiglio?
+
+@ ar_paga_sindaco_consiglieri | pubblica amministrazione | indennità del sindaco e gettone dei consiglieri
++ Sindaco e assessori hanno un'indennità, dimezzata se restano al lavoro come dipendenti. {tuel:82 Tale indennità è dimezzata per i lavoratori dipendenti che non abbiano richiesto l'aspettativa}
++ I consiglieri hanno un gettone per ogni seduta, fino a un quarto dell'indennità massima del sindaco al mese. {tuel:82 un gettone di presenza per la partecipazione a consigli e commissioni} {tuel:82 l'importo pari ad un quarto dell'indennità massima prevista}
++ Le indennità non si sommano. {tuel:82 Le indennità di funzione previste dal presente capo non sono tra loro cumulabili}
+> L'importo dipende dagli abitanti ed è pubblicato sul sito del Comune, in «Amministrazione trasparente».
+? carica; abitanti; aspettativa
+~ Quanto prende un sindaco? | Il gettone del consigliere quanto vale? | Il Comune non mi paga i gettoni di presenza | Sono assessore e lavoro in fabbrica, l'indennità è metà? | Il sindaco può rinunciare allo stipendio? | L'indennità da sindaco si somma alla pensione? | Sono sindaco e presidente dell'unione dei Comuni, prendo due stipendi? | Dove vedo quanto guadagnano gli assessori? | Hanno aumentato la paga della giunta | I soldi del consigliere sono tassati?
+
+@ ar_consiglio_comunale_sciolto | pubblica amministrazione | consiglio comunale sciolto
++ Si scioglie per gravi violazioni di legge, per le dimissioni del sindaco o di oltre metà dei consiglieri, o se il bilancio non è approvato in tempo. {tuel:141 per gravi e persistenti violazioni di legge} {tuel:141 della metà più uno dei membri assegnati} {tuel:141 quando non sia approvato nei termini il bilancio}
++ Si scioglie anche quando ci sono prove concrete di legami con la mafia. {tuel:143 concreti, univoci e rilevanti elementi su collegamenti diretti o indiretti con la criminalità organizzata}
++ In quel caso cessano tutte le cariche. {tuel:143 comporta la cessazione dalla carica di consigliere, di sindaco}
+> Governa un commissario fino alle elezioni. Gli eletti possono ricorrere al TAR del Lazio per lo scioglimento per mafia.
+? decreto; motivo; carica ricoperta
+~ Il nostro Comune è stato sciolto per mafia | Il consiglio comunale è caduto sul bilancio | Che cosa succede quando arriva il commissario prefettizio? | Si sono dimessi nove consiglieri su sedici | Ero consigliere in un Comune sciolto, posso ricandidarmi? | Il prefetto ha mandato la commissione d'accesso in Comune | Con il commissario le pratiche si fermano? | Quando si vota dopo lo scioglimento del consiglio? | Il Comune non ha approvato il bilancio | Fare ricorso contro lo scioglimento del consiglio comunale
+
+@ ar_firma_dirigente_o_sindaco | pubblica amministrazione | atto del Comune firmato dalla persona sbagliata
++ Permessi, sanzioni e atti di gestione spettano ai dirigenti; al sindaco e alla giunta spettano gli indirizzi. {tuel:107 la gestione amministrativa, finanziaria e tecnica è attribuita ai dirigenti} {tuel:107 i poteri di indirizzo e di controllo politico-amministrativo spettano agli organi di governo}
++ Anche le demolizioni degli abusi le ordina il dirigente. {tuel:107 tutti i provvedimenti di sospensione dei lavori, abbattimento e riduzione in pristino di competenza comunale}
+> Nei Comuni piccoli senza dirigenti firma il responsabile del servizio, e a volte un assessore. L'atto firmato da chi non poteva si annulla al TAR entro sessanta giorni, ma il Comune può rifarlo.
+? atto e firma; numero degli abitanti; data di notifica
+~ L'ordine di demolizione l'ha firmato il sindaco | Il permesso di costruire è firmato da un geometra del Comune | Chi deve firmare un atto del Comune? | La multa è firmata da un assessore | Il dirigente ha deciso senza la giunta | L'ordinanza non ha la firma del responsabile | Il sindaco può dare una licenza direttamente? | Il funzionario non aveva il potere di firmare | Atto nullo o annullabile se firma la persona sbagliata? | La giunta ha approvato un atto che spettava al dirigente
+
+@ ar_pignorare_il_comune | esecuzione | pignorare i soldi di un Comune
++ Si può farlo solo presso il tesoriere del Comune, cioè la sua banca. {tuel:159 Non sono ammesse procedure di esecuzione e di espropriazione forzata nei confronti degli enti locali presso soggetti diversi dai rispettivi tesorieri}
++ Non si toccano i soldi per stipendi, mutui e servizi indispensabili, se il Comune li ha indicati con una delibera ogni sei mesi. {tuel:159 pagamento delle retribuzioni al personale dipendente} {tuel:159 espletamento dei servizi locali indispensabili} {tuel:159 con deliberazione da adottarsi per ogni semestre e notificata al tesoriere}
+> Prima notifica il titolo e aspetta centoventi giorni. Se i soldi non bastano, il TAR può nominare un commissario che paga al posto del Comune.
+? sentenza o decreto; data di notifica; banca tesoriera
+~ Il Comune non paga la sentenza, posso pignorare? | Come si pignorano i conti di un Comune? | La banca del Comune dice che i soldi sono vincolati | Si può pignorare un palazzo del Comune? | Quanto devo aspettare prima di pignorare il Comune? | Il tesoriere ha risposto che non c'è niente | Il Comune ha fatto la delibera di impignorabilità | Pignoramento contro la comunità montana | Meglio il pignoramento o l'ottemperanza contro il Comune?
+
+@ ar_comune_in_dissesto | esecuzione | credito verso un Comune in dissesto
++ Da quel giorno non si possono iniziare o continuare pignoramenti per i debiti vecchi. {tuel:248 non possono essere intraprese o proseguite azioni esecutive nei confronti dell'ente}
++ Si fermano anche gli interessi. {tuel:248 non producono più interessi né sono soggetti a rivalutazione monetaria}
++ La domanda va fatta alla commissione di liquidazione entro sessanta giorni dall'avviso. {tuel:254 entro un termine perentorio di sessanta giorni}
++ Può arrivare un'offerta fra il quaranta e il sessanta per cento. {tuel:258 offrendo il pagamento di una somma variabile tra il 40 ed il 60 per cento del debito}
+> Guarda subito l'avviso sul sito del Comune. Se accetti l'offerta rinunci al resto; se rifiuti aspetti la fine della procedura.
+? titolo o fatture; data del dissesto; avviso ai creditori
+~ Il Comune è fallito e mi deve dei soldi | Che cosa succede ai creditori se il Comune va in dissesto? | Mi offrono il cinquanta per cento del credito verso il Comune | La commissione di liquidazione non mi ha inserito | Il mio pignoramento contro il Comune è stato estinto | Il Comune in dissesto paga gli stipendi? | Ho una sentenza contro un Comune dissestato | Il debito del Comune è nato dopo il dissesto | Il Comune in predissesto può rifiutare di pagare? | Quanto dura il dissesto di un Comune?
+
+@ ar_lavoro_comune_senza_contratto | crediti | lavoro fatto per il Comune senza contratto o impegno di spesa
++ Il Comune può spendere solo con l'impegno registrato e la copertura. {tuel:191 possono effettuare spese solo se sussiste l'impegno contabile registrato}
++ Senza quella comunicazione puoi rifiutarti di lavorare. {tuel:191 ha facoltà di non eseguire la prestazione sino a quando i dati non gli vengano comunicati}
++ Se hai già lavorato, il debito è di chi te l'ha chiesto, salvo la parte che il consiglio riconosce utile per l'ente. {tuel:191 tra il privato fornitore e l'amministratore, funzionario o dipendente che hanno consentito la fornitura} {tuel:194 nei limiti degli accertati e dimostrati utilità ed arricchimento per l'ente}
+> Chiedi per iscritto il riconoscimento del debito fuori bilancio. Se dicono di no, la causa va fatta alla persona che ha dato l'ordine.
+? chi ha chiesto il lavoro; email e bolle; fattura; delibere
+~ Il sindaco mi ha chiesto un lavoro a voce e ora non pagano | Ho riparato la strada comunale senza contratto | Il Comune dice che manca l'impegno di spesa | Sono architetto e il Comune non riconosce il mio progetto | Che cos'è un debito fuori bilancio? | Ho fornito la carta alla scuola e nessuno paga | L'assessore mi ha ordinato le luminarie | Posso fare causa al funzionario che mi ha dato l'incarico? | La fattura al Comune è stata rifiutata perché manca il CIG | Lavori urgenti dopo la frana mai pagati dal Comune

@@ -1,0 +1,147 @@
+# Associazioni di volontariato e di promozione sociale, enti del Terzo settore: d.lgs. 117/2017
+
+@ ar_volontario_rimborso | associazioni e volontariato | pagare o rimborsare un volontario
++ Un volontario non si può pagare. {dlgs117_2017:17 L'attività del volontario non può essere retribuita in alcun modo}
++ Si rimborsano solo le spese vere e documentate, dentro i limiti decisi prima dall'associazione. {dlgs117_2017:17 soltanto le spese effettivamente sostenute e documentate} {dlgs117_2017:17 entro limiti massimi e alle condizioni preventivamente stabilite}
++ I rimborsi fissi sono vietati. {dlgs117_2017:17 Sono in ogni caso vietati rimborsi spese di tipo forfetario}
++ Per piccole spese basta una dichiarazione firmata, fino a dieci euro al giorno e centocinquanta al mese. {dlgs117_2017:17 purché non superino l'importo di 10 euro giornalieri e 150 euro mensili}
+> Se il volontario riceve una somma fissa rischia di essere considerato un lavoratore: conserva scontrini e delibera.
+? somme date; ricevute; delibera sui rimborsi
+~ L'associazione può dare duecento euro al mese ai volontari? | Faccio il volontario e vorrei il rimborso della benzina | Quanto si può dare a un volontario senza scontrini? | Il direttivo paga un fisso ai volontari dell'ambulanza | Ci hanno contestato i rimborsi spese dei volontari | Un volontario ci ha chiesto di essere pagato | Posso autocertificare le spese che ho fatto per l'associazione? | Rimborso forfettario ai volontari, è legale? | Il volontario può ricevere una mancia dalla persona che aiuta? | Ho anticipato dei soldi per la onlus e non me li ridanno
+
+@ ar_volontario_e_lavoro | associazioni e volontariato | lavorare e fare il volontario per la stessa associazione
++ Non si può essere volontario e lavoratore pagato della stessa associazione. {dlgs117_2017:17 La qualità di volontario è incompatibile con qualsiasi forma di rapporto di lavoro subordinato o autonomo}
++ Chi lavora altrove può chiedere orari o turni più comodi per fare volontariato, se l'azienda riesce a organizzarsi. {dlgs117_2017:17 hanno diritto di usufruire delle forme di flessibilità di orario di lavoro o delle turnazioni previste dai contratti} {dlgs117_2017:17 compatibilmente con l'organizzazione aziendale}
++ Chi è assunto da un'associazione ha gli stessi minimi di paga degli altri lavoratori. {dlgs117_2017:16 hanno diritto ad un trattamento economico e normativo non inferiore a quello previsto dai contratti collettivi}
+> Se ti fanno firmare come volontario ma hai turni, ordini e paga, è lavoro: parla con un sindacato o un avvocato.
+? che cosa fai; soldi ricevuti; orari; firma su un modulo
+~ Lavoro per una cooperativa e mi chiedono ore gratis come volontario | Posso essere dipendente e volontario della stessa associazione? | Mi hanno fatto firmare come volontaria ma ho i turni fissi | Il mio capo non mi cambia il turno per il volontariato | L'associazione mi paga in nero e mi chiama volontario | Sono segretaria dell'associazione, posso anche fare volontariato lì? | Mi hanno assunto in una onlus con una paga bassissima | Faccio il soccorritore volontario e vorrei turni diversi in fabbrica | Il presidente vuole pagare un socio volontario per un corso | Volontariato finto per non assumermi
+
+@ ar_volontario_assicurato | associazioni e volontariato | volontario che si fa male o fa un danno
++ L'associazione deve assicurare i volontari contro gli infortuni e le malattie legati all'attività. {dlgs117_2017:18 devono assicurarli contro gli infortuni e le malattie connessi allo svolgimento dell'attività di volontariato}
++ L'assicurazione copre anche i danni fatti agli altri. {dlgs117_2017:18 nonché per la responsabilità civile verso i terzi}
++ I volontari che non sono occasionali vanno scritti in un registro. {dlgs117_2017:17 sono tenuti a iscrivere in un apposito registro i volontari che svolgono la loro attività in modo non occasionale}
+> Chiedi subito il numero della polizza e fai scrivere l'incidente all'associazione. Se non eri assicurato, puoi chiedere i danni a chi ti ha mandato.
+? che cosa è successo; data; associazione; polizza
+~ Mi sono fatto male mentre facevo volontariato | Una volontaria è caduta portando i pacchi, chi paga? | Siamo un'associazione, dobbiamo assicurare i volontari? | Ho rotto un oggetto in casa di un anziano durante il volontariato | L'associazione non aveva la polizza per i volontari | Un nostro volontario ha investito una persona con il furgone | Incidente durante la raccolta alimentare | Il volontario del canile è stato morso | Ci vuole un registro dei volontari? | Aiuto solo una volta all'anno alla sagra, sono assicurato?
+
+@ ar_aprire_associazione_volontariato | associazioni e volontariato | aprire un'associazione di volontariato o di promozione sociale
++ Servono almeno sette persone, sia per il volontariato sia per la promozione sociale. {dlgs117_2017:32 da un numero non inferiore a sette persone fisiche} {dlgs117_2017:35 da un numero non inferiore a sette persone fisiche}
++ Il volontariato lavora soprattutto per gli altri; la promozione sociale anche per i propri soci e le loro famiglie. {dlgs117_2017:32 per lo svolgimento prevalentemente in favore di terzi} {dlgs117_2017:35 in favore dei propri associati, di loro familiari o di terzi}
++ Lo statuto deve dire che non c'è guadagno, che cosa fate, chi comanda e come si entra. {dlgs117_2017:21 l'assenza di scopo di lucro} {dlgs117_2017:21 i requisiti per l'ammissione di nuovi associati}
++ Se restate in meno di sette avete un anno per tornare al numero giusto. {dlgs117_2017:32 esso deve essere integrato entro un anno}
+> Esistono statuti già pronti approvati dal ministero: con quelli l'iscrizione al registro è più veloce.
+? numero dei soci; attività; statuto
+~ Voglio aprire un'associazione di volontariato, da dove comincio? | Quante persone servono per fondare una APS? | Che differenza c'è fra ODV e APS? | Siamo in cinque amici e vogliamo fare un'associazione | Che cosa si scrive nello statuto di una onlus? | Siamo rimasti in sei soci, dobbiamo chiudere? | Creare un'associazione per aiutare gli anziani del quartiere | Mi serve il notaio per fare un'associazione? | Vorrei fondare un'associazione culturale senza scopo di lucro
+
+@ ar_registro_terzo_settore | associazioni e volontariato | iscrivere un'associazione al registro del Terzo settore
++ La domanda la presenta chi rappresenta l'associazione, nella Regione dove ha la sede, con atto costitutivo e statuto. {dlgs117_2017:47 è presentata dal rappresentante legale dell'ente} {dlgs117_2017:47 depositando l'atto costitutivo, lo statuto ed eventuali allegati}
++ L'ufficio ha sessanta giorni per iscrivervi, dire no con i motivi o chiedere altre carte. {dlgs117_2017:47 entro sessanta giorni dalla presentazione della domanda} {dlgs117_2017:47 rifiutare l'iscrizione con provvedimento motivato}
++ Se tace per sessanta giorni la domanda è accolta. {dlgs117_2017:47 la domanda di iscrizione s'intende accolta}
+> Diverso è il caso di chi chiede anche la personalità giuridica con il notaio: lì il silenzio vale come un no.
+? data della domanda; risposta dell'ufficio; tipo di associazione
+~ Come si iscrive un'associazione al RUNTS? | L'ufficio del registro non risponde da tre mesi | Ci hanno rifiutato l'iscrizione al registro del Terzo settore | Mi chiedono di correggere lo statuto per il RUNTS | Che cos'è il registro unico del Terzo settore? | Quanto ci mette la Regione a iscrivere un'associazione? | Chi firma la domanda per il registro del volontariato? | Eravamo una onlus, dobbiamo iscriverci di nuovo? | Senza iscrizione al registro possiamo chiamarci ETS? | La nostra APS è stata respinta perché manca un documento
+
+@ ar_cancellati_dal_registro | associazioni e volontariato | associazione cancellata dal registro del Terzo settore
++ Succede se lo chiedete voi o se l'ufficio scopre che mancano i requisiti. {dlgs117_2017:50 a seguito di istanza motivata da parte dell'ente del Terzo settore iscritto o di accertamento d'ufficio}
++ Potete continuare come associazione normale, ma dovete dare ad altri enti quello che avete messo da parte negli anni di iscrizione. {dlgs117_2017:50 deve preventivamente devolvere il proprio patrimonio} {dlgs117_2017:50 limitatamente all'incremento patrimoniale realizzato negli esercizi in cui l'ente è stato iscritto}
+> Contro la cancellazione si può ricorrere al TAR: i termini sono brevi, porta subito il provvedimento all'avvocato.
+? motivo della cancellazione; data; patrimonio
+~ Ci hanno cancellato dal registro del Terzo settore | Vogliamo uscire dal RUNTS e restare associazione | Se usciamo dal registro perdiamo i soldi? | L'ufficio dice che non abbiamo più i requisiti per essere una ODV | Che cosa succede ai beni se ci tolgono dal registro degli enti? | Non abbiamo depositato il bilancio e ci vogliono cancellare | La nostra associazione vuole smettere di essere ETS | Meglio uscire dal Terzo settore e fare un circolo privato | Passare da volontariato a promozione sociale nel registro | Lettera della Regione che avvisa della cancellazione dal RUNTS
+
+@ ar_usare_nome_onlus | associazioni e volontariato | chiamarsi associazione di volontariato senza esserlo
++ Chi usa le sigle ETS, APS o ODV senza averne diritto paga una multa da duemilacinquecento a diecimila euro. {dlgs117_2017:91 Chiunque utilizzi illegittimamente l'indicazione di ente del Terzo settore} {dlgs117_2017:91 da 2.500,00 euro a 10.000,00 euro}
++ Un gruppo che non è di volontariato non può nemmeno usare parole che lo facciano credere. {dlgs117_2017:32 di parole o locuzioni equivalenti o ingannevoli, non può essere usata da soggetti diversi dalle organizzazioni di volontariato}
+> Se qualcuno raccoglie soldi con un nome finto, denuncialo: può essere anche una truffa. Il registro del Terzo settore si consulta liberamente.
+? nome usato; volantini o sito; soldi raccolti
+~ Una finta onlus chiede soldi davanti al supermercato | Hanno usato la sigla ODV ma non sono iscritti da nessuna parte | Possiamo scrivere APS sul volantino prima dell'iscrizione? | Come faccio a sapere se un'associazione di volontariato è vera? | Un'altra associazione usa il nostro nome | Mi hanno venduto un calendario per un'associazione che non esiste | Multa per aver usato la parola ETS nel nome | Il circolo si spaccia per ente di beneficenza | Raccolgono offerte a nome di un'associazione inventata | Non siamo iscritti al RUNTS, possiamo dirci volontari?
+
+@ ar_raccolta_fondi | associazioni e volontariato | raccogliere offerte e fondi per un'associazione
++ Un ente del Terzo settore può chiedere offerte al pubblico, anche in modo continuo o dando piccoli oggetti. {dlgs117_2017:7 anche in forma organizzata e continuativa} {dlgs117_2017:7 la cessione o erogazione di beni o servizi di modico valore}
++ Bisogna dire la verità su dove vanno i soldi. {dlgs117_2017:7 nel rispetto dei principi di verità, trasparenza e correttezza nei rapporti con i sostenitori}
++ I soldi servono solo per gli scopi dell'associazione. {dlgs117_2017:8 è utilizzato per lo svolgimento dell'attività statutaria}
+> Tieni un conto separato e un rendiconto di ogni raccolta. Per il banchetto in piazza serve anche il permesso del Comune.
+? tipo di raccolta; luogo; rendiconto
+~ Possiamo vendere le stelle di Natale per l'associazione? | Raccolta fondi per un bambino malato, che regole ci sono? | Ho dato un'offerta e i soldi sono finiti altrove | Che permessi servono per un banchetto di beneficenza? | Aprire una raccolta online per la nostra onlus | L'associazione non dice quanto ha raccolto | Vendere torte per finanziare il volontariato | Dobbiamo fare un rendiconto delle offerte raccolte? | Lotteria di beneficenza della parrocchia | Uno sconosciuto raccoglie soldi per noi senza che lo sappiamo
+
+@ ar_donazione_detrazione | associazioni e volontariato | sconto sulle tasse per chi fa una donazione
++ Chi dona a un ente del Terzo settore toglie dalle tasse il trenta per cento di quello che ha dato, fino a trentamila euro donati in un anno. {dlgs117_2017:83 si detrae un importo pari al 30 per cento degli oneri sostenuti dal contribuente per le erogazioni liberali} {dlgs117_2017:83 non superiore a 30.000 euro}
++ Per il volontariato lo sconto sale al trentacinque per cento. {dlgs117_2017:83 è elevato al 35 per cento} {dlgs117_2017:83 qualora l'erogazione liberale sia a favore di organizzazioni di volontariato}
++ I soldi vanno dati con banca, posta o carta, non in contanti. {dlgs117_2017:83 a condizione che il versamento sia eseguito tramite banche o uffici postali}
++ In alternativa puoi togliere la donazione dal reddito, fino al dieci per cento. {dlgs117_2017:83 sono deducibili dal reddito complessivo netto del soggetto erogatore nel limite del 10 per cento del reddito complessivo dichiarato}
+> Chiedi la ricevuta all'associazione. Le due agevolazioni non si sommano: fai scegliere al CAF quella che conviene.
+? importo donato; come hai pagato; associazione
+~ Ho donato mille euro a una onlus, quanto recupero? | Le offerte in contanti si scaricano dalle tasse? | Quanto si detrae per una donazione al volontariato? | L'azienda vuole donare a un'associazione, che vantaggio ha? | Mi serve la ricevuta della donazione per il 730? | Ho regalato dei computer a un'associazione, posso scaricarli? | Conviene detrarre o dedurre le donazioni? | Donazione alla Croce Rossa nella dichiarazione dei redditi | Ho dato soldi a un canile, li metto nel 730? | Quota annuale dell'associazione, si scarica?
+
+@ ar_donare_casa_associazione_tasse | associazioni e volontariato | tasse su case e soldi dati a un'associazione
++ Chi dona o lascia beni a un ente del Terzo settore non fa pagare imposta di successione o donazione, se i beni servono agli scopi dell'ente. {dlgs117_2017:82 Non sono soggetti all'imposta sulle successioni e donazioni e alle imposte ipotecaria e catastale i trasferimenti a titolo gratuito}
+> Vale solo se l'associazione è iscritta al registro del Terzo settore: controlla prima dal notaio. Se hai figli o coniuge, la loro quota di legge va rispettata.
+? bene da dare; associazione iscritta o no; eredi
+~ Voglio lasciare la casa a un'associazione, paga le tasse? | Mia zia ha lasciato tutto a una onlus, c'è l'imposta di successione? | Donare un terreno al volontariato quanto costa? | L'associazione ha ereditato un appartamento | Il notaio chiede l'imposta di donazione anche all'associazione | Regalare un furgone all'associazione, si pagano tasse? | Lasciare i risparmi a un ente benefico senza tasse | La fondazione ha ricevuto un lascito e il Fisco vuole l'imposta | Dare un immobile a una APS conviene? | Eredità a un'associazione non iscritta al registro
+
+@ ar_voto_soci_associazione | associazioni e volontariato | chi vota nell'assemblea di un'associazione di volontariato
++ Ogni socio ha un voto, qualunque quota paghi. {dlgs117_2017:24 Ciascun associato ha un voto}
++ Vota chi è iscritto da almeno tre mesi, se lo statuto non dice altro. {dlgs117_2017:24 hanno diritto di voto tutti coloro che sono iscritti da almeno tre mesi nel libro degli associati}
++ Puoi dare la delega scritta a un altro socio, che nelle associazioni sotto i cinquecento soci ne porta al massimo tre. {dlgs117_2017:24 mediante delega scritta} {dlgs117_2017:24 sino ad un massimo di tre associati nelle associazioni con un numero di associati inferiore a cinquecento}
++ Si può partecipare e votare anche a distanza, se lo statuto non lo vieta. {dlgs117_2017:24 mediante mezzi di telecomunicazione ed esprimere il voto per via elettronica}
+> Prima dell'assemblea leggi lo statuto: su molti punti può decidere diversamente.
+? data di iscrizione; statuto; deleghe
+~ Mi sono iscritto il mese scorso, posso votare in assemblea? | Il presidente aveva dieci deleghe | Si può votare online nell'assemblea dell'associazione? | Il socio fondatore dice che il suo voto vale doppio | Non mi hanno fatto votare perché ero nuovo | Assemblea dell'associazione su Zoom, è valida? | Quante deleghe può avere un socio della ODV? | Hanno iscritto venti persone il giorno prima per vincere il voto | Posso mandare mia moglie a votare al posto mio nell'associazione? | Chi elegge il direttivo di una APS?
+
+@ ar_associazione_mi_rifiuta | associazioni e volontariato | associazione che non mi accetta come socio
++ Per dire di no il direttivo deve spiegare il motivo entro sessanta giorni. {dlgs117_2017:23 deve entro sessanta giorni motivare la deliberazione di rigetto della domanda di ammissione}
++ Hai sessanta giorni per chiedere che decida l'assemblea. {dlgs117_2017:23 entro sessanta giorni dalla comunicazione della deliberazione di rigetto chiedere che sull'istanza si pronunci}
++ Lo statuto non può prevedere regole di ammissione che discriminano. {dlgs117_2017:21 secondo criteri non discriminatori}
+> Vale per le associazioni del Terzo settore; lo statuto può cambiare i tempi. Un circolo privato è più libero di scegliere.
+? domanda di iscrizione; risposta; statuto
+~ Non mi accettano come socio in un'associazione di volontariato | Hanno respinto la mia domanda di iscrizione senza spiegare | Il direttivo decide da solo chi entra? | Ho chiesto di diventare socia e non mi rispondono | Rifiutata perché ho litigato con il presidente | Un'associazione può rifiutare stranieri? | A chi faccio ricorso se non mi iscrivono alla APS? | Vogliamo dire di no a un nuovo socio, come si fa? | Mi hanno detto che i posti da socio sono finiti | Mio figlio è stato rifiutato dal gruppo di volontariato
+
+@ ar_vedere_conti_associazione | associazioni e volontariato | vedere i verbali e i conti dell'associazione
++ Ogni socio può esaminare i libri dell'associazione, come stabilisce lo statuto. {dlgs117_2017:15 Gli associati o gli aderenti hanno diritto di esaminare i libri sociali, secondo le modalità previste dall'atto costitutivo o dallo statuto}
++ Devono esserci il libro dei soci, i verbali dell'assemblea e quelli del direttivo. {dlgs117_2017:15 il libro degli associati o aderenti} {dlgs117_2017:15 il libro delle adunanze e delle deliberazioni delle assemblee}
++ Il bilancio lo approva l'assemblea. {dlgs117_2017:25 approva il bilancio}
++ Se qualcosa non torna, un socio può scrivere all'organo di controllo; un decimo dei soci può andare in tribunale. {dlgs117_2017:29 può denunziare i fatti che ritiene censurabili all'organo di controllo} {dlgs117_2017:29 Almeno un decimo degli associati}
+> Chiedi i documenti per iscritto, con PEC o raccomandata: se te li negano hai la prova.
+? richiesta scritta; statuto; dubbi sui conti
+~ Sono socio e vorrei leggere i verbali del direttivo | Dove sono finiti i soldi delle quote? | Non approvano mai il bilancio della ODV | Un socio ci chiede l'elenco degli iscritti | Che libri deve tenere un'associazione? | Il tesoriere si rifiuta di mostrare le fatture ai soci | Sospetto che il direttivo si divida i soldi | In quanti dobbiamo essere per denunciare il presidente dell'associazione? | Il verbale dell'assemblea è diverso da quello che abbiamo deciso
+
+@ ar_bilancio_associazione | associazioni e volontariato | bilancio che deve fare una piccola associazione
++ Se le entrate non superano trecentomila euro e non avete personalità giuridica, basta un rendiconto di cassa. {dlgs117_2017:13 euro può essere redatto nella forma del rendiconto per cassa}
++ Sotto i sessantamila euro si può fare ancora più semplice, con i totali di entrate e uscite. {dlgs117_2017:13 non superiori a 60.000 euro, il rendiconto per cassa può indicare le entrate e le uscite in forma aggregata}
++ Va usato il modello del ministero. {dlgs117_2017:13 deve essere redatto in conformità ai modelli definiti con decreto}
+> Dopo l'approvazione dell'assemblea il bilancio si deposita nel registro del Terzo settore: segna la scadenza.
+? entrate dell'anno; personalità giuridica; modello usato
+~ La nostra associazione incassa diecimila euro, che bilancio deve fare? | Serve il commercialista per il bilancio di una APS? | Che cos'è il rendiconto per cassa? | Non abbiamo mai fatto il bilancio dell'associazione | Bilancio del volontariato, che modello si usa? | Siamo un gruppo piccolo, basta un quaderno con entrate e uscite? | Il Comune ci chiede il bilancio per il contributo | Abbiamo superato trecentomila euro di entrate con la onlus | Chi firma il rendiconto dell'associazione? | Ci siamo dimenticati di depositare il bilancio al RUNTS
+
+@ ar_dividersi_soldi_associazione | associazioni e volontariato | dividersi i soldi di un'associazione
++ Il guadagno non si può dividere, nemmeno quando un socio se ne va. {dlgs117_2017:8 è vietata la distribuzione, anche indiretta, di utili ed avanzi di gestione} {dlgs117_2017:8 anche nel caso di recesso}
++ Vale come divisione nascosta anche dare al presidente un compenso troppo alto. {dlgs117_2017:8 si considerano in ogni caso distribuzione indiretta di utili} {dlgs117_2017:8 compensi individuali non proporzionati all'attività svolta}
++ Chi lo fa paga di persona da cinquemila a ventimila euro. {dlgs117_2017:91 sono soggetti alla sanzione amministrativa pecuniaria da 5.000,00 euro a 20.000,00 euro}
+> Il presidente può ricevere un compenso giusto, deciso dall'assemblea e scritto nel bilancio.
+? somme date e a chi; delibera; statuto
+~ A fine anno sono avanzati soldi, possiamo dividerli fra i soci? | Il presidente dell'associazione può avere uno stipendio? | Il direttivo si è spartito le offerte | Me ne vado dall'associazione, mi danno la mia parte? | L'associazione compra tutto dalla ditta del presidente a prezzi alti | Quanto può guadagnare chi dirige una onlus? | Multa al presidente per aver diviso gli utili | Possiamo fare un regalo in denaro ai soci fondatori? | L'associazione affitta la sede dal tesoriere a un prezzo gonfiato | Gli avanzi della festa di beneficenza a chi vanno?
+
+@ ar_debiti_presidente_personalita | associazioni e volontariato | proteggere i beni di chi guida un'associazione
++ Se l'associazione ottiene la personalità giuridica, i debiti si pagano solo con i suoi beni. {dlgs117_2017:22 per le obbligazioni dell'ente risponde soltanto l'ente con il suo patrimonio}
++ Servono almeno quindicimila euro per un'associazione e trentamila per una fondazione. {dlgs117_2017:22 non inferiore a 15.000 euro per le associazioni e a 30.000 euro per le fondazioni}
++ Fa tutto il notaio: controlla e deposita gli atti nel registro entro venti giorni. {dlgs117_2017:22 deve depositarlo, con i relativi allegati, entro venti giorni presso il competente ufficio del registro}
++ Se il registro non risponde entro sessanta giorni dalla domanda, vale come un no. {dlgs117_2017:22 questa si intende negata}
+> Finché non siete riconosciuti, chi firma per l'associazione può pagare con i propri soldi.
+? soldi dell'associazione; notaio; debiti già presenti
+~ Come presidente rischio la mia casa per i debiti dell'associazione? | Che cosa serve per avere la personalità giuridica? | Quanti soldi ci vogliono per far riconoscere un'associazione? | Conviene passare da associazione non riconosciuta a riconosciuta? | Creare una fondazione con trentamila euro | Il notaio si rifiuta di iscrivere la nostra associazione | Vogliamo proteggerci dai debiti prima di organizzare un grande evento | Il patrimonio dell'associazione è sceso sotto i quindicimila euro | Riconoscimento dell'associazione, quanto tempo ci vuole? | Fondazione in memoria di mio figlio, come si fa?
+
+@ ar_festa_associazione_cibo | associazioni e volontariato | cibo e bevande alla festa di un'associazione
++ Durante una festa o una manifestazione l'associazione può vendere cibo e bevande senza i requisiti dei baristi. {dlgs117_2017:70 somministrare alimenti e bevande} {dlgs117_2017:70 in deroga al possesso dei requisiti}
++ Prima bisogna mandare la segnalazione di inizio attività e la comunicazione sanitaria. {dlgs117_2017:70 previa segnalazione certificata di inizio attività e comunicazione}
++ Vale solo per i giorni e i posti della festa. {dlgs117_2017:70 soltanto per il periodo di svolgimento delle predette manifestazioni}
+> Per musica, palco e strada chiusa servono altri permessi: chiedi al Comune con qualche settimana di anticipo. Vale per gli enti iscritti al Terzo settore.
+? date e luogo; cibo; permessi chiesti
+~ Possiamo cucinare alla sagra dell'associazione? | Che permessi servono per la festa della ODV con panini e birra? | Ci hanno multato perché vendevamo bibite alla festa di volontariato | Serve il corso HACCP per la cena di beneficenza? | La Pro loco vuole fare una sagra in piazza | Vendere vino alla manifestazione dell'associazione | Una cena sociale aperta a tutti ha bisogno di autorizzazione? | Come si chiede la SCIA per una festa dell'associazione? | Il vigile dice che non possiamo somministrare alimenti | Bar temporaneo per tre giorni di festa di quartiere
+
+@ ar_sede_associazione | associazioni e volontariato | sede di un'associazione in un appartamento o in un locale del Comune
++ La sede di un ente del Terzo settore può stare in qualunque zona, anche in un immobile nato per altro, se non ci si produce niente. {dlgs117_2017:71 sono compatibili con tutte le destinazioni d'uso omogenee} {dlgs117_2017:71 purché non di tipo produttivo}
++ Il Comune può prestarvi gratis un locale che non usa, fino a trent'anni. {dlgs117_2017:71 possono concedere in comodato beni mobili ed immobili di loro proprietà, non utilizzati per fini istituzionali} {dlgs117_2017:71 una durata massima di trent'anni}
++ La manutenzione la pagate voi. {dlgs117_2017:71 a proprie cura e spese, gli interventi di manutenzione}
+> In un condominio leggi prima il regolamento: può vietare certe attività o i rumori.
+? tipo di locale; proprietario; regolamento
+~ Possiamo mettere la sede dell'associazione in un appartamento? | Il Comune dice che il magazzino non può essere una sede | Chiedere al Comune un locale gratis per il volontariato | I condomini non vogliono la sede della APS nel palazzo | La sede deve cambiare destinazione d'uso? | Quanto può durare il prestito di un locale comunale a un'associazione? | Il Comune ci ha tolto la sede dopo dieci anni | Chi paga i lavori nella sede data dal Comune? | Aprire un circolo in un negozio sfitto | L'associazione usa un garage come sede

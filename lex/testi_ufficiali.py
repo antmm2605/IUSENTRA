@@ -30,17 +30,12 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
+from lex.voce_giuridica.suffissi import ALTERNATIVE as _SUFFISSO_RE
+from lex.voce_giuridica.suffissi import stesso_articolo
 from pct.formatting import format_date_it
 
 NORMATTIVA_URI = "https://www.normattiva.it/uri-res/N2Ls?"
 SENTENZEWEB = "https://www.italgiure.giustizia.it/sncass/"
-
-_SUFFISSI = (
-    "bis", "ter", "quater", "quinquies", "sexies", "septies", "octies", "novies", "nonies",
-    "decies", "undecies", "duodecies", "terdecies", "quaterdecies", "quinquiesdecies",
-    "sexiesdecies", "septiesdecies", "octiesdecies",
-)
-_SUFFISSO_RE = "|".join(sorted(_SUFFISSI, key=len, reverse=True))
 
 
 @dataclass(frozen=True)
@@ -119,7 +114,7 @@ def collegamento_normattiva(urn: str, articolo: str = "") -> str:
 @dataclass(frozen=True)
 class RichiestaArticolo:
     numero: str          # «2043», «3-bis»
-    chiave: str          # «2043», «3bis» (per il confronto)
+    chiave: str          # «2043», «3bis», «473bis.12» (per il confronto)
     etichetta_atto: str  # «codice civile», «L. 53/1994»
     urn: str             # URN esatto (codici) o vuoto
     urn_parti: tuple[str, str, str] = ("", "", "")  # (tipo, anno, numero) per le leggi
@@ -152,17 +147,23 @@ def _norm(testo: str) -> str:
 
 
 def chiave_articolo(numero: str) -> str:
-    """«Art. 3-bis.» → «3bis»; «2043» → «2043». Vuota se non è un numero di articolo."""
-    testo = _norm(numero)
-    m = re.search(rf"(\d+)\s*[-\s]?\s*({_SUFFISSO_RE})?\b", testo)
-    if not m:
-        return ""
-    return m.group(1) + (m.group(2) or "")
+    """«Art. 3-bis.» → «3bis»; «473-bis.12» e «473bis12» → «473bis.12». Vuota se non è un numero di articolo."""
+    m = _NUMERO_ARTICOLO.search(_norm(numero))
+    return _composto(m[1], m[2], m[3]) if m else ""
 
 
-_ART = rf"\bart(?:icolo|\.)?\s*(\d+)(?:\s*[-\s]\s*({_SUFFISSO_RE}))?\b"
+def _composto(numero: str, suffisso: str | None, punto: str | None, trattino: str = "") -> str:
+    """Numero, suffisso latino e numero dopo il punto degli articoli come il 473-bis.12 c.p.c."""
+    latino = re.sub(r"\s", "", suffisso or "")
+    return numero + (trattino + latino if latino else "") + (f".{punto}" if latino and punto else "")
+
+
+_NUMERO_ARTICOLO = re.compile(rf"(?<!\d)(\d{{1,5}})(?:\s{{0,3}}-?\s{{0,3}}({_SUFFISSO_RE})(?:[.\s]?(\d{{1,2}}))?)?(?![a-z0-9])")
+# «473-bis.12» scritto; «473 bis 12 c.p.c.» detto: il numero senza punto vale solo se segue l'atto, non un comma.
+_ART = (rf"\bart(?:icolo|\.)?\s{{0,3}}(\d{{1,5}})(?:\s{{0,3}}-?\s{{0,3}}({_SUFFISSO_RE})"
+        r"(?:\.(\d{1,2})|\s(?:punto\s)?(\d{1,2})(?=\s{0,2}(?:,|del|cod|c\.?\s?[cp])))?)?(?![a-z0-9])")
 _RICHIESTA_TESTO = re.compile(
-    r"\b(testo|cosa (?:dice|prevede|stabilisce)|che cosa (?:dice|prevede)|riporta|leggi|trascrivi|dimmi|mostra(?:mi)?|recita|contenuto)\b"
+    r"\b(testo|cosa (?:dice|prevede|stabilisce)|che cosa (?:dice|prevede)|riporta(?:mi)?|leggi(?:mi)?|legga(?:mi)?|trascrivi(?:mi)?|dimmi|mostra(?:mi)?|recita|contenuto)\b"
 )
 
 
@@ -174,8 +175,8 @@ def riconosci_articolo(domanda: str, *, solo_citazione: bool = False) -> Richies
         return None
     if not _RICHIESTA_TESTO.search(testo) and not re.fullmatch(r"\s*" + _ART + r".{0,40}", testo.strip()):
         return None
-    numero = m.group(1) + (f"-{m.group(2)}" if m.group(2) else "")
-    chiave = m.group(1) + (m.group(2) or "")
+    numero = _composto(m[1], m[2], m[3] or m[4], "-")
+    chiave = _composto(m[1], m[2], m[3] or m[4])
     coda = testo[m.end():] if solo_citazione else testo[m.end():m.end() + 80]
     riconosci_coda = re.fullmatch if solo_citazione else re.match
     fine = r"[\s.?!]*" if solo_citazione else ""
@@ -282,7 +283,7 @@ def testo_articolo(percorso_db: str | Path, richiesta: RichiestaArticolo, *, doc
                     "SELECT id, article_number, article_text FROM normative_articles WHERE document_id = ?" + article_clause + " ORDER BY id",
                     params,
                 ).fetchall()
-                if chiave_articolo(a["article_number"] or "") == richiesta.chiave and len(a["article_text"] or "") >= 12
+                if stesso_articolo(chiave_articolo(a["article_number"] or ""), richiesta.chiave) and len(a["article_text"] or "") >= 12
             ]
             if not articoli:
                 continue

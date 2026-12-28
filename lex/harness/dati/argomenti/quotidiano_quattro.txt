@@ -1,0 +1,257 @@
+# Seconda raccolta di situazioni senza una risposta (giro di 241 situazioni del 28/12/2026).
+
+@ ar_praticante_avvocato | lavoro | praticante avvocato non pagato
++ Lo studio deve sempre rimborsare al praticante le spese fatte per lo studio. {l247:41 al praticante avvocato è sempre dovuto il rimborso delle spese sostenute per conto dello studio}
++ Dopo i primi sei mesi può essergli riconosciuto, con un contratto, un compenso secondo quello che fa davvero. {l247:41 decorso il primo semestre, possono essere riconosciuti con apposito contratto al praticante avvocato un'indennità o un compenso}
+> La pratica, da sola, non è un lavoro dipendente. Se però hai orari imposti e fai solo segreteria, le regole possono cambiare: tieni nota di che cosa fai ogni giorno.
+? lettera di ammissione alla pratica; orari; spese anticipate
+~ Lavoro in uno studio legale da un anno e non vedo un euro | Il mio dominus non mi rimborsa nemmeno i treni | Sono una tirocinante avvocata e faccio la segretaria | Dopo quanti mesi di pratica forense mi devono pagare? | Lo studio dove faccio il tirocinio mi tiene fino alle nove di sera gratis | Il praticante ha diritto alle ferie? | L'avvocato non mi firma il libretto della pratica | Ho anticipato le marche da bollo e lo studio non me le ridà | Posso chiedere un compenso per gli atti che scrivo come praticante? | Mi hanno mandato via dallo studio dove facevo pratica
+
+@ ar_specializzando | lavoro | medico specializzando usato al posto degli strutturati
++ Il medico in formazione non può sostituire il personale di ruolo: lavora con la guida di un tutore. {dlgs368:38 e' sostitutiva del personale di ruolo} {dlgs368:38 si svolge sotto la guida di tutori}
++ L'impegno richiesto è pari a quello di un medico a tempo pieno, non di più. {dlgs368:40 L'impegno richiesto per la formazione specialistica e' pari a quello previsto per il personale medico del Servizio sanitario nazionale a tempo pieno}
+> Segna i turni e segnala per iscritto al direttore della scuola e all'università i casi in cui ti lasciano da solo. Se firmi atti da solo, puoi risponderne tu.
+? turni; contratto di formazione; nome del tutore
+~ Faccio l'anestesista in formazione e di notte sono da sola in reparto | Mi mettono in turno come se fossi un medico assunto | Sono specializzanda e lavoro settanta ore a settimana | Il primario mi lascia operare senza nessuno accanto | La scuola di specializzazione mi obbliga a coprire le ferie dei colleghi | Posso rifiutare un turno se sono in formazione specialistica? | Sono incinta e faccio la specializzazione in chirurgia | Un paziente ha denunciato me che sono specializzando | Mi hanno tolto la borsa della scuola di medicina | Posso fare guardie mediche mentre mi specializzo?
+
+@ ar_divisa_trattenuta | lavoro | soldi trattenuti per la divisa o per le scarpe di sicurezza
++ Tutto quello che serve per la sicurezza, come scarpe, guanti e casco, lo paga il datore. {dlgs81_2008:15 non devono in nessun caso comportare oneri finanziari per i lavoratori}
++ Ogni somma trattenuta va indicata nella busta paga. {l4_1953:1 le singole trattenute}
+> Per la divisa che serve solo a farsi riconoscere decide il contratto collettivo: guarda che cosa dice prima di pagarla. Chiedi per iscritto la restituzione delle trattenute non dovute.
+? buste paga; contratto collettivo; ricevute degli acquisti
+~ Mi tolgono trenta euro al mese per la tuta | Ho dovuto comprare io le scarpe antinfortunistiche | Il ristorante vuole che paghi la camicia con il logo | Se perdo il badge me lo fanno pagare? | L'azienda mi chiede una cauzione per la divisa | Devo lavarmi a casa la tuta sporca di prodotti chimici | Sul cedolino c'è una trattenuta per il vestiario | Mi vogliono far comprare il casco per andare in cantiere | Quando mi sono licenziata hanno trattenuto i soldi del grembiule | Il tempo per mettermi la divisa me lo devono pagare?
+
+@ ar_promozione_negata | lavoro | promozione o passaggio di livello negati
++ Se fai da più di sei mesi un lavoro di livello superiore, di regola il livello più alto ti spetta. {cc:2103 dopo il periodo fissato dai contratti collettivi o, in mancanza, dopo sei mesi continuativi}
++ Intanto ti spetta la paga più alta per il tempo in cui lo hai fatto. {cc:2103 Nel caso di assegnazione a mansioni superiori il lavoratore ha diritto al trattamento corrispondente all'attività svolta}
+> Fuori da questo caso la promozione è una scelta dell'azienda, che però non può scartarti per il sesso, l'età, la maternità o l'attività nel sindacato.
+? contratto e livello; compiti svolti con le date; email che lo provano
+~ Hanno promosso l'ultimo arrivato al posto mio | Faccio il caporeparto da un anno ma sono pagato da operaio | Mi avevano promesso la promozione e poi niente | Tornata dalla maternità hanno dato il mio avanzamento a un altro | Sostituisco il direttore da otto mesi con lo stesso stipendio | Passano di livello solo gli amici del capo | Sono fermo allo stesso livello da quindici anni | Non mi hanno fatto partecipare alla selezione interna | Ho cinquantotto anni e mi scavalcano sempre i giovani | Posso fare causa se mi negano l'avanzamento?
+
+@ ar_lasciare_sindacato | lavoro | lasciare il sindacato e fermare la trattenuta
++ Iscriversi a un sindacato è libero, e altrettanto libero è uscirne. {cost:39 L'organizzazione sindacale è libera}
++ Si manda una disdetta scritta. {cc:24 L'associato può sempre recedere dall'associazione} {cc:24 La dichiarazione di recesso deve essere comunicata per iscritto agli amministratori}
+> Manda una raccomandata o una PEC al sindacato e una copia all'ufficio paghe, chiedendo di fermare la trattenuta. Lo statuto può fissare da quando vale.
+? delega firmata; busta paga; statuto del sindacato
+~ Come faccio la disdetta della tessera sindacale? | Mi tolgono ancora la quota del sindacato dallo stipendio | Voglio togliere la delega alla CGIL | Ho cambiato sindacato e pago due quote | Il patronato mi ha iscritto senza dirmelo | Sulla pensione c'è una trattenuta sindacale che non ho chiesto | Ho mandato la disdetta e continuano a trattenermi i soldi | Sono obbligato a restare iscritto fino a dicembre? | Per una pratica mi hanno fatto firmare la tessera | L'ufficio paghe dice che la revoca non è arrivata
+
+@ ar_marittimo_paga | lavoro | marittimo o membro dell'equipaggio non pagato
++ Chi lavora su una nave ha un credito protetto, che si può far valere sulla nave stessa. {codnav:552 Sono privilegiati sulla nave, sul nolo del viaggio durante il quale è sorto il credito} {codnav:552 i crediti derivanti dal contratto d}
++ Attento al tempo: i diritti si perdono dopo due anni dallo sbarco. {codnav:373 si prescrivono col decorso di due anni dal giorno dello sbarco}
++ Più contratti brevi di fila, per oltre un anno con lo stesso armatore, diventano un rapporto a tempo indeterminato. {codnav:326 per un tempo superiore ad un anno}
+> Chiedi copia del contratto di arruolamento e degli imbarchi annotati sul libretto di navigazione. Se la nave sta per partire, l'avvocato può chiederne il sequestro.
+? libretto di navigazione; contratto di arruolamento; date degli sbarchi
+~ Sono sbarcato a marzo e la compagnia mi deve tre mesi | Lavoro sui traghetti con contratti di quattro mesi alla volta | Il comandante mi ha fatto scendere al primo porto | Faccio il cameriere sulle navi da crociera e non mi pagano gli straordinari | L'armatore è fallito e aspettiamo la paga | Sono mozzo su un peschereccio senza contratto | Mi sono ferito a bordo durante una tempesta | La nave è ferma in porto e noi dell'equipaggio siamo senza stipendio | Mi richiamano ogni stagione da sei anni sullo stesso traghetto | Quanto tempo ho per chiedere gli stipendi arretrati di bordo?
+
+@ ar_caporalato | lavoro | lavoratori sfruttati da un caporale o da un padrone
++ È un reato sia reclutare persone per farle sfruttare, sia farle lavorare in quelle condizioni: da uno a sei anni di reclusione. {cp:603bis recluta manodopera allo scopo di destinarla al lavoro presso terzi in condizioni di sfruttamento} {cp:603bis utilizza, assume o impiega manodopera} {cp:603bis reclusione da uno a sei anni}
++ Paghe molto basse, orari senza riposo e nessuna sicurezza sono i segni dello sfruttamento. {cp:603bis la reiterata corresponsione di retribuzioni in modo palesemente difforme dai contratti collettivi}
+> Chi denuncia ha diritto agli stipendi arretrati e ai contributi, anche se non aveva un contratto. Ci si può rivolgere ai carabinieri del lavoro o a un sindacato.
+? luoghi e orari; nome di chi recluta; paga ricevuta
+~ Il caporale trattiene cinque euro per il furgone | Nei campi ci danno tre euro a cassetta | Lavoriamo dodici ore al sole senza acqua | Dormiamo in dieci in una baracca del padrone | Ho un'azienda agricola e mi hanno accusato di sfruttamento | Un connazionale ci porta al lavoro e prende una parte della paga | In fabbrica cuciamo di notte senza contratto e senza riposi | Se denuncio chi mi porta nei campi perdo il lavoro? | Mio zio lavora nelle serre per venti euro al giorno | Ho usato una cooperativa per la raccolta e adesso sono indagato
+
+@ ar_ex_nella_ditta | famiglia | coniuge o ex che lavora nella mia azienda
++ La fine del matrimonio, da sola, non è un motivo per licenziare. {l604:1 non può avvenire che per giusta causa}
++ Chi ha lavorato nell'impresa dell'altro senza contratto ha diritto a una parte degli utili e del valore dell'azienda. {cc:230bis partecipa agli utili dell'impresa familiare ed ai beni acquistati con essi}
+> Mettete per iscritto, nell'accordo di separazione, che cosa succede al lavoro, alla quota e ai conti della ditta.
+? contratto o busta paga; ruolo svolto; bilanci
+~ Mio marito è il titolare e mi vuole licenziare perché lo lascio | Ho divorziato e la mia ex tiene ancora la contabilità | Per vent'anni ho aiutato mia moglie in negozio senza busta paga | Ci separiamo ma siamo soci della stessa pizzeria | Posso mandare via il mio ex marito dalla ditta? | Il mio ex mi ha chiuso l'accesso al gestionale dell'azienda | Lavoravo nello studio dentistico di mio marito | Dopo la separazione mi ha tolto le mansioni | Abbiamo un'azienda agricola insieme e ci stiamo lasciando | Che cosa mi spetta della ditta di famiglia se divorzio?
+
+@ ar_inail_percentuale | lavoro | INAIL che riconosce una percentuale troppo bassa
++ Se non sei d'accordo con l'INAIL devi scriverlo entro sessanta giorni, dicendo quale misura ritieni giusta e con un certificato medico. {dpr1124:104 entro sessanta giorni dal ricevimento della comunicazione fattagli} {dpr1124:104 la misura di indennità, che ritiene essergli dovuta} {dpr1124:104 un certificato medico}
+> Se l'INAIL non cambia idea si va davanti al giudice del lavoro. Di regola il diritto si perde dopo tre anni: non aspettare. Se peggiori, puoi chiedere una nuova valutazione.
+? lettera dell'INAIL e data; certificati; relazione del medico legale
+~ L'INAIL mi ha riconosciuto solo il tre per cento | Ho perso un dito e dicono che non ho danni | La commissione INAIL ha chiuso l'infortunio troppo presto | Mi hanno dato il cinque e il mio medico dice dodici | Non sono guarito e l'INAIL mi fa tornare al lavoro | Come si fa opposizione alla valutazione dell'INAIL? | Dopo l'infortunio la mano non si chiude ma il punteggio è basso | Il mio danno è peggiorato negli anni, posso rifare la visita? | Quanto tempo ho per contestare la lettera dell'INAIL?
+
+@ ar_disabile_escluso | persone | persona disabile esclusa da un servizio o da un luogo
++ Trattare peggio una persona per la sua disabilità è vietato, anche quando succede senza volerlo. {l67_2006:2 non puo' essere praticata alcuna discriminazione in pregiudizio delle persone con disabilita'} {l67_2006:2 mettono una persona con disabilita' in una posizione di svantaggio}
++ Il giudice può ordinare di togliere l'ostacolo e di pagare i danni, con una causa più veloce. {l67_2006:3 sono regolati dall'articolo 28 del decreto legislativo 1° settembre 2011, n. 150}
++ Gli edifici pubblici e i locali aperti a tutti devono essere accessibili. {l104:24 suscettibili di limitare l'accessibilità e la visitabilità}
+> Scrivi prima al Comune, alla banca o al gestore, spiegando l'ostacolo e che cosa serve. Foto e risposte ricevute sono la prova.
+? verbale di invalidità; foto dell'ostacolo; richieste già fatte
+~ In banca non trovo nessuno che conosca la lingua dei segni | Non c'è la rampa per entrare in municipio con la sedia a rotelle | L'autista non ha abbassato la pedana per me | Allo stadio mi hanno messo in un angolo perché sono in carrozzina | Il cinema non ha posti per i disabili | Mio figlio con la sindrome di Down è stato rifiutato in piscina | Sono cieco e il sito dell'ente non si legge con il mio programma | La palestra non vuole iscrivere mia sorella disabile | Il campo estivo dice che non può tenere un bambino autistico | Le strisce pedonali finiscono contro un gradino e io sono in sedia a rotelle
+
+@ ar_locale_rifiuta_cliente | consumatori | bar, ristorante o negozio che non fa entrare o non serve
++ Chi gestisce un locale non può rifiutare un cliente che paga senza un motivo valido. {rd635:187 non possono, senza un legittimo motivo, rifiutare le prestazioni del proprio esercizio a chiunque le domandi e ne corrisponda il prezzo}
++ Se il motivo è la razza, l'origine o la religione, è una discriminazione e si può chiedere il risarcimento. {dlgs286:43 fornire beni o servizi offerti al pubblico ad uno straniero soltanto a causa della sua condizione di straniero}
+> Sono motivi validi il locale pieno, l'ubriachezza o un comportamento molesto. Chiedi di scrivere il motivo e segnala il rifiuto alla polizia locale.
+? data e ora; che cosa ti hanno detto; testimoni
+~ Il ristorante non accetta famiglie con bambini piccoli | Il buttafuori non mi ha fatto entrare in discoteca | Mi hanno detto che per quelli come me non c'è posto | Il barista si è rifiutato di servirmi | Non ci hanno dato il tavolo perché avevamo il passeggino | Un hotel ci ha rifiutato perché siamo due uomini | Il negozio mi ha cacciato perché non compravo | Possono vietare l'ingresso ai bambini in un locale? | Mi hanno rifiutato perché ho la pelle nera | Ho un bar, posso mandare via un cliente maleducato?
+
+@ ar_malattia_annunciata_per_errore | sanità | malattia grave annunciata per errore o analisi scambiate
++ L'ospedale o il laboratorio rispondono dell'errore, anche se fatto da un loro dipendente. {l24:7 si avvalga dell'opera di esercenti la professione sanitaria}
++ Si può chiedere il danno per la paura vissuta e per le cure inutili, se la conseguenza è seria e provata. {cc:2059 Il danno non patrimoniale deve essere risarcito solo nei casi determinati dalla legge}
+> Chiedi subito la cartella e i campioni, e fai ripetere l'esame altrove. Conserva ricevute, permessi dal lavoro e certificati dello psicologo.
+? referto sbagliato; referto giusto; cure fatte nel frattempo
+~ Mi hanno detto che avevo pochi mesi di vita ed era sbagliato | Il laboratorio ha dato a me i risultati di un altro | Ho fatto la chemio per niente | Per una provetta scambiata pensavo di avere l'epatite | Il referto era di un'altra paziente con il mio cognome | Mi hanno operato per un tumore che non c'era | La biopsia era giusta ma l'hanno letta male | Per tre settimane ho creduto di avere una malattia mortale | L'esame prenatale diceva una malformazione e la bambina è sana | Mi hanno chiamato per dirmi che ero positivo ma non era vero
+
+@ ar_autopsia | persone | autopsia di un familiare
++ Se la morte fa sospettare un reato la decide il pubblico ministero, anche senza il consenso della famiglia. {dispattcpp:116 Se per la morte di una persona sorge sospetto di reato, il procuratore della Repubblica accerta la causa della morte e, se lo ravvisa necessario, ordina l'autopsia}
++ I familiari hanno diritto a essere avvisati e a mandare un proprio medico. {cpp:360 della facoltà di nominare consulenti tecnici}
+> Se invece siete voi a volerla, chiedetela subito con una denuncia, prima del funerale e soprattutto prima della cremazione.
+? cartella clinica; ora e luogo della morte; dubbi della famiglia
+~ Hanno aperto il corpo di mio padre senza avvisarci | Vorremmo sapere di che cosa è morta la mamma | Il magistrato ha bloccato il funerale per fare degli esami | Possiamo opporci all'autopsia di nostro figlio? | Chi paga l'autopsia chiesta dalla famiglia? | Quando ci ridanno la salma dopo l'esame? | Mio fratello è morto in carcere e vogliamo la verità | Possiamo mandare un nostro medico all'autopsia? | Dopo la cremazione si può ancora scoprire la causa della morte? | Il nonno è morto in casa di riposo e abbiamo dei sospetti
+
+@ ar_psicologo_figlio | famiglia | psicologo per un figlio minorenne
++ Per portare un minorenne dallo psicologo serve il consenso di tutti e due i genitori, ascoltando anche il ragazzo. {l219:3 è espresso o rifiutato dagli esercenti la responsabilità genitoriale o dal tutore tenendo conto della volontà della persona minore}
++ Se i genitori non sono d'accordo decide il giudice. {cc:337ter In caso di disaccordo la decisione è rimessa al giudice}
+> Lo psicologo può tenere per sé quello che il ragazzo gli racconta, ma deve dirvi come procede e se c'è un pericolo. Chiedi un incontro con tutti e due i genitori.
+? consenso firmato; eventuale sentenza di separazione; relazioni
+~ La mia ex porta il bambino in terapia senza dirmelo | Mio figlio vuole lo psicologo ma il padre non firma | La psicologa non mi racconta che cosa le dice mia figlia | Posso far smettere la terapia che ha iniziato l'altro genitore? | Lo sportello della scuola ha parlato con mia figlia senza chiedermi | Il terapeuta ha scritto una relazione contro di me | Serve la firma di tutti e due per la neuropsichiatra? | La psicologa del bambino parla solo con mia moglie | Il ragazzo si taglia e il papà dice che sono capricci
+
+@ ar_donatore | persone | donatore di seme o di ovuli e figlio nato
++ Chi dona non diventa genitore: non ha né diritti né doveri verso il bambino. {l40:9 il donatore di gameti non acquisisce alcuna relazione giuridica parentale con il nato} {l40:9 non puo' far valere nei suoi confronti alcun diritto ne' essere titolare di obblighi}
+> Vale per le donazioni fatte in un centro autorizzato. Per una donazione privata, fatta in casa fra conoscenti, le cose sono molto più incerte: serve un parere prima.
+? centro in cui è avvenuta; consensi firmati; anno
+~ Anni fa ho donato i miei ovociti, può cercarmi qualcuno? | Un ragazzo dice di essere nato dalla mia donazione | Chi dona il seme deve mantenere il bambino? | Sono nato da un donatore e vorrei sapere chi è | Il donatore può chiedere di vedere il figlio? | Un amico ci ha aiutato in casa e ora vuole fare il padre | Il bambino nato da ovuli donati eredita dalla donatrice? | Mio marito è sterile e abbiamo usato il seme di un altro | Ho donato all'estero e mi hanno scritto da un sito di DNA | Dopo la nascita mio marito può dire che non è figlio suo?
+
+@ ar_neonato_trovato | persone | bambino trovato abbandonato
++ Chi trova un neonato deve affidarlo subito a un ospedale o a una casa di cura. {dpr396:38 Chiunque trova un bambino abbandonato deve affidarlo ad un istituto o ad una casa di cura}
++ Chi fa finta di niente, davanti a un bambino abbandonato, commette un reato. {cp:593 omette di darne immediato avviso all'Autorità}
++ La madre può partorire in ospedale senza dare il suo nome. {dpr396:30 l'eventuale volontà della madre di non essere nominata}
+> Chiama il 112 e tieni il bambino al caldo. Avvisano loro il tribunale per i minorenni, che cerca una famiglia: chi lo trova non ha una precedenza per adottarlo.
+? luogo e ora; oggetti trovati con lui; testimoni
+~ C'era un neonato in una borsa davanti alla chiesa | Ho sentito piangere e ho trovato una bimba nel cassonetto | Possiamo tenere il bambino che abbiamo trovato? | Che cos'è la culla per la vita? | Una ragazza vuole lasciare il bambino appena nato | Mia figlia ha partorito di nascosto e non lo vuole | Hanno lasciato un bambino di due anni da solo al parco | Che cosa succede a un neonato abbandonato in ospedale? | Ho trovato un bambino piccolo che camminava da solo in strada | Chi dà il nome a un bimbo abbandonato?
+
+@ ar_nome_bambino | famiglia | nome da dare a un figlio
++ Non si può dare lo stesso nome del padre vivo o di un fratello vivo, né un nome ridicolo o vergognoso. {dpr396:34 E' vietato imporre al bambino lo stesso nome del padre vivente, di un fratello o di una sorella viventi, un cognome come nome, nomi ridicoli o vergognosi}
++ Si possono dare al massimo tre nomi. {dpr396:35 non superiori a tre}
+> Se l'ufficiale dello stato civile non è d'accordo, scrive lo stesso il nome e avvisa il procuratore: decide il tribunale. Dopo, per cambiarlo, si chiede al prefetto.
+? nome scelto; atto di nascita; nomi dei genitori e dei fratelli
+~ Vorremmo chiamare nostro figlio come il papà | Il Comune non accetta il nome che abbiamo scelto | Posso chiamare la bambina Blu? | Io e il mio compagno non siamo d'accordo sul nome della piccola | Quanti nomi si possono mettere a un bambino? | Mio marito ha registrato nostra figlia con un altro nome | Si può dare un nome straniero con lettere particolari? | Il secondo nome compare sulla carta d'identità? | Vogliamo un nome maschile per una femmina | Abbiamo cambiato idea sul nome dopo una settimana
+
+@ ar_casa_insieme_conviventi | famiglia | casa comprata insieme senza essere sposati
++ Ognuno è proprietario della quota scritta nell'atto; se non c'è scritto niente, sono metà e metà. {cc:1101 Le quote dei partecipanti alla comunione si presumono eguali}
++ Quando ci si lascia, uno può sempre chiedere di dividere o di vendere. {cc:1111 Ciascuno dei partecipanti può sempre domandare lo scioglimento della comunione}
+> Chi ha pagato di più deve provarlo: conserva i bonifici del mutuo e dei lavori. Se il mutuo è a nome di tutti e due, la banca può chiedere tutto a ciascuno.
+? atto di acquisto; mutuo; pagamenti di ognuno
+~ Io e il mio ragazzo abbiamo un appartamento a metà e ci lasciamo | La mia compagna vuole vendere la casa che abbiamo preso insieme | Ho pagato io l'anticipo ma siamo proprietari tutti e due | Il mio ex vive nella casa comune e io pago metà del mutuo | Il mutuo è mio ma la casa è a nome di lei | Lui non vuole vendere e non vuole comprare la mia parte | Abbiamo comprato insieme da fidanzati e il matrimonio è saltato | Posso affittare la mia metà della casa?
+
+@ ar_impianto_vicino_casa | ambiente | discarica, impianto o fabbrica che vogliono aprire vicino a casa
++ Per gli impianti grandi il progetto è pubblico: chiunque abbia interesse può leggerlo e mandare osservazioni entro sessanta giorni. {dlgs152:24 Entro il termine di sessanta giorni} {dlgs152:24 chiunque abbia interesse può prendere visione, sul sito web, del progetto}
++ Le autorizzazioni sbagliate si impugnano al TAR entro sessanta giorni. {cpa:29 si propone nel termine di decadenza di sessanta giorni}
+> Chiedi in Comune e in Regione se c'è una domanda aperta. Unirsi in un comitato divide le spese e dà più forza alle osservazioni.
+? nome del progetto; distanza da casa; avvisi pubblicati
+~ Vogliono costruire un inceneritore a trecento metri dal mio paese | Dietro la scuola apriranno un impianto per i rifiuti | Nel terreno accanto faranno un allevamento di polli | Il Comune ha dato il permesso per una centrale a biomasse | Possiamo fermare la discarica in collina? | Metteranno venti pale eoliche davanti a casa | Un'azienda chimica vuole ingrandirsi vicino al centro | Come facciamo a vedere il progetto dell'impianto? | Vogliono coprire i campi di pannelli solari | Siamo un gruppo di cittadini contro il nuovo termovalorizzatore
+
+@ ar_condono_negato | edilizia | condono negato o domanda di condono mai conclusa
++ I tre condoni sono del 1985, del 1994 e del 2003: oggi non se ne possono più chiedere, ma le vecchie domande vanno decise. {l47_1985:35 entro il termine perentorio del 30 novembre 1985} {dl269_2003:32 le opere abusive non sono comunque suscettibili di sanatoria}
++ Se il Comune non ha risposto per ventiquattro mesi, a certe condizioni la domanda si considera accolta, ma non dove ci sono vincoli. {l47_1985:35 decorso il termine perentorio di ventiquattro mesi dalla presentazione della domanda, quest'ultima si intende accolta} {l47_1985:33 vincoli imposti da leggi statali e regionali}
+> Il no del Comune si impugna al TAR entro sessanta giorni: dopo arriva l'ordine di demolizione. Un tecnico può verificare se è possibile una sanatoria normale.
+? domanda di condono; ricevute dell'oblazione; risposta del Comune
+~ Mio padre fece la domanda di condono nel 1986 e non hanno mai risposto | Devo vendere e c'è una pratica di condono aperta | Hanno rifiutato la sanatoria perché siamo in zona paesaggistica | Ho pagato l'oblazione e non ho il certificato | Mi chiedono altri soldi per un condono di trent'anni fa | Uscirà un nuovo condono edilizio? | Il condono del 2003 vale anche per la mansarda? | Dopo il no al condono mi obbligano a demolire | Come faccio a sapere se il condono di casa è stato rilasciato?
+
+@ ar_muro_portante | edilizia | porta o apertura in un muro portante
++ In casa propria non si possono fare lavori che mettono a rischio la stabilità del palazzo; bisogna avvisare prima l'amministratore. {cc:1122 non può eseguire opere che rechino danno alle parti comuni ovvero determinino pregiudizio alla stabilità} {cc:1122 In ogni caso è data preventiva notizia all'amministratore}
++ Serve il progetto di un tecnico, e nelle zone sismiche anche l'autorizzazione della Regione prima di iniziare. {dpr380:94 non si possono iniziare lavori senza preventiva autorizzazione}
+> Se il lavoro è già stato fatto senza permesso, chiama subito un ingegnere: si può spesso rinforzare e regolarizzare. Le crepe ai piani sopra si pagano.
+? progetto; permessi; foto prima e dopo
+~ Ho allargato il passaggio fra cucina e salotto togliendo un pezzo di muro | Il vicino di sotto ha buttato giù un muro portante | Dopo i lavori al piano terra ho le crepe in camera | Posso aprire una porta tra due appartamenti che ho comprato? | L'impresa ha tagliato una trave senza dirmi niente | Serve il permesso del condominio per bucare un muro maestro? | Il negozio sotto ha tolto un pilastro | Come regolarizzo un'apertura fatta dal vecchio proprietario? | Ho fatto un'architrave e il Comune mi ha bloccato | Voglio unire due stanze ma il muro è di pietra spesso
+
+@ ar_tecnico_parcella_incompleta | contratti | architetto o geometra che vuole tutta la parcella senza aver finito
++ Se il lavoro si ferma, si paga quello che è stato fatto davvero, più le spese. {cc:2237 rimborsando al prestatore d'opera le spese sostenute e pagando il compenso per l'opera svolta}
++ Se il prezzo non era stato concordato, lo decide il giudice, secondo l'importanza dell'opera. {cc:2233 è determinato dal giudice} {cc:2233 adeguata all'importanza dell'opera e al decoro della professione}
+> Chiedi l'elenco delle prestazioni fatte e delle date, e ricorda che il preventivo scritto è obbligatorio. Puoi rivolgerti all'ordine per un parere sul conto.
+? incarico e preventivo; elaborati consegnati; pagamenti fatti
+~ Il geometra non ha presentato la pratica e chiede il saldo | L'architetto è sparito a metà lavori e mi manda la fattura | Ho pagato tutto l'ingegnere ma il progetto è fermo | Il tecnico vuole il doppio di quanto avevamo detto | Voglio cambiare architetto, che cosa gli devo? | Non avevo firmato nessun preventivo con il geometra | Il progettista non mi consegna i disegni finché non pago | Il direttore dei lavori non è mai venuto in cantiere | L'architetto si tiene i file del progetto | Il geometra ha smesso di rispondere dopo l'acconto
+
+@ ar_ponteggio_rimasto | condominio | ponteggio lasciato per mesi sul palazzo
++ Se i lavori sono fermi il condominio può dare all'impresa un termine: passato quello, il contratto finisce e si chiedono i danni. {cc:1662 può fissare un congruo termine entro il quale l'appaltatore si deve conformare a tali condizioni} {cc:1662 trascorso inutilmente il termine stabilito, il contratto è risoluto}
+> Chiedi all'amministratore di mandare la diffida e di verificare la penale per il ritardo. Se dal ponteggio entrano i ladri, può risponderne l'impresa.
+? contratto d'appalto; data di fine lavori; foto
+~ Da otto mesi viviamo al buio per i teli del cantiere | I lavori della facciata sono fermi e il ponteggio resta lì | Chi deve togliere l'impalcatura se la ditta è fallita? | Non posso aprire le finestre per colpa dei tubi del ponteggio | Il condominio non fa niente per il cantiere abbandonato | Paghiamo l'occupazione del suolo per un ponteggio inutile | L'impresa non smonta finché non paghiamo | Ho perso l'affitto estivo perché la casa era coperta dalle impalcature | I lavori dovevano finire a maggio e siamo a dicembre
+
+@ ar_centro_commerciale | impresa | negozio dentro un centro commerciale
++ Di solito non è un affitto normale ma l'affitto di un ramo d'azienda: durata minima e indennità dell'affitto dei negozi non si applicano. {cc:2562 si applicano anche nel caso di affitto dell'azienda}
++ L'indennità per la perdita dei clienti spetta solo nelle vere locazioni di negozi. {l392:34 il conduttore ha diritto, per le attività indicate} {l392:34 ad una indennità pari a 18 mensilità dell'ultimo canone corrisposto}
+> Se però ti hanno dato solo i muri vuoti, il giudice può considerarlo una vera locazione. Fai leggere il contratto prima della scadenza.
+? contratto; licenza e chi la possiede; lettera di disdetta
+~ La galleria commerciale non mi rinnova il contratto | Ho un chiosco in un ipermercato e mi mandano via | Il centro vuole una percentuale sugli incassi | Mi obbligano ad aprire anche la domenica | Dentro la galleria non viene più nessuno e io pago lo stesso | Mi hanno spostato in un angolo del centro | Le spese comuni dell'outlet sono raddoppiate | Ho diritto alla buonuscita se lascio il negozio nella galleria? | La direzione del centro mi chiede la fideiussione | Posso vendere il mio negozio che sta in un centro commerciale?
+
+@ ar_ospite_non_esce | proprietà | ospite o cliente di una casa vacanze che non se ne va
++ Finito il periodo, chi resta deve pagare fino a quando riconsegna la casa, più i danni. {cc:1591 è tenuto a dare al locatore il corrispettivo convenuto fino alla riconsegna}
++ Per farlo uscire si usa lo sfratto per fine del contratto. {cpc:657 Può altresì intimare lo sfratto, con la contestuale citazione per la convalida, dopo la scadenza del contratto}
+> Non staccare la luce e non cambiare la serratura: rischi una denuncia. Se non c'è mai stato un contratto, per esempio un amico ospitato, si manda una lettera con una data e poi si va dal giudice.
+? prenotazione o contratto; messaggi; documento dell'ospite
+~ La signora doveva partire domenica e occupa ancora la camera | Il turista ha cambiato idea e non lascia l'appartamento | Un cliente dell'agriturismo dice che ormai abita qui | Mio cognato dorme sul divano da un anno e non se ne va | Come mando via una persona che ho fatto entrare io? | L'ospite ha portato la residenza a casa mia | La prenotazione è finita e non mi ridanno le chiavi | Ho affittato per il mese di agosto e a ottobre sono ancora dentro | La ex di mio figlio vive in casa mia e non vuole uscire
+
+@ ar_cliente_annulla_ordine | impresa | cliente che annulla un lavoro o un ordine già pronto
++ Chi ha ordinato un lavoro può fermarlo, ma deve pagare spese, lavoro fatto e guadagno perso. {cc:1671 purché tenga indenne l'appaltatore delle spese sostenute, dei lavori eseguiti e del mancato guadagno}
++ Se invece era una vendita, il contratto vale: puoi pretendere il prezzo oppure sciogliere tutto e chiedere i danni. {cc:1453 può a sua scelta chiedere l'adempimento o la risoluzione del contratto}
+> Prima manda una PEC con una data per il ritiro. Se il cliente è un privato che ha comprato a distanza, può avere quattordici giorni per ripensarci, ma non per le cose fatte su misura.
+? ordine firmato; spese già fatte; messaggi di annullamento
+~ Ho fatto una cucina su misura e il cliente non la vuole più | Mi hanno disdetto il catering il giorno prima | Il cliente non ritira la merce che ha ordinato | Avevo già comprato il materiale e hanno annullato i lavori | Un'azienda ha cancellato la commessa a metà | Ho cinquecento magliette stampate che nessuno paga | La sposa ha annullato l'abito già cucito | Posso tenermi l'acconto se il cliente ci ripensa? | Ho rifiutato altri lavori per uno che poi ha disdetto | Il cliente dice che l'ordine era solo un'idea
+
+@ ar_rendita_catastale | fisco | rendita catastale aumentata
++ Il catasto deve essere sempre aggiornato, e chi modifica la casa deve dichiararlo. {rdl652:20 sono obbligati a denunciare} {rdl652:17 le mutazioni che avvengono}
++ La nuova rendita si contesta davanti alla Corte di giustizia tributaria entro sessanta giorni da quando ti arriva l'avviso. {dlgs546:21 entro sessanta giorni dalla data di notificazione dell'atto impugnato}
+> Dalla rendita dipendono IMU, registro e ISEE. Fai controllare a un geometra categoria, classe e vani: spesso c'è un errore nei metri o nella planimetria.
+? avviso ricevuto e data; planimetria; rendite di case simili
+~ L'Agenzia ha cambiato la categoria della mia casa | La rendita è passata da quattrocento a mille euro | Mi dicono che l'appartamento è signorile e invece è popolare | L'IMU è aumentata perché hanno rivisto il catasto | Il Comune ha chiesto di aggiornare la rendita della mia via | Nella planimetria c'è una stanza in più che non esiste | Come si corregge un errore al catasto? | Ho rifatto i bagni, devo aggiornare il catasto? | Mi hanno messo la villa in A/8 | Il garage risulta come negozio
+
+@ ar_erba_alta_multa | pubblica amministrazione | multa del Comune per un regolamento o un'ordinanza
++ Chi non rispetta un regolamento comunale, o un'ordinanza del sindaco, paga da venticinque a cinquecento euro, se la legge non dice altro. {tuel:7bis da 25 euro a 500 euro} {tuel:7bis si applica anche alle violazioni alle ordinanze adottate dal sindaco}
++ Entro trenta giorni si possono mandare scritti difensivi. {l689:18 Entro il termine di trenta giorni dalla data della contestazione o notificazione della violazione}
+> Pagare entro sessanta giorni la somma ridotta chiude tutto. Se invece vuoi contestare, non pagare e scrivi al Comune.
+? verbale; regolamento o ordinanza citati; foto
+~ Mi hanno multato perché il mio terreno era pieno di erbacce | Verbale per aver lavato la macchina in strada | Ho steso i panni sul balcone e il Comune mi ha sanzionato | Multa per aver mangiato seduto sulle scale di un monumento | Il sindaco obbliga a tagliare le siepi sulla via | Mi hanno fatto pagare perché giocavo a pallone in piazza | Ho acceso un fuoco per bruciare le potature e mi hanno multato | Sanzione per aver annaffiato il giardino d'estate | Il vigile mi ha multato per la bottiglia di vetro dopo le dieci | Ho lasciato la bici legata a un palo e me l'hanno tolta con una multa
+
+@ ar_volantini | pubblica amministrazione | volantini, manifesti e affissioni
++ Affiggere fuori dagli spazi autorizzati o senza permesso è punito con una sanzione. {cp:663 affigge scritti o disegni} {cp:663 è punito con la sanzione amministrativa pecuniaria}
++ Dire e diffondere le proprie idee per iscritto è però un diritto. {cost:21 Tutti hanno diritto di manifestare liberamente il proprio pensiero con la parola, lo scritto e ogni altro mezzo di diffusione}
+> Prima di stampare chiedi in Comune gli spazi e la tassa da pagare. Di solito la sanzione arriva a chi è pubblicizzato, non a chi incolla.
+? verbale; luogo dell'affissione; foto del manifesto
+~ Ho attaccato dei fogli per cercare il mio gatto e mi è arrivato un verbale | Distribuivo inviti davanti alla stazione e mi hanno fermato | La mia palestra è stata multata per i manifesti sui pali | Posso mettere volantini sui parabrezza delle auto? | Hanno strappato i miei manifesti elettorali | L'agenzia ha affisso abusivamente la mia pubblicità | Serve un permesso per dare volantini in strada? | Il condominio può vietare la pubblicità nelle cassette? | Ho appeso uno striscione al balcone e lo hanno tolto | Mi hanno sanzionato per un cartello vendesi sulla recinzione
+
+@ ar_artista_di_strada | pubblica amministrazione | musicista o artista di strada multato
++ Per suonare o esibirsi in strada valgono le regole del Comune: chi non le rispetta paga da venticinque a cinquecento euro. {tuel:7bis da 25 euro a 500 euro}
++ Se ti hanno preso lo strumento puoi opporti subito, senza bollo: se non rispondono entro dieci giorni, l'opposizione è accolta. {l689:19 possono, anche immediatamente, proporre opposizione} {l689:19 Se non è rigettata entro questo termine, l'opposizione si intende accolta}
+> Guarda il regolamento sugli artisti di strada: molti Comuni chiedono solo una prenotazione. Per la musica di altri autori può servire anche la SIAE.
+? verbale di sequestro; regolamento comunale; prova che lo strumento è tuo
+~ I vigili mi hanno tolto la chitarra in centro | Faccio il mimo in piazza e mi hanno multato | Posso suonare il violino per strada? | Mi hanno portato via l'amplificatore mentre cantavo | Dipingo ritratti sul lungomare senza permesso | Quanto tempo posso esibirmi nello stesso posto? | Faccio giocoleria ai semafori | Un negoziante chiama sempre la polizia quando suono | Vorrei vendere i miei disegni sul marciapiede | Il cappello con le offerte va dichiarato?
+
+@ ar_manifestazione | pubblica amministrazione | organizzare una manifestazione o un corteo
++ Riunirsi è un diritto. Per una piazza o una strada basta avvisare il questore almeno tre giorni prima. {cost:17 I cittadini hanno diritto di riunirsi pacificamente e senz'armi} {tulps:18 devono darne avviso, almeno tre giorni prima, al questore}
++ La possono vietare solo per motivi provati di sicurezza. {cost:17 che possono vietarle soltanto per comprovati motivi di sicurezza o di incolumità pubblica}
++ Chi la organizza senza avviso paga da mille a diecimila euro. {tulps:18 a euro 10.000}
+> Nell'avviso scrivi giorno, ora, luogo, percorso, scopo e nomi degli organizzatori. Per il palco e l'impianto audio serve anche il permesso del Comune.
+? data e percorso; numero di persone previste; organizzatori
+~ Vogliamo fare un corteo contro la chiusura dell'ospedale | Serve il permesso per un sit in davanti al Comune? | La questura ci ha vietato la marcia | Quanti giorni prima devo avvisare per una manifestazione? | Siamo venti mamme e vogliamo protestare davanti alla scuola | Mi hanno multato perché ho organizzato un presidio | Posso fare un comizio in piazza? | Abbiamo cambiato il percorso all'ultimo momento | Una fiaccolata deve essere comunicata? | Chi paga i danni se durante il corteo succede qualcosa?
+
+@ ar_spari_in_aria | penale | sparare in aria o botti pericolosi
++ Sparare, o accendere fuochi e razzi in un luogo abitato senza licenza, è un reato. {cp:703 in un luogo abitato o nelle sue adiacenze} {cp:703 spara armi da fuoco, accende fuochi d'artificio, o lancia razzi}
++ Se c'era molta gente si rischia anche l'arresto fino a un mese. {cp:703 la pena è dell'arresto fino a un mese}
+> Per chi ha il porto d'armi c'è un'altra conseguenza: il prefetto può vietare di tenere armi. Se qualcuno si è ferito, ci sono le lesioni.
+? arma e licenza; luogo; eventuali feriti o danni
+~ A mezzanotte mio zio ha sparato dal balcone | Ho tirato due colpi in aria per festeggiare | I vicini lanciano petardi enormi ogni sera | Un razzo ha bruciato la mia tenda | Mi hanno sequestrato i fuochi d'artificio in macchina | Con la pistola a salve si può sparare in giardino? | Un petardo ha ferito la mano di mio figlio | Hanno esploso colpi al matrimonio di mio cugino | Posso fare i fuochi per il compleanno in campagna?
+
+@ ar_abuso_su_bambino | penale | adulto che ha toccato o molestato un bambino
++ Qualsiasi atto sessuale con chi ha meno di quattordici anni è un reato gravissimo, anche senza violenza. {cp:609quater compie atti sessuali con persona che, al momento del fatto} {cp:609quater non ha compiuto gli anni quattordici}
++ Se l'adulto è un parente, un insegnante o un'altra persona a cui il minore è affidato, il limite sale a sedici anni. {cp:609quater non ha compiuto gli anni sedici, quando il colpevole sia l'ascendente}
++ Per questi fatti si procede anche senza querela. {cp:609septies commesso nei confronti di persona che al momento del fatto non ha compiuto gli anni diciotto}
+> Non interrogare il bambino e non affrontare l'adulto: scrivi le parole esatte che ha detto e vai dai carabinieri o in procura. Il bambino sarà ascoltato con uno psicologo.
+? parole del bambino e data; chi era presente; eventuali referti
+~ Mia figlia di sette anni dice che lo zio la tocca | Il maestro di nuoto entra negli spogliatoi delle bambine | Mio nipote mi ha raccontato una cosa brutta sul nonno | Un allenatore ha baciato una ragazzina di dodici anni | Che cosa faccio se sospetto un abuso all'asilo? | Il compagno di mia sorella dorme con la bambina | Mia figlia non vuole più andare dal prete | Da piccola sono stata abusata, posso ancora denunciare?
+
+@ ar_pena_finita | penale | pena finita e detenuto non ancora liberato
++ Nel calcolo della pena si conta anche il tempo passato in carcere prima della condanna. {cpp:657 computa il periodo di custodia cautelare subita per lo stesso o per altro reato}
++ Se il titolo non vale più, il giudice dell'esecuzione ferma tutto e ordina la liberazione. {cpp:670 la liberazione dell'interessato}
+> Chiedi in matricola il foglio con la data di fine pena e fallo ricontrollare: contano anche i giorni di liberazione anticipata, quarantacinque ogni sei mesi. Per i giorni in più si può chiedere un indennizzo.
+? ordine di esecuzione; data di fine pena; giorni già scontati
+~ Mio padre doveva uscire lunedì ed è ancora dentro | Hanno sbagliato a contare i mesi di carcere | Quando esce mio figlio se gli hanno dato tre anni? | I mesi ai domiciliari contano per la pena? | Non gli hanno tolto i giorni per la buona condotta | È uscita una nuova legge e il reato non c'è più, ma lui è in cella | Ha scontato dieci giorni in più del dovuto | Chi fa il calcolo della fine della pena? | Aveva già fatto un anno prima della sentenza | La matricola dice una data e l'avvocato un'altra
+
+@ ar_cittadinanza_negata | stranieri | cittadinanza italiana negata
++ Alcune condanne la impediscono, a meno che ci sia stata la riabilitazione. {l91:6 Precludono l'acquisto della cittadinanza} {l91:6 riabilitazione}
++ Negli altri casi l'amministrazione valuta tutta la storia della persona, ma deve spiegare il motivo del no. {l241:3 Ogni provvedimento amministrativo} {l241:3 deve essere motivato}
++ La domanda respinta si può ripresentare dopo cinque anni. {l91:8 L'istanza respinta puo' essere riproposta dopo cinque anni dall'emanazione del provvedimento}
+> Prima del no arriva un preavviso: rispondi entro il termine che indica, con documenti. Contro il rifiuto c'è il TAR, entro sessanta giorni.
+? decreto o preavviso di rifiuto; casellario; redditi degli ultimi anni
+~ Il ministero dice che il mio reddito è basso | Ho avuto un decreto penale e ora niente cittadinanza | Mio fratello ha dei precedenti e hanno detto no a me | Quando posso rifare la domanda dopo il rifiuto? | Dicono che mancano anni di residenza ma non è vero | Un vecchio furto mi blocca la cittadinanza | Devo fare ricorso al TAR per la cittadinanza? | Dopo undici anni in Italia la prefettura non mi dà la cittadinanza | Il decreto dice che non sono abbastanza integrato
+
+@ ar_assumere_badante | lavoro | assumere in regola una colf, una badante o una baby sitter
++ La famiglia può assumere direttamente. {l339_1958:2 L'assunzione del personale domestico avviene direttamente}
++ La paga va data puntualmente, almeno ogni mese. {l339_1958:6 corrispondere puntualmente al lavoratore la remunerazione}
++ Il lavoratore ha un giorno intero di riposo a settimana, o due mezze giornate, e otto ore di riposo di notte. {l339_1958:7 un riposo settimanale di una giornata intera} {l339_1958:8 non meno di 8 ore, consecutive di riposo notturno}
+> Prima che inizi, comunica l'assunzione all'INPS sul sito o con un patronato e fai firmare una lettera con ore, paga e mansioni. I contributi si pagano ogni tre mesi.
+? ore a settimana; convivenza; data di inizio; documenti del lavoratore
+~ Mia madre ha bisogno di una badante, come la assumo? | Voglio mettere in regola la signora che mi pulisce casa | Come si fa il contratto a una baby sitter? | Quanto mi costa una colf in regola per dieci ore? | Posso assumere una badante straniera? | Che documenti chiedo alla donna delle pulizie prima di prenderla? | Devo comunicare all'INPS che ho preso una persona per la nonna | La badante inizia lunedì, che cosa devo fare prima? | Posso prendere una colf in prova? | Una signora viene due ore a settimana, serve il contratto?

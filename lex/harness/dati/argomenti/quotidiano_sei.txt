@@ -1,0 +1,334 @@
+# Vita di tutti i giorni: situazioni raccontate dai clienti e rimaste senza un argomento preciso (28/12/2026).
+
+@ ar_permessi_rol_negati | lavoro | permessi e ferie maturati che il datore non concede
++ Hai diritto ogni anno a un periodo di ferie pagate. Il periodo lo sceglie il datore, che però deve tenere conto anche dei tuoi interessi. {cc:2109 tenuto conto delle esigenze dell'impresa e degli interessi del prestatore}
++ Le ferie sono di almeno quattro settimane l'anno. {dlgs66:10 non inferiore a quattro settimane}
++ Le quattro settimane di legge non si possono scambiare con dei soldi, salvo quando il rapporto finisce. {dlgs66:10 non può essere sostituito dalla relativa indennità per ferie non godute, salvo il caso di risoluzione del rapporto di lavoro}
+> I permessi in più, quelli chiamati ROL o ex festività, li prevede il contratto collettivo: quante ore sono e che cosa succede se non si usano si legge lì.
+> Chiedi i permessi per iscritto e conserva la risposta: un rifiuto senza motivo, ripetuto, si contesta con una lettera.
+? contratto collettivo applicato; ore maturate in busta paga; richieste fatte e risposte
+~ Ho cento ore di permessi arretrati e il capo mi dice sempre di no | Non riesco mai a usare i ROL che ho in busta paga | Ogni volta che chiedo un giorno di permesso mi rispondono che c'è troppo lavoro | In busta paga vedo ore di permesso che non mi fanno mai prendere | L'ufficio personale respinge tutte le mie richieste di permesso | I permessi maturati spariscono a fine anno senza che li abbia usati | Vorrei usare le ore di permesso ma l'azienda le rifiuta | Il capo reparto non mi firma mai il permesso di due ore | I ROL accumulati posso farmeli pagare se non me li danno? | Al supermercato dove lavoro nessuno riesce a smaltire i permessi
+
+@ ar_bonus_nido | famiglia | bonus per l'asilo nido
++ Per pagare la retta del nido, pubblico o privato, la legge riconosce un buono di base di 1.500 euro l'anno. {l232_2016:1 per il pagamento di rette relative alla frequenza di asili nido pubblici e privati} {l232_2016:1 elevato a 1.500 euro su base annua}
++ L'aiuto cresce se l'ISEE è basso: per i nati dal 1° gennaio 2024, con un ISEE fino a 40.000 euro, l'aumento è di 2.100 euro. {l232_2016:1 per i nuclei familiari con un valore dell'ISEE fino a 40.000 euro} {l232_2016:1 e' elevato a 2.100 euro}
++ Lo paga l'INPS al genitore che lo chiede, dopo aver visto i documenti dell'iscrizione e del pagamento della retta. {l232_2016:1 Il buono e' corrisposto dall'INPS al genitore richiedente, previa presentazione di idonea documentazione}
+> La domanda si fa sul sito dell'INPS o con un patronato; le ricevute delle rette si caricano man mano.
+> Se l'INPS respinge la domanda o non paga, guarda il motivo scritto nella tua area personale: spesso manca una ricevuta. Contro il rifiuto si può fare ricorso.
+? data di nascita del bambino; ISEE; ricevute delle rette; risposta dell'INPS
+~ L'INPS non mi ha pagato il bonus nido | Ho chiesto il rimborso delle rette del nido e non arriva niente | Mi hanno respinto la domanda per il bonus dell'asilo nido | Quanto spetta di aiuto per la retta dell'asilo nido? | Ho pagato il nido privato e vorrei il contributo dello Stato | Il bonus per il nido è arrivato più basso del previsto | Posso avere il bonus nido con un ISEE di trentamila euro? | Mia figlia va al nido e non so come chiedere il contributo | Ho dimenticato di caricare le ricevute della retta del nido | La struttura del nido è privata, ho diritto lo stesso al buono?
+
+@ ar_societa_di_comodo | fisco | società che incassa troppo poco per il Fisco
++ Una società con immobili o altri beni che incassa meno di una soglia minima è trattata dal Fisco come non operativa: è la cosiddetta società di comodo. {l724:30 si considerano non operativi se l'ammontare complessivo dei ricavi}
++ Per queste società il Fisco presume un reddito minimo, calcolato in percentuale sui beni che possiedono. {l724:30 si presume che il reddito del periodo di imposta non sia inferiore}
++ Se una situazione oggettiva ha impedito di arrivare ai ricavi richiesti, la società può chiedere all'Agenzia delle Entrate di non applicare queste regole. {l724:30 In presenza di oggettive situazioni che hanno reso impossibile il conseguimento dei ricavi} {l724:30 puo' interpellare l'amministrazione}
+> Sono escluse alcune società, per esempio quelle nel primo periodo d'imposta e quelle con almeno cinquanta soci.
+> Raccogli le prove della situazione oggettiva: casa sfitta malgrado gli annunci, lavori in corso, inquilino che non paga, permessi negati.
+? tipo di società; beni posseduti; ricavi degli ultimi tre anni; motivo dei ricavi bassi
+~ Il Fisco dice che la mia è una società di comodo | La nostra srl possiede solo un capannone sfitto e ci chiedono tasse | Abbiamo una società che non lavora da anni e paghiamo le imposte lo stesso | Il commercialista dice che non superiamo il test di operatività | La società immobiliare di famiglia non incassa niente e il Fisco presume un reddito | Mi tassano una società ferma come se guadagnasse | La srl ha due appartamenti che non riesco ad affittare | Che cosa rischia una società senza ricavi? | Ci hanno bloccato il credito IVA perché siamo una società non operativa | L'Agenzia contesta che la società serve solo a tenere la villa
+
+@ ar_cassonetti_finestra | casa | cassonetti dei rifiuti vicino a casa
++ I cassonetti devono stare in un punto che non crei pericolo o intralcio alla circolazione. {dlgs285:25 devono essere collocati in modo da non arrecare pericolo od intralcio alla circolazione}
++ Gli odori che superano la normale tollerabilità si possono contestare, tenendo conto anche delle condizioni dei luoghi. {cc:844 se non superano la normale tollerabilità, avuto anche riguardo alla condizione dei luoghi}
+> Il posto lo decidono il Comune e l'azienda dei rifiuti: la prima mossa è una richiesta scritta di spostamento, con foto, orari e distanza dalle finestre.
+> Se la richiesta resta senza risposta, si può mettere in mora il Comune. Per odori forti e insetti si può segnalare anche alla ASL.
+? foto e distanza dalle finestre; regolamento comunale dei rifiuti; richieste già fatte
+~ Il Comune ha messo i cassonetti sotto la mia finestra | I bidoni della spazzatura sono davanti alla porta di casa mia | La puzza dei cassonetti entra in camera da letto | Vorrei far spostare i contenitori dei rifiuti da davanti al negozio | Hanno piazzato l'isola ecologica attaccata al mio giardino | D'estate non posso aprire le finestre per l'odore dei bidoni | I cassonetti coprono l'uscita del mio garage | Ho chiesto dieci volte di togliere i bidoni e nessuno risponde | Il camion della spazzatura svuota i cassonetti alle cinque sotto casa mia | I contenitori del vetro sono proprio davanti alla mia vetrina
+
+@ ar_contributo_revocato | pubblica amministrazione | contributo pubblico revocato o chiesto indietro
++ Prima di toglierti un contributo l'ente deve di regola avvisarti che ha aperto il procedimento. {l241:7 l'avvio del procedimento stesso è comunicato}
++ La decisione deve spiegare i fatti e le ragioni. {l241:3 La motivazione deve indicare i presupposti di fatto e le ragioni giuridiche}
++ Se il contributo era stato dato per errore, l'ente può annullarlo entro sei mesi al massimo, tenendo conto anche dei tuoi interessi. {l241:21novies entro un termine ragionevole, comunque non superiore a} {l241:21novies di attribuzione di vantaggi economici}
++ Se lo revoca per un interesse pubblico sopravvenuto e ti causa un danno, deve pagarti un indennizzo. {l241:21quinquies l'amministrazione ha l'obbligo di provvedere al loro indennizzo}
+> Il limite dei sei mesi non protegge chi ha avuto il contributo con dichiarazioni false.
+> Per capire a quale giudice rivolgersi conta il motivo: se ti contestano di non aver rispettato gli impegni decide di solito il giudice civile; se l'ente ripensa alla concessione decide il TAR. Il termine del TAR è di sessanta giorni.
+? provvedimento e data in cui è arrivato; bando; motivo indicato; spese fatte e documentate
+~ La Regione vuole indietro il contributo che mi aveva dato | Mi hanno revocato il finanziamento a fondo perduto | L'ente mi chiede di restituire i soldi del bando già spesi | Ho preso un contributo europeo per l'azienda e ora lo rivogliono | Hanno annullato il contributo due anni dopo averlo concesso | Dicono che ho rendicontato male e devo ridare tutto | Il GAL ha revocato il finanziamento dell'agriturismo | Mi tolgono l'aiuto regionale perché ho finito i lavori in ritardo | Mi è arrivata una revoca del contributo senza nessun avviso | Il ministero chiede la restituzione dell'incentivo per i macchinari
+
+@ ar_esami_persi | salute | esami o referti persi dall'ospedale o dal laboratorio
++ La struttura sanitaria, pubblica o privata, deve darti la documentazione disponibile entro sette giorni dalla richiesta; quello che manca entro trenta giorni. {l24:4 entro sette giorni dalla presentazione della richiesta da parte degli interessati aventi diritto} {l24:4 entro il termine massimo di trenta giorni}
++ Chi tiene i tuoi dati deve proteggerli con misure adeguate al rischio. {gdpr:32 mettono in atto misure tecniche e organizzative adeguate per garantire un livello di sicurezza adeguato al rischio}
++ La struttura che non esegue bene la prestazione risponde del danno, se non prova che la causa non dipende da lei. {cc:1218 è tenuto al risarcimento del danno, se non prova che l'inadempimento o il ritardo è stato determinato da impossibilità della prestazione derivante da causa a lui non imputabile}
+> Chiedi per iscritto dove sono finiti gli esami e fatti dare una risposta scritta con la data dello smarrimento.
+> Il danno più serio è quello alla salute: se per il ritardo una malattia è stata scoperta tardi, serve il parere di un medico legale.
+? esami fatti e data; ricevute del ticket; richieste e risposte; conseguenze sulla salute
+~ Il laboratorio non trova più il mio campione di sangue | Hanno smarrito la biopsia e devo rifare tutto | Il referto della risonanza è sparito | Mi hanno detto che le mie lastre non si trovano | Ho dovuto ripetere l'esame perché l'ospedale aveva perso il risultato | La clinica non riesce a darmi gli esiti delle analisi | Per colpa degli esami smarriti la diagnosi è arrivata tardi | Hanno scambiato il mio referto e l'originale non c'è più | Il vetrino dell'esame istologico è andato perduto
+
+@ ar_garage_custodito | contratti | auto rubata o danneggiata in un garage custodito
++ Quando lasci l'auto a chi si impegna a custodirla, il gestore riceve la cosa con l'obbligo di custodirla e di restituirla. {cc:1766 con l'obbligo di custodirla e di restituirla in natura}
++ Il gestore deve custodire con la diligenza del buon padre di famiglia. {cc:1768 la diligenza del buon padre di famiglia}
++ Si libera solo se l'auto gli è stata tolta per un fatto che non dipende da lui, e deve avvisarti subito. {cc:1780 in conseguenza di un fatto a lui non imputabile} {cc:1780 denunziare immediatamente al depositante il fatto}
+> Conta che cosa hai comprato: un garage con personale, sbarra e consegna delle chiavi è custodia; le strisce blu sono solo occupazione di un posto.
+> Il cartello «non si risponde dei furti» non basta da solo a togliere la responsabilità a chi si è impegnato a custodire.
+> Fai subito la denuncia, conserva lo scontrino o il tagliando e scrivi al gestore; se hai la polizza furto avvisa anche la compagnia.
+? tagliando o abbonamento; condizioni scritte del parcheggio; denuncia; polizza furto
+~ Ho lasciato l'auto in un garage custodito e l'hanno rubata | Il gestore del parcheggio dice che non risponde dei furti | Ho dato le chiavi al garagista e l'auto è sparita | Al parcheggio dell'aeroporto hanno rubato la mia auto | Il parcheggiatore dell'albergo ha ammaccato la macchina | Nell'autorimessa a ore mi hanno rubato le ruote | Il custode del garage si è fatto portare via la moto | Dal box a pagamento con la sbarra è sparito il mio furgone | Avevo il tagliando del parcheggio custodito e la macchina non c'era più | Il garage sotto l'ufficio mi ha restituito l'auto con il paraurti rotto
+
+@ ar_agenzia_matrimoniale | consumatori | agenzia matrimoniale o di incontri che non mantiene le promesse
++ Se l'agenzia non fa quello che ha promesso, puoi chiedere che lo faccia oppure chiudere il contratto, e in tutti e due i casi il risarcimento. {cc:1453 l'altro può a sua scelta chiedere l'adempimento o la risoluzione del contratto, salvo, in ogni caso, il risarcimento del danno}
++ Sono sospette le clausole che creano a tuo carico un forte squilibrio di diritti e obblighi. {dlgs206:33 un significativo squilibrio dei diritti e degli obblighi derivanti dal contratto}
++ Se una clausola scritta si può leggere in due modi, vale la lettura più favorevole a te. {dlgs206:35 prevale l'interpretazione più favorevole al consumatore}
++ Se hai firmato a casa tua, per telefono o in rete, hai di regola quattordici giorni per ripensarci. {dlgs206:52 un periodo di quattordici giorni per recedere}
+> L'agenzia non può garantire l'amore, ma deve presentare persone reali e nel numero promesso: controlla che cosa dice il contratto.
+> Se le persone presentate erano inventate può esserci una truffa: la querela si fa entro tre mesi.
+? contratto firmato e dove; somme pagate; incontri promessi e fatti; messaggi con l'agenzia
+~ Ho pagato un'agenzia matrimoniale e non mi ha presentato nessuno | L'agenzia di incontri vuole altri soldi | Mi sono iscritta a un'agenzia per cuori solitari e non mantiene le promesse | Ho firmato un contratto da duemila euro per trovare un compagno | L'agenzia per single mi ha fatto conoscere persone finte | Vorrei disdire il contratto con l'agenzia matrimoniale | Mi avevano promesso dieci incontri e ne ho avuto uno | L'agenzia di incontri non mi restituisce la quota | Mio padre vedovo ha pagato un'agenzia per trovare moglie | Il sito di incontri mi addebita l'abbonamento ogni mese
+
+@ ar_maga | penale | soldi dati a un mago, a una cartomante o a un guaritore
++ Chi con l'inganno ti fa cadere in errore e ti prende dei soldi commette una truffa. {cp:640 con artifizi o raggiri, inducendo taluno in errore}
++ Il mestiere di ciarlatano è vietato. {tulps:121 È vietato il mestiere di ciarlatano}
++ Chi inganna pubblicamente approfittando della credulità della gente rischia anche una sanzione da 5.000 a 15.000 euro, se può nascerne un turbamento dell'ordine pubblico. {cp:661 di abusare della credulità popolare} {cp:661 alla sanzione amministrativa pecuniaria da euro 5.000 a euro 15.000}
+> La querela per truffa si fa entro tre mesi da quando hai capito l'inganno.
+> Se ti ha minacciato di disgrazie o malefici per farti pagare, il fatto è più grave: racconta le parole usate.
+> Conserva bonifici, ricariche, messaggi e registrazioni delle telefonate a cui hai partecipato. Se chi ha pagato è una persona fragile, dillo subito.
+? somme date e come; messaggi e telefonate; minacce; quando si è capito l'inganno
+~ Ho dato migliaia di euro a una maga per togliere il malocchio | Una cartomante ha convinto mia madre a pagare ogni settimana | Un guaritore ci ha promesso di curare mio padre e ha preso i soldi | Il mago dice che se non pago mi succederà una disgrazia | Mia zia manda soldi a una sensitiva vista in televisione | Mi hanno spillato soldi per un rito contro la sfortuna | Una veggente al telefono mi ha fatto spendere tutto lo stipendio | Il santone chiede offerte sempre più alte a mia sorella | Ho comprato amuleti da un mago e mi sento preso in giro | La cartomante mi minaccia se smetto di pagarla
+
+@ ar_unit_linked | banca e assicurazioni | polizza di investimento che ha perso valore
++ Chi vende questi prodotti deve essere diligente, corretto e trasparente. {tuf:21 comportarsi con diligenza, correttezza e trasparenza, per servire al meglio l'interesse dei clienti}
++ Prima della firma devono darti informazioni appropriate sul prodotto e su tutti i costi. {dlgs209:121sexies a tutti i costi e agli oneri connessi}
++ Da una polizza vita individuale puoi recedere entro trenta giorni da quando sai che il contratto è concluso. {dlgs209:177 entro trenta giorni dal momento in cui ha ricevuto comunicazione che il contratto è concluso}
+> Molte di queste polizze sono in realtà investimenti: il capitale non è garantito. Va controllato che cosa ti hanno detto e fatto firmare, e se il prodotto era adatto a te.
+> Chiedi alla banca o alla compagnia la copia del contratto, del questionario sul tuo profilo e dei rendiconti.
+> Prima del giudice si può fare un reclamo scritto e poi rivolgersi all'arbitro competente.
+? contratto e documenti informativi; questionario firmato; somme versate e valore attuale; età ed esperienza
+~ La polizza unit linked ha perso metà del valore | La banca mi ha venduto un'assicurazione che era un investimento | Ho messo i risparmi in una polizza e ora vale molto meno | Pensavo fosse un'assicurazione sulla vita e invece sono fondi | Se chiudo la polizza di investimento perdo il trenta per cento | Mi avevano garantito il capitale e la polizza è in perdita | Le spese della polizza si mangiano i miei versamenti | L'impiegato non mi ha spiegato che la polizza poteva perdere | Vorrei uscire da una polizza di risparmio che va male
+
+@ ar_quote_ai_figli | società | dare le quote della società ai figli
++ Le quote di una srl si possono trasferire liberamente, salvo che l'atto costitutivo dica il contrario. {cc:2469 per atto tra vivi e per successione a causa di morte, salvo contraria disposizione dell'atto costitutivo}
++ La firma va autenticata e l'atto depositato entro trenta giorni nel registro delle imprese. {cc:2470 deve essere depositato entro trenta giorni, a cura del notaio autenticante, presso l'ufficio del registro delle imprese}
++ In una società di persone serve il consenso di tutti i soci, se il contratto non dice altro. {cc:2252 può essere modificato soltanto con il consenso di tutti i soci, se non è convenuto diversamente}
++ Se la quota è un regalo, gli altri figli potranno tenerne conto per difendere la loro parte di eredità. {cc:809 quelle sulla riduzione delle donazioni per integrare la quota dovuta ai legittimari}
+> Le strade sono la vendita, la donazione e il patto di famiglia: cambiano le tasse e la tranquillità verso gli altri eredi.
+> Prima di decidere leggi lo statuto: può prevedere la prelazione dei soci o il loro gradimento.
+? tipo di società; statuto; altri soci e altri figli; valore della quota; vendita o regalo
+~ Voglio cedere le quote della società a mia figlia | Come passo la mia parte della srl ai ragazzi? | Vorrei intestare a mio figlio il venti per cento della società | Posso regalare le quote della ditta di famiglia a una sola figlia? | Mio padre vuole darmi la sua quota della snc | Devo chiedere il permesso ai soci per dare le quote ai figli? | Serve il notaio per passare le quote della srl a mio figlio? | Voglio andare in pensione e lasciare la mia quota ai figli | Il mio socio ha dato le quote alla moglie senza avvisarmi | Donare la partecipazione in società conviene più che venderla?
+
+@ ar_aprire_bnb | impresa | aprire un bed and breakfast o una casa vacanze
++ Serve un codice identificativo nazionale, il CIN, che dà il Ministero del turismo dopo una domanda in via telematica. {dl145_2023:13ter Il CIN e' assegnato dal Ministero del turismo, previa presentazione in via telematica di un'istanza}
++ Il codice va esposto fuori dallo stabile e scritto in ogni annuncio. {dl145_2023:13ter e' tenuto ad esporre il CIN all'esterno dello stabile} {dl145_2023:13ter ad indicarlo in ogni annuncio ovunque pubblicato e comunicato}
++ Chi affitta come attività d'impresa deve presentare la SCIA allo sportello del Comune. {dl145_2023:13ter in forma imprenditoriale} {dl145_2023:13ter e' soggetto all'obbligo di segnalazione certificata di inizio attivita'}
++ Senza il codice la sanzione va da 800 a 8.000 euro. {dl145_2023:13ter con la sanzione pecuniaria da euro 800 a euro 8.000}
+> Le regole su camere, colazione e apertura stagionale le scrive la Regione: vanno controllate prima di iniziare.
+> Verifica anche il regolamento di condominio e, se la casa è in affitto, il consenso del proprietario.
+? Regione e Comune; quante camere; casa di proprietà o in affitto; condominio; attività continuativa o saltuaria
+~ Che permessi servono per una casa vacanze? | Vorrei affittare due stanze ai turisti con la colazione | Come si ottiene il codice CIN per gli annunci? | Il sito mi ha tolto l'annuncio perché manca il codice identificativo | Posso trasformare il mio appartamento in un affittacamere? | Mi hanno multato perché non ho esposto il codice della casa vacanze | Ho tre camere libere e vorrei ospitare turisti | Serve la partita IVA per un b and b di due camere? | Vorrei mettere la baita su un portale di affitti turistici
+
+@ ar_ospiti_polizia | impresa | comunicare alla Questura chi dorme nella struttura
++ Alberghi, case vacanze, affittacamere e bed and breakfast possono ospitare solo persone con un documento di identità. {tulps:109 possono dare alloggio esclusivamente a persone munite della carta d'identità o di altro documento idoneo ad attestarne l'identità}
++ Entro ventiquattro ore dall'arrivo vanno comunicati alla Questura i nomi degli ospiti, di regola per via telematica. {tulps:109 Entro le ventiquattro ore successive all'arrivo} {tulps:109 le generalità delle persone alloggiate}
+> La comunicazione si fa sul portale «Alloggiati» della Polizia di Stato, dopo aver chiesto le credenziali alla Questura.
+> Vale anche per chi affitta casa per pochi giorni. La mancata comunicazione può avere conseguenze penali.
+? tipo di struttura; credenziali del portale; ospiti e date; verbale ricevuto
+~ Devo comunicare gli ospiti alla polizia? | Ho dimenticato di registrare un cliente del bed and breakfast alla Questura | Entro quando si mandano i nomi di chi dorme da me? | Affitto casa per il fine settimana, devo segnalare i turisti? | Mi hanno denunciato perché non ho comunicato gli alloggiati | Un ospite non vuole darmi il documento | Come si entra nel portale degli alloggiati? | Ospito turisti stranieri e non so se avvisare la Questura | La polizia ha controllato i registri della mia casa vacanze | Ho mandato i dati degli ospiti con tre giorni di ritardo
+
+@ ar_ganascia | strada | ganasce messe alle ruote dell'auto
++ Al posto della rimozione, l'auto in sosta vietata può essere bloccata con un attrezzo alle ruote. {dlgs285:159 In alternativa alla rimozione è consentito} {dlgs285:159 il blocco dello stesso con attrezzo a chiave applicato alle ruote}
++ Non si può fare quando l'auto, lì dove si trova, crea intralcio o pericolo. {dlgs285:159 non è consentita ogni qual volta il veicolo in posizione irregolare costituisca intralcio o pericolo alla circolazione}
+> Per far togliere le ganasce si pagano le spese del blocco, oltre alla multa: chiedi la ricevuta e il verbale.
+> Non provare a toglierle da solo: rischi una denuncia per danneggiamento.
+> La multa si contesta con le regole normali: trenta giorni per il Giudice di Pace, sessanta per il Prefetto.
+> Un privato, anche nel suo cortile, non può bloccarti le ruote per farsi pagare.
+? verbale e ricevuta; dove era l'auto e chi ha messo il blocco; foto dei cartelli
+~ Ho trovato l'auto bloccata con un attrezzo giallo alla ruota | I vigili mi hanno bloccato le ruote in sosta vietata | Quanto devo pagare per togliere le ganasce? | Il supermercato mi ha messo il blocco alla ruota | Posso contestare le ganasce messe alla moto? | Mi hanno bloccato le ruote e ho perso il treno | Ho rotto le ganasce per andare al lavoro | Hanno messo il ceppo alla ruota del furgone
+
+@ ar_sasso_parabrezza | strada | danno da un sasso o da un oggetto perso da un altro veicolo
++ Il conducente del veicolo che ha causato il danno deve risarcirlo, se non prova di aver fatto tutto il possibile per evitarlo. {cc:2054 se non prova di aver fatto tutto il possibile per evitare il danno}
++ Il carico deve essere sistemato in modo che non cada e non si disperda. {dlgs285:164 deve essere sistemato in modo da evitare la caduta o la dispersione dello stesso}
+> Serve la targa del veicolo: senza targa è difficile ottenere qualcosa, a meno di avere la garanzia cristalli nella propria polizza.
+> Se il sasso era già sull'asfalto e una ruota lo ha solo fatto schizzare, dimostrare la colpa è molto più difficile. In autostrada o vicino a un cantiere può rispondere chi doveva tenere pulita la strada.
+> Salva subito il video della telecamera di bordo, fai foto e cerca i testimoni.
+? targa del veicolo; luogo e ora; foto, video e testimoni; garanzia cristalli
+~ Una pietra dal camion mi ha rotto il parabrezza | Un sasso schizzato da un furgone ha crepato il vetro | In autostrada mi è arrivato un oggetto addosso da un tir | Il rimorchio ha perso un pezzo e mi ha danneggiato il cofano | Un sassolino ha scheggiato il vetro mentre sorpassavo un camion | Un pneumatico scoppiato di un camion mi ha ammaccato l'auto | Il carico di un furgone mi è volato addosso | Chi paga il parabrezza rotto da un sasso? | Dal tetto di un'auto è volata una bicicletta contro la mia
+
+@ ar_patente_malattia | strada | patente e malattia
++ Non può avere la patente chi ha una malattia o una minorazione che gli impedisce di guidare con sicurezza. {dlgs285:119 tale da impedire di condurre con sicurezza veicoli a motore}
++ Se nascono dubbi sulle tue condizioni, possono mandarti a visita davanti alla commissione medica locale. {dlgs285:128 possono disporre che siano sottoposti a visita medica presso la commissione medica locale} {dlgs285:128 qualora sorgano dubbi sulla persistenza nei medesimi dei requisiti fisici e psichici prescritti}
++ Chi non si presenta alla visita nei termini ha la patente sospesa finché non la supera. {dlgs285:128 è sempre disposta la sospensione della patente di guida fino al superamento degli accertamenti stessi con esito favorevole}
+> Diabete, epilessia o problemi di vista non tolgono sempre la patente: spesso la commissione la rinnova per meno anni o con delle condizioni.
+> Porta i certificati dello specialista che ti segue. Contro il giudizio negativo c'è un ricorso, con termini brevi: guarda la data in cui l'hai ricevuto.
+? malattia e certificati; lettera della Motorizzazione; esito della visita e data
+~ Mi hanno tolto la patente perché ho il diabete | Ho l'epilessia, posso continuare a guidare? | La Motorizzazione mi manda a visita per la patente dopo un malore | La commissione medica mi ha dato la patente solo per un anno | Ho avuto un ictus e non so se posso guidare | Mio padre di ottantacinque anni non ha passato la visita per la patente | Mi hanno negato il rinnovo per la vista | Prendo psicofarmaci e temo per la patente | La commissione dice che non sono idoneo alla guida | Ho saltato la visita di revisione e mi hanno sospeso la patente
+
+@ ar_tecnico_comune_casa | casa | controllo del Comune dentro casa
++ Il Comune vigila sui lavori e sulle costruzioni nel suo territorio. {dpr380:27 la vigilanza sull'attività urbanistico-edilizia nel territorio comunale}
++ La casa però è inviolabile: ispezioni e perquisizioni si fanno solo nei casi e nei modi previsti dalla legge. {cost:14 Non vi si possono eseguire ispezioni o perquisizioni o sequestri, se non nei casi e modi stabiliti dalla legge}
++ Per motivi di sanità, di sicurezza pubblica o fiscali valgono leggi speciali. {cost:14 Gli accertamenti e le ispezioni per motivi di sanità e di incolumità pubblica o a fini economici e fiscali sono regolati da leggi speciali}
+> Chiedi a chi si presenta il tesserino, l'atto che lo manda e il motivo del controllo; di solito il sopralluogo si concorda prima.
+> Puoi farti assistere dal tuo tecnico e far scrivere le tue osservazioni nel verbale.
+> Rifiutare senza motivo può peggiorare le cose: il Comune può chiedere l'autorizzazione al giudice o decidere in base alle carte.
+? lettera o verbale; motivo del controllo; lavori fatti e permessi
+~ Il tecnico del Comune vuole entrare in casa | I vigili vogliono fare un sopralluogo nel mio appartamento | Posso rifiutare l'ingresso al geometra del Comune? | Mi è arrivata una lettera per un'ispezione edilizia in casa | Il vicino mi ha segnalato e ora il Comune vuole controllare la veranda | La polizia locale è entrata in cortile senza chiedere | La ASL vuole vedere le condizioni della mia casa | Devo aprire se il Comune viene a misurare la mansarda? | Sono venuti a controllare i lavori mentre non c'ero | Quali documenti deve avere chi fa un sopralluogo in casa?
+
+@ ar_prezzo_in_nero | casa | casa venduta dichiarando un prezzo più basso
++ Se nell'atto si dichiara un prezzo più basso di quello vero, il Fisco applica una sanzione del 120 per cento sulla differenza di imposta. {dpr131:72 Se viene occultato anche in parte il corrispettivo convenuto, si applica la sanzione amministrativa}
++ Davanti al notaio le parti devono dichiarare in modo analitico come è stato pagato il prezzo. {dl223_2006:35 l'indicazione analitica delle modalita' di pagamento del corrispettivo}
++ Fra chi ha firmato vale l'accordo vero, se ha la forma richiesta. {cc:1414 ha effetto tra esse il contratto dissimulato, purché ne sussistano i requisiti di sostanza e di forma}
+> La dichiarazione falsa sul pagamento può avere conseguenze penali.
+> Chi ha pagato una parte in nero di solito non riesce a dimostrarlo: se la vendita salta, riavere quei soldi è difficile.
+> Non firmare accordi paralleli. Se è già successo, parlane con l'avvocato prima di rispondere al Fisco o all'altra parte.
+? atto e compromesso; somme pagate e come; messaggi sull'accordo; lettere del Fisco
+~ Ho pagato una casa in parte in nero | Il venditore vuole una parte del prezzo in contanti senza scriverla | Nel rogito c'è un prezzo più basso di quello vero | Ho dato trentamila euro fuori dall'atto e ora la vendita è saltata | Il Fisco dice che la casa valeva più di quanto dichiarato | Mi chiedono di dichiarare meno per pagare meno tasse sulla casa | L'acquirente non mi dà la parte che avevamo concordato a voce | Che cosa rischio se ho dichiarato un prezzo falso dal notaio? | Il costruttore vuole soldi non fatturati per l'appartamento | Come dimostro i soldi dati sottobanco per la casa?
+
+@ ar_genitore_vuole_sposarsi | famiglia | genitore anziano che vuole sposarsi
++ Un genitore anziano può sposarsi quando vuole: i figli non devono dare il consenso. L'interdetto per infermità di mente invece non può sposarsi. {cc:85 Non può contrarre matrimonio l'interdetto per infermità di mente}
++ Se è già stata chiesta l'interdizione, il pubblico ministero può far sospendere le nozze. {cc:85 il pubblico ministero può chiedere che si sospenda la celebrazione del matrimonio}
++ Dopo le nozze solo lo sposo che non era capace può chiedere l'annullamento, e non più dopo un anno di vita insieme da quando è tornato lucido. {cc:120 può essere impugnato da quello dei coniugi} {cc:120 se vi è stata coabitazione per un anno}
++ Il nuovo coniuge diventa erede: con due o più figli gli spetta un terzo, se non c'è testamento. {cc:581 ad un terzo negli altri casi}
+> Un'età avanzata o una grande differenza di anni non bastano a fermare un matrimonio.
+> Se il genitore è fragile o qualcuno se ne approfitta, si può chiedere al giudice un amministratore di sostegno e segnalare i fatti.
+? età e salute del genitore; certificati medici; da quanto si conoscono; soldi già dati
+~ Mia madre vuole sposare un uomo più giovane | Mio padre di ottant'anni vuole sposare la badante | Il nonno si è innamorato e vuole risposarsi | Posso fermare il matrimonio di mio padre? | Papà vedovo ha deciso di sposarsi con una donna conosciuta da poco | Temo che la nuova compagna di mio padre voglia solo la casa | Mia madre ha ottantadue anni e si sposa il mese prossimo | Nostro padre si risposa e noi figli non siamo d'accordo | La fidanzata di mio nonno ha quarant'anni meno di lui | Mio padre malato di Alzheimer vuole sposarsi
+
+@ ar_seconda_moglie_eredita | successioni | seconda moglie e figli del primo matrimonio nell'eredità
++ Il coniuge del secondo matrimonio ha gli stessi diritti del primo. Senza testamento gli va la metà se c'è un solo figlio, un terzo se i figli sono di più. {cc:581 il coniuge ha diritto alla metà dell'eredità, se alla successione concorre un solo figlio, e ad un terzo negli altri casi}
++ I figli hanno tutti gli stessi diritti, anche se nati da madri diverse. {cc:566 in parti uguali}
++ Il coniuge ha anche il diritto di restare nella casa familiare, se era di chi è morto o di tutti e due. {cc:540 sono riservati i diritti di abitazione sulla casa adibita a residenza familiare e di uso sui mobili che la corredano}
++ Con un testamento non si può scendere sotto la quota riservata ai figli: con due o più figli è la metà in tutto. {cc:542 ad essi è complessivamente riservata la metà del patrimonio}
+> L'ex coniuge divorziato non eredita; il coniuge separato senza colpa invece sì.
+> I figli della seconda moglie nati da un'altra relazione non sono eredi di tuo padre, se non li ha adottati o messi nel testamento.
+? data del secondo matrimonio; testamento; figli di ciascuno; a chi è intestata la casa; regali fatti in vita
+~ La seconda moglie di papà vuole tutta l'eredità | Mio padre si era risposato, noi figli che cosa prendiamo? | La vedova di mio padre non vuole lasciare la casa | Quanto spetta alla nuova moglie se ci sono tre figli del primo matrimonio? | Ho fratelli nati dal secondo matrimonio, ereditano come me? | La moglie del papà prende tutto | La matrigna ha cambiato la serratura della casa di papà | Mia madre era divorziata, eredita qualcosa dal suo ex marito?
+
+@ ar_gita_esclusa | scuola | alunno escluso dalla gita scolastica
++ Una sanzione disciplinare deve avere uno scopo educativo. {dpr249:4 I provvedimenti disciplinari hanno finalita' educativa}
++ Prima di punire la scuola deve far parlare lo studente. {dpr249:4 senza essere stato prima invitato ad esporre le proprie ragioni}
++ La responsabilità è personale: non si punisce uno per quello che hanno fatto altri. {dpr249:4 La responsabilita' disciplinare e' personale}
+> Chiedi alla scuola la decisione scritta e il regolamento: lì devono esserci i casi in cui si può escludere un alunno dalla gita.
+> Se l'esclusione dipende da una disabilità o dal bisogno di assistenza può essere una discriminazione: è un caso da trattare subito.
+> Se il problema è il costo, chiedi se c'è un fondo della scuola per le famiglie in difficoltà.
+? motivo dell'esclusione; comunicazione della scuola; regolamento d'istituto; data della gita
+~ Mio figlio è stato escluso dal viaggio di istruzione per una nota | Hanno lasciato a casa solo mia figlia dalla gita | Non ho pagato la gita in tempo e l'hanno esclusa | Tutta la classe perde la gita per colpa di due ragazzi | La preside ha annullato la gita solo per alcuni alunni | Mio figlio ha preso cinque in condotta e non parte con la classe | Ci chiedono di accompagnare noi il bambino in gita altrimenti resta a casa | Possono escludere un alunno dalla settimana bianca della scuola?
+
+@ ar_nido_rifiutato | scuola | bambino non ammesso al nido o alla scuola dell'infanzia
++ Il rifiuto deve essere motivato. {l241:3 La motivazione deve indicare i presupposti di fatto e le ragioni giuridiche che hanno determinato la decisione dell'amministrazione}
++ Prima di dire no l'ufficio deve comunicarti i motivi, e hai dieci giorni per rispondere con osservazioni e documenti. {l241:10bis comunica tempestivamente agli istanti i motivi che ostano all'accoglimento della domanda} {l241:10bis Entro il termine di dieci giorni dal ricevimento della comunicazione}
++ Hai diritto di vedere gli atti che ti riguardano, come la graduatoria e i punteggi. {l241:22 il diritto degli interessati di prendere visione e di estrarre copia di documenti amministrativi}
+> Per i posti a concorso, come le graduatorie del nido, le regole sono nel bando: controlla punteggi, residenza, lavoro dei genitori e data della domanda.
+> L'avviso dei motivi prima del rifiuto non vale per le procedure concorsuali: lì si contesta la graduatoria, con un reclamo nei termini del bando.
+> Senza le vaccinazioni obbligatorie il bambino non può frequentare il nido e la scuola dell'infanzia.
+? bando e graduatoria; punteggio avuto; comunicazione del Comune; vaccinazioni
+~ Non mi iscrivono il bambino al nido | Mia figlia è rimasta fuori dalla graduatoria dell'asilo | Il Comune ha sbagliato il punteggio per il nido | Hanno preso al nido un bambino con meno punti del mio | La domanda per l'asilo comunale è stata respinta | Siamo in lista d'attesa per il nido da un anno | L'asilo non accetta mio figlio perché non è residente | Come faccio ricorso contro la graduatoria del nido?
+
+@ ar_contributo_volontario | scuola | contributo volontario chiesto dalla scuola
++ L'istruzione dell'obbligo è gratuita. {cost:34 è obbligatoria e gratuita}
++ I soldi dati alla scuola per ampliare le attività sono erogazioni liberali, cioè regali: chi paga in modo tracciabile può detrarli. {dl7_2007:13 le erogazioni liberali a favore degli istituti scolastici di ogni ordine e grado, statali e paritari} {dl7_2007:13 la detrazione spetta a condizione che il versamento di tali erogazioni sia eseguito tramite banca o ufficio postale}
+> Il contributo volontario non si può pretendere: la scuola non può rifiutare l'iscrizione, i voti o il diploma a chi non lo versa.
+> Restano dovute le spese vere sostenute per te, per esempio l'assicurazione e il libretto, e le tasse scolastiche degli ultimi anni delle superiori.
+> Chiedi per iscritto quanto è per spese obbligatorie e quanto è libero.
+? richiesta della scuola; importo e voci; classe frequentata; conseguenze minacciate
+~ Mi hanno chiesto un contributo volontario a scuola | La scuola pretende centocinquanta euro per l'iscrizione | Se non pago il contributo mio figlio non può usare il laboratorio | Devo pagare per forza il contributo del liceo? | La segreteria non iscrive mia figlia se non verso i soldi | Il contributo scolastico è obbligatorio o no? | Ci chiedono soldi per la carta e le fotocopie della scuola | Posso detrarre quello che ho dato alla scuola? | Hanno messo l'elenco di chi non ha versato il contributo in classe | La scuola pubblica mi manda solleciti per il contributo
+
+@ ar_tumore_posto | lavoro | malattia grave o tumore e conservazione del posto
++ Chi ha un tumore, o una malattia invalidante o cronica con invalidità di almeno il 74 per cento, può chiedere un congedo fino a ventiquattro mesi. {l106_2025:1 affetti da malattie oncologiche, ovvero da malattie invalidanti o croniche} {l106_2025:1 un periodo di congedo, continuativo o frazionato, non superiore a ventiquattro mesi}
++ In quei mesi il posto resta tuo, ma non sei pagato e non puoi lavorare altrove. {l106_2025:1 conserva il posto di lavoro, non ha diritto alla retribuzione e non puo' svolgere alcun tipo di attivita' lavorativa}
++ Il congedo parte quando sono finite le altre assenze giustificate, per esempio la malattia. {l106_2025:1 la sua fruizione decorre dall'esaurimento degli altri periodi di assenza giustificata}
++ Hai anche dieci ore l'anno di permesso in più per visite, esami e cure. {l106_2025:2 di ulteriori dieci ore annue di permesso}
++ Chi ha un tumore può passare al tempo parziale e poi tornare al tempo pieno. {dlgs81:8 hanno diritto alla trasformazione del rapporto di lavoro a tempo pieno in lavoro a tempo parziale}
+> La malattia la certifica il medico di base o lo specialista che ti cura.
+> Controlla nel contratto collettivo se per le terapie salvavita i giorni di assenza non contano per il licenziamento.
+? contratto collettivo; giorni di malattia già fatti; certificati e percentuale di invalidità; lettere del datore
+~ Ho un tumore e temo di perdere il posto | Faccio la chemioterapia e sto finendo i giorni di malattia | Quanto posso stare assente per una malattia grave senza essere licenziata? | Mia moglie è malata oncologica e il datore vuole mandarla via | Ho la sclerosi multipla e mi servono mesi di cure | Posso chiedere il part time durante le terapie per il cancro? | Esistono permessi in più per le visite oncologiche? | Il comporto sta finendo e devo ancora fare la radioterapia | Ho una malattia rara invalidante e il lavoro mi pesa | Mio figlio ha la leucemia, ho permessi per accompagnarlo alle cure?
+
+@ ar_spam_email | privacy | email e messaggi pubblicitari non richiesti
++ Per mandarti pubblicità con messaggi automatici serve di regola il tuo consenso. {privacy:130 è consentito con il consenso del contraente o utente}
++ L'eccezione è il negozio dove hai già comprato: può scriverti per prodotti simili, finché non dici di no. {privacy:130 può non richiedere il consenso dell'interessato, sempre che si tratti di servizi analoghi a quelli oggetto della vendita}
++ Puoi opporti in qualsiasi momento all'uso dei tuoi dati per la pubblicità. {gdpr:21 Qualora i dati personali siano trattati per finalità di marketing diretto, l'interessato ha il diritto di opporsi in qualsiasi momento}
++ Se continuano, puoi fare reclamo al Garante. {gdpr:77 ha il diritto di proporre reclamo a un'autorità di controllo}
+> Scrivi alla ditta che ritiri il consenso e chiedi dove ha preso il tuo indirizzo; conserva i messaggi con data e mittente.
+> Se il messaggio finge di essere una banca o un corriere non rispondere e non aprire i collegamenti: è un tentativo di truffa.
+? messaggi ricevuti e mittente; se si è clienti; disiscrizione già chiesta
+~ Mi arrivano cento email al giorno di pubblicità | Un negozio continua a mandarmi messaggi promozionali | Mi sono disiscritto dalla newsletter ma scrivono ancora | Ricevo SMS pubblicitari che non ho mai chiesto | Come faccio smettere le email commerciali? | Una ditta mai sentita mi scrive su WhatsApp per vendermi qualcosa | Chi ha dato il mio indirizzo di posta a queste aziende? | Posso mandare una newsletter ai miei clienti senza chiedere? | La mia casella è piena di offerte indesiderate | Mi tempestano di messaggi pubblicitari sul cellulare
+
+@ ar_giudice_ha_creduto_altro | procedura civile | giudice che ha creduto all'altra parte
++ Il giudice valuta le prove con prudenza e con la propria testa: può credere a un testimone e non a un altro. {cpc:116 Il giudice deve valutare le prove secondo il suo prudente apprezzamento}
++ Deve però spiegare in modo conciso le ragioni della decisione. {cpc:132 la concisa esposizione delle ragioni di fatto e di diritto della decisione}
++ Con l'appello puoi contestare anche come il giudice ha ricostruito i fatti, indicando punto per punto che cosa non va. {cpc:342 le censure proposte alla ricostruzione dei fatti compiuta dal giudice di primo grado}
++ Se la sentenza ti è stata notificata, hai trenta giorni per l'appello. {cpc:325 Il termine per proporre l'appello} {cpc:325 è di trenta giorni}
+> Dire «ha sbagliato a credergli» non basta: bisogna indicare la prova ignorata o letta male.
+> Se la sentenza non è stata notificata il termine è di sei mesi dalla pubblicazione.
+? sentenza e data; notifica; prove ignorate; testimoni sentiti
+~ Il giudice ha creduto all'altro | Il giudice non ha tenuto conto dei miei documenti | Ha dato ragione a chi mentiva | La sentenza ignora i miei testimoni | Il giudice si è fidato solo della parola della controparte | Ho portato le prove ma nella sentenza non se ne parla | Secondo me il giudice ha capito male i fatti | Il tribunale ha creduto al suo testimone e non al mio | La decisione è ingiusta perché non ha letto le carte | Il giudice ha valutato male la testimonianza di mio cugino
+
+@ ar_assolto_danni | penale | assolto che vuole i danni da chi lo ha accusato
++ Se il reato era a querela e sei stato assolto perché il fatto non sussiste o non l'hai commesso, chi ti ha querelato può essere condannato a pagarti spese e danni. {cpp:542 quando si tratta di reato perseguibile a querela} {cpp:542 alla rifusione delle spese e al risarcimento del danno in favore dell'imputato}
++ Bisogna chiederlo al giudice. {cpp:427 quando ne è fatta domanda}
++ Se chi ti accusava sapeva che eri innocente, ha commesso una calunnia. {cp:368 incolpa di un reato taluno che egli sa innocente}
+> Perdere la causa non significa aver mentito: per avere i danni serve almeno una colpa grave di chi ha accusato.
+> Se sei stato in carcere o ai domiciliari esiste una domanda a parte, la riparazione per ingiusta detenzione, da fare entro due anni.
+> Con l'assoluzione piena puoi chiedere allo Stato anche il rimborso delle spese dell'avvocato, entro un limite.
+? sentenza e formula; reato a querela o no; periodo di arresto; prove che l'accusa era falsa
+~ Mi hanno assolto e voglio i danni | Sono stato assolto dopo cinque anni, chi mi risarcisce? | Il mio vicino mi ha querelato per niente e ho vinto | Chi mi ha accusato ingiustamente deve pagare | Dopo l'assoluzione posso fare causa a chi mi ha denunciato? | Il processo mi ha rovinato e poi mi hanno assolto | La mia ex mi aveva denunciato e il giudice mi ha assolto | Voglio essere risarcito per il processo subito da innocente | Assolto perché il fatto non sussiste, che cosa posso chiedere? | Ho perso il lavoro per un'accusa falsa e sono stato assolto
+
+@ ar_porto_armi_chiedere | penale | ottenere il porto d'armi
++ Per il fucile la licenza la dà il Questore; per la pistola il Prefetto, e solo se dimostri di averne bisogno. {tulps:42 Il questore ha facoltà di dare licenza per porto d'armi lunghe da fuoco} {tulps:42 in caso di dimostrato bisogno, licenza di portare rivoltelle o pistole}
++ Non può averla chi è stato condannato per certi reati, come delitti violenti contro le persone, furto, rapina o estorsione. {tulps:43 non può essere conceduta la licenza di portare armi} {tulps:43 per furto, rapina, estorsione}
++ La licenza vale un anno, se la legge non dice diversamente. {tulps:42 ha validità annuale}
++ Il rilascio va comunicato ai conviventi maggiorenni. {tulps:42 deve essere comunicato, a cura dell'interessato, ai conviventi maggiorenni}
+> Servono di solito il certificato medico di idoneità e l'abilitazione al maneggio delle armi; per la caccia e il tiro a volo ci sono licenze apposite, che durano più anni.
+> Paura dei ladri o lavoro con contanti non bastano da soli: per la difesa personale il bisogno va documentato con fatti concreti.
+? uso richiesto: caccia, tiro o difesa; precedenti; certificati; motivi del bisogno
+~ Voglio il porto d'armi | Come si ottiene la licenza per difesa personale? | Sono un gioielliere e vorrei girare armato | Quali requisiti servono per la licenza di caccia? | Vorrei iscrivermi al tiro a segno, che licenza mi serve? | Posso tenere una pistola in casa per difendermi? | Ho una vecchia condanna, mi danno il porto di fucile? | Quanto dura il porto d'armi per difesa? | Mia moglie deve sapere che chiedo il porto d'armi? | Porto l'incasso in banca ogni sera e vorrei una pistola
+
+@ ar_coniuge_non_va_via | famiglia | marito o moglie che non lascia la casa durante la separazione
++ Finché il giudice non decide, tutti e due i coniugi possono restare in casa. {cc:143 l'obbligo reciproco alla fedeltà, all'assistenza morale e materiale, alla collaborazione nell'interesse della famiglia e alla coabitazione}
++ Nella prima udienza il giudice dà i provvedimenti urgenti, anche sulla casa. {cpc:473bis22 dà con ordinanza i provvedimenti temporanei e urgenti che ritiene opportuni nell'interesse delle parti}
++ La casa si assegna guardando prima di tutto all'interesse dei figli. {cc:337sexies Il godimento della casa familiare è attribuito tenendo prioritariamente conto dell'interesse dei figli}
+> Non cambiare la serratura e non buttare fuori le sue cose: rischi una denuncia e una causa.
+> Se ci sono violenze o minacce la strada è un'altra e molto più veloce: il giudice può ordinare l'allontanamento da casa anche senza sentire prima l'altro.
+> Senza figli la casa segue la proprietà: chi non è proprietario di regola deve andarsene dopo la separazione.
+? proprietà o affitto della casa; figli e loro età; separazione già chiesta; episodi di violenza
+~ Mio marito non se ne va di casa | Ci stiamo separando e lei non vuole uscire dall'appartamento | Come faccio a mandare via mia moglie da casa mia? | Viviamo da separati in casa perché lui non se ne va | La casa è mia ma mio marito si rifiuta di lasciarla | Il giudice ha dato la casa a me e lui è ancora qui | Mio marito dorme sul divano e non cerca un'altra casa | Posso cambiare la serratura se mio marito non esce? | Mia moglie occupa la casa dei miei genitori dopo la separazione | Quando sarà obbligato ad andarsene il mio ex marito?
+
+@ ar_vendere_orto | impresa | vendere frutta, verdura e prodotti della propria terra
++ Chi è imprenditore agricolo iscritto nel registro delle imprese può vendere direttamente al pubblico i prodotti che vengono soprattutto dalla sua azienda. {dlgs228_2001:4 possono vendere direttamente al dettaglio, in tutto il territorio della Repubblica, i prodotti provenienti in misura prevalente dalle rispettive aziende}
++ Vanno rispettate le regole di igiene e sanità. {dlgs228_2001:4 osservate le disposizioni vigenti in materia di igiene e sanita'}
++ Per vendere girando con un mezzo basta una comunicazione al Comune; per vendere all'aperto nella propria azienda non serve nemmeno quella. {dlgs228_2001:4 in forma itinerante e' soggetta a comunicazione al comune del luogo ove ha sede l'azienda di produzione} {dlgs228_2001:4 non e' richiesta la comunicazione di inizio attivita'}
+> Chi ha solo un orto di casa e vende spesso non è in regola: per un'attività abituale servono partita IVA e iscrizione. La vendita del tutto occasionale va valutata a parte.
+> Marmellate, conserve e formaggi seguono regole sanitarie in più: senti la ASL prima di iniziare.
+? terreno e che cosa si produce; partita IVA agricola; dove si vuole vendere; quanto spesso
+~ Ho un orto e vorrei vendere le verdure | Posso mettere un banchetto davanti a casa con la mia frutta? | Ho gli ulivi e vorrei vendere l'olio agli amici | Serve la partita IVA per vendere le uova delle mie galline? | Vorrei vendere il miele che produco | Un vigile mi ha multato perché vendevo le mie ciliegie sulla strada | Sono un coltivatore diretto e voglio aprire uno spaccio in azienda | Posso vendere online i prodotti della mia campagna? | Mio nonno vende le patate del suo campo, è in regola? | Vorrei portare le mie verdure alla sagra e venderle
+
+@ ar_figlio_solo_da_scuola | scuola | figlio che torna da scuola da solo
++ I genitori di un ragazzo sotto i quattordici anni possono autorizzare la scuola a farlo uscire da solo. {dl148_2017:19bis possono autorizzare le istituzioni del sistema nazionale di istruzione a consentire l'uscita autonoma dei minori di 14 anni dai locali scolastici al termine dell'orario delle lezioni}
++ Con l'autorizzazione la scuola non deve più sorvegliarlo dopo l'uscita. {dl148_2017:19bis esonera il personale scolastico dalla responsabilita' connessa all'adempimento dell'obbligo di vigilanza}
++ Vale anche per il pulmino: si può autorizzare il ragazzo a salire, scendere e aspettare alla fermata da solo. {dl148_2017:19bis nella salita e discesa dal mezzo e nel tempo di sosta alla fermata utilizzata}
+> L'autorizzazione si dà per iscritto, di solito firmata da tutti e due i genitori, e tiene conto dell'età, dell'autonomia e della strada da fare.
+> Senza autorizzazione la scuola deve affidare il ragazzo a un genitore o a una persona delegata. Se lo ha lasciato andare e si è fatto male, può risponderne.
+? età del ragazzo; autorizzazione firmata; regole della scuola; che cosa è successo
+~ Mio figlio può tornare da scuola da solo? | La scuola non fa uscire mia figlia di dodici anni senza un adulto | Il pulmino ha lasciato il bambino in strada senza nessuno | Devo firmare un foglio per far uscire da solo mio figlio dalle medie? | Lo scuolabus è passato in ritardo e la bambina è rimasta sola alla fermata | La maestra ha consegnato mio figlio a una persona che non conosco | Mio marito non vuole che nostra figlia esca da sola da scuola | Il ragazzo si è fatto male tornando a casa da solo dalle medie | Chi può andare a prendere mio figlio all'uscita? | L'autista ha fatto scendere mio figlio alla fermata sbagliata
+
+@ ar_giornalista_pagato_poco | lavoro | giornalista o collaboratore pagato pochi euro ad articolo
++ La legge riconosce ai giornalisti autonomi iscritti all'albo un compenso equo, cioè proporzionato alla quantità e alla qualità del lavoro. {l233_2012:1 remunerazione proporzionata alla quantita' e alla qualita' del lavoro svolto}
++ L'accordo che va contro l'equo compenso è nullo. {l233_2012:3 Il patto contenente condizioni contrattuali in violazione dell'equo compenso e' nullo}
++ Se in realtà lavori con orari e modi decisi dalla testata, il rapporto può essere trattato come lavoro dipendente. {dlgs81:2 le cui modalità di esecuzione sono organizzate dal committente}
+> Conserva gli articoli pubblicati, le email con le richieste, i turni e i pagamenti.
+> Oltre all'avvocato ti può aiutare l'Ordine dei giornalisti o il sindacato.
+? iscrizione all'albo; contratto o accordi; articoli e pagamenti; orari e turni richiesti
+~ Un giornale mi paga cinque euro ad articolo | Scrivo per un sito di notizie e mi pagano una miseria | Collaboro con un quotidiano da anni senza contratto | La redazione mi dà turni fissi ma sono a partita IVA | Il direttore non mi paga i pezzi pubblicati | Sono una giornalista freelance e mi hanno tagliato i compensi | Faccio il corrispondente locale e prendo due euro a notizia | La testata online ha chiuso e non mi ha pagato gli articoli | Faccio foto per un giornale e mi pagano dopo un anno | Mi hanno tolto la collaborazione dopo che ho chiesto di più
+
+@ ar_documenti_persi_all_estero | persone | italiano nei guai all'estero e aiuto del consolato
++ Se ti rubano o perdi il documento, il consolato può darti un documento provvisorio per tornare a casa. {dlgs71_2011:23 un documento di viaggio provvisorio} {dlgs71_2011:23 valido per un solo viaggio di rientro}
++ In casi urgenti di grave necessità può dare anche una piccola somma, da restituire. {dlgs71_2011:24 in caso di comprovata urgenza, a cittadini che versano in stato di occasionale grave necessita'} {dlgs71_2011:24 l'interessato e' tenuto a firmare una promessa di restituzione}
+> Fai subito la denuncia alla polizia del posto e al consolato; porta due fototessere, se le hai.
+> Il consolato non paga alberghi, multe o avvocati, e non può farti uscire di prigione: può però indicarti un legale e avvisare la famiglia.
+> Se l'ufficio non risponde, manda una richiesta scritta con PEC o raccomandata: anche il consolato deve rispondere alle domande.
+? Paese e città; documento perso o rubato; denuncia; data del viaggio di ritorno
+~ Mi hanno rubato il passaporto in vacanza | Ho perso la carta d'identità in Spagna e devo tornare | Mio figlio è all'estero senza soldi e senza documenti | Il consolato non mi risponde | Come torno in Italia senza passaporto? | Sono rimasto bloccato all'estero e non ho più niente | Hanno arrestato mio fratello in un altro Paese, chi lo aiuta? | Mia figlia ha perso i documenti durante l'Erasmus | L'ambasciata può prestarmi i soldi per rientrare? | Ho chiesto un appuntamento al consolato da mesi e nessuno risponde
+
+@ ar_pozzo_secco | casa | pozzo del vicino che toglie l'acqua al mio
++ Ogni proprietario può usare l'acqua sotto il suo terreno per la casa, l'orto e gli animali, rispettando distanze e cautele. {rd1775:93 per gli usi domestici, di estrarre ed utilizzare liberamente, anche con mezzi meccanici, le acque sotterranee del suo fondo, purche' osservi le distanze e le cautele prescritte dalla legge}
++ Se due proprietari litigano sull'acqua, il giudice deve cercare di conciliare gli interessi di tutti e due. {cc:912 l'autorità giudiziaria deve valutare l'interesse dei singoli proprietari nei loro rapporti e rispetto ai vantaggi che possono derivare all'agricoltura o all'industria}
+> Per usi diversi da quelli di casa, per esempio irrigare un campo grande o un'attività, serve di regola una concessione: chiedi alla Regione o alla Provincia se il pozzo del vicino è autorizzato.
+> Serve un geologo che misuri il livello dell'acqua nei due pozzi: senza misure è difficile dimostrare il collegamento.
+? distanza fra i pozzi; quando è stato scavato quello del vicino; uso dell'acqua; misure del livello
+~ Il pozzo del vicino ha seccato il mio | Da quando il vicino ha scavato un pozzo non ho più acqua | L'azienda agricola accanto pompa acqua giorno e notte e il mio pozzo è vuoto | Posso scavare un pozzo nel mio terreno? | Il vicino irriga il campo e a me manca l'acqua per l'orto | Serve un permesso per fare un pozzo in giardino? | La trivellazione del vicino mi ha abbassato la falda | Il campeggio qui vicino si prende tutta l'acqua del sottosuolo | Il mio pozzo si è prosciugato dopo i lavori accanto | Quanto deve essere profondo un pozzo per uso di casa?
+
+@ ar_tesi_scritta_da_altri | scuola | tesi o compito scritto da un'altra persona
++ Chi presenta come suo un lavoro fatto da altri per avere una laurea, un titolo o un'abilitazione rischia la reclusione da tre mesi a un anno. {l475_1925:1 e' punito con la reclusione da tre mesi ad un anno}
++ Se ottiene il titolo, la pena parte da sei mesi. {l475_1925:1 non puo' essere inferiore a sei mesi qualora l'intento sia conseguito}
++ È punito anche chi scrive la tesi per un altro, e di più se lo fa per soldi. {l475_1925:2 Chiunque esegue o procura dissertazioni} {l475_1925:2 se concorra il fine di lucro}
+> Farsi aiutare con correzioni, ricerche o consigli non è vietato: conta che il lavoro sia davvero tuo e che le fonti siano citate.
+> Se hanno copiato la tua tesi puoi difendere anche il tuo diritto d'autore: conserva i file con le date e la copia depositata.
+? chi ha scritto il testo; pagamenti; titolo già ottenuto; lettera dell'università
+~ Ho pagato una persona per scrivermi la tesi | L'università dice che la mia tesi è copiata | Scrivo tesi di laurea a pagamento, è reato? | Mi hanno annullato la laurea per plagio | Un compagno ha consegnato il mio lavoro come suo | Hanno copiato la mia tesi | Il relatore ha scoperto che la tesi l'ha scritta mio cugino | Un'agenzia mi ha venduto una tesi già presentata da altri | Ho usato un programma per scrivere tutta la tesi | Mi accusano di aver copiato all'esame di Stato

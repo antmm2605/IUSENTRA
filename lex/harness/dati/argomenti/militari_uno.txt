@@ -1,0 +1,127 @@
+# Vita del militare: d.lgs. 66/2010 (codice dell'ordinamento militare)
+
+@ ar_militare_sospeso_processo | militari | militare sospeso perché indagato o arrestato
++ Con l'arresto o con una misura che impedisce il servizio la sospensione è obbligatoria. {com:915 La sospensione precauzionale dall'impiego è sempre applicata nei confronti del militare} {com:915 il fermo o l'arresto}
++ Se sei imputato per un reato che può far perdere il grado, l'amministrazione può sospenderti. {com:916 se lo stesso è imputato per un reato da cui può derivare la perdita del grado}
++ Non può durare più di cinque anni, salvo fatti gravissimi. {com:919 non può avere una durata superiore ad anni cinque}
++ Se sei assolto perché il fatto non c'è stato, la sospensione si cancella dall'inizio. {com:918 La sospensione è revocata retroattivamente a tutti gli effetti}
+> Dopo l'assoluzione chiedi per iscritto gli stipendi non pagati e la ricostruzione della carriera.
+? reato contestato; data della sospensione; esito del processo
+~ Sono un carabiniere arrestato e mi hanno sospeso | Quanto può durare la sospensione dal servizio di un militare? | Sono stato assolto e voglio gli stipendi arretrati dell'esercito | Il finanziere rinviato a giudizio perde il lavoro? | Mio marito in Marina è ai domiciliari, prende lo stipendio? | Mi hanno sospeso prima ancora del processo | La sospensione precauzionale dura da quattro anni | Dopo il proscioglimento mi tengono ancora fuori dal servizio | Con l'obbligo di firma posso continuare a fare il militare? | Il comando mi ha sospeso per una denuncia della mia ex
+
+@ ar_militare_perde_grado | militari | perdita del grado di un militare
++ Il grado si perde per dimissioni, per cancellazione dai ruoli, per rimozione disciplinare o per una condanna penale. {com:861 rimozione all'esito di procedimento disciplinare} {com:861 condanna penale}
++ La condanna definitiva lo toglie da sola quando comporta la rimozione o l'interdizione e la pena non è sospesa. {com:866 consegue a condanna definitiva, non condizionalmente sospesa}
+> Contro la rimozione si va al TAR entro sessanta giorni da quando te la notificano. Valuta con chi ti difende nel processo penale le conseguenze sul grado prima di scegliere un patteggiamento.
+? sentenza o provvedimento; pena sospesa o no; data della notifica
+~ Sono un sergente condannato, perdo il grado? | Mi hanno rimosso dal grado con un procedimento disciplinare | Con la pena sospesa resto nell'esercito? | Se patteggio perdo il posto nei carabinieri? | Mio figlio caporale rischia la degradazione | Il maresciallo condannato per peculato perde tutto? | Mi hanno cancellato dai ruoli dopo la condanna | Ho perso il grado e non so dove fare ricorso | Che cosa succede alla pensione se mi tolgono il grado? | L'interdizione dai pubblici uffici fa perdere il grado?
+
+@ ar_militare_riavere_grado | militari | riavere il grado perso
++ Dopo una rimozione disciplinare lo puoi chiedere se per almeno cinque anni hai tenuto un'ottima condotta. {com:871 conserva ottima condotta morale e civile per almeno cinque anni dalla data della rimozione}
++ Dopo una condanna serve prima la riabilitazione. {com:872 se il militare ottiene la riabilitazione a norma delle legge penale comune}
++ Decide l'amministrazione dopo il parere della Corte militare d'appello. {com:872 previo parere favorevole della Corte militare d'appello}
+> Allega certificati, lavoro svolto e volontariato: la buona condotta va dimostrata.
+? motivo della perdita; data; riabilitazione ottenuta
+~ Ho perso il grado sei anni fa, posso riaverlo? | Sono stato riabilitato e voglio tornare maresciallo | Come si chiede la reintegrazione nel grado? | Mi hanno respinto la domanda di riavere il grado | Dopo la riabilitazione torno nell'esercito? | Quanto tempo deve passare dalla rimozione per chiedere il grado? | Mio padre vorrebbe riottenere il grado di brigadiere | Ho avuto un encomio dopo la rimozione, conta? | A chi va mandata la domanda per il grado perso? | Rivoglio il grado per motivi d'onore, anche se sono in congedo
+
+@ ar_militare_secondo_lavoro | militari | militare che fa un altro lavoro
++ Il militare non può fare un'altra professione, un mestiere o un commercio, né amministrare una società. {com:894 La professione di militare è incompatibile con l'esercizio di ogni altra professione} {com:894 È altresì incompatibile l'esercizio di un mestiere, di un'industria o di un commercio}
++ Può sempre scrivere, tenere convegni, sfruttare una propria invenzione o collaborare con una società sportiva dilettantistica. {com:895 la collaborazione a giornali, riviste, enciclopedie e simili} {com:895 la partecipazione a convegni e seminari}
++ Per gli altri incarichi pagati serve prima l'autorizzazione. {com:896 che non sono stati conferiti o previamente autorizzati dall'amministrazione di appartenenza}
+> Senza autorizzazione rischi una sanzione e di restituire il compenso. Chiedi il permesso per iscritto e aspetta la risposta.
+? tipo di attività; compenso; autorizzazione chiesta
+~ Sono un militare e vorrei aprire un bar | Posso essere socio della ditta di mia moglie se sono finanziere? | Faccio l'allenatore la sera e sono in Aeronautica | Un carabiniere può vendere un suo libro? | Il comando ha scoperto che facevo il buttafuori | Posso affittare case se sono nell'esercito? | Faccio lezioni di guida nel tempo libero, serve l'autorizzazione? | Un militare può aprire la partita IVA? | Sono sottufficiale e mi propongono di fare il consigliere di una società
+
+@ ar_militare_aspettativa | militari | aspettativa del militare per malattia o motivi privati
++ Quella per motivi privati dura da quattro mesi a un anno e dipende dalle esigenze di servizio. {com:901 non può avere durata inferiore a quattro mesi e non può eccedere il periodo continuativo di un anno}
++ Prima di quella per malattia si usano le licenze ancora da fare. {com:905 sono concessi i periodi di licenza non ancora fruiti}
++ In tutto non si possono superare due anni in cinque anni. {com:912 non possono superare cumulativamente la durata di due anni in un quinquennio}
+> Tieni il conto dei giorni: finito il massimo, se non sei idoneo il servizio cessa.
+? motivo; giorni già usati; giudizio della commissione medica
+~ Sono in malattia da un anno e faccio il militare | Vorrei prendere sei mesi di pausa dall'esercito | Quanti giorni di aspettativa ha un carabiniere? | Il comando mi mette in aspettativa per la depressione | Un finanziere può stare fermo per seguire la moglie all'estero? | Sto per finire i due anni di malattia in Marina | Posso rientrare prima dall'aspettativa per motivi privati? | Mi hanno negato l'aspettativa per esigenze di servizio | Prima della malattia mi fanno consumare le licenze | L'aspettativa del militare è pagata?
+
+@ ar_militare_non_idoneo | militari | militare dichiarato non idoneo al servizio
++ Chi non è più idoneo al servizio militare può passare agli impiegati civili della Difesa. {com:930 transita nelle qualifiche funzionali del personale civile del Ministero della difesa}
++ Vale anche se la malattia non dipende dal servizio. {com:930 per lesioni dipendenti o meno da causa di servizio}
++ Se non lo chiedi, il servizio finisce e vai in congedo. {com:929 è divenuto permanentemente inidoneo al servizio incondizionato}
+> La domanda ha un termine breve, scritto nel verbale della commissione medica: non farlo passare. Chiedi insieme il riconoscimento della causa di servizio.
+? verbale della commissione; data; causa della malattia
+~ La commissione medica mi ha riformato dall'esercito | Non sono più idoneo, posso fare l'impiegato civile? | Dopo l'infortunio in caserma mi vogliono congedare | Sono un volontario e mi hanno trovato una malattia al cuore | Entro quando chiedo il passaggio al ruolo civile? | Il transito ai ruoli civili mi abbassa lo stipendio? | Mio figlio paracadutista si è rotto la schiena | Mi hanno dichiarato inidoneo parziale, resto in servizio? | Voglio contestare il verbale che mi ha riformato | Il ministero non risponde alla domanda di transito
+
+@ ar_militare_opinioni_politica | militari | opinioni, social e politica di un militare
++ Il militare può esprimere in pubblico il suo pensiero, tranne che su temi riservati, per i quali serve il permesso. {com:1472 I militari possono liberamente pubblicare loro scritti, tenere pubbliche conferenze e comunque manifestare pubblicamente il proprio pensiero}
++ La propaganda politica resta vietata. {com:1472 resta fermo il divieto di propaganda politica}
++ In servizio, in divisa o quando si presenta come militare non può andare a manifestazioni di partito. {com:1483 è fatto divieto di partecipare a riunioni e manifestazioni di partiti}
+> Le stesse regole valgono sui social. Fuori servizio e senza divisa puoi seguire la politica come cittadino; per candidarti ci sono regole a parte.
+? che cosa hai detto o scritto; in divisa o no; contestazione ricevuta
+~ Ho criticato il governo su Facebook e sono un militare | Un carabiniere può andare a un comizio? | Mi puniscono per un post contro il comandante | Un militare può candidarsi al Comune? | Posso scrivere un libro sulla mia missione? | Ho messo una foto in divisa su Instagram | Posso iscrivermi a un partito se sono nell'esercito? | Mi hanno intervistato in divisa senza permesso | Un ufficiale può parlare ai giornali? | Il comando controlla quello che scrivo in chat
+
+@ ar_militare_sindacato | militari | sindacato dei militari e sciopero
++ I militari possono iscriversi solo alle associazioni sindacali fatte apposta per loro. {com:1476 non possono aderire ad associazioni professionali a carattere sindacale diverse da quelle costituite ai sensi delle disposizioni del presente capo}
++ Lo sciopero è vietato. {com:1475 I militari non possono esercitare il diritto di sciopero}
+> Il rappresentante può fare attività solo fuori dal servizio. Nessuno può punirti perché ti sei iscritto.
+? associazione; che cosa ti contestano; ruolo ricoperto
+~ Un carabiniere può iscriversi al sindacato? | Esiste un sindacato per l'esercito? | I militari possono fare sciopero? | Mi hanno trasferito dopo che ho aderito al sindacato militare | Sono delegato sindacale in Guardia di Finanza | Il comandante non ci fa riunire con il sindacato | Posso iscrivermi alla CGIL se sono in Marina? | Il comando non risponde al nostro sindacato militare | Da pensionato posso stare nel sindacato dei militari? | Quanto si paga di quota per il sindacato dei finanzieri?
+
+@ ar_militare_ricorso_punizione | militari | ricorso contro consegna, rimprovero e altre punizioni di corpo
++ Le punizioni di corpo sono richiamo, rimprovero, consegna e consegna di rigore. {com:1358 consistono nel richiamo, nel rimprovero, nella consegna e nella consegna di rigore}
++ Prima di andare dal giudice si fa ricorso al superiore; se non risponde in novanta giorni si va avanti. {com:1363 se prima non è stato esperito ricorso gerarchico o sono trascorsi novanta giorni dalla data di presentazione del ricorso}
++ La consegna non supera sette giorni, quella di rigore quindici. {com:1358 fino al massimo di sette giorni consecutivi} {com:1358 fino al massimo di quindici giorni}
+> Il ricorso al superiore si presenta di regola entro trenta giorni. Non si può essere puniti con sanzioni diverse da quelle previste.
+? tipo di punizione; data; motivazione
+~ Mi hanno dato sette giorni di consegna | Ho ricevuto un richiamo verbale e non sono d'accordo | Devo fare ricorso gerarchico prima del TAR? | Il superiore non risponde al mio ricorso da tre mesi | Quindici giorni di rigore per un ritardo sono troppi? | Il rimprovero resta nelle note caratteristiche? | Mi vietano la licenza come punizione | A chi mando il ricorso contro la consegna? | Posso uscire di casa durante la consegna di rigore? | Il capitano mi punisce e punisce solo me
+
+@ ar_militare_dimissioni_ferma | militari | volontario che vuole lasciare le Forze armate
++ Il rapporto di servizio può finire anche a domanda di chi lo vuole lasciare. {com:923 Il rapporto di impiego del militare cessa per una delle seguenti cause}
++ Chi è in ferma iniziale può anche chiedere di restare un altro anno. {com:954 possono essere ammessi, a domanda, a un successivo periodo di rafferma della durata di un anno}
+> Fai la domanda per iscritto al comando e non assentarti prima della risposta: l'assenza senza permesso può essere reato militare. Chi ha seguito corsi costosi può avere un obbligo di restare per un certo tempo.
+? tipo di ferma; data di arruolamento; corsi frequentati
+~ Mio figlio è volontario e vuole tornare a casa | Come mi dimetto dall'esercito? | Ho firmato per tre anni ma non ce la faccio | Posso lasciare la ferma prima della scadenza? | Se lascio la Marina devo pagare il corso? | Sono allievo in accademia e voglio andarmene | Il comando non accetta le mie dimissioni | Se non torno in caserma dopo la licenza che cosa rischio? | Ho trovato un altro lavoro e sono in ferma prefissata | Posso prolungare la ferma di un anno?
+
+@ ar_militare_riserva_concorsi | concorsi | posti riservati nei concorsi a chi ha fatto il volontario militare
++ Nei concorsi per le forze di polizia una parte dei posti è per chi ha completato almeno dodici mesi da volontario in ferma iniziale. {com:703 i quali abbiano completato almeno dodici mesi di servizio in qualità di volontario in ferma prefissata iniziale}
++ Serve avere non più di venticinque anni. {com:703 di età non superiore a venticinque anni compiuti}
+> Riserve ci sono anche in molti concorsi pubblici e in aziende pubbliche: scrivilo nella domanda, dopo non si può aggiungere.
+? mesi di servizio; età; bando
+~ Ho fatto un anno nell'esercito, ho dei vantaggi nei concorsi? | Volontario congedato e concorso nella polizia | Mi hanno negato la riserva per gli ex militari | Quanti posti sono riservati ai volontari per diventare carabiniere? | Ho scordato di scrivere la riserva militare nella domanda | Ho ventisei anni, posso usare la riserva dei volontari? | Il Comune ha ignorato la riserva per i militari | Vale anche il servizio di leva di vent'anni fa? | Mio figlio ha finito la ferma e vuole fare il vigile del fuoco | La riserva vale per i concorsi nelle poste?
+
+@ ar_obiettore_ex | militari | ex obiettore di coscienza che vuole un lavoro con le armi
++ Chi ha fatto il servizio civile come obiettore non può fare concorsi per lavori con le armi. {com:636 è vietato partecipare ai concorsi per qualsiasi impiego che comporti l'uso delle armi}
++ Dopo cinque anni può rinunciare a essere obiettore, e il divieto cade. {com:636 decorsi almeno cinque anni dalla data in cui è stato collocato in congedo}
+> La rinuncia non si può più ritirare. Vale solo per chi ha scelto l'obiezione ai tempi della leva, non per chi ha fatto il servizio civile volontario di oggi.
+? anno del servizio; rinuncia già fatta; lavoro richiesto
+~ Ho fatto l'obiettore e ora vorrei il porto d'armi | Ero obiettore di coscienza, posso fare la guardia giurata? | Come rinuncio allo stato di obiettore? | Ho fatto il servizio civile nel 1998 e voglio fare il vigile | Mi hanno negato il fucile da caccia perché ero obiettore | Ho fatto il servizio civile volontario, posso entrare nei carabinieri? | L'obiezione di coscienza si può annullare? | Dove si manda la dichiarazione di rinuncia all'obiezione? | Un ex obiettore può andare al poligono? | Mio padre obiettore vuole ereditare le armi del nonno
+
+@ ar_militare_vaccini | militari | vaccini e profilassi obbligatori per i militari
++ La sanità militare può dichiarare indispensabili alcuni vaccini per certe missioni o servizi. {com:206bis può dichiarare indispensabile la somministrazione, secondo appositi protocolli, di specifiche profilassi vaccinali al personale militare}
+> Chiedi copia del protocollo e fai scrivere allergie e malattie prima dell'iniezione. Se rifiuti senza un motivo medico puoi non essere impiegato e rischiare una sanzione; se hai avuto un danno puoi chiedere l'indennizzo.
+? vaccino; missione; condizioni di salute
+~ Mi obbligano a fare dei vaccini prima della missione | Posso rifiutare la vaccinazione nell'esercito? | Mio figlio militare è stato male dopo le iniezioni | Quanti vaccini fanno ai soldati insieme? | Sono allergico e in caserma vogliono vaccinarmi | Mi hanno punito perché non ho fatto il vaccino militare | Dopo la profilassi per l'estero ho una malattia | Chiedo le schede dei vaccini fatti sotto le armi | Un carabiniere deve fare i vaccini per l'estero? | Il medico militare non mi ha spiegato i rischi
+
+@ ar_militare_mamma_papa | militari | maternità, congedi e figli per chi è militare
++ Per maternità e paternità valgono le stesse regole dei dipendenti pubblici. {com:1493 la normativa vigente per il personale delle pubbliche amministrazioni in materia di maternità e paternità}
++ Dalla gravidanza fino a sette mesi dopo il parto niente incarichi pericolosi o faticosi. {com:1494 fino a sette mesi successivi al parto il personale militare femminile non può svolgere incarichi pericolosi, faticosi, insalubri}
++ Il congedo di maternità conta come servizio. {com:1495 sono validi a tutti gli effetti ai fini dell'anzianità di servizio}
+> Avvisa subito il comando con il certificato. Per la carriera può servire recuperare dopo i periodi di comando o i corsi.
+? mese di gravidanza o età del figlio; incarico; congedi già presi
+~ Sono soldatessa e aspetto un bambino | Un militare papà ha diritto ai congedi? | Sono in ferma prefissata e incinta, mi congedano? | Dopo il parto mi hanno rimandata subito in missione | La maternità mi fa perdere la promozione? | Sono marinaio e mio figlio ha sei mesi, posso evitare l'imbarco? | Mia moglie è nell'esercito e deve allattare | I riposi per l'allattamento valgono anche per i carabinieri? | Mi hanno rinviato il corso perché ero in gravidanza
+
+@ ar_militare_trasferito | militari | militare trasferito in un'altra sede
++ Le sedi si cambiano per decisione del comando o su domanda. {com:976 Le successive assegnazioni di sede di servizio avvengono d'autorità o a domanda}
++ Cambiare incarico nella stessa sede non è un trasferimento. {com:976 non comporta necessariamente l'adozione di un provvedimento di trasferimento}
+> Il trasferimento è considerato un ordine: il giudice lo annulla solo per motivi seri, come una ritorsione. Hai sessanta giorni per il TAR. Chi è trasferito per decisione del comando ha di regola un'indennità.
+? ordine di trasferimento; motivi scritti; famiglia e figli
+~ Mi trasferiscono dalla Sicilia al Friuli senza spiegazioni | Sono carabiniere e mi hanno spostato dopo una denuncia al comandante | Posso rifiutare il trasferimento nell'esercito? | Mi spetta un'indennità se mi cambiano sede? | Chiedo di avvicinarmi a mia moglie, sono militare | Mi hanno cambiato ufficio nella stessa caserma | Il trasferimento per incompatibilità ambientale di un finanziere | Il comando ignora la mia domanda di trasferimento da due anni | Ho due bambini piccoli e mi mandano lontano | Mio marito aviere deve cambiare base ogni tre anni
+
+@ ar_casa_ministero_difesa | militari | alloggio di servizio della Difesa
++ Per comprare la prima casa c'è un fondo che garantisce il mutuo dei dipendenti della Difesa. {com:1836 è istituito, presso il Ministero della difesa, un fondo di garanzia denominato "fondo casa"}
+> L'alloggio di servizio si lascia quando finisce l'incarico o il servizio, ma vedove, famiglie con disabili e redditi bassi possono avere una proroga: chiedila prima della lettera di sgombero. La lettera si impugna davanti al TAR o al giudice civile secondo il motivo.
+? tipo di alloggio; data di fine servizio; situazione della famiglia
+~ Vado in pensione dall'Aeronautica e devo lasciare la casa | Mia madre è vedova di un militare e la mandano via dall'alloggio | Il canone della casa militare è raddoppiato | Posso comprare l'alloggio di servizio dove abito? | Mi hanno mandato il recupero forzoso dell'alloggio | Esiste un mutuo agevolato per i militari? | L'alloggio della caserma è pieno di muffa | Mi hanno negato la casa di servizio | Separazione e alloggio militare, chi resta? | Ho lasciato la casa del ministero e mi chiedono i danni
+
+@ ar_figli_caduti_servizio | militari | aiuti ai familiari di militari e poliziotti morti in servizio
++ Una parte dei posti da ufficiale, maresciallo e ispettore è riservata a coniuge e figli di chi è morto in servizio. {com:645 è riservato al coniuge e ai figli superstiti} {com:645 deceduto in servizio e per causa di servizio}
++ Ci sono anche borse di studio per gli orfani. {com:1837 trovano applicazione le disposizioni in materia di borse di studio riservate alle vittime del terrorismo}
+> Chiedi anche il riconoscimento di vittima del dovere: dà assegni, esenzione dal ticket e una pensione migliore. Il verbale sulla causa di servizio è il documento decisivo.
+? come è morto; verbale sulla causa; familiari
+~ Mio padre è caduto in missione, ho diritto a un posto? | Sono orfana di un poliziotto ucciso | Il Ministero nega che la morte dipenda dal servizio | Che aiuti ci sono per la vedova di un soldato? | Mio fratello militare è morto per l'uranio impoverito | Borse di studio per figli di vittime del dovere | Il riconoscimento di vittima del dovere mi è stato negato | Mio figlio è morto in un'esercitazione | I genitori di un militare morto hanno diritto a qualcosa?

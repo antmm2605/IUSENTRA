@@ -1,0 +1,205 @@
+# Diritto d'autore, editoria, fotografie, arte: punti precisi della l. 633/1941 non ancora spiegati (28/12/2026).
+
+@ ar_contratto_libro | diritto d'autore | contratto con una casa editrice
++ Il contratto con cui l'editore stampa il tuo libro a sue spese si chiama contratto di edizione. {l633:118 per conto e a spese dell'editore stesso}
++ Può durare al massimo vent'anni. {l633:122 durante il termine, che non può eccedere venti anni}
++ Se il contratto non dice quante edizioni e quante copie, vale per una sola edizione di duemila copie. {l633:122 una sola edizione per il numero massimo di duemila esemplari}
++ Film, traduzioni e altri adattamenti restano tuoi se non li cedi in modo espresso. {l633:119 Salvo pattuizione espressa, l'alienazione non si estende ai diritti di utilizzazione dipendenti dalle eventuali elaborazioni e trasformazioni}
+> Se ti chiedono soldi per pubblicare non è un vero contratto di edizione: leggi bene che cosa ti danno in cambio.
+? bozza del contratto; durata; numero di copie; percentuale; diritti ceduti
+~ Ho scritto un romanzo e un editore mi ha mandato il contratto | Vorrei pubblicare il mio primo libro, a cosa devo stare attento? | L'editore vuole tutti i diritti del mio libro per vent'anni | Una casa editrice mi chiede tremila euro per stamparmi il libro | Che cosa significa cedere i diritti di un romanzo? | Il contratto editoriale non dice quante copie stamperanno | Mi propongono un contratto per il libro e anche per il film | Quanto può durare l'accordo con l'editore? | Sto per firmare per una raccolta di poesie | L'editore vuole anche i diritti dei miei libri futuri
+
+@ ar_editore_non_pubblica | diritto d'autore | editore che non pubblica il libro
++ L'editore deve pubblicare entro il termine del contratto, che non può superare due anni dalla consegna del testo definitivo. {l633:127 tale termine non può essere superiore a due anni, decorrenti dal giorno della effettiva consegna all'editore dell'esemplare completo e definitivo dell'opera}
++ Se non lo fa puoi chiedere di sciogliere il contratto. {l633:128 l'autore ha diritto di domandare la risoluzione del contratto}
++ L'editore deve restituire l'originale e pagare i danni, se non prova di essere stato diligente. {l633:128 deve restituire l'originale dell'opera ed è obbligato al risarcimento dei danni}
+> Manda prima una richiesta scritta con un termine preciso: la data di quella richiesta conta.
+? contratto; data di consegna del testo; solleciti; risposte dell'editore
+~ Ho consegnato il manoscritto tre anni fa e il libro non è uscito | L'editore continua a rimandare la pubblicazione | Posso riprendermi il libro che non hanno mai stampato? | La casa editrice non risponde più e ha i miei diritti | Il mio romanzo è fermo da un'eternità dall'editore | Quanto tempo ha l'editore per pubblicare? | Vorrei dare il libro a un altro editore perché il primo non lo stampa | Hanno firmato il contratto e poi si sono dimenticati di me | L'editore dice che pubblicherà quando avrà i fondi | La raccolta di racconti non è mai uscita
+
+@ ar_editore_non_paga | diritto d'autore | editore che non paga i diritti o non dà i conti
++ L'editore deve pagarti il compenso pattuito. {l633:126 a pagare all'autore i compensi pattuiti}
++ Di regola è una percentuale sul prezzo di copertina delle copie vendute. {l633:130 in base ad una percentuale sul prezzo di copertina degli esemplari venduti}
++ Ogni anno deve dirti quante copie ha venduto. {l633:130 l'editore è obbligato a rendere conto annualmente delle copie vendute}
+> Chiedi il rendiconto per iscritto: senza conti il giudice può ordinare di mostrarli.
+? contratto e percentuale; rendiconti ricevuti; copie che risultano vendute; solleciti
+~ L'editore non mi dice quante copie ha venduto | Non ricevo i diritti del mio libro da due anni | Il mio manuale è in tutte le librerie ma non mi pagano | Come controllo le vendite del mio libro? | La casa editrice dice che non ha venduto niente e non ci credo | Mi spetta una percentuale e non arriva mai | L'editore mi manda conti incomprensibili | Ho visto il mio libro in vendita ma nessun compenso | Quanto deve pagare l'editore all'autore? | Non mi hanno mai mandato il rendiconto annuale
+
+@ ar_editore_macero | diritto d'autore | libro invenduto, svenduto o dato ad altri
++ Prima di svendere le copie o mandarle al macero l'editore deve chiederti se vuoi comprarle a quel prezzo basso. {l633:133 deve interpellare l'autore se intende acquistarli per un prezzo calcolato su quello ricavabile dalla vendita a sottoprezzo o ad uso di macero}
++ Senza il tuo permesso non può passare il contratto a un altro editore, salvo patto diverso o vendita dell'azienda. {l633:132 L'editore non può trasferire ad altri, senza il consenso dell'autore, i diritti acquistati, salvo pattuizione contraria oppure nel caso di cessione dell'azienda}
+> Se il contratto è finito chiedi una dichiarazione scritta che i diritti sono tornati a te.
+? contratto; avvisi ricevuti; copie rimaste; nuovo editore
+~ L'editore ha mandato al macero il mio libro senza dirmelo | Ho trovato il mio romanzo a un euro sulle bancarelle | La casa editrice è stata venduta e il mio libro è passato ad altri | Posso comprare le copie invendute del mio libro? | Il mio libro è fuori catalogo, i diritti tornano a me? | L'editore ha ceduto il mio contratto a un altro | Vogliono distruggere le copie rimaste | Hanno svenduto tutte le mie copie | L'editore è fallito, che fine fa il mio libro? | Il mio titolo non si vende e lo tolgono dal mercato
+
+@ ar_correggere_libro | diritto d'autore | modifiche al libro o all'opera fatte dall'editore o da altri
++ L'opera va pubblicata com'è, con il nome dell'autore. {l633:126 col nome dell'autore, ovvero anonima o pseudomina, se ciò è previsto nel contratto, in conformità dell'originale}
++ Anche se hai ceduto i diritti puoi opporti alle modifiche che danneggiano il tuo onore o la tua reputazione. {l633:20 di opporsi a qualsiasi deformazione, mutilazione od altra modificazione, ed a ogni atto a danno dell'opera stessa, che possano essere di pregiudizio al suo onore o alla sua reputazione}
++ Tu puoi modificare il testo fino alla stampa, pagando le spese in più. {l633:129 fino a che l'opera non sia stata pubblicata per la stampa}
+> Conserva la versione consegnata e quella pubblicata: serve il confronto.
+? testo consegnato e pubblicato; contratto; modifiche contestate
+~ L'editore ha cambiato il finale del mio libro | Hanno tagliato metà del mio articolo stravolgendone il senso | Il libro è uscito senza il mio nome | Voglio correggere il testo prima della stampa | Hanno rifatto la mia canzone in modo volgare | Il Comune ha ridipinto il mio murale | La casa editrice vuole cambiare il titolo | Mi hanno modificato la sceneggiatura senza avvisarmi | Il quadro che ho venduto è stato tagliato in due | Il regista ha rovinato il mio testo teatrale
+
+@ ar_opera_a_piu_mani | diritto d'autore | libro, canzone o opera creata da più persone
++ Se i contributi non si possono separare, i diritti sono di tutti gli autori, in parti uguali salvo prova scritta. {l633:10 Le parti indivise si presumono di valore eguale, salvo la prova per iscritto di diverso accordo}
++ Per pubblicarla o cambiarla serve l'accordo di tutti. {l633:10 senza l'accordo di tutti i coautori}
++ Se uno rifiuta senza una buona ragione può decidere il giudice. {l633:10 in caso di ingiustificato rifiuto di uno o più coautori}
+> Scrivete subito chi ha fatto che cosa e come si dividono i guadagni.
+? opera e apporto di ciascuno; accordi scritti; uso che se ne vuole fare
+~ Ho scritto una canzone con un amico e lui la vende da solo | Abbiamo fatto un libro in due e adesso non siamo d'accordo | Il gruppo si è sciolto, di chi sono le canzoni? | Il coautore non vuole ripubblicare il manuale | Come si dividono i guadagni di un fumetto fatto in coppia? | L'altro autore ha messo solo il suo nome | Posso usare la musica che ho composto con la mia band? | Il testo è mio e la musica è sua, chi decide? | Un collega blocca la pubblicazione del nostro lavoro | Abbiamo creato insieme un gioco da tavolo
+
+@ ar_idea_rubata | diritto d'autore | idea copiata da un altro
++ La legge protegge l'opera realizzata, non l'idea da sola. {l633:6 è costituito dalla creazione dell'opera, quale particolare espressione del lavoro intellettuale}
++ Anche per i programmi le idee e i principi di base restano fuori. {l633:2 Restano esclusi dalla tutela accordata dalla presente legge le idee e i principi che stanno alla base di qualsiasi elemento di un programma}
++ Se però l'idea era stata raccontata con un impegno di riservatezza o durante una trattativa, chi l'ha usata scorrettamente può dover pagare i danni. {cc:1337 devono comportarsi secondo buona fede}
+> Prima di raccontare un progetto fai firmare un accordo di riservatezza e conserva una versione con data certa.
+? che cosa era già scritto o realizzato; a chi è stata raccontata; accordi di riservatezza; prove con la data
+~ Ho raccontato la mia idea a un'azienda e l'hanno realizzata loro | Mi hanno rubato l'idea di un'app | Come proteggo un'idea prima di parlarne? | Avevo pensato io quel format televisivo | Ho proposto uno slogan e lo usano senza pagarmi | Si può brevettare un'idea? | Al colloquio ho presentato un progetto e poi l'hanno copiato | L'investitore ha usato il mio piano senza di me | Ho inventato un gioco ma non l'ho ancora realizzato
+
+@ ar_dimostrare_autore | diritto d'autore | provare di essere l'autore di un'opera
++ Il diritto nasce nel momento in cui crei l'opera: non serve registrarla. {l633:6 è costituito dalla creazione dell'opera}
++ La cessione dei diritti a un altro va invece provata per iscritto. {l633:110 La trasmissione dei diritti di utilizzazione deve essere provata per iscritto}
+> Per avere una data sicura puoi usare un deposito volontario, una marca temporale o mandare il file con la PEC.
+> Conserva bozze, file originali e messaggi: raccontano come è nata l'opera.
+? file originali e date; bozze; messaggi; chi altro si dice autore
+~ Come dimostro che la canzone l'ho scritta io? | Devo registrare il mio romanzo prima di mandarlo in giro? | Un altro dice di essere l'autore delle mie poesie | Basta spedirsi l'opera per posta per proteggerla? | Ho perso i file originali del mio progetto grafico | Serve depositare un'opera alla SIAE per avere i diritti? | Che prova ho che il disegno è mio? | Il mio professore ha firmato la ricerca che ho scritto io | Voglio dare una data certa al mio copione | Ho venduto i diritti solo a voce
+
+@ ar_foto_mia_usata | diritto d'autore | foto scattata da me e usata da altri senza permesso
++ Solo chi ha fatto la foto può riprodurla e diffonderla. {l633:88 Spetta al fotografo il diritto esclusivo di riproduzione, diffusione e spaccio della fotografia}
++ La protezione dura settant'anni da quando la foto è stata fatta. {l633:92 settant'anni} {l633:92 dalla produzione della fotografia}
++ Per le foto semplici devono esserci il nome e l'anno, altrimenti devi provare che chi l'ha usata era in malafede. {l633:90 a meno che il fotografo non provi la malafede del riproduttore}
++ Puoi chiedere che la tolgano e che ti paghino almeno il prezzo della licenza. {l633:158 sulla base quanto meno dell'importo dei diritti che avrebbero dovuto essere riconosciuti}
+> Prima di scrivere salva le pagine con la data: spesso la foto sparisce subito.
+? foto originale con i dati dello scatto; dove è stata usata; nome sulla foto; guadagni di chi l'ha usata
+~ Un albergo usa la foto che ho fatto io al panorama | Posso chiedere soldi a chi ha usato il mio scatto? | Sono fotografo e un sito vende le mie immagini | Hanno tolto la mia firma dalla foto e l'hanno condivisa | Un'agenzia immobiliare ha copiato le mie foto della casa | Ho trovato un mio scatto su una rivista straniera | Quanto vale una foto usata senza permesso? | Il mio reportage è stato ripreso da un blog
+
+@ ar_foto_da_internet | diritto d'autore | usare foto, musica o testi trovati su internet
++ Il fatto che un'immagine sia su internet non la rende libera: chi l'ha fatta mantiene i diritti. {l633:88 Spetta al fotografo il diritto esclusivo di riproduzione, diffusione e spaccio della fotografia}
++ Brevi citazioni sono libere solo per critica, discussione o insegnamento, senza fare concorrenza all'opera. {l633:70 sono liberi se effettuati per uso di critica o di discussione, nei limiti giustificati da tali fini}
++ Chi viola il diritto deve togliere il materiale e pagare i danni. {l633:158 oltre al risarcimento del danno che, a spese dell'autore della violazione, sia distrutto o rimosso lo stato di fatto da cui risulta la violazione}
+> Se ricevi una richiesta di pagamento controlla che chi scrive abbia davvero i diritti e se la cifra è ragionevole.
+? immagine o testo usato e dove; lettera ricevuta; licenza eventuale; da quanto tempo è in rete
+~ Ho messo sul mio sito una foto trovata su internet e mi chiedono mille euro | Mi ha scritto un avvocato per un'immagine usata nel blog | Posso usare una canzone famosa nel video del negozio? | Un'agenzia straniera vuole soldi per una foto sul mio sito | Ho copiato una ricetta con la foto da un altro sito | Le immagini su un motore di ricerca sono libere? | Ho usato un disegno di un cartone per il volantino | Posso leggere un libro intero in un video? | La mia associazione ha pubblicato una foto presa in rete | Il mio grafico ha usato immagini senza licenza
+
+@ ar_foto_matrimonio_diritti | diritto d'autore | foto o video del matrimonio e di un servizio fotografico
++ Chi è ritratto in una foto commissionata può pubblicarla e farla stampare senza chiedere al fotografo, salvo patto diverso. {l633:98 il ritratto fotografico eseguito su commissione può dalla persona fotografata o dai suoi successori o aventi causa essere pubblicato, riprodotto o fatto riprodurre senza il consenso del fotografo}
++ Il fotografo invece non può esporre la tua immagine senza il tuo permesso. {l633:96 Il ritratto di una persona non può essere esposto, riprodotto o messo in commercio senza il consenso di questa}
++ Se le foto non arrivano o sono andate perse, il fotografo paga i danni. {cc:1218 è tenuto al risarcimento del danno}
+> Controlla nel contratto se sono compresi i file originali e quante foto ti spettano.
+? contratto e prezzo; foto consegnate; messaggi; uso fatto delle immagini
+~ Il fotografo del matrimonio non mi dà i file | Il fotografo ha messo le mie foto di nozze in vetrina | Ha perso tutte le foto della cerimonia | Dopo un anno non ho ancora l'album del matrimonio | Posso ristampare altrove le foto del servizio? | Il video del battesimo è rovinato | Il fotografo vuole altri soldi per darmi gli originali | Ha usato il nostro video di nozze come pubblicità | Le foto del matrimonio sono sfocate | Lo studio fotografico ha chiuso con dentro i nostri negativi
+
+@ ar_filmare_in_pubblico | persone | fotografare o filmare in pubblico, anche la polizia
++ Per le immagini di fatti avvenuti in pubblico o di persone che esercitano un compito pubblico di regola non serve il consenso. {l633:97 dall'ufficio pubblico coperto} {l633:97 cerimonie di interesse pubblico o svoltisi in pubblico}
++ L'immagine non può però offendere l'onore o il decoro di chi è ripreso. {l633:97 rechi pregiudizio all'onore, alla reputazione od anche al decoro della persona ritrattata}
+> Filmare un controllo di polizia non è di per sé un reato: non bisogna ostacolare gli agenti, e la pubblicazione va valutata con prudenza.
+> Per i bambini serve sempre molta più attenzione: meglio coprire i volti.
+? dove e quando; chi è ripreso; che cosa è stato pubblicato; richieste ricevute
+~ Posso filmare un poliziotto durante un controllo? | I carabinieri mi hanno fatto cancellare il video | Ho fotografato gente al mercato, posso pubblicare? | Mi hanno ripreso in piazza e sono finito al telegiornale | Un passante si è arrabbiato perché facevo foto alla strada | Posso registrare un vigile che mi fa la multa? | Compaio in un video di una festa di paese | Faccio foto di strada, mi serve il permesso delle persone? | Si possono pubblicare le foto di una manifestazione?
+
+@ ar_lettere_private_pubblicate | persone | lettere, diari o messaggi privati pubblicati
++ Lettere e scritti confidenziali non si possono pubblicare senza il permesso di chi li ha scritti e, per la corrispondenza, anche di chi li ha ricevuti. {l633:93 non possono essere pubblicati, riprodotti od in qualunque modo portati alla conoscenza del pubblico senza il consenso dell'autore}
++ Dopo la morte decidono il coniuge e i figli. {l633:93 Dopo la morte dell'autore o del destinatario occorre il consenso del coniuge e dei figli}
++ Se i familiari non sono d'accordo decide il giudice. {l633:93 vi sia tra loro dissenso, decide l'autorità giudiziaria}
+> Usarli in una causa per difendersi è un'altra cosa: lì contano le regole sulle prove.
+? che cosa è stato pubblicato e dove; chi l'ha scritto; familiari; volontà scritte del defunto
+~ Il mio ex ha pubblicato le lettere che gli scrivevo | Mia cugina vuole stampare il diario della nonna | Un giornale ha riportato i messaggi privati di mio padre morto | Posso pubblicare la corrispondenza di mio nonno dal fronte? | Hanno letto in pubblico una mia lettera | Una mia amica ha messo online le nostre mail | Gli eredi litigano sul libro con le lettere del poeta | Ho trovato i diari di mia madre, posso farne un libro? | Il biografo usa lettere di famiglia senza chiedere | Qualcuno ha condiviso i miei messaggi vocali confidenziali
+
+@ ar_programma_dipendente | diritto d'autore | programma o disegno creato mentre si lavora per un'azienda
++ Se crei un programma nelle tue mansioni, lo sfruttamento spetta al datore di lavoro, salvo patto diverso. {l633:12bis il datore di lavoro è titolare del diritto esclusivo di utilizzazione economica del programma per elaboratore o della banca di dati creati dal lavoratore dipendente nell'esecuzione delle sue mansioni}
++ Vale lo stesso per un oggetto di design. {l633:12ter il datore di lavoro è titolare dei diritti esclusivi di utilizzazione economica dell'opera}
++ Resta sempre tuo il diritto di essere riconosciuto come autore. {l633:20 l'autore conserva il diritto di rivendicare la paternità dell'opera}
+> Se sei un professionista esterno conta il contratto: senza un accordo scritto l'azienda non può dare per scontato di avere tutto.
+? contratto di lavoro e mansioni; quando e con quali mezzi è stato creato; accordi scritti
+~ Ho scritto un software a casa e l'azienda dice che è suo | Il programma creato in ufficio è mio? | Ho disegnato una sedia per la ditta e non compaio come autore | Mi licenzio, posso portare via il codice che ho scritto? | Lavoro come programmatore autonomo, di chi è il codice? | L'azienda vende un'app che ho fatto io | Ho sviluppato un gestionale nelle ore di lavoro | Il mio capo ha registrato a suo nome il mio progetto | Da dipendente ho creato una banca dati | Nel contratto non c'è scritto di chi sono i programmi
+
+@ ar_fotocopiare_libri | diritto d'autore | fotocopiare libri e materiale di studio
++ Per uso personale si può fotocopiare fino al quindici per cento di un libro o di una rivista. {l633:68 nei limiti del quindici per cento di ciascun volume o fascicolo di periodico}
++ Gli spartiti musicali non si possono fotocopiare. {l633:68 il divieto di riproduzione di spartiti e partiture musicali}
++ La copisteria deve pagare un compenso agli autori. {l633:68 devono corrispondere un compenso agli autori ed agli editori}
+> Passare agli altri la copia intera di un manuale, anche in PDF, non è uso personale.
+? quale libro e quante pagine; a che cosa serve; multa ricevuta
+~ Posso fotocopiare un libro dell'università? | La copisteria non mi fa più di qualche capitolo | Ho il PDF di un manuale e lo passo ai compagni | Hanno multato la mia copisteria per le fotocopie | Si può fotocopiare uno spartito per il coro? | La professoressa distribuisce fotocopie di un libro intero | Quante pagine di un libro posso copiare? | Vendo online gli appunti con pezzi di manuale | In biblioteca non mi fanno fotografare tutto il volume | Il libro è fuori commercio, posso copiarlo tutto?
+
+@ ar_copia_per_uso_mio | diritto d'autore | copiare musica e film per uso personale
++ Puoi fare una copia per te di musica e video che hai regolarmente, senza guadagno. {l633:71sexies per uso esclusivamente personale, purché senza scopo di lucro}
++ La copia non può farla un altro al posto tuo. {l633:71sexies non può essere effettuata da terzi}
++ Non vale se l'opera ha protezioni tecniche o se il contratto del servizio lo vieta. {l633:71sexies è protetta dalle misure tecnologiche}
+> Scaricare da siti pirata non è una copia privata.
+? che cosa è stato copiato; da dove viene l'originale; uso fatto
+~ Posso copiare un disco che ho comprato? | Faccio una copia dei miei film su un altro disco, è reato? | Ho convertito i miei vinili in file | Un amico mi masterizza i suoi dischi | Posso registrare un film dalla televisione? | Scarico le canzoni dal servizio a cui sono abbonato | Tengo una copia di sicurezza dei miei giochi | Mia sorella copia i cartoni per i bambini | È legale registrare la radio? | Vorrei fare una copia per la macchina dei miei cd
+
+@ ar_abbonamento_pirata | diritto d'autore | partite e film visti con un abbonamento pirata
++ Chi compra o usa un servizio pirata rischia una sanzione di centocinquantaquattro euro e la confisca del materiale. {l633:174ter con la sanzione amministrativa pecuniaria di euro 154 e con le sanzioni accessorie della confisca del materiale}
++ Se lo rifà o i fatti sono gravi la sanzione può arrivare a cinquemila euro. {l633:174ter la sanzione amministrativa è aumentata sino ad} {l633:174ter euro 5.000}
+> Chi vende o organizza il servizio rischia invece un processo penale.
+> Attenzione anche ai dati della carta dati a questi venditori.
+? messaggi e pagamenti; apparecchio usato; atto ricevuto; ruolo di chi ha pagato
+~ Ho comprato un abbonamento pirata per vedere le partite | Mi è arrivata una multa per il pezzotto | Pago dieci euro al mese per tutte le pay tv, rischio? | Mio figlio guarda film su siti pirata | La Finanza ha trovato il mio nome fra i clienti di una tv illegale | Un collega mi ha venduto una chiavetta con tutti i canali | Ho usato uno streaming illegale una volta sola | Nel mio bar trasmettevo le partite con un codice non regolare | Rivendevo abbonamenti pirata agli amici | Mi chiedono soldi per non denunciarmi per lo streaming
+
+@ ar_titolo_uguale | diritto d'autore | titolo di un libro o di una rivista copiato
++ Un titolo che identifica un'opera non si può usare per un'altra senza permesso. {l633:100 non può essere riprodotto sopra altra opera senza il consenso dell'autore}
++ Il divieto non vale se le opere sono così diverse da non confondersi. {l633:100 risultare esclusa ogni possibilità di confusione}
++ Il titolo di un giornale chiuso si può riusare solo dopo due anni. {l633:100 se non siano decorsi due anni da quando è cessata la pubblicazione del giornale}
+> I titoli molto comuni hanno una protezione debole.
+? titolo e genere delle due opere; date di uscita; confusione già avvenuta
+~ Hanno pubblicato un libro con lo stesso titolo del mio | Posso dare al mio romanzo un titolo già usato? | Una rivista nuova si chiama come la nostra | Il titolo del mio spettacolo è uguale a quello di un film | Voglio riaprire un vecchio giornale con lo stesso nome | Un podcast ha preso il nome della mia rubrica | Il mio disco si chiama come quello di un altro | Hanno copiato il titolo del mio corso | È vietato usare il titolo di una canzone per un libro? | Lettori confusi perché due libri hanno lo stesso titolo
+
+@ ar_vendita_quadro_compenso | diritto d'autore | compenso all'artista quando il suo quadro si rivende
++ L'artista ha diritto a una percentuale ogni volta che la sua opera viene rivenduta da un professionista, come una galleria o una casa d'asta. {l633:144 hanno diritto ad un compenso sul prezzo di ogni vendita successiva alla prima cessione delle opere stesse}
++ Non vale se la galleria l'aveva comprata dall'autore da meno di tre anni e la rivende a non più di diecimila euro. {l633:144 meno di tre anni prima di tali vendite e il prezzo di vendita non sia superiore a 10.000,00 euro}
++ Valgono anche fotografie, sculture e copie numerate e firmate. {l633:145 purché siano numerate, firmate o altrimenti debitamente autorizzate dall'autore}
+> Dopo la morte dell'artista il diritto passa agli eredi: conviene cercare le vendite nei cataloghi d'asta.
+? opera; vendita e prezzo; venditore; eredi dell'artista
+~ Un mio quadro è stato rivenduto all'asta a dieci volte tanto | Mio padre pittore è morto, prendo qualcosa sulle vendite? | La galleria ha rivenduto la mia scultura | Sono un artista, mi spetta una percentuale sulla rivendita? | Ho visto una mia opera in un catalogo d'asta | Che cos'è il diritto di seguito? | Un mercante guadagna con le mie tele | Le mie fotografie firmate vengono rivendute in galleria | Gli eredi di uno scultore hanno diritto a un compenso? | La casa d'aste mi trattiene una somma per l'autore
+
+@ ar_comprato_quadro_uso | diritto d'autore | comprare un quadro non dà i diritti sull'immagine
++ Chi compra l'opera ne diventa proprietario, ma i diritti di riprodurla restano all'autore, salvo patto diverso. {l633:109 La cessione di uno o più esemplari dell'opera non importa, salvo patto contrario, la trasmissione dei diritti di utilizzazione}
++ La cessione di quei diritti va provata per iscritto. {l633:110 deve essere provata per iscritto}
+> Per usare l'immagine su magliette, etichette o libri serve una licenza dell'autore o degli eredi.
+? contratto o ricevuta; uso che si vuole fare; autore vivente o eredi
+~ Ho comprato un quadro, posso farne delle stampe? | Il cliente usa il mio dipinto sull'etichetta del vino | Ho pagato un logo e il grafico dice che non posso modificarlo | Posso mettere sul calendario il quadro che possiedo? | Chi ha comprato la mia scultura vende le copie | Ho acquistato un'illustrazione per il mio libro | Il museo vende cartoline del mio quadro | Con la tela mi spettano anche i diritti? | Un ristorante ha stampato sui menu il mio disegno | Ho commissionato un murale e l'artista vieta le foto
+
+@ ar_ritirare_opera | diritto d'autore | ritirare dal commercio una propria opera
++ L'autore può ritirare l'opera se ci sono gravi ragioni morali, pagando un indennizzo a chi ne aveva comprato i diritti. {l633:142 qualora concorrano gravi ragioni morali, ha diritto di ritirare l'opera dal commercio, salvo l'obbligo di indennizzare coloro che hanno acquistati i diritti}
++ È un diritto personale, che non passa agli eredi. {l633:142 Questo diritto è personale e non è trasmissibile}
+> Se ti sei solo pentito del contratto questa strada non basta: guarda le clausole di uscita.
+? opera; ragioni; contratti firmati; copie in circolazione
+~ Non mi riconosco più nel libro che ho scritto | Voglio far sparire una mia vecchia canzone | Posso ritirare dal mercato il mio romanzo? | Ho cambiato idee e vorrei togliere un mio saggio dalle librerie | Mi vergogno di un film che ho girato da giovane | L'editore non vuole ritirare il mio libro | Gli eredi possono ritirare l'opera del padre? | Un mio testo viene usato per propaganda e voglio bloccarlo | Quanto costa ritirare un'opera già pubblicata? | Voglio impedire nuove ristampe di un mio lavoro
+
+@ ar_progetto_riutilizzato | diritto d'autore | progetto tecnico usato senza il permesso di chi l'ha fatto
++ Il progettista ha il diritto esclusivo di riprodurre i suoi disegni e un equo compenso da chi realizza il progetto per guadagno senza permesso. {l633:99 il diritto ad un equo compenso a carico di coloro che realizzino il progetto tecnico a scopo di lucro senza il suo consenso}
++ Per il compenso il progetto deve essere originale, avere una dichiarazione di riserva ed essere depositato. {l633:99 l'autore deve inserire sopra il piano o disegno una dichiarazione di riserva ed eseguire il deposito del piano o disegno}
++ L'architetto non può però impedire le modifiche necessarie alla casa già costruita. {l633:20 Del pari non potrà opporsi a quelle altre modificazioni che si rendesse necessario apportare all'opera già realizzata}
+> Se il cliente non ha pagato il progetto, il compenso si chiede comunque in base al contratto.
+? disegni e date; contratto; riserva e deposito; chi ha usato il progetto
+~ Il cliente ha usato il mio progetto con un altro ingegnere | Sono architetto e hanno costruito la casa con i miei disegni senza pagarmi | Un'impresa ha copiato il mio impianto | Posso cambiare la casa disegnata da un architetto famoso? | Il geometra dice che i disegni sono suoi e non me li dà | Hanno ripetuto il mio progetto in un altro cantiere | Ho pagato il progetto, posso farlo realizzare a un altro? | Il Comune ha usato la mia proposta progettuale | Il nuovo tecnico ha firmato i miei elaborati | L'ingegnere pretende soldi perché ho modificato la villa
+
+@ ar_articolo_ripreso | diritto d'autore | articolo di giornale copiato o ripreso da altri
++ Gli articoli di attualità si possono riprendere solo se la riproduzione non è stata riservata, citando la fonte, la data e l'autore. {l633:65 se la riproduzione o l'utilizzazione non è stata espressamente riservata, purché si indichino la fonte da cui sono tratti, la data e il nome dell'autore}
++ Chi collabora a un giornale può di regola riusare i suoi articoli a parte, rispettando gli accordi. {l633:38 è riservato il diritto di utilizzare la propria opera separatamente, con l'osservanza dei patti convenuti}
+> Riassumere una notizia con parole proprie è diverso dal copiarla.
+? articolo originale e copia; indicazione «riproduzione riservata»; accordi con il giornale
+~ Un sito ha copiato il mio articolo parola per parola | Posso riportare un pezzo di giornale sul mio blog? | Ho scritto per una rivista e vorrei ripubblicare i miei articoli | Un'altra testata riprende le nostre notizie senza citarci | Sono giornalista e il mio pezzo è uscito firmato da un altro | Posso condividere le pagine del quotidiano nella chat? | La rassegna stampa dell'azienda è legale? | Mi vietano di raccogliere in un libro i miei articoli | Hanno tradotto e pubblicato il mio articolo all'estero | Basta citare la fonte per copiare un testo?
+
+@ ar_fermare_copia | diritto d'autore | bloccare chi copia un'opera e chiedere i danni
++ Il giudice può vietare di continuare e fissare una somma per ogni nuova violazione. {l633:156 il giudice può fissare una somma dovuta per ogni violazione o inosservanza successivamente constatata}
++ Si può agire anche contro il sito o il servizio usato per la violazione. {l633:156 di un intermediario i cui servizi sono utilizzati per tale violazione}
++ I danni tengono conto dei guadagni di chi ha copiato, e comprendono quelli morali. {l633:158 anche tenuto conto degli utili realizzati in violazione del diritto} {l633:158 Sono altresì dovuti i danni non patrimoniali}
+> Decide la sezione specializzata del tribunale delle imprese: se è urgente si può chiedere un provvedimento rapido.
+? opera e prova che è tua; copia e chi la vende; guadagni; lettere già mandate
+~ Vendono magliette con i miei disegni | Come blocco un sito che diffonde il mio corso? | Il mio libro circola gratis in rete | Un negozio vende copie delle mie ceramiche | Quanto posso chiedere a chi ha plagiato il mio testo? | Un'azienda usa le mie illustrazioni e non smette | Il mio videocorso è rivenduto da altri | Hanno rifatto il mio gioco cambiando solo i colori | Posso far sequestrare le copie illegali?
+
+@ ar_opera_ai | diritto d'autore | immagini e testi fatti con l'intelligenza artificiale
++ La legge protegge le opere frutto dell'ingegno umano, anche se fatte con l'aiuto dell'intelligenza artificiale, quando il lavoro intellettuale è dell'autore. {l633:1 anche laddove create con l'ausilio di strumenti di intelligenza artificiale, purché costituenti risultato del lavoro intellettuale dell'autore}
+> Conserva i passaggi del tuo lavoro: istruzioni, scelte, correzioni. Servono a dimostrare il tuo apporto.
+> Se l'immagine assomiglia molto a un'opera esistente puoi avere problemi con il suo autore.
+? strumento usato; apporto personale; uso commerciale; opera a cui assomiglia
+~ Ho creato un'immagine con l'intelligenza artificiale, è mia? | Posso vendere un libro scritto con l'aiuto di un programma di AI? | Un'app ha imitato il mio stile di disegno | Il mio grafico mi ha venduto un logo fatto con l'intelligenza artificiale | Chi ha i diritti su una canzone generata dal computer? | Hanno usato le mie opere per addestrare un programma | Un concorso mi ha escluso perché ho usato l'intelligenza artificiale | L'editore chiede di dichiarare se ho usato l'AI | La copertina del libro è generata da un'intelligenza artificiale | Il ritratto fatto dall'AI assomiglia a una persona vera
+
+@ ar_autore_durata | diritto d'autore | quando un'opera diventa libera per tutti
++ I diritti economici durano tutta la vita dell'autore e settant'anni dopo la sua morte. {l633:25 durano tutta la vita dell'autore} {l633:25 sono elevati a 70 anni}
++ La paternità dell'opera non scade: il nome dell'autore va sempre rispettato. {l633:20 conserva il diritto di rivendicare la paternità dell'opera}
+> Attenzione alle traduzioni, alle edizioni e alle registrazioni recenti: hanno diritti propri anche se l'opera è antica.
+? opera e autore; anno di morte; edizione o registrazione usata
+~ Posso mettere in scena una commedia di cento anni fa? | Quando scadono i diritti di uno scrittore? | Posso stampare un libro di un autore morto nel 1950? | La musica classica è libera da diritti? | Voglio usare una poesia famosa nel mio video | Gli eredi di un cantante chiedono ancora i diritti | Le opere di un pittore del Novecento sono libere? | Dopo quanto tempo un romanzo è di tutti? | Posso tradurre e vendere un vecchio racconto? | Una traduzione recente di un classico è protetta?

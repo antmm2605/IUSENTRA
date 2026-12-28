@@ -1,0 +1,190 @@
+# Conti, carte, prestiti e mutui: regole della banca (28/12/2026)
+
+@ ar_spostare_conto | banca | spostare il conto in un'altra banca
++ La nuova banca deve completare il trasferimento entro dodici giorni lavorativi. {tub:126quinquiesdecies è eseguito entro dodici giorni lavorativi}
++ Passano anche bonifici fissi e addebiti, e per dodici mesi la vecchia banca gira gratis quello che arriva. {tub:126quinquiesdecies assicura gratuitamente il reindirizzamento automatico dei bonifici ricevuti}
++ Se tardano ti spettano quaranta euro, più una somma per ogni giorno di ritardo. {tub:126septiesdecies a titolo di penale, pari a quaranta euro}
+> Chiedi il trasferimento alla banca nuova, non alla vecchia, e firma l'autorizzazione con la data da cui deve partire.
+? data della richiesta; banca vecchia e nuova; addebiti saltati
+~ Voglio cambiare banca, come sposto il conto? | Ho chiesto il trasferimento del conto due mesi fa e non è successo niente | Cambiando banca mi sono saltate le bollette | La vecchia banca non vuole lasciarmi andare | Quanto tempo ci vuole per passare a un'altra banca? | Lo stipendio arriva ancora sul conto vecchio | Il conto è intestato a due persone, basta una firma per spostarlo? | La nuova banca dice che la colpa del ritardo è dell'altra | Mi spetta qualcosa se la banca tarda a spostare il conto? | Posso trasferire solo gli addebiti e tenere il conto vecchio?
+
+@ ar_estratto_conto_errore | banca | errore nell'estratto conto
++ L'estratto conto va controllato subito: dopo sessanta giorni senza una contestazione scritta si considera approvato. {tub:119 In mancanza di opposizione scritta da parte del cliente} {tub:119 si intendono approvati trascorsi sessanta giorni dal ricevimento}
++ Puoi scegliere di riceverlo ogni mese. {tub:119 a scelta del cliente, con periodicità semestrale, trimestrale o mensile}
++ Per le singole operazioni degli ultimi dieci anni puoi avere copia dei documenti, pagando solo i costi. {tub:119 copia della documentazione inerente a singole operazioni poste in essere negli ultimi dieci anni}
+> Contesta con raccomandata o PEC, indicando data e importo. Se una clausola è nulla o l'addebito non era autorizzato puoi agire anche dopo: fatti consigliare.
+? data dell'estratto; operazione sbagliata; contestazioni già fatte
+~ Nell'estratto conto c'è un addebito che non riconosco | Ho trovato un errore della banca di tre mesi fa | L'estratto conto non mi arriva da un anno | Quanto tempo ho per contestare l'estratto conto? | La banca dice che ormai ho approvato i movimenti | Il saldo non torna con i miei conti | Vorrei la copia di un assegno di sei anni fa | Chiedono quaranta euro per ogni documento vecchio del conto | Posso ricevere l'estratto conto tutti i mesi?
+
+@ ar_spese_comunicazioni_banca | banca | spese per estratti conto e lettere della banca
++ Le comunicazioni obbligatorie mandate per via telematica sono gratis. {tub:127bis se trasmesse al cliente con strumenti di comunicazione telematica}
++ Sono sempre gratis quelle con cui la banca cambia le condizioni. {tub:127bis sono sempre gratuite qualunque sia lo strumento di comunicazione}
++ Le spese ammesse devono essere ragionevoli. {tub:127bis queste sono ragionevoli e proporzionate ai costi effettivamente sostenuti}
+> Chiedi il rimborso con un reclamo scritto; se la banca non risponde o rifiuta c'è l'Arbitro Bancario Finanziario.
+? voce di spesa; importo; come ricevi le comunicazioni
+~ La banca mi fa pagare due euro per ogni lettera | Pago le spese per l'estratto conto anche se lo leggo in rete | Mi addebitano le comunicazioni di modifica del contratto | Perché pago la produzione del documento di sintesi? | Spese postali della banca mai richieste | Ogni trimestre mi tolgono soldi per l'invio dei documenti | La finanziaria vuole cinque euro per mandarmi il conteggio | È giusto pagare per ricevere la rendicontazione delle rate? | Posso farmi ridare le spese di invio dell'estratto conto? | Mi hanno chiesto dei soldi per avere informazioni sul mio conto
+
+@ ar_chiudere_conto_costi | banca | chiudere il conto senza pagare
++ Il conto si può chiudere in ogni momento, senza penali e senza spese. {tub:120bis ha diritto di recedere in ogni momento da un contratto a tempo indeterminato senza penalità e senza spese}
++ Le regole di legge si possono cambiare solo a favore del cliente. {tub:127 derogabili solo in senso più favorevole al cliente}
+> Prima sposta stipendio e addebiti, restituisci carte e assegni e fatti dare una ricevuta con la data. Un conto in rosso va prima pagato.
+? data della richiesta; saldo; carte o mutuo collegati
+~ La banca vuole cento euro per chiudere il conto | Ho chiesto la chiusura del conto ma continuano a togliermi il canone | Come si chiude un conto corrente? | Non mi fanno chiudere il conto perché ho una carta | La filiale ha chiuso e io voglio chiudere il conto | Mi chiedono una penale per lasciare la banca | Ho chiuso il conto e mi è arrivato un debito di trenta euro | Quanto tempo ci mette la banca a chiudere il conto?
+
+@ ar_indice_mutuo_cambiato | banca | indice del mutuo che cambia o non esiste più
++ Il contratto deve dire quale indice si usa se quello vecchio sparisce o cambia molto. {tub:118bis l'indice sostitutivo per le ipotesi di variazione sostanziale o di cessazione dell'indice di riferimento}
++ La banca deve avvisarti entro trenta giorni. {tub:118bis sono comunicati al cliente entro trenta giorni}
++ Hai due mesi per andartene senza spese, alle condizioni di prima. {tub:118bis non receda, senza spese, dal contratto entro due mesi dalla ricezione della comunicazione}
+> Confronta la rata prima e dopo il cambio: se la differenza è forte valuta di spostare il mutuo in un'altra banca.
+? contratto di mutuo; comunicazione ricevuta e data; rata prima e dopo
+~ La banca scrive che l'Euribor del mio mutuo non c'è più | Hanno cambiato l'indice del mutuo senza chiedermelo | Che cosa succede se sparisce il tasso di riferimento del prestito? | Mi è arrivata una lettera sull'indice sostitutivo | Il nuovo parametro del mutuo mi fa pagare di più | Posso rifiutare il nuovo indice del finanziamento? | Il leasing è legato a un indice che non viene più pubblicato | Dopo il cambio di indice la rata è salita | Quanto tempo ho per dire no al nuovo tasso? | Il mutuo in franchi era legato al Libor e ora non esiste
+
+@ ar_perizia_mutuo | banca | perizia della banca sulla casa
++ La casa va stimata da una persona competente e indipendente da chi vende il mutuo. {tub:120duodecies indipendenti dal processo di commercializzazione del credito}
++ La valutazione deve essere scritta. {tub:120duodecies documentata su supporto cartaceo o su altro supporto durevole}
+> Chiedi copia della perizia prima di firmare. Se il valore è sbagliato segnala gli errori con foto e planimetria e chiedi una nuova stima; il compromesso va fatto con la condizione del mutuo.
+? valore stimato e prezzo; copia della perizia; compromesso firmato
+~ Il perito della banca ha valutato la casa troppo poco | La perizia è bassa e la banca riduce il mutuo | Posso avere copia della perizia che ho pagato? | Il perito della banca non si è accorto dell'abuso | Mi fanno pagare una seconda perizia | Il mutuo è saltato per la perizia e ho già dato la caparra | Il perito è amico del direttore della filiale | Chi sceglie il perito per il mutuo? | La banca ha stimato la casa più del vero e ora vale la metà
+
+@ ar_mutuo_valuta_estera | banca | mutuo o prestito in franchi svizzeri o altra moneta
++ Chi ha un mutuo in un'altra moneta può chiedere in ogni momento di passare alla moneta del proprio reddito o del proprio Paese. {tub:120quaterdecies ha il diritto di convertire in qualsiasi momento la valuta in cui è denominato il contratto}
++ Se il debito o le rate cambiano più del venti per cento per colpa del cambio, la banca deve avvisare. {tub:120quaterdecies varia di oltre il 20 per cento}
+> Questo diritto riguarda i mutui più recenti alle famiglie. Per quelli vecchi indicizzati a una moneta estera si guarda se le clausole erano chiare: molti clienti hanno ottenuto un ricalcolo.
+? data del mutuo; moneta; conteggio della banca
+~ Ho un mutuo in franchi svizzeri e il debito è cresciuto | La banca mi chiede il doppio perché il cambio è salito | Posso trasformare in euro il mutuo in valuta estera? | Guadagno in Svizzera e ho il mutuo in franchi | Voglio estinguere il mutuo indicizzato al franco e il conto è assurdo | Nessuno mi aveva spiegato il rischio di cambio del mutuo | Prestito in dollari con la rata che raddoppia | La banca non mi ha avvisato che il cambio era peggiorato | A quale cambio si converte il mutuo in euro? | Il conteggio del mutuo in moneta straniera non si capisce
+
+@ ar_banca_obbliga_prodotti | banca | banca che obbliga a prendere altri prodotti con il mutuo
++ La banca non può vendere il mutuo solo insieme ad altri prodotti finanziari, se non lo offre anche da solo. {tub:120octiesdecies È vietata l'offerta o la commercializzazione di un contratto di credito in un pacchetto che comprende altri prodotti o servizi finanziari distinti}
++ Se il conto è venduto in un pacchetto devono dirti quanto costa ogni parte. {tub:126quaterdecies specificando almeno i costi e le spese relativi a ciascuno dei prodotti e servizi offerti con il pacchetto}
+> Fatti scrivere la proposta del solo mutuo. Se ti costringono, segnala all'Autorità garante della concorrenza e alla Banca d'Italia.
+? offerta ricevuta; prodotti imposti; costi
+~ Per darmi il mutuo vogliono che apra il conto e prenda la carta | La banca mi obbliga a comprare le sue azioni per avere il prestito | Devo spostare lo stipendio da loro per avere il mutuo? | Mi hanno fatto firmare un fondo pensione insieme al finanziamento | Senza la polizza e il conto il tasso raddoppia | Posso avere il mutuo e tenere il conto in un'altra banca? | Il pacchetto della banca ha servizi che non uso | Hanno legato il prestito a un piano di risparmio | Vogliono che compri obbligazioni della banca prima del mutuo | Mi hanno detto che il conto è obbligatorio con il mutuo
+
+@ ar_prestito_deciso_dal_computer | banca | prestito negato da un sistema automatico
++ Se la decisione è presa anche solo in parte da un programma, puoi chiedere che intervenga una persona e una spiegazione chiara. {tub:124bis ha diritto di chiedere e ottenere dal finanziatore l'intervento umano} {tub:124bis una spiegazione chiara e comprensibile della valutazione del merito creditizio}
++ Puoi dire la tua e chiedere che la domanda sia riesaminata. {tub:124bis chiedere un riesame della valutazione del merito creditizio}
++ Se il no dipende da una banca dati devono dirti subito e gratis quale. {tub:125 informa il consumatore immediatamente e gratuitamente del risultato della}
+> Fai la richiesta per iscritto a chi ha negato il prestito e chiedi anche i dati usati su di te.
+? data del rifiuto; motivazione ricevuta; prestito chiesto
+~ Prestito negato in un minuto dall'app senza spiegazioni | Il punteggio automatico dice che non posso avere la carta | Vorrei parlare con una persona vera del mio prestito negato | Un algoritmo ha deciso che non sono affidabile | La finanziaria mi ha detto di no e non dice perché | Guardano i miei profili social per darmi un prestito? | Mi hanno respinto l'acquisto a rate in negozio | Posso far ricontrollare la domanda di prestito respinta? | La banca dice che è il sistema a bocciare la richiesta
+
+@ ar_prestito_troppo_facile | banca | prestito dato a chi non poteva restituirlo
++ Prima di prestare soldi la finanziaria deve controllare bene se potrai restituirli, anche nel tuo interesse. {tub:124bis svolge una valutazione approfondita del merito creditizio del consumatore} {tub:124bis anche nell'interesse del consumatore}
++ Può dare il credito solo se è verosimile che le rate saranno pagate. {tub:124bis saranno verosimilmente adempiuti}
++ Se ha controllato male non può scaricarne le conseguenze su di te, a meno che tu abbia mentito. {tub:124bis non può costituire motivo per l'adozione di modifiche unilaterali svantaggiose per il consumatore}
+> È un argomento forte nelle procedure per i troppi debiti: raccogli buste paga e contratti di quel periodo.
+? reddito al momento del prestito; altri debiti già aperti; documenti consegnati
+~ La finanziaria non ha controllato il mio stipendio | Mia madre pensionata ha avuto cinque prestiti insieme | Guadagnavo mille euro e mi hanno dato rate per novecento | La banca sapeva che non potevo pagare | Mio figlio disoccupato ha ottenuto una carta con tremila euro | Prestito dato a una persona malata di gioco | La finanziaria è responsabile se presta a chi non può pagare? | Mi hanno rifinanziato lo stesso prestito quattro volte | Avevo già il quinto e mi hanno fatto un altro prestito
+
+@ ar_ripensarci_prestito | banca | annullare un prestito appena firmato
++ Puoi ripensarci entro quattordici giorni, senza dare spiegazioni. {tub:125ter Il consumatore può recedere dal contratto di credito entro quattordici giorni}
++ Se i soldi sono già arrivati li restituisci entro trenta giorni con i soli interessi maturati. {tub:125ter restituisce il capitale e paga gli interessi maturati fino al momento della restituzione}
++ Se non ti hanno dato le informazioni del contratto il termine si allunga: al massimo dodici mesi e quattordici giorni, che non valgono se non ti hanno mai parlato del ripensamento. {tub:125ter dodici mesi e quattordici giorni dopo la conclusione del contratto di credito} {tub:125ter non è stato informato dell'esistenza del diritto di recesso}
+> Manda la comunicazione prima della scadenza con raccomandata, PEC o la funzione di recesso del sito, e tieni la prova.
+? data della firma; soldi già ricevuti; copia del contratto
+~ Ho firmato un prestito ieri e mi sono pentito | Posso annullare il finanziamento dell'auto? | Mi hanno convinta a firmare un prestito in negozio | Quanti giorni ho per ripensarci sul prestito? | I soldi del prestito sono già sul conto ma non li voglio più | La finanziaria dice che non posso più recedere | Ho preso una carta a rate e voglio tornare indietro | Dal prestito firmato in casa posso recedere? | Se recedo devo pagare le spese di istruttoria? | Ho trovato un prestito migliore dopo aver firmato
+
+@ ar_debito_passato_ad_altri | banca | prestito venduto dalla banca a un'altra società
++ Contro chi ha comprato il credito puoi far valere tutto quello che potevi opporre alla banca. {tub:125septies può sempre opporre al cessionario tutte le eccezioni che poteva far valere nei confronti del cedente}
++ Hai diritto di essere informato della vendita, a meno che continui a occuparsene la vecchia banca. {tub:125septies Il consumatore è informato della cessione del credito}
+> Prima di pagare chiedi il contratto, il conteggio e la prova che il credito è davvero loro: chi non la dà non può pretendere.
+? lettere ricevute; data del prestito; ultimi pagamenti
+~ La banca ha venduto il mio prestito | A chi devo pagare le rate adesso che hanno ceduto il credito? | Mi scrive un avvocato per un prestito di dieci anni fa ceduto a un fondo | Avevo già pagato la banca e ora me lo chiede un'altra società | Il nuovo creditore non ha il contratto | Non mi hanno mai detto che il mutuo era stato venduto | La società che ha comprato il debito vuole più soldi della banca | Posso trattare con chi ha comprato il mio debito? | Come capisco se il credito è davvero loro?
+
+@ ar_rosso_in_conto | banca | conto in rosso e interessi
++ Se il rosso è consistente e dura più di un mese la banca deve scriverti quanto devi, il tasso e le penali. {tub:125octies In caso di sconfinamento consistente che si protragga per oltre un mese}
++ Se capita spesso deve offrirti una consulenza. {tub:125octies In caso di sconfinamento regolare, il finanziatore offre al consumatore servizi di consulenza}
++ Le spese per il ritardo non possono superare i costi reali. {tub:125decies superiori a quelli necessari a compensare i costi sostenuti a causa dell'inadempimento stesso}
+> Chiedi un piano di rientro scritto e controlla commissioni e interessi: spesso una parte va tolta.
+? importo del rosso; da quando; lettere della banca
+~ Sono in rosso da tre mesi e le spese crescono | La banca mi fa pagare trenta euro ogni volta che vado sotto | Il conto è andato in negativo per un addebito | La banca vuole tutto il rosso entro dieci giorni | Quanto interesse possono chiedere sul conto scoperto? | Nessuno mi ha avvisato che ero sotto con il conto | Sono in rosso di cinquecento euro e mi hanno bloccato la carta | Posso rientrare a rate dal conto scoperto? | Mio figlio ha il conto in negativo per i pagamenti con il telefono | Il canone mi ha mandato in rosso il conto che non usavo
+
+@ ar_mediatore_prestiti | banca | mediatore o agente che procura prestiti
++ Può fare il mediatore creditizio solo chi è iscritto in un elenco apposito. {tub:128sexies è riservato ai soggetti iscritti in un apposito elenco}
++ Il compenso va scritto e accettato prima di firmare il prestito. {tub:125novies su supporto cartaceo o altro supporto durevole prima della conclusione del contratto di credito}
+> Non pagare mai in anticipo. Controlla il nome nell'elenco dell'Organismo agenti e mediatori: se non c'è, segnala e denuncia.
+? nome del mediatore; somme pagate; documenti firmati
+~ Un mediatore vuole cinquecento euro prima di trovarmi il prestito | Ho pagato un consulente per il mutuo e non ha fatto niente | Il mediatore chiede la provvigione ma il mutuo non è arrivato | Come controllo se un mediatore di prestiti è regolare? | Un signore mi ha promesso un prestito anche se sono segnalato | L'agenzia immobiliare mi ha mandato da un suo consulente per il mutuo | Mi hanno chiesto le spese di pratica per un prestito mai visto | Il compenso del mediatore non era scritto da nessuna parte | Ho dato i documenti a un procacciatore di finanziamenti | Il consulente del credito prende i soldi anche dalla banca?
+
+@ ar_rate_in_difficolta | banca | non riesco più a pagare le rate del prestito
++ Prima di passare agli avvocati la finanziaria deve mostrare una ragionevole tolleranza e può cambiare le condizioni. {tub:125decies esercitare, ove opportuno, un ragionevole grado di tolleranza prima dell'avvio di procedimenti esecutivi}
++ Ci sono servizi di consulenza sui debiti, gratuiti o quasi. {tub:125terdecies I servizi di consulenza sul debito sono forniti gratuitamente}
+> Scrivi prima di saltare la rata: chiedi sospensione, rate più basse o un periodo di soli interessi. Se i debiti sono tanti c'è la procedura per il sovraindebitamento.
+? rate e reddito; motivo della difficoltà; altri debiti
+~ Posso chiedere alla finanziaria di abbassare la rata? | Sono in malattia e le rate mi mangiano lo stipendio | Ho saltato due rate del prestito, che cosa mi fanno? | Vorrei sospendere il prestito per sei mesi | Chi mi aiuta gratis con i debiti delle finanziarie? | La finanziaria minaccia la causa per una rata in ritardo | Mi hanno rifiutato di allungare il prestito | Come evito il decreto ingiuntivo della finanziaria?
+
+@ ar_carta_bloccata | banca | carta o bancomat bloccati dalla banca
++ La banca può bloccare la carta solo per motivi seri: sicurezza, sospetto di frode o rischio che non paghi. {dlgs11:6 il sospetto di un suo utilizzo fraudolento o non autorizzato}
++ Deve avvisarti e dirti perché, prima del blocco o subito dopo. {dlgs11:6 informa il pagatore, secondo le modalita' concordate, del blocco dello strumento, motivando tale decisione}
++ Finito il motivo deve riattivarla o dartene un'altra. {dlgs11:6 provvede a riattivare lo strumento o ad emetterne uno nuovo}
+> Chiama il numero della banca, non quello ricevuto per messaggio, e chiedi il motivo per iscritto. Se il blocco ingiusto ti ha fatto danni puoi chiederli.
+? data del blocco; motivo dato; danni avuti
+~ La mia carta non funziona più e la banca non spiega | Ho la carta sospesa da un mese senza motivo | La carta è stata rifiutata al supermercato, la banca dice blocco di sicurezza | Posso chiedere i danni per la carta bloccata all'estero? | Quando mi riattivano la carta? | Mi hanno disattivato la carta di credito dopo una rata saltata | L'app della banca mi ha chiuso fuori e non posso pagare | Mi blocca la carta ogni volta che compro in rete
+
+@ ar_carta_non_richiesta | banca | carta di credito arrivata senza averla chiesta
++ La banca non può mandare carte non richieste, salvo che sostituiscano quella che hai già. {dlgs11:8 astenersi dall'inviare strumenti di pagamento non}
++ Se carta o codici spariscono durante la spedizione il rischio è della banca. {dlgs11:8 I rischi derivanti dalla spedizione di uno strumento di pagamento o delle relative credenziali di sicurezza personalizzate sono a carico del prestatore di servizi di pagamento}
+> Non attivarla e non usarla: scrivi che non l'hai chiesta, chiedi la chiusura e il rimborso di ogni canone.
+? data di arrivo; canone addebitato; contratti firmati
+~ Il supermercato mi ha mandato una carta di pagamento a casa | La carta nuova è stata rubata dalla cassetta della posta | Pago il canone di una carta mai attivata | La banca mi ha dato una carta revolving insieme al bancomat | Qualcuno ha preso la busta con il codice della carta | Con la tessera del negozio mi hanno aperto una carta di credito | Devo pagare una carta che non ho mai usato? | La carta spedita per posta non è mai arrivata e l'hanno usata | Come rifiuto una carta di credito non richiesta?
+
+@ ar_addebito_scoperto_tardi | banca | pagamento non mio scoperto dopo mesi
++ Appena te ne accorgi devi dirlo alla banca, e in ogni caso entro tredici mesi dall'addebito. {dlgs11:9 entro 13 mesi dalla data di addebito}
++ Il limite non vale se la banca non ti ha dato le informazioni sull'operazione. {dlgs11:9 Il termine di 13 mesi non opera se il prestatore di servizi di pagamento ha omesso di fornire}
++ È la banca che deve provare che il pagamento era autorizzato. {dlgs11:10 e' onere del prestatore di servizi di pagamento provare che l'operazione di pagamento e' stata autenticata}
+> Disconosci l'operazione per iscritto, blocca la carta e denuncia: poi reclamo e Arbitro Bancario Finanziario.
+? data degli addebiti; quando te ne sei accorto; comunicazioni della banca
+~ Da un anno mi tolgono dieci euro al mese e me ne accorgo adesso | Ho scoperto pagamenti non miei di otto mesi fa | Per mesi qualcuno ha usato la mia carta per piccoli importi | La banca dice che è troppo tardi per contestare il pagamento | Mia madre anziana ha addebiti strani dall'anno scorso | Quanto tempo ho per disconoscere un pagamento? | Sul conto c'è un abbonamento mai fatto da due anni | La banca sostiene che ho autorizzato io l'operazione | Ho controllato tardi i movimenti e ho trovato prelievi non miei
+
+@ ar_fermare_bonifico | banca | fermare un bonifico o un addebito già ordinato
++ Un bonifico ricevuto dalla banca di regola non si può più ritirare. {dlgs11:17 l'ordine di pagamento non puo' essere revocato dall'utente}
++ Un addebito automatico invece si può fermare fino alla fine del giorno lavorativo prima. {dlgs11:17 non oltre la fine della giornata operativa precedente il giorno concordato per l'addebito dei fondi}
++ Per un addebito già passato si può chiedere il rimborso entro otto settimane. {dlgs11:14 entro otto settimane dalla data in cui i fondi sono stati addebitati}
+> Telefona subito alla banca: se il denaro non è ancora partito qualcosa si può fare. Se è una truffa dillo e fai denuncia lo stesso giorno.
+? tipo di pagamento; ora dell'ordine; motivo
+~ Ho appena fatto un bonifico e voglio annullarlo | Come blocco l'addebito della palestra di domani? | Mi sono accorto subito della truffa, posso fermare il bonifico? | Il bonifico istantaneo si può annullare? | Voglio revocare la domiciliazione della bolletta | Ho sbagliato importo nel bonifico di stamattina | La banca dice che il pagamento è irrevocabile | Posso farmi ridare un addebito automatico già passato? | Ho programmato un bonifico per venerdì e ho cambiato idea | Il negozio non spedisce e io ho già pagato con bonifico
+
+@ ar_bonifico_arrivato_ridotto | banca | bonifico arrivato con meno soldi
++ I soldi devono arrivare per intero: le banche non possono trattenere spese sull'importo. {dlgs11:18 non trattengono spese sull'importo trasferito}
++ La tua banca può trattenere le sue spese solo se lo avete concordato, e deve dirlo separatamente. {dlgs11:18 la totalita' dell'importo trasferito e le spese sono indicate separatamente}
++ Il denaro va reso disponibile lo stesso giorno in cui arriva. {dlgs11:23 non appena tale importo e' accreditato sul conto del prestatore medesimo}
+> Chiedi alla tua banca il dettaglio delle spese e la copia dell'ordine. Per i bonifici da Paesi fuori dall'Europa le regole sono diverse.
+? importo mandato e ricevuto; Paese di partenza; spese indicate
+~ Mi hanno mandato mille euro e ne sono arrivati novecentottanta | Dal bonifico estero mancano trenta euro | La banca trattiene una commissione su ogni accredito | Il cliente ha pagato tutto ma sul conto ce n'è di meno | Il bonifico è arrivato ma non posso usare i soldi fino a lunedì | Chi paga le spese del bonifico, chi manda o chi riceve? | Mia figlia mi manda i soldi dalla Germania e ne arrivano meno | La valuta del bonifico è di tre giorni dopo | Mi hanno tolto le spese senza dirmelo dall'accredito | L'affitto mi arriva sempre con qualche euro in meno
+
+@ ar_bonifico_rifiutato | banca | banca che rifiuta un pagamento
++ Se tutto è in regola la banca non può rifiutare un pagamento autorizzato. {dlgs11:16 non puo' rifiutare di eseguire un ordine di pagamento autorizzato}
++ Se rifiuta deve dirtelo in fretta, con il motivo quando può. {dlgs11:16 il rifiuto e, ove possibile, le relative motivazioni}
+> A volte la banca non può spiegare, per le regole contro il riciclaggio: porta documenti che provano da dove vengono i soldi e a che cosa servono.
+? importo e destinatario; motivo dato; danni per il ritardo
+~ La banca non mi fa fare il bonifico | Bonifico respinto e nessuno mi dice perché | Non mi lasciano mandare soldi a mio fratello all'estero | La banca vuole sapere perché mando ventimila euro | Mi hanno rifiutato il pagamento della casa il giorno del rogito | Il bonifico per comprare criptovalute è stato bloccato | La banca ha rimandato indietro lo stipendio | Chiedono documenti prima di far partire il pagamento | Ho perso un affare perché la banca non ha eseguito il bonifico | Il pagamento risulta rifiutato ma i soldi non sono tornati
+
+@ ar_carta_condizioni_cambiate | banca | carta o conto che cambia le condizioni
++ Le modifiche di conti e carte vanno proposte almeno due mesi prima. {tub:126sexies con almeno due mesi di anticipo rispetto alla data di applicazione}
++ Se non vuoi accettarle puoi andartene senza spese prima di quella data. {tub:126sexies ha diritto di recedere senza spese prima della data prevista per l'applicazione della modifica}
+> Attenzione: il silenzio di solito vale come sì. Rispondi per iscritto prima della data indicata.
+? data della comunicazione; che cosa cambia; data di partenza
+~ La mia carta prepagata aumenta il canone | L'app dei pagamenti ha cambiato le regole con un messaggio | Il conto gratis diventa a pagamento | La banca alza i costi della carta dal mese prossimo | Non ho risposto alla lettera della banca, ho accettato? | Posso rifiutare le nuove condizioni della carta? | Mi hanno abbassato il limite di spesa senza dirmelo | Hanno tolto l'assicurazione compresa nella carta di credito | Il conto in rete ora fa pagare i prelievi | Con quanto anticipo devono avvisarmi se cambiano i costi?
+
+@ ar_casa_alla_banca_chiude_debito | banca | dare la casa alla banca per chiudere il mutuo
++ La casa chiude tutto il debito solo se il mutuo ha una clausola apposta, firmata all'inizio. {tub:120quinquiesdecies comporta l'estinzione dell'intero debito a carico del consumatore}
++ Se la casa vale di più del debito, la differenza è tua. {tub:120quinquiesdecies il consumatore ha diritto all'eccedenza}
++ La clausola scatta dopo un mancato pagamento pari a diciotto rate, e la banca non può pretenderla per darti il mutuo. {tub:120quinquiesdecies il mancato pagamento di un ammontare equivalente a diciotto rate mensili} {tub:120quinquiesdecies non può condizionare la conclusione del contratto di credito alla sottoscrizione della clausola}
+> Senza la clausola si può comunque trattare: vendere la casa con l'accordo della banca di solito conviene più dell'asta.
+? contratto di mutuo; rate non pagate; valore della casa
+~ Se ridò la casa alla banca ho finito di pagare? | Non pago il mutuo da un anno, posso lasciare le chiavi alla banca? | La banca ha venduto la casa e vuole ancora soldi | Quante rate devo saltare prima che la banca si prenda la casa? | La casa vale più del mutuo, mi danno la differenza? | Il debito resta anche dopo la vendita all'asta? | Vorrei dare l'appartamento in cambio della cancellazione del mutuo | Che cosa significa la clausola delle diciotto rate? | La banca mi propone di prendersi la casa senza asta | Dopo aver perso la casa devo ancora pagare la banca?
+
+@ ar_soldi_su_carta_prepagata | banca | riavere i soldi di una carta prepagata
++ I soldi rimasti sulla carta prepagata si possono riavere in ogni momento, per intero. {tub:114ter rimborsa, su richiesta del detentore, la moneta elettronica in ogni momento e al valore nominale}
++ Vale anche dopo la scadenza della carta, per dieci anni. {tub:114ter alla scadenza del contratto o successivamente} {cc:2946 si estinguono per prescrizione con il decorso di dieci anni}
+> Porta la carta e un documento a chi l'ha emessa. Per i buoni regalo dei negozi le regole sono diverse.
+? tipo di carta; saldo; data di scadenza
+~ La prepagata è scaduta con duecento euro dentro | Come riprendo i soldi rimasti sulla carta ricaricabile? | La società della carta prepagata non mi ridà il saldo | Mio nonno è morto e aveva una carta prepagata con dei soldi | Hanno chiuso l'app dove tenevo i soldi | Mi chiedono dieci euro per svuotare la prepagata | Ho dimenticato una carta ricaricabile di cinque anni fa | La carta è smagnetizzata e non prendo il credito | Posso trasferire sul conto i soldi della prepagata? | Mi hanno bloccato il portafoglio elettronico con quattrocento euro
+
+@ ar_pubblicita_prestiti | banca | pubblicità ingannevole di un prestito
++ La pubblicità di un prestito deve essere chiara, con un esempio, il tasso e il costo totale. {tub:123 gli annunci pubblicitari relativi a contratti di credito sono effettuati in forma corretta, chiara e non ingannevole} {tub:123 l'impiego di un esempio rappresentativo}
++ È vietato dire che un prestito migliora la vita o che essere segnalati non conta. {tub:123 hanno un'influenza minima o nulla sulla valutazione di una richiesta di credito}
++ Prima della firma devi ricevere il foglio che permette il confronto. {tub:124 per consentire il confronto delle diverse offerte di credito sul mercato}
+> Salva l'annuncio. Per l'inganno si segnala all'Autorità garante della concorrenza; per i costi mai spiegati si fa reclamo alla finanziaria.
+? annuncio; condizioni vere del contratto; costi scoperti dopo
+~ La pubblicità diceva tasso zero e invece pago gli interessi | Prestiti anche a protestati, è vero? | Il finanziamento del divano era senza costi e ho trovato spese ogni mese | L'annuncio diceva rata di novantanove euro ma è di centotrenta | Che differenza c'è fra TAN e TAEG? | Mi hanno spiegato le condizioni del prestito solo dopo la firma | Lo spot prometteva soldi in un giorno a tutti | La maxirata finale dell'auto non era chiara | Tasso zero ma con l'assicurazione obbligatoria | Il volantino del prestito non diceva il costo totale

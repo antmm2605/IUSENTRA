@@ -16,6 +16,7 @@ from tests.test_lex_segretaria_capacita import chiamata  # noqa: F401
 from web.services import lex_colloquio_naturale as naturale
 from web.services import lex_colloquio_seguiti as seguiti
 from web.services import lex_colloquio_studio as studio
+from web.services.lex_voce_nomi import nome_detto
 
 IN_GENERALE = [
     "Entro quando devo impugnare un licenziamento?",
@@ -129,8 +130,8 @@ def test_il_seguito_di_un_elenco_resta_disponibile():
 
 
 def test_un_ufficio_con_la_maiuscola_non_e_il_nome_di_un_cliente():
-    assert not studio._nome_detto("Entro quando faccio opposizione all'ordinanza del Garante?")
-    assert not studio._nome_detto("In quanto tempo si prescrive il TFR?")
-    assert not studio._nome_detto("Le dimissioni per giusta causa danno diritto alla NASpI?")
-    assert not studio._nome_detto("Il socio di una SpA può recedere?")
-    assert studio._nome_detto("Quanto tempo ho per l'appello di Bianchi?")
+    assert not nome_detto("Entro quando faccio opposizione all'ordinanza del Garante?")
+    assert not nome_detto("In quanto tempo si prescrive il TFR?")
+    assert not nome_detto("Le dimissioni per giusta causa danno diritto alla NASpI?")
+    assert not nome_detto("Il socio di una SpA può recedere?")
+    assert nome_detto("Quanto tempo ho per l'appello di Bianchi?")
